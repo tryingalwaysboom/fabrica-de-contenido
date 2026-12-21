@@ -137,6 +137,10 @@ def main(a):
         for d in glob.glob(os.path.join(ROOT, "procesados", "*")):
             if os.path.isdir(d) and os.path.basename(d) not in ids:
                 shutil.rmtree(d); print("borrado procesado", os.path.basename(d))
+        con_hojas = {v["id"] for v in todos if v.get("hojas")}
+        for f in glob.glob(os.path.join(ROOT, "procesados", "*", "*.jpg")):
+            if os.path.basename(os.path.dirname(f)) in con_hojas:
+                os.remove(f)  # ya están en la app: no engordar el repo
         q = os.path.join(ROOT, "pendientes", "urls.txt")
         if os.path.exists(q):
             keep = [l for l in open(q, encoding="utf-8").read().splitlines() if l.split()[:1] and l.split()[0] in ids]

@@ -90,7 +90,7 @@ def run(vid, url):
                        "descripcion": g("description") or "",
                        "musica": " – ".join(x for x in [g("track"), g("artist")] if x)}}
     json.dump(datos, open(os.path.join(d_out, "datos.json"), "w", encoding="utf-8"), ensure_ascii=False, indent=1)
-    print("ok", vid, datos["cuenta"], len(ts), "fotogramas", len(segs), "segmentos")
+    print("ok", vid, datos["cuenta"], len(fr), "fotogramas", len(segs), "segmentos")
 
 
 def main():

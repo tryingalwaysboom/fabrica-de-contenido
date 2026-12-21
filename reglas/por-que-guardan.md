@@ -1,7 +1,7 @@
 # Por qué guardan
-_Cerebro v3 · 2 vídeos · 2026-12-21T20:42:45Z_
+_Cerebro v4 · 14 vídeos · 2026-12-21T21:40:00Z_
 
-- **Contenido de referencia + CTA de guardado explícito** (fuerza 6/10): Una chuleta útil que nadie memoriza en un visionado, con una razón futura concreta para guardarla y el gesto enseñado: 35,3 guardados/1K, 5 veces la mediana (7,0).
-  - Visto en: @somos.clave0
-- **Guardar para seguir la saga** (fuerza 3/10): Un 'DÍA 0' de una serie con plazo se guarda para volver y comprobar si ganó tu voto (7,0/1K). Funciona, pero el contenido de referencia con CTA de guardado lo multiplica por 5, así que la serialización no es el principal motor del guardado.
-  - Visto en: @nacho.glowup
+- **Referencia que nadie memoriza en un visionado** (fuerza 7/10): Una chuleta de testigos, una fórmula de 2-3 operaciones con ejemplo resuelto o medidas y materiales concretos que se necesitarán justo antes de actuar (ir a la ferretería, el día que se encienda una luz). 35,3/1K con CTA de guardado demostrado (2,55x) y 28,9/1K con fórmula + ejemplo sin CTA (2,1x). Si la regla se memoriza fácil o no hay ejemplo, baja a 0,4-1x.
+  - Visto en: @somos.clave0, @arqviscg, @nelito1mxn
+- **Frase literal para una situación social temida** (fuerza 6/10): La respuesta exacta en un bocadillo ('Yo también quiero lo mejor para ella. No le pido que confíe en mí hoy…') y una checklist de actos se guardan para cuando llegue el momento, sin ningún CTA de guardado: 19,3-28,8/1K (1,4-2,1x).
+  - Visto en: @amorxia1.0, @amorxia1.0, @amorxia1.0

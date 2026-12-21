@@ -1,9 +1,7 @@
 # Por qué comparten
-_Cerebro v3 · 2 vídeos · 2026-12-21T20:42:45Z_
+_Cerebro v4 · 14 vídeos · 2026-12-21T21:40:00Z_
 
-- **Información útil de seguridad para otros** (fuerza 5/10): Consejos que pueden evitar una avería o un accidente se mandan a padres, pareja o a quien acaba de sacarse el carnet: 15,0 compartidos/1K, 3,4 veces la mediana (4,5).
-  - Visto en: @somos.clave0
-- **Personaje exagerado del tipo 'mira, eres tú'** (fuerza 2/10): Un protagonista asqueroso o desastroso pero entrañable (11 días sin ducha, moscas) se comparte para señalar a un amigo. Combínalo con una historia de redención fácil de recomendar.
-  - Visto en: @nacho.glowup
-- **Compartir para reclutar votos** (fuerza 1/10): Si el capítulo depende de una votación, la gente comparte para que su opción gane. Recuérdalo de forma explícita en el CTA.
-  - Visto en: @nacho.glowup
+- **Historia tierna de identificación universal para mandar** (fuerza 6/10): Padres estrictos, ser el único sin pareja: un cuento apto para todos con moraleja positiva que se manda con un 'éramos nosotros' o 'eres tú'. 17,9-23,6/1K (2,5-3,3x).
+  - Visto en: @thevanroblox, @thevanroblox
+- **Parodia irreverente de personajes que todos conocen** (fuerza 6/10): Peppa Pig con voz adulta, jerga y drama tabú: contenido 'que no puede ser' que se manda con un 'mira esto', y una moraleja que se aplica a alguien cercano ('eres Peppa'). 21,1-21,8/1K (3,0x).
+  - Visto en: @cerdosperdidos, @cerdosperdidos

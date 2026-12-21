@@ -108,8 +108,12 @@ def main(a):
             "por_1000_vistas": {k: per1k(m, k) for k in ("likes", "coment", "compart", "guard")}},
             ensure_ascii=False, indent=2))
         write(base + "/estudio.md", video_md(v))
-        if v.get("trans"):
-            write(base + "/transcripcion.md", v["trans"])
+        au = v.get("audio") or {}
+        if au.get("segmentos") or v.get("trans"):
+            write(base + "/transcripcion.md", "# Audio\n" + (f"Música: {au.get('musica')}\n\n" if au.get("musica") else "")
+                  + (f"Descripción: {au.get('descripcion')}\n\n" if au.get("descripcion") else "")
+                  + "\n".join(f"- **{s['inicio']}s** {s['texto']}" for s in au.get("segmentos") or [])
+                  + (f"\n\n## Notas\n{v['trans']}" if v.get("trans") else ""))
     if cer:
         hdr = f"_Cerebro v{cer.get('version')} · {cer.get('n_videos')} vídeos · {cer.get('actualizado')}_\n"
         write("cerebro/formulas-ganadoras.md", f"# Fórmulas ganadoras\n{hdr}\n{cer.get('resumen', '')}\n\n"

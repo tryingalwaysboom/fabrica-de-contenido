@@ -1,0 +1,134 @@
+"""Vuelca la base de datos de la app Fábrica de contenido al repo.
+
+Uso: python3 scripts/sync.py videos.jsonl cerebro_actual.json cerebro_versiones.jsonl
+Cada fichero es la salida de db_list / db_get (una línea JSON por documento,
+con "id" y "data"), o un array JSON. Los que falten se ignoran.
+"""
+import json, os, re, sys
+
+ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+APP = "https://claude.ai/artifact/2ogxA8bHF4QXEhpqE6YQrd"
+SECS = [("formulas_ganadoras", "Fórmulas ganadoras"), ("ganchos", "Ganchos"),
+        ("estructura_medio", "El medio del vídeo"), ("cierres", "Cierres"),
+        ("por_que_comentan", "Por qué comentan"), ("por_que_guardan", "Por qué guardan"),
+        ("por_que_comparten", "Por qué comparten"), ("antipatrones", "Lo que no funciona"),
+        ("hipotesis", "Hipótesis por probar")]
+REGLAS = {"ganchos.md": ["ganchos"], "estructura-medio.md": ["estructura_medio"],
+          "cierres.md": ["cierres"], "por-que-comentan.md": ["por_que_comentan"],
+          "por-que-guardan.md": ["por_que_guardan"], "por-que-comparten.md": ["por_que_comparten"],
+          "antipatrones.md": ["antipatrones"], "hipotesis.md": ["hipotesis"]}
+
+
+def load(path):
+    if not path or not os.path.exists(path):
+        return []
+    txt = open(path, encoding="utf-8").read().strip()
+    if not txt:
+        return []
+    if txt.startswith("["):
+        rows = json.loads(txt)
+    else:
+        rows = [json.loads(l) for l in txt.splitlines() if l.strip().startswith("{")]
+    out = []
+    for r in rows:
+        if "data" in r and isinstance(r["data"], dict):
+            out.append({"id": r.get("id"), **r["data"]})
+        elif r.get("exists") is False or "docs" in r:
+            continue
+        else:
+            out.append(r)
+    return out
+
+
+def slug(s):
+    s = re.sub(r"[^a-zA-Z0-9_-]+", "-", (s or "sin-cuenta").lstrip("@")).strip("-").lower()
+    return s or "sin-cuenta"
+
+
+def per1k(m, k):
+    return round(m[k] / m["vistas"] * 1000, 2) if m.get(k) is not None and m.get("vistas") else None
+
+
+def write(rel, txt):
+    p = os.path.join(ROOT, rel)
+    os.makedirs(os.path.dirname(p), exist_ok=True)
+    open(p, "w", encoding="utf-8").write(txt.rstrip() + "\n")
+
+
+def items(lst, names):
+    out = []
+    for x in lst or []:
+        ev = ", ".join(names.get(i, i) for i in x.get("evidencia") or [])
+        out.append(f"- **{x.get('patron') or x.get('nombre')}** (fuerza {x.get('fuerza')}/10): {x.get('descripcion', '')}"
+                   + (f"\n  - Visto en: {ev}" if ev else ""))
+    return "\n".join(out) or "_(vacío)_"
+
+
+def video_md(v):
+    e, m = v.get("estudio") or {}, v.get("m") or {}
+    g, d, c, en, p = (e.get(k) or {} for k in ("gancho", "desarrollo", "cierre", "engagement", "plantilla"))
+    L = [f"# {v.get('cuenta') or 'Sin cuenta'} · {v.get('plat', '')} · {v.get('nicho', '')}", "",
+         f"{e.get('resumen', '_Sin estudio todavía._')}", "",
+         f"- Formato: {e.get('formato', '')}", f"- Emoción: {e.get('emocion_principal', '')}",
+         f"- Disparadores: {', '.join(e.get('disparadores') or [])}", f"- Duración: {v.get('dur')} s",
+         f"- Enlace: {v.get('enlace') or '—'}", "",
+         f"## Gancho {g.get('segundos', '')} · {g.get('nota', '')}/10",
+         f"- Técnica: {g.get('tecnica', '')}", f"- Se ve: {g.get('visual', '')}",
+         f"- Texto: {g.get('texto_pantalla', '')}", f"- Por qué funciona: {g.get('por_que_funciona', '')}", "",
+         "## Desarrollo", f"- Estructura: {d.get('estructura', '')}", f"- Cambios de plano: {d.get('cambios_plano', '')}",
+         f"- Textos y animaciones: {d.get('textos_y_animaciones', '')}"]
+    L += [f"- {t}" for t in d.get("trucos_retencion") or []]
+    L += ["", "## Cierre", f"- Tipo: {c.get('tipo', '')}", f"- Loop: {c.get('loop', '')}",
+          f"- CTA: {c.get('cta', '')}", f"- Por qué: {c.get('por_que', '')}", "", "## Segundo a segundo"]
+    L += [f"- **{t.get('t')}** {t.get('pasa', '')}" + (f" — «{t.get('texto')}»" if t.get("texto") else "")
+          + f" _({t.get('funcion', '')})_" for t in e.get("timeline") or []]
+    L += ["", "## Por qué interactúan", f"- Comentan: {en.get('por_que_comentan', '')}",
+          f"- Guardan: {en.get('por_que_guardan', '')}", f"- Comparten: {en.get('por_que_comparten', '')}",
+          f"- Like: {en.get('por_que_like', '')}", f"- Métrica destacada: {en.get('metrica_destacada', '')}", "",
+          "## Fórmula", f"**{e.get('formula', '')}**", "", f"- Gancho: {p.get('gancho', '')}",
+          f"- Desarrollo: {p.get('desarrollo', '')}", f"- Cierre: {p.get('cierre', '')}", "", "## Aprendizajes"]
+    L += [f"- {a}" for a in e.get("aprendizajes") or []]
+    L += ["", f"_Frente al cerebro:_ {e.get('vs_cerebro', '')}", "",
+          f"Fotogramas: en la app ({len(v.get('hojas') or [])} hojas) → {APP}"]
+    return "\n".join(L)
+
+
+def main(a):
+    videos = load(a[0] if len(a) > 0 else None)
+    cer = (load(a[1] if len(a) > 1 else None) or [None])[0]
+    vers = load(a[2] if len(a) > 2 else None)
+    names = {v["id"]: v.get("cuenta") or v["id"] for v in videos}
+    for v in videos:
+        base = f"videos/{slug(v.get('cuenta'))}_{v['id']}"
+        m = v.get("m") or {}
+        write(base + "/metricas.json", json.dumps({
+            "id": v["id"], "cuenta": v.get("cuenta"), "plataforma": v.get("plat"), "nicho": v.get("nicho"),
+            "enlace": v.get("enlace"), "duracion_s": v.get("dur"), "creado": v.get("creado"),
+            "estado": v.get("estado"), **{k: m.get(k) for k in ("vistas", "likes", "coment", "compart", "guard", "segu")},
+            "por_1000_vistas": {k: per1k(m, k) for k in ("likes", "coment", "compart", "guard")}},
+            ensure_ascii=False, indent=2))
+        write(base + "/estudio.md", video_md(v))
+        if v.get("trans"):
+            write(base + "/transcripcion.md", v["trans"])
+    if cer:
+        hdr = f"_Cerebro v{cer.get('version')} · {cer.get('n_videos')} vídeos · {cer.get('actualizado')}_\n"
+        write("cerebro/formulas-ganadoras.md", f"# Fórmulas ganadoras\n{hdr}\n{cer.get('resumen', '')}\n\n"
+              + "\n\n".join(f"## {t}\n{items(cer.get(k), names)}" for k, t in SECS)
+              + f"\n\n## Último cambio\n{cer.get('cambios', '')}")
+        for fn, keys in REGLAS.items():
+            t = dict(SECS)[keys[0]]
+            write("reglas/" + fn, f"# {t}\n{hdr}\n" + items(cer.get(keys[0]), names))
+    for c in vers:
+        write(f"historial/v{int(c.get('version', 0)):04d}.md",
+              f"# Cerebro v{c.get('version')} · {c.get('actualizado')} · {c.get('modo')}\n\n"
+              f"{c.get('cambios', '')}\n\n{c.get('resumen', '')}")
+    rows = sorted(videos, key=lambda v: -((v.get("m") or {}).get("vistas") or 0))
+    write("videos/INDICE.md", "# Vídeos estudiados\n\n| Cuenta | Nicho | Vistas | Com/1K | Guard/1K | Compart/1K | Gancho |\n|---|---|---|---|---|---|---|\n"
+          + "\n".join(f"| [{v.get('cuenta') or 'Sin cuenta'}]({slug(v.get('cuenta'))}_{v['id']}/estudio.md) | {v.get('nicho', '')} | "
+                      f"{(v.get('m') or {}).get('vistas')} | {per1k(v.get('m') or {}, 'coment')} | {per1k(v.get('m') or {}, 'guard')} | "
+                      f"{per1k(v.get('m') or {}, 'compart')} | {((v.get('estudio') or {}).get('gancho') or {}).get('nota', '')} |" for v in rows))
+    print(f"{len(videos)} vídeos · cerebro v{cer.get('version') if cer else 0} · {len(vers)} versiones")
+
+
+if __name__ == "__main__":
+    main(sys.argv[1:])

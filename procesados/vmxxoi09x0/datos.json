@@ -1,0 +1,290 @@
+{
+ "id": "vmxxoi09x0",
+ "url": "https://vm.tiktok.com/YGWntKcPR/",
+ "cuenta": "@somos.clave0",
+ "duracion": 90.0,
+ "ancho": 1080,
+ "alto": 1920,
+ "frames": 300,
+ "paso": 0.3,
+ "hojas": [
+  {
+   "file": "hoja-01.jpg",
+   "desde": 0.0,
+   "hasta": 4.5
+  },
+  {
+   "file": "hoja-02.jpg",
+   "desde": 4.8,
+   "hasta": 9.3
+  },
+  {
+   "file": "hoja-03.jpg",
+   "desde": 9.6,
+   "hasta": 14.1
+  },
+  {
+   "file": "hoja-04.jpg",
+   "desde": 14.4,
+   "hasta": 18.9
+  },
+  {
+   "file": "hoja-05.jpg",
+   "desde": 19.2,
+   "hasta": 23.7
+  },
+  {
+   "file": "hoja-06.jpg",
+   "desde": 24.0,
+   "hasta": 28.5
+  },
+  {
+   "file": "hoja-07.jpg",
+   "desde": 28.8,
+   "hasta": 33.3
+  },
+  {
+   "file": "hoja-08.jpg",
+   "desde": 33.6,
+   "hasta": 38.1
+  },
+  {
+   "file": "hoja-09.jpg",
+   "desde": 38.4,
+   "hasta": 42.9
+  },
+  {
+   "file": "hoja-10.jpg",
+   "desde": 43.2,
+   "hasta": 47.7
+  },
+  {
+   "file": "hoja-11.jpg",
+   "desde": 48.0,
+   "hasta": 52.5
+  },
+  {
+   "file": "hoja-12.jpg",
+   "desde": 52.8,
+   "hasta": 57.3
+  },
+  {
+   "file": "hoja-13.jpg",
+   "desde": 57.6,
+   "hasta": 62.1
+  },
+  {
+   "file": "hoja-14.jpg",
+   "desde": 62.4,
+   "hasta": 66.9
+  },
+  {
+   "file": "hoja-15.jpg",
+   "desde": 67.2,
+   "hasta": 71.7
+  },
+  {
+   "file": "hoja-16.jpg",
+   "desde": 72.0,
+   "hasta": 76.5
+  },
+  {
+   "file": "hoja-17.jpg",
+   "desde": 76.8,
+   "hasta": 81.3
+  },
+  {
+   "file": "hoja-18.jpg",
+   "desde": 81.6,
+   "hasta": 86.1
+  },
+  {
+   "file": "hoja-19.jpg",
+   "desde": 86.4,
+   "hasta": 89.7
+  }
+ ],
+ "portada": "portada.jpg",
+ "m": {
+  "vistas": 4900000,
+  "likes": 414900,
+  "coment": 795,
+  "compart": 73300,
+  "guard": 172848
+ },
+ "audio": {
+  "url": "https://vm.tiktok.com/YGWntKcPR/",
+  "idioma": "es",
+  "modelo": "small",
+  "texto": "Vas manejando y de repente se prende esta luz roja. ¿Te orillas o sigues? Casi nadie sabe qué hacer. Primero el truco de los colores. Rojo es peligro. Detente en cuanto puedas. Amarillo, revísalo pronto. Y verde o azul, solo te avisa que algo está prendido. El termómetro en el agua es temperatura alta del motor. Orírate y apágalo. Y nunca abras el radiador caliente, porque el agua sale hirviendo. La aceitera roja es presión de aceite baja. Apaga el motor ya. Revisa el nivel y, si sigue prendida, pide una grúa. La batería quiere decir que el carro dejó de cargarla y se puede apagar en cualquier momento. Apaga el aire y el radio y detente en un lugar seguro. El círculo consigno de admiración es el freno. Primero revisa que quitaste el freno de mano. Si sigue prendido, puede faltar líquido de frenos. No manejes así. El muñequito sentado con una bola enfrente es la bolsa de aire. Si se queda prendido, en un choque puede no abrirse. Llévalo a revisarlo antes posible. Las letras A, B, S quieren decir que falla el sistema que evita que las llantas se traben al frenar. Tus frenos sí funcionan, pero en un frenón se pueden bloquear. Deja más distancia y llévalo a revisar. El motorcito amarillo es falla del motor. Si está fijo, llévalo a revisar pronto. Pero si parpadea, baja la velocidad y vea el taller, porque se puede dañar el catalizador. La herradura consigno de admiración es una llanta baja. Le falta un cuarto de su aire o más. Revisa las cuatro e inflalás a lo que dice la etiqueta de tu puerta. Guarda este vídeo para que el día que se te prenda una luz sepas exactamente qué hacer.",
+  "segmentos": [
+   {
+    "inicio": 0.0,
+    "fin": 5.4,
+    "texto": "Vas manejando y de repente se prende esta luz roja. ¿Te orillas o sigues?"
+   },
+   {
+    "inicio": 5.4,
+    "fin": 6.9,
+    "texto": "Casi nadie sabe qué hacer."
+   },
+   {
+    "inicio": 6.9,
+    "fin": 8.5,
+    "texto": "Primero el truco de los colores."
+   },
+   {
+    "inicio": 8.5,
+    "fin": 9.9,
+    "texto": "Rojo es peligro."
+   },
+   {
+    "inicio": 9.9,
+    "fin": 11.5,
+    "texto": "Detente en cuanto puedas."
+   },
+   {
+    "inicio": 11.5,
+    "fin": 13.0,
+    "texto": "Amarillo, revísalo pronto."
+   },
+   {
+    "inicio": 13.0,
+    "fin": 16.0,
+    "texto": "Y verde o azul, solo te avisa que algo está prendido."
+   },
+   {
+    "inicio": 16.0,
+    "fin": 19.1,
+    "texto": "El termómetro en el agua es temperatura alta del motor."
+   },
+   {
+    "inicio": 19.1,
+    "fin": 20.4,
+    "texto": "Orírate y apágalo."
+   },
+   {
+    "inicio": 20.4,
+    "fin": 24.2,
+    "texto": "Y nunca abras el radiador caliente, porque el agua sale hirviendo."
+   },
+   {
+    "inicio": 24.2,
+    "fin": 26.9,
+    "texto": "La aceitera roja es presión de aceite baja."
+   },
+   {
+    "inicio": 26.9,
+    "fin": 28.1,
+    "texto": "Apaga el motor ya."
+   },
+   {
+    "inicio": 28.1,
+    "fin": 31.0,
+    "texto": "Revisa el nivel y, si sigue prendida, pide una grúa."
+   },
+   {
+    "inicio": 31.0,
+    "fin": 35.8,
+    "texto": "La batería quiere decir que el carro dejó de cargarla y se puede apagar en cualquier momento."
+   },
+   {
+    "inicio": 35.8,
+    "fin": 38.9,
+    "texto": "Apaga el aire y el radio y detente en un lugar seguro."
+   },
+   {
+    "inicio": 38.9,
+    "fin": 41.5,
+    "texto": "El círculo consigno de admiración es el freno."
+   },
+   {
+    "inicio": 41.5,
+    "fin": 43.6,
+    "texto": "Primero revisa que quitaste el freno de mano."
+   },
+   {
+    "inicio": 43.6,
+    "fin": 46.1,
+    "texto": "Si sigue prendido, puede faltar líquido de frenos."
+   },
+   {
+    "inicio": 46.1,
+    "fin": 47.3,
+    "texto": "No manejes así."
+   },
+   {
+    "inicio": 47.3,
+    "fin": 50.7,
+    "texto": "El muñequito sentado con una bola enfrente es la bolsa de aire."
+   },
+   {
+    "inicio": 50.7,
+    "fin": 53.6,
+    "texto": "Si se queda prendido, en un choque puede no abrirse."
+   },
+   {
+    "inicio": 53.6,
+    "fin": 55.7,
+    "texto": "Llévalo a revisarlo antes posible."
+   },
+   {
+    "inicio": 55.8,
+    "fin": 60.8,
+    "texto": "Las letras A, B, S quieren decir que falla el sistema que evita que las llantas se traben"
+   },
+   {
+    "inicio": 60.8,
+    "fin": 61.8,
+    "texto": "al frenar."
+   },
+   {
+    "inicio": 61.8,
+    "fin": 64.7,
+    "texto": "Tus frenos sí funcionan, pero en un frenón se pueden bloquear."
+   },
+   {
+    "inicio": 64.7,
+    "fin": 67.2,
+    "texto": "Deja más distancia y llévalo a revisar."
+   },
+   {
+    "inicio": 67.2,
+    "fin": 69.5,
+    "texto": "El motorcito amarillo es falla del motor."
+   },
+   {
+    "inicio": 69.5,
+    "fin": 71.7,
+    "texto": "Si está fijo, llévalo a revisar pronto."
+   },
+   {
+    "inicio": 71.7,
+    "fin": 76.4,
+    "texto": "Pero si parpadea, baja la velocidad y vea el taller, porque se puede dañar el catalizador."
+   },
+   {
+    "inicio": 76.4,
+    "fin": 79.4,
+    "texto": "La herradura consigno de admiración es una llanta baja."
+   },
+   {
+    "inicio": 79.4,
+    "fin": 81.7,
+    "texto": "Le falta un cuarto de su aire o más."
+   },
+   {
+    "inicio": 81.7,
+    "fin": 85.0,
+    "texto": "Revisa las cuatro e inflalás a lo que dice la etiqueta de tu puerta."
+   },
+   {
+    "inicio": 85.0,
+    "fin": 89.3,
+    "texto": "Guarda este vídeo para que el día que se te prenda una luz sepas exactamente qué hacer."
+   }
+  ],
+  "descripcion": "¿Qué significan las luces de tu tablero? | PARTE 1 ¿Sabes qué te está intentando decir tu auto cuando se enciende una luz en el tablero? En esta PARTE 1 te explicamos el significado de algunos símbolos que todo conductor debería conocer. No te pierdas la PARTE 2, porque hay más señales que necesitas identificar. #mexico #autos #datoscuriosos #mecanicaautomotriz #fyp ",
+  "musica": "sonido original – Clave Cero"
+ }
+}

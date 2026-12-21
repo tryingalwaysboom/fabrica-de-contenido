@@ -88,6 +88,12 @@ def video_md(v):
           "## Fórmula", f"**{e.get('formula', '')}**", "", f"- Gancho: {p.get('gancho', '')}",
           f"- Desarrollo: {p.get('desarrollo', '')}", f"- Cierre: {p.get('cierre', '')}", "", "## Aprendizajes"]
     L += [f"- {a}" for a in e.get("aprendizajes") or []]
+    ce = v.get("coment_estudio") or {}
+    if ce:
+        L += ["", "## Comentarios", ce.get("por_que_comentan", ""), ""]
+        L += [f"- **{t.get('tipo')}** {t.get('porcentaje', '')}: {t.get('descripcion', '')} — «{t.get('ejemplo', '')}»" for t in ce.get("tipos") or []]
+        L += ["", "Qué los provoca:"] + [f"- **{d.get('momento')}** {d.get('que_lo_provoca', '')} — «{d.get('ejemplo', '')}»" for d in ce.get("detonantes") or []]
+        L += ["", "Cómo provocarlos:"] + [f"- {x}" for x in ce.get("ideas") or []]
     L += ["", f"_Frente al cerebro:_ {e.get('vs_cerebro', '')}", "",
           f"Fotogramas: en la app ({len(v.get('hojas') or [])} hojas) → {APP}"]
     return "\n".join(L)

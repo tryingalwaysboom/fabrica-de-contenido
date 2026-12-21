@@ -126,6 +126,20 @@ def main(a):
         write(f"historial/v{int(c.get('version', 0)):04d}.md",
               f"# Cerebro v{c.get('version')} · {c.get('actualizado')} · {c.get('modo')}\n\n"
               f"{c.get('cambios', '')}\n\n{c.get('resumen', '')}")
+    # Borrados: lo que ya no está en la app sale también del repo
+    ids = {v["id"] for v in videos}
+    if ids:  # si la lectura vino vacía no se borra nada, por seguridad
+        import shutil, glob
+        for d in glob.glob(os.path.join(ROOT, "videos", "*_*")):
+            if os.path.isdir(d) and d.rsplit("_", 1)[-1] not in ids:
+                shutil.rmtree(d); print("borrado", os.path.basename(d))
+        for f in glob.glob(os.path.join(ROOT, "transcripciones", "*.json")):
+            if os.path.basename(f)[:-5] not in ids:
+                os.remove(f); print("borrada transcripción", os.path.basename(f))
+        q = os.path.join(ROOT, "pendientes", "urls.txt")
+        if os.path.exists(q):
+            keep = [l for l in open(q, encoding="utf-8").read().splitlines() if l.split()[:1] and l.split()[0] in ids]
+            open(q, "w", encoding="utf-8").write("\n".join(keep) + ("\n" if keep else ""))
     rows = sorted(videos, key=lambda v: -((v.get("m") or {}).get("vistas") or 0))
     write("videos/INDICE.md", "# Vídeos estudiados\n\n| Cuenta | Nicho | Vistas | Com/1K | Guard/1K | Compart/1K | Gancho |\n|---|---|---|---|---|---|---|\n"
           + "\n".join(f"| [{v.get('cuenta') or 'Sin cuenta'}]({slug(v.get('cuenta'))}_{v['id']}/estudio.md) | {v.get('nicho', '')} | "

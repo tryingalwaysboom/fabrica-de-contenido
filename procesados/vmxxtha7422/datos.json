@@ -1,0 +1,175 @@
+{
+ "id": "vmxxtha7422",
+ "url": "https://vm.tiktok.com/YGWaDdyPg/",
+ "cuenta": "@thelastwork",
+ "duracion": 61.0,
+ "ancho": 720,
+ "alto": 1280,
+ "frames": 203,
+ "paso": 0.3,
+ "hojas": [
+  {
+   "file": "hoja-01.jpg",
+   "desde": 0.0,
+   "hasta": 4.5
+  },
+  {
+   "file": "hoja-02.jpg",
+   "desde": 4.8,
+   "hasta": 9.3
+  },
+  {
+   "file": "hoja-03.jpg",
+   "desde": 9.6,
+   "hasta": 14.1
+  },
+  {
+   "file": "hoja-04.jpg",
+   "desde": 14.4,
+   "hasta": 18.9
+  },
+  {
+   "file": "hoja-05.jpg",
+   "desde": 19.2,
+   "hasta": 23.7
+  },
+  {
+   "file": "hoja-06.jpg",
+   "desde": 24.0,
+   "hasta": 28.5
+  },
+  {
+   "file": "hoja-07.jpg",
+   "desde": 28.8,
+   "hasta": 33.3
+  },
+  {
+   "file": "hoja-08.jpg",
+   "desde": 33.6,
+   "hasta": 38.1
+  },
+  {
+   "file": "hoja-09.jpg",
+   "desde": 38.4,
+   "hasta": 42.9
+  },
+  {
+   "file": "hoja-10.jpg",
+   "desde": 43.2,
+   "hasta": 47.7
+  },
+  {
+   "file": "hoja-11.jpg",
+   "desde": 48.0,
+   "hasta": 52.5
+  },
+  {
+   "file": "hoja-12.jpg",
+   "desde": 52.8,
+   "hasta": 57.3
+  },
+  {
+   "file": "hoja-13.jpg",
+   "desde": 57.6,
+   "hasta": 60.6
+  }
+ ],
+ "portada": "portada.jpg",
+ "m": {
+  "vistas": 2400000,
+  "likes": 131500,
+  "coment": 1988,
+  "compart": 4509,
+  "guard": 8503
+ },
+ "audio": {
+  "url": "https://vm.tiktok.com/YGWaDdyPg/",
+  "idioma": "es",
+  "modelo": "small",
+  "texto": "Paraguay está tan escondido que es el país sudamericano que el tiempo olvidó por completo. Esta nación sinlitoral se encuentra atrapada en el corazón del continente, rodeada por Brasil, Argentina y Bolivia, sin salida al mar por ninguna parte. Y escuchen esto, Paraguay es uno de los dos únicos países sinlitoral en toda Sudamérica, pero construyeron una armada entera de todos modos, por si acaso algún día recuperan su salida al mar. Eso es lo más decidido que ha hecho cualquier país. Paraguay abarca 157.000 millas cuadradas con solo 7 millones de personas divididas por el río Paraguay. El lado oeste es verde y poblado. El lado oeste es el Gran Chaco, una enorme y abrazadora zona salvaje, donde casi nadie vive y los caminos apenas existen. Aquí es donde te vuela la cabeza. Paraguay luchó contra tres países simultáneamente en la guerra de la triple alianza de 1864 a 1870. Brasil, Argentina y Uruguay atacaron todos a la vez. Paraguay perdió tan catastróficamente que hasta el 90% de los hombres adultos murieron en combate. El país casi dejó de existir por completo, pero de alguna manera sobrevivió. Y aquí está lo mejor.",
+  "segmentos": [
+   {
+    "inicio": 0.0,
+    "fin": 4.6,
+    "texto": "Paraguay está tan escondido que es el país sudamericano que el tiempo olvidó por completo."
+   },
+   {
+    "inicio": 4.6,
+    "fin": 8.2,
+    "texto": "Esta nación sinlitoral se encuentra atrapada en el corazón del continente,"
+   },
+   {
+    "inicio": 8.2,
+    "fin": 12.5,
+    "texto": "rodeada por Brasil, Argentina y Bolivia, sin salida al mar por ninguna parte."
+   },
+   {
+    "inicio": 12.5,
+    "fin": 17.1,
+    "texto": "Y escuchen esto, Paraguay es uno de los dos únicos países sinlitoral en toda Sudamérica,"
+   },
+   {
+    "inicio": 17.1,
+    "fin": 21.8,
+    "texto": "pero construyeron una armada entera de todos modos, por si acaso algún día recuperan su salida al mar."
+   },
+   {
+    "inicio": 21.8,
+    "fin": 24.2,
+    "texto": "Eso es lo más decidido que ha hecho cualquier país."
+   },
+   {
+    "inicio": 24.2,
+    "fin": 30.0,
+    "texto": "Paraguay abarca 157.000 millas cuadradas con solo 7 millones de personas divididas por el río Paraguay."
+   },
+   {
+    "inicio": 30.0,
+    "fin": 31.9,
+    "texto": "El lado oeste es verde y poblado."
+   },
+   {
+    "inicio": 31.9,
+    "fin": 35.4,
+    "texto": "El lado oeste es el Gran Chaco, una enorme y abrazadora zona salvaje,"
+   },
+   {
+    "inicio": 35.4,
+    "fin": 38.0,
+    "texto": "donde casi nadie vive y los caminos apenas existen."
+   },
+   {
+    "inicio": 38.0,
+    "fin": 39.6,
+    "texto": "Aquí es donde te vuela la cabeza."
+   },
+   {
+    "inicio": 39.6,
+    "fin": 46.4,
+    "texto": "Paraguay luchó contra tres países simultáneamente en la guerra de la triple alianza de 1864 a 1870."
+   },
+   {
+    "inicio": 46.4,
+    "fin": 49.6,
+    "texto": "Brasil, Argentina y Uruguay atacaron todos a la vez."
+   },
+   {
+    "inicio": 49.6,
+    "fin": 55.3,
+    "texto": "Paraguay perdió tan catastróficamente que hasta el 90% de los hombres adultos murieron en combate."
+   },
+   {
+    "inicio": 55.3,
+    "fin": 59.2,
+    "texto": "El país casi dejó de existir por completo, pero de alguna manera sobrevivió."
+   },
+   {
+    "inicio": 59.2,
+    "fin": 60.3,
+    "texto": "Y aquí está lo mejor."
+   }
+  ],
+  "descripcion": "PARAGUAY 🇵🇾       #paraguay #historia #sabiasque #pais #sudamerica ",
+  "musica": "sonido original – The Last Work"
+ }
+}

@@ -1,0 +1,265 @@
+{
+ "id": "vmxxth9pz20",
+ "url": "https://vm.tiktok.com/YGWaDdPAP/",
+ "cuenta": "@thelastwork",
+ "duracion": 94.0,
+ "ancho": 720,
+ "alto": 1280,
+ "frames": 314,
+ "paso": 0.3,
+ "hojas": [
+  {
+   "file": "hoja-01.jpg",
+   "desde": 0.0,
+   "hasta": 4.5
+  },
+  {
+   "file": "hoja-02.jpg",
+   "desde": 4.8,
+   "hasta": 9.3
+  },
+  {
+   "file": "hoja-03.jpg",
+   "desde": 9.6,
+   "hasta": 14.1
+  },
+  {
+   "file": "hoja-04.jpg",
+   "desde": 14.4,
+   "hasta": 18.9
+  },
+  {
+   "file": "hoja-05.jpg",
+   "desde": 19.2,
+   "hasta": 23.7
+  },
+  {
+   "file": "hoja-06.jpg",
+   "desde": 24.0,
+   "hasta": 28.5
+  },
+  {
+   "file": "hoja-07.jpg",
+   "desde": 28.8,
+   "hasta": 33.3
+  },
+  {
+   "file": "hoja-08.jpg",
+   "desde": 33.6,
+   "hasta": 38.1
+  },
+  {
+   "file": "hoja-09.jpg",
+   "desde": 38.4,
+   "hasta": 42.9
+  },
+  {
+   "file": "hoja-10.jpg",
+   "desde": 43.2,
+   "hasta": 47.7
+  },
+  {
+   "file": "hoja-11.jpg",
+   "desde": 48.0,
+   "hasta": 52.5
+  },
+  {
+   "file": "hoja-12.jpg",
+   "desde": 52.8,
+   "hasta": 57.3
+  },
+  {
+   "file": "hoja-13.jpg",
+   "desde": 57.6,
+   "hasta": 62.1
+  },
+  {
+   "file": "hoja-14.jpg",
+   "desde": 62.4,
+   "hasta": 66.9
+  },
+  {
+   "file": "hoja-15.jpg",
+   "desde": 67.2,
+   "hasta": 71.7
+  },
+  {
+   "file": "hoja-16.jpg",
+   "desde": 72.0,
+   "hasta": 76.5
+  },
+  {
+   "file": "hoja-17.jpg",
+   "desde": 76.8,
+   "hasta": 81.3
+  },
+  {
+   "file": "hoja-18.jpg",
+   "desde": 81.6,
+   "hasta": 86.1
+  },
+  {
+   "file": "hoja-19.jpg",
+   "desde": 86.4,
+   "hasta": 90.9
+  },
+  {
+   "file": "hoja-20.jpg",
+   "desde": 91.2,
+   "hasta": 93.9
+  }
+ ],
+ "portada": "portada.jpg",
+ "m": {
+  "vistas": 3200000,
+  "likes": 197000,
+  "coment": 665,
+  "compart": 2913,
+  "guard": 10238
+ },
+ "audio": {
+  "url": "https://vm.tiktok.com/YGWaDdPAP/",
+  "idioma": "es",
+  "modelo": "small",
+  "texto": "Este hombre caminó durante más de dos años para convertirse en la única persona en la historia en cruzar el río Amazonas a pie, con solo una regla, sin transporte de ningún tipo. Ed Stafford comenzó su viaje en 2008 desde las montañas del sur de Perú, diciendo, cruzaré la jungla más mortal de la Tierra, solo a pie. Al principio sonaba imposible. El Amazonas se extiende por más de 6.400 kilómetros a través de pantanos, ríos interminables y bosques llenos de depredadores. La mayoría de los exploradores decían que desaparecería en pocos días, pero Ed siguió caminando. Al principio estaba acompañado por su amigo Luke Collier, pero después de solo unos meses, Luke se rindió, dejando a Ed varado en lo profundo de la jungla. A partir de entonces, Ed estuvo completamente solo. Se abrió camino a través del bosque con un machete y cruzó aguas llenas de caimanes y anacondas. Cuando se le acabaron los suministros, estuvo a punto de morir de hambre, sobreviviendo con insectos y lo que pudiera encontrar, pero los peligros del Amazonas no eran solo naturales. Una vez, Ed fue retenido a punta de pistola por un contrabandista. En otra ocasión, una tribu aislada lo encerró en una cabaña de madera durante ocho horas, acusándolo de estar relacionado con una persona desaparecida de su tribu. Poco a poco, la jungla comenzó a quebrantar su espíritu. Semanas de silencio y aislamiento lo empujaron hacia la locura, luchó contra fiebres y alucinaciones e incluso la paranoia de que no saldría con vida. Pero aún así, paso a paso, siguió avanzando y en 2010, después de 860 días y más de 6400 kilómetros, Ed Stafford salió del bosque, convirtiéndose en la primera y única persona en la historia en caminar todo el río Amazonas a pie.",
+  "segmentos": [
+   {
+    "inicio": 0.0,
+    "fin": 4.4,
+    "texto": "Este hombre caminó durante más de dos años para convertirse en la única persona en la"
+   },
+   {
+    "inicio": 4.4,
+    "fin": 9.3,
+    "texto": "historia en cruzar el río Amazonas a pie, con solo una regla, sin transporte de ningún"
+   },
+   {
+    "inicio": 9.3,
+    "fin": 10.3,
+    "texto": "tipo."
+   },
+   {
+    "inicio": 10.3,
+    "fin": 15.5,
+    "texto": "Ed Stafford comenzó su viaje en 2008 desde las montañas del sur de Perú, diciendo, cruzaré"
+   },
+   {
+    "inicio": 15.5,
+    "fin": 18.5,
+    "texto": "la jungla más mortal de la Tierra, solo a pie."
+   },
+   {
+    "inicio": 18.5,
+    "fin": 20.5,
+    "texto": "Al principio sonaba imposible."
+   },
+   {
+    "inicio": 20.5,
+    "fin": 25.4,
+    "texto": "El Amazonas se extiende por más de 6.400 kilómetros a través de pantanos, ríos"
+   },
+   {
+    "inicio": 25.4,
+    "fin": 28.0,
+    "texto": "interminables y bosques llenos de depredadores."
+   },
+   {
+    "inicio": 28.0,
+    "fin": 32.0,
+    "texto": "La mayoría de los exploradores decían que desaparecería en pocos días, pero Ed siguió"
+   },
+   {
+    "inicio": 32.0,
+    "fin": 33.0,
+    "texto": "caminando."
+   },
+   {
+    "inicio": 33.0,
+    "fin": 36.9,
+    "texto": "Al principio estaba acompañado por su amigo Luke Collier, pero después de solo unos meses,"
+   },
+   {
+    "inicio": 36.9,
+    "fin": 39.8,
+    "texto": "Luke se rindió, dejando a Ed varado en lo profundo de la jungla."
+   },
+   {
+    "inicio": 39.8,
+    "fin": 43.1,
+    "texto": "A partir de entonces, Ed estuvo completamente solo."
+   },
+   {
+    "inicio": 43.1,
+    "fin": 47.1,
+    "texto": "Se abrió camino a través del bosque con un machete y cruzó aguas llenas de caimanes"
+   },
+   {
+    "inicio": 47.1,
+    "fin": 48.1,
+    "texto": "y anacondas."
+   },
+   {
+    "inicio": 48.1,
+    "fin": 51.6,
+    "texto": "Cuando se le acabaron los suministros, estuvo a punto de morir de hambre, sobreviviendo"
+   },
+   {
+    "inicio": 51.6,
+    "fin": 55.1,
+    "texto": "con insectos y lo que pudiera encontrar, pero los peligros del Amazonas no eran"
+   },
+   {
+    "inicio": 55.1,
+    "fin": 56.3,
+    "texto": "solo naturales."
+   },
+   {
+    "inicio": 56.3,
+    "fin": 59.2,
+    "texto": "Una vez, Ed fue retenido a punta de pistola por un contrabandista."
+   },
+   {
+    "inicio": 59.2,
+    "fin": 63.5,
+    "texto": "En otra ocasión, una tribu aislada lo encerró en una cabaña de madera durante ocho horas,"
+   },
+   {
+    "inicio": 63.5,
+    "fin": 67.0,
+    "texto": "acusándolo de estar relacionado con una persona desaparecida de su tribu."
+   },
+   {
+    "inicio": 67.0,
+    "fin": 69.8,
+    "texto": "Poco a poco, la jungla comenzó a quebrantar su espíritu."
+   },
+   {
+    "inicio": 69.8,
+    "fin": 73.9,
+    "texto": "Semanas de silencio y aislamiento lo empujaron hacia la locura, luchó contra fiebres y"
+   },
+   {
+    "inicio": 73.9,
+    "fin": 77.6,
+    "texto": "alucinaciones e incluso la paranoia de que no saldría con vida."
+   },
+   {
+    "inicio": 77.6,
+    "fin": 84.2,
+    "texto": "Pero aún así, paso a paso, siguió avanzando y en 2010, después de 860 días y más"
+   },
+   {
+    "inicio": 84.2,
+    "fin": 90.2,
+    "texto": "de 6400 kilómetros, Ed Stafford salió del bosque, convirtiéndose en la primera y única"
+   },
+   {
+    "inicio": 90.2,
+    "fin": 94.2,
+    "texto": "persona en la historia en caminar todo el río Amazonas a pie."
+   }
+  ],
+  "descripcion": "¡ESTÉ HOMBRE CRUZÓ EL AMAZONAS SÓLO! 😱  #amazonas #rioamazonas #historia #geografia #jungla ",
+  "musica": "sonido original – The Last Work"
+ }
+}

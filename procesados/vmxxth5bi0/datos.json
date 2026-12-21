@@ -1,0 +1,175 @@
+{
+ "id": "vmxxth5bi0",
+ "url": "https://vm.tiktok.com/YGWntK7gx/",
+ "cuenta": "@datoscuriososx2027",
+ "duracion": 74.0,
+ "ancho": 720,
+ "alto": 1280,
+ "frames": 247,
+ "paso": 0.3,
+ "hojas": [
+  {
+   "file": "hoja-01.jpg",
+   "desde": 0.0,
+   "hasta": 4.5
+  },
+  {
+   "file": "hoja-02.jpg",
+   "desde": 4.8,
+   "hasta": 9.3
+  },
+  {
+   "file": "hoja-03.jpg",
+   "desde": 9.6,
+   "hasta": 14.1
+  },
+  {
+   "file": "hoja-04.jpg",
+   "desde": 14.4,
+   "hasta": 18.9
+  },
+  {
+   "file": "hoja-05.jpg",
+   "desde": 19.2,
+   "hasta": 23.7
+  },
+  {
+   "file": "hoja-06.jpg",
+   "desde": 24.0,
+   "hasta": 28.5
+  },
+  {
+   "file": "hoja-07.jpg",
+   "desde": 28.8,
+   "hasta": 33.3
+  },
+  {
+   "file": "hoja-08.jpg",
+   "desde": 33.6,
+   "hasta": 38.1
+  },
+  {
+   "file": "hoja-09.jpg",
+   "desde": 38.4,
+   "hasta": 42.9
+  },
+  {
+   "file": "hoja-10.jpg",
+   "desde": 43.2,
+   "hasta": 47.7
+  },
+  {
+   "file": "hoja-11.jpg",
+   "desde": 48.0,
+   "hasta": 52.5
+  },
+  {
+   "file": "hoja-12.jpg",
+   "desde": 52.8,
+   "hasta": 57.3
+  },
+  {
+   "file": "hoja-13.jpg",
+   "desde": 57.6,
+   "hasta": 62.1
+  },
+  {
+   "file": "hoja-14.jpg",
+   "desde": 62.4,
+   "hasta": 66.9
+  },
+  {
+   "file": "hoja-15.jpg",
+   "desde": 67.2,
+   "hasta": 71.7
+  },
+  {
+   "file": "hoja-16.jpg",
+   "desde": 72.0,
+   "hasta": 73.8
+  }
+ ],
+ "portada": "portada.jpg",
+ "m": {
+  "vistas": 2200000,
+  "likes": 303200,
+  "coment": 5088,
+  "compart": 209400,
+  "guard": 45028
+ },
+ "audio": {
+  "url": "https://vm.tiktok.com/YGWntK7gx/",
+  "idioma": "es",
+  "modelo": "small",
+  "texto": "Desde ahora, tu respiración es manual, ¿sí? Ahora tienes que decidir cuándo tomar aire y cuándo soltarlo. Esto pasa porque tu respiración tiene dos pilotos. Uno está aquí abajo, en el tronco del cerebro, y respira por ti todo el día, aunque duermas. El otro está arriba y toma el control apenas piensas en tu aire. Y no es lo único que tu cuerpo hace en automático. Tus ojos parpadean unas 15 veces por minuto. Cada vez te quedas a oscuras un instante y tu cerebro borra ese apagón para que no lo veas. Ahora vas a notar cada parpadeo. ¿Y tu lengua? ¿Dónde está ahora mismo? Seguro la sientes pegada arriba y no sabes qué hacer con ella. Traga saliva casi una vez por minuto, sin pensarlo. Y ahora mismo tienes ganas de tragar. Hasta tu ropa. Tus nervios dejan de avisar lo que no cambia y dejas de sentirla. Pero ahora sientes la ropa en tu espalda. Tranquilo. En cuanto dejes de pensarlo, el piloto de abajo vuelve a tomar el control. De hecho, mientras pensabas en tu lengua, seguro ya respirabas en automático. Hasta que te lo recordé. Envíaselo a un amigo para que también respiren manual.",
+  "segmentos": [
+   {
+    "inicio": 0.0,
+    "fin": 6.5,
+    "texto": "Desde ahora, tu respiración es manual, ¿sí? Ahora tienes que decidir cuándo tomar aire"
+   },
+   {
+    "inicio": 6.5,
+    "fin": 13.2,
+    "texto": "y cuándo soltarlo. Esto pasa porque tu respiración tiene dos pilotos. Uno está aquí abajo,"
+   },
+   {
+    "inicio": 13.2,
+    "fin": 18.8,
+    "texto": "en el tronco del cerebro, y respira por ti todo el día, aunque duermas. El otro está"
+   },
+   {
+    "inicio": 18.8,
+    "fin": 24.2,
+    "texto": "arriba y toma el control apenas piensas en tu aire. Y no es lo único que tu cuerpo"
+   },
+   {
+    "inicio": 24.2,
+    "fin": 30.4,
+    "texto": "hace en automático. Tus ojos parpadean unas 15 veces por minuto. Cada vez te quedas a oscuras"
+   },
+   {
+    "inicio": 30.4,
+    "fin": 36.0,
+    "texto": "un instante y tu cerebro borra ese apagón para que no lo veas. Ahora vas a notar cada"
+   },
+   {
+    "inicio": 36.0,
+    "fin": 41.9,
+    "texto": "parpadeo. ¿Y tu lengua? ¿Dónde está ahora mismo? Seguro la sientes pegada arriba y no"
+   },
+   {
+    "inicio": 41.9,
+    "fin": 47.8,
+    "texto": "sabes qué hacer con ella. Traga saliva casi una vez por minuto, sin pensarlo. Y ahora"
+   },
+   {
+    "inicio": 47.8,
+    "fin": 53.8,
+    "texto": "mismo tienes ganas de tragar. Hasta tu ropa. Tus nervios dejan de avisar lo que no cambia"
+   },
+   {
+    "inicio": 53.9,
+    "fin": 59.9,
+    "texto": "y dejas de sentirla. Pero ahora sientes la ropa en tu espalda. Tranquilo. En cuanto dejes"
+   },
+   {
+    "inicio": 59.9,
+    "fin": 65.2,
+    "texto": "de pensarlo, el piloto de abajo vuelve a tomar el control. De hecho, mientras pensabas en"
+   },
+   {
+    "inicio": 65.2,
+    "fin": 70.8,
+    "texto": "tu lengua, seguro ya respirabas en automático. Hasta que te lo recordé. Envíaselo a un"
+   },
+   {
+    "inicio": 70.8,
+    "fin": 72.9,
+    "texto": "amigo para que también respiren manual."
+   }
+  ],
+  "descripcion": "Desde ahora respiras en modo manual: tu cerebro tiene un piloto automático y acabas de apagarlo. ¿La lengua también? 👅 #cuerpohumano #cerebro #respiracion #datoscuriosos #curiosidades",
+  "musica": "sonido original - Datos curiosos – Datos curiosos"
+ }
+}

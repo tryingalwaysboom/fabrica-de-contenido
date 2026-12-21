@@ -1,0 +1,54 @@
+# Audio
+Música: sonido original - shirusekaii – shirusekaii
+
+Descripción: Al parecer, cuidar de un humano es mucho más complicado de lo que parece.  Le das pizza y termina enfermo, le pones un ventilador y empieza a temblar, le das una cobija y vuelve a tener calor. ¡Estos animales necesitan instrucciones para absolutamente todo! 😂 #Humor #Humanos #Animales #Curiosidades
+
+- **0s** Si le das a tu humano un plato de croquetas y un plato de agua, ya tiene un hogar.
+- **4.8s** Pero el humano no va a tocar las croquetas. Los humanos comen comida cocinada.
+- **9.8s** En la tienda de mascotas dicen que a los humanos les encanta la pizza.
+- **13.5s** Así que es todo lo que le das.
+- **16s** En una semana está redondo, cansado y gruñón.
+- **19.6s** Así que le das una estufa y un plato de verdad.
+- **22.3s** Frutas, verduras, frijoles y carne.
+- **25s** Pero aún así no logra relajarse.
+- **27.4s** Te pasas todo el día mirándolo a través del vidrio.
+- **30.2s** Y los humanos odian que los observen.
+- **32.6s** Así que le das paredes, una puerta y una habitación propia.
+- **36.3s** Ese es el dormitorio.
+- **38s** Pero por la noche tu humano no puede dormir.
+- **40.8s** Los humanos necesitan oscuridad para dormir.
+- **43.4s** Así que apagas las luces y le pones una luna.
+- **46s** Y luego un pequeño sol para que su cuerpo sepa cuándo despertar y obtenga su vitamina D.
+- **51.5s** Pero tu sol es demasiado fuerte.
+- **53.7s** Ahora le sale agua por la piel y crees que se está derritiendo.
+- **57s** Los secas, pero sigue goteando.
+- **59.2s** Los humanos sudan para enfriarse.
+- **61.1s** Así que le pones un ventilador.
+- **62.9s** Entonces empieza a temblar.
+- **65s** Los humanos casi no tienen pelaje.
+- **67s** Así que le das pelaje que se puede quitar.
+- **69.2s** Un armario lleno de ropa y una cobija gruesa.
+- **72.4s** A la mañana siguiente está revisando cada esquina buscando dónde hacer pipí.
+- **77.1s** Los humanos son tímidos.
+- **78.6s** Así que añades un inodoro, una ducha y una puerta con seguro.
+- **82.5s** Pero ahora se sienta en el sofá todo el día mirando una pantalla brillante.
+- **86.8s** Y se está poniendo redondo otra vez.
+- **89.1s** Así que le compras una rueda de hamster.
+- **91.2s** Intenta correr, pero se cae sin parar.
+- **93.6s** Así que se la cambias por una caminadora.
+- **95.7s** 30 minutos al día.
+- **97.2s** Pero un día empieza a hablar con una pelota con una cara pintada.
+- **101.1s** Los humanos son animales de manada.
+- **103.2s** Así que le consigues un amigo.
+- **105s** Entonces su amigo es tornuda encima de él.
+- **107.9s** Ahora está ardiendo en fiebre y no quiere levantarse.
+- **110.9s** Lo metes en el refrigerador.
+- **112.6s** ¡Error!
+- **113.4s** Los humanos se enferman por gérmenes diminutos.
+- **116s** Así que le das medicina, sopa y reposo en cama.
+- **119.4s** En una semana ya están peleando por el control remoto.
+- **123.1s** Así que le construyes a su amigo una casa al lado.
+- **126s** Luego se muda otro humano y otro más.
+- **128.8s** Ahora tienes todo un vecindario.
+- **131.1s** Pero cada noche se reúnen junto al vídeo.
+- **134.3s** Y ahora son ellos los que te observan a ti.

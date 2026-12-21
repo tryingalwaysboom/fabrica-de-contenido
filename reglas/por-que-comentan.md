@@ -1,9 +1,11 @@
 # Por qué comentan
-_Cerebro v4 · 14 vídeos · 2026-12-21T21:40:00Z_
+_Cerebro v5 · 29 vídeos · 2026-12-21T22:15:00Z_
 
-- **Historia abierta con algo en juego y premio por comentar** (fuerza 6/10): La gente comenta para predecir o teorizar (¿descubrirán a Suso?, ¿qué hay en la caja?) cuando el comentario tiene una función: votar el siguiente capítulo o salir saludado en pantalla. 1,37-1,79/1K (2,6-3,4x), los tres mejores valores del conjunto junto con el consejo polémico.
+- **Historia abierta con algo en juego y premio por comentar** (fuerza 7/10): Se comenta para predecir o votar (¿descubrirán el secreto?, ¿ducha o habitación?) cuando el comentario tiene una función: decidir el siguiente capítulo o salir saludado en pantalla. 0,89-1,79/1K (2,8-5,6x).
   - Visto en: @cerdosperdidos, @nacho.glowup, @cerdosperdidos
-- **Tesis polémica o límite moral** (fuerza 5/10): Una frase que se puede discutir ('Eso ya no es inseguridad. Es control.'), celos, amistad entre hombre y mujer o humor provocador hacen opinar sin preguntar nada: 1,17/1K (2,2x) en un consejo cerrado. Las otras dos piezas de la misma cuenta, menos polémicas, se quedan en 0,8-1,4x.
-  - Visto en: @amorxia1.0, @cerdosperdidos
-- **Identificación personal con pregunta o CTA de like** (fuerza 3/10): Historias de infancia o soledad cerradas con '¿Y a ti te pasaba?' o 'dale like si también…' dejan anécdotas propias: 0,63-0,83/1K (1,2-1,6x). Funciona menos que una historia abierta o una polémica.
-  - Visto en: @thevanroblox, @thevanroblox
+- **Identificación con hábitos propios y giro que interpela al espectador** (fuerza 6/10): Cuando la historia retrata al espectador ('somos nosotros': la pizza, el sofá, no me dejaban salir) la gente deja su anécdota; si además el final le habla a él ('Y ahora son ellos los que te observan a ti'), lo interpreta. 0,63-1,41/1K (2,0-4,4x) sin pregunta en pantalla en el caso más alto.
+  - Visto en: @shirusekaii, @thevanroblox, @thevanroblox
+- **Tesis polémica o límite moral** (fuerza 6/10): Una frase discutible ('Eso ya no es inseguridad. Es control.'), celos, suegros o un estudio contraintuitivo sobre quién liga hacen opinar sin preguntar: 0,57-1,17/1K (1,8-3,7x).
+  - Visto en: @amorxia1.0, @amorxia1.0, @ampliatum
+- **Petición personal y concreta en un explicador** (fuerza 3/10): 'Cuéntame a qué te olió el tuyo', '¿qué otra duda de chicas te da pena preguntar?': sube un explicador cerrado a 0,43-0,49/1K (1,3-1,5x), por encima de los cerrados sin petición pero lejos de la historia abierta. Una genérica ('déjame tu truco', '¿qué otra cosita quieres entender?') se queda en 0,66-1,0x.
+  - Visto en: @ayy_bebaa, @ayy_bebaa, @ayy_bebaa, @ayy_bebaa

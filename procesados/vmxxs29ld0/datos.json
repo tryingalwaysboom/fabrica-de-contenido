@@ -1,0 +1,210 @@
+{
+ "id": "vmxxs29ld0",
+ "url": "https://vm.tiktok.com/YGWntKWc3/",
+ "cuenta": "@thevanroblox",
+ "duracion": 64.0,
+ "ancho": 1080,
+ "alto": 1920,
+ "frames": 215,
+ "paso": 0.3,
+ "hojas": [
+  {
+   "file": "hoja-01.jpg",
+   "desde": 0.0,
+   "hasta": 4.5
+  },
+  {
+   "file": "hoja-02.jpg",
+   "desde": 4.8,
+   "hasta": 9.3
+  },
+  {
+   "file": "hoja-03.jpg",
+   "desde": 9.6,
+   "hasta": 14.1
+  },
+  {
+   "file": "hoja-04.jpg",
+   "desde": 14.4,
+   "hasta": 18.9
+  },
+  {
+   "file": "hoja-05.jpg",
+   "desde": 19.2,
+   "hasta": 23.7
+  },
+  {
+   "file": "hoja-06.jpg",
+   "desde": 24.0,
+   "hasta": 28.5
+  },
+  {
+   "file": "hoja-07.jpg",
+   "desde": 28.8,
+   "hasta": 33.3
+  },
+  {
+   "file": "hoja-08.jpg",
+   "desde": 33.6,
+   "hasta": 38.1
+  },
+  {
+   "file": "hoja-09.jpg",
+   "desde": 38.4,
+   "hasta": 42.9
+  },
+  {
+   "file": "hoja-10.jpg",
+   "desde": 43.2,
+   "hasta": 47.7
+  },
+  {
+   "file": "hoja-11.jpg",
+   "desde": 48.0,
+   "hasta": 52.5
+  },
+  {
+   "file": "hoja-12.jpg",
+   "desde": 52.8,
+   "hasta": 57.3
+  },
+  {
+   "file": "hoja-13.jpg",
+   "desde": 57.6,
+   "hasta": 62.1
+  },
+  {
+   "file": "hoja-14.jpg",
+   "desde": 62.4,
+   "hasta": 64.2
+  }
+ ],
+ "portada": "portada.jpg",
+ "m": {
+  "vistas": 14800000,
+  "likes": 1800000,
+  "coment": 9263,
+  "compart": 264400,
+  "guard": 144237
+ },
+ "audio": {
+  "url": "https://vm.tiktok.com/YGWntKWc3/",
+  "idioma": "es",
+  "modelo": "small",
+  "texto": "En este pueblo, a todos los dejan salir. Menos a mí. Yo soy Teban, y mi mamá nunca me deja salir. Mis amigos se van a la plaza, al río, y yo los veo desde mi ventana. ¿Puedo ir? No. ¿Y si me porto bien? Tampoco. Así que me pasaba el día en la ventana, viendo todo el pueblo. Cada calle, cada tajo. Teban, el de la ventana. Un día, el hermanito de mi amigo se perdió. Todo el pueblo lo buscó, y nadie lo encontraba. Pero yo me acordé. Desde mi ventana siempre lo veía irse por el callejón de atrás, hasta el árbol viejo. Le rogué a mi mamá, y por primera vez me dejó salir. Corrí por el atajo que solo yo conocía, y ahí estaba, escondido en el árbol. Desde ese día, ya nadie me dice el de la ventana. Ahora soy el que se sabe todo el pueblo. Y mi mamá ya me deja salir, pero a la 7 en punto, adentro. ¿Y tú? ¿A ti te dejaban salir de niño? Comenta abajo.",
+  "segmentos": [
+   {
+    "inicio": 0.0,
+    "fin": 3.7,
+    "texto": "En este pueblo, a todos los dejan salir. Menos a mí."
+   },
+   {
+    "inicio": 5.3,
+    "fin": 8.6,
+    "texto": "Yo soy Teban, y mi mamá nunca me deja salir."
+   },
+   {
+    "inicio": 8.6,
+    "fin": 13.2,
+    "texto": "Mis amigos se van a la plaza, al río, y yo los veo desde mi ventana."
+   },
+   {
+    "inicio": 13.2,
+    "fin": 14.2,
+    "texto": "¿Puedo ir?"
+   },
+   {
+    "inicio": 14.2,
+    "fin": 15.2,
+    "texto": "No."
+   },
+   {
+    "inicio": 15.2,
+    "fin": 16.6,
+    "texto": "¿Y si me porto bien?"
+   },
+   {
+    "inicio": 16.6,
+    "fin": 17.6,
+    "texto": "Tampoco."
+   },
+   {
+    "inicio": 17.6,
+    "fin": 21.4,
+    "texto": "Así que me pasaba el día en la ventana, viendo todo el pueblo."
+   },
+   {
+    "inicio": 21.4,
+    "fin": 23.4,
+    "texto": "Cada calle, cada tajo."
+   },
+   {
+    "inicio": 24.0,
+    "fin": 26.4,
+    "texto": "Teban, el de la ventana."
+   },
+   {
+    "inicio": 27.4,
+    "fin": 30.4,
+    "texto": "Un día, el hermanito de mi amigo se perdió."
+   },
+   {
+    "inicio": 30.4,
+    "fin": 33.4,
+    "texto": "Todo el pueblo lo buscó, y nadie lo encontraba."
+   },
+   {
+    "inicio": 33.4,
+    "fin": 35.4,
+    "texto": "Pero yo me acordé."
+   },
+   {
+    "inicio": 35.4,
+    "fin": 39.4,
+    "texto": "Desde mi ventana siempre lo veía irse por el callejón de atrás, hasta el árbol viejo."
+   },
+   {
+    "inicio": 39.4,
+    "fin": 43.4,
+    "texto": "Le rogué a mi mamá, y por primera vez me dejó salir."
+   },
+   {
+    "inicio": 43.4,
+    "fin": 48.4,
+    "texto": "Corrí por el atajo que solo yo conocía, y ahí estaba, escondido en el árbol."
+   },
+   {
+    "inicio": 48.4,
+    "fin": 51.4,
+    "texto": "Desde ese día, ya nadie me dice el de la ventana."
+   },
+   {
+    "inicio": 51.4,
+    "fin": 54.4,
+    "texto": "Ahora soy el que se sabe todo el pueblo."
+   },
+   {
+    "inicio": 54.4,
+    "fin": 58.4,
+    "texto": "Y mi mamá ya me deja salir, pero a la 7 en punto, adentro."
+   },
+   {
+    "inicio": 58.4,
+    "fin": 59.4,
+    "texto": "¿Y tú?"
+   },
+   {
+    "inicio": 59.4,
+    "fin": 61.4,
+    "texto": "¿A ti te dejaban salir de niño?"
+   },
+   {
+    "inicio": 61.4,
+    "fin": 62.4,
+    "texto": "Comenta abajo."
+   }
+  ],
+  "descripcion": "En este pueblo a todos los dejan salir… menos a mí  #roblox #robloxespañol #robloxfyp #huss #thevan ",
+  "musica": "sonido original – Thevanroblox"
+ }
+}

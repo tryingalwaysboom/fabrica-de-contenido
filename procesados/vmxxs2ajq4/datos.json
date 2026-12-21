@@ -1,0 +1,190 @@
+{
+ "id": "vmxxs2ajq4",
+ "url": "https://vm.tiktok.com/YGWntKt3u/",
+ "cuenta": "@arqviscg",
+ "duracion": 67.0,
+ "ancho": 1080,
+ "alto": 1920,
+ "frames": 226,
+ "paso": 0.3,
+ "hojas": [
+  {
+   "file": "hoja-01.jpg",
+   "desde": 0.0,
+   "hasta": 4.5
+  },
+  {
+   "file": "hoja-02.jpg",
+   "desde": 4.8,
+   "hasta": 9.3
+  },
+  {
+   "file": "hoja-03.jpg",
+   "desde": 9.6,
+   "hasta": 14.1
+  },
+  {
+   "file": "hoja-04.jpg",
+   "desde": 14.4,
+   "hasta": 18.9
+  },
+  {
+   "file": "hoja-05.jpg",
+   "desde": 19.2,
+   "hasta": 23.7
+  },
+  {
+   "file": "hoja-06.jpg",
+   "desde": 24.0,
+   "hasta": 28.5
+  },
+  {
+   "file": "hoja-07.jpg",
+   "desde": 28.8,
+   "hasta": 33.3
+  },
+  {
+   "file": "hoja-08.jpg",
+   "desde": 33.6,
+   "hasta": 38.1
+  },
+  {
+   "file": "hoja-09.jpg",
+   "desde": 38.4,
+   "hasta": 42.9
+  },
+  {
+   "file": "hoja-10.jpg",
+   "desde": 43.2,
+   "hasta": 47.7
+  },
+  {
+   "file": "hoja-11.jpg",
+   "desde": 48.0,
+   "hasta": 52.5
+  },
+  {
+   "file": "hoja-12.jpg",
+   "desde": 52.8,
+   "hasta": 57.3
+  },
+  {
+   "file": "hoja-13.jpg",
+   "desde": 57.6,
+   "hasta": 62.1
+  },
+  {
+   "file": "hoja-14.jpg",
+   "desde": 62.4,
+   "hasta": 66.9
+  },
+  {
+   "file": "hoja-15.jpg",
+   "desde": 67.2,
+   "hasta": 67.5
+  }
+ ],
+ "portada": "portada.jpg",
+ "m": {
+  "vistas": 6300000,
+  "likes": 436200,
+  "coment": 916,
+  "compart": 39000,
+  "guard": 182275
+ },
+ "audio": {
+  "url": "https://vm.tiktok.com/YGWntKt3u/",
+  "idioma": "es",
+  "modelo": "small",
+  "texto": "¿Vas a construir tu loza y no sabes cuántas varillas tienes que comprar? No te preocupes, aquí te digo la fórmula paso a paso. Primero calculamos los metros cuadrados totales de la loza multiplicando el largo por el ancho de tu cuarto. Y el resultado que te dé lo multiplicas por el factor 11.5. ¿Y por qué 11.5? Porque si armas tu parrilla a cada 20 centímetros de separación, ocupas 10 metros lineales por metro cuadrado. Y el 1.5 extra es para tus ganchos, traslapes y desperdicio. Es la constante perfecta. Y enseguida lo divide entre 12. Por ejemplo, para una loza de 7 x 15 metros tenemos 105 metros cuadrados. Entonces multiplicamos 105, que son los metros cuadrados de la loza, por 11.5. Y nos da 1.207.5. Este número lo dividimos entre 12 y nos da 100.6. Es decir, vas a pedir 101 varillas de 3 octavos de 12 metros de largo. Así de exacto es. Enseñaselo a ese amigo que compra la varilla al tanteo.",
+  "segmentos": [
+   {
+    "inicio": 0.0,
+    "fin": 4.2,
+    "texto": "¿Vas a construir tu loza y no sabes cuántas varillas tienes que comprar?"
+   },
+   {
+    "inicio": 4.2,
+    "fin": 8.0,
+    "texto": "No te preocupes, aquí te digo la fórmula paso a paso."
+   },
+   {
+    "inicio": 8.0,
+    "fin": 14.4,
+    "texto": "Primero calculamos los metros cuadrados totales de la loza multiplicando el largo por el ancho de tu cuarto."
+   },
+   {
+    "inicio": 14.4,
+    "fin": 19.0,
+    "texto": "Y el resultado que te dé lo multiplicas por el factor 11.5."
+   },
+   {
+    "inicio": 19.0,
+    "fin": 21.2,
+    "texto": "¿Y por qué 11.5?"
+   },
+   {
+    "inicio": 21.2,
+    "fin": 24.9,
+    "texto": "Porque si armas tu parrilla a cada 20 centímetros de separación,"
+   },
+   {
+    "inicio": 24.9,
+    "fin": 28.3,
+    "texto": "ocupas 10 metros lineales por metro cuadrado."
+   },
+   {
+    "inicio": 28.4,
+    "fin": 32.8,
+    "texto": "Y el 1.5 extra es para tus ganchos, traslapes y desperdicio."
+   },
+   {
+    "inicio": 32.8,
+    "fin": 35.1,
+    "texto": "Es la constante perfecta."
+   },
+   {
+    "inicio": 35.1,
+    "fin": 37.4,
+    "texto": "Y enseguida lo divide entre 12."
+   },
+   {
+    "inicio": 37.4,
+    "fin": 43.3,
+    "texto": "Por ejemplo, para una loza de 7 x 15 metros tenemos 105 metros cuadrados."
+   },
+   {
+    "inicio": 43.3,
+    "fin": 49.4,
+    "texto": "Entonces multiplicamos 105, que son los metros cuadrados de la loza, por 11.5."
+   },
+   {
+    "inicio": 49.4,
+    "fin": 52.7,
+    "texto": "Y nos da 1.207.5."
+   },
+   {
+    "inicio": 52.7,
+    "fin": 57.0,
+    "texto": "Este número lo dividimos entre 12 y nos da 100.6."
+   },
+   {
+    "inicio": 57.0,
+    "fin": 62.3,
+    "texto": "Es decir, vas a pedir 101 varillas de 3 octavos de 12 metros de largo."
+   },
+   {
+    "inicio": 62.3,
+    "fin": 64.0,
+    "texto": "Así de exacto es."
+   },
+   {
+    "inicio": 64.0,
+    "fin": 66.6,
+    "texto": "Enseñaselo a ese amigo que compra la varilla al tanteo."
+   }
+  ],
+  "descripcion": "Cuántas varillas lleva tu losa: m² × 11.5 ÷ 12. Para 7 × 15 m, 101 varillas de 3/8\" 🔩 #varilla #losa #construccion #obra #albanileria ",
+  "musica": "sonido original – Arqui Victor"
+ }
+}

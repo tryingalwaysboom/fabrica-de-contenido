@@ -1,0 +1,220 @@
+{
+ "id": "vmxxs2byp11",
+ "url": "https://vm.tiktok.com/YGWntKc3N/",
+ "cuenta": "@cerdosperdidos",
+ "duracion": 100.0,
+ "ancho": 576,
+ "alto": 1024,
+ "frames": 333,
+ "paso": 0.3,
+ "hojas": [
+  {
+   "file": "hoja-01.jpg",
+   "desde": 0.0,
+   "hasta": 4.5
+  },
+  {
+   "file": "hoja-02.jpg",
+   "desde": 4.8,
+   "hasta": 9.3
+  },
+  {
+   "file": "hoja-03.jpg",
+   "desde": 9.6,
+   "hasta": 14.1
+  },
+  {
+   "file": "hoja-04.jpg",
+   "desde": 14.4,
+   "hasta": 18.9
+  },
+  {
+   "file": "hoja-05.jpg",
+   "desde": 19.2,
+   "hasta": 23.7
+  },
+  {
+   "file": "hoja-06.jpg",
+   "desde": 24.0,
+   "hasta": 28.5
+  },
+  {
+   "file": "hoja-07.jpg",
+   "desde": 28.8,
+   "hasta": 33.3
+  },
+  {
+   "file": "hoja-08.jpg",
+   "desde": 33.6,
+   "hasta": 38.1
+  },
+  {
+   "file": "hoja-09.jpg",
+   "desde": 38.4,
+   "hasta": 42.9
+  },
+  {
+   "file": "hoja-10.jpg",
+   "desde": 43.2,
+   "hasta": 47.7
+  },
+  {
+   "file": "hoja-11.jpg",
+   "desde": 48.0,
+   "hasta": 52.5
+  },
+  {
+   "file": "hoja-12.jpg",
+   "desde": 52.8,
+   "hasta": 57.3
+  },
+  {
+   "file": "hoja-13.jpg",
+   "desde": 57.6,
+   "hasta": 62.1
+  },
+  {
+   "file": "hoja-14.jpg",
+   "desde": 62.4,
+   "hasta": 66.9
+  },
+  {
+   "file": "hoja-15.jpg",
+   "desde": 67.2,
+   "hasta": 71.7
+  },
+  {
+   "file": "hoja-16.jpg",
+   "desde": 72.0,
+   "hasta": 76.5
+  },
+  {
+   "file": "hoja-17.jpg",
+   "desde": 76.8,
+   "hasta": 81.3
+  },
+  {
+   "file": "hoja-18.jpg",
+   "desde": 81.6,
+   "hasta": 86.1
+  },
+  {
+   "file": "hoja-19.jpg",
+   "desde": 86.4,
+   "hasta": 90.9
+  },
+  {
+   "file": "hoja-20.jpg",
+   "desde": 91.2,
+   "hasta": 95.7
+  },
+  {
+   "file": "hoja-21.jpg",
+   "desde": 96.0,
+   "hasta": 99.6
+  }
+ ],
+ "portada": "portada.jpg",
+ "m": {
+  "vistas": 6300000,
+  "likes": 722400,
+  "coment": 11300,
+  "compart": 133200,
+  "guard": 72930
+ },
+ "audio": {
+  "url": "https://vm.tiktok.com/YGWntKc3N/",
+  "idioma": "es",
+  "modelo": "small",
+  "texto": "de mi mejor amiga güey me haré pasar por un hombre para conquistarla güey eres hermoso güey te pareces muchísimo mi mejor amiga susy güey a susy ship güey soy su hermano gemelo güey su si güey porque me ocultaste que tenías un hermano gemelo güey estoy saliendo con él güey claro güey pero no vayas a jugar con sus sentimientos güey claro que no güey yo jamás le haría daño güey susy jamás dijo que tenía un hermano idéntico güey quiero verte más güey claro güey nos veremos todas las noches güey han pasado pocos días güey pero siento que te conozco de toda la vida güey sé exactamente lo que quieres decir güey porque también me pasa lo mismo güey es el hermano de susy güey es mi prometido güey estoy tan feliz güey Dios mío güey es igualito a susy güey esto está muy raro güey susy nunca tuvo un hermano gemelo güey yo también pensé lo mismo güey pero luego hablé con susy güey y me dijo que sí tenía un hermano gemelo güey que recién llegó a la ciudad güey me parece muy sospechoso el novio de mi amiga voy a investigarlo quiero asegurarme de que no sea un mujeriego no quiero que vuelva a sufrir dale like y suscríbete por qué diablo si sé esto güey si mi mejor amiga descubre que yo soy suso jamás me va a perdonar",
+  "segmentos": [
+   {
+    "inicio": 0.4,
+    "fin": 7.2,
+    "texto": "de mi mejor amiga güey me haré pasar por un hombre para conquistarla güey eres"
+   },
+   {
+    "inicio": 7.2,
+    "fin": 16.0,
+    "texto": "hermoso güey te pareces muchísimo mi mejor amiga susy güey a susy ship güey"
+   },
+   {
+    "inicio": 16.0,
+    "fin": 22.4,
+    "texto": "soy su hermano gemelo güey su si güey porque me ocultaste que tenías un"
+   },
+   {
+    "inicio": 22.4,
+    "fin": 28.4,
+    "texto": "hermano gemelo güey estoy saliendo con él güey claro güey pero no vayas a"
+   },
+   {
+    "inicio": 28.4,
+    "fin": 35.3,
+    "texto": "jugar con sus sentimientos güey claro que no güey yo jamás le haría daño güey"
+   },
+   {
+    "inicio": 35.3,
+    "fin": 41.2,
+    "texto": "susy jamás dijo que tenía un hermano idéntico güey quiero verte más güey"
+   },
+   {
+    "inicio": 41.2,
+    "fin": 48.4,
+    "texto": "claro güey nos veremos todas las noches güey han pasado pocos días güey"
+   },
+   {
+    "inicio": 48.4,
+    "fin": 53.9,
+    "texto": "pero siento que te conozco de toda la vida güey sé exactamente lo que quieres"
+   },
+   {
+    "inicio": 53.9,
+    "fin": 59.6,
+    "texto": "decir güey porque también me pasa lo mismo güey es el hermano de susy güey"
+   },
+   {
+    "inicio": 59.6,
+    "fin": 67.0,
+    "texto": "es mi prometido güey estoy tan feliz güey Dios mío güey es igualito a susy"
+   },
+   {
+    "inicio": 67.0,
+    "fin": 72.8,
+    "texto": "güey esto está muy raro güey susy nunca tuvo un hermano gemelo güey yo"
+   },
+   {
+    "inicio": 72.8,
+    "fin": 77.3,
+    "texto": "también pensé lo mismo güey pero luego hablé con susy güey y me dijo que sí"
+   },
+   {
+    "inicio": 77.3,
+    "fin": 81.4,
+    "texto": "tenía un hermano gemelo güey que recién llegó a la ciudad güey me"
+   },
+   {
+    "inicio": 81.4,
+    "fin": 85.5,
+    "texto": "parece muy sospechoso el novio de mi amiga voy a investigarlo"
+   },
+   {
+    "inicio": 85.5,
+    "fin": 89.5,
+    "texto": "quiero asegurarme de que no sea un mujeriego no quiero que vuelva a"
+   },
+   {
+    "inicio": 89.5,
+    "fin": 95.2,
+    "texto": "sufrir dale like y suscríbete por qué diablo si sé esto güey si mi mejor amiga"
+   },
+   {
+    "inicio": 95.2,
+    "fin": 101.0,
+    "texto": "descubre que yo soy suso jamás me va a perdonar"
+   }
+  ],
+  "descripcion": "Suzy se hace un cambio de look por Peppa #peppa #peppapigmemes #cartoon #pepa #fanstory ",
+  "musica": "sonido original – Cerdos Perdidos"
+ }
+}

@@ -1,0 +1,265 @@
+{
+ "id": "vmxxwt80x20",
+ "url": "https://vm.tiktok.com/YGWaDdfEj/",
+ "cuenta": "@nuko.yt",
+ "duracion": 93.0,
+ "ancho": 1080,
+ "alto": 1920,
+ "frames": 310,
+ "paso": 0.3,
+ "hojas": [
+  {
+   "file": "hoja-01.jpg",
+   "desde": 0.0,
+   "hasta": 4.5
+  },
+  {
+   "file": "hoja-02.jpg",
+   "desde": 4.8,
+   "hasta": 9.3
+  },
+  {
+   "file": "hoja-03.jpg",
+   "desde": 9.6,
+   "hasta": 14.1
+  },
+  {
+   "file": "hoja-04.jpg",
+   "desde": 14.4,
+   "hasta": 18.9
+  },
+  {
+   "file": "hoja-05.jpg",
+   "desde": 19.2,
+   "hasta": 23.7
+  },
+  {
+   "file": "hoja-06.jpg",
+   "desde": 24.0,
+   "hasta": 28.5
+  },
+  {
+   "file": "hoja-07.jpg",
+   "desde": 28.8,
+   "hasta": 33.3
+  },
+  {
+   "file": "hoja-08.jpg",
+   "desde": 33.6,
+   "hasta": 38.1
+  },
+  {
+   "file": "hoja-09.jpg",
+   "desde": 38.4,
+   "hasta": 42.9
+  },
+  {
+   "file": "hoja-10.jpg",
+   "desde": 43.2,
+   "hasta": 47.7
+  },
+  {
+   "file": "hoja-11.jpg",
+   "desde": 48.0,
+   "hasta": 52.5
+  },
+  {
+   "file": "hoja-12.jpg",
+   "desde": 52.8,
+   "hasta": 57.3
+  },
+  {
+   "file": "hoja-13.jpg",
+   "desde": 57.6,
+   "hasta": 62.1
+  },
+  {
+   "file": "hoja-14.jpg",
+   "desde": 62.4,
+   "hasta": 66.9
+  },
+  {
+   "file": "hoja-15.jpg",
+   "desde": 67.2,
+   "hasta": 71.7
+  },
+  {
+   "file": "hoja-16.jpg",
+   "desde": 72.0,
+   "hasta": 76.5
+  },
+  {
+   "file": "hoja-17.jpg",
+   "desde": 76.8,
+   "hasta": 81.3
+  },
+  {
+   "file": "hoja-18.jpg",
+   "desde": 81.6,
+   "hasta": 86.1
+  },
+  {
+   "file": "hoja-19.jpg",
+   "desde": 86.4,
+   "hasta": 90.9
+  },
+  {
+   "file": "hoja-20.jpg",
+   "desde": 91.2,
+   "hasta": 92.7
+  }
+ ],
+ "portada": "portada.jpg",
+ "m": {
+  "vistas": 12700000,
+  "likes": 1200000,
+  "coment": 1613,
+  "compart": 60700,
+  "guard": 56698
+ },
+ "audio": {
+  "url": "https://vm.tiktok.com/YGWaDdfEj/",
+  "idioma": "es",
+  "modelo": "small",
+  "texto": "En esta ciudad, si el gigante despierta, todos caemos. Y es que hace 200 años construimos nuestra ciudad encima de un gigante que nunca se ha despertado. Los más ricos viven en su barriga, porque cuando respira, sus casas suben y bajan como una atracción. Los más pobres vivimos entre sus dedos, donde el olor es absolutamente asqueroso. Pero tenemos una regla que nadie puede romper. Está completamente prohibido a ser ruido. Nuestros coches tienen ruedas de almohada, los policías utilizan pistolas de confetti y hasta las campanas de la iglesia están hechas de gelatina. El problema empezó cuando mi amigo Leo compró un despertador por 5 euros. Quería levantarse temprano para ir al colegio, pero puso el volumen al máximo. Cuando empezó a sonar, entré corriendo en su habitación y lo lanzé por la ventana. Por desgracia cayó directamente dentro de la oreja del gigante. De repente, todos los edificios empezaron a temblar. Su mano se levantó y aplastó nuestro estadio de fútbol. Miles de personas comenzaron a escapar hacia sus pies, pero el gigante empezó a doblar las piernas. Leo y yo robamos un helicóptero para intentar sacar el despertador de su oreja. Cuando conseguimos entrar, descubrimos algo completamente absurdo. Había una puerta metálica con un cartel que decía... Sala de control. Dentro encontramos cientos de pantallas que mostraban toda nuestra ciudad. Pero lo más aterrador fue descubrir que el gigante llevaba 200 años observándonos. Y justo cuando intentamos escapar. Una voz salió de los altavoces. Nuko... por fin has llegado. Entonces miré la pantalla principal y descubrí que nuestra ciudad no era la única construida sobre un gigante.",
+  "segmentos": [
+   {
+    "inicio": 0.0,
+    "fin": 3.7,
+    "texto": "En esta ciudad, si el gigante despierta, todos caemos."
+   },
+   {
+    "inicio": 3.7,
+    "fin": 9.6,
+    "texto": "Y es que hace 200 años construimos nuestra ciudad encima de un gigante que nunca se ha despertado."
+   },
+   {
+    "inicio": 9.6,
+    "fin": 15.5,
+    "texto": "Los más ricos viven en su barriga, porque cuando respira, sus casas suben y bajan como una atracción."
+   },
+   {
+    "inicio": 15.5,
+    "fin": 19.9,
+    "texto": "Los más pobres vivimos entre sus dedos, donde el olor es absolutamente asqueroso."
+   },
+   {
+    "inicio": 19.9,
+    "fin": 22.5,
+    "texto": "Pero tenemos una regla que nadie puede romper."
+   },
+   {
+    "inicio": 22.5,
+    "fin": 25.1,
+    "texto": "Está completamente prohibido a ser ruido."
+   },
+   {
+    "inicio": 25.1,
+    "fin": 27.3,
+    "texto": "Nuestros coches tienen ruedas de almohada,"
+   },
+   {
+    "inicio": 27.3,
+    "fin": 32.4,
+    "texto": "los policías utilizan pistolas de confetti y hasta las campanas de la iglesia están hechas de gelatina."
+   },
+   {
+    "inicio": 32.4,
+    "fin": 36.8,
+    "texto": "El problema empezó cuando mi amigo Leo compró un despertador por 5 euros."
+   },
+   {
+    "inicio": 36.8,
+    "fin": 40.7,
+    "texto": "Quería levantarse temprano para ir al colegio, pero puso el volumen al máximo."
+   },
+   {
+    "inicio": 40.7,
+    "fin": 45.0,
+    "texto": "Cuando empezó a sonar, entré corriendo en su habitación y lo lanzé por la ventana."
+   },
+   {
+    "inicio": 45.0,
+    "fin": 47.8,
+    "texto": "Por desgracia cayó directamente dentro de la oreja del gigante."
+   },
+   {
+    "inicio": 47.8,
+    "fin": 51.0,
+    "texto": "De repente, todos los edificios empezaron a temblar."
+   },
+   {
+    "inicio": 51.0,
+    "fin": 53.9,
+    "texto": "Su mano se levantó y aplastó nuestro estadio de fútbol."
+   },
+   {
+    "inicio": 53.9,
+    "fin": 56.4,
+    "texto": "Miles de personas comenzaron a escapar hacia sus pies,"
+   },
+   {
+    "inicio": 56.4,
+    "fin": 58.8,
+    "texto": "pero el gigante empezó a doblar las piernas."
+   },
+   {
+    "inicio": 58.8,
+    "fin": 62.9,
+    "texto": "Leo y yo robamos un helicóptero para intentar sacar el despertador de su oreja."
+   },
+   {
+    "inicio": 62.9,
+    "fin": 66.0,
+    "texto": "Cuando conseguimos entrar, descubrimos algo completamente absurdo."
+   },
+   {
+    "inicio": 66.0,
+    "fin": 68.7,
+    "texto": "Había una puerta metálica con un cartel que decía..."
+   },
+   {
+    "inicio": 68.7,
+    "fin": 70.3,
+    "texto": "Sala de control."
+   },
+   {
+    "inicio": 70.3,
+    "fin": 74.2,
+    "texto": "Dentro encontramos cientos de pantallas que mostraban toda nuestra ciudad."
+   },
+   {
+    "inicio": 74.2,
+    "fin": 78.7,
+    "texto": "Pero lo más aterrador fue descubrir que el gigante llevaba 200 años observándonos."
+   },
+   {
+    "inicio": 78.7,
+    "fin": 80.8,
+    "texto": "Y justo cuando intentamos escapar."
+   },
+   {
+    "inicio": 80.8,
+    "fin": 82.9,
+    "texto": "Una voz salió de los altavoces."
+   },
+   {
+    "inicio": 83.0,
+    "fin": 87.0,
+    "texto": "Nuko... por fin has llegado."
+   },
+   {
+    "inicio": 87.0,
+    "fin": 89.0,
+    "texto": "Entonces miré la pantalla principal"
+   },
+   {
+    "inicio": 89.0,
+    "fin": 93.0,
+    "texto": "y descubrí que nuestra ciudad no era la única construida sobre un gigante."
+   }
+  ],
+  "descripcion": "En esta ciudad, si el gigante despierta, todos caemos… Y acabo de cometer el peor error de mi vida. 💀 ¿Queréis parte 2? #roblox #robloxanimation #robloxespañol #brainrot ",
+  "musica": "original sound – nuko.yt"
+ }
+}

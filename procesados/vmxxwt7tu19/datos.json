@@ -1,0 +1,185 @@
+{
+ "id": "vmxxwt7tu19",
+ "url": "https://vm.tiktok.com/YGWntK77o/",
+ "cuenta": "@primerosauxiliosoff",
+ "duracion": 67.0,
+ "ancho": 720,
+ "alto": 1412,
+ "frames": 226,
+ "paso": 0.3,
+ "hojas": [
+  {
+   "file": "hoja-01.jpg",
+   "desde": 0.0,
+   "hasta": 4.5
+  },
+  {
+   "file": "hoja-02.jpg",
+   "desde": 4.8,
+   "hasta": 9.3
+  },
+  {
+   "file": "hoja-03.jpg",
+   "desde": 9.6,
+   "hasta": 14.1
+  },
+  {
+   "file": "hoja-04.jpg",
+   "desde": 14.4,
+   "hasta": 18.9
+  },
+  {
+   "file": "hoja-05.jpg",
+   "desde": 19.2,
+   "hasta": 23.7
+  },
+  {
+   "file": "hoja-06.jpg",
+   "desde": 24.0,
+   "hasta": 28.5
+  },
+  {
+   "file": "hoja-07.jpg",
+   "desde": 28.8,
+   "hasta": 33.3
+  },
+  {
+   "file": "hoja-08.jpg",
+   "desde": 33.6,
+   "hasta": 38.1
+  },
+  {
+   "file": "hoja-09.jpg",
+   "desde": 38.4,
+   "hasta": 42.9
+  },
+  {
+   "file": "hoja-10.jpg",
+   "desde": 43.2,
+   "hasta": 47.7
+  },
+  {
+   "file": "hoja-11.jpg",
+   "desde": 48.0,
+   "hasta": 52.5
+  },
+  {
+   "file": "hoja-12.jpg",
+   "desde": 52.8,
+   "hasta": 57.3
+  },
+  {
+   "file": "hoja-13.jpg",
+   "desde": 57.6,
+   "hasta": 62.1
+  },
+  {
+   "file": "hoja-14.jpg",
+   "desde": 62.4,
+   "hasta": 66.9
+  },
+  {
+   "file": "hoja-15.jpg",
+   "desde": 67.2,
+   "hasta": 67.5
+  }
+ ],
+ "portada": "portada.jpg",
+ "m": {
+  "vistas": 13400000,
+  "likes": 317600,
+  "coment": 2198,
+  "compart": 72700,
+  "guard": 57635
+ },
+ "audio": {
+  "url": "https://vm.tiktok.com/YGWntK77o/",
+  "idioma": "es",
+  "modelo": "small",
+  "texto": "Así funciona un lavado nasal, por eso te mejoras en segundos. Cuidado, lo que sientes en la cara no es solo con gestión. Es moco espeso que se queda atrapado dentro de tus senos para nasales. Ese moco bloquea el paso del aire, impide el drenaje natural y genere esa presión incómoda que se siente en la frente, los ojos y la nariz. Cuando hay inflamación, esos conductos estrecha. El moco no puede salir y se queda acumulado. Allí es donde entra el lavado nasal. Al aplicar suero, el líquido recorre los conductos nasales y entra en contacto con esas secretiones atrapadas. Su función es aflojarlas, diluirlas y facilitar que se desprendan de las paredes internas. Poco a poco, ese moco comienza a moverse y a salir. Los conductos se liberan y el aire vuelve a fluir con normalidad. Por eso muchas personas sienten alivio en cuestión de segundos. Disminuye la presión, mejora la respiración y la nariz empieza a funcionar mejor. No es magia, es simplemente ayudar a tu cuerpo a eliminar lo que no puedes sacar por sí solo.",
+  "segmentos": [
+   {
+    "inicio": 0.0,
+    "fin": 4.0,
+    "texto": "Así funciona un lavado nasal, por eso te mejoras en segundos."
+   },
+   {
+    "inicio": 4.0,
+    "fin": 8.0,
+    "texto": "Cuidado, lo que sientes en la cara no es solo con gestión."
+   },
+   {
+    "inicio": 8.0,
+    "fin": 12.0,
+    "texto": "Es moco espeso que se queda atrapado dentro de tus senos para nasales."
+   },
+   {
+    "inicio": 12.0,
+    "fin": 16.0,
+    "texto": "Ese moco bloquea el paso del aire, impide el drenaje natural"
+   },
+   {
+    "inicio": 16.0,
+    "fin": 21.0,
+    "texto": "y genere esa presión incómoda que se siente en la frente, los ojos y la nariz."
+   },
+   {
+    "inicio": 21.0,
+    "fin": 24.0,
+    "texto": "Cuando hay inflamación, esos conductos estrecha."
+   },
+   {
+    "inicio": 24.0,
+    "fin": 28.0,
+    "texto": "El moco no puede salir y se queda acumulado."
+   },
+   {
+    "inicio": 28.0,
+    "fin": 30.0,
+    "texto": "Allí es donde entra el lavado nasal."
+   },
+   {
+    "inicio": 30.0,
+    "fin": 33.0,
+    "texto": "Al aplicar suero, el líquido recorre los conductos nasales"
+   },
+   {
+    "inicio": 33.0,
+    "fin": 37.0,
+    "texto": "y entra en contacto con esas secretiones atrapadas."
+   },
+   {
+    "inicio": 37.0,
+    "fin": 43.0,
+    "texto": "Su función es aflojarlas, diluirlas y facilitar que se desprendan de las paredes internas."
+   },
+   {
+    "inicio": 43.0,
+    "fin": 46.0,
+    "texto": "Poco a poco, ese moco comienza a moverse y a salir."
+   },
+   {
+    "inicio": 46.0,
+    "fin": 50.0,
+    "texto": "Los conductos se liberan y el aire vuelve a fluir con normalidad."
+   },
+   {
+    "inicio": 50.0,
+    "fin": 54.0,
+    "texto": "Por eso muchas personas sienten alivio en cuestión de segundos."
+   },
+   {
+    "inicio": 54.0,
+    "fin": 61.0,
+    "texto": "Disminuye la presión, mejora la respiración y la nariz empieza a funcionar mejor."
+   },
+   {
+    "inicio": 61.0,
+    "fin": 68.0,
+    "texto": "No es magia, es simplemente ayudar a tu cuerpo a eliminar lo que no puedes sacar por sí solo."
+   }
+  ],
+  "descripcion": "Así funciona un lavado nasal, por esto te mejoras en segundos",
+  "musica": "sonido original - Primeros Auxilios – Primeros Auxilios"
+ }
+}

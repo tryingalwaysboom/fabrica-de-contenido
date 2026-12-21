@@ -1,0 +1,225 @@
+{
+ "id": "vmxxwt79116",
+ "url": "https://vm.tiktok.com/YGWaDdmpS/",
+ "cuenta": "@primerosauxiliosoff",
+ "duracion": 114.0,
+ "ancho": 720,
+ "alto": 1412,
+ "frames": 382,
+ "paso": 0.3,
+ "hojas": [
+  {
+   "file": "hoja-01.jpg",
+   "desde": 0.0,
+   "hasta": 4.5
+  },
+  {
+   "file": "hoja-02.jpg",
+   "desde": 4.8,
+   "hasta": 9.3
+  },
+  {
+   "file": "hoja-03.jpg",
+   "desde": 9.6,
+   "hasta": 14.1
+  },
+  {
+   "file": "hoja-04.jpg",
+   "desde": 14.4,
+   "hasta": 18.9
+  },
+  {
+   "file": "hoja-05.jpg",
+   "desde": 19.2,
+   "hasta": 23.7
+  },
+  {
+   "file": "hoja-06.jpg",
+   "desde": 24.0,
+   "hasta": 28.5
+  },
+  {
+   "file": "hoja-07.jpg",
+   "desde": 28.8,
+   "hasta": 33.3
+  },
+  {
+   "file": "hoja-08.jpg",
+   "desde": 33.6,
+   "hasta": 38.1
+  },
+  {
+   "file": "hoja-09.jpg",
+   "desde": 38.4,
+   "hasta": 42.9
+  },
+  {
+   "file": "hoja-10.jpg",
+   "desde": 43.2,
+   "hasta": 47.7
+  },
+  {
+   "file": "hoja-11.jpg",
+   "desde": 48.0,
+   "hasta": 52.5
+  },
+  {
+   "file": "hoja-12.jpg",
+   "desde": 52.8,
+   "hasta": 57.3
+  },
+  {
+   "file": "hoja-13.jpg",
+   "desde": 57.6,
+   "hasta": 62.1
+  },
+  {
+   "file": "hoja-14.jpg",
+   "desde": 62.4,
+   "hasta": 66.9
+  },
+  {
+   "file": "hoja-15.jpg",
+   "desde": 67.2,
+   "hasta": 71.7
+  },
+  {
+   "file": "hoja-16.jpg",
+   "desde": 72.0,
+   "hasta": 76.5
+  },
+  {
+   "file": "hoja-17.jpg",
+   "desde": 76.8,
+   "hasta": 81.3
+  },
+  {
+   "file": "hoja-18.jpg",
+   "desde": 81.6,
+   "hasta": 86.1
+  },
+  {
+   "file": "hoja-19.jpg",
+   "desde": 86.4,
+   "hasta": 90.9
+  },
+  {
+   "file": "hoja-20.jpg",
+   "desde": 91.2,
+   "hasta": 95.7
+  },
+  {
+   "file": "hoja-21.jpg",
+   "desde": 96.0,
+   "hasta": 100.5
+  },
+  {
+   "file": "hoja-22.jpg",
+   "desde": 100.8,
+   "hasta": 105.3
+  },
+  {
+   "file": "hoja-23.jpg",
+   "desde": 105.6,
+   "hasta": 110.1
+  },
+  {
+   "file": "hoja-24.jpg",
+   "desde": 110.4,
+   "hasta": 114.3
+  }
+ ],
+ "portada": "portada.jpg",
+ "m": {
+  "vistas": 12000000,
+  "likes": 425800,
+  "coment": 3245,
+  "compart": 238500,
+  "guard": 108671
+ },
+ "audio": {
+  "url": "https://vm.tiktok.com/YGWaDdmpS/",
+  "idioma": "es",
+  "modelo": "small",
+  "texto": "Si a tu hijo le sangra la nariz, no dejes que eche la cabeza para atrás. Soy paramédico, es lo que casi a todos nos enseñaron, pero así la sangre se va a la garganta, se la traga y puede darle náuseas o hasta hacerlo vomitar. Comparte esta información con todas las personas que tengan hijos en casa. Lo correcto es que se siente derechito y se incline un poco hacia adelante. Si le llega la sangre a la boca que la esculpa, después aprieta la parte blanda de la nariz justo debajo del hueso con el pulgar y el índice mientras que respire por la boca. Tienes que mantener la presión de 10 a 15 minutos sin soltar, aunque den ganas de revisar si ya paró. No lo hagas, si sueltas antes el coágulo no se forma y vuelve a empezar a sangrar. Si tienes hielo o una bolsa de verduras congelada, envuelta en una toalla, ponselo sobre el puente de la nariz. El frío ayuda a cerrar los vasos, pero lo que de verdad detiene el sangrado es la presión. Si después de dos rondas de 10 a 15 minutos sigue sangrando, lleva la urgencia y ve directo sin esperar. Si el sangrado empezó por un golpe o una caída, si sale mucha sangre, si le cuesta respirar cuando pare que no se suene ni se pique la nariz, que no cargue cosas pesadas, ni tome bebidas calientes durante un día. El coágulo todavía está frágil y puede volver a sangrar y esto no es solo para los niños, a ti también te puede servir.",
+  "segmentos": [
+   {
+    "inicio": 0.0,
+    "fin": 6.0,
+    "texto": "Si a tu hijo le sangra la nariz, no dejes que eche la cabeza para atrás."
+   },
+   {
+    "inicio": 7.0,
+    "fin": 14.0,
+    "texto": "Soy paramédico, es lo que casi a todos nos enseñaron, pero así la sangre se va a la garganta,"
+   },
+   {
+    "inicio": 14.0,
+    "fin": 19.0,
+    "texto": "se la traga y puede darle náuseas o hasta hacerlo vomitar."
+   },
+   {
+    "inicio": 19.0,
+    "fin": 25.0,
+    "texto": "Comparte esta información con todas las personas que tengan hijos en casa."
+   },
+   {
+    "inicio": 25.0,
+    "fin": 31.0,
+    "texto": "Lo correcto es que se siente derechito y se incline un poco hacia adelante."
+   },
+   {
+    "inicio": 31.0,
+    "fin": 40.0,
+    "texto": "Si le llega la sangre a la boca que la esculpa, después aprieta la parte blanda de la nariz justo debajo del hueso"
+   },
+   {
+    "inicio": 40.0,
+    "fin": 46.0,
+    "texto": "con el pulgar y el índice mientras que respire por la boca."
+   },
+   {
+    "inicio": 46.0,
+    "fin": 54.0,
+    "texto": "Tienes que mantener la presión de 10 a 15 minutos sin soltar, aunque den ganas de revisar si ya paró."
+   },
+   {
+    "inicio": 55.0,
+    "fin": 62.0,
+    "texto": "No lo hagas, si sueltas antes el coágulo no se forma y vuelve a empezar a sangrar."
+   },
+   {
+    "inicio": 62.0,
+    "fin": 70.0,
+    "texto": "Si tienes hielo o una bolsa de verduras congelada, envuelta en una toalla, ponselo sobre el puente de la nariz."
+   },
+   {
+    "inicio": 70.0,
+    "fin": 78.0,
+    "texto": "El frío ayuda a cerrar los vasos, pero lo que de verdad detiene el sangrado es la presión."
+   },
+   {
+    "inicio": 78.0,
+    "fin": 87.0,
+    "texto": "Si después de dos rondas de 10 a 15 minutos sigue sangrando, lleva la urgencia y ve directo sin esperar."
+   },
+   {
+    "inicio": 87.0,
+    "fin": 96.0,
+    "texto": "Si el sangrado empezó por un golpe o una caída, si sale mucha sangre, si le cuesta respirar cuando pare"
+   },
+   {
+    "inicio": 96.0,
+    "fin": 105.0,
+    "texto": "que no se suene ni se pique la nariz, que no cargue cosas pesadas, ni tome bebidas calientes durante un día."
+   },
+   {
+    "inicio": 105.0,
+    "fin": 114.0,
+    "texto": "El coágulo todavía está frágil y puede volver a sangrar y esto no es solo para los niños, a ti también te puede servir."
+   }
+  ],
+  "descripcion": "Si a tu hijo le sangra la nariz, no dejes que eche la cabeza para atrás | @paramedicocarlosguerrero Soy paramédico, y si a tu hijo le sangra la nariz, no dejes que eche la cabeza para atrás. Es lo que a casi todos nos enseñaron, pero así la sangre se va a la garganta, se la traga y puede darle náusea o hasta hacerlo vomitar. Comparte esta información con todas las personas que tengan hijos en casa. Lo correcto es que se siente derechito y se incline un poco hacia adelante. Si le llega sangre a la boca, que la escupa. Después aprieta la parte blanda de la nariz, justo debajo del hueso, con el pulgar y el índice. Ahí están los vasitos que casi siempre sangran. Mientras, que respire por la boca. Tienes que mantener la presión de 10 a 15 minutos sin soltar. Aunque den ganas de revisar si ya paró, no lo hagas: si sueltas antes, el coágulo no se forma y vuelve a empezar. Si tienes hielo o una bolsa de verduras congeladas envuelta en una toalla, pónselo sobre el puente de la nariz. El frío ayuda a cerrar los vasitos, pero lo que de verdad detiene el sangrado es la presión. Si después de dos rondas de 10 a 15 minutos sigue sangrando, llévalo a urgencias. Y ve directo, sin esperar, si el sangrado empezó por un golpe o una caída, si sale mucha sangre, si le cuesta respirar o si toma medicamento para adelgazar la sangre. Cuando pare, que no se suene ni se pique la nariz, no cargue cosas pesadas ni tome bebidas calientes durante un día. El coágulo todavía está frágil y puede volver a sangrar. Y esto no es solo para los niños: a ti también te sirve.",
+  "musica": "sonido original - Primeros Auxilios – Primeros Auxilios"
+ }
+}

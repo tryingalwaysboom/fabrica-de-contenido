@@ -1,0 +1,670 @@
+{
+ "id": "vmxxwt62u11",
+ "url": "https://vm.tiktok.com/YGWaDdact/",
+ "cuenta": "@primerosauxiliosoff",
+ "duracion": 306.0,
+ "ancho": 576,
+ "alto": 1130,
+ "frames": 1022,
+ "paso": 0.3,
+ "hojas": [
+  {
+   "file": "hoja-01.jpg",
+   "desde": 0.0,
+   "hasta": 4.5
+  },
+  {
+   "file": "hoja-02.jpg",
+   "desde": 4.8,
+   "hasta": 9.3
+  },
+  {
+   "file": "hoja-03.jpg",
+   "desde": 9.6,
+   "hasta": 14.1
+  },
+  {
+   "file": "hoja-04.jpg",
+   "desde": 14.4,
+   "hasta": 18.9
+  },
+  {
+   "file": "hoja-05.jpg",
+   "desde": 19.2,
+   "hasta": 23.7
+  },
+  {
+   "file": "hoja-06.jpg",
+   "desde": 24.0,
+   "hasta": 28.5
+  },
+  {
+   "file": "hoja-07.jpg",
+   "desde": 28.8,
+   "hasta": 33.3
+  },
+  {
+   "file": "hoja-08.jpg",
+   "desde": 33.6,
+   "hasta": 38.1
+  },
+  {
+   "file": "hoja-09.jpg",
+   "desde": 38.4,
+   "hasta": 42.9
+  },
+  {
+   "file": "hoja-10.jpg",
+   "desde": 43.2,
+   "hasta": 47.7
+  },
+  {
+   "file": "hoja-11.jpg",
+   "desde": 48.0,
+   "hasta": 52.5
+  },
+  {
+   "file": "hoja-12.jpg",
+   "desde": 52.8,
+   "hasta": 57.3
+  },
+  {
+   "file": "hoja-13.jpg",
+   "desde": 57.6,
+   "hasta": 62.1
+  },
+  {
+   "file": "hoja-14.jpg",
+   "desde": 62.4,
+   "hasta": 66.9
+  },
+  {
+   "file": "hoja-15.jpg",
+   "desde": 67.2,
+   "hasta": 71.7
+  },
+  {
+   "file": "hoja-16.jpg",
+   "desde": 72.0,
+   "hasta": 76.5
+  },
+  {
+   "file": "hoja-17.jpg",
+   "desde": 76.8,
+   "hasta": 81.3
+  },
+  {
+   "file": "hoja-18.jpg",
+   "desde": 81.6,
+   "hasta": 86.1
+  },
+  {
+   "file": "hoja-19.jpg",
+   "desde": 86.4,
+   "hasta": 90.9
+  },
+  {
+   "file": "hoja-20.jpg",
+   "desde": 91.2,
+   "hasta": 95.7
+  },
+  {
+   "file": "hoja-21.jpg",
+   "desde": 96.0,
+   "hasta": 100.5
+  },
+  {
+   "file": "hoja-22.jpg",
+   "desde": 100.8,
+   "hasta": 105.3
+  },
+  {
+   "file": "hoja-23.jpg",
+   "desde": 105.6,
+   "hasta": 110.1
+  },
+  {
+   "file": "hoja-24.jpg",
+   "desde": 110.4,
+   "hasta": 114.9
+  },
+  {
+   "file": "hoja-25.jpg",
+   "desde": 115.2,
+   "hasta": 119.7
+  },
+  {
+   "file": "hoja-26.jpg",
+   "desde": 120.0,
+   "hasta": 124.5
+  },
+  {
+   "file": "hoja-27.jpg",
+   "desde": 124.8,
+   "hasta": 129.3
+  },
+  {
+   "file": "hoja-28.jpg",
+   "desde": 129.6,
+   "hasta": 134.1
+  },
+  {
+   "file": "hoja-29.jpg",
+   "desde": 134.4,
+   "hasta": 138.9
+  },
+  {
+   "file": "hoja-30.jpg",
+   "desde": 139.2,
+   "hasta": 143.7
+  },
+  {
+   "file": "hoja-31.jpg",
+   "desde": 144.0,
+   "hasta": 148.5
+  },
+  {
+   "file": "hoja-32.jpg",
+   "desde": 148.8,
+   "hasta": 153.3
+  },
+  {
+   "file": "hoja-33.jpg",
+   "desde": 153.6,
+   "hasta": 158.1
+  },
+  {
+   "file": "hoja-34.jpg",
+   "desde": 158.4,
+   "hasta": 162.9
+  },
+  {
+   "file": "hoja-35.jpg",
+   "desde": 163.2,
+   "hasta": 167.7
+  },
+  {
+   "file": "hoja-36.jpg",
+   "desde": 168.0,
+   "hasta": 172.5
+  },
+  {
+   "file": "hoja-37.jpg",
+   "desde": 172.8,
+   "hasta": 177.3
+  },
+  {
+   "file": "hoja-38.jpg",
+   "desde": 177.6,
+   "hasta": 182.1
+  },
+  {
+   "file": "hoja-39.jpg",
+   "desde": 182.4,
+   "hasta": 186.9
+  },
+  {
+   "file": "hoja-40.jpg",
+   "desde": 187.2,
+   "hasta": 191.7
+  },
+  {
+   "file": "hoja-41.jpg",
+   "desde": 192.0,
+   "hasta": 196.5
+  },
+  {
+   "file": "hoja-42.jpg",
+   "desde": 196.8,
+   "hasta": 201.3
+  },
+  {
+   "file": "hoja-43.jpg",
+   "desde": 201.6,
+   "hasta": 206.1
+  },
+  {
+   "file": "hoja-44.jpg",
+   "desde": 206.4,
+   "hasta": 210.9
+  },
+  {
+   "file": "hoja-45.jpg",
+   "desde": 211.2,
+   "hasta": 215.7
+  },
+  {
+   "file": "hoja-46.jpg",
+   "desde": 216.0,
+   "hasta": 220.5
+  },
+  {
+   "file": "hoja-47.jpg",
+   "desde": 220.8,
+   "hasta": 225.3
+  },
+  {
+   "file": "hoja-48.jpg",
+   "desde": 225.6,
+   "hasta": 230.1
+  },
+  {
+   "file": "hoja-49.jpg",
+   "desde": 230.4,
+   "hasta": 234.9
+  },
+  {
+   "file": "hoja-50.jpg",
+   "desde": 235.2,
+   "hasta": 239.7
+  },
+  {
+   "file": "hoja-51.jpg",
+   "desde": 240.0,
+   "hasta": 244.5
+  },
+  {
+   "file": "hoja-52.jpg",
+   "desde": 244.8,
+   "hasta": 249.3
+  },
+  {
+   "file": "hoja-53.jpg",
+   "desde": 249.6,
+   "hasta": 254.1
+  },
+  {
+   "file": "hoja-54.jpg",
+   "desde": 254.4,
+   "hasta": 258.9
+  },
+  {
+   "file": "hoja-55.jpg",
+   "desde": 259.2,
+   "hasta": 263.7
+  },
+  {
+   "file": "hoja-56.jpg",
+   "desde": 264.0,
+   "hasta": 268.5
+  },
+  {
+   "file": "hoja-57.jpg",
+   "desde": 268.8,
+   "hasta": 273.3
+  },
+  {
+   "file": "hoja-58.jpg",
+   "desde": 273.6,
+   "hasta": 278.1
+  },
+  {
+   "file": "hoja-59.jpg",
+   "desde": 278.4,
+   "hasta": 282.9
+  },
+  {
+   "file": "hoja-60.jpg",
+   "desde": 283.2,
+   "hasta": 287.7
+  },
+  {
+   "file": "hoja-61.jpg",
+   "desde": 288.0,
+   "hasta": 292.5
+  },
+  {
+   "file": "hoja-62.jpg",
+   "desde": 292.8,
+   "hasta": 297.3
+  },
+  {
+   "file": "hoja-63.jpg",
+   "desde": 297.6,
+   "hasta": 302.1
+  },
+  {
+   "file": "hoja-64.jpg",
+   "desde": 302.4,
+   "hasta": 306.3
+  }
+ ],
+ "portada": "portada.jpg",
+ "m": {
+  "vistas": 10300000,
+  "likes": 650400,
+  "coment": 5580,
+  "compart": 326200,
+  "guard": 196218
+ },
+ "audio": {
+  "url": "https://vm.tiktok.com/YGWaDdact/",
+  "idioma": "es",
+  "modelo": "small",
+  "texto": "¿Cómo sobrevivir a la picadura de una garrapata? Envía esto al grupo familiar de WhatsApp, después de salvar la vida a alguien. Lo más peligroso de la garrapata no es la mordida, casi nunca duele y muchas veces ni la sientes. El problema es que algunas traen una bacteria llamada riquencia, que causa la fiebre manchada, una enfermedad grave y hasta mortal si no se trata tiempo. Lo feo aparece días después de la picadura, fiebre, dolor de cabezas, arpullido, dolor de cuervo. Y aquí viene lo que mucha gente pregunta, ¿qué pasa si no me trato, si no tomo antibiótico? Fue mucha atención, porque esto es lo más importante del vídeo. Si encuentras una garrapata pegada, primero lo que no debes hacer, no la quemes con cerillo, ni cigarro, ni le pongas calor. En lugar de soltarse, vomita la bacteria dentro de ti y aumenta el riesgo de contagio. No le pongas vaselina, esmalte, alcohol, ni aceite para ahogarla. Eso es un mito que solo la estresa y la hace soltar más aliva infectada. No la jales con los dedos ni las retuersas, porque si la cabeza se queda enterrada se infecta. Y no la aplastes con la mano, si se revienta, esparces la bacteria justo donde no quieres. Ahora, lo que sí debes hacer para quitarla bien, use unas pinzas de punta fina y agarla lo más pegada a la piel que puedas, casi de la cabeza. Jala hacia arriba, firmo y parejo, sin girar, sin sacudir despacio, hasta que se suelte completa. Después, lava la zona y tus manos con agua y jabón o ponles alcohol. Y un truco que pocos conoce, guarda la garrapata en una bolsita o tómalo una foto. Si llegaras a enfermarte, eso le ayuda al médico a saber exactamente qué busca. Y aquí viene lo que mucha gente pregunta, ¿qué pasa si no me trato, si no tomo antibiótico? Pon mucha atención, porque esto es lo más importante del video. La fiebre manchada avanza rapidísimo, sin tratamiento puede ser mortal en apenas tres a cinco días desde que empiezan los síntomas y no te lo digo para sustarte de agratis. Aquí en el norte de México la fiebre manchada es especialmente peligrosa y sin tratamiento su mortalidad puede superar el 40%. Los niños pequeños son los que más riesgo corren, por eso esto nunca es un, ya se me pasará. La buena noticia es que sí se cura y muy bien si se agarra tiempo. El antibiótico correcto que usan los médicos para esto se llama doxiciclina y sirve en personas de todas las edades, incluso en niños. Pero ojo, la doxiciclina salva vidas solo si se empieza dentro de los primeros cinco días de síntomas. Empezar tarde o que te den el antibiótico equivocado es justo lo que vuelve mortal esta enfermedad. Por eso si vives cuando viste en zonas de garrapatas y te da fiebre con dolor de cabeza no esperes a que salga el sarpullido, ni a que un análisis lo confirme. Ve al médico de inmediato y dile claramente ¿Me picó una garrapata? Los médicos muchas veces empiezan el tratamiento solo por sospecha sin esperar resultados porque cada día cuenta y algo importantísimo, no te automediques, no tomes antibióticos los viejos que tengas guardados ni te los tomes por si acaso, solo porque te picó. Porque tomar el equivocado pueden piorar las cosas, tu trabajo es llegar rápido y dar la pista de la garrapata. Y como varios preguntan ¿Qué es más peligroso la garrapata o la chinché? Las chinchés son molestísimas, tan comezón y ronchas, pero que así nunca transmiten enfermedades graves, la garrapata es otra historia. Una sola picadura puede contagiarte algo que pone en riesgo tu vida, así que en peligro real para tu salud la garrapata gana por mucho. Por eso aunque la hayas quitado bien vigila tu cuerpo los siguientes días y hasta semanas, si aparece fiebre, dolor de cabeza, sarpullido o esos puntitos rojos tan típicos en muñecas y tobillos al médico y otra vez dile que te picó una garrapata y para que de plano nunca llegues a esto, la prevención lo es todo. Después de andar en el monte, en pasto alto o en jardín, revísate y revisa tus hijos, sobre todo cabeza, orejas, axilas, inglés y detrás de las rodillas, que son los rincones favoritos de las garrapatas. Revisa seguido a tus mascotas, porque el perro es el que más mete a la casa. Manta repelente y ropa de manga larga de colores claros, así las ves más fácil. Manten el patio podado y sin maleza, porque ahí esperan a su próxima víctima. Y desparacita a tus animales con regularidad, porque recuerda lo bien, una casa con garrapatas casi nunca tienes solo una.",
+  "segmentos": [
+   {
+    "inicio": 0.2,
+    "fin": 4.8,
+    "texto": "¿Cómo sobrevivir a la picadura de una garrapata?"
+   },
+   {
+    "inicio": 4.8,
+    "fin": 9.3,
+    "texto": "Envía esto al grupo familiar de WhatsApp, después de salvar la vida a alguien."
+   },
+   {
+    "inicio": 9.3,
+    "fin": 14.0,
+    "texto": "Lo más peligroso de la garrapata no es la mordida, casi nunca duele y muchas veces ni"
+   },
+   {
+    "inicio": 14.0,
+    "fin": 15.0,
+    "texto": "la sientes."
+   },
+   {
+    "inicio": 15.0,
+    "fin": 21.5,
+    "texto": "El problema es que algunas traen una bacteria llamada riquencia, que causa la fiebre manchada,"
+   },
+   {
+    "inicio": 21.5,
+    "fin": 25.1,
+    "texto": "una enfermedad grave y hasta mortal si no se trata tiempo."
+   },
+   {
+    "inicio": 25.3,
+    "fin": 31.5,
+    "texto": "Lo feo aparece días después de la picadura, fiebre, dolor de cabezas, arpullido, dolor de cuervo."
+   },
+   {
+    "inicio": 33.1,
+    "fin": 39.1,
+    "texto": "Y aquí viene lo que mucha gente pregunta, ¿qué pasa si no me trato, si no tomo antibiótico?"
+   },
+   {
+    "inicio": 39.1,
+    "fin": 43.1,
+    "texto": "Fue mucha atención, porque esto es lo más importante del vídeo."
+   },
+   {
+    "inicio": 43.1,
+    "fin": 50.3,
+    "texto": "Si encuentras una garrapata pegada, primero lo que no debes hacer, no la quemes con cerillo,"
+   },
+   {
+    "inicio": 50.3,
+    "fin": 52.5,
+    "texto": "ni cigarro, ni le pongas calor."
+   },
+   {
+    "inicio": 52.5,
+    "fin": 58.1,
+    "texto": "En lugar de soltarse, vomita la bacteria dentro de ti y aumenta el riesgo de contagio."
+   },
+   {
+    "inicio": 58.1,
+    "fin": 64.2,
+    "texto": "No le pongas vaselina, esmalte, alcohol, ni aceite para ahogarla."
+   },
+   {
+    "inicio": 64.2,
+    "fin": 69.7,
+    "texto": "Eso es un mito que solo la estresa y la hace soltar más aliva infectada."
+   },
+   {
+    "inicio": 69.7,
+    "fin": 75.6,
+    "texto": "No la jales con los dedos ni las retuersas, porque si la cabeza se queda enterrada se"
+   },
+   {
+    "inicio": 75.6,
+    "fin": 76.6,
+    "texto": "infecta."
+   },
+   {
+    "inicio": 76.6,
+    "fin": 83.4,
+    "texto": "Y no la aplastes con la mano, si se revienta, esparces la bacteria justo donde no quieres."
+   },
+   {
+    "inicio": 83.4,
+    "fin": 90.1,
+    "texto": "Ahora, lo que sí debes hacer para quitarla bien, use unas pinzas de punta fina y agarla"
+   },
+   {
+    "inicio": 90.1,
+    "fin": 94.7,
+    "texto": "lo más pegada a la piel que puedas, casi de la cabeza."
+   },
+   {
+    "inicio": 94.7,
+    "fin": 101.0,
+    "texto": "Jala hacia arriba, firmo y parejo, sin girar, sin sacudir despacio, hasta que se suelte"
+   },
+   {
+    "inicio": 101.0,
+    "fin": 102.0,
+    "texto": "completa."
+   },
+   {
+    "inicio": 102.0,
+    "fin": 106.9,
+    "texto": "Después, lava la zona y tus manos con agua y jabón o ponles alcohol."
+   },
+   {
+    "inicio": 106.9,
+    "fin": 112.4,
+    "texto": "Y un truco que pocos conoce, guarda la garrapata en una bolsita o tómalo una foto."
+   },
+   {
+    "inicio": 112.4,
+    "fin": 117.6,
+    "texto": "Si llegaras a enfermarte, eso le ayuda al médico a saber exactamente qué busca."
+   },
+   {
+    "inicio": 117.6,
+    "fin": 123.8,
+    "texto": "Y aquí viene lo que mucha gente pregunta, ¿qué pasa si no me trato, si no tomo antibiótico?"
+   },
+   {
+    "inicio": 123.8,
+    "fin": 127.3,
+    "texto": "Pon mucha atención, porque esto es lo más importante del video."
+   },
+   {
+    "inicio": 127.3,
+    "fin": 133.8,
+    "texto": "La fiebre manchada avanza rapidísimo, sin tratamiento puede ser mortal en apenas tres"
+   },
+   {
+    "inicio": 133.8,
+    "fin": 140.3,
+    "texto": "a cinco días desde que empiezan los síntomas y no te lo digo para sustarte de agratis."
+   },
+   {
+    "inicio": 140.3,
+    "fin": 146.2,
+    "texto": "Aquí en el norte de México la fiebre manchada es especialmente peligrosa y sin tratamiento"
+   },
+   {
+    "inicio": 146.2,
+    "fin": 149.9,
+    "texto": "su mortalidad puede superar el 40%."
+   },
+   {
+    "inicio": 149.9,
+    "fin": 154.8,
+    "texto": "Los niños pequeños son los que más riesgo corren, por eso esto nunca es un, ya"
+   },
+   {
+    "inicio": 154.8,
+    "fin": 156.3,
+    "texto": "se me pasará."
+   },
+   {
+    "inicio": 156.3,
+    "fin": 160.8,
+    "texto": "La buena noticia es que sí se cura y muy bien si se agarra tiempo."
+   },
+   {
+    "inicio": 160.8,
+    "fin": 166.8,
+    "texto": "El antibiótico correcto que usan los médicos para esto se llama doxiciclina y sirve en"
+   },
+   {
+    "inicio": 166.8,
+    "fin": 170.6,
+    "texto": "personas de todas las edades, incluso en niños."
+   },
+   {
+    "inicio": 170.6,
+    "fin": 176.6,
+    "texto": "Pero ojo, la doxiciclina salva vidas solo si se empieza dentro de los primeros cinco"
+   },
+   {
+    "inicio": 176.6,
+    "fin": 178.0,
+    "texto": "días de síntomas."
+   },
+   {
+    "inicio": 178.0,
+    "fin": 182.7,
+    "texto": "Empezar tarde o que te den el antibiótico equivocado es justo lo que vuelve mortal"
+   },
+   {
+    "inicio": 182.7,
+    "fin": 184.0,
+    "texto": "esta enfermedad."
+   },
+   {
+    "inicio": 184.0,
+    "fin": 189.4,
+    "texto": "Por eso si vives cuando viste en zonas de garrapatas y te da fiebre con dolor de cabeza"
+   },
+   {
+    "inicio": 189.4,
+    "fin": 194.2,
+    "texto": "no esperes a que salga el sarpullido, ni a que un análisis lo confirme."
+   },
+   {
+    "inicio": 194.2,
+    "fin": 199.4,
+    "texto": "Ve al médico de inmediato y dile claramente ¿Me picó una garrapata?"
+   },
+   {
+    "inicio": 199.4,
+    "fin": 204.5,
+    "texto": "Los médicos muchas veces empiezan el tratamiento solo por sospecha sin esperar resultados"
+   },
+   {
+    "inicio": 204.5,
+    "fin": 211.5,
+    "texto": "porque cada día cuenta y algo importantísimo, no te automediques, no tomes antibióticos"
+   },
+   {
+    "inicio": 211.5,
+    "fin": 216.8,
+    "texto": "los viejos que tengas guardados ni te los tomes por si acaso, solo porque te picó."
+   },
+   {
+    "inicio": 216.8,
+    "fin": 221.8,
+    "texto": "Porque tomar el equivocado pueden piorar las cosas, tu trabajo es llegar rápido y dar la"
+   },
+   {
+    "inicio": 221.8,
+    "fin": 223.6,
+    "texto": "pista de la garrapata."
+   },
+   {
+    "inicio": 223.6,
+    "fin": 228.8,
+    "texto": "Y como varios preguntan ¿Qué es más peligroso la garrapata o la chinché?"
+   },
+   {
+    "inicio": 228.8,
+    "fin": 233.8,
+    "texto": "Las chinchés son molestísimas, tan comezón y ronchas, pero que así nunca transmiten"
+   },
+   {
+    "inicio": 233.8,
+    "fin": 237.7,
+    "texto": "enfermedades graves, la garrapata es otra historia."
+   },
+   {
+    "inicio": 237.7,
+    "fin": 242.9,
+    "texto": "Una sola picadura puede contagiarte algo que pone en riesgo tu vida, así que en peligro"
+   },
+   {
+    "inicio": 242.9,
+    "fin": 246.4,
+    "texto": "real para tu salud la garrapata gana por mucho."
+   },
+   {
+    "inicio": 246.4,
+    "fin": 251.3,
+    "texto": "Por eso aunque la hayas quitado bien vigila tu cuerpo los siguientes días y hasta semanas,"
+   },
+   {
+    "inicio": 251.3,
+    "fin": 257.4,
+    "texto": "si aparece fiebre, dolor de cabeza, sarpullido o esos puntitos rojos tan típicos en muñecas"
+   },
+   {
+    "inicio": 257.4,
+    "fin": 262.9,
+    "texto": "y tobillos al médico y otra vez dile que te picó una garrapata y para que"
+   },
+   {
+    "inicio": 262.9,
+    "fin": 267.8,
+    "texto": "de plano nunca llegues a esto, la prevención lo es todo."
+   },
+   {
+    "inicio": 267.8,
+    "fin": 273.5,
+    "texto": "Después de andar en el monte, en pasto alto o en jardín, revísate y revisa tus hijos,"
+   },
+   {
+    "inicio": 273.5,
+    "fin": 280.6,
+    "texto": "sobre todo cabeza, orejas, axilas, inglés y detrás de las rodillas, que son los rincones"
+   },
+   {
+    "inicio": 280.6,
+    "fin": 283.0,
+    "texto": "favoritos de las garrapatas."
+   },
+   {
+    "inicio": 283.0,
+    "fin": 288.2,
+    "texto": "Revisa seguido a tus mascotas, porque el perro es el que más mete a la casa."
+   },
+   {
+    "inicio": 288.2,
+    "fin": 293.6,
+    "texto": "Manta repelente y ropa de manga larga de colores claros, así las ves más fácil."
+   },
+   {
+    "inicio": 293.6,
+    "fin": 299.0,
+    "texto": "Manten el patio podado y sin maleza, porque ahí esperan a su próxima víctima."
+   },
+   {
+    "inicio": 299.0,
+    "fin": 304.8,
+    "texto": "Y desparacita a tus animales con regularidad, porque recuerda lo bien, una casa con garrapatas"
+   },
+   {
+    "inicio": 304.8,
+    "fin": 306.3,
+    "texto": "casi nunca tienes solo una."
+   }
+  ],
+  "descripcion": "Cómo sobrevivir a la picadura de una garrapata | @soyfelipeoficial",
+  "musica": "sonido original - Primeros Auxilios – Primeros Auxilios"
+ }
+}

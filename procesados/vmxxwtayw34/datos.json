@@ -1,0 +1,160 @@
+{
+ "id": "vmxxwtayw34",
+ "url": "https://vm.tiktok.com/YGWaDda4o/",
+ "cuenta": "@homosapienstv",
+ "duracion": 63.0,
+ "ancho": 1080,
+ "alto": 1920,
+ "frames": 212,
+ "paso": 0.3,
+ "hojas": [
+  {
+   "file": "hoja-01.jpg",
+   "desde": 0.0,
+   "hasta": 4.5
+  },
+  {
+   "file": "hoja-02.jpg",
+   "desde": 4.8,
+   "hasta": 9.3
+  },
+  {
+   "file": "hoja-03.jpg",
+   "desde": 9.6,
+   "hasta": 14.1
+  },
+  {
+   "file": "hoja-04.jpg",
+   "desde": 14.4,
+   "hasta": 18.9
+  },
+  {
+   "file": "hoja-05.jpg",
+   "desde": 19.2,
+   "hasta": 23.7
+  },
+  {
+   "file": "hoja-06.jpg",
+   "desde": 24.0,
+   "hasta": 28.5
+  },
+  {
+   "file": "hoja-07.jpg",
+   "desde": 28.8,
+   "hasta": 33.3
+  },
+  {
+   "file": "hoja-08.jpg",
+   "desde": 33.6,
+   "hasta": 38.1
+  },
+  {
+   "file": "hoja-09.jpg",
+   "desde": 38.4,
+   "hasta": 42.9
+  },
+  {
+   "file": "hoja-10.jpg",
+   "desde": 43.2,
+   "hasta": 47.7
+  },
+  {
+   "file": "hoja-11.jpg",
+   "desde": 48.0,
+   "hasta": 52.5
+  },
+  {
+   "file": "hoja-12.jpg",
+   "desde": 52.8,
+   "hasta": 57.3
+  },
+  {
+   "file": "hoja-13.jpg",
+   "desde": 57.6,
+   "hasta": 62.1
+  },
+  {
+   "file": "hoja-14.jpg",
+   "desde": 62.4,
+   "hasta": 63.3
+  }
+ ],
+ "portada": "portada.jpg",
+ "m": {
+  "vistas": 40000000,
+  "likes": 2100000,
+  "coment": 9283,
+  "compart": 90700,
+  "guard": 179037
+ },
+ "audio": {
+  "url": "https://vm.tiktok.com/YGWaDda4o/",
+  "idioma": "es",
+  "modelo": "small",
+  "texto": "Si sufres una quemadura muy grave, un médico retirará toda la piel muerta y dañada. Después cortará un fragmento de piel sana de otra parte de tu cuerpo, como por ejemplo la espalda. La piel sana se coloca cuidadosamente sobre la zona quemada y con cuidado se sutura. Poco a poco, el injerto se integra con la piel que lo rodea y desarrolla nuevos vasos sanguíneos que mantienen viva la nueva piel. Mientras tanto, el pedazo que quedó descubierto ira, irá regenerándose por si solo con el tiempo. Pero cuidado, si sufres alguna quemadura más ligera, algunas personas podrán aplicar mantequilla pensando que aliviará la herida. Sin embargo, esta sustancia grasosa crea una barrera que impide que el calor escape, haciendo que la quemadura se profundice y daña aún más capas de la piel. Usar hielo también puede congelar el tejido y contraer los vasos sanguíneos. El frío extremo reduce el flujo de sangre hacia la herida y retrasa la cicatrización. Tampoco apliques agua oxigenada, contrario a lo que muchos creen, no ayudará a sanar la quemadura. Puede irritar y dañar las células sanas, por eso lo mejor es colocar la zona afectada bajo un chorro de agua fresca.",
+  "segmentos": [
+   {
+    "inicio": 0.0,
+    "fin": 4.6,
+    "texto": "Si sufres una quemadura muy grave, un médico retirará toda la piel muerta y dañada."
+   },
+   {
+    "inicio": 4.6,
+    "fin": 9.3,
+    "texto": "Después cortará un fragmento de piel sana de otra parte de tu cuerpo, como por ejemplo la espalda."
+   },
+   {
+    "inicio": 9.3,
+    "fin": 13.9,
+    "texto": "La piel sana se coloca cuidadosamente sobre la zona quemada y con cuidado se sutura."
+   },
+   {
+    "inicio": 13.9,
+    "fin": 20.9,
+    "texto": "Poco a poco, el injerto se integra con la piel que lo rodea y desarrolla nuevos vasos sanguíneos que mantienen viva la nueva piel."
+   },
+   {
+    "inicio": 20.9,
+    "fin": 26.3,
+    "texto": "Mientras tanto, el pedazo que quedó descubierto ira, irá regenerándose por si solo con el tiempo."
+   },
+   {
+    "inicio": 26.4,
+    "fin": 33.4,
+    "texto": "Pero cuidado, si sufres alguna quemadura más ligera, algunas personas podrán aplicar mantequilla pensando que aliviará la herida."
+   },
+   {
+    "inicio": 33.4,
+    "fin": 38.4,
+    "texto": "Sin embargo, esta sustancia grasosa crea una barrera que impide que el calor escape,"
+   },
+   {
+    "inicio": 38.4,
+    "fin": 42.4,
+    "texto": "haciendo que la quemadura se profundice y daña aún más capas de la piel."
+   },
+   {
+    "inicio": 42.4,
+    "fin": 46.8,
+    "texto": "Usar hielo también puede congelar el tejido y contraer los vasos sanguíneos."
+   },
+   {
+    "inicio": 46.8,
+    "fin": 51.5,
+    "texto": "El frío extremo reduce el flujo de sangre hacia la herida y retrasa la cicatrización."
+   },
+   {
+    "inicio": 51.6,
+    "fin": 56.6,
+    "texto": "Tampoco apliques agua oxigenada, contrario a lo que muchos creen, no ayudará a sanar la quemadura."
+   },
+   {
+    "inicio": 56.6,
+    "fin": 63.6,
+    "texto": "Puede irritar y dañar las células sanas, por eso lo mejor es colocar la zona afectada bajo un chorro de agua fresca."
+   }
+  ],
+  "descripcion": "¿Qué pasa cuando te quemas la piel? 😨 #sabiasque #homosapienstv #3danimation ",
+  "musica": "original sound – homosapiens"
+ }
+}

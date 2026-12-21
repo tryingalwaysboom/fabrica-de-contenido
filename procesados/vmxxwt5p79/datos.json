@@ -1,0 +1,485 @@
+{
+ "id": "vmxxwt5p79",
+ "url": "https://vm.tiktok.com/YGWaDd5HB/",
+ "cuenta": "@primerosauxiliosoff",
+ "duracion": 238.0,
+ "ancho": 576,
+ "alto": 1130,
+ "frames": 795,
+ "paso": 0.3,
+ "hojas": [
+  {
+   "file": "hoja-01.jpg",
+   "desde": 0.0,
+   "hasta": 4.5
+  },
+  {
+   "file": "hoja-02.jpg",
+   "desde": 4.8,
+   "hasta": 9.3
+  },
+  {
+   "file": "hoja-03.jpg",
+   "desde": 9.6,
+   "hasta": 14.1
+  },
+  {
+   "file": "hoja-04.jpg",
+   "desde": 14.4,
+   "hasta": 18.9
+  },
+  {
+   "file": "hoja-05.jpg",
+   "desde": 19.2,
+   "hasta": 23.7
+  },
+  {
+   "file": "hoja-06.jpg",
+   "desde": 24.0,
+   "hasta": 28.5
+  },
+  {
+   "file": "hoja-07.jpg",
+   "desde": 28.8,
+   "hasta": 33.3
+  },
+  {
+   "file": "hoja-08.jpg",
+   "desde": 33.6,
+   "hasta": 38.1
+  },
+  {
+   "file": "hoja-09.jpg",
+   "desde": 38.4,
+   "hasta": 42.9
+  },
+  {
+   "file": "hoja-10.jpg",
+   "desde": 43.2,
+   "hasta": 47.7
+  },
+  {
+   "file": "hoja-11.jpg",
+   "desde": 48.0,
+   "hasta": 52.5
+  },
+  {
+   "file": "hoja-12.jpg",
+   "desde": 52.8,
+   "hasta": 57.3
+  },
+  {
+   "file": "hoja-13.jpg",
+   "desde": 57.6,
+   "hasta": 62.1
+  },
+  {
+   "file": "hoja-14.jpg",
+   "desde": 62.4,
+   "hasta": 66.9
+  },
+  {
+   "file": "hoja-15.jpg",
+   "desde": 67.2,
+   "hasta": 71.7
+  },
+  {
+   "file": "hoja-16.jpg",
+   "desde": 72.0,
+   "hasta": 76.5
+  },
+  {
+   "file": "hoja-17.jpg",
+   "desde": 76.8,
+   "hasta": 81.3
+  },
+  {
+   "file": "hoja-18.jpg",
+   "desde": 81.6,
+   "hasta": 86.1
+  },
+  {
+   "file": "hoja-19.jpg",
+   "desde": 86.4,
+   "hasta": 90.9
+  },
+  {
+   "file": "hoja-20.jpg",
+   "desde": 91.2,
+   "hasta": 95.7
+  },
+  {
+   "file": "hoja-21.jpg",
+   "desde": 96.0,
+   "hasta": 100.5
+  },
+  {
+   "file": "hoja-22.jpg",
+   "desde": 100.8,
+   "hasta": 105.3
+  },
+  {
+   "file": "hoja-23.jpg",
+   "desde": 105.6,
+   "hasta": 110.1
+  },
+  {
+   "file": "hoja-24.jpg",
+   "desde": 110.4,
+   "hasta": 114.9
+  },
+  {
+   "file": "hoja-25.jpg",
+   "desde": 115.2,
+   "hasta": 119.7
+  },
+  {
+   "file": "hoja-26.jpg",
+   "desde": 120.0,
+   "hasta": 124.5
+  },
+  {
+   "file": "hoja-27.jpg",
+   "desde": 124.8,
+   "hasta": 129.3
+  },
+  {
+   "file": "hoja-28.jpg",
+   "desde": 129.6,
+   "hasta": 134.1
+  },
+  {
+   "file": "hoja-29.jpg",
+   "desde": 134.4,
+   "hasta": 138.9
+  },
+  {
+   "file": "hoja-30.jpg",
+   "desde": 139.2,
+   "hasta": 143.7
+  },
+  {
+   "file": "hoja-31.jpg",
+   "desde": 144.0,
+   "hasta": 148.5
+  },
+  {
+   "file": "hoja-32.jpg",
+   "desde": 148.8,
+   "hasta": 153.3
+  },
+  {
+   "file": "hoja-33.jpg",
+   "desde": 153.6,
+   "hasta": 158.1
+  },
+  {
+   "file": "hoja-34.jpg",
+   "desde": 158.4,
+   "hasta": 162.9
+  },
+  {
+   "file": "hoja-35.jpg",
+   "desde": 163.2,
+   "hasta": 167.7
+  },
+  {
+   "file": "hoja-36.jpg",
+   "desde": 168.0,
+   "hasta": 172.5
+  },
+  {
+   "file": "hoja-37.jpg",
+   "desde": 172.8,
+   "hasta": 177.3
+  },
+  {
+   "file": "hoja-38.jpg",
+   "desde": 177.6,
+   "hasta": 182.1
+  },
+  {
+   "file": "hoja-39.jpg",
+   "desde": 182.4,
+   "hasta": 186.9
+  },
+  {
+   "file": "hoja-40.jpg",
+   "desde": 187.2,
+   "hasta": 191.7
+  },
+  {
+   "file": "hoja-41.jpg",
+   "desde": 192.0,
+   "hasta": 196.5
+  },
+  {
+   "file": "hoja-42.jpg",
+   "desde": 196.8,
+   "hasta": 201.3
+  },
+  {
+   "file": "hoja-43.jpg",
+   "desde": 201.6,
+   "hasta": 206.1
+  },
+  {
+   "file": "hoja-44.jpg",
+   "desde": 206.4,
+   "hasta": 210.9
+  },
+  {
+   "file": "hoja-45.jpg",
+   "desde": 211.2,
+   "hasta": 215.7
+  },
+  {
+   "file": "hoja-46.jpg",
+   "desde": 216.0,
+   "hasta": 220.5
+  },
+  {
+   "file": "hoja-47.jpg",
+   "desde": 220.8,
+   "hasta": 225.3
+  },
+  {
+   "file": "hoja-48.jpg",
+   "desde": 225.6,
+   "hasta": 230.1
+  },
+  {
+   "file": "hoja-49.jpg",
+   "desde": 230.4,
+   "hasta": 234.9
+  },
+  {
+   "file": "hoja-50.jpg",
+   "desde": 235.2,
+   "hasta": 238.2
+  }
+ ],
+ "portada": "portada.jpg",
+ "m": {
+  "vistas": 19800000,
+  "likes": 731800,
+  "coment": 8690,
+  "compart": 356200,
+  "guard": 135519
+ },
+ "audio": {
+  "url": "https://vm.tiktok.com/YGWaDd5HB/",
+  "idioma": "es",
+  "modelo": "small",
+  "texto": "por favor escucha esto las piedras en la vesícula son traicioneras se quedan calladas durante años y cuando menos lo esperas te dan un dolor que no te deja ni pararte de la cama y lo peor es que ese problema puede estar dentro de ti en este momento y tú no lo sabes si comes frituras varias veces por semana si te encantan los tacos la comida grasosa los antojitos si casi no tomas agua si pasas horas sentado entonces tu vesícula ya está trabajando de más imagínate esto la vesícula es como una bolsa pequeña que tienes abajo de tu hígado esa bolsa guarda un jugo especial que el cuerpo usa para deshacer la grasa de la comida como si fuera un jabón para limpiar un plato sucio el problema es que si todos los días comes grasa azúcares y comida pesada ese jugo empieza a ponerse espeso como si fuera lodo y ese lodo se queda ahí se junta y poco a poco se endurece hasta formar piedras piedras que pueden estar dentro de ti sin avisar sin dar señales sin síntomas sin que nunca sientas nada hasta que un día una de esas piedras intenta salir por un tubito muy delgado más delgado que un popote pero si la piedra ya creció más que lo que mide el popote que pasa la piedra se queda torada y cuando se atora el jugo que estaba en la vesícula ya no puede salir ese jugo se empieza a acumular la presión crece y crece la vesícula se infla como un globo a punto de reventar si no te atiendes la vesícula puede llegar a reventar dentro de tu cuerpo qué pasa si se revienta ese jugo y bacterias que contenía la vesícula se esparcen dentro de tu cuerpo se te pueden infectar varias partes y eso se puede volver muy grave y si esas bacterias llegan a tu sangre el peligro es real y tu vida puede estar en riesgo créeme no quieres llegar a ese punto qué puedes hacer para prevenirlo come menos frituras comida grasosa y chatarra toma suficiente agua todos los días come más frutas verduras y comida casera camina o muévete al menos 20 30 minutos al día si sientes dolor fuerte del lado derecho no lo ignores ve al doctor la salud es un regalo que dios nos dio y cuidarla también es una forma de honrarlo haz que esta historia le llegue a tu hija a tu hermana a tu amiga a esa persona que amas y que no sabe el daño que puede estar causando a su cuerpo porque prevenir hoy puede ahorrarle mucho dolor mañana si te interesan más consejos y casos médicos como este te recomiendo seguir al doctor antonio guttara en tiktok arroba antonio guttara donde comparte información y experiencias muy valiosas sobre salud imagen utilizada con fines ilustrativos tomada de un vídeo del doctor antonio guttara en tiktok arroba antonio guttara y basada en información respaldada por medios como very well health y estudios médicos esta versión ha sido adaptada con un estilo narrativo emocional para reflexión y conciencia el contenido es únicamente informativo y no sustituye la consulta profesional la información presentada es sólo con fines educativos y no reemplaza la valoración médica profesional ante cualquier síntoma consulta a tu doctor",
+  "segmentos": [
+   {
+    "inicio": 0.8,
+    "fin": 6.6,
+    "texto": "por favor escucha esto las piedras en la vesícula son traicioneras se quedan"
+   },
+   {
+    "inicio": 6.6,
+    "fin": 12.0,
+    "texto": "calladas durante años y cuando menos lo esperas te dan un dolor que no te deja"
+   },
+   {
+    "inicio": 12.0,
+    "fin": 17.7,
+    "texto": "ni pararte de la cama y lo peor es que ese problema puede estar dentro de ti"
+   },
+   {
+    "inicio": 17.7,
+    "fin": 21.9,
+    "texto": "en este momento y tú no lo sabes"
+   },
+   {
+    "inicio": 21.9,
+    "fin": 27.7,
+    "texto": "si comes frituras varias veces por semana si te encantan los tacos la"
+   },
+   {
+    "inicio": 27.7,
+    "fin": 34.4,
+    "texto": "comida grasosa los antojitos si casi no tomas agua si pasas horas sentado"
+   },
+   {
+    "inicio": 34.4,
+    "fin": 41.6,
+    "texto": "entonces tu vesícula ya está trabajando de más imagínate esto la vesícula es"
+   },
+   {
+    "inicio": 41.6,
+    "fin": 47.2,
+    "texto": "como una bolsa pequeña que tienes abajo de tu hígado esa bolsa guarda un jugo"
+   },
+   {
+    "inicio": 47.2,
+    "fin": 53.2,
+    "texto": "especial que el cuerpo usa para deshacer la grasa de la comida como si fuera un"
+   },
+   {
+    "inicio": 53.2,
+    "fin": 58.6,
+    "texto": "jabón para limpiar un plato sucio el problema es que si todos los días comes"
+   },
+   {
+    "inicio": 58.6,
+    "fin": 65.7,
+    "texto": "grasa azúcares y comida pesada ese jugo empieza a ponerse espeso como si fuera"
+   },
+   {
+    "inicio": 65.7,
+    "fin": 73.0,
+    "texto": "lodo y ese lodo se queda ahí se junta y poco a poco se endurece hasta formar"
+   },
+   {
+    "inicio": 73.0,
+    "fin": 79.3,
+    "texto": "piedras piedras que pueden estar dentro de ti sin avisar sin dar señales sin"
+   },
+   {
+    "inicio": 79.3,
+    "fin": 85.9,
+    "texto": "síntomas sin que nunca sientas nada hasta que un día una de esas piedras intenta"
+   },
+   {
+    "inicio": 85.9,
+    "fin": 91.3,
+    "texto": "salir por un tubito muy delgado más delgado que un popote pero si la piedra"
+   },
+   {
+    "inicio": 91.3,
+    "fin": 97.7,
+    "texto": "ya creció más que lo que mide el popote que pasa la piedra se queda torada y"
+   },
+   {
+    "inicio": 97.7,
+    "fin": 103.9,
+    "texto": "cuando se atora el jugo que estaba en la vesícula ya no puede salir ese jugo"
+   },
+   {
+    "inicio": 103.9,
+    "fin": 110.1,
+    "texto": "se empieza a acumular la presión crece y crece la vesícula se infla como un"
+   },
+   {
+    "inicio": 110.1,
+    "fin": 115.2,
+    "texto": "globo a punto de reventar si no te atiendes la vesícula puede llegar a"
+   },
+   {
+    "inicio": 115.2,
+    "fin": 121.5,
+    "texto": "reventar dentro de tu cuerpo qué pasa si se revienta ese jugo y bacterias que"
+   },
+   {
+    "inicio": 121.5,
+    "fin": 127.1,
+    "texto": "contenía la vesícula se esparcen dentro de tu cuerpo se te pueden infectar"
+   },
+   {
+    "inicio": 127.1,
+    "fin": 133.4,
+    "texto": "varias partes y eso se puede volver muy grave y si esas bacterias llegan a"
+   },
+   {
+    "inicio": 133.4,
+    "fin": 140.2,
+    "texto": "tu sangre el peligro es real y tu vida puede estar en riesgo créeme no quieres"
+   },
+   {
+    "inicio": 140.2,
+    "fin": 145.9,
+    "texto": "llegar a ese punto qué puedes hacer para prevenirlo come menos frituras comida"
+   },
+   {
+    "inicio": 145.9,
+    "fin": 151.5,
+    "texto": "grasosa y chatarra toma suficiente agua todos los días come más frutas"
+   },
+   {
+    "inicio": 151.5,
+    "fin": 158.7,
+    "texto": "verduras y comida casera camina o muévete al menos 20 30 minutos al día si"
+   },
+   {
+    "inicio": 158.7,
+    "fin": 164.7,
+    "texto": "sientes dolor fuerte del lado derecho no lo ignores ve al doctor la salud es un"
+   },
+   {
+    "inicio": 164.7,
+    "fin": 169.8,
+    "texto": "regalo que dios nos dio y cuidarla también es una forma de honrarlo"
+   },
+   {
+    "inicio": 169.8,
+    "fin": 175.8,
+    "texto": "haz que esta historia le llegue a tu hija a tu hermana a tu amiga a esa persona"
+   },
+   {
+    "inicio": 175.8,
+    "fin": 181.6,
+    "texto": "que amas y que no sabe el daño que puede estar causando a su cuerpo porque"
+   },
+   {
+    "inicio": 181.6,
+    "fin": 186.8,
+    "texto": "prevenir hoy puede ahorrarle mucho dolor mañana si te interesan más"
+   },
+   {
+    "inicio": 186.8,
+    "fin": 191.8,
+    "texto": "consejos y casos médicos como este te recomiendo seguir al doctor antonio"
+   },
+   {
+    "inicio": 191.8,
+    "fin": 197.2,
+    "texto": "guttara en tiktok arroba antonio guttara donde comparte información y"
+   },
+   {
+    "inicio": 197.2,
+    "fin": 203.2,
+    "texto": "experiencias muy valiosas sobre salud imagen utilizada con fines ilustrativos"
+   },
+   {
+    "inicio": 203.2,
+    "fin": 208.4,
+    "texto": "tomada de un vídeo del doctor antonio guttara en tiktok arroba antonio"
+   },
+   {
+    "inicio": 208.4,
+    "fin": 213.4,
+    "texto": "guttara y basada en información respaldada por medios como very well"
+   },
+   {
+    "inicio": 213.4,
+    "fin": 219.2,
+    "texto": "health y estudios médicos esta versión ha sido adaptada con un estilo narrativo"
+   },
+   {
+    "inicio": 219.2,
+    "fin": 223.9,
+    "texto": "emocional para reflexión y conciencia el contenido es únicamente"
+   },
+   {
+    "inicio": 223.9,
+    "fin": 229.7,
+    "texto": "informativo y no sustituye la consulta profesional la información presentada es"
+   },
+   {
+    "inicio": 229.7,
+    "fin": 234.1,
+    "texto": "sólo con fines educativos y no reemplaza la valoración médica"
+   },
+   {
+    "inicio": 234.1,
+    "fin": 240.0,
+    "texto": "profesional ante cualquier síntoma consulta a tu doctor"
+   }
+  ],
+  "descripcion": "¿Por qué salen piedras en la vesícula?",
+  "musica": "original sound - Primeros Auxilios – Primeros Auxilios"
+ }
+}

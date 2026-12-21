@@ -134,9 +134,9 @@ def main(a):
         for d in glob.glob(os.path.join(ROOT, "videos", "*_*")):
             if os.path.isdir(d) and d.rsplit("_", 1)[-1] not in {v["id"] for v in videos} and ids:
                 shutil.rmtree(d); print("borrado", os.path.basename(d))
-        for f in glob.glob(os.path.join(ROOT, "transcripciones", "*.json")):
-            if os.path.basename(f)[:-5] not in ids:
-                os.remove(f); print("borrada transcripción", os.path.basename(f))
+        for d in glob.glob(os.path.join(ROOT, "procesados", "*")):
+            if os.path.isdir(d) and os.path.basename(d) not in ids:
+                shutil.rmtree(d); print("borrado procesado", os.path.basename(d))
         q = os.path.join(ROOT, "pendientes", "urls.txt")
         if os.path.exists(q):
             keep = [l for l in open(q, encoding="utf-8").read().splitlines() if l.split()[:1] and l.split()[0] in ids]

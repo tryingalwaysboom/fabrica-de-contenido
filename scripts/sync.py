@@ -98,6 +98,7 @@ def main(a):
     cer = (load(a[1] if len(a) > 1 else None) or [None])[0]
     vers = load(a[2] if len(a) > 2 else None)
     names = {v["id"]: v.get("cuenta") or v["id"] for v in videos}
+    todos, videos = videos, [v for v in videos if v.get("completo")]  # al repo solo van los vídeos completos
     for v in videos:
         base = f"videos/{slug(v.get('cuenta'))}_{v['id']}"
         m = v.get("m") or {}
@@ -127,11 +128,11 @@ def main(a):
               f"# Cerebro v{c.get('version')} · {c.get('actualizado')} · {c.get('modo')}\n\n"
               f"{c.get('cambios', '')}\n\n{c.get('resumen', '')}")
     # Borrados: lo que ya no está en la app sale también del repo
-    ids = {v["id"] for v in videos}
+    ids = {v["id"] for v in todos}
     if ids:  # si la lectura vino vacía no se borra nada, por seguridad
         import shutil, glob
         for d in glob.glob(os.path.join(ROOT, "videos", "*_*")):
-            if os.path.isdir(d) and d.rsplit("_", 1)[-1] not in ids:
+            if os.path.isdir(d) and d.rsplit("_", 1)[-1] not in {v["id"] for v in videos} and ids:
                 shutil.rmtree(d); print("borrado", os.path.basename(d))
         for f in glob.glob(os.path.join(ROOT, "transcripciones", "*.json")):
             if os.path.basename(f)[:-5] not in ids:

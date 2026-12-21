@@ -1,0 +1,113 @@
+{
+ "id": "prueba1",
+ "url": "https://www.tiktok.com/@cocinaconmilagro/video/7231220345473256750",
+ "idioma": "es",
+ "modelo": "small",
+ "texto": "Y copostre para la merienda. Separamos la yema de la clara de seis huevos. Batimos las claras. Cuando hacen espuma las claras, le estaré agregando media taza de azúcar. Cuando las claras ya están a punto de letra, le agregamos las yemas una a una. Le agregamos un chorrito de vainilla y un cuarto de taza de aceite. Tamizamos taza y media de harina de trigo todo uso. Le iremos agregando media taza de leche poco a poco. Dos cucharadas de fécula de maíz, una cucharada de polvo para hornear. Taremos cocinando a 350 grados Fahrenheit por 50 minutos. Agregamos la mezcla de tres leches. Le agregamos chantilly. Por encima le ponemos un toquecito de canela. Queda delicioso, rico, rico, rico. Miren que suave, que blandito.",
+ "segmentos": [
+  {
+   "inicio": 0.0,
+   "fin": 1.8,
+   "texto": "Y copostre para la merienda."
+  },
+  {
+   "inicio": 1.8,
+   "fin": 7.0,
+   "texto": "Separamos la yema de la clara de seis huevos."
+  },
+  {
+   "inicio": 7.0,
+   "fin": 9.5,
+   "texto": "Batimos las claras."
+  },
+  {
+   "inicio": 9.5,
+   "fin": 13.1,
+   "texto": "Cuando hacen espuma las claras, le estaré agregando media taza de"
+  },
+  {
+   "inicio": 13.1,
+   "fin": 14.7,
+   "texto": "azúcar."
+  },
+  {
+   "inicio": 14.7,
+   "fin": 17.1,
+   "texto": "Cuando las claras ya están a punto de letra,"
+  },
+  {
+   "inicio": 17.1,
+   "fin": 22.1,
+   "texto": "le agregamos las yemas una a una."
+  },
+  {
+   "inicio": 22.1,
+   "fin": 27.1,
+   "texto": "Le agregamos un chorrito de vainilla y un cuarto de taza de"
+  },
+  {
+   "inicio": 27.1,
+   "fin": 28.2,
+   "texto": "aceite."
+  },
+  {
+   "inicio": 28.2,
+   "fin": 32.7,
+   "texto": "Tamizamos taza y media de harina de trigo todo uso."
+  },
+  {
+   "inicio": 32.7,
+   "fin": 37.2,
+   "texto": "Le iremos agregando media taza de leche poco a poco."
+  },
+  {
+   "inicio": 37.2,
+   "fin": 39.4,
+   "texto": "Dos cucharadas de fécula de maíz,"
+  },
+  {
+   "inicio": 39.4,
+   "fin": 43.4,
+   "texto": "una cucharada de polvo para hornear."
+  },
+  {
+   "inicio": 43.4,
+   "fin": 48.0,
+   "texto": "Taremos cocinando a 350 grados Fahrenheit por 50 minutos."
+  },
+  {
+   "inicio": 48.0,
+   "fin": 51.9,
+   "texto": "Agregamos la mezcla de tres leches."
+  },
+  {
+   "inicio": 51.9,
+   "fin": 53.5,
+   "texto": "Le agregamos chantilly."
+  },
+  {
+   "inicio": 53.5,
+   "fin": 56.3,
+   "texto": "Por encima le ponemos un toquecito de canela."
+  },
+  {
+   "inicio": 56.3,
+   "fin": 58.9,
+   "texto": "Queda delicioso, rico, rico, rico."
+  },
+  {
+   "inicio": 58.9,
+   "fin": 61.1,
+   "texto": "Miren que suave, que blandito."
+  }
+ ],
+ "descripcion": "Receta",
+ "musica": "sonido original – Cocina con Milagro",
+ "duracion": 61,
+ "tiktok": {
+  "view_count": 486400,
+  "like_count": 20400,
+  "comment_count": 111,
+  "repost_count": 4591
+ }
+}

@@ -55,7 +55,8 @@ def run(vid, url):
     for f in glob.glob(f"/tmp/{vid}.*"):
         os.remove(f)
     with yt_dlp.YoutubeDL({"format": "best[ext=mp4]/best", "outtmpl": f"/tmp/{vid}.%(ext)s",
-                           "quiet": True, "noplaylist": True}) as y:
+                           "quiet": True, "noplaylist": True, "getcomments": True,
+                           "extractor_args": {"tiktok": {"max_comments": ["300"]}}}) as y:
         info = y.extract_info(url, download=True)
     src = glob.glob(f"/tmp/{vid}.*")[0]
     dur = float(info.get("duration") or subprocess.run(
@@ -89,8 +90,12 @@ def run(vid, url):
                        "texto": " ".join(s["texto"] for s in segs), "segmentos": segs,
                        "descripcion": g("description") or "",
                        "musica": " – ".join(x for x in [g("track"), g("artist")] if x)}}
+    cs = [c for c in (info.get("comments") or []) if c.get("text")]
+    cs.sort(key=lambda c: -(c.get("like_count") or 0))
+    datos["comentarios"] = [{"texto": c["text"][:300], "likes": c.get("like_count") or 0,
+                             "respuesta": c.get("parent") not in (None, "root")} for c in cs[:120]]
     json.dump(datos, open(os.path.join(d_out, "datos.json"), "w", encoding="utf-8"), ensure_ascii=False, indent=1)
-    print("ok", vid, datos["cuenta"], len(fr), "fotogramas", len(segs), "segmentos")
+    print("ok", vid, datos["cuenta"], len(fr), "fotogramas", len(segs), "segmentos", len(datos["comentarios"]), "comentarios")
 
 
 def main():

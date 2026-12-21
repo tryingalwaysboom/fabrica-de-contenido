@@ -1,0 +1,210 @@
+{
+ "id": "vmxxsnkxi10",
+ "url": "https://vm.tiktok.com/YGWaDdP2R/",
+ "cuenta": "@aventurasen1minuto",
+ "duracion": 72.0,
+ "ancho": 720,
+ "alto": 1280,
+ "frames": 243,
+ "paso": 0.3,
+ "hojas": [
+  {
+   "file": "hoja-01.jpg",
+   "desde": 0.0,
+   "hasta": 4.5
+  },
+  {
+   "file": "hoja-02.jpg",
+   "desde": 4.8,
+   "hasta": 9.3
+  },
+  {
+   "file": "hoja-03.jpg",
+   "desde": 9.6,
+   "hasta": 14.1
+  },
+  {
+   "file": "hoja-04.jpg",
+   "desde": 14.4,
+   "hasta": 18.9
+  },
+  {
+   "file": "hoja-05.jpg",
+   "desde": 19.2,
+   "hasta": 23.7
+  },
+  {
+   "file": "hoja-06.jpg",
+   "desde": 24.0,
+   "hasta": 28.5
+  },
+  {
+   "file": "hoja-07.jpg",
+   "desde": 28.8,
+   "hasta": 33.3
+  },
+  {
+   "file": "hoja-08.jpg",
+   "desde": 33.6,
+   "hasta": 38.1
+  },
+  {
+   "file": "hoja-09.jpg",
+   "desde": 38.4,
+   "hasta": 42.9
+  },
+  {
+   "file": "hoja-10.jpg",
+   "desde": 43.2,
+   "hasta": 47.7
+  },
+  {
+   "file": "hoja-11.jpg",
+   "desde": 48.0,
+   "hasta": 52.5
+  },
+  {
+   "file": "hoja-12.jpg",
+   "desde": 52.8,
+   "hasta": 57.3
+  },
+  {
+   "file": "hoja-13.jpg",
+   "desde": 57.6,
+   "hasta": 62.1
+  },
+  {
+   "file": "hoja-14.jpg",
+   "desde": 62.4,
+   "hasta": 66.9
+  },
+  {
+   "file": "hoja-15.jpg",
+   "desde": 67.2,
+   "hasta": 71.7
+  },
+  {
+   "file": "hoja-16.jpg",
+   "desde": 72.0,
+   "hasta": 72.6
+  }
+ ],
+ "portada": "portada.jpg",
+ "m": {
+  "vistas": 3600000,
+  "likes": 179800,
+  "coment": 178,
+  "compart": 2513,
+  "guard": 10953
+ },
+ "audio": {
+  "url": "https://vm.tiktok.com/YGWaDdP2R/",
+  "idioma": "es",
+  "modelo": "small",
+  "texto": "Le quitó las ruedas de acero a un tren. Le puso neumáticos de goma y le dijo a su jefe, ahora todos podrán dormir. El jefe mira a los neumáticos, querrás decir, descansar en paz. Cada noche, las ruedas de acero chirrían tan fuerte que los pasajeros se bajan a dormir en el piso de la estación. Así que el jefe le deja hacer un viaje, pero si un solo pasajero se despierta, el conductor del tren de acero se queda con su puesto. Ese conductor le tira un inflador para su primer pinchazo, pero él solo mete un aro de madera dentro de cada neumático. Salen los dos trenes, y el de acero chilla tan fuerte que los pasajeros se tapan los oídos con pan, pero en el de neumáticos todos roncan, mientras el jefe camina de puntillas revisándoles los párpados. Entonces el conductor del tren de acero toca el silbato, un bebé abre un ojo y lo vuelve a cerrar. De pronto, un neumático se desinfla, el tren se inclina y el jefe está tan seguro de que se van a despertar que saca una carta de despido. Ya le pongo tu nombre. Pero el aro de madera lo sostiene. Nadie se despierta. Entonces el otro conductor señala el neumático desinflado y agita una almohada. Mira, este también se durmió. Pero está tan ocupado con su almohada que no ve el derrumbe que tapa las dos vías. ¿Y cómo frenas un tren sin despertar a un bebé? Los dos conductores frenan a fondo. Las ruedas de acero se bloquean y patinan como calcetines en piso en cerrado, pero la goma se agarra como unos tenis, tres veces más fuerte. Así que el tren de neumáticos se detiene justo a tiempo, con el bebé aún dormido, mientras el de acero sigue de largo hasta el lago.",
+  "segmentos": [
+   {
+    "inicio": 0.0,
+    "fin": 3.8,
+    "texto": "Le quitó las ruedas de acero a un tren. Le puso neumáticos de goma y le dijo a su jefe,"
+   },
+   {
+    "inicio": 3.8,
+    "fin": 7.6,
+    "texto": "ahora todos podrán dormir. El jefe mira a los neumáticos, querrás decir, descansar"
+   },
+   {
+    "inicio": 7.6,
+    "fin": 11.8,
+    "texto": "en paz. Cada noche, las ruedas de acero chirrían tan fuerte que los pasajeros se bajan a dormir"
+   },
+   {
+    "inicio": 11.8,
+    "fin": 15.6,
+    "texto": "en el piso de la estación. Así que el jefe le deja hacer un viaje, pero si un solo pasajero"
+   },
+   {
+    "inicio": 15.6,
+    "fin": 19.4,
+    "texto": "se despierta, el conductor del tren de acero se queda con su puesto. Ese conductor le tira"
+   },
+   {
+    "inicio": 19.4,
+    "fin": 23.1,
+    "texto": "un inflador para su primer pinchazo, pero él solo mete un aro de madera dentro de"
+   },
+   {
+    "inicio": 23.1,
+    "fin": 25.5,
+    "texto": "cada neumático. Salen los dos trenes, y el de acero"
+   },
+   {
+    "inicio": 25.5,
+    "fin": 29.2,
+    "texto": "chilla tan fuerte que los pasajeros se tapan los oídos con pan, pero en el de neumáticos"
+   },
+   {
+    "inicio": 29.2,
+    "fin": 32.6,
+    "texto": "todos roncan, mientras el jefe camina de puntillas revisándoles los párpados."
+   },
+   {
+    "inicio": 32.6,
+    "fin": 36.9,
+    "texto": "Entonces el conductor del tren de acero toca el silbato, un bebé abre un ojo y lo vuelve a cerrar."
+   },
+   {
+    "inicio": 36.9,
+    "fin": 40.4,
+    "texto": "De pronto, un neumático se desinfla, el tren se inclina y el jefe está tan"
+   },
+   {
+    "inicio": 40.4,
+    "fin": 43.8,
+    "texto": "seguro de que se van a despertar que saca una carta de despido. Ya le pongo tu nombre."
+   },
+   {
+    "inicio": 43.8,
+    "fin": 47.6,
+    "texto": "Pero el aro de madera lo sostiene. Nadie se despierta. Entonces el otro conductor"
+   },
+   {
+    "inicio": 47.6,
+    "fin": 51.4,
+    "texto": "señala el neumático desinflado y agita una almohada. Mira, este también se durmió."
+   },
+   {
+    "inicio": 51.4,
+    "fin": 55.7,
+    "texto": "Pero está tan ocupado con su almohada que no ve el derrumbe que tapa las dos vías."
+   },
+   {
+    "inicio": 55.7,
+    "fin": 60.1,
+    "texto": "¿Y cómo frenas un tren sin despertar a un bebé? Los dos conductores frenan a fondo."
+   },
+   {
+    "inicio": 60.1,
+    "fin": 63.2,
+    "texto": "Las ruedas de acero se bloquean y patinan como calcetines en piso en cerrado,"
+   },
+   {
+    "inicio": 63.2,
+    "fin": 66.0,
+    "texto": "pero la goma se agarra como unos tenis, tres veces más fuerte."
+   },
+   {
+    "inicio": 66.0,
+    "fin": 68.4,
+    "texto": "Así que el tren de neumáticos se detiene justo a tiempo,"
+   },
+   {
+    "inicio": 68.4,
+    "fin": 71.7,
+    "texto": "con el bebé aún dormido, mientras el de acero sigue de largo hasta el lago."
+   }
+  ],
+  "descripcion": "Le puso neumáticos a un tren para que los pasajeros pudieran dormir… y el día de la prueba pasó esto 😳🚂 ¿En cuál viajarías tú? 👇 #curiosidades #trenes #datoscuriosos #animacion #fyp",
+  "musica": "som original - Aventuras en 1 minuto – Aventuras en 1 minuto"
+ }
+}

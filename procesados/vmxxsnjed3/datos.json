@@ -1,0 +1,310 @@
+{
+ "id": "vmxxsnjed3",
+ "url": "https://vm.tiktok.com/YGWaDdmaC/",
+ "cuenta": "@ayy_bebaa",
+ "duracion": 94.0,
+ "ancho": 1080,
+ "alto": 1920,
+ "frames": 316,
+ "paso": 0.3,
+ "hojas": [
+  {
+   "file": "hoja-01.jpg",
+   "desde": 0.0,
+   "hasta": 4.5
+  },
+  {
+   "file": "hoja-02.jpg",
+   "desde": 4.8,
+   "hasta": 9.3
+  },
+  {
+   "file": "hoja-03.jpg",
+   "desde": 9.6,
+   "hasta": 14.1
+  },
+  {
+   "file": "hoja-04.jpg",
+   "desde": 14.4,
+   "hasta": 18.9
+  },
+  {
+   "file": "hoja-05.jpg",
+   "desde": 19.2,
+   "hasta": 23.7
+  },
+  {
+   "file": "hoja-06.jpg",
+   "desde": 24.0,
+   "hasta": 28.5
+  },
+  {
+   "file": "hoja-07.jpg",
+   "desde": 28.8,
+   "hasta": 33.3
+  },
+  {
+   "file": "hoja-08.jpg",
+   "desde": 33.6,
+   "hasta": 38.1
+  },
+  {
+   "file": "hoja-09.jpg",
+   "desde": 38.4,
+   "hasta": 42.9
+  },
+  {
+   "file": "hoja-10.jpg",
+   "desde": 43.2,
+   "hasta": 47.7
+  },
+  {
+   "file": "hoja-11.jpg",
+   "desde": 48.0,
+   "hasta": 52.5
+  },
+  {
+   "file": "hoja-12.jpg",
+   "desde": 52.8,
+   "hasta": 57.3
+  },
+  {
+   "file": "hoja-13.jpg",
+   "desde": 57.6,
+   "hasta": 62.1
+  },
+  {
+   "file": "hoja-14.jpg",
+   "desde": 62.4,
+   "hasta": 66.9
+  },
+  {
+   "file": "hoja-15.jpg",
+   "desde": 67.2,
+   "hasta": 71.7
+  },
+  {
+   "file": "hoja-16.jpg",
+   "desde": 72.0,
+   "hasta": 76.5
+  },
+  {
+   "file": "hoja-17.jpg",
+   "desde": 76.8,
+   "hasta": 81.3
+  },
+  {
+   "file": "hoja-18.jpg",
+   "desde": 81.6,
+   "hasta": 86.1
+  },
+  {
+   "file": "hoja-19.jpg",
+   "desde": 86.4,
+   "hasta": 90.9
+  },
+  {
+   "file": "hoja-20.jpg",
+   "desde": 91.2,
+   "hasta": 94.5
+  }
+ ],
+ "portada": "portada.jpg",
+ "m": {
+  "vistas": 20300000,
+  "likes": 1600000,
+  "coment": 6582,
+  "compart": 45000,
+  "guard": 198817
+ },
+ "audio": {
+  "url": "https://vm.tiktok.com/YGWaDdmaC/",
+  "idioma": "es",
+  "modelo": "small",
+  "texto": "Ese hundidito en tu cadera no se quita con sentadillas. A cien, a mil y ahí sigue. Entonces, ¿de qué es? Se llaman hip dips. Los hundiditos que se marcan entre tu cadera y tu muslo. Y para entenderlos, beba, hay que apagar la piel. Arriba está el borde de tu pelvis. Ese que sientes cuando te pones las manos en la cintura. Y más abajo, el hueso del muslo. Agárrate. No es recto. Parece un 7. La esquina de ese 7 se sale hacia afuera. Y entre los dos huesos queda un espacio. Es como una cobija sobre dos sillas. Justo en medio se hunde. ¿No me crees? Baja la mano por tu costado. Ese bulto duro, arriba del muslo, es la esquina del 7. Y ese espacio lo tenemos todas, beba. En una se nota más y en otras menos. Depende de tus huesos y de cómo se acomodan encima tu músculo y tu grasa. Y las sentadillas te ponen fuertísima. Y quizá lo suavicen un poquito. Pero por más que rellenes la cobija, las sillas no se mueven. Para borrarlo tendrías que cambiar de esqueleto. Además, Hip Tips ni siquiera es un nombre médico. Esa etiqueta nació en las redes. Y no dice nada, pero nada de si está sana o en forma. ¿Sabes cómo más les dicen? Caderas de violín. Y a un violín, bebé, nadie le quiere borrar las curvas. Sígueme y hacemos las pases con el cuerpo. Y cuéntame, ¿qué otra cosita tuya quieres entender?",
+  "segmentos": [
+   {
+    "inicio": 0.0,
+    "fin": 3.7,
+    "texto": "Ese hundidito en tu cadera no se quita con sentadillas."
+   },
+   {
+    "inicio": 3.7,
+    "fin": 6.9,
+    "texto": "A cien, a mil y ahí sigue."
+   },
+   {
+    "inicio": 6.9,
+    "fin": 9.2,
+    "texto": "Entonces, ¿de qué es?"
+   },
+   {
+    "inicio": 9.2,
+    "fin": 10.9,
+    "texto": "Se llaman hip dips."
+   },
+   {
+    "inicio": 10.9,
+    "fin": 14.2,
+    "texto": "Los hundiditos que se marcan entre tu cadera y tu muslo."
+   },
+   {
+    "inicio": 14.2,
+    "fin": 18.1,
+    "texto": "Y para entenderlos, beba, hay que apagar la piel."
+   },
+   {
+    "inicio": 18.1,
+    "fin": 20.6,
+    "texto": "Arriba está el borde de tu pelvis."
+   },
+   {
+    "inicio": 20.6,
+    "fin": 23.6,
+    "texto": "Ese que sientes cuando te pones las manos en la cintura."
+   },
+   {
+    "inicio": 23.6,
+    "fin": 26.2,
+    "texto": "Y más abajo, el hueso del muslo."
+   },
+   {
+    "inicio": 26.2,
+    "fin": 27.0,
+    "texto": "Agárrate."
+   },
+   {
+    "inicio": 27.0,
+    "fin": 28.3,
+    "texto": "No es recto."
+   },
+   {
+    "inicio": 28.3,
+    "fin": 29.7,
+    "texto": "Parece un 7."
+   },
+   {
+    "inicio": 29.8,
+    "fin": 32.6,
+    "texto": "La esquina de ese 7 se sale hacia afuera."
+   },
+   {
+    "inicio": 32.6,
+    "fin": 35.2,
+    "texto": "Y entre los dos huesos queda un espacio."
+   },
+   {
+    "inicio": 35.2,
+    "fin": 37.6,
+    "texto": "Es como una cobija sobre dos sillas."
+   },
+   {
+    "inicio": 37.6,
+    "fin": 39.9,
+    "texto": "Justo en medio se hunde."
+   },
+   {
+    "inicio": 39.9,
+    "fin": 41.0,
+    "texto": "¿No me crees?"
+   },
+   {
+    "inicio": 41.0,
+    "fin": 42.8,
+    "texto": "Baja la mano por tu costado."
+   },
+   {
+    "inicio": 42.8,
+    "fin": 46.9,
+    "texto": "Ese bulto duro, arriba del muslo, es la esquina del 7."
+   },
+   {
+    "inicio": 46.9,
+    "fin": 49.7,
+    "texto": "Y ese espacio lo tenemos todas, beba."
+   },
+   {
+    "inicio": 49.7,
+    "fin": 52.5,
+    "texto": "En una se nota más y en otras menos."
+   },
+   {
+    "inicio": 52.5,
+    "fin": 55.8,
+    "texto": "Depende de tus huesos y de cómo se acomodan encima tu"
+   },
+   {
+    "inicio": 55.8,
+    "fin": 57.5,
+    "texto": "músculo y tu grasa."
+   },
+   {
+    "inicio": 57.6,
+    "fin": 60.5,
+    "texto": "Y las sentadillas te ponen fuertísima."
+   },
+   {
+    "inicio": 60.5,
+    "fin": 62.5,
+    "texto": "Y quizá lo suavicen un poquito."
+   },
+   {
+    "inicio": 62.5,
+    "fin": 64.9,
+    "texto": "Pero por más que rellenes la cobija,"
+   },
+   {
+    "inicio": 64.9,
+    "fin": 67.6,
+    "texto": "las sillas no se mueven."
+   },
+   {
+    "inicio": 67.6,
+    "fin": 70.6,
+    "texto": "Para borrarlo tendrías que cambiar de esqueleto."
+   },
+   {
+    "inicio": 70.6,
+    "fin": 74.1,
+    "texto": "Además, Hip Tips ni siquiera es un nombre médico."
+   },
+   {
+    "inicio": 74.1,
+    "fin": 76.4,
+    "texto": "Esa etiqueta nació en las redes."
+   },
+   {
+    "inicio": 76.4,
+    "fin": 80.9,
+    "texto": "Y no dice nada, pero nada de si está sana o en forma."
+   },
+   {
+    "inicio": 80.9,
+    "fin": 82.7,
+    "texto": "¿Sabes cómo más les dicen?"
+   },
+   {
+    "inicio": 82.7,
+    "fin": 84.3,
+    "texto": "Caderas de violín."
+   },
+   {
+    "inicio": 84.3,
+    "fin": 87.9,
+    "texto": "Y a un violín, bebé, nadie le quiere borrar las curvas."
+   },
+   {
+    "inicio": 87.9,
+    "fin": 90.7,
+    "texto": "Sígueme y hacemos las pases con el cuerpo."
+   },
+   {
+    "inicio": 90.7,
+    "fin": 95.0,
+    "texto": "Y cuéntame, ¿qué otra cosita tuya quieres entender?"
+   }
+  ],
+  "descripcion": "Tú tienes ese Hundidito beba?.. #cintura #girls #belleza #tips #aprende ",
+  "musica": "sonido original – EspecialistasEnBelleza"
+ }
+}

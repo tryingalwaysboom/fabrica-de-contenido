@@ -1,0 +1,200 @@
+{
+ "id": "vmxxsnlb812",
+ "url": "https://vm.tiktok.com/YGWntKvHR/",
+ "cuenta": "@ampliatum",
+ "duracion": 49.0,
+ "ancho": 1080,
+ "alto": 1920,
+ "frames": 166,
+ "paso": 0.3,
+ "hojas": [
+  {
+   "file": "hoja-01.jpg",
+   "desde": 0.0,
+   "hasta": 4.5
+  },
+  {
+   "file": "hoja-02.jpg",
+   "desde": 4.8,
+   "hasta": 9.3
+  },
+  {
+   "file": "hoja-03.jpg",
+   "desde": 9.6,
+   "hasta": 14.1
+  },
+  {
+   "file": "hoja-04.jpg",
+   "desde": 14.4,
+   "hasta": 18.9
+  },
+  {
+   "file": "hoja-05.jpg",
+   "desde": 19.2,
+   "hasta": 23.7
+  },
+  {
+   "file": "hoja-06.jpg",
+   "desde": 24.0,
+   "hasta": 28.5
+  },
+  {
+   "file": "hoja-07.jpg",
+   "desde": 28.8,
+   "hasta": 33.3
+  },
+  {
+   "file": "hoja-08.jpg",
+   "desde": 33.6,
+   "hasta": 38.1
+  },
+  {
+   "file": "hoja-09.jpg",
+   "desde": 38.4,
+   "hasta": 42.9
+  },
+  {
+   "file": "hoja-10.jpg",
+   "desde": 43.2,
+   "hasta": 47.7
+  },
+  {
+   "file": "hoja-11.jpg",
+   "desde": 48.0,
+   "hasta": 49.5
+  }
+ ],
+ "portada": "portada.jpg",
+ "m": {
+  "vistas": 2800000,
+  "likes": 223800,
+  "coment": 1605,
+  "compart": 44200,
+  "guard": 13434
+ },
+ "audio": {
+  "url": "https://vm.tiktok.com/YGWntKvHR/",
+  "idioma": "es",
+  "modelo": "small",
+  "texto": "¿Por qué el feo de tu grupo liga más que tú? Todos dicen que tú eres más guapo. Y ese es tu problema. Tu amigo le parece feo a la mayoría. Y eso le ayuda a ligar. Te lo explico con un estudio. En una app de citas, los hombres votaban las fotos de las mujeres diciendo si eran guapas o feas. Analizaron a 43.000 mujeres y miraron cuántos mensajes recibía cada una. Las guapísimas tenían muchos mensajes. Las guapas tenían menos mensajes. Pero aquí está lo extraño. Las feas tenían más mensajes. La app lo explicó con esta teoría. Si ves a alguien guapo, piensas que ya tendrá una cola de gente detrás. Y no le escribes. El siguiente piensa lo mismo que tú y tampoco escribe. Ese eres tú. Todos te ven guapo y pocos se atreven a ligar contigo. Si te gusta el feo, piensas que no tiene a nadie detrás y le escribes. Así que no liga aunque sea feo. Liga porque es feo. Enviáselo a ese amigo que liga más que tú.",
+  "segmentos": [
+   {
+    "inicio": 0.0,
+    "fin": 2.2,
+    "texto": "¿Por qué el feo de tu grupo liga más que tú?"
+   },
+   {
+    "inicio": 2.2,
+    "fin": 3.9,
+    "texto": "Todos dicen que tú eres más guapo."
+   },
+   {
+    "inicio": 3.9,
+    "fin": 5.4,
+    "texto": "Y ese es tu problema."
+   },
+   {
+    "inicio": 5.4,
+    "fin": 7.2,
+    "texto": "Tu amigo le parece feo a la mayoría."
+   },
+   {
+    "inicio": 7.2,
+    "fin": 8.7,
+    "texto": "Y eso le ayuda a ligar."
+   },
+   {
+    "inicio": 8.7,
+    "fin": 9.9,
+    "texto": "Te lo explico con un estudio."
+   },
+   {
+    "inicio": 9.9,
+    "fin": 13.9,
+    "texto": "En una app de citas, los hombres votaban las fotos de las mujeres diciendo si eran"
+   },
+   {
+    "inicio": 13.9,
+    "fin": 15.0,
+    "texto": "guapas o feas."
+   },
+   {
+    "inicio": 15.0,
+    "fin": 19.7,
+    "texto": "Analizaron a 43.000 mujeres y miraron cuántos mensajes recibía cada una."
+   },
+   {
+    "inicio": 19.7,
+    "fin": 22.0,
+    "texto": "Las guapísimas tenían muchos mensajes."
+   },
+   {
+    "inicio": 22.0,
+    "fin": 24.0,
+    "texto": "Las guapas tenían menos mensajes."
+   },
+   {
+    "inicio": 24.0,
+    "fin": 25.3,
+    "texto": "Pero aquí está lo extraño."
+   },
+   {
+    "inicio": 25.3,
+    "fin": 27.7,
+    "texto": "Las feas tenían más mensajes."
+   },
+   {
+    "inicio": 27.7,
+    "fin": 29.6,
+    "texto": "La app lo explicó con esta teoría."
+   },
+   {
+    "inicio": 29.6,
+    "fin": 33.0,
+    "texto": "Si ves a alguien guapo, piensas que ya tendrá una cola de gente detrás."
+   },
+   {
+    "inicio": 33.0,
+    "fin": 33.9,
+    "texto": "Y no le escribes."
+   },
+   {
+    "inicio": 33.9,
+    "fin": 36.8,
+    "texto": "El siguiente piensa lo mismo que tú y tampoco escribe."
+   },
+   {
+    "inicio": 36.8,
+    "fin": 37.8,
+    "texto": "Ese eres tú."
+   },
+   {
+    "inicio": 37.8,
+    "fin": 40.7,
+    "texto": "Todos te ven guapo y pocos se atreven a ligar contigo."
+   },
+   {
+    "inicio": 40.7,
+    "fin": 44.3,
+    "texto": "Si te gusta el feo, piensas que no tiene a nadie detrás y le escribes."
+   },
+   {
+    "inicio": 44.3,
+    "fin": 46.2,
+    "texto": "Así que no liga aunque sea feo."
+   },
+   {
+    "inicio": 46.2,
+    "fin": 47.8,
+    "texto": "Liga porque es feo."
+   },
+   {
+    "inicio": 47.8,
+    "fin": 49.8,
+    "texto": "Enviáselo a ese amigo que liga más que tú."
+   }
+  ],
+  "descripcion": "¿Por qué los feos ligan más? Te lo explico con este estudio 📊🤓 El análisis es de 43.000 mujeres heterosexuales de 20 a 27 años, publicado en el blog de la propia app OkCupid y sin revisión por pares. El porqué es su hipótesis. Envíaselo a ese amigo que liga más que tú 📲 #ligar #appsdecitas #okcupid #psicologia",
+  "musica": "original sound – Ampliatum | Vídeos con IA"
+ }
+}

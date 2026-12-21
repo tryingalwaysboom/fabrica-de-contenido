@@ -33,7 +33,7 @@ def load(path):
     for r in rows:
         if "data" in r and isinstance(r["data"], dict):
             out.append({"id": r.get("id"), **r["data"]})
-        elif r.get("exists") is False or "docs" in r:
+        elif "exists" in r or "docs" in r or "nextCursor" in r:
             continue
         else:
             out.append(r)

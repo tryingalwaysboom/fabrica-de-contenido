@@ -1,0 +1,68 @@
+# Audio
+Música: sonido original - Gelo Roblox – Gelo Roblox
+
+Descripción: #ROBLOX #ROBLOXSHORTS
+
+- **0s** En este pueblo, sólo hay niños.
+- **1.6s** El chofer del autobús maneja parado en el asiento.
+- **4s** El doctor te vacuna con una jeringa de juguete,
+- **6.2s** la policía patrulla intriciclo.
+- **7.7s** Y en la escuela, todo el día es recreo.
+- **9.8s** El alcalde lleva una corona de cartón, dice que tiene 8 años.
+- **13.1s** Y al que cumple 13, esa noche viene el bebé y se lo lleva.
+- **15.9s** Un bebé gigante en pañales con chupete.
+- **18.1s** Y cuando llora suena como un trueno.
+- **19.8s** Yo llegué un viernes solo en el último autobús.
+- **22s** Con mi computadora, para jugar Roblox como todos los días,
+- **24.7s** el alcalde me miró de abajo arriba.
+- **26.4s** ¡Eres muy alto! ¿Cuántos años tienes?
+- **28.9s** Muchos más que 13.
+- **30.2s** El policía se cayó del triciclo.
+- **31.8s** Esa noche todo el pueblo esperó el trueno.
+- **33.6s** No sonó, pero al otro día nadie quería jugar conmigo.
+- **36s** Me decían el grandote.
+- **37.2s** El sábado Mateo cumplió 13.
+- **38.8s** Esa noche sonó el trueno.
+- **40s** Y a la mañana, sólo quedaba su gorro de cumpleaños.
+- **42.6s** El alcalde juntó al pueblo.
+- **44s** El bebé se equivocó de casa.
+- **45.9s** El grande es él.
+- **47.1s** Esta noche se queda en la plaza.
+- **49s** A media noche sonó el trueno.
+- **50.2s** Y detrás de la alcaldía, asomó una cabeza enorme pelada
+- **53s** con un chupete del tamaño de una puerta.
+- **54.8s** Me olfateó de arriba abajo.
+- **56.1s** Vi a mi computadora, con el juego abierto.
+- **57.8s** Y puso cara de no entender.
+- **59s** Nunca había visto a un grande jugando.
+- **60.9s** Me llevó a su cuarto gigante detrás del bosque.
+- **63s** Ahí estaban todos los desaparecidos jugando a las escondidas.
+- **65.6s** Bueno, intentando, porque el bebé contaba así.
+- **68s** Uno, dos, muchos.
+- **71.2s** Y salía a buscar.
+- **72.2s** Nadie llegaba a esconderse.
+- **73.7s** Cuando era chiquito, le dijeron que los grandes se pasan
+- **75.9s** el día estudiando.
+- **76.8s** Le pareció horrible.
+- **77.7s** Juró no crecer nunca.
+- **79s** Y se llevaba a los que cumplían 13 para salvarlos de estudiar.
+- **81.8s** Le conté que yo estudié un montón.
+- **83.4s** Y sigo jugando todos los días.
+- **84.8s** Y esa noche le enseñé a contar hasta 10.
+- **86.8s** Cuando llegó al 10, aplaudió tan fuerte que se despertó
+- **89.3s** todo el pueblo.
+- **90.1s** Por fin pudo jugar a las escondidas de verdad.
+- **92.4s** A la mañana el bebé devolvió a todos y el alcalde gritó.
+- **95s** Fuera de mi pueblo.
+- **96.3s** Pero le salió una voz de señor.
+- **97.8s** Y de la cara se le despegó una cinta.
+- **99.4s** Debajo tenía un bigote enorme.
+- **100.9s** No tenía 8 años, tenía 40.
+- **102.6s** Se disfrazó de niño para no trabajar nunca.
+- **104.7s** Hoy en la escuela hay clases y recreó.
+- **106.8s** El bebé ya cuenta hasta 100.
+- **108.2s** Y el alcalde volvió a primer grado.
+- **110s** Y su compañero de banco es el bebé.
+- **111.9s** Dale like y suscríbete.
+- **113.1s** Y haz la tarea.
+- **113.9s** El bebé ya la hizo.

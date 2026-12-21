@@ -1,0 +1,62 @@
+# Audio
+Música: sonido original - Gelo Roblox – Gelo Roblox
+
+Descripción: EN ESTE PUEBLO, SI PERDONAS A ALGUIEN DE VERDAD, TE OLVIDAS DE LO QUE TE HIZO!!!
+
+- **0s** En este pueblo, si perdonas a alguien de verdad, te olvidas de lo que te hizo para siempre.
+- **3.6s** El que pidió perdón sigue acordándose.
+- **5.6s** Por eso, en la heladería, siempre hay alguien que pregunta, ¿cómo se me cayó el helado?
+- **9s** Y el alcalde pide perdón todos los lunes por el mismo pozo de la calle.
+- **12.3s** Perdón, pueblo querido.
+- **13.6s** Todos lo perdonan y el pozo sigue ahí.
+- **15.5s** Nos mudamos un lunes y nadie nos avisó.
+- **17.3s** El primer día conocía a Bruno.
+- **18.5s** Vivía al lado.
+- **19.2s** Desde ese día, hicimos todo juntos y empezamos a armar un invento para la feria del pueblo.
+- **23s** Una bici que vuela.
+- **23.9s** La feria la ganaba siempre todo.
+- **25.3s** El sobrino del alcalde tenía siete trofeos.
+- **27.3s** Desde aquí.
+- **31.7s** Trabajamos tres meses.
+- **32.8s** En mi garaje, todas las tardes, faltaban tres días para la feria cuando Bruno llegó
+- **36.5s** y me pidió que me sentara.
+- **37.6s** Me dijo que le había mostrado nuestros planos a alguien.
+- **39.8s** No me dijo a quién.
+- **40.7s** Me juró que estaba arrepentido, que no quería presentar el invento escondiéndome nada.
+- **44s** Lloraba, me agarraba las manos.
+- **45.5s** Yo pensé en los tres meses.
+- **46.8s** En las tardes en el garaje, en la bici, casi terminada.
+- **49.2s** Y le dije que lo perdonaba.
+- **50.4s** Espereó olvidarme.
+- **51.2s** Bruno se secó la cara, me abrazó y me preguntó qué íbamos a comer.
+- **54.1s** Yo me acordaba de cada palabra.
+- **55.5s** Pensé que a lo mejor tardaba un poco.
+- **57s** Bruno fue al baño y dejó su walkie-talkie arriba de la mesa.
+- **59.8s** Y se escuchó una voz.
+- **63.2s** Y antes de que se apagara, otra vez.
+- **64.8s** Esta vez, espera unos días antes de buscarme.
+- **67.5s** Casi lo arruinas en su cumpleaños.
+- **69.5s** Esta vez, lo escuché en mi cabeza una y otra vez.
+- **72.1s** En el refrigerador había una foto de mi cumpleaños.
+- **74.2s** Yo, en el medio, con la torta.
+- **75.7s** Bruno de un lado y Toto del otro con la mano en mi hombro.
+- **78.5s** Me acordaba de la fiesta.
+- **79.5s** De los regalos, del sabor del chocolate.
+- **81.3s** Pero no me acordaba de lo que había pasado antes, entonces entendí.
+- **84.1s** No era la primera vez.
+- **85.1s** Yo ya lo había perdonado y me había olvidado.
+- **87s** Bruno no me pedía perdón porque estaba arrepentido.
+- **89.1s** Me pedía perdón para que me olvidara.
+- **90.9s** Bruno salió del baño.
+- **91.9s** Me vio con el walkie en la mano y se quedó quieto en la puerta.
+- **94.5s** ¿No me perdonaste?
+- **95.8s** Fue la primera vez en toda la tarde que parecía asustado.
+- **98.2s** Dejé el walkie en la mesa justo donde estaba.
+- **100.3s** Y lo miré con toda la calma que pude.
+- **101.9s** Perdonar que Bruno me miró un rato largo.
+- **103.8s** Después sonrió y me abrazó.
+- **105.3s** Sentí su corazón, la tía rapidísimo.
+- **107.2s** Esta vez el que fingía era yo.
+- **108.6s** Faltan tres días para la feria.
+- **109.9s** Toto va a estar al lado mío en el escenario.
+- **111.6s** ¿Y los dos creen que me olvidé?

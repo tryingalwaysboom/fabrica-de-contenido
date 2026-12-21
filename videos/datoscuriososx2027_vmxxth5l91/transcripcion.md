@@ -1,0 +1,79 @@
+# Audio
+Música: sonido original - Datos curiosos – Datos curiosos
+
+Descripción: Cuando duermes a tu perro, casi siempre se le quedan los ojos abiertos. Y no es porque te mire. Envíaselo a quien ama a los animales 🐶   #perros #veterinaria #mascotas #datoscuriosos #eutanasia
+
+- **0s** Cuando duermes a tu perro, casi siempre se le quedan los ojos abiertos.
+- **4s** Y no, no es porque te esté mirando.
+- **6.5s** Lo que siente en esos últimos minutos es muy distinto a lo que imaginas.
+- **10.8s** Los veterinarios lo hacen siempre igual, con doce inyecciones y en este orden.
+- **15.8s** Pero antes, lo que más les duele a los dueños.
+- **18.9s** ¿Tu perro sabe lo que va a pasar?
+- **21.1s** No.
+- **21.9s** Un perro no entiende qué es la muerte, ni sabe qué es una aguja.
+- **25.9s** Lo que sí lee y muy bien es tu cara y tu voz.
+- **29.8s** Hay estudios que muestran que un perro sabe si estás triste solo con mirarte y escucharte.
+- **34.7s** Por eso, si tú lloras, él se pone nervioso, aunque no sepa por qué.
+- **39.4s** La primera inyección es un sedante y va debajo de la piel, como una vacuna.
+- **43.8s** En unos minutos, sus patas se aflojan, su cabeza pesa y se tumba.
+- **48.2s** Es como cuando a ti te ponen anestesia para una operación.
+- **51.2s** Cuentas hasta tres y ya no estás.
+- **53.6s** Su cola deja de moverse y su respiración se vuelve lenta y profunda, como en una siesta.
+- **59.6s** A partir de aquí, tu perro está tan dormido que casi no siente nada.
+- **63.8s** Entonces, el veterinario le rasura un cuadradito de pelo en la pata.
+- **67.6s** Ahí, debajo de la piel, busca una vena.
+- **70.5s** Un tubito por donde la sangre viaja directo al corazón y prepara la segunda jeringa.
+- **75.8s** Muchas veces, el líquido es de un color raro, rosa o azul.
+- **79.8s** No es por nada mágico.
+- **81s** Lo pintan para que nadie lo confunda con otra medicina.
+- **84.2s** Ese líquido es de la misma familia que las anestesias que se usaban para operar,
+- **88.3s** pero en muchísima más cantidad.
+- **90.5s** Entra en la vena y en unos segundos llega el corazón.
+- **93.6s** Y el corazón, sin saberlo, lo bombea directo al cerebro.
+- **97.4s** Entonces, el cerebro se apaga como una casa en la que van bajando los interruptores.
+- **101.8s** Uno por uno.
+- **103s** Primero se apaga lo que piensa y lo que siente.
+- **105.6s** Tu perro pierde el conocimiento en segundos.
+- **108.2s** Él no nota nada.
+- **109.4s** Para él, es como quedarse dormido en tus piernas.
+- **112.4s** Luego se apaga el centro que manda respirar,
+- **114.7s** una zona chiquita en la base del cerebro.
+- **117.1s** Sin esa orden, su pecho deja de subir y bajar.
+- **120.2s** Y el corazón, que es el músculo más terco del cuerpo,
+- **123.4s** sigue latiendo un poco más, él solo.
+- **126.1s** Pero sin aire no le llega oxígeno
+- **127.9s** y en un par de minutos también se detiene.
+- **130.6s** El veterinario le pone el estetoscopio en el pecho.
+- **133.2s** Escucha y te dice que ya se fue.
+- **135.7s** Y aquí viene lo que asusta a muchos dueños.
+- **138.4s** Sus ojos se quedan abiertos.
+- **140.3s** Parece que te mira, pero es justo al revés.
+- **143.3s** Para cerrar los párpados hace falta un músculo trabajando
+- **146.5s** y cuando todo el cuerpo se relaja, se quedan a medio abrir.
+- **149.7s** Y a veces, minutos después, su pecho da un suspiro profundo
+- **154s** o una pata tiembla.
+- **155.5s** Muchos dueños se asustan y gritan, está vivo.
+- **158.5s** Pero no, son reflejos.
+- **160.6s** A sus músculos y a sus nervios les queda un poquito de energía
+- **164.4s** y la gastan solos sin que el cerebro mande nada.
+- **167.2s** Es como el ventilador que sigue girando un rato después
+- **169.6s** de apagarlo.
+- **171s** Y queda una última pregunta.
+- **173s** ¿Qué es lo último que percibe?
+- **175.3s** En personas, un estudio midió el cerebro de pacientes
+- **178s** que ya no respondían y seguía reaccionando a los sonidos.
+- **181.7s** El oído parece ser de lo último que se apaga.
+- **184.6s** En perros no se ha medido, pero un perro vive por la nariz
+- **188s** y las orejas.
+- **189.1s** Tu olor y tu voz son su casa.
+- **191.7s** Por eso algunos veterinarios piden lo mismo,
+- **194s** que no te vayas del cuarto.
+- **195.9s** Cuentan que cuando el dueño sale,
+- **197.8s** muchos perros levantan la cabeza y lo buscan con la mirada.
+- **201.6s** Tu perro no necesita que seas fuerte.
+- **204.4s** Solo necesita que estés.
+- **206.3s** Hablale bajito, ponle la mano en el pecho
+- **209.1s** y deja que tu olor sea lo último que respire.
+- **212.1s** Porque para él no es un final.
+- **214.4s** Es quedarse dormido contigo al lado.
+- **217.3s** Y ahora ya sabes por qué.

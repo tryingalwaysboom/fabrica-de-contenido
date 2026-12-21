@@ -1,0 +1,65 @@
+# Audio
+Música: sonido original - Gelo Roblox – Gelo Roblox
+
+Descripción: EN ESTE PUEBLO, EL AGUA NUNCA DEJA DE ENTRAR!!!
+
+- **0s** En este pueblo, el agua nunca deja de entrar.
+- **2.1s** Vivimos en un pozo y cada mañana el agua sube un poquito más.
+- **4.8s** Por eso todos sacamos agua con baldes por encima del paredón de día y de noche.
+- **8.5s** El panadero saca agua mientras se cocina el pan.
+- **10.4s** Los bebés con baldecitos de playa, la abuela con una taza de té y en los casamientos
+- **14.4s** la novia no tira el ramo, tira un balde.
+- **16.3s** En la escuela, la primera materia es puntería.
+- **18.2s** Hay que tirar el agua bien alto, bien lejos para que no vuelva.
+- **20.6s** El alcalde vende los baldes, él no saca nada.
+- **22.8s** Me lo gané.
+- **23.5s** Nos mudamos un lunes y nadie nos avisó.
+- **25.4s** Llegamos con el agua por las rodillas y en la puerta nos esperaba el alcalde
+- **28.4s** con tres baldes y la cuenta.
+- **29.8s** Mi balde tenía un agujero, así que en la escuela me dicen el colador.
+- **32.6s** Pero había cosas raras.
+- **33.6s** El agua que entraba siempre era tibia.
+- **35.1s** Ya a veces traía cosas que no eran de nadie, una zapatilla.
+- **37.4s** Un barquito de papel, una pelota con un nombre escrito Lucia.
+- **40.3s** En el pueblo no había ninguna Lucia y a la noche,
+- **42.1s** cuando todos descansaban un ratito del otro lado del paredón,
+- **44.6s** se escuchaba un ruido.
+- **45.7s** Splash, splash, splash.
+- **47.4s** Como si alguien, allá, también estuviera tirando agua.
+- **49.6s** Desde que llegaste, entra el doble de agua.
+- **52s** Doh, y era cierto.
+- **52.8s** Cuanto más fuerte tirábamos, más agua volvía.
+- **55s** Nadie sube al paredón.
+- **56.1s** Dicen que del otro lado está el mar y que si lo miras te traga.
+- **58.6s** Pero yo quería saber de dónde salía esa pelota.
+- **60.6s** Un domingo, la abuela me sostuvo la escalera del panadero y subí.
+- **63.6s** Del otro lado no había mar.
+- **64.8s** Había otro pueblo, igual al nuestro, en otro pozo.
+- **66.9s** Con el agua por las rodillas y toda la gente, en fila,
+- **69s** sacando agua con baldes y tirándola para este lado.
+- **71.1s** Hasta tenían un alcalde con galera, vendiendo baldes.
+- **73.5s** Entonces entendí que el agua no entraba.
+- **75.1s** Nos la tirábamos entre nosotros.
+- **76.4s** Ellos a nosotros, nosotros a ellos.
+- **77.9s** Hace 100 años, bajé y se lo grité a todos.
+- **80s** Dejen de tirar.
+- **80.8s** Que dejen ellos primero.
+- **82.2s** Del otro lado, seguro, dijeron lo mismo.
+- **84s** Al otro día volvía a subir.
+- **85.2s** Abajo, del otro lado, una chica de colitas con una boina roja,
+- **87.8s** estaba por tirar su balde.
+- **89.1s** Me vio.
+- **89.6s** Yo bajé el mío.
+- **90.4s** Ella me miró un rato largo y bajó el suyo.
+- **92.4s** Y por primera vez en 100 años, sobre nuestra calle cayó un
+- **94.7s** chorro menos.
+- **95.5s** Me gritó su nombre.
+- **96.4s** Gela.
+- **96.9s** Abajo, la abuela miraba para arriba con su taza de té vacía.
+- **99.4s** Y sonreía.
+- **100.1s** Ahora cada mañana subimos los dos al paredón.
+- **102.1s** Contamos.
+- **102.8s** Toto, tres, dos, okuno.
+- **104.3s** Y no tiramos nada.
+- **105.1s** Somos dos.
+- **105.8s** Faltan 9,998.

@@ -1,0 +1,69 @@
+# Audio
+Música: sonido original - Gelo Roblox – Gelo Roblox
+
+Descripción: NADIE PISA LA CALLE!!!
+
+- **0s** En este pueblo nadie pisa la calle.
+- **1.8s** Aún chico se le cayó la pelota.
+- **3.3s** Rodó hasta el medio y la calle se la trago.
+- **5.3s** Despacito, blup.
+- **6.3s** Por eso, en cada esquina hay un puentecito de madera.
+- **8.9s** El cartero cruza en tirolesa.
+- **10.5s** El colectivo va colgado de un cable como un teleférico.
+- **13.1s** Los autos se oxidan en los garajes y a los perros los cruzan
+- **15.6s** en brazos.
+- **16.1s** Las mamás no dicen mira para los dos lados.
+- **17.9s** Dicen, por la vereda, pero lo peor es la noche.
+- **20.9s** La calle respira.
+- **21.8s** El asfalto sube y baja.
+- **23.3s** Se abren grietas largas como ojos y se oye un quejido grave
+- **26.4s** desde abajo.
+- **27.1s** A la mañana lo que quedó en la calle ya no está.
+- **29.2s** Una bici, un zapato, una mesa entera.
+- **31s** Nos mudamos un viernes y nadie nos avisó.
+- **32.8s** El camión de la mudanza no pudo entrar.
+- **34.4s** Cargamos las cajas por la vereda una por una.
+- **36.6s** Yo cruzaba los puentecitos sin mirar abajo.
+- **38.6s** En la escuela me decían el equilibrista.
+- **40.3s** En mi esquina, la calle tenía una grieta llena de pasto.
+- **42.7s** Y ahí nunca se movía.
+- **43.9s** Una abuela la regaba todas las mañanas.
+- **45.6s** El alcalde vendía tablones, tablones del alcalde para
+- **48s** cruzar seguro.
+- **48.8s** Desde que llegaste, la calle se queja más fuerte.
+- **51.4s** Y en la plaza había un cartel viejo,
+- **53s** avenida del alcalde, asfaltada hace 50 años esa
+- **55.3s** noche.
+- **55.8s** El quejido no me dejó dormir.
+- **57.1s** Me asomea la ventana con mi mamá.
+- **58.6s** La calle se levantaba como una espalda.
+- **60.4s** Debajo del asfalto, algo enorme empujaba.
+- **62.4s** Pero el asfalto no se rompía.
+- **64.1s** Era como una tapa.
+- **65.1s** Solo en la grieta del pasto, la calle respiraba tranquila.
+- **67.7s** Un aire tibio que movía las flores.
+- **69.8s** Entonces entendí, la calle estaba viva.
+- **71.6s** Antes era un camino de tierra y pasto.
+- **73.4s** Y el pueblo se construyó encima.
+- **75s** Respiraba por el pasto.
+- **76.2s** Hace 50 años el alcalde la tapó con asfalto.
+- **78.4s** Para hacer su avenida, desde entonces se ahoga.
+- **80.9s** Por eso agarra lo que la pisa.
+- **82.2s** No quiere comer, quiere respirar.
+- **84s** A la mañana se lo conté a la abuela del pasto y ella.
+- **86.2s** A todo el pueblo.
+- **87.1s** Los grandes levantaron el asfalto pedazo por pedazo.
+- **89.4s** Los chicos plantamos semillas.
+- **90.8s** Yo planté la primera.
+- **91.8s** Y la calle respiró.
+- **92.9s** Un suspiro enorme que despeinó a todo el pueblo.
+- **95.8s** Creció pasto, crecieron flores.
+- **97.5s** Y la calle se quedó quieta, tranquila por primera vez.
+- **100s** Ahora es un parque largo de punta a punta.
+- **102.6s** Y el alcalde quiso volver a asfaltar.
+- **104.3s** Y la calle con un suspiro le devolvió en su jardín todo
+- **107s** lo que se tragó en 50 años.
+- **109.2s** Pelotas, zapatos, bicis y su auto.
+- **111.8s** El que se tragó el día que inauguró la avenida.
+- **113.9s** Dale like y suscríbete.
+- **115.3s** Y si la calle respira, no la pises.

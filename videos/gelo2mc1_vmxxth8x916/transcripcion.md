@@ -1,0 +1,69 @@
+# Audio
+Música: sonido original - Gelo Roblox – Gelo Roblox
+
+Descripción: EN ESTE PUEBLO, CADA ESCALÓN TE HACE UN AÑO MÁS GRANDE!!!
+
+- **0s** En este pueblo, cada escalón te hace un año más grande.
+- **2.2s** Un nene sube corriendo la escalera de su casa y llega arriba con bigote.
+- **5.2s** Subes, creces, bajas, teachicas.
+- **7.4s** Los chicos suben seis escalones para poder manejar y bajan corriendo antes de que lo reten.
+- **11.4s** Los abuelos bajan al sótano a jugar a la rayuela y las mamás suben dos escalones cuando necesitan paciencia.
+- **15.7s** Cada cuarto tiene su escalera, la cocina para los grandes.
+- **18.1s** El cuarto de juegos, abajo de todo.
+- **19.6s** El ascensor está prohibido desde que el portero subió en ascensor y bajó en pañales.
+- **23s** La alcaldía está en el piso 50.
+- **24.5s** El alcalde vive arriba de todo.
+- **25.8s** Nunca baja.
+- **26.5s** Nadie lo vio nunca en la calle.
+- **28s** Nos mudamos un lunes y nadie nos avisó.
+- **29.8s** Mi cuarto estaba subiendo cuatro escalones.
+- **31.6s** Me iba a dormir con 12 años y me despertaba con 16, con bigote.
+- **34.9s** Bajaba a desayunar y volvía a tener 12.
+- **36.6s** En la escuela me decían el bigotito.
+- **38s** Un día el alcalde me mandó llamar.
+- **39.4s** Tenía que subir a la alcaldía.
+- **40.8s** 50 escalones, 10 escalones, 22 años.
+- **43.2s** 30, me crecía la barba.
+- **44.4s** 50, llegué arriba con bastón.
+- **46.2s** El alcalde me esperaba en su sillón.
+- **47.7s** Viejito, con galera y cara de enojado.
+- **49.8s** Desde que llegaste, todos suben y bajan sin permiso.
+- **53.2s** Me dio una multa y me echó.
+- **54.4s** Bajé los 50 escalones achicándome.
+- **56.2s** Abajo tenía 12 otra vez y una multa.
+- **57.9s** Pero en su despacho había cosas raras.
+- **59.5s** Una pelota de fútbol, un autito.
+- **61s** Y en la pared un dibujo con crayones.
+- **62.8s** Un nene con galera.
+- **63.8s** Esa noche desde mi ventana vi una luz en la alcaldía.
+- **66.2s** El alcalde estaba sentado en el escalón más alto,
+- **68s** mirando la plaza, donde jugaban los chicos.
+- **70s** Al otro día subí otra vez con mi pelota.
+- **71.8s** 50 escalones, otra vez la barba, otra vez el bastón.
+- **74.6s** Llegué arriba con bastón y se la tiré.
+- **76.3s** La pelota rebotó en su escritorio y se fue escaleras abajo.
+- **78.9s** El alcalde saltó a buscarla, sin pensar.
+- **80.9s** Bajo un escalón, 2, 10, 40.
+- **82.9s** Y en la puerta de la alcaldía apareció un nene de 8 años
+- **85.4s** con una galera que le tapaba hasta la nariz.
+- **87.2s** Los chicos de la plaza dejaron de jugar.
+- **88.7s** Nadie lo reconoció.
+- **89.5s** Entonces entendí.
+- **90.4s** El alcalde no se quedaba arriba porque le gustaba mandar,
+- **92.6s** se quedaba arriba porque abajo era un nene.
+- **94.4s** Y le daba vergüenza que lo vieran chiquito.
+- **96.3s** Había subido a la alcaldía a los 8 años para jugar a ser alcalde.
+- **99.2s** Y nunca más se animó a bajar.
+- **100.5s** Hacía 50 años que miraba la plaza desde arriba.
+- **102.6s** Bajé corriendo, achicándome escalón a escalón
+- **104.4s** y le pasé la pelota.
+- **105.3s** Me la devolvió, con la galera cayéndose.
+- **107.1s** Jugamos a la escondida, miró la escalera,
+- **109.1s** miró la plaza y salió corriendo a esconderse.
+- **111.3s** Ahora el alcalde baja todos los domingos,
+- **113s** gobierna de lunes a sábado con bastón.
+- **114.9s** Y los domingos juegan a la escondida con 8 años.
+- **117.1s** Cuando le toca contar sube un escalón,
+- **118.8s** dice que de grande cuenta más rápido.
+- **120.3s** Siempre lo encontramos primero.
+- **121.5s** Es el único que se esconde con galera.

@@ -1,0 +1,110 @@
+# Audio
+Música: sonido original - Gelo Roblox – Gelo Roblox
+
+Descripción: EN ESTE PUEBLO, TODOS SON CIEGOS… MENOS YO!!!
+
+- **0s** En este pueblo todos son ciegos, menos yo.
+- **2.4s** Por eso soy el único que sabe que aquí vive un monstruo.
+- **4.6s** Y que se nos lleva de a uno.
+- **6.2s** Si alguna vez se da cuenta de que lo veo, sigo yo.
+- **8.3s** Así que hago de ciego.
+- **9.4s** Como todos, es tan alto que se agacha para pasar por cada puerta.
+- **12.4s** Y donde debería tener la cara tiene ojos, cientos.
+- **15.2s** Y cada uno se mueve solo.
+- **16.4s** Nadie sabe que está aquí.
+- **17.5s** Porque puede copiar cualquier voz que haya escuchado alguna vez.
+- **20.2s** Y cuando nadie ve, tu voz es todo lo que eres.
+- **22.3s** Nos mudamos un lunes cuando yo tenía cinco años.
+- **24.5s** Y nadie nos avisó.
+- **25.4s** Aquí andamos agarrados de sogas que van de puerta en puerta.
+- **28.3s** Y cuando alguien desaparece, todos dicen lo mismo.
+- **30.4s** Se habrá soltado de la soga.
+- **31.7s** No se soltó.
+- **32.5s** El monstruo le movió la soga a unos pasos.
+- **34.5s** Y lo espero al final.
+- **35.4s** Juega con nosotros.
+- **36.5s** La señora Pérez le habla a su esposo todas las noches.
+- **38.7s** Hace seis años que no está.
+- **40.1s** Ramón, estás ahí?
+- **42.1s** Y el monstruo se sienta en su sillón.
+- **43.8s** Y con la voz de Ramón le contesta.
+- **45.4s** Aquí estoy.
+- **46.4s** Pobre señora Pérez, no sabe con quién habla.
+- **49s** Mi mejor amigo Tomy corría por todos lados haciendo ruido de avión.
+- **52s** Aunque nunca había visto uno.
+- **53.5s** Desapareció el año pasado.
+- **54.6s** Ahora el monstruo camina por la calle haciendo ese ruido con la voz de Tomy.
+- **57.8s** Y su mamá sonría en el porche.
+- **59.2s** Escúchalo cómo corre.
+- **61s** Había otra chica que podía ver, Sophie.
+- **62.8s** Cuando yo tenía cinco, me puso algo chiquito en la mano.
+- **65.2s** Guárdala para cuando de verdad necesites ver.
+- **67.6s** Era una linterna, la única del pueblo.
+- **69.6s** Al otro día en la plaza, Sophie señaló al monstruo y gritó.
+- **72.4s** ¿Qué es eso?
+- **73.3s** El monstruo se agachó y le pasó la mano por delante de la cara.
+- **76s** Sophie se echó para atrás.
+- **77.2s** A la mañana todos decían que se habría soltado de la soga.
+- **79.6s** Así que aprendí.
+- **80.3s** Nunca moverme, nunca parpadear y chocarme una pared de vez en cuando.
+- **83.6s** Desde que llegaste, escucho chocar paredes todo el día.
+- **86.8s** Mis lentes amarillos ayudan el monstruo, cree que son de ciego.
+- **89.4s** A los seis me pasó la mano por delante de la cara y no parpadee.
+- **92s** Siete años.
+- **92.8s** Y nunca se dio cuenta, soy el mejor actor del mundo.
+- **94.8s** En todo el pueblo no hay una sola lámpara.
+- **96.4s** ¿Para qué?
+- **96.9s** Así que de noche soy ciego de verdad.
+- **98.8s** Lo único que me da paz es mi mamá.
+- **100.3s** Se cayó por la escalera hace siete años.
+- **101.9s** Le quedó mal la pierna.
+- **102.9s** Ahora duerme abajo.
+- **103.8s** Dice que se habrá soltado de la soga.
+- **105.6s** Pero todas las noches a oscuras sube igual y me ponen
+- **107.9s** las manos frías en la cara.
+- **109.1s** Déjame verte.
+- **109.8s** Ahí estás.
+- **110.6s** Y un minuto después, desde abajo de la escalera,
+- **112.7s** grita.
+- **113.2s** Buenas noches, mi amor.
+- **114.5s** Buenas noches, mamá.
+- **115.5s** La semana pasada en el desayuno le dije que no subiera más
+- **117.8s** la escalera por su pierna.
+- **119s** Dejó de comer.
+- **119.8s** ¿Qué escalera, mi amor?
+- **121.5s** No subo esa escalera desde que me caí.
+- **123.9s** No podía respirar.
+- **124.9s** Mamá no se soltó de la soga.
+- **126.3s** El monstruo se la movió para que nunca más pudiera subir.
+- **129.2s** Y todas las noches durante siete años el que subía era
+- **131.8s** él, con su voz, con sus manos en mi cara.
+- **133.8s** Esa noche me acosté a oscuras con la linterna de Sofi
+- **136.1s** en la mano.
+- **136.5s** Tenía que verlo.
+- **137.4s** La puerta se abrió.
+- **138.4s** Soy yo.
+- **139.2s** Dos manos frías bajaron a mi cara.
+- **140.9s** Déjame verte.
+- **142.2s** Y prendí la linterna.
+- **143.2s** Estaba a un centímetro de mi cara.
+- **145s** Todos sus ojos se dieron vuelta hacia la luz.
+- **146.9s** Y después, todos juntos, hacia mí.
+- **148.8s** Y yo los estaba mirando.
+- **149.9s** Ahí entendí lo que había hecho.
+- **151.2s** Los ciegos no prenden linterna siete años haciendo de
+- **153.5s** ciego.
+- **154s** Y acababa de contárselo todo.
+- **155.4s** Me apretó la cara un poquito más fuerte.
+- **157s** Y con la voz de mamá, susurró.
+- **158.4s** Ahí estás.
+- **159.3s** Se acercó y apagó la linterna.
+- **160.8s** Y a oscuras como todas las noches,
+- **162.1s** mamá gritó desde abajo.
+- **163.3s** Buenas noches, mi amor.
+- **164.7s** Quise gritar.
+- **165.6s** Una mano fría me tapó la boca y justo al lado de mi
+- **167.7s** oído, con mi voz, contestó.
+- **169.3s** Buenas noches, mamá.
+- **170.2s** Dale like y suscríbete.
+- **171.4s** Y si esta noche alguien te dice, déjame verte.
+- **173.5s** No prendas la luz.

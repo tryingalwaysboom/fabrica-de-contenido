@@ -1,0 +1,114 @@
+{
+ "id": "vmxxmvwwh",
+ "url": "https://vt.tiktok.com/ZSGnv1Re6/",
+ "cuenta": "@nacho.glowup",
+ "duracion": 30.0,
+ "ancho": 1080,
+ "alto": 1920,
+ "frames": 34,
+ "hojas": [
+  {
+   "file": "hoja-01.jpg",
+   "desde": 0.0,
+   "hasta": 12
+  },
+  {
+   "file": "hoja-02.jpg",
+   "desde": 13,
+   "hasta": 28
+  },
+  {
+   "file": "hoja-03.jpg",
+   "desde": 29,
+   "hasta": 29.9
+  }
+ ],
+ "portada": "portada.jpg",
+ "m": {
+  "vistas": 5500000,
+  "likes": 313200,
+  "coment": 7517,
+  "compart": 24500,
+  "guard": 38607
+ },
+ "audio": {
+  "url": "https://vt.tiktok.com/ZSGnv1Re6/",
+  "idioma": "es",
+  "modelo": "small",
+  "texto": "Este es Nacho, 29 años, 11 días sin ducharse y un aliento que mata moscas. Y esta noche, reunión de antiguos alumnos, en 30 días, verá la reina del baile. Nacho, me debes un baile. ¿Por qué? Hace 10 años, le pidió bailar. Ella dijo que sí. Y él, se encerró en el baño, la dejó plantada delante de todos. 30 días. Y decides tú. ¿Qué cambia primero? ¿La ducha o la habitación? Ojo, bajo esa cama hay algo de hace 10 años. Comenta ducha o habitación. Lo más votado pasa mañana.",
+  "segmentos": [
+   {
+    "inicio": 0.0,
+    "fin": 5.2,
+    "texto": "Este es Nacho, 29 años, 11 días sin ducharse y un aliento que mata moscas."
+   },
+   {
+    "inicio": 5.2,
+    "fin": 10.8,
+    "texto": "Y esta noche, reunión de antiguos alumnos, en 30 días, verá la reina del baile."
+   },
+   {
+    "inicio": 10.8,
+    "fin": 12.6,
+    "texto": "Nacho, me debes un baile."
+   },
+   {
+    "inicio": 12.6,
+    "fin": 13.1,
+    "texto": "¿Por qué?"
+   },
+   {
+    "inicio": 13.1,
+    "fin": 15.4,
+    "texto": "Hace 10 años, le pidió bailar."
+   },
+   {
+    "inicio": 15.4,
+    "fin": 16.2,
+    "texto": "Ella dijo que sí."
+   },
+   {
+    "inicio": 16.2,
+    "fin": 19.9,
+    "texto": "Y él, se encerró en el baño, la dejó plantada delante de todos."
+   },
+   {
+    "inicio": 19.9,
+    "fin": 21.2,
+    "texto": "30 días."
+   },
+   {
+    "inicio": 21.2,
+    "fin": 22.0,
+    "texto": "Y decides tú."
+   },
+   {
+    "inicio": 22.0,
+    "fin": 23.0,
+    "texto": "¿Qué cambia primero?"
+   },
+   {
+    "inicio": 23.0,
+    "fin": 24.4,
+    "texto": "¿La ducha o la habitación?"
+   },
+   {
+    "inicio": 24.4,
+    "fin": 26.7,
+    "texto": "Ojo, bajo esa cama hay algo de hace 10 años."
+   },
+   {
+    "inicio": 26.7,
+    "fin": 28.4,
+    "texto": "Comenta ducha o habitación."
+   },
+   {
+    "inicio": 28.4,
+    "fin": 29.9,
+    "texto": "Lo más votado pasa mañana."
+   }
+  ],
+  "descripcion": "DÍA 0 🤢 Vera le ha escrito: \"me debes un baile\" 👑 Nacho tiene 30 días y decidís vosotros. ¿Qué cambia primero? Comenta 🚿 DUCHA o 🧹 HABITACIÓN 👇 #glowup #30dias #humor #animacion #serie",
+  "musica": "sonido original – nacho.glowup"
+ }
+}

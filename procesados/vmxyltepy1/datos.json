@@ -1,0 +1,1452 @@
+{
+ "id": "vmxyltepy1",
+ "url": "https://vm.tiktok.com/YGWaDuVdD/",
+ "tiktok_id": "7719945208854564110",
+ "titulo": "",
+ "cuenta": "@soyundato",
+ "duracion": 106.0,
+ "ancho": 1080,
+ "alto": 1920,
+ "frames": 356,
+ "paso": 0.3,
+ "hojas": [
+  {
+   "file": "hoja-01.jpg",
+   "desde": 0.0,
+   "hasta": 4.5
+  },
+  {
+   "file": "hoja-02.jpg",
+   "desde": 4.8,
+   "hasta": 9.3
+  },
+  {
+   "file": "hoja-03.jpg",
+   "desde": 9.6,
+   "hasta": 14.1
+  },
+  {
+   "file": "hoja-04.jpg",
+   "desde": 14.4,
+   "hasta": 18.9
+  },
+  {
+   "file": "hoja-05.jpg",
+   "desde": 19.2,
+   "hasta": 23.7
+  },
+  {
+   "file": "hoja-06.jpg",
+   "desde": 24.0,
+   "hasta": 28.5
+  },
+  {
+   "file": "hoja-07.jpg",
+   "desde": 28.8,
+   "hasta": 33.3
+  },
+  {
+   "file": "hoja-08.jpg",
+   "desde": 33.6,
+   "hasta": 38.1
+  },
+  {
+   "file": "hoja-09.jpg",
+   "desde": 38.4,
+   "hasta": 42.9
+  },
+  {
+   "file": "hoja-10.jpg",
+   "desde": 43.2,
+   "hasta": 47.7
+  },
+  {
+   "file": "hoja-11.jpg",
+   "desde": 48.0,
+   "hasta": 52.5
+  },
+  {
+   "file": "hoja-12.jpg",
+   "desde": 52.8,
+   "hasta": 57.3
+  },
+  {
+   "file": "hoja-13.jpg",
+   "desde": 57.6,
+   "hasta": 62.1
+  },
+  {
+   "file": "hoja-14.jpg",
+   "desde": 62.4,
+   "hasta": 66.9
+  },
+  {
+   "file": "hoja-15.jpg",
+   "desde": 67.2,
+   "hasta": 71.7
+  },
+  {
+   "file": "hoja-16.jpg",
+   "desde": 72.0,
+   "hasta": 76.5
+  },
+  {
+   "file": "hoja-17.jpg",
+   "desde": 76.8,
+   "hasta": 81.3
+  },
+  {
+   "file": "hoja-18.jpg",
+   "desde": 81.6,
+   "hasta": 86.1
+  },
+  {
+   "file": "hoja-19.jpg",
+   "desde": 86.4,
+   "hasta": 90.9
+  },
+  {
+   "file": "hoja-20.jpg",
+   "desde": 91.2,
+   "hasta": 95.7
+  },
+  {
+   "file": "hoja-21.jpg",
+   "desde": 96.0,
+   "hasta": 100.5
+  },
+  {
+   "file": "hoja-22.jpg",
+   "desde": 100.8,
+   "hasta": 105.3
+  },
+  {
+   "file": "hoja-23.jpg",
+   "desde": 105.6,
+   "hasta": 106.5
+  }
+ ],
+ "portada": "portada.jpg",
+ "medidas": {
+  "cortes": [],
+  "n_cortes": 0,
+  "primer_corte_s": null,
+  "cortes_por_10s": 0.0,
+  "plano_medio_s": 106.0,
+  "plano_mas_largo_s": 106.0,
+  "texto_pantalla": [
+   {
+    "desde": 0.0,
+    "hasta": 0.0,
+    "texto": "Sabias",
+    "zona": "arriba"
+   },
+   {
+    "desde": 0.5,
+    "hasta": 0.5,
+    "texto": "Sabias que",
+    "zona": "arriba"
+   },
+   {
+    "desde": 1.0,
+    "hasta": 1.0,
+    "texto": "el",
+    "zona": "arriba"
+   },
+   {
+    "desde": 1.5,
+    "hasta": 1.5,
+    "texto": "elhombreideal",
+    "zona": "arriba"
+   },
+   {
+    "desde": 2.0,
+    "hasta": 2.0,
+    "texto": "de",
+    "zona": "arriba"
+   },
+   {
+    "desde": 2.5,
+    "hasta": 2.5,
+    "texto": "de una mujer / REQUISITO",
+    "zona": "centro"
+   },
+   {
+    "desde": 3.0,
+    "hasta": 3.0,
+    "texto": "se necesita / REQUISITO",
+    "zona": "centro"
+   },
+   {
+    "desde": 3.5,
+    "hasta": 4.0,
+    "texto": "se necesita ser... / REQUISITO",
+    "zona": "centro"
+   },
+   {
+    "desde": 4.5,
+    "hasta": 5.0,
+    "texto": "carinoso, / REQUISITO",
+    "zona": "centro"
+   },
+   {
+    "desde": 5.5,
+    "hasta": 5.5,
+    "texto": "carinoso,|amable, / REQUISITO",
+    "zona": "centro"
+   },
+   {
+    "desde": 6.0,
+    "hasta": 6.5,
+    "texto": "simpatico, / REQUISITO",
+    "zona": "centro"
+   },
+   {
+    "desde": 7.0,
+    "hasta": 7.0,
+    "texto": "simpatico, / romantico, / REQUISITO",
+    "zona": "centro"
+   },
+   {
+    "desde": 7.5,
+    "hasta": 8.0,
+    "texto": "detallista, / REQUISITO",
+    "zona": "centro"
+   },
+   {
+    "desde": 8.5,
+    "hasta": 8.5,
+    "texto": "detallista,esposo, / REQUISITO",
+    "zona": "centro"
+   },
+   {
+    "desde": 9.0,
+    "hasta": 9.5,
+    "texto": "amigo, / REQUISITO",
+    "zona": "centro"
+   },
+   {
+    "desde": 10.0,
+    "hasta": 10.0,
+    "texto": "amigo,amante, / REQUISITO",
+    "zona": "centro"
+   },
+   {
+    "desde": 10.5,
+    "hasta": 11.0,
+    "texto": "confidente, / REQUISITO",
+    "zona": "centro"
+   },
+   {
+    "desde": 11.5,
+    "hasta": 11.5,
+    "texto": "confidente / protector, / REQUISITO / 10",
+    "zona": "centro"
+   },
+   {
+    "desde": 12.0,
+    "hasta": 12.5,
+    "texto": "caballero, / REQUISITO / 11",
+    "zona": "centro"
+   },
+   {
+    "desde": 13.0,
+    "hasta": 13.0,
+    "texto": "caballero, fiel, / REQUISITO / 12",
+    "zona": "centro"
+   },
+   {
+    "desde": 13.5,
+    "hasta": 14.0,
+    "texto": "comprensivo, / REQUISITO / 13",
+    "zona": "centro"
+   },
+   {
+    "desde": 14.5,
+    "hasta": 14.5,
+    "texto": "comprensivo, / paciente, / REQUISITO / 14",
+    "zona": "centro"
+   },
+   {
+    "desde": 15.0,
+    "hasta": 15.5,
+    "texto": "divertido, / REQUISITO / 15",
+    "zona": "centro"
+   },
+   {
+    "desde": 16.0,
+    "hasta": 16.0,
+    "texto": "divertido, / inteligente, / REQUISITO / 16",
+    "zona": "centro"
+   },
+   {
+    "desde": 16.5,
+    "hasta": 16.5,
+    "texto": "REQUISITO / 16",
+    "zona": "abajo"
+   },
+   {
+    "desde": 17.0,
+    "hasta": 17.0,
+    "texto": "trabajador, / REQUISITO / 17",
+    "zona": "centro"
+   },
+   {
+    "desde": 17.5,
+    "hasta": 18.0,
+    "texto": "trabajador, / responsable, / REQUISITO / 18",
+    "zona": "centro"
+   },
+   {
+    "desde": 18.5,
+    "hasta": 19.0,
+    "texto": "elegante, / REQUISITO / 19",
+    "zona": "centro"
+   },
+   {
+    "desde": 19.5,
+    "hasta": 19.5,
+    "texto": "elegante, atractivo, / REQUISITO / 20",
+    "zona": "centro"
+   },
+   {
+    "desde": 20.0,
+    "hasta": 20.0,
+    "texto": "alto, / REQUISITO / 21",
+    "zona": "centro"
+   },
+   {
+    "desde": 20.5,
+    "hasta": 20.5,
+    "texto": "alto, musculoso, / REQUISITO / 22",
+    "zona": "centro"
+   },
+   {
+    "desde": 21.0,
+    "hasta": 21.0,
+    "texto": "alto,|musculoso / REQUISITO / 22",
+    "zona": "centro"
+   },
+   {
+    "desde": 21.5,
+    "hasta": 21.5,
+    "texto": "pecho / REQUISITO / 22",
+    "zona": "centro"
+   },
+   {
+    "desde": 22.0,
+    "hasta": 22.0,
+    "texto": "pecho peludo, / REQUISITO / 23",
+    "zona": "centro"
+   },
+   {
+    "desde": 22.5,
+    "hasta": 22.5,
+    "texto": "barba / REQUISITO / 23",
+    "zona": "centro"
+   },
+   {
+    "desde": 23.0,
+    "hasta": 23.0,
+    "texto": "barba perfecta, / REQUISITO / 24",
+    "zona": "centro"
+   },
+   {
+    "desde": 23.5,
+    "hasta": 23.5,
+    "texto": "sonrisa / REQUISITO / 24",
+    "zona": "centro"
+   },
+   {
+    "desde": 24.0,
+    "hasta": 24.0,
+    "texto": "sonrisa bonita, / REQUISITO / 25",
+    "zona": "centro"
+   },
+   {
+    "desde": 24.5,
+    "hasta": 24.5,
+    "texto": "VOZ / REQUISITO / 25",
+    "zona": "centro"
+   },
+   {
+    "desde": 25.0,
+    "hasta": 25.0,
+    "texto": "voz de locutor, / REQUISITO / 26",
+    "zona": "centro"
+   },
+   {
+    "desde": 25.5,
+    "hasta": 25.5,
+    "texto": "REQUISITO / 26",
+    "zona": "abajo"
+   },
+   {
+    "desde": 26.0,
+    "hasta": 26.0,
+    "texto": "entrenador / REQUISITO / 26",
+    "zona": "centro"
+   },
+   {
+    "desde": 26.5,
+    "hasta": 26.5,
+    "texto": "entrenador fitness, / 16 / REQUISITO / 27",
+    "zona": "centro"
+   },
+   {
+    "desde": 27.0,
+    "hasta": 27.5,
+    "texto": "psicologo, / REQUISITO / 28",
+    "zona": "centro"
+   },
+   {
+    "desde": 28.0,
+    "hasta": 28.0,
+    "texto": "psicologo,medico, / REQUISITO / 29",
+    "zona": "centro"
+   },
+   {
+    "desde": 28.5,
+    "hasta": 29.0,
+    "texto": "enfermero, / REQUISITO / 30",
+    "zona": "centro"
+   },
+   {
+    "desde": 29.5,
+    "hasta": 29.5,
+    "texto": "enfermero,chef, / REQUISITO / 31",
+    "zona": "centro"
+   },
+   {
+    "desde": 30.0,
+    "hasta": 30.0,
+    "texto": "mecanico, / REQUISITO / 32",
+    "zona": "centro"
+   },
+   {
+    "desde": 30.5,
+    "hasta": 31.0,
+    "texto": "mecanico, / electricista, / REQUISITO / 33",
+    "zona": "centro"
+   },
+   {
+    "desde": 31.5,
+    "hasta": 31.5,
+    "texto": "plomero, / REQUISITO / 34",
+    "zona": "centro"
+   },
+   {
+    "desde": 32.0,
+    "hasta": 32.5,
+    "texto": "plomero,carpintero, / REQUISITO / 35",
+    "zona": "centro"
+   },
+   {
+    "desde": 33.0,
+    "hasta": 33.0,
+    "texto": "arquitecto, / REQUISITO / 36",
+    "zona": "centro"
+   },
+   {
+    "desde": 33.5,
+    "hasta": 34.0,
+    "texto": "arquitecto, / ingeniero, / REQUISITO / 37",
+    "zona": "centro"
+   },
+   {
+    "desde": 34.5,
+    "hasta": 34.5,
+    "texto": "fotografo, / REQUISITO / 38",
+    "zona": "centro"
+   },
+   {
+    "desde": 35.0,
+    "hasta": 35.0,
+    "texto": "fotografo, / REQUISITO / 39",
+    "zona": "centro"
+   },
+   {
+    "desde": 35.5,
+    "hasta": 35.5,
+    "texto": "fotografo, / conductor, / REQUISITO / 39",
+    "zona": "centro"
+   },
+   {
+    "desde": 36.0,
+    "hasta": 36.5,
+    "texto": "guardaespaldas, / REQUISITO / 40",
+    "zona": "centro"
+   },
+   {
+    "desde": 37.0,
+    "hasta": 37.5,
+    "texto": "masajista, / REQUISITO / 41",
+    "zona": "centro"
+   },
+   {
+    "desde": 38.0,
+    "hasta": 38.0,
+    "texto": "masajista, bailarin, / REQUISITO / 42",
+    "zona": "centro"
+   },
+   {
+    "desde": 38.5,
+    "hasta": 38.5,
+    "texto": "cantante, / REQUISITO / 43",
+    "zona": "centro"
+   },
+   {
+    "desde": 39.0,
+    "hasta": 39.0,
+    "texto": "cantante, / JAJA / REQUISITO / 43",
+    "zona": "centro"
+   },
+   {
+    "desde": 39.5,
+    "hasta": 39.5,
+    "texto": "cantante, / comediante, / JA JA / REQUISITO / 44",
+    "zona": "centro"
+   },
+   {
+    "desde": 40.0,
+    "hasta": 40.5,
+    "texto": "peluquero, / REQUISITO / 45",
+    "zona": "centro"
+   },
+   {
+    "desde": 41.0,
+    "hasta": 41.5,
+    "texto": "peluquero, / asesor financiero, / REQUISITO / 46",
+    "zona": "centro"
+   },
+   {
+    "desde": 42.0,
+    "hasta": 42.5,
+    "texto": "empresario, / REQUISITO / 47",
+    "zona": "centro"
+   },
+   {
+    "desde": 43.0,
+    "hasta": 43.5,
+    "texto": "millonario, / 100 / 100 / REQUISITO / 48",
+    "zona": "centro"
+   },
+   {
+    "desde": 44.0,
+    "hasta": 44.0,
+    "texto": "cajero / RETIRO / REQUISITO / 49",
+    "zona": "centro"
+   },
+   {
+    "desde": 44.5,
+    "hasta": 44.5,
+    "texto": "cajero automatico, / RETIRO / REQUISITO / 49",
+    "zona": "centro"
+   },
+   {
+    "desde": 45.0,
+    "hasta": 45.5,
+    "texto": "repartidor, / REQUISITO / 50",
+    "zona": "centro"
+   },
+   {
+    "desde": 46.0,
+    "hasta": 46.0,
+    "texto": "detective / REQUISITO / 50",
+    "zona": "centro"
+   },
+   {
+    "desde": 46.5,
+    "hasta": 46.5,
+    "texto": "detective privado / JAJA / REQUISITO / 51",
+    "zona": "centro"
+   },
+   {
+    "desde": 47.0,
+    "hasta": 47.0,
+    "texto": "organizador / JAJA / REQUISITO / 51",
+    "zona": "centro"
+   },
+   {
+    "desde": 47.5,
+    "hasta": 47.5,
+    "texto": "organizador / de / JAJA / REQUISITO / 51",
+    "zona": "centro"
+   },
+   {
+    "desde": 48.0,
+    "hasta": 48.0,
+    "texto": "organizador / de viajes, / REQUISITO / 52",
+    "zona": "centro"
+   },
+   {
+    "desde": 48.5,
+    "hasta": 48.5,
+    "texto": "decorador, / REQUISITO / 53",
+    "zona": "centro"
+   },
+   {
+    "desde": 49.0,
+    "hasta": 49.0,
+    "texto": "decorador, jardinero, / JA / REQUISITO / 54",
+    "zona": "centro"
+   },
+   {
+    "desde": 49.5,
+    "hasta": 49.5,
+    "texto": "decorador,|jardinero, / JA / REQUISITO / 54",
+    "zona": "centro"
+   },
+   {
+    "desde": 50.0,
+    "hasta": 50.0,
+    "texto": "tecnico / JAJA / REQUISITO / 54",
+    "zona": "centro"
+   },
+   {
+    "desde": 50.5,
+    "hasta": 50.5,
+    "texto": "tecnico de celulares / REQUISITO / 55",
+    "zona": "centro"
+   },
+   {
+    "desde": 51.0,
+    "hasta": 51.0,
+    "texto": "experto / REQUISITO / 55",
+    "zona": "centro"
+   },
+   {
+    "desde": 51.5,
+    "hasta": 52.0,
+    "texto": "experto en / maquillaje, / REQUISITO / 56",
+    "zona": "centro"
+   },
+   {
+    "desde": 52.5,
+    "hasta": 52.5,
+    "texto": "asesor / REQUISITO / 56",
+    "zona": "centro"
+   },
+   {
+    "desde": 53.0,
+    "hasta": 53.0,
+    "texto": "asesor de moda / JAJA / REQUISITO / 57",
+    "zona": "centro"
+   },
+   {
+    "desde": 53.5,
+    "hasta": 53.5,
+    "texto": "cargador / JAJA / REQUISITO / 57",
+    "zona": "centro"
+   },
+   {
+    "desde": 54.0,
+    "hasta": 54.0,
+    "texto": "cargador de bolsos, / REQUISITO / 58",
+    "zona": "centro"
+   },
+   {
+    "desde": 54.5,
+    "hasta": 54.5,
+    "texto": "abridor / REQUISITO / 58",
+    "zona": "centro"
+   },
+   {
+    "desde": 55.0,
+    "hasta": 55.0,
+    "texto": "abridor de frascos, / REQUISITO / 59",
+    "zona": "centro"
+   },
+   {
+    "desde": 55.5,
+    "hasta": 55.5,
+    "texto": "REQUISITO / 59",
+    "zona": "abajo"
+   },
+   {
+    "desde": 56.0,
+    "hasta": 56.0,
+    "texto": "exterminador / REQUISITO / 59",
+    "zona": "centro"
+   },
+   {
+    "desde": 56.5,
+    "hasta": 57.0,
+    "texto": "exterminador / de cucarachas, / JAJA / REQUISITO / 60",
+    "zona": "centro"
+   },
+   {
+    "desde": 57.5,
+    "hasta": 57.5,
+    "texto": "calentador / JAJA / REQUISITO / 60",
+    "zona": "centro"
+   },
+   {
+    "desde": 58.0,
+    "hasta": 58.0,
+    "texto": "calentador de pies, / REQUISITO / 61",
+    "zona": "centro"
+   },
+   {
+    "desde": 58.5,
+    "hasta": 58.5,
+    "texto": "almohada / REQUISITO / 61",
+    "zona": "centro"
+   },
+   {
+    "desde": 59.0,
+    "hasta": 59.0,
+    "texto": "almohada humana / ZzZ JAJA / REQUISITO / 62",
+    "zona": "centro"
+   },
+   {
+    "desde": 59.5,
+    "hasta": 59.5,
+    "texto": "fotografo / JAJA / REQUISITO / 62",
+    "zona": "centro"
+   },
+   {
+    "desde": 60.0,
+    "hasta": 60.0,
+    "texto": "fotografo de / Zzz / JAJA / REQUISITO / 62",
+    "zona": "centro"
+   },
+   {
+    "desde": 60.5,
+    "hasta": 60.5,
+    "texto": "fotografo de / Instagram, / 33 / REQUISITO / 63",
+    "zona": "centro"
+   },
+   {
+    "desde": 61.0,
+    "hasta": 61.0,
+    "texto": "adivino / 47 / REQUISITO / 63",
+    "zona": "centro"
+   },
+   {
+    "desde": 61.5,
+    "hasta": 62.0,
+    "texto": "adivino de / pensamientos / REQUISITO / 64",
+    "zona": "centro"
+   },
+   {
+    "desde": 62.5,
+    "hasta": 62.5,
+    "texto": "lector / REQUISITO / 64",
+    "zona": "centro"
+   },
+   {
+    "desde": 63.0,
+    "hasta": 63.5,
+    "texto": "lector de indirectas, / Salgo? / Ok. / REQUISITO / 65",
+    "zona": "centro"
+   },
+   {
+    "desde": 64.0,
+    "hasta": 64.0,
+    "texto": "experto / ESalgo? / Ok. / REQUISITO / 65",
+    "zona": "centro"
+   },
+   {
+    "desde": 64.5,
+    "hasta": 64.5,
+    "texto": "experto en disculpas, / Perdon / REQUISITO / 66",
+    "zona": "centro"
+   },
+   {
+    "desde": 65.0,
+    "hasta": 65.0,
+    "texto": "detector / Perdon / REQUISITO / 66",
+    "zona": "centro"
+   },
+   {
+    "desde": 65.5,
+    "hasta": 65.5,
+    "texto": "detector de / Perdon / REQUISITO / 66",
+    "zona": "centro"
+   },
+   {
+    "desde": 66.0,
+    "hasta": 66.0,
+    "texto": "detector de / cambios de hunor / REQUISITO / 67",
+    "zona": "centro"
+   },
+   {
+    "desde": 66.5,
+    "hasta": 66.5,
+    "texto": "comprador / REQUISITO / 67",
+    "zona": "centro"
+   },
+   {
+    "desde": 67.0,
+    "hasta": 67.0,
+    "texto": "comprador de / Perdon / REQUISITO / 68",
+    "zona": "centro"
+   },
+   {
+    "desde": 67.5,
+    "hasta": 67.5,
+    "texto": "comprador de / chocolates, / REQUISITO / 68",
+    "zona": "centro"
+   },
+   {
+    "desde": 68.0,
+    "hasta": 68.0,
+    "texto": "solucionador / REQUISITO / 68",
+    "zona": "centro"
+   },
+   {
+    "desde": 68.5,
+    "hasta": 68.5,
+    "texto": "solucionador / de / REQUISITO / 68",
+    "zona": "centro"
+   },
+   {
+    "desde": 69.0,
+    "hasta": 69.0,
+    "texto": "solucionador / de problemas, / REQUISITO / 69",
+    "zona": "centro"
+   },
+   {
+    "desde": 69.5,
+    "hasta": 69.5,
+    "texto": "companero / don / REQUISITO / 69",
+    "zona": "centro"
+   },
+   {
+    "desde": 70.0,
+    "hasta": 70.0,
+    "texto": "companero / de chisme / REQUISITO / 70",
+    "zona": "centro"
+   },
+   {
+    "desde": 70.5,
+    "hasta": 70.5,
+    "texto": "companero / de chismes, / JAJA iQueee?! / REQUISITO / 70",
+    "zona": "centro"
+   },
+   {
+    "desde": 71.0,
+    "hasta": 71.0,
+    "texto": "oyente / JAJA iQueee?! / REQUISITO / 70",
+    "zona": "centro"
+   },
+   {
+    "desde": 71.5,
+    "hasta": 71.5,
+    "texto": "oyente profesional, / JAJA / REQUISITO / 71",
+    "zona": "centro"
+   },
+   {
+    "desde": 72.0,
+    "hasta": 72.0,
+    "texto": "GPS / Perdon / REQUISITO / 72",
+    "zona": "centro"
+   },
+   {
+    "desde": 72.5,
+    "hasta": 72.5,
+    "texto": "GPS / REQUISITO / 72",
+    "zona": "centro"
+   },
+   {
+    "desde": 73.0,
+    "hasta": 73.0,
+    "texto": "GPS humano, / REQUISITO / 72",
+    "zona": "centro"
+   },
+   {
+    "desde": 73.5,
+    "hasta": 73.5,
+    "texto": "control / REQUISITO / 72",
+    "zona": "centro"
+   },
+   {
+    "desde": 74.0,
+    "hasta": 74.0,
+    "texto": "control remoto, / Perdon / JAJA / REQUISITO / 73",
+    "zona": "centro"
+   },
+   {
+    "desde": 74.5,
+    "hasta": 75.0,
+    "texto": "despertador, / REQUISITO / 74",
+    "zona": "centro"
+   },
+   {
+    "desde": 75.5,
+    "hasta": 75.5,
+    "texto": "terapeuta / REQUISITO / 74",
+    "zona": "centro"
+   },
+   {
+    "desde": 76.0,
+    "hasta": 76.5,
+    "texto": "terapeuta / emocional, / REQUISITO / 75",
+    "zona": "centro"
+   },
+   {
+    "desde": 77.0,
+    "hasta": 77.0,
+    "texto": "guerrero / REQUISITO / 75",
+    "zona": "centro"
+   },
+   {
+    "desde": 77.5,
+    "hasta": 77.5,
+    "texto": "guerrero de Dios, / REQUISITO / 76",
+    "zona": "centro"
+   },
+   {
+    "desde": 78.0,
+    "hasta": 78.0,
+    "texto": "superheroe, / REQUISITO / 77",
+    "zona": "centro"
+   },
+   {
+    "desde": 78.5,
+    "hasta": 78.5,
+    "texto": "superheroe, / JAJA / REQUISITO / 77",
+    "zona": "centro"
+   },
+   {
+    "desde": 79.0,
+    "hasta": 79.0,
+    "texto": "domador / JAJA / REQUISITO / 77",
+    "zona": "centro"
+   },
+   {
+    "desde": 79.5,
+    "hasta": 79.5,
+    "texto": "domador de suegras, / REQUISITO / 78",
+    "zona": "centro"
+   },
+   {
+    "desde": 80.0,
+    "hasta": 80.0,
+    "texto": "negociador / JAJA / REQUISITO / 78",
+    "zona": "centro"
+   },
+   {
+    "desde": 80.5,
+    "hasta": 80.5,
+    "texto": "negociador / de / JAJA / REQUISITO / 78",
+    "zona": "centro"
+   },
+   {
+    "desde": 81.0,
+    "hasta": 81.0,
+    "texto": "negociador / de conflictos / REQUISITO / 79",
+    "zona": "centro"
+   },
+   {
+    "desde": 81.5,
+    "hasta": 81.5,
+    "texto": "experto / REQUISITO / 79",
+    "zona": "centro"
+   },
+   {
+    "desde": 82.0,
+    "hasta": 82.0,
+    "texto": "experto en / fechas / REQUISITO / 79",
+    "zona": "centro"
+   },
+   {
+    "desde": 82.5,
+    "hasta": 82.5,
+    "texto": "experto en / fechas especiales, / 12 / REQUISITO / 80",
+    "zona": "centro"
+   },
+   {
+    "desde": 83.0,
+    "hasta": 83.0,
+    "texto": "14 / REQUISITO / 80",
+    "zona": "abajo"
+   },
+   {
+    "desde": 83.5,
+    "hasta": 83.5,
+    "texto": "recordatorio / 14 / REQUISITO / 80",
+    "zona": "centro"
+   },
+   {
+    "desde": 84.0,
+    "hasta": 84.5,
+    "texto": "recordatorio / de aniversarios, / HOY! / 14 / REQUISITO / 81",
+    "zona": "centro"
+   },
+   {
+    "desde": 85.0,
+    "hasta": 85.0,
+    "texto": "resistente / HOY! / 14 / REQUISITO / 81",
+    "zona": "centro"
+   },
+   {
+    "desde": 85.5,
+    "hasta": 85.5,
+    "texto": "resistente / a las discusiones / JAJA / REQUISITO / 82",
+    "zona": "centro"
+   },
+   {
+    "desde": 86.0,
+    "hasta": 86.0,
+    "texto": "resistente / alas discusiones / JAJA / REQUISITO / 82",
+    "zona": "centro"
+   },
+   {
+    "desde": 86.5,
+    "hasta": 86.5,
+    "texto": "inmune / JAJA / REQUISITO / 82",
+    "zona": "centro"
+   },
+   {
+    "desde": 87.0,
+    "hasta": 87.0,
+    "texto": "inmune a los celos, / REQUISITO / 83",
+    "zona": "centro"
+   },
+   {
+    "desde": 87.5,
+    "hasta": 88.0,
+    "texto": "tolerante / REQUISITO / 83",
+    "zona": "centro"
+   },
+   {
+    "desde": 88.5,
+    "hasta": 88.5,
+    "texto": "tolerante al hambre, / REQUISITO / 84",
+    "zona": "centro"
+   },
+   {
+    "desde": 89.0,
+    "hasta": 89.0,
+    "texto": "capaz / JAJA / REQUISITO / 84",
+    "zona": "centro"
+   },
+   {
+    "desde": 89.5,
+    "hasta": 89.5,
+    "texto": "capaz de sobrevivir / REQUISITO / 85",
+    "zona": "centro"
+   },
+   {
+    "desde": 90.0,
+    "hasta": 90.0,
+    "texto": "a un / REQUISITO / 85",
+    "zona": "centro"
+   },
+   {
+    "desde": 90.5,
+    "hasta": 90.5,
+    "texto": "a un 《haz lo / HAZLOQUEQUIERAS / REQUISITO / 85",
+    "zona": "centro"
+   },
+   {
+    "desde": 91.0,
+    "hasta": 91.0,
+    "texto": "I zey》 un e / que quieras> / HAZLOQUEQUIERAS / REQUISITO / 85",
+    "zona": "centro"
+   },
+   {
+    "desde": 91.5,
+    "hasta": 91.5,
+    "texto": "HAZLOQUEQUIERAS / REQUISITO / 85",
+    "zona": "centro"
+   },
+   {
+    "desde": 92.0,
+    "hasta": 92.0,
+    "texto": "y, sobre todo, / FUEAYER? / DIJE? / REQUISITO / 85",
+    "zona": "centro"
+   },
+   {
+    "desde": 92.5,
+    "hasta": 92.5,
+    "texto": "saber / 2+2=5？ FUEAYER? / DIJE? / REQUISITO / 85",
+    "zona": "centro"
+   },
+   {
+    "desde": 93.0,
+    "hasta": 93.0,
+    "texto": "saber exactamente / 2 + 2 = 5? FUEAYER? / QU? / REQUISITO / 86",
+    "zona": "centro"
+   },
+   {
+    "desde": 93.5,
+    "hasta": 93.5,
+    "texto": "FUEAYER? / 2+2 / EQUE / HICE? / REQUISITO / 86",
+    "zona": "centro"
+   },
+   {
+    "desde": 94.0,
+    "hasta": 94.0,
+    "texto": "que le pasa / FUE AYER? / EQUE EHICE? / REQUISITO / 86",
+    "zona": "centro"
+   },
+   {
+    "desde": 94.5,
+    "hasta": 94.5,
+    "texto": "cuando / FUEAYER? / 2=5？ / EQU HICE? / REQUISITO / 86",
+    "zona": "centro"
+   },
+   {
+    "desde": 95.0,
+    "hasta": 95.0,
+    "texto": "cuando ella dice / FUEAYER? 2+2= 5? / CE? / REQUISITO / 86",
+    "zona": "centro"
+   },
+   {
+    "desde": 95.5,
+    "hasta": 95.5,
+    "texto": "《no me / NO ME PASA NADA / REQUISITO / 86",
+    "zona": "centro"
+   },
+   {
+    "desde": 96.0,
+    "hasta": 96.5,
+    "texto": "《no me pasa nada>? / NO ME PASA NADA / REQUISITO / 86",
+    "zona": "centro"
+   },
+   {
+    "desde": 97.0,
+    "hasta": 97.0,
+    "texto": "jAh! / REQUISITO / 86",
+    "zona": "centro"
+   },
+   {
+    "desde": 97.5,
+    "hasta": 97.5,
+    "texto": "jAh!Y tampoco / REQUISITO / 86",
+    "zona": "centro"
+   },
+   {
+    "desde": 98.0,
+    "hasta": 98.0,
+    "texto": "puede / REQUISITO / 86",
+    "zona": "centro"
+   },
+   {
+    "desde": 98.5,
+    "hasta": 99.0,
+    "texto": "puede estar / cansado. / REQUISITO / 87",
+    "zona": "centro"
+   },
+   {
+    "desde": 99.5,
+    "hasta": 99.5,
+    "texto": "Y si tienes / REQUISITO / 87",
+    "zona": "centro"
+   },
+   {
+    "desde": 100.0,
+    "hasta": 100.0,
+    "texto": "/ si tienes un amigo / REQUISITO / 87",
+    "zona": "centro"
+   },
+   {
+    "desde": 100.5,
+    "hasta": 100.5,
+    "texto": "que todavia / REQUISITO / 87",
+    "zona": "centro"
+   },
+   {
+    "desde": 101.0,
+    "hasta": 101.0,
+    "texto": "que todavia / esta / REQUISITO / 87",
+    "zona": "centro"
+   },
+   {
+    "desde": 101.5,
+    "hasta": 101.5,
+    "texto": "que.todavia / esta soltero, / REQUISITO / 87",
+    "zona": "centro"
+   },
+   {
+    "desde": 102.0,
+    "hasta": 102.0,
+    "texto": "es porque / REQUISITO / 87",
+    "zona": "centro"
+   },
+   {
+    "desde": 102.5,
+    "hasta": 102.5,
+    "texto": "es porque no pasa / REQUISITO / 35",
+    "zona": "centro"
+   },
+   {
+    "desde": 103.0,
+    "hasta": 103.0,
+    "texto": "del primer / REQUISITO / Carinoso",
+    "zona": "centro"
+   },
+   {
+    "desde": 103.5,
+    "hasta": 103.5,
+    "texto": "del primer requisito. / FQUISI / Carinoso",
+    "zona": "centro"
+   },
+   {
+    "desde": 104.0,
+    "hasta": 104.0,
+    "texto": "del primer requisito. / EQUISI / Carinoso",
+    "zona": "centro"
+   },
+   {
+    "desde": 104.5,
+    "hasta": 104.5,
+    "texto": "Sigueme / UN Un Dato Seguir / DATO undato",
+    "zona": "centro"
+   },
+   {
+    "desde": 105.0,
+    "hasta": 105.0,
+    "texto": "mas / UN Un Dato / DATO undato",
+    "zona": "centro"
+   },
+   {
+    "desde": 105.5,
+    "hasta": 106.5,
+    "texto": "mas datos asi.",
+    "zona": "arriba"
+   }
+  ],
+  "primer_texto_s": 0.0,
+  "texto_gancho": "Sabias | Sabias que | el | elhombreideal | de | de una mujer / REQUISITO",
+  "palabras_texto_gancho": 10,
+  "pct_tiempo_con_texto": 100,
+  "habla": {
+   "hay_voz": true,
+   "primera_palabra_s": 0.0,
+   "palabras": 214,
+   "palabras_por_seg": 2.02,
+   "palabras_por_seg_hablando": 2.69,
+   "palabras_primeros_3s": 11,
+   "frase_primeros_3s": "¿Sabías que para ser el hombre ideal de una mujer se"
+  },
+  "volumen": {
+   "integrado_lufs": -17.6,
+   "por_segundo": [
+    -46.4,
+    -15.4,
+    -15.9,
+    -16.5,
+    -21.7,
+    -16.9,
+    -20.2,
+    -19.6,
+    -19.7,
+    -18.4,
+    -19.6,
+    -18.9,
+    -18.9,
+    -18.8,
+    -18.0,
+    -16.7,
+    -19.1,
+    -17.9,
+    -18.0,
+    -19.8,
+    -18.2,
+    -17.1,
+    -16.5,
+    -19.3,
+    -17.8,
+    -18.4,
+    -16.7,
+    -20.9,
+    -18.2,
+    -17.2,
+    -15.7,
+    -17.6,
+    -17.7,
+    -18.8,
+    -17.6,
+    -19.3,
+    -17.8,
+    -19.5,
+    -17.0,
+    -18.4,
+    -17.5,
+    -17.3,
+    -18.7,
+    -19.4,
+    -17.3,
+    -19.6,
+    -17.1,
+    -17.0,
+    -19.7,
+    -18.7,
+    -16.9,
+    -18.7,
+    -18.3,
+    -16.9,
+    -19.1,
+    -19.1,
+    -16.5,
+    -18.0,
+    -17.6,
+    -18.4,
+    -17.5,
+    -19.7,
+    -19.1,
+    -19.0,
+    -18.0,
+    -19.7,
+    -17.8,
+    -17.1,
+    -19.9,
+    -19.1,
+    -19.0,
+    -18.1,
+    -18.5,
+    -19.6,
+    -17.9,
+    -16.9,
+    -20.9,
+    -16.5,
+    -17.1,
+    -16.9,
+    -17.7,
+    -21.7,
+    -18.8,
+    -18.2,
+    -18.4,
+    -17.8,
+    -19.6,
+    -18.9,
+    -18.2,
+    -19.8,
+    -17.1,
+    -18.4,
+    -17.4,
+    -18.1,
+    -16.1,
+    -17.5,
+    -20.3,
+    -16.5,
+    -16.7,
+    -22.2,
+    -18.0,
+    -17.0,
+    -18.3,
+    -16.8,
+    -21.6,
+    -16.2,
+    -28.7
+   ],
+   "silencios": []
+  }
+ },
+ "m": {
+  "vistas": 3200000,
+  "likes": 476800,
+  "coment": 8998,
+  "compart": 110700,
+  "guard": 42163
+ },
+ "audio": {
+  "url": "https://vm.tiktok.com/YGWaDuVdD/",
+  "idioma": "es",
+  "modelo": "small",
+  "texto": "¿Sabías que para ser el hombre ideal de una mujer se necesita ser cariñoso, amable, simpático, romántico, detallista, esposo, amigo, amante, confidente, protector, caballero, fiel, comprensivo, paciente, divertido, inteligente, trabajador, responsable, elegante, atractivo, alto, musculoso, pecho peludo, barba perfecta, sonrisa bonita, voz de locutor, entrenador fitness, psicólogo, médico, enfermero, chef, mecánico, electricista, plomero, carpintero, arquitecto, ingeniero, fotógrafo, conductor, guardaespaldas, masajista, bailarín, cantante, comediante, peluquero, asesor financiero, empresario, millonario, cajero automático, repartidor, detective privado, organizador de viajes, decorador, jardinero, técnico de celulares, experto en maquillaje, asesor de moda, cargador de bolsos, abridor de frascos, exterminador de cucarachas, calentador de pies, almohada humana, fotógrafo de Instagram, adivino de pensamientos, lector de indirectas, experto en disculpas, detector de cambios de humor, comprador de chocolates, solucionador de problemas, compañero de chismes, oyente profesional, GPS humano, control remoto, despertador, terapeuta emocional, guerrero de Dios, superhéroe, domador de suegras, negociador de conflictos, experto en fechas especiales, recordatorio de aniversarios, resistente a las discusiones, inmune a los celos, tolerante al hambre, capaz de sobrevivir aún, haz lo que quieras, y sobre todo, saber exactamente qué le pasa cuando ella dice, no me pasa nada. Ah, y tampoco puede estar cansado. Y si tienes un amigo que todavía está soltero, es porque no pasa del primer requisito. Sígueme para más datos así.",
+  "segmentos": [
+   {
+    "inicio": 0.0,
+    "fin": 5.9,
+    "texto": "¿Sabías que para ser el hombre ideal de una mujer se necesita ser cariñoso, amable,"
+   },
+   {
+    "inicio": 6.1,
+    "fin": 12.8,
+    "texto": "simpático, romántico, detallista, esposo, amigo, amante, confidente, protector, caballero,"
+   },
+   {
+    "inicio": 13.0,
+    "fin": 20.0,
+    "texto": "fiel, comprensivo, paciente, divertido, inteligente, trabajador, responsable, elegante, atractivo,"
+   },
+   {
+    "inicio": 20.2,
+    "fin": 26.3,
+    "texto": "alto, musculoso, pecho peludo, barba perfecta, sonrisa bonita, voz de locutor, entrenador"
+   },
+   {
+    "inicio": 26.3,
+    "fin": 32.6,
+    "texto": "fitness, psicólogo, médico, enfermero, chef, mecánico, electricista, plomero, carpintero,"
+   },
+   {
+    "inicio": 33.0,
+    "fin": 39.1,
+    "texto": "arquitecto, ingeniero, fotógrafo, conductor, guardaespaldas, masajista, bailarín, cantante,"
+   },
+   {
+    "inicio": 39.4,
+    "fin": 45.7,
+    "texto": "comediante, peluquero, asesor financiero, empresario, millonario, cajero automático, repartidor,"
+   },
+   {
+    "inicio": 46.0,
+    "fin": 50.9,
+    "texto": "detective privado, organizador de viajes, decorador, jardinero, técnico de celulares,"
+   },
+   {
+    "inicio": 50.9,
+    "fin": 56.7,
+    "texto": "experto en maquillaje, asesor de moda, cargador de bolsos, abridor de frascos, exterminador de"
+   },
+   {
+    "inicio": 56.7,
+    "fin": 62.3,
+    "texto": "cucarachas, calentador de pies, almohada humana, fotógrafo de Instagram, adivino de pensamientos,"
+   },
+   {
+    "inicio": 62.7,
+    "fin": 67.3,
+    "texto": "lector de indirectas, experto en disculpas, detector de cambios de humor, comprador de"
+   },
+   {
+    "inicio": 67.3,
+    "fin": 71.9,
+    "texto": "chocolates, solucionador de problemas, compañero de chismes, oyente profesional,"
+   },
+   {
+    "inicio": 72.3,
+    "fin": 77.8,
+    "texto": "GPS humano, control remoto, despertador, terapeuta emocional, guerrero de Dios,"
+   },
+   {
+    "inicio": 77.8,
+    "fin": 83.2,
+    "texto": "superhéroe, domador de suegras, negociador de conflictos, experto en fechas especiales,"
+   },
+   {
+    "inicio": 83.4,
+    "fin": 88.7,
+    "texto": "recordatorio de aniversarios, resistente a las discusiones, inmune a los celos, tolerante al hambre,"
+   },
+   {
+    "inicio": 89.1,
+    "fin": 94.5,
+    "texto": "capaz de sobrevivir aún, haz lo que quieras, y sobre todo, saber exactamente qué le pasa"
+   },
+   {
+    "inicio": 94.5,
+    "fin": 99.1,
+    "texto": "cuando ella dice, no me pasa nada. Ah, y tampoco puede estar cansado."
+   },
+   {
+    "inicio": 99.5,
+    "fin": 104.1,
+    "texto": "Y si tienes un amigo que todavía está soltero, es porque no pasa del primer requisito."
+   },
+   {
+    "inicio": 104.5,
+    "fin": 106.0,
+    "texto": "Sígueme para más datos así."
+   }
+  ],
+  "descripcion": "",
+  "musica": "sonido original - Un Dato – Un Dato"
+ }
+}

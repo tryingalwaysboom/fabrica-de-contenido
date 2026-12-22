@@ -1,0 +1,1073 @@
+{
+ "cortes": [
+  6.53,
+  8.93,
+  12.7,
+  18.62,
+  27.42,
+  47.25,
+  50.73,
+  59.28,
+  64.93
+ ],
+ "n_cortes": 9,
+ "primer_corte_s": 6.53,
+ "cortes_por_10s": 1.06,
+ "plano_medio_s": 8.5,
+ "plano_mas_largo_s": 20.07,
+ "texto_pantalla": [
+  {
+   "desde": 0.0,
+   "hasta": 0.0,
+   "texto": "POR QUE / Date / Short",
+   "zona": "centro"
+  },
+  {
+   "desde": 0.5,
+   "hasta": 0.5,
+   "texto": "POR QUE / ENVEJECES / Date / Short",
+   "zona": "centro"
+  },
+  {
+   "desde": 1.0,
+   "hasta": 1.0,
+   "texto": "PORQUE / ENVEJECESY / MUERES, / Date / Short",
+   "zona": "centro"
+  },
+  {
+   "desde": 1.5,
+   "hasta": 1.5,
+   "texto": "SI / Short Date",
+   "zona": "centro"
+  },
+  {
+   "desde": 2.0,
+   "hasta": 2.0,
+   "texto": "SITU CUERPO / Short Date",
+   "zona": "centro"
+  },
+  {
+   "desde": 2.5,
+   "hasta": 2.5,
+   "texto": "SI TU CUERPO / SABE REPARARSE / Date",
+   "zona": "centro"
+  },
+  {
+   "desde": 3.0,
+   "hasta": 3.0,
+   "texto": "SITU CUERPO / SABEREPARARSE / Date / Short",
+   "zona": "centro"
+  },
+  {
+   "desde": 3.5,
+   "hasta": 3.5,
+   "texto": "SOLO? / Date' / Short",
+   "zona": "centro"
+  },
+  {
+   "desde": 4.0,
+   "hasta": 4.0,
+   "texto": "TE / Date",
+   "zona": "centro"
+  },
+  {
+   "desde": 4.5,
+   "hasta": 4.5,
+   "texto": "TE CORTAS, / Short Date",
+   "zona": "centro"
+  },
+  {
+   "desde": 5.0,
+   "hasta": 5.0,
+   "texto": "TE CORTAS, Y LA / Short Date",
+   "zona": "centro"
+  },
+  {
+   "desde": 5.5,
+   "hasta": 5.5,
+   "texto": "CIERRA. / Short Date",
+   "zona": "centro"
+  },
+  {
+   "desde": 6.0,
+   "hasta": 6.0,
+   "texto": "CIERRA. / Date",
+   "zona": "centro"
+  },
+  {
+   "desde": 6.5,
+   "hasta": 6.5,
+   "texto": "CIERRA.TE / ROMPES / Short Date",
+   "zona": "centro"
+  },
+  {
+   "desde": 7.0,
+   "hasta": 7.0,
+   "texto": "CIERRA. TE / ROMPES UN / HUESO, / Short Date",
+   "zona": "arriba"
+  },
+  {
+   "desde": 7.5,
+   "hasta": 7.5,
+   "texto": "CIERRA. TE / ROMPES UN / HUESO, Y / Short Date",
+   "zona": "arriba"
+  },
+  {
+   "desde": 8.0,
+   "hasta": 8.5,
+   "texto": "SE SUELDA. / Short Date",
+   "zona": "centro"
+  },
+  {
+   "desde": 9.0,
+   "hasta": 9.5,
+   "texto": "ENTONCES, / Short Date",
+   "zona": "centro"
+  },
+  {
+   "desde": 10.0,
+   "hasta": 10.0,
+   "texto": "ENTONCES,POR / QUE CON / 20 / ANOS / Short Date",
+   "zona": "centro"
+  },
+  {
+   "desde": 10.5,
+   "hasta": 10.5,
+   "texto": "ANOS / 67 / ANOS / Short Date",
+   "zona": "centro"
+  },
+  {
+   "desde": 11.0,
+   "hasta": 11.0,
+   "texto": "ANOS DEJA DE / 80 / ANOS / Short Date",
+   "zona": "centro"
+  },
+  {
+   "desde": 11.5,
+   "hasta": 12.0,
+   "texto": "ANOS DEJA DE / HACERLO? / 80 / ANOS / Short Date",
+   "zona": "centro"
+  },
+  {
+   "desde": 12.5,
+   "hasta": 12.5,
+   "texto": "MUCHA / GOO / Date",
+   "zona": "centro"
+  },
+  {
+   "desde": 13.0,
+   "hasta": 13.0,
+   "texto": "MUCHA GENTE / CREE / GOO / Date",
+   "zona": "centro"
+  },
+  {
+   "desde": 13.5,
+   "hasta": 13.5,
+   "texto": "MUCHA GENTE / CREE QUE / MORIMOS / GOO / Date",
+   "zona": "centro"
+  },
+  {
+   "desde": 14.0,
+   "hasta": 14.0,
+   "texto": "PARA / GOO / Date",
+   "zona": "centro"
+  },
+  {
+   "desde": 14.5,
+   "hasta": 14.5,
+   "texto": "PARA DEJARLES / Date",
+   "zona": "centro"
+  },
+  {
+   "desde": 15.0,
+   "hasta": 15.0,
+   "texto": "PARA DEJARLES / LUGAR A LOS / Date",
+   "zona": "centro"
+  },
+  {
+   "desde": 15.5,
+   "hasta": 16.0,
+   "texto": "JOVENES. / Date",
+   "zona": "centro"
+  },
+  {
+   "desde": 16.5,
+   "hasta": 16.5,
+   "texto": "JOVENES. PERO / LA EVOLUCION / Date",
+   "zona": "centro"
+  },
+  {
+   "desde": 17.0,
+   "hasta": 17.0,
+   "texto": "JOVENES. PERO / LA EVOLUCION NO / Date'",
+   "zona": "centro"
+  },
+  {
+   "desde": 17.5,
+   "hasta": 17.5,
+   "texto": "PLANEA / Date / Short",
+   "zona": "centro"
+  },
+  {
+   "desde": 18.0,
+   "hasta": 18.0,
+   "texto": "PLANEA NADA. / Date / Short",
+   "zona": "centro"
+  },
+  {
+   "desde": 18.5,
+   "hasta": 19.0,
+   "texto": "LA VERDADERA",
+   "zona": "arriba"
+  },
+  {
+   "desde": 19.5,
+   "hasta": 19.5,
+   "texto": "LAVERDADERA / RAZON ES / Date",
+   "zona": "centro"
+  },
+  {
+   "desde": 20.0,
+   "hasta": 20.0,
+   "texto": "LAVERDADERA / RAZON ES OTRA: / Date",
+   "zona": "centro"
+  },
+  {
+   "desde": 20.5,
+   "hasta": 20.5,
+   "texto": "LAVERDADERA / RAZON ES OTRA: / EN",
+   "zona": "arriba"
+  },
+  {
+   "desde": 21.0,
+   "hasta": 21.0,
+   "texto": "LA NATURALEZA,",
+   "zona": "arriba"
+  },
+  {
+   "desde": 21.5,
+   "hasta": 21.5,
+   "texto": "LA NATURALEZA, / CASI / Date",
+   "zona": "centro"
+  },
+  {
+   "desde": 22.0,
+   "hasta": 22.0,
+   "texto": "LA NATURALEZA, / CASI NINGUN / Date",
+   "zona": "centro"
+  },
+  {
+   "desde": 22.5,
+   "hasta": 22.5,
+   "texto": "ANIMAL / Date",
+   "zona": "centro"
+  },
+  {
+   "desde": 23.0,
+   "hasta": 23.0,
+   "texto": "ANIMAL LLEGA A / Dat",
+   "zona": "centro"
+  },
+  {
+   "desde": 23.5,
+   "hasta": 23.5,
+   "texto": "ANIMALLLEGAA / VIEJO.",
+   "zona": "arriba"
+  },
+  {
+   "desde": 24.5,
+   "hasta": 24.5,
+   "texto": "A UN RATON SE / Datell",
+   "zona": "centro"
+  },
+  {
+   "desde": 25.0,
+   "hasta": 25.0,
+   "texto": "UN / Datelll",
+   "zona": "centro"
+  },
+  {
+   "desde": 25.5,
+   "hasta": 25.5,
+   "texto": "UN BUHO MUCHO / Date'",
+   "zona": "centro"
+  },
+  {
+   "desde": 26.0,
+   "hasta": 26.0,
+   "texto": "UN BUHO MUCHO / ANTES / LA VIDA DE UN RATON",
+   "zona": "arriba"
+  },
+  {
+   "desde": 26.5,
+   "hasta": 27.0,
+   "texto": "ENVEJECER. / LA VIDA DE UN RATON / AQUISEACABO",
+   "zona": "centro"
+  },
+  {
+   "desde": 27.5,
+   "hasta": 27.5,
+   "texto": "ASi QUE / Short Date",
+   "zona": "centro"
+  },
+  {
+   "desde": 28.0,
+   "hasta": 28.0,
+   "texto": "ASi QUE UN GEN / Short Date",
+   "zona": "centro"
+  },
+  {
+   "desde": 28.5,
+   "hasta": 28.5,
+   "texto": "DANA / 20 40 60 / Date ANOS / Short",
+   "zona": "centro"
+  },
+  {
+   "desde": 29.0,
+   "hasta": 29.0,
+   "texto": "DANA A LOS / 20 40 60 70 80 / Date ANOS / Short",
+   "zona": "centro"
+  },
+  {
+   "desde": 29.5,
+   "hasta": 29.5,
+   "texto": "DANA A LOS / SETENTA / 20 40 60 70 80 / Date ANOS / Short",
+   "zona": "centro"
+  },
+  {
+   "desde": 30.0,
+   "hasta": 30.0,
+   "texto": "INVISIBLE: / 一20 40 60 70 80 / Date ANOS / Short",
+   "zona": "centro"
+  },
+  {
+   "desde": 30.5,
+   "hasta": 30.5,
+   "texto": "INVISIBLE: / 20 40 60 7080 / Date ANOS / Short",
+   "zona": "centro"
+  },
+  {
+   "desde": 31.0,
+   "hasta": 31.0,
+   "texto": "INVISIBLE: / CUANDO POR / 20---么0 60 70 80 / Dateé ANOS / Short LA SELECCION SOLO VE ESTO",
+   "zona": "centro"
+  },
+  {
+   "desde": 31.5,
+   "hasta": 31.5,
+   "texto": "ACTUA, / 1111 / 40 60 708 80 / Dateé ANOS / Short LA SELECCION SOLO VE ESTO",
+   "zona": "centro"
+  },
+  {
+   "desde": 32.0,
+   "hasta": 32.0,
+   "texto": "ACTUA, YA / 1111 / 60 708 80 / Date ANOS / Short LA SELECCION SOLO VE ESTO",
+   "zona": "centro"
+  },
+  {
+   "desde": 32.5,
+   "hasta": 32.5,
+   "texto": "ACTUA, YA / TUVISTEHIJOS / 1111 / 20 40 60 708 80 / Date ANOS / Short LA SELECCION SOLO VE ESTO",
+   "zona": "centro"
+  },
+  {
+   "desde": 33.0,
+   "hasta": 33.0,
+   "texto": "ACTUA, YA / TUVISTEHIJOSY / 1111 / 20 60 7080 / Dateé ANOS / Short LA SELECCION SOLO VE ESTO",
+   "zona": "centro"
+  },
+  {
+   "desde": 33.5,
+   "hasta": 33.5,
+   "texto": "SE LO PASASTE. / 1111 / 1111 / 20 --40 607080 / Date ANOS / Short LA SELECCION SOLO VE ESTO",
+   "zona": "centro"
+  },
+  {
+   "desde": 34.0,
+   "hasta": 34.0,
+   "texto": "SELOPASASTE. / 1111 / 1111 / 20- 60 7080 / Date ANOS / Short LA SELECCION SOLO VE ESTO",
+   "zona": "centro"
+  },
+  {
+   "desde": 34.5,
+   "hasta": 34.5,
+   "texto": "1111 / Short Date",
+   "zona": "centro"
+  },
+  {
+   "desde": 35.0,
+   "hasta": 35.5,
+   "texto": "Y HAY ALGO PEOR: / 1.1.11 / Date / Short",
+   "zona": "centro"
+  },
+  {
+   "desde": 36.0,
+   "hasta": 36.0,
+   "texto": "YHAYALGOPEOR: / 1.1.11 / Date / Short",
+   "zona": "centro"
+  },
+  {
+   "desde": 36.5,
+   "hasta": 36.5,
+   "texto": "TE HACEN / Date' / Short",
+   "zona": "centro"
+  },
+  {
+   "desde": 37.0,
+   "hasta": 37.0,
+   "texto": "TEHACENFUERTE / Short Date",
+   "zona": "centro"
+  },
+  {
+   "desde": 37.5,
+   "hasta": 37.5,
+   "texto": "TEHACENFUERTE / Y FERTIL / Date / Short",
+   "zona": "centro"
+  },
+  {
+   "desde": 38.0,
+   "hasta": 38.0,
+   "texto": "LOSVEINTE, / A L0S 20 / Date\" / Short",
+   "zona": "centro"
+  },
+  {
+   "desde": 38.5,
+   "hasta": 38.5,
+   "texto": "LOS VEINTE, / A L0S 20 / Date / Short",
+   "zona": "centro"
+  },
+  {
+   "desde": 39.0,
+   "hasta": 39.0,
+   "texto": "LOSVEINTE,YTE / PASAN / Date / Short",
+   "zona": "centro"
+  },
+  {
+   "desde": 39.5,
+   "hasta": 39.5,
+   "texto": "CUENTA / LA CUENTA / FUERZA / ALOS20 / HIJOS / ALOS20 / ENERGIA / ALOS20 / Date\" / Short",
+   "zona": "centro"
+  },
+  {
+   "desde": 40.0,
+   "hasta": 40.0,
+   "texto": "CUENTAALOS / SETENTA. / LA CUENTA / FUERZA / ALOS20 / HIJOS / ALOS20 / ENERGIA / ALOS20 / SE COBRA: / ALOS70 / Date / Short",
+   "zona": "centro"
+  },
+  {
+   "desde": 40.5,
+   "hasta": 40.5,
+   "texto": "CUENTAALOS / SETENTA. / LA CUENTA / FUERZA / ALOS20 / HIJOS / ALOS20 / ENERGIA / ALOS20 / SE COBRA: / AL0S70 / Short",
+   "zona": "centro"
+  },
+  {
+   "desde": 41.0,
+   "hasta": 41.0,
+   "texto": "COMPRAR / LA CUENTA / FUERZA / AL0S20 / HIJOS / AL0S20 / 2070 / CRED / Date / Short",
+   "zona": "centro"
+  },
+  {
+   "desde": 41.5,
+   "hasta": 41.5,
+   "texto": "COMPRARA / CREDITO. / LA CUENTA / FUERZA / AL0S20 / HIJOS / ALOS20 / 2070 / CREDITO / Date' / Short",
+   "zona": "centro"
+  },
+  {
+   "desde": 42.0,
+   "hasta": 42.0,
+   "texto": "COMPRARA / CREDITO. / LA CUENTA / FUERZA / AL0S20 / HIJOS / AL0S20 / 70 / 2070 / CREDITO / Short Date`",
+   "zona": "centro"
+  },
+  {
+   "desde": 42.5,
+   "hasta": 42.5,
+   "texto": "ADEMAS, / TU ENERGIA / Short Date",
+   "zona": "centro"
+  },
+  {
+   "desde": 43.0,
+   "hasta": 43.0,
+   "texto": "ADEMAS, / REPARAR / TU ENERGIA / REPARAR / Date'",
+   "zona": "centro"
+  },
+  {
+   "desde": 43.5,
+   "hasta": 43.5,
+   "texto": "ADEMAS, / REPARARCUESTA / TU ENERGIA / REPARAR / Date'",
+   "zona": "centro"
+  },
+  {
+   "desde": 44.0,
+   "hasta": 44.0,
+   "texto": "ENERGiA, / TU ENERGIA / REPARAR / Date'",
+   "zona": "centro"
+  },
+  {
+   "desde": 44.5,
+   "hasta": 44.5,
+   "texto": "Energia, Y tu / TU ENERGIA / REPARAR / Date",
+   "zona": "centro"
+  },
+  {
+   "desde": 45.0,
+   "hasta": 45.0,
+   "texto": "Energia, Y tu / CUERPO / TU ENERGIA / REPARAR / Date'",
+   "zona": "centro"
+  },
+  {
+   "desde": 45.5,
+   "hasta": 45.5,
+   "texto": "GASTARLA / TU ENERGIA / REPARAR HIJOS / Date",
+   "zona": "centro"
+  },
+  {
+   "desde": 46.0,
+   "hasta": 46.0,
+   "texto": "GASTARLAEN / TENER / TU ENERGIA / REPARAR HIJOS / Date'",
+   "zona": "centro"
+  },
+  {
+   "desde": 46.5,
+   "hasta": 46.5,
+   "texto": "GASTARLAEN / TENERHIJOS. / TU ENERGIA / REPARAR HIJOS / Date'",
+   "zona": "centro"
+  },
+  {
+   "desde": 47.0,
+   "hasta": 47.0,
+   "texto": "GASTARLA EN / TENERHIJOS. / NADIE / TU ENERGIA / REPARAR HIJOS / Date'",
+   "zona": "centro"
+  },
+  {
+   "desde": 47.5,
+   "hasta": 47.5,
+   "texto": "LE PONE / Short",
+   "zona": "centro"
+  },
+  {
+   "desde": 48.0,
+   "hasta": 48.0,
+   "texto": "LEPONEMOTOR / NUEVO",
+   "zona": "arriba"
+  },
+  {
+   "desde": 48.5,
+   "hasta": 48.5,
+   "texto": "LEPONEMOTOR / NUEVO A UN",
+   "zona": "arriba"
+  },
+  {
+   "desde": 49.0,
+   "hasta": 49.0,
+   "texto": "AUTOQUEVAA / CHOCAR / Shor",
+   "zona": "centro"
+  },
+  {
+   "desde": 49.5,
+   "hasta": 49.5,
+   "texto": "AUTOQUEVAA / CHOCAR ESTE / Shor",
+   "zona": "centro"
+  },
+  {
+   "desde": 50.0,
+   "hasta": 50.0,
+   "texto": "ANO. / Short",
+   "zona": "centro"
+  },
+  {
+   "desde": 50.5,
+   "hasta": 50.5,
+   "texto": "LA / Date",
+   "zona": "centro"
+  },
+  {
+   "desde": 51.0,
+   "hasta": 51.5,
+   "texto": "LA PRUEBA: / Short Date",
+   "zona": "centro"
+  },
+  {
+   "desde": 52.0,
+   "hasta": 52.0,
+   "texto": "LAPRUEBA:ESTE / MURCIELAGO / Short Date",
+   "zona": "centro"
+  },
+  {
+   "desde": 52.5,
+   "hasta": 52.5,
+   "texto": "PESA / Date",
+   "zona": "centro"
+  },
+  {
+   "desde": 53.0,
+   "hasta": 53.0,
+   "texto": "PESA MENOS / Date / Short",
+   "zona": "centro"
+  },
+  {
+   "desde": 53.5,
+   "hasta": 53.5,
+   "texto": "PESA MENOS QUE / UN RATON. / 20， / Date / Short",
+   "zona": "centro"
+  },
+  {
+   "desde": 54.0,
+   "hasta": 54.0,
+   "texto": "PESA MENOS QUE / UN RATON. / Short Date' / 20",
+   "zona": "centro"
+  },
+  {
+   "desde": 54.5,
+   "hasta": 54.5,
+   "texto": "RATON, / Short Date",
+   "zona": "centro"
+  },
+  {
+   "desde": 55.0,
+   "hasta": 55.0,
+   "texto": "RAton, bIEn / CUIDADO, / Short Date",
+   "zona": "centro"
+  },
+  {
+   "desde": 55.5,
+   "hasta": 55.5,
+   "texto": "RATOn, BIEN / CUIDADO, VIVE / Short Date",
+   "zona": "centro"
+  },
+  {
+   "desde": 56.0,
+   "hasta": 56.0,
+   "texto": "RATon, BIEn / CUIDADO,VIVE / TRES / ANOS / Short Date",
+   "zona": "centro"
+  },
+  {
+   "desde": 56.5,
+   "hasta": 56.5,
+   "texto": "ANOS. / ANOS / Short Date",
+   "zona": "centro"
+  },
+  {
+   "desde": 57.0,
+   "hasta": 57.0,
+   "texto": "ANOS. EL / MURCIELAGO, / ANOS / Short Date",
+   "zona": "centro"
+  },
+  {
+   "desde": 57.5,
+   "hasta": 57.5,
+   "texto": "ANOS. EL / MURCIELAGO, / ANOS / Date ANOS / Short",
+   "zona": "centro"
+  },
+  {
+   "desde": 58.0,
+   "hasta": 58.0,
+   "texto": "ANOS.EL / MURCIELAGO, / CUARENTA / ANOS / Date' 24 ANOS / Short",
+   "zona": "centro"
+  },
+  {
+   "desde": 58.5,
+   "hasta": 58.5,
+   "texto": "YUNO. / ANOS / Date' 41 ANOS / Short",
+   "zona": "centro"
+  },
+  {
+   "desde": 59.0,
+   "hasta": 59.0,
+   "texto": "ANOS / Date' 41 ANOS / Short",
+   "zona": "centro"
+  },
+  {
+   "desde": 59.5,
+   "hasta": 59.5,
+   "texto": "poR Que? / Date' / Short)",
+   "zona": "centro"
+  },
+  {
+   "desde": 60.0,
+   "hasta": 60.0,
+   "texto": "por que? / PORQUE / Date\" / Short",
+   "zona": "centro"
+  },
+  {
+   "desde": 60.5,
+   "hasta": 60.5,
+   "texto": "POR QUe? / PORQUEVUELA, / Date' / Short",
+   "zona": "centro"
+  },
+  {
+   "desde": 61.0,
+   "hasta": 61.0,
+   "texto": "POR QUe? / PORQUEVUELA, / CASI / Date' / Shor",
+   "zona": "centro"
+  },
+  {
+   "desde": 61.5,
+   "hasta": 61.5,
+   "texto": "NADA / Date' / Short",
+   "zona": "centro"
+  },
+  {
+   "desde": 62.0,
+   "hasta": 62.0,
+   "texto": "NADA SELOCOME. / Date' / Short",
+   "zona": "centro"
+  },
+  {
+   "desde": 62.5,
+   "hasta": 62.5,
+   "texto": "NADA SE LO COME. / Date\" / Short",
+   "zona": "centro"
+  },
+  {
+   "desde": 63.0,
+   "hasta": 63.0,
+   "texto": "si / Date`",
+   "zona": "centro"
+  },
+  {
+   "desde": 63.5,
+   "hasta": 63.5,
+   "texto": "Si LE CONVIENE / Short",
+   "zona": "centro"
+  },
+  {
+   "desde": 64.0,
+   "hasta": 64.0,
+   "texto": "Si LE CONVIENE / REPARARSE. / Shor",
+   "zona": "centro"
+  },
+  {
+   "desde": 64.5,
+   "hasta": 64.5,
+   "texto": "Si LE CONVIENE / REPARARSE. / Date'",
+   "zona": "centro"
+  },
+  {
+   "desde": 65.0,
+   "hasta": 65.0,
+   "texto": "Y AL TIBURON / Short Date'",
+   "zona": "centro"
+  },
+  {
+   "desde": 65.5,
+   "hasta": 66.0,
+   "texto": "Y AL TIBURON DE / GROENLANDIA, / Date'",
+   "zona": "centro"
+  },
+  {
+   "desde": 66.5,
+   "hasta": 66.5,
+   "texto": "QUE CASI NADIE / Date",
+   "zona": "centro"
+  },
+  {
+   "desde": 67.0,
+   "hasta": 67.0,
+   "texto": "QUE CASI NADIE / CAZA, / Short Date",
+   "zona": "centro"
+  },
+  {
+   "desde": 67.5,
+   "hasta": 67.5,
+   "texto": "QUE CASI NADIE / CAZA, LE / Short",
+   "zona": "centro"
+  },
+  {
+   "desde": 68.0,
+   "hasta": 68.0,
+   "texto": "ALCANZA PARA / Date",
+   "zona": "centro"
+  },
+  {
+   "desde": 68.5,
+   "hasta": 68.5,
+   "texto": "ALCANZAPARA / VIVIR MAS / Date +126 ANOS / Short",
+   "zona": "centro"
+  },
+  {
+   "desde": 69.0,
+   "hasta": 69.0,
+   "texto": "DOSCIENTOS / Date +239 ANOS / Short",
+   "zona": "centro"
+  },
+  {
+   "desde": 69.5,
+   "hasta": 69.5,
+   "texto": "DOSCIENTOS / Date +269 ANOS",
+   "zona": "centro"
+  },
+  {
+   "desde": 70.0,
+   "hasta": 70.0,
+   "texto": "DOSCIENTOS / SETENTAANOS. / Date' +270 ANOS / Short",
+   "zona": "centro"
+  },
+  {
+   "desde": 70.5,
+   "hasta": 70.5,
+   "texto": "DOSCIENTOS / SETENTAANOS. / Date' +270 ANOS",
+   "zona": "centro"
+  },
+  {
+   "desde": 71.0,
+   "hasta": 71.0,
+   "texto": "Asi / Date +270 ANOS / Short",
+   "zona": "centro"
+  },
+  {
+   "desde": 71.5,
+   "hasta": 71.5,
+   "texto": "ASi QUE / Short Date",
+   "zona": "centro"
+  },
+  {
+   "desde": 72.0,
+   "hasta": 72.0,
+   "texto": "ASi QUE LA / EVOLUCION / Short Date",
+   "zona": "centro"
+  },
+  {
+   "desde": 72.5,
+   "hasta": 72.5,
+   "texto": "NECESITA / Date / Short",
+   "zona": "centro"
+  },
+  {
+   "desde": 73.0,
+   "hasta": 73.0,
+   "texto": "NECESITA QUE / Date / Short",
+   "zona": "centro"
+  },
+  {
+   "desde": 73.5,
+   "hasta": 73.5,
+   "texto": "NECESITA QUE / MUERAS. / Date / Short",
+   "zona": "centro"
+  },
+  {
+   "desde": 74.0,
+   "hasta": 74.5,
+   "texto": "SIMPLEMENTE, / Date / Short",
+   "zona": "centro"
+  },
+  {
+   "desde": 75.0,
+   "hasta": 75.0,
+   "texto": "SIMPLEMENTE, / DESPUES / Date",
+   "zona": "centro"
+  },
+  {
+   "desde": 75.5,
+   "hasta": 75.5,
+   "texto": "HIJOS, / Date' / hort",
+   "zona": "centro"
+  },
+  {
+   "desde": 76.0,
+   "hasta": 76.0,
+   "texto": "HIJoS, DEJO / hort",
+   "zona": "centro"
+  },
+  {
+   "desde": 76.5,
+   "hasta": 76.5,
+   "texto": "HIJOS,DEJO DE / CUIDARTE. / Date\" / hort",
+   "zona": "centro"
+  },
+  {
+   "desde": 77.0,
+   "hasta": 77.0,
+   "texto": "HIJOS, DEJO DE / CUIDARTE. / Date' / or",
+   "zona": "centro"
+  },
+  {
+   "desde": 77.5,
+   "hasta": 77.5,
+   "texto": "HOY / Date' / Short un / OO / Short Date",
+   "zona": "centro"
+  },
+  {
+   "desde": 78.0,
+   "hasta": 78.0,
+   "texto": "HOY HAY / LABORATORIOS / Date- / Short / Date / Short",
+   "zona": "centro"
+  },
+  {
+   "desde": 78.5,
+   "hasta": 78.5,
+   "texto": "HOY HAY / LABORATORIOS / QUE / Date' / A VTDADELF RATON / Hhont / Date / Short",
+   "zona": "centro"
+  },
+  {
+   "desde": 79.0,
+   "hasta": 79.0,
+   "texto": "ALARGAN / LA VIDA DEL RATON / Short Date",
+   "zona": "centro"
+  },
+  {
+   "desde": 79.5,
+   "hasta": 79.5,
+   "texto": "ALARGAN LA VIDA / LA VIDA DEL RATON / Short Daté",
+   "zona": "centro"
+  },
+  {
+   "desde": 80.0,
+   "hasta": 80.0,
+   "texto": "ALARGANLAVIDA / A UN RATON / LA VIDA DEL RATON / MASVIDA / Date / Short",
+   "zona": "centro"
+  },
+  {
+   "desde": 80.5,
+   "hasta": 80.5,
+   "texto": "CON UN / MEDICAMENTO. / LA VIDA DEL RATON / MAS VIDA / Short Dateé",
+   "zona": "centro"
+  },
+  {
+   "desde": 81.0,
+   "hasta": 81.5,
+   "texto": "CON UN / MEDICAMENTO. / LA VIDA DEL RATON / MASVIDA / Date / Short",
+   "zona": "centro"
+  },
+  {
+   "desde": 82.0,
+   "hasta": 82.0,
+   "texto": "CON UN / MEDICAMENTO.Y / TODOS / LA VIDA DEL RATON / MASVIDA / Date / Short",
+   "zona": "centro"
+  },
+  {
+   "desde": 82.5,
+   "hasta": 82.5,
+   "texto": "EMPEZARON / LA VIDA DEL RATON / MASVIDA / Date / Short",
+   "zona": "centro"
+  },
+  {
+   "desde": 83.0,
+   "hasta": 83.0,
+   "texto": "EMPEZARON CON / LA MISMA / LA VIDA DEL RATON / MASVIDA / Date / Short",
+   "zona": "centro"
+  },
+  {
+   "desde": 83.5,
+   "hasta": 83.5,
+   "texto": "PREGUNTA: / LA VIDA DEL RATON / MASVIDA / Dateé / Short",
+   "zona": "centro"
+  },
+  {
+   "desde": 84.0,
+   "hasta": 84.0,
+   "texto": "PREGUNTA: / LA VIDA DEL RA / S VID / Date' / Short",
+   "zona": "centro"
+  },
+  {
+   "desde": 84.5,
+   "hasta": 84.5,
+   "texto": "PREGUNTA: / Date / Short",
+   "zona": "centro"
+  }
+ ],
+ "primer_texto_s": 0.0,
+ "texto_gancho": "POR QUE / Date / Short | POR QUE / ENVEJECES / Date / Short | PORQUE / ENVEJECESY / MUERES, / Date / Short | SI / Short Date | SITU CUERPO / Short Date | SI TU CUERPO / SABE REPARARSE / Date",
+ "palabras_texto_gancho": 27,
+ "pct_tiempo_con_texto": 99,
+ "habla": {
+  "hay_voz": true,
+  "primera_palabra_s": 0.0,
+  "palabras": 243,
+  "palabras_por_seg": 2.86,
+  "palabras_por_seg_hablando": 3.67,
+  "palabras_primeros_3s": 10,
+  "frase_primeros_3s": "¿Por qué envejeces y mueres si tu cuerpo sabe repararse"
+ },
+ "volumen": {
+  "integrado_lufs": -21.4,
+  "por_segundo": [
+   -50.6,
+   -21.4,
+   -21.8,
+   -23.8,
+   -25.2,
+   -22.0,
+   -24.3,
+   -21.2,
+   -26.0,
+   -24.2,
+   -21.5,
+   -24.3,
+   -28.5,
+   -19.1,
+   -20.2,
+   -24.5,
+   -23.7,
+   -19.8,
+   -25.0,
+   -21.1,
+   -27.8,
+   -21.0,
+   -18.6,
+   -23.5,
+   -22.3,
+   -19.5,
+   -22.6,
+   -24.9,
+   -20.2,
+   -22.0,
+   -25.5,
+   -21.6,
+   -20.3,
+   -22.2,
+   -26.1,
+   -22.6,
+   -22.8,
+   -20.6,
+   -22.2,
+   -21.4,
+   -25.4,
+   -21.6,
+   -24.2,
+   -20.4,
+   -24.5,
+   -20.2,
+   -23.6,
+   -22.2,
+   -19.2,
+   -22.3,
+   -29.1,
+   -23.7,
+   -19.8,
+   -21.4,
+   -25.0,
+   -20.7,
+   -24.8,
+   -23.4,
+   -23.9,
+   -26.1,
+   -23.1,
+   -21.3,
+   -24.5,
+   -19.8,
+   -27.4,
+   -19.3,
+   -21.3,
+   -21.4,
+   -20.0,
+   -21.5,
+   -25.1,
+   -21.7,
+   -18.6,
+   -24.4,
+   -22.7,
+   -21.7,
+   -22.4,
+   -25.1,
+   -19.5,
+   -19.5,
+   -20.4,
+   -26.3,
+   -21.2,
+   -21.4,
+   -28.3,
+   -29.5
+  ],
+  "silencios": []
+ }
+}

@@ -1,0 +1,1066 @@
+{
+ "id": "vmxyltmsa35",
+ "url": "https://vm.tiktok.com/YGWnnfdHD/",
+ "tiktok_id": "7711954174375775508",
+ "titulo": "⚡ Si un cable de luz cae sobre tu coche, lo peor que puedes hacer es bajarte. Con un pie en el suelo y la mano en el coche, el camino de la corriente ",
+ "cuenta": "@desarmadoyoutube",
+ "duracion": 89.0,
+ "ancho": 1080,
+ "alto": 1920,
+ "frames": 297,
+ "paso": 0.3,
+ "hojas": [
+  {
+   "file": "hoja-01.jpg",
+   "desde": 0.0,
+   "hasta": 4.5
+  },
+  {
+   "file": "hoja-02.jpg",
+   "desde": 4.8,
+   "hasta": 9.3
+  },
+  {
+   "file": "hoja-03.jpg",
+   "desde": 9.6,
+   "hasta": 14.1
+  },
+  {
+   "file": "hoja-04.jpg",
+   "desde": 14.4,
+   "hasta": 18.9
+  },
+  {
+   "file": "hoja-05.jpg",
+   "desde": 19.2,
+   "hasta": 23.7
+  },
+  {
+   "file": "hoja-06.jpg",
+   "desde": 24.0,
+   "hasta": 28.5
+  },
+  {
+   "file": "hoja-07.jpg",
+   "desde": 28.8,
+   "hasta": 33.3
+  },
+  {
+   "file": "hoja-08.jpg",
+   "desde": 33.6,
+   "hasta": 38.1
+  },
+  {
+   "file": "hoja-09.jpg",
+   "desde": 38.4,
+   "hasta": 42.9
+  },
+  {
+   "file": "hoja-10.jpg",
+   "desde": 43.2,
+   "hasta": 47.7
+  },
+  {
+   "file": "hoja-11.jpg",
+   "desde": 48.0,
+   "hasta": 52.5
+  },
+  {
+   "file": "hoja-12.jpg",
+   "desde": 52.8,
+   "hasta": 57.3
+  },
+  {
+   "file": "hoja-13.jpg",
+   "desde": 57.6,
+   "hasta": 62.1
+  },
+  {
+   "file": "hoja-14.jpg",
+   "desde": 62.4,
+   "hasta": 66.9
+  },
+  {
+   "file": "hoja-15.jpg",
+   "desde": 67.2,
+   "hasta": 71.7
+  },
+  {
+   "file": "hoja-16.jpg",
+   "desde": 72.0,
+   "hasta": 76.5
+  },
+  {
+   "file": "hoja-17.jpg",
+   "desde": 76.8,
+   "hasta": 81.3
+  },
+  {
+   "file": "hoja-18.jpg",
+   "desde": 81.6,
+   "hasta": 86.1
+  },
+  {
+   "file": "hoja-19.jpg",
+   "desde": 86.4,
+   "hasta": 88.8
+  }
+ ],
+ "portada": "portada.jpg",
+ "medidas": {
+  "cortes": [],
+  "n_cortes": 0,
+  "primer_corte_s": null,
+  "cortes_por_10s": 0.0,
+  "plano_medio_s": 89.0,
+  "plano_mas_largo_s": 89.0,
+  "texto_pantalla": [
+   {
+    "desde": 0.0,
+    "hasta": 0.0,
+    "texto": "si un cable de",
+    "zona": "arriba"
+   },
+   {
+    "desde": 0.5,
+    "hasta": 0.5,
+    "texto": "si un cable de luz",
+    "zona": "arriba"
+   },
+   {
+    "desde": 1.0,
+    "hasta": 1.5,
+    "texto": "si un cable de luz / cae sobre tu coche",
+    "zona": "arriba"
+   },
+   {
+    "desde": 2.0,
+    "hasta": 3.0,
+    "texto": "lo peor:",
+    "zona": "arriba"
+   },
+   {
+    "desde": 3.5,
+    "hasta": 3.5,
+    "texto": "lo peor: / bajarte",
+    "zona": "arriba"
+   },
+   {
+    "desde": 4.5,
+    "hasta": 5.0,
+    "texto": "abres la puerta,",
+    "zona": "arriba"
+   },
+   {
+    "desde": 5.5,
+    "hasta": 5.5,
+    "texto": "abres la puerta, / un pie al",
+    "zona": "arriba"
+   },
+   {
+    "desde": 6.0,
+    "hasta": 7.0,
+    "texto": "abres la puerta, / un pie al suelo...",
+    "zona": "arriba"
+   },
+   {
+    "desde": 7.5,
+    "hasta": 7.5,
+    "texto": "abres la puerta, / un pie al suelo... / cm",
+    "zona": "arriba"
+   },
+   {
+    "desde": 8.0,
+    "hasta": 8.0,
+    "texto": "el / ----.2cm",
+    "zona": "centro"
+   },
+   {
+    "desde": 8.5,
+    "hasta": 8.5,
+    "texto": "el camino a tierra / cm",
+    "zona": "centro"
+   },
+   {
+    "desde": 9.0,
+    "hasta": 9.5,
+    "texto": "el camino a tierra / 2cm",
+    "zona": "centro"
+   },
+   {
+    "desde": 10.0,
+    "hasta": 10.0,
+    "texto": "el camino a tierra / eres tu / 2cm",
+    "zona": "centro"
+   },
+   {
+    "desde": 10.5,
+    "hasta": 10.5,
+    "texto": "tierra",
+    "zona": "arriba"
+   },
+   {
+    "desde": 11.0,
+    "hasta": 11.5,
+    "texto": "y lo segundo:",
+    "zona": "arriba"
+   },
+   {
+    "desde": 12.0,
+    "hasta": 13.5,
+    "texto": "y lo segundo: / dejar que se acerque",
+    "zona": "arriba"
+   },
+   {
+    "desde": 14.0,
+    "hasta": 14.0,
+    "texto": "si tnca",
+    "zona": "arriba"
+   },
+   {
+    "desde": 14.5,
+    "hasta": 14.5,
+    "texto": "si toca el coche,",
+    "zona": "arriba"
+   },
+   {
+    "desde": 15.0,
+    "hasta": 15.0,
+    "texto": "si toca el coche, / cm",
+    "zona": "centro"
+   },
+   {
+    "desde": 15.5,
+    "hasta": 16.0,
+    "texto": "si toca el coche, / el camino es él / cm",
+    "zona": "arriba"
+   },
+   {
+    "desde": 17.0,
+    "hasta": 17.5,
+    "texto": "primero, quedate",
+    "zona": "arriba"
+   },
+   {
+    "desde": 18.0,
+    "hasta": 19.5,
+    "texto": "primero, quedate / adentro y llama",
+    "zona": "arriba"
+   },
+   {
+    "desde": 20.0,
+    "hasta": 20.5,
+    "texto": "primero, quedate / adentro y llama / 911",
+    "zona": "centro"
+   },
+   {
+    "desde": 21.0,
+    "hasta": 21.0,
+    "texto": "quedate / llama / 911 112",
+    "zona": "centro"
+   },
+   {
+    "desde": 21.5,
+    "hasta": 22.0,
+    "texto": "o el numero / 911 112",
+    "zona": "centro"
+   },
+   {
+    "desde": 22.5,
+    "hasta": 22.5,
+    "texto": "o el numero / de tu pais / 911 112",
+    "zona": "centro"
+   },
+   {
+    "desde": 23.5,
+    "hasta": 24.0,
+    "texto": "toca el claxon",
+    "zona": "arriba"
+   },
+   {
+    "desde": 24.5,
+    "hasta": 24.5,
+    "texto": "toca el claxon / y hazle senas",
+    "zona": "arriba"
+   },
+   {
+    "desde": 25.5,
+    "hasta": 26.5,
+    "texto": "que se queden lejos",
+    "zona": "arriba"
+   },
+   {
+    "desde": 27.0,
+    "hasta": 27.5,
+    "texto": "que se queden lejos / 10",
+    "zona": "centro"
+   },
+   {
+    "desde": 28.0,
+    "hasta": 28.0,
+    "texto": "que se queden lejos / como un autobus / 10",
+    "zona": "arriba"
+   },
+   {
+    "desde": 28.5,
+    "hasta": 28.5,
+    "texto": "aunaue",
+    "zona": "arriba"
+   },
+   {
+    "desde": 29.0,
+    "hasta": 29.5,
+    "texto": "aunque ya no eche",
+    "zona": "arriba"
+   },
+   {
+    "desde": 30.0,
+    "hasta": 30.0,
+    "texto": "aunque ya no eche / chispas",
+    "zona": "arriba"
+   },
+   {
+    "desde": 30.5,
+    "hasta": 30.5,
+    "texto": "ache",
+    "zona": "arriba"
+   },
+   {
+    "desde": 31.0,
+    "hasta": 31.0,
+    "texto": "puede seguir",
+    "zona": "arriba"
+   },
+   {
+    "desde": 31.5,
+    "hasta": 31.5,
+    "texto": "puede seguir / con corriente",
+    "zona": "arriba"
+   },
+   {
+    "desde": 32.5,
+    "hasta": 33.5,
+    "texto": "y hay aparatos",
+    "zona": "arriba"
+   },
+   {
+    "desde": 34.0,
+    "hasta": 34.5,
+    "texto": "y hay aparatos / que la vuelven a mandar",
+    "zona": "arriba"
+   },
+   {
+    "desde": 35.5,
+    "hasta": 36.0,
+    "texto": "Epor que adentro",
+    "zona": "arriba"
+   },
+   {
+    "desde": 36.5,
+    "hasta": 36.5,
+    "texto": "Epor que adentro / estas a salvo?",
+    "zona": "arriba"
+   },
+   {
+    "desde": 37.5,
+    "hasta": 37.5,
+    "texto": "no es por",
+    "zona": "arriba"
+   },
+   {
+    "desde": 38.0,
+    "hasta": 38.0,
+    "texto": "no es por / las llantas / hule",
+    "zona": "arriba"
+   },
+   {
+    "desde": 38.5,
+    "hasta": 38.5,
+    "texto": "hule",
+    "zona": "centro"
+   },
+   {
+    "desde": 39.0,
+    "hasta": 39.0,
+    "texto": "las llantas si / hule",
+    "zona": "arriba"
+   },
+   {
+    "desde": 39.5,
+    "hasta": 39.5,
+    "texto": "las llantas si / huly",
+    "zona": "arriba"
+   },
+   {
+    "desde": 40.0,
+    "hasta": 40.0,
+    "texto": "las llantas si / conducen / hulg",
+    "zona": "arriba"
+   },
+   {
+    "desde": 40.5,
+    "hasta": 40.5,
+    "texto": "llantas si / hyye",
+    "zona": "centro"
+   },
+   {
+    "desde": 41.0,
+    "hasta": 41.5,
+    "texto": "la corriente corre",
+    "zona": "arriba"
+   },
+   {
+    "desde": 42.0,
+    "hasta": 42.5,
+    "texto": "la corriente corre / por fuera",
+    "zona": "arriba"
+   },
+   {
+    "desde": 43.0,
+    "hasta": 43.0,
+    "texto": "corre",
+    "zona": "arriba"
+   },
+   {
+    "desde": 43.5,
+    "hasta": 44.5,
+    "texto": "baja por las llantas",
+    "zona": "arriba"
+   },
+   {
+    "desde": 45.0,
+    "hasta": 45.0,
+    "texto": "baja por las llantas / a la tierra",
+    "zona": "arriba"
+   },
+   {
+    "desde": 45.5,
+    "hasta": 45.5,
+    "texto": "si",
+    "zona": "arriba"
+   },
+   {
+    "desde": 46.0,
+    "hasta": 46.5,
+    "texto": "si no tocas el coche",
+    "zona": "arriba"
+   },
+   {
+    "desde": 47.0,
+    "hasta": 47.0,
+    "texto": "si no tocas el coche / yel suelo-a",
+    "zona": "arriba"
+   },
+   {
+    "desde": 47.5,
+    "hasta": 47.5,
+    "texto": "si no tocas el coche / y el suelo a la vez",
+    "zona": "arriba"
+   },
+   {
+    "desde": 48.5,
+    "hasta": 48.5,
+    "texto": "no pasa",
+    "zona": "arriba"
+   },
+   {
+    "desde": 49.5,
+    "hasta": 50.0,
+    "texto": "pero el suelo",
+    "zona": "arriba"
+   },
+   {
+    "desde": 50.5,
+    "hasta": 50.5,
+    "texto": "pero el suelo / tambien gueaa",
+    "zona": "arriba"
+   },
+   {
+    "desde": 51.0,
+    "hasta": 51.0,
+    "texto": "pero el suelo / tambien queda con corriente",
+    "zona": "arriba"
+   },
+   {
+    "desde": 52.0,
+    "hasta": 52.5,
+    "texto": "en anillos",
+    "zona": "arriba"
+   },
+   {
+    "desde": 53.0,
+    "hasta": 54.0,
+    "texto": "en anillos / fuerte",
+    "zona": "arriba"
+   },
+   {
+    "desde": 54.5,
+    "hasta": 54.5,
+    "texto": "en anillos / fuerte / debil",
+    "zona": "centro"
+   },
+   {
+    "desde": 55.0,
+    "hasta": 55.0,
+    "texto": "nillA / fuerte / debil",
+    "zona": "centro"
+   },
+   {
+    "desde": 55.5,
+    "hasta": 55.5,
+    "texto": "con un/paso largo,",
+    "zona": "arriba"
+   },
+   {
+    "desde": 56.0,
+    "hasta": 56.5,
+    "texto": "con un paso largo,",
+    "zona": "arriba"
+   },
+   {
+    "desde": 57.0,
+    "hasta": 57.0,
+    "texto": "con paso largo, / cada pie en",
+    "zona": "arriba"
+   },
+   {
+    "desde": 57.5,
+    "hasta": 57.5,
+    "texto": "con n un paso largo, / cada pie en un anillo",
+    "zona": "arriba"
+   },
+   {
+    "desde": 58.0,
+    "hasta": 59.0,
+    "texto": "con un paso largo, / cada pie en un anillo",
+    "zona": "arriba"
+   },
+   {
+    "desde": 59.5,
+    "hasta": 59.5,
+    "texto": "largo, / un anillo",
+    "zona": "arriba"
+   },
+   {
+    "desde": 60.0,
+    "hasta": 60.5,
+    "texto": "sube por una pierna",
+    "zona": "arriba"
+   },
+   {
+    "desde": 61.0,
+    "hasta": 61.0,
+    "texto": "sube por una pierna / ybaja por la",
+    "zona": "arriba"
+   },
+   {
+    "desde": 61.5,
+    "hasta": 62.5,
+    "texto": "sube por una pierna / y baja por la otra",
+    "zona": "arriba"
+   },
+   {
+    "desde": 63.5,
+    "hasta": 63.5,
+    "texto": "solo si el coche",
+    "zona": "arriba"
+   },
+   {
+    "desde": 64.0,
+    "hasta": 64.0,
+    "texto": "solo si el coche / se incendia",
+    "zona": "arriba"
+   },
+   {
+    "desde": 65.0,
+    "hasta": 65.0,
+    "texto": "sales asi:",
+    "zona": "arriba"
+   },
+   {
+    "desde": 65.5,
+    "hasta": 66.0,
+    "texto": "sales asi: / brazos cruzados",
+    "zona": "arriba"
+   },
+   {
+    "desde": 66.5,
+    "hasta": 66.5,
+    "texto": "asi: / cruzados",
+    "zona": "arriba"
+   },
+   {
+    "desde": 67.0,
+    "hasta": 67.0,
+    "texto": "saltas con los",
+    "zona": "arriba"
+   },
+   {
+    "desde": 67.5,
+    "hasta": 67.5,
+    "texto": "saltas con los / pies juntas",
+    "zona": "arriba"
+   },
+   {
+    "desde": 68.0,
+    "hasta": 68.0,
+    "texto": "sin",
+    "zona": "arriba"
+   },
+   {
+    "desde": 68.5,
+    "hasta": 68.5,
+    "texto": "sin tocar el coche",
+    "zona": "arriba"
+   },
+   {
+    "desde": 69.0,
+    "hasta": 69.0,
+    "texto": "el coche",
+    "zona": "arriba"
+   },
+   {
+    "desde": 69.5,
+    "hasta": 70.0,
+    "texto": "y te alejas",
+    "zona": "arriba"
+   },
+   {
+    "desde": 70.5,
+    "hasta": 70.5,
+    "texto": "y te alejas / arrastrando los pies",
+    "zona": "arriba"
+   },
+   {
+    "desde": 71.5,
+    "hasta": 71.5,
+    "texto": "sin separarlos / 0m",
+    "zona": "arriba"
+   },
+   {
+    "desde": 72.0,
+    "hasta": 72.0,
+    "texto": "sin separarlos",
+    "zona": "arriba"
+   },
+   {
+    "desde": 72.5,
+    "hasta": 73.0,
+    "texto": "sin separarlos / por lo menos..",
+    "zona": "arriba"
+   },
+   {
+    "desde": 73.5,
+    "hasta": 73.5,
+    "texto": "sins separarlos / or lo menos. / 10",
+    "zona": "arriba"
+   },
+   {
+    "desde": 74.0,
+    "hasta": 74.0,
+    "texto": "10",
+    "zona": "centro"
+   },
+   {
+    "desde": 74.5,
+    "hasta": 74.5,
+    "texto": "el doble / 10 / 20",
+    "zona": "centro"
+   },
+   {
+    "desde": 75.0,
+    "hasta": 75.0,
+    "texto": "el doble / si esta mojado / 10 / 20",
+    "zona": "centro"
+   },
+   {
+    "desde": 75.5,
+    "hasta": 75.5,
+    "texto": "doble / esta mojado / 10 / 20",
+    "zona": "centro"
+   },
+   {
+    "desde": 76.5,
+    "hasta": 77.0,
+    "texto": "es la unica emergencia",
+    "zona": "arriba"
+   },
+   {
+    "desde": 77.5,
+    "hasta": 77.5,
+    "texto": "es la unica emergencia / donde lo mas",
+    "zona": "arriba"
+   },
+   {
+    "desde": 78.0,
+    "hasta": 78.0,
+    "texto": "es la unica emergencia / donde lo mas valiente",
+    "zona": "arriba"
+   },
+   {
+    "desde": 78.5,
+    "hasta": 78.5,
+    "texto": "es la unica emergencia / dondelomas valiente",
+    "zona": "arriba"
+   },
+   {
+    "desde": 79.5,
+    "hasta": 79.5,
+    "texto": "es quedarte",
+    "zona": "arriba"
+   },
+   {
+    "desde": 80.0,
+    "hasta": 80.5,
+    "texto": "es quedarte / sentado",
+    "zona": "arriba"
+   },
+   {
+    "desde": 81.5,
+    "hasta": 81.5,
+    "texto": "no te bajes",
+    "zona": "arriba"
+   },
+   {
+    "desde": 82.0,
+    "hasta": 82.0,
+    "texto": "no te bajes / ni dejes que se",
+    "zona": "arriba"
+   },
+   {
+    "desde": 82.5,
+    "hasta": 83.0,
+    "texto": "no te bajes / ni dejes que se acerquen",
+    "zona": "arriba"
+   },
+   {
+    "desde": 83.5,
+    "hasta": 83.5,
+    "texto": "se acerg en",
+    "zona": "arriba"
+   },
+   {
+    "desde": 84.0,
+    "hasta": 84.5,
+    "texto": "quedate adentro",
+    "zona": "arriba"
+   },
+   {
+    "desde": 85.0,
+    "hasta": 85.0,
+    "texto": "quedate adentro / y llama",
+    "zona": "arriba"
+   },
+   {
+    "desde": 86.0,
+    "hasta": 86.0,
+    "texto": "la proxima vez",
+    "zona": "arriba"
+   },
+   {
+    "desde": 86.5,
+    "hasta": 86.5,
+    "texto": "la proxima vez / veas",
+    "zona": "arriba"
+   },
+   {
+    "desde": 87.0,
+    "hasta": 87.0,
+    "texto": "la proxima vez / que veas un cable",
+    "zona": "arriba"
+   },
+   {
+    "desde": 87.5,
+    "hasta": 87.5,
+    "texto": "cable",
+    "zona": "arriba"
+   },
+   {
+    "desde": 88.0,
+    "hasta": 88.0,
+    "texto": "recuerda:",
+    "zona": "arriba"
+   }
+  ],
+  "primer_texto_s": 0.0,
+  "texto_gancho": "si un cable de | si un cable de luz | si un cable de luz / cae sobre tu coche | lo peor:",
+  "palabras_texto_gancho": 20,
+  "pct_tiempo_con_texto": 90,
+  "habla": {
+   "hay_voz": true,
+   "primera_palabra_s": 0.0,
+   "palabras": 292,
+   "palabras_por_seg": 3.28,
+   "palabras_por_seg_hablando": 4.06,
+   "palabras_primeros_3s": 13,
+   "frase_primeros_3s": "Si un cable de luz cae sobre tu coche, lo peor que puedes"
+  },
+  "volumen": {
+   "integrado_lufs": -13.2,
+   "por_segundo": [
+    -44.2,
+    -14.3,
+    -13.6,
+    -13.5,
+    -19.0,
+    -13.4,
+    -12.1,
+    -13.9,
+    -13.8,
+    -12.5,
+    -14.9,
+    -14.4,
+    -14.4,
+    -12.6,
+    -17.6,
+    -13.9,
+    -15.3,
+    -15.7,
+    -11.7,
+    -15.0,
+    -12.2,
+    -12.3,
+    -12.1,
+    -15.6,
+    -12.6,
+    -12.9,
+    -16.5,
+    -14.7,
+    -12.8,
+    -15.0,
+    -14.3,
+    -12.0,
+    -15.5,
+    -12.7,
+    -12.3,
+    -17.6,
+    -12.1,
+    -15.4,
+    -12.1,
+    -14.1,
+    -12.8,
+    -15.3,
+    -12.5,
+    -15.7,
+    -13.0,
+    -15.5,
+    -13.3,
+    -12.2,
+    -14.0,
+    -16.9,
+    -11.4,
+    -13.9,
+    -15.2,
+    -13.8,
+    -12.6,
+    -15.4,
+    -12.8,
+    -13.9,
+    -12.2,
+    -14.9,
+    -12.1,
+    -13.8,
+    -16.8,
+    -12.1,
+    -12.0,
+    -15.9,
+    -13.4,
+    -13.7,
+    -12.9,
+    -15.2,
+    -12.8,
+    -13.6,
+    -14.6,
+    -12.2,
+    -15.5,
+    -12.8,
+    -15.6,
+    -12.1,
+    -11.3,
+    -13.8,
+    -15.7,
+    -14.0,
+    -12.4,
+    -14.5,
+    -14.6,
+    -16.9,
+    -12.7,
+    -12.0,
+    -18.9
+   ],
+   "silencios": []
+  }
+ },
+ "m": {
+  "vistas": 3700000,
+  "likes": 203200,
+  "coment": 616,
+  "compart": 46900,
+  "guard": 32314
+ },
+ "audio": {
+  "url": "https://vm.tiktok.com/YGWnnfdHD/",
+  "idioma": "es",
+  "modelo": "small",
+  "texto": "Si un cable de luz cae sobre tu coche, lo peor que puedes hacer es bajarte. Abres la puerta, pones un pie en el suelo, y en ese instante, el camino de la corriente a la tierra eres tú. Y lo segundo, dejar que alguien se acerque a ayudarte. Si toca el coche, el camino es él. Primero, quédate adentro y llama a emergencias. El 911, el 112 o el número de tu país. Toca el Claxon y hazle señas a la gente de que se quede lejos. A 10 metros, en largo de un autobús. Aunque ya no eche chispas, el cable puede seguir con corriente. Y la red tiene aparatos que la vuelven a mandar solos. ¿Y por qué adentro estás a salvo? No es por las llantas de hule. Las llantas sí conducen la corriente. La corriente corre por fuera del coche. Baja por las llantas y se va a la tierra. Si no tocas el coche y el suelo a la vez, no pasa por ti. Pero el suelo de alrededor queda con corriente, en anillos. Fuerte junto al cable y más débil al alejarte. Con un paso largo, cada pie cae en un anillo distinto. Y la corriente sube por una pierna y baja por la otra. Por eso, solo si el coche se incendia, sales así. Brazos cruzados, saltas con los pies juntos sin tocar el coche y te alejas arrastrando los pies, sin separarlos por lo menos 10 metros. El doble si el suelo está mojado. Es la única emergencia donde lo más valiente que puedes hacer es quedarte sentado. Así que no te bajes ni dejes que nadie se acerque. Quédate adentro y llama. Y la próxima vez que veas un cable caído, recuerda.",
+  "segmentos": [
+   {
+    "inicio": 0.0,
+    "fin": 1.9,
+    "texto": "Si un cable de luz cae sobre tu coche,"
+   },
+   {
+    "inicio": 2.2,
+    "fin": 4.1,
+    "texto": "lo peor que puedes hacer es bajarte."
+   },
+   {
+    "inicio": 4.6,
+    "fin": 6.8,
+    "texto": "Abres la puerta, pones un pie en el suelo,"
+   },
+   {
+    "inicio": 7.3,
+    "fin": 10.7,
+    "texto": "y en ese instante, el camino de la corriente a la tierra eres tú."
+   },
+   {
+    "inicio": 11.3,
+    "fin": 14.1,
+    "texto": "Y lo segundo, dejar que alguien se acerque a ayudarte."
+   },
+   {
+    "inicio": 14.6,
+    "fin": 16.5,
+    "texto": "Si toca el coche, el camino es él."
+   },
+   {
+    "inicio": 17.0,
+    "fin": 19.7,
+    "texto": "Primero, quédate adentro y llama a emergencias."
+   },
+   {
+    "inicio": 20.0,
+    "fin": 23.0,
+    "texto": "El 911, el 112 o el número de tu país."
+   },
+   {
+    "inicio": 23.5,
+    "fin": 26.4,
+    "texto": "Toca el Claxon y hazle señas a la gente de que se quede lejos."
+   },
+   {
+    "inicio": 26.7,
+    "fin": 28.8,
+    "texto": "A 10 metros, en largo de un autobús."
+   },
+   {
+    "inicio": 28.8,
+    "fin": 32.3,
+    "texto": "Aunque ya no eche chispas, el cable puede seguir con corriente."
+   },
+   {
+    "inicio": 32.7,
+    "fin": 35.3,
+    "texto": "Y la red tiene aparatos que la vuelven a mandar solos."
+   },
+   {
+    "inicio": 35.7,
+    "fin": 37.2,
+    "texto": "¿Y por qué adentro estás a salvo?"
+   },
+   {
+    "inicio": 37.7,
+    "fin": 38.8,
+    "texto": "No es por las llantas de hule."
+   },
+   {
+    "inicio": 39.2,
+    "fin": 41.0,
+    "texto": "Las llantas sí conducen la corriente."
+   },
+   {
+    "inicio": 41.4,
+    "fin": 43.3,
+    "texto": "La corriente corre por fuera del coche."
+   },
+   {
+    "inicio": 43.7,
+    "fin": 45.6,
+    "texto": "Baja por las llantas y se va a la tierra."
+   },
+   {
+    "inicio": 46.1,
+    "fin": 49.2,
+    "texto": "Si no tocas el coche y el suelo a la vez, no pasa por ti."
+   },
+   {
+    "inicio": 49.6,
+    "fin": 52.6,
+    "texto": "Pero el suelo de alrededor queda con corriente, en anillos."
+   },
+   {
+    "inicio": 53.0,
+    "fin": 55.6,
+    "texto": "Fuerte junto al cable y más débil al alejarte."
+   },
+   {
+    "inicio": 55.6,
+    "fin": 59.2,
+    "texto": "Con un paso largo, cada pie cae en un anillo distinto."
+   },
+   {
+    "inicio": 59.4,
+    "fin": 62.3,
+    "texto": "Y la corriente sube por una pierna y baja por la otra."
+   },
+   {
+    "inicio": 62.7,
+    "fin": 65.5,
+    "texto": "Por eso, solo si el coche se incendia, sales así."
+   },
+   {
+    "inicio": 66.0,
+    "fin": 69.5,
+    "texto": "Brazos cruzados, saltas con los pies juntos sin tocar el coche"
+   },
+   {
+    "inicio": 69.5,
+    "fin": 73.9,
+    "texto": "y te alejas arrastrando los pies, sin separarlos por lo menos 10 metros."
+   },
+   {
+    "inicio": 74.5,
+    "fin": 76.0,
+    "texto": "El doble si el suelo está mojado."
+   },
+   {
+    "inicio": 76.4,
+    "fin": 79.5,
+    "texto": "Es la única emergencia donde lo más valiente que puedes hacer"
+   },
+   {
+    "inicio": 79.5,
+    "fin": 80.7,
+    "texto": "es quedarte sentado."
+   },
+   {
+    "inicio": 81.1,
+    "fin": 83.7,
+    "texto": "Así que no te bajes ni dejes que nadie se acerque."
+   },
+   {
+    "inicio": 83.7,
+    "fin": 85.5,
+    "texto": "Quédate adentro y llama."
+   },
+   {
+    "inicio": 86.0,
+    "fin": 88.6,
+    "texto": "Y la próxima vez que veas un cable caído, recuerda."
+   }
+  ],
+  "descripcion": "⚡ Si un cable de luz cae sobre tu coche, lo peor que puedes hacer es bajarte. Con un pie en el suelo y la mano en el coche, el camino de la corriente hacia la tierra eres tú. Quédate adentro salvo que haya fuego (OSHA, ESFI, PG&E). 🙅 Y no dejes que nadie se acerque a ayudarte: toca el claxon y hazle señas de que se quede lejos, por lo menos a 10 metros, el largo de un autobús (ESA de Ontario, BC Hydro, PG&E). 📞 Llama a emergencias: el 911, el 112 o el número de tu país, y a la compañía de luz. ✨ Que no eche chispas no quiere decir que no tenga corriente, y la red tiene aparatos que intentan devolver la luz solos (OSHA). 🛞 Las llantas no te protegen: conducen la corriente. Estás a salvo porque la corriente va por fuera del coche, baja por las llantas a la tierra y no pasa por ti mientras no toques el coche y el suelo a la vez (PSEG, Safe Electricity). ⭕ El suelo de alrededor queda con corriente en anillos, más fuerte junto al cable (OSHA, BC Hydro): con un paso largo, cada pie queda en un anillo distinto. 🔥 Solo si el coche se incendia: brazos cruzados, salta con los pies juntos sin tocar el coche y aléjate arrastrando los pies sin separarlos, al menos 10 m, el doble si el suelo está mojado (PG&E, ESA). ¿Lo sabías? 👇 #seguridad #electricidad #consejos #curiosidades #DatosCuriosos ",
+  "musica": "sonido original – Desarmado"
+ }
+}

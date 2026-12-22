@@ -1,0 +1,1417 @@
+{
+ "cortes": [
+  8.77,
+  12.85,
+  16.05,
+  34.53,
+  36.37,
+  42.82,
+  52.33,
+  57.6,
+  62.33,
+  65.37,
+  67.17,
+  72.25,
+  79.97,
+  81.7,
+  83.0,
+  86.93,
+  89.08,
+  94.6,
+  102.6
+ ],
+ "n_cortes": 19,
+ "primer_corte_s": 8.77,
+ "cortes_por_10s": 1.68,
+ "plano_medio_s": 5.65,
+ "plano_mas_largo_s": 18.48,
+ "texto_pantalla": [
+  {
+   "desde": 0.0,
+   "hasta": 0.0,
+   "texto": "POR QUE / Date / Short",
+   "zona": "centro"
+  },
+  {
+   "desde": 0.5,
+   "hasta": 0.5,
+   "texto": "POR QUE UNA / BACTERIA / Date / Short",
+   "zona": "centro"
+  },
+  {
+   "desde": 1.0,
+   "hasta": 1.0,
+   "texto": "APRENDIO / Date / Short",
+   "zona": "centro"
+  },
+  {
+   "desde": 1.5,
+   "hasta": 1.5,
+   "texto": "APRENDIOA / COMERSE / Date / Short",
+   "zona": "centro"
+  },
+  {
+   "desde": 2.0,
+   "hasta": 2.0,
+   "texto": "BOTELLAS / Date' / Short",
+   "zona": "centro"
+  },
+  {
+   "desde": 2.5,
+   "hasta": 2.5,
+   "texto": "BOTELLAS DE / PLASTICO, / Short Date'",
+   "zona": "centro"
+  },
+  {
+   "desde": 3.0,
+   "hasta": 3.0,
+   "texto": "BOTELLAS DE / PLASTICO, / Short Dates",
+   "zona": "centro"
+  },
+  {
+   "desde": 3.5,
+   "hasta": 3.5,
+   "texto": "CUANDO / NACIERON / Short Date",
+   "zona": "centro"
+  },
+  {
+   "desde": 4.0,
+   "hasta": 4.0,
+   "texto": "CUANDO / NACIERON TUS / CC RAS / Date\" / Short",
+   "zona": "centro"
+  },
+  {
+   "desde": 4.5,
+   "hasta": 4.5,
+   "texto": "CUANDO / NACIERON TUS / ABUELOS / Date' / Short",
+   "zona": "centro"
+  },
+  {
+   "desde": 5.0,
+   "hasta": 5.0,
+   "texto": "EXISTiAN? / Date\" / Short",
+   "zona": "centro"
+  },
+  {
+   "desde": 5.5,
+   "hasta": 5.5,
+   "texto": "EXISTIAN? / Short Date'",
+   "zona": "centro"
+  },
+  {
+   "desde": 6.0,
+   "hasta": 6.0,
+   "texto": "EXISTIAN?",
+   "zona": "arriba"
+  },
+  {
+   "desde": 6.5,
+   "hasta": 6.5,
+   "texto": "ESO, / te-",
+   "zona": "centro"
+  },
+  {
+   "desde": 7.0,
+   "hasta": 7.0,
+   "texto": "ESO,QUESUENA / ort",
+   "zona": "centro"
+  },
+  {
+   "desde": 7.5,
+   "hasta": 7.5,
+   "texto": "ESO,QUESUENA / A BUENA",
+   "zona": "arriba"
+  },
+  {
+   "desde": 8.0,
+   "hasta": 8.0,
+   "texto": "NOTICIA,",
+   "zona": "arriba"
+  },
+  {
+   "desde": 8.5,
+   "hasta": 8.5,
+   "texto": "NOTICIA, YA / APARECIO",
+   "zona": "arriba"
+  },
+  {
+   "desde": 9.0,
+   "hasta": 9.0,
+   "texto": "NOTICIA,YA / APARECIO DONDE",
+   "zona": "arriba"
+  },
+  {
+   "desde": 9.5,
+   "hasta": 9.5,
+   "texto": "NADIE",
+   "zona": "arriba"
+  },
+  {
+   "desde": 10.0,
+   "hasta": 10.5,
+   "texto": "NADIE QUERIA:",
+   "zona": "arriba"
+  },
+  {
+   "desde": 11.0,
+   "hasta": 11.0,
+   "texto": "NADIE QUERIA: / DENTRO DE",
+   "zona": "arriba"
+  },
+  {
+   "desde": 11.5,
+   "hasta": 12.5,
+   "texto": "HOSPITAL.",
+   "zona": "arriba"
+  },
+  {
+   "desde": 13.0,
+   "hasta": 13.0,
+   "texto": "TODO EMPEZO / Date",
+   "zona": "centro"
+  },
+  {
+   "desde": 13.5,
+   "hasta": 13.5,
+   "texto": "TODO EMPEZO EN / EL LODO / Date / Short",
+   "zona": "centro"
+  },
+  {
+   "desde": 14.0,
+   "hasta": 14.0,
+   "texto": "UNA PLANTA / Date / Short",
+   "zona": "centro"
+  },
+  {
+   "desde": 14.5,
+   "hasta": 14.5,
+   "texto": "UNAPLANTADE / RECICLAJE / Date / Short",
+   "zona": "centro"
+  },
+  {
+   "desde": 15.0,
+   "hasta": 15.0,
+   "texto": "JAPON. / Date / Short",
+   "zona": "centro"
+  },
+  {
+   "desde": 15.5,
+   "hasta": 15.5,
+   "texto": "JAPON. / SAKAI, JAPON / Date' / Short",
+   "zona": "centro"
+  },
+  {
+   "desde": 16.0,
+   "hasta": 16.0,
+   "texto": "UNOS / 8888888888 / 337 MUESTRAS",
+   "zona": "centro"
+  },
+  {
+   "desde": 16.5,
+   "hasta": 16.5,
+   "texto": "UNOS / CIENTIFICOS / Shr80 MUESTRAS",
+   "zona": "centro"
+  },
+  {
+   "desde": 17.0,
+   "hasta": 17.0,
+   "texto": "UNOS / CIENTIFICOS / JUNTARON / Sh122 MUESTRAS",
+   "zona": "arriba"
+  },
+  {
+   "desde": 17.5,
+   "hasta": 17.5,
+   "texto": "UNOS / CIENTIFICOS / JUNTARON250 / S164 MUESTRAS",
+   "zona": "arriba"
+  },
+  {
+   "desde": 18.0,
+   "hasta": 18.0,
+   "texto": "UNOS / CIENTIFICOS / JUNTARON250 / 206 MUESTRAS",
+   "zona": "arriba"
+  },
+  {
+   "desde": 18.5,
+   "hasta": 18.5,
+   "texto": "MUESTRAS, / 249 MUESTRAS",
+   "zona": "centro"
+  },
+  {
+   "desde": 19.0,
+   "hasta": 19.0,
+   "texto": "MUESTRAS,LES / Sh 250 MUESTRAS",
+   "zona": "centro"
+  },
+  {
+   "desde": 19.5,
+   "hasta": 19.5,
+   "texto": "PLASTICO / Sh250 MUESTRAS",
+   "zona": "centro"
+  },
+  {
+   "desde": 20.0,
+   "hasta": 20.0,
+   "texto": "PLASTICO AL / LADO / S250 MUESTRAS",
+   "zona": "centro"
+  },
+  {
+   "desde": 20.5,
+   "hasta": 20.5,
+   "texto": "PLASTICO AL / LADO Y / Sh250 MUESTRAS",
+   "zona": "centro"
+  },
+  {
+   "desde": 21.0,
+   "hasta": 21.0,
+   "texto": "PLASTICO AL / LADO Y / ESPERARON / S250 MUESTRAS 2SEMANAS",
+   "zona": "arriba"
+  },
+  {
+   "desde": 21.5,
+   "hasta": 21.5,
+   "texto": "PLASTICO AL / LADO Y / ESPERARON. / S250 MUESTRAS 3SEMANAS",
+   "zona": "arriba"
+  },
+  {
+   "desde": 22.0,
+   "hasta": 22.0,
+   "texto": "EN UNA, / Short50 Date' / MUESTRAS 6 SEMANAS",
+   "zona": "centro"
+  },
+  {
+   "desde": 22.5,
+   "hasta": 22.5,
+   "texto": "EN UNA, ALGO / Daté / Short",
+   "zona": "centro"
+  },
+  {
+   "desde": 23.0,
+   "hasta": 23.0,
+   "texto": "ENUNA,ALGO SE / ESTABA / Short Dates",
+   "zona": "centro"
+  },
+  {
+   "desde": 23.5,
+   "hasta": 23.5,
+   "texto": "COMIENDOEL / Short Date's",
+   "zona": "centro"
+  },
+  {
+   "desde": 24.0,
+   "hasta": 24.0,
+   "texto": "COMIENDOEL / PLASTICO. / Short Date",
+   "zona": "centro"
+  },
+  {
+   "desde": 24.5,
+   "hasta": 24.5,
+   "texto": "ERA / Short Date",
+   "zona": "centro"
+  },
+  {
+   "desde": 25.0,
+   "hasta": 25.0,
+   "texto": "ERA UNA / BACTERIA / Date / Short",
+   "zona": "centro"
+  },
+  {
+   "desde": 25.5,
+   "hasta": 25.5,
+   "texto": "ERAUNA / BACTERIANUEVA, / Ideonella sakaiensis / Kioto y Keio,Japon·Science·201 / Date / Short",
+   "zona": "centro"
+  },
+  {
+   "desde": 26.0,
+   "hasta": 26.0,
+   "texto": "UNAS / Ideonella sakaiensis / Kioto y Keio,Japon·Science·2016 / Daté / Short",
+   "zona": "centro"
+  },
+  {
+   "desde": 26.5,
+   "hasta": 26.5,
+   "texto": "UNASTIJERAS / Ideonella sakaiensis / Kioto y Keio,Japon·Science·2016 / Date'",
+   "zona": "centro"
+  },
+  {
+   "desde": 27.0,
+   "hasta": 27.0,
+   "texto": "UNASTIJERAS / DIMINUTAS: / Ideonella sakaiensis / Kioto y Keio,Japon·Science·2016 / Daté / Short",
+   "zona": "centro"
+  },
+  {
+   "desde": 27.5,
+   "hasta": 28.0,
+   "texto": "UNASTIJERAS / DIMINUTAS: / Date' / Short",
+   "zona": "centro"
+  },
+  {
+   "desde": 28.5,
+   "hasta": 28.5,
+   "texto": "ENZIMA / Date' / Short",
+   "zona": "centro"
+  },
+  {
+   "desde": 29.0,
+   "hasta": 29.0,
+   "texto": "ENZIMA QUE / CORTA / Date / Short",
+   "zona": "centro"
+  },
+  {
+   "desde": 29.5,
+   "hasta": 29.5,
+   "texto": "ENZIMA QUE / CORTA EL / PLASTICO / Short Date'",
+   "zona": "arriba"
+  },
+  {
+   "desde": 30.0,
+   "hasta": 30.0,
+   "texto": "ENPEDACITOS. / Short Date'",
+   "zona": "centro"
+  },
+  {
+   "desde": 30.5,
+   "hasta": 30.5,
+   "texto": "ENPEDACITOS. / Date / Short",
+   "zona": "centro"
+  },
+  {
+   "desde": 31.0,
+   "hasta": 31.0,
+   "texto": "YLUEGO / Date / Short",
+   "zona": "centro"
+  },
+  {
+   "desde": 31.5,
+   "hasta": 31.5,
+   "texto": "YLUEGO SE / Date' / Short",
+   "zona": "centro"
+  },
+  {
+   "desde": 32.0,
+   "hasta": 32.5,
+   "texto": "YLUEGO SECOME / LOS PEDACITOS: / Short Daté",
+   "zona": "centro"
+  },
+  {
+   "desde": 33.0,
+   "hasta": 33.0,
+   "texto": "VIVE / Date / Short",
+   "zona": "centro"
+  },
+  {
+   "desde": 33.5,
+   "hasta": 33.5,
+   "texto": "VIVEDE / PLASTICO, / Date / Short SU COMIDA:PLASTICO",
+   "zona": "centro"
+  },
+  {
+   "desde": 34.0,
+   "hasta": 34.0,
+   "texto": "VIVEDE / PLASTICO, / Date' / ShorSU COMIDA: PLASTICO",
+   "zona": "centro"
+  },
+  {
+   "desde": 34.5,
+   "hasta": 34.5,
+   "texto": "VIVEDE / PLASTICO, COMO / TU / Daté",
+   "zona": "arriba"
+  },
+  {
+   "desde": 35.0,
+   "hasta": 35.0,
+   "texto": "VIVES DE / Date",
+   "zona": "centro"
+  },
+  {
+   "desde": 35.5,
+   "hasta": 36.0,
+   "texto": "VIVESDE / TORTILLAS. / Date",
+   "zona": "centro"
+  },
+  {
+   "desde": 36.5,
+   "hasta": 36.5,
+   "texto": "2PERO / EL PLASTICO QUE FABRICAMOS / 1953 / Date / 1950 1960 1970. 1980. 1998 2000 2010",
+   "zona": "centro"
+  },
+  {
+   "desde": 37.0,
+   "hasta": 37.0,
+   "texto": "PERO COMO / APRENDIO / EL PLASTICO QUE FABRICAMOS / 1975 / 1950 1960 1970 1980. 1998 2000 2010",
+   "zona": "centro"
+  },
+  {
+   "desde": 37.5,
+   "hasta": 37.5,
+   "texto": "RAPIDO? / EL PLASTICO QUE FABRICAMOS / 2009 / 1950 1960 1970 1980 1990 2000 2010",
+   "zona": "centro"
+  },
+  {
+   "desde": 38.0,
+   "hasta": 38.0,
+   "texto": "RAPIDO? / EL PLASTICO QUE FABRICAMOS / 2016° / Date\" / Short / 1950 1960 1970 1980 1990 2000 2010",
+   "zona": "centro"
+  },
+  {
+   "desde": 38.5,
+   "hasta": 38.5,
+   "texto": "PORQUE / Short Date'",
+   "zona": "centro"
+  },
+  {
+   "desde": 39.0,
+   "hasta": 39.0,
+   "texto": "PORQUEDONDE / SOLO / Short Date",
+   "zona": "centro"
+  },
+  {
+   "desde": 39.5,
+   "hasta": 39.5,
+   "texto": "PORQUE DONDE / SOLO HAY UNA / Date / Short",
+   "zona": "centro"
+  },
+  {
+   "desde": 40.0,
+   "hasta": 40.0,
+   "texto": "COMIDA, / Shor MENU: SOLO PLASTICO Date",
+   "zona": "centro"
+  },
+  {
+   "desde": 40.5,
+   "hasta": 40.5,
+   "texto": "COMIDA, / SOBREVIVE / Shor MENU: SOLO PLASTICO Date",
+   "zona": "centro"
+  },
+  {
+   "desde": 41.0,
+   "hasta": 41.0,
+   "texto": "COMIDA, / SOBREVIVEEL / Shor MENU: SOLO PLASTICO Date",
+   "zona": "centro"
+  },
+  {
+   "desde": 41.5,
+   "hasta": 41.5,
+   "texto": "PUEDE / Shor MENU: SOLO PLASTICO Date",
+   "zona": "centro"
+  },
+  {
+   "desde": 42.0,
+   "hasta": 42.5,
+   "texto": "PUEDECOMER. / Shor MENU: SOLO PLASTICO",
+   "zona": "centro"
+  },
+  {
+   "desde": 43.0,
+   "hasta": 43.0,
+   "texto": "Y NO PASO / Short Date",
+   "zona": "centro"
+  },
+  {
+   "desde": 43.5,
+   "hasta": 44.0,
+   "texto": "Y NO PASO SOLO / EN JAPON: / Short Date",
+   "zona": "centro"
+  },
+  {
+   "desde": 44.5,
+   "hasta": 44.5,
+   "texto": "BUSCARON ESTAS / Short Date",
+   "zona": "centro"
+  },
+  {
+   "desde": 45.0,
+   "hasta": 45.0,
+   "texto": "BUSCARONESTAS / TIJERAS / Date / Short",
+   "zona": "centro"
+  },
+  {
+   "desde": 45.5,
+   "hasta": 45.5,
+   "texto": "MICROBIOS / Short Date",
+   "zona": "centro"
+  },
+  {
+   "desde": 46.0,
+   "hasta": 46.0,
+   "texto": "MICROBIOS DE / Short Date",
+   "zona": "centro"
+  },
+  {
+   "desde": 46.5,
+   "hasta": 47.0,
+   "texto": "MICROBIOS DE / TODO EL / PLANETA. / Short Daté",
+   "zona": "arriba"
+  },
+  {
+   "desde": 47.5,
+   "hasta": 47.5,
+   "texto": "ENCONTRARON / Chalmers, Suecia / mBio / Short Daté 15 / MIL TIJERAS",
+   "zona": "centro"
+  },
+  {
+   "desde": 48.0,
+   "hasta": 48.0,
+   "texto": "ENCONTRARON / UNAS / Chalmers, Suecia / mBio·2021 / Date 27 / MIL TIJERAS",
+   "zona": "centro"
+  },
+  {
+   "desde": 48.5,
+   "hasta": 48.5,
+   "texto": "ENCONTRARON / UNAS 30 / Chalmers, Suecia / mBio·2021 / Date 30 / Short MIL TIJERAS",
+   "zona": "centro"
+  },
+  {
+   "desde": 49.0,
+   "hasta": 49.0,
+   "texto": "ENCONTRARON / UNAS 30 MIL, / Chalmers, Suecia / mBi0·2021 / Date 30 / Short MIL TIJERAS",
+   "zona": "centro"
+  },
+  {
+   "desde": 49.5,
+   "hasta": 49.5,
+   "texto": "DONDE HABiA / Chalmers, Suecia / mBi0·2021 / Date 30 / Short MIL TIJERAS",
+   "zona": "centro"
+  },
+  {
+   "desde": 50.0,
+   "hasta": 50.0,
+   "texto": "DONDE HABiA MAS / PLASTICO, / Chalmers, Suecia / mBi0·2021 / +PLASTICO / Date 30 / Short MIL TIJERAS",
+   "zona": "centro"
+  },
+  {
+   "desde": 50.5,
+   "hasta": 50.5,
+   "texto": "DONDE HABiA MAS / PLASTICO, / +PLASTICO / Date' 30° / Short MIL TIJERAS",
+   "zona": "centro"
+  },
+  {
+   "desde": 51.0,
+   "hasta": 51.0,
+   "texto": "HABiA MAS / TIJERAS. / +PLASTICO TIJERAS / Date 30 / Short MIL TIJERAS",
+   "zona": "centro"
+  },
+  {
+   "desde": 51.5,
+   "hasta": 51.5,
+   "texto": "HABiA MAS / TIJERAS. / +PLASTICO + TIJERAS / Date 30 / Short MIL TIJERAS",
+   "zona": "centro"
+  },
+  {
+   "desde": 52.0,
+   "hasta": 52.0,
+   "texto": "HABiA MAS / TIJERAS. / +PLASTICO +TIJERAS / Date / Short",
+   "zona": "centro"
+  },
+  {
+   "desde": 52.5,
+   "hasta": 52.5,
+   "texto": "HASTA LOS / Short Date",
+   "zona": "centro"
+  },
+  {
+   "desde": 53.0,
+   "hasta": 53.0,
+   "texto": "HASTA LOS / ANIMALES LE / Date / Short",
+   "zona": "centro"
+  },
+  {
+   "desde": 53.5,
+   "hasta": 53.5,
+   "texto": "HASTALOS / ANIMALESLE / ENTRAN: / Short Date",
+   "zona": "arriba"
+  },
+  {
+   "desde": 54.0,
+   "hasta": 54.0,
+   "texto": "CIEN / Short Date",
+   "zona": "centro"
+  },
+  {
+   "desde": 54.5,
+   "hasta": 54.5,
+   "texto": "CIEN GUSANOS / Date",
+   "zona": "centro"
+  },
+  {
+   "desde": 55.0,
+   "hasta": 55.0,
+   "texto": "CIEN GUSANOS DE / CERA / Gusano de cera / EspanayReino Unido·2017 / Date",
+   "zona": "centro"
+  },
+  {
+   "desde": 55.5,
+   "hasta": 55.5,
+   "texto": "DE / Gusano de cera / EspanayReino Unido·2017 / Daté / Short",
+   "zona": "centro"
+  },
+  {
+   "desde": 56.0,
+   "hasta": 56.0,
+   "texto": "DEHOYOSUNA / Gusano de cera / Espana y Reino Unido·2017 / Date / Short",
+   "zona": "centro"
+  },
+  {
+   "desde": 56.5,
+   "hasta": 56.5,
+   "texto": "DEHOYOS UNA / BOLSADEL / Gusano de cera / Espanay Reino / Date / Short",
+   "zona": "centro"
+  },
+  {
+   "desde": 57.0,
+   "hasta": 57.0,
+   "texto": "DEHOYOS UNA / BOLSADEL / SUPER / Date' / Short",
+   "zona": "centro"
+  },
+  {
+   "desde": 57.5,
+   "hasta": 57.5,
+   "texto": "Y EL / Short Date",
+   "zona": "centro"
+  },
+  {
+   "desde": 58.0,
+   "hasta": 58.0,
+   "texto": "Y EL LIQUIDO DEL / Short Date",
+   "zona": "centro"
+  },
+  {
+   "desde": 58.5,
+   "hasta": 58.5,
+   "texto": "EL LIQUIDO DEL / ESTOMAGO DE / Date / Short",
+   "zona": "centro"
+  },
+  {
+   "desde": 59.0,
+   "hasta": 59.0,
+   "texto": "UNAVACA / Liquido de estomago de vaca / Viena,Austria·2 / Daté / Short",
+   "zona": "centro"
+  },
+  {
+   "desde": 59.5,
+   "hasta": 59.5,
+   "texto": "UNAVACA / EMPEZO / Liquido de estomago de vaca / Viena,Austria·2021 / Dateé / Short",
+   "zona": "centro"
+  },
+  {
+   "desde": 60.0,
+   "hasta": 60.0,
+   "texto": "UNAVACA / EMPEZOA / DESHACER / Liquido de estomago de vaca / Viena,Austria·2021 / Date / Short",
+   "zona": "centro"
+  },
+  {
+   "desde": 60.5,
+   "hasta": 60.5,
+   "texto": "PLASTICO / Liquido de estomago de vaca / Viena,Austria·2021 / Date / Short",
+   "zona": "centro"
+  },
+  {
+   "desde": 61.0,
+   "hasta": 61.0,
+   "texto": "PLASTICO DE LAS / BOTELLAS. / Liquido de estomago de vaca / Viena,Austria·2021 / Dateé / Short",
+   "zona": "centro"
+  },
+  {
+   "desde": 61.5,
+   "hasta": 62.0,
+   "texto": "PLASTICO DE LAS / BOTELLAS. / Date / Short",
+   "zona": "centro"
+  },
+  {
+   "desde": 62.5,
+   "hasta": 62.5,
+   "texto": "ENTONCES, / Dote / nort",
+   "zona": "centro"
+  },
+  {
+   "desde": 63.0,
+   "hasta": 63.0,
+   "texto": "ENTONCES, &POr / Deate short",
+   "zona": "centro"
+  },
+  {
+   "desde": 63.5,
+   "hasta": 63.5,
+   "texto": "ENTONCES, POR / QUE SEGUIMOS / Short",
+   "zona": "centro"
+  },
+  {
+   "desde": 64.0,
+   "hasta": 64.0,
+   "texto": "LLENOS DE / PLASTICO? / Dete / Short",
+   "zona": "centro"
+  },
+  {
+   "desde": 64.5,
+   "hasta": 64.5,
+   "texto": "LLENOS DE / PLASTICO? / Date / short",
+   "zona": "centro"
+  },
+  {
+   "desde": 65.0,
+   "hasta": 65.0,
+   "texto": "LLENOS DE / PLASTICO?",
+   "zona": "arriba"
+  },
+  {
+   "desde": 65.5,
+   "hasta": 65.5,
+   "texto": "PORQUEVAN / Date / Short",
+   "zona": "centro"
+  },
+  {
+   "desde": 66.0,
+   "hasta": 66.5,
+   "texto": "PORQUEVAN / LENTISIMO: / COMIDO / ate / Short",
+   "zona": "centro"
+  },
+  {
+   "desde": 67.0,
+   "hasta": 67.0,
+   "texto": "PORQUE VAN / LENTISIMO: ESOS / Short Date",
+   "zona": "centro"
+  },
+  {
+   "desde": 67.5,
+   "hasta": 67.5,
+   "texto": "CIEN GUSANOS / Short Date",
+   "zona": "centro"
+  },
+  {
+   "desde": 68.0,
+   "hasta": 68.0,
+   "texto": "CIEN GUSANOS / TARDARON / 00 / HORAS / Short Date",
+   "zona": "centro"
+  },
+  {
+   "desde": 68.5,
+   "hasta": 68.5,
+   "texto": "CIEN GUSANOS / TARDARON / 04 / HORAS / Short Daté",
+   "zona": "centro"
+  },
+  {
+   "desde": 69.0,
+   "hasta": 69.0,
+   "texto": "CIEN GUSANOS / TARDARON12 / HORAS / 08 / HORAS / LO QUECOMIERON / Daté / Short",
+   "zona": "centro"
+  },
+  {
+   "desde": 69.5,
+   "hasta": 69.5,
+   "texto": "ENCOMERSE / 12 / HORAS / LO QUECOMIERON / Date / Short",
+   "zona": "centro"
+  },
+  {
+   "desde": 70.0,
+   "hasta": 70.0,
+   "texto": "EN COMERSELO / QUEPESAN / 12 / HORAS / LO QUECOMIERON / Date / Short",
+   "zona": "centro"
+  },
+  {
+   "desde": 70.5,
+   "hasta": 70.5,
+   "texto": "EN COMERSELO / QUE PESAN / CUATRO / 12 / HORAS / LO QUECOMIERON / Short Date",
+   "zona": "centro"
+  },
+  {
+   "desde": 71.0,
+   "hasta": 71.0,
+   "texto": "GRANOS / 12 / HORAS / LO QUECOMIERON / Date",
+   "zona": "centro"
+  },
+  {
+   "desde": 71.5,
+   "hasta": 71.5,
+   "texto": "GRANOSDE / ARROZ. / 12 / HORAS / LO QUECOMIERON 4GRANOS / Date / Short",
+   "zona": "centro"
+  },
+  {
+   "desde": 72.0,
+   "hasta": 72.0,
+   "texto": "12 / HORAS / LO QUECOMIERON 4GRANOS / Date / Short",
+   "zona": "centro"
+  },
+  {
+   "desde": 72.5,
+   "hasta": 72.5,
+   "texto": "YELMUNDO / FABRICA / +128 / Short Datom",
+   "zona": "centro"
+  },
+  {
+   "desde": 73.0,
+   "hasta": 73.0,
+   "texto": "YELMUNDO / FABRICA MAS / +295",
+   "zona": "arriba"
+  },
+  {
+   "desde": 73.5,
+   "hasta": 73.5,
+   "texto": "400 / +374",
+   "zona": "arriba"
+  },
+  {
+   "desde": 74.0,
+   "hasta": 74.0,
+   "texto": "400 / +398",
+   "zona": "arriba"
+  },
+  {
+   "desde": 74.5,
+   "hasta": 74.5,
+   "texto": "400MILLONES / +400 / MILLO",
+   "zona": "arriba"
+  },
+  {
+   "desde": 75.0,
+   "hasta": 75.0,
+   "texto": "400MILLONESDE / TONELADAS / +400 / MILLONES DE TONE",
+   "zona": "arriba"
+  },
+  {
+   "desde": 75.5,
+   "hasta": 75.5,
+   "texto": "400MILLONESDE / TONELADASAL / +400 / MILLONES DE TONELADAS",
+   "zona": "arriba"
+  },
+  {
+   "desde": 76.0,
+   "hasta": 76.0,
+   "texto": "ANO: / +400 / MILLONES DE TONELADAS / ALANO",
+   "zona": "arriba"
+  },
+  {
+   "desde": 76.5,
+   "hasta": 76.5,
+   "texto": "ANO: CASI LO QUE / +400 / MILLONES DE TONELADAS / ALANO / Date' / Short",
+   "zona": "centro"
+  },
+  {
+   "desde": 77.0,
+   "hasta": 77.0,
+   "texto": "ANO:CASI LO QUE / PESA UNA / +400 / MILLONES DE TONELADAS / ALANO / Date / Short",
+   "zona": "centro"
+  },
+  {
+   "desde": 77.5,
+   "hasta": 77.5,
+   "texto": "PERSONA, / +400 / MILLONES DE TONELADAS / ALANO / Date / Short",
+   "zona": "centro"
+  },
+  {
+   "desde": 78.0,
+   "hasta": 78.0,
+   "texto": "PERSONA, / +400 / MILLONES DE TONELADAS / ALANO / Date",
+   "zona": "centro"
+  },
+  {
+   "desde": 78.5,
+   "hasta": 78.5,
+   "texto": "PERSONA,POR / CADA / +400 / MILLONES DE TONELADAS / ALANO / Date' / Short",
+   "zona": "centro"
+  },
+  {
+   "desde": 79.0,
+   "hasta": 79.5,
+   "texto": "PERSONA,POR / CADAPERSONA / +400 / MILLONES DE TONELADAS / ALANO",
+   "zona": "arriba"
+  },
+  {
+   "desde": 80.0,
+   "hasta": 80.0,
+   "texto": "YAHORA,",
+   "zona": "arriba"
+  },
+  {
+   "desde": 80.5,
+   "hasta": 80.5,
+   "texto": "YAHORA,LA",
+   "zona": "arriba"
+  },
+  {
+   "desde": 81.0,
+   "hasta": 81.0,
+   "texto": "Y AHORA, LA / PARTEQUE",
+   "zona": "arriba"
+  },
+  {
+   "desde": 81.5,
+   "hasta": 81.5,
+   "texto": "QUERIA",
+   "zona": "arriba"
+  },
+  {
+   "desde": 82.0,
+   "hasta": 82.5,
+   "texto": "QUERiA / ENCONTRAR",
+   "zona": "arriba"
+  },
+  {
+   "desde": 83.0,
+   "hasta": 83.0,
+   "texto": "ENLONDRES / Universidad Brunel,Londres / Date' / Short",
+   "zona": "centro"
+  },
+  {
+   "desde": 83.5,
+   "hasta": 83.5,
+   "texto": "ENLONDRES / REVISARON / Universidad Brunel,Londres / Cell Reports·2025 / Date / Short",
+   "zona": "centro"
+  },
+  {
+   "desde": 84.0,
+   "hasta": 84.0,
+   "texto": "ENLONDRES / REVISARON / Universidad Brunel, Londres / Cell Reports·2025 / Date' / Short",
+   "zona": "centro"
+  },
+  {
+   "desde": 84.5,
+   "hasta": 84.5,
+   "texto": "BACTERIA / Universidad Brunel, Londres / Cell Reports·2025 / Short Date'",
+   "zona": "centro"
+  },
+  {
+   "desde": 85.0,
+   "hasta": 85.0,
+   "texto": "BACTERIASACADA / Universidad Brunel, Londres / CellReports / Date' / Short",
+   "zona": "centro"
+  },
+  {
+   "desde": 85.5,
+   "hasta": 85.5,
+   "texto": "BACTERIASACADA / DELAHERIDA / Date' / Short",
+   "zona": "centro"
+  },
+  {
+   "desde": 86.0,
+   "hasta": 86.5,
+   "texto": "DE UNPACIENTE. / Date' / Short",
+   "zona": "centro"
+  },
+  {
+   "desde": 87.0,
+   "hasta": 87.0,
+   "texto": "TENiA / JAPON·2016 LONDRES·2025 / Date",
+   "zona": "centro"
+  },
+  {
+   "desde": 87.5,
+   "hasta": 87.5,
+   "texto": "TENiA LAS / MISMAS / JAPON·2016 LONDRES·2025 / Daté",
+   "zona": "centro"
+  },
+  {
+   "desde": 88.0,
+   "hasta": 88.5,
+   "texto": "TENiA LAS / MISMAS TIJERAS. / JAPON·2016 LONDRES·2025 / Daté",
+   "zona": "centro"
+  },
+  {
+   "desde": 89.0,
+   "hasta": 89.0,
+   "texto": "EN UNA / DIA",
+   "zona": "arriba"
+  },
+  {
+   "desde": 89.5,
+   "hasta": 89.5,
+   "texto": "ENUNASEMANA / DiA / HTIH",
+   "zona": "centro"
+  },
+  {
+   "desde": 90.0,
+   "hasta": 90.0,
+   "texto": "EN UNA SEMANA / SE COMIO / DIA",
+   "zona": "arriba"
+  },
+  {
+   "desde": 90.5,
+   "hasta": 90.5,
+   "texto": "CUARTAS / DIA / 3/4 COMIDO",
+   "zona": "centro"
+  },
+  {
+   "desde": 91.0,
+   "hasta": 91.0,
+   "texto": "CUARTASPARTES / DIA / 3 /4 COMIDO",
+   "zona": "centro"
+  },
+  {
+   "desde": 91.5,
+   "hasta": 91.5,
+   "texto": "CUARTASPARTES / DE UN PLASTICO / DIA / 3 /4 COMIDO",
+   "zona": "arriba"
+  },
+  {
+   "desde": 92.0,
+   "hasta": 92.0,
+   "texto": "QUE / DIA / 3/4 COMIDO",
+   "zona": "centro"
+  },
+  {
+   "desde": 92.5,
+   "hasta": 92.5,
+   "texto": "QUE SE USA EN / LOS / DIA / 3/4 COMIDO",
+   "zona": "arriba"
+  },
+  {
+   "desde": 93.0,
+   "hasta": 93.0,
+   "texto": "QUE / DIA / 3/4 / COMIDO / HILOSDESUTURA",
+   "zona": "centro"
+  },
+  {
+   "desde": 93.5,
+   "hasta": 93.5,
+   "texto": "QUE CIERRAN LAS / DIA / 3/4 / COMIDO / HILOS DE SUTURA",
+   "zona": "centro"
+  },
+  {
+   "desde": 94.0,
+   "hasta": 94.0,
+   "texto": "QUE CIERRAN LAS / HERIDAS. / DIA / 3/4 COMIDO / HILOSDESUTURA",
+   "zona": "centro"
+  },
+  {
+   "desde": 94.5,
+   "hasta": 94.5,
+   "texto": "CON / Short Date",
+   "zona": "centro"
+  },
+  {
+   "desde": 95.0,
+   "hasta": 95.0,
+   "texto": "Y CON LOS / PEDACITOS / Short Date",
+   "zona": "centro"
+  },
+  {
+   "desde": 95.5,
+   "hasta": 95.5,
+   "texto": "Y CON LOS / PEDACITOS SE / Short Date",
+   "zona": "centro"
+  },
+  {
+   "desde": 96.0,
+   "hasta": 96.0,
+   "texto": "UN / Short Date",
+   "zona": "centro"
+  },
+  {
+   "desde": 96.5,
+   "hasta": 96.5,
+   "texto": "UN ESCUDO / CONTRA / Date / Short ESCUDO",
+   "zona": "centro"
+  },
+  {
+   "desde": 97.0,
+   "hasta": 97.5,
+   "texto": "ANTIBIOTICOS. / Short Date / ESCUDO",
+   "zona": "centro"
+  },
+  {
+   "desde": 98.0,
+   "hasta": 98.0,
+   "texto": "ANTIBIOTICOS. / Short ESCUDO",
+   "zona": "centro"
+  },
+  {
+   "desde": 98.5,
+   "hasta": 98.5,
+   "texto": "ESABACTERIA / Short Date'",
+   "zona": "centro"
+  },
+  {
+   "desde": 99.0,
+   "hasta": 99.0,
+   "texto": "ESABACTERIA / ESTA / Short Date'",
+   "zona": "centro"
+  },
+  {
+   "desde": 99.5,
+   "hasta": 99.5,
+   "texto": "ESABACTERIA / ESTA LIGADA / Date\" Pseudomonas aeruginosa / Short TheLancet·202",
+   "zona": "centro"
+  },
+  {
+   "desde": 100.0,
+   "hasta": 100.0,
+   "texto": "DE / Date's Pseudomonas aeruginosa / Short The Lancet·2022",
+   "zona": "centro"
+  },
+  {
+   "desde": 100.5,
+   "hasta": 100.5,
+   "texto": "DE MEDIO MILLON / +389 MIL / Date' Pseudomonas aeruginosa / TheLancet·2022",
+   "zona": "centro"
+  },
+  {
+   "desde": 101.0,
+   "hasta": 101.0,
+   "texto": "DE MEDIO MILLON / DEMUERTES / +498 / MIL / Date Pseudomonas aeruginosa / Short TheLancet·2022",
+   "zona": "centro"
+  },
+  {
+   "desde": 101.5,
+   "hasta": 101.5,
+   "texto": "ANO. / +500 / MIL / MUERTES / Date Pseudomonas aeruginosa / Short TheLancet·2022",
+   "zona": "centro"
+  },
+  {
+   "desde": 102.0,
+   "hasta": 102.0,
+   "texto": "ANO. / +500 / MIL / MUERTES AL ANO / Date' Pseudomonas aeruginosa / Short TheLancet·2022",
+   "zona": "centro"
+  },
+  {
+   "desde": 102.5,
+   "hasta": 102.5,
+   "texto": "PARA / BASURA / Short Date",
+   "zona": "centro"
+  },
+  {
+   "desde": 103.0,
+   "hasta": 103.0,
+   "texto": "PARALAVIDA / BASURA / Short Date",
+   "zona": "centro"
+  },
+  {
+   "desde": 103.5,
+   "hasta": 103.5,
+   "texto": "PARA LA VIDA NO / EXISTE / BASURA / Short Date",
+   "zona": "centro"
+  },
+  {
+   "desde": 104.0,
+   "hasta": 104.5,
+   "texto": "BASURA: / BASURA / Short Date'",
+   "zona": "centro"
+  },
+  {
+   "desde": 105.0,
+   "hasta": 105.0,
+   "texto": "BASURA:SOLO / EXISTE / BASURA / Date / Short",
+   "zona": "centro"
+  },
+  {
+   "desde": 105.5,
+   "hasta": 105.5,
+   "texto": "BASURA:SOLO / EXISTECOMIDA, / COMIDA / Date / Short",
+   "zona": "centro"
+  },
+  {
+   "desde": 106.0,
+   "hasta": 106.0,
+   "texto": "BASURA:SOLO / EXISTECOMIDA, / COMIDA / Short Date",
+   "zona": "centro"
+  },
+  {
+   "desde": 106.5,
+   "hasta": 106.5,
+   "texto": "SEAUNABOTELLA / COMIDA / Short Date'",
+   "zona": "centro"
+  },
+  {
+   "desde": 107.0,
+   "hasta": 107.0,
+   "texto": "SEAUNABOTELLA / TIRADA / COMIDA / Short Date",
+   "zona": "centro"
+  },
+  {
+   "desde": 107.5,
+   "hasta": 107.5,
+   "texto": "HERIDA / COMIDA / Short Date-",
+   "zona": "centro"
+  },
+  {
+   "desde": 108.0,
+   "hasta": 108.0,
+   "texto": "HERIDADE UNA / COMIDA / Short Date",
+   "zona": "centro"
+  },
+  {
+   "desde": 108.5,
+   "hasta": 108.5,
+   "texto": "HERIDADEUNA / PERSONA. / COMIDA / Short Date",
+   "zona": "centro"
+  },
+  {
+   "desde": 109.0,
+   "hasta": 109.0,
+   "texto": "COMIDA / Date / Short",
+   "zona": "centro"
+  },
+  {
+   "desde": 109.5,
+   "hasta": 109.5,
+   "texto": "Y lO Que mAs / Date- / CShrDA un / Date' / Short",
+   "zona": "centro"
+  },
+  {
+   "desde": 110.0,
+   "hasta": 110.0,
+   "texto": "LOS / Date' / CShrDA un / Date' / Short",
+   "zona": "centro"
+  },
+  {
+   "desde": 110.5,
+   "hasta": 110.5,
+   "texto": "LOS CIENTIFICOS / Date- / CShrDA un / Short Date'",
+   "zona": "centro"
+  },
+  {
+   "desde": 111.0,
+   "hasta": 111.0,
+   "texto": "LOS CIENTIFICOS / SIGUE / COMIDA / Short Date",
+   "zona": "centro"
+  },
+  {
+   "desde": 111.5,
+   "hasta": 111.5,
+   "texto": "LO / COMIDA / Short Date'",
+   "zona": "centro"
+  },
+  {
+   "desde": 112.0,
+   "hasta": 112.0,
+   "texto": "LO MISMO: / AOMIDA / Short ate",
+   "zona": "centro"
+  },
+  {
+   "desde": 112.5,
+   "hasta": 113.0,
+   "texto": "LO MISMO: / Date' / Short",
+   "zona": "centro"
+  }
+ ],
+ "primer_texto_s": 0.0,
+ "texto_gancho": "POR QUE / Date / Short | POR QUE UNA / BACTERIA / Date / Short | APRENDIO / Date / Short | APRENDIOA / COMERSE / Date / Short | BOTELLAS / Date' / Short | BOTELLAS DE / PLASTICO, / Short Date'",
+ "palabras_texto_gancho": 25,
+ "pct_tiempo_con_texto": 100,
+ "habla": {
+  "hay_voz": true,
+  "primera_palabra_s": 0.0,
+  "palabras": 319,
+  "palabras_por_seg": 2.82,
+  "palabras_por_seg_hablando": 3.45,
+  "palabras_primeros_3s": 11,
+  "frase_primeros_3s": "Porque una bacteria ya aprendió a comerse las botellas de plástico"
+ },
+ "volumen": {
+  "integrado_lufs": -20.9,
+  "por_segundo": [
+   -49.6,
+   -18.8,
+   -19.7,
+   -20.9,
+   -19.5,
+   -21.9,
+   -22.7,
+   -19.9,
+   -20.3,
+   -18.9,
+   -26.2,
+   -22.4,
+   -27.6,
+   -18.4,
+   -19.6,
+   -25.4,
+   -21.4,
+   -19.8,
+   -22.0,
+   -23.3,
+   -21.3,
+   -24.8,
+   -21.0,
+   -20.4,
+   -25.2,
+   -19.6,
+   -21.5,
+   -22.0,
+   -20.5,
+   -21.4,
+   -25.6,
+   -22.0,
+   -22.4,
+   -22.1,
+   -24.1,
+   -22.1,
+   -24.8,
+   -20.3,
+   -24.4,
+   -19.0,
+   -19.9,
+   -21.2,
+   -24.0,
+   -19.8,
+   -21.9,
+   -21.0,
+   -20.6,
+   -22.7,
+   -19.8,
+   -21.9,
+   -21.8,
+   -23.5,
+   -22.5,
+   -20.7,
+   -19.9,
+   -18.8,
+   -20.0,
+   -25.3,
+   -18.7,
+   -20.8,
+   -20.5,
+   -25.6,
+   -22.5,
+   -21.9,
+   -24.2,
+   -24.2,
+   -22.0,
+   -21.2,
+   -19.7,
+   -19.8,
+   -20.7,
+   -21.9,
+   -20.3,
+   -20.2,
+   -19.8,
+   -20.1,
+   -21.7,
+   -19.3,
+   -21.3,
+   -24.4,
+   -20.7,
+   -20.4,
+   -25.2,
+   -20.5,
+   -19.0,
+   -20.1,
+   -24.5,
+   -19.8,
+   -25.2,
+   -20.5,
+   -20.2,
+   -20.7,
+   -20.6,
+   -20.6,
+   -25.2,
+   -20.6,
+   -19.0,
+   -23.9,
+   -24.9,
+   -20.4,
+   -19.3,
+   -22.5,
+   -26.4,
+   -19.7,
+   -25.9,
+   -21.4,
+   -22.2,
+   -20.4,
+   -24.2,
+   -23.4,
+   -21.5,
+   -21.2,
+   -27.4,
+   -28.8
+  ],
+  "silencios": []
+ }
+}

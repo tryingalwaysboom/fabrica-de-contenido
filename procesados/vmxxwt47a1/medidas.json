@@ -1,0 +1,1018 @@
+{
+ "cortes": [
+  2.4,
+  3.47,
+  5.04,
+  22.76,
+  32.47,
+  42.41,
+  50.38,
+  52.75,
+  57.66,
+  67.37,
+  78.98,
+  85.55,
+  92.93,
+  102.17,
+  115.42,
+  120.82,
+  131.63,
+  144.54,
+  155.86,
+  162.83,
+  172.11
+ ],
+ "n_cortes": 21,
+ "primer_corte_s": 2.4,
+ "cortes_por_10s": 1.19,
+ "plano_medio_s": 8.05,
+ "plano_mas_largo_s": 17.72,
+ "texto_pantalla": [
+  {
+   "desde": 0.0,
+   "hasta": 0.0,
+   "texto": "RADAPORIA / 6 habitos que estan / alimentandoelcancer / y nadie te lo dijo",
+   "zona": "centro"
+  },
+  {
+   "desde": 0.5,
+   "hasta": 0.5,
+   "texto": "BENERADAPORIA / 6 habitos que estan / alimentandoelcancer / y nadie te lo dijo",
+   "zona": "centro"
+  },
+  {
+   "desde": 1.0,
+   "hasta": 1.0,
+   "texto": "IMAGEN / GENERADAPORIA / 6 habitos que estan / alimentando el cancer / y nadie te lo dijo",
+   "zona": "centro"
+  },
+  {
+   "desde": 1.5,
+   "hasta": 1.5,
+   "texto": "IMAGEN / GENERADAPORIA / 6 habitos que estan / alimentandoelcancer / y nadie te lo dijo",
+   "zona": "centro"
+  },
+  {
+   "desde": 2.0,
+   "hasta": 2.0,
+   "texto": "IMAGEN / GENERADAPORIA / 6 habitos que estan / alimentando el cancer / y nadie te lo dijo",
+   "zona": "centro"
+  },
+  {
+   "desde": 2.5,
+   "hasta": 2.5,
+   "texto": "EN / ERADAPORIA / 6 habitos que estan / alimentandoelcancer / y nadie te lo dijo",
+   "zona": "centro"
+  },
+  {
+   "desde": 3.0,
+   "hasta": 3.0,
+   "texto": "AGEN / ENERADAPORIA / 6 habitos que estan / alimentando elcancer / y nadie te lo dijo",
+   "zona": "centro"
+  },
+  {
+   "desde": 3.5,
+   "hasta": 3.5,
+   "texto": "6 habitos que estan / alimentando elcancer / y nadie te lo dijo",
+   "zona": "abajo"
+  },
+  {
+   "desde": 4.0,
+   "hasta": 4.0,
+   "texto": "6 habitos que estan / alimentando el cancer / y nadie te lo dijo",
+   "zona": "abajo"
+  },
+  {
+   "desde": 4.5,
+   "hasta": 4.5,
+   "texto": "N3 / 6 habitos que estan / alimentando el cancer / y nadie te lo dijo",
+   "zona": "centro"
+  },
+  {
+   "desde": 5.0,
+   "hasta": 5.0,
+   "texto": "6 habitos que estan / alimentando el cancer / y nadie te lo dlijo",
+   "zona": "abajo"
+  },
+  {
+   "desde": 5.5,
+   "hasta": 5.5,
+   "texto": "6 habitos que estan / alimentandoel cancer / y nadie te lo dijo",
+   "zona": "abajo"
+  },
+  {
+   "desde": 6.0,
+   "hasta": 6.5,
+   "texto": "6 habitos que estan / alimentandoelcancer / y nadie te lo dijo",
+   "zona": "abajo"
+  },
+  {
+   "desde": 7.0,
+   "hasta": 7.0,
+   "texto": "6 habitos que estan / alimentandoel cancer / y nadie te lo dijo",
+   "zona": "abajo"
+  },
+  {
+   "desde": 7.5,
+   "hasta": 8.0,
+   "texto": "6 habitos que estan / alimentandoelcancer / y nadie te lo dijo",
+   "zona": "abajo"
+  },
+  {
+   "desde": 8.5,
+   "hasta": 8.5,
+   "texto": "6 habitos que estan / alimentandoel cancer / y nadie te lo dijo",
+   "zona": "abajo"
+  },
+  {
+   "desde": 9.0,
+   "hasta": 9.5,
+   "texto": "6 habitos que estan / alimentando el cancer / y nadie te lo dijo",
+   "zona": "abajo"
+  },
+  {
+   "desde": 10.0,
+   "hasta": 10.0,
+   "texto": "6 habitos jue estan / alimentandlo el cancer / y nadie te lo dijo",
+   "zona": "abajo"
+  },
+  {
+   "desde": 20.5,
+   "hasta": 20.5,
+   "texto": "LE PUEDE ALVAR",
+   "zona": "centro"
+  },
+  {
+   "desde": 21.0,
+   "hasta": 21.0,
+   "texto": "LEPUEDESALVAR",
+   "zona": "centro"
+  },
+  {
+   "desde": 21.5,
+   "hasta": 22.5,
+   "texto": "LE PUEDE SALVAR / LA VIDA",
+   "zona": "centro"
+  },
+  {
+   "desde": 23.0,
+   "hasta": 23.0,
+   "texto": "IMAGEN / GENERADA PORIA",
+   "zona": "arriba"
+  },
+  {
+   "desde": 23.5,
+   "hasta": 23.5,
+   "texto": "IMAGEN / GENERADA.PORIA",
+   "zona": "arriba"
+  },
+  {
+   "desde": 24.0,
+   "hasta": 24.0,
+   "texto": "JMAGEN / GENERADAPORIA",
+   "zona": "arriba"
+  },
+  {
+   "desde": 24.5,
+   "hasta": 25.5,
+   "texto": "IMAGEN / GENERADAPORIA / Tomar agua de botellas / que se quedaron en el carro",
+   "zona": "centro"
+  },
+  {
+   "desde": 26.0,
+   "hasta": 26.0,
+   "texto": "JMAGEN / GENERADAPORI / Tomar agua de botellas / que se quedaron en el carro",
+   "zona": "centro"
+  },
+  {
+   "desde": 26.5,
+   "hasta": 26.5,
+   "texto": "IMAGEN / GENERAD / Tomar agua de botellas / que se quedaron en el carro",
+   "zona": "centro"
+  },
+  {
+   "desde": 27.0,
+   "hasta": 27.0,
+   "texto": "IMAG / GENER / Tomar agua de botellas / que se quedaron en el carro",
+   "zona": "centro"
+  },
+  {
+   "desde": 27.5,
+   "hasta": 27.5,
+   "texto": "PORIA / Tomar agua de botellas / que se quedaron en el carro",
+   "zona": "centro"
+  },
+  {
+   "desde": 28.0,
+   "hasta": 28.0,
+   "texto": "APORIA / Tomar agua de botellas / que se quedaron en el carro",
+   "zona": "centro"
+  },
+  {
+   "desde": 28.5,
+   "hasta": 28.5,
+   "texto": "DAPORIA / Tomar agua de botellas / que se quedaron en el carro",
+   "zona": "centro"
+  },
+  {
+   "desde": 29.0,
+   "hasta": 29.0,
+   "texto": "ADAPORIA / Tomar agua de botellas / que se quedaron en el carro",
+   "zona": "centro"
+  },
+  {
+   "desde": 29.5,
+   "hasta": 29.5,
+   "texto": "APORIA / Tomar agua de botellas / que se quedaron en el carro",
+   "zona": "centro"
+  },
+  {
+   "desde": 30.0,
+   "hasta": 30.0,
+   "texto": "GB RIA / Tomar agua de botellas / que se quedaron en el carro",
+   "zona": "centro"
+  },
+  {
+   "desde": 30.5,
+   "hasta": 30.5,
+   "texto": "IMAG / GENER IA / Tomar agua de botellas / que se quedaron en el carro",
+   "zona": "centro"
+  },
+  {
+   "desde": 31.0,
+   "hasta": 31.0,
+   "texto": "IMAGE / GENER RIA / Tomar agua de botellas / que se quedaron en el carro",
+   "zona": "centro"
+  },
+  {
+   "desde": 31.5,
+   "hasta": 31.5,
+   "texto": "IMAGEN / GENERA PORIA / Tomar agua de botellas / que se quedaron en el carro",
+   "zona": "centro"
+  },
+  {
+   "desde": 32.0,
+   "hasta": 32.0,
+   "texto": "Tomar agua de botellas / que se quedaron en el carro",
+   "zona": "abajo"
+  },
+  {
+   "desde": 42.5,
+   "hasta": 50.0,
+   "texto": "IMAGEN / GENERADAPORIA",
+   "zona": "arriba"
+  },
+  {
+   "desde": 53.0,
+   "hasta": 53.5,
+   "texto": "Badagua",
+   "zona": "centro"
+  },
+  {
+   "desde": 54.0,
+   "hasta": 54.0,
+   "texto": "GETERADA POR / Badagua / FORTHOSEWHO ANON.",
+   "zona": "centro"
+  },
+  {
+   "desde": 54.5,
+   "hasta": 54.5,
+   "texto": "GENERADA PORI / Badagua",
+   "zona": "arriba"
+  },
+  {
+   "desde": 55.0,
+   "hasta": 55.0,
+   "texto": "IMAGEN / GENERADAPORIA / Badagua / FORTHOSEWHOANON",
+   "zona": "arriba"
+  },
+  {
+   "desde": 55.5,
+   "hasta": 55.5,
+   "texto": "IMAGEN / GENERADAPORL / Badagu",
+   "zona": "arriba"
+  },
+  {
+   "desde": 56.0,
+   "hasta": 56.0,
+   "texto": "Badagu",
+   "zona": "centro"
+  },
+  {
+   "desde": 56.5,
+   "hasta": 56.5,
+   "texto": "MAGEN / Badagu",
+   "zona": "arriba"
+  },
+  {
+   "desde": 57.0,
+   "hasta": 57.0,
+   "texto": "Badagu",
+   "zona": "centro"
+  },
+  {
+   "desde": 57.5,
+   "hasta": 67.0,
+   "texto": "Tomandote quimicos / sin darte cuenta",
+   "zona": "abajo"
+  },
+  {
+   "desde": 67.5,
+   "hasta": 67.5,
+   "texto": "IMAGEN / NERADAPORIA",
+   "zona": "arriba"
+  },
+  {
+   "desde": 68.0,
+   "hasta": 68.0,
+   "texto": "IAGEN / NERADA PORIA",
+   "zona": "arriba"
+  },
+  {
+   "desde": 68.5,
+   "hasta": 68.5,
+   "texto": "IMAGEN / ENERADA PORIA",
+   "zona": "arriba"
+  },
+  {
+   "desde": 69.0,
+   "hasta": 69.0,
+   "texto": "IMAGEN / GENERADAPORIA / Calentar comida / enelmicroondas",
+   "zona": "arriba"
+  },
+  {
+   "desde": 69.5,
+   "hasta": 70.5,
+   "texto": "IMAGEN / GENERADAPORIA / Calentar comida / en el microondas",
+   "zona": "arriba"
+  },
+  {
+   "desde": 71.0,
+   "hasta": 71.0,
+   "texto": "IMAGEN / GENERADA PORIA / Calentar comida / en el microondas",
+   "zona": "arriba"
+  },
+  {
+   "desde": 71.5,
+   "hasta": 72.0,
+   "texto": "MAGEN / GENERADAPORIA / Calentar comida / en el microondas",
+   "zona": "arriba"
+  },
+  {
+   "desde": 72.5,
+   "hasta": 72.5,
+   "texto": "IMAGEN / GENERADAPORIA / Calentar comida / en elmicroondas",
+   "zona": "arriba"
+  },
+  {
+   "desde": 73.0,
+   "hasta": 73.0,
+   "texto": "GENERADAPORIA / Calentar comida / en el microondas",
+   "zona": "arriba"
+  },
+  {
+   "desde": 73.5,
+   "hasta": 73.5,
+   "texto": "MAGEN / GENERROAPORIA / Calentar comida / en elmicroondas",
+   "zona": "arriba"
+  },
+  {
+   "desde": 74.0,
+   "hasta": 74.0,
+   "texto": "MUAGEN / SEMEHNORPORIA / Calentar comida / en el microondas",
+   "zona": "arriba"
+  },
+  {
+   "desde": 74.5,
+   "hasta": 74.5,
+   "texto": "IMAGEN / GENERADAPORIA / Calentar comida / en el microondas",
+   "zona": "arriba"
+  },
+  {
+   "desde": 75.0,
+   "hasta": 75.0,
+   "texto": "NERADAPORI / Calentar comida / en el microondas",
+   "zona": "arriba"
+  },
+  {
+   "desde": 75.5,
+   "hasta": 75.5,
+   "texto": "IMAGEN / GENERADA PORIA / Calentar comida / en el microondas",
+   "zona": "arriba"
+  },
+  {
+   "desde": 76.0,
+   "hasta": 76.0,
+   "texto": "IMAGEN / GENERADAPORLA / Calentar comida / enelmicroondas",
+   "zona": "arriba"
+  },
+  {
+   "desde": 76.5,
+   "hasta": 76.5,
+   "texto": "IMAGEN / GENERADAPQRLA / Calentar comida / en el microondas",
+   "zona": "arriba"
+  },
+  {
+   "desde": 77.0,
+   "hasta": 77.0,
+   "texto": "IMAGEN / GENERADAPORIA / Calentar comida / en elmicroondas",
+   "zona": "arriba"
+  },
+  {
+   "desde": 77.5,
+   "hasta": 77.5,
+   "texto": "IMAGEN / GENERADAPORLA / Calentar comida / en el microondas",
+   "zona": "arriba"
+  },
+  {
+   "desde": 78.0,
+   "hasta": 78.0,
+   "texto": "IMAGEN / GENERADAPORA / Calentar comida / en elmicroondas",
+   "zona": "arriba"
+  },
+  {
+   "desde": 78.5,
+   "hasta": 78.5,
+   "texto": "IMAGEN / GENERADAPORIA / Calentar comida / en elmicroondas",
+   "zona": "arriba"
+  },
+  {
+   "desde": 85.5,
+   "hasta": 85.5,
+   "texto": "GENERRORPORIA",
+   "zona": "arriba"
+  },
+  {
+   "desde": 86.5,
+   "hasta": 86.5,
+   "texto": "PORIA",
+   "zona": "arriba"
+  },
+  {
+   "desde": 87.0,
+   "hasta": 87.0,
+   "texto": "IMAGEN / GENERADAPORIA",
+   "zona": "arriba"
+  },
+  {
+   "desde": 87.5,
+   "hasta": 88.0,
+   "texto": "IMAGEN / GENERADAPORIA / Comer carne / quemada",
+   "zona": "centro"
+  },
+  {
+   "desde": 88.5,
+   "hasta": 88.5,
+   "texto": "ORIA / Comer carne / quemada",
+   "zona": "centro"
+  },
+  {
+   "desde": 89.0,
+   "hasta": 89.0,
+   "texto": "Comer carne / quemada",
+   "zona": "abajo"
+  },
+  {
+   "desde": 89.5,
+   "hasta": 89.5,
+   "texto": "PORIA / Comer carne / quemada",
+   "zona": "centro"
+  },
+  {
+   "desde": 90.0,
+   "hasta": 90.0,
+   "texto": "AGEN / ERADAPORIA / Comer carne / quemada",
+   "zona": "centro"
+  },
+  {
+   "desde": 90.5,
+   "hasta": 92.0,
+   "texto": "IMAGEN / GENERADAPORIA / Comer carne / quemada",
+   "zona": "centro"
+  },
+  {
+   "desde": 92.5,
+   "hasta": 92.5,
+   "texto": "IMAGEN / GENERADAPO / comerca / guemada",
+   "zona": "centro"
+  },
+  {
+   "desde": 93.5,
+   "hasta": 93.5,
+   "texto": "LO NEGRO",
+   "zona": "centro"
+  },
+  {
+   "desde": 94.0,
+   "hasta": 94.0,
+   "texto": "LO NEGRO / NC",
+   "zona": "centro"
+  },
+  {
+   "desde": 94.5,
+   "hasta": 95.5,
+   "texto": "LO NEGRO / NOESSABOR",
+   "zona": "centro"
+  },
+  {
+   "desde": 96.0,
+   "hasta": 96.0,
+   "texto": "LONEGRO / NO ESSABOR",
+   "zona": "centro"
+  },
+  {
+   "desde": 96.5,
+   "hasta": 96.5,
+   "texto": "LO NEGRO / NOESSABOR",
+   "zona": "centro"
+  },
+  {
+   "desde": 97.0,
+   "hasta": 97.0,
+   "texto": "LO NEGRO / NO ES SABOR",
+   "zona": "centro"
+  },
+  {
+   "desde": 102.0,
+   "hasta": 103.5,
+   "texto": "IMAGEN / GENERADAPORIA",
+   "zona": "arriba"
+  },
+  {
+   "desde": 104.0,
+   "hasta": 106.0,
+   "texto": "IMAGEN / GENERADAPORIA / Usar desodorante con / aluminio todos los dias",
+   "zona": "centro"
+  },
+  {
+   "desde": 106.5,
+   "hasta": 106.5,
+   "texto": "IMAGEN / GENERADAPORIA / Usar desodorante con",
+   "zona": "arriba"
+  },
+  {
+   "desde": 107.0,
+   "hasta": 107.0,
+   "texto": "IMAGEN / GENERADAPORIA / Usar desodorante con / aluminio todoslos dias",
+   "zona": "centro"
+  },
+  {
+   "desde": 107.5,
+   "hasta": 115.0,
+   "texto": "IMAGEN / GENERADAPORIA / Usar desodorante con / aluminio todos los dias",
+   "zona": "centro"
+  },
+  {
+   "desde": 115.5,
+   "hasta": 120.5,
+   "texto": "El cambio cuesta / casi lo mismo",
+   "zona": "abajo"
+  },
+  {
+   "desde": 121.0,
+   "hasta": 122.0,
+   "texto": "IMAGEN / GENERADAPORIA",
+   "zona": "arriba"
+  },
+  {
+   "desde": 122.5,
+   "hasta": 122.5,
+   "texto": "IMAGEN / GENERADAPORIA / Dormircon el celular / debajodela almohada",
+   "zona": "centro"
+  },
+  {
+   "desde": 123.0,
+   "hasta": 125.0,
+   "texto": "IMAGEN / GENERADAPORIA / Dormir con el celular / debajo de la almohada",
+   "zona": "centro"
+  },
+  {
+   "desde": 125.5,
+   "hasta": 131.0,
+   "texto": "IMAGEN / GENERADAPORIA / Tu cuerpo nunca / descansa",
+   "zona": "centro"
+  },
+  {
+   "desde": 135.5,
+   "hasta": 135.5,
+   "texto": "00",
+   "zona": "centro"
+  },
+  {
+   "desde": 137.0,
+   "hasta": 137.0,
+   "texto": "Dormir con el celular / No es normal",
+   "zona": "abajo"
+  },
+  {
+   "desde": 137.5,
+   "hasta": 137.5,
+   "texto": "Dormir con elcelular / No es normal",
+   "zona": "abajo"
+  },
+  {
+   "desde": 138.0,
+   "hasta": 138.0,
+   "texto": "Dormir con el celular / No es normal",
+   "zona": "abajo"
+  },
+  {
+   "desde": 138.5,
+   "hasta": 138.5,
+   "texto": "Dormir con elcelular / No es normal",
+   "zona": "abajo"
+  },
+  {
+   "desde": 139.0,
+   "hasta": 139.0,
+   "texto": "Dormir con el celular / NO es normal",
+   "zona": "abajo"
+  },
+  {
+   "desde": 139.5,
+   "hasta": 139.5,
+   "texto": "Dormir con el celuiar / No es narmal",
+   "zona": "abajo"
+  },
+  {
+   "desde": 140.0,
+   "hasta": 140.0,
+   "texto": "Dormir con Celular / NO es ormal",
+   "zona": "abajo"
+  },
+  {
+   "desde": 144.5,
+   "hasta": 144.5,
+   "texto": "IMAGEN / GENERADA PORIA",
+   "zona": "arriba"
+  },
+  {
+   "desde": 145.0,
+   "hasta": 147.5,
+   "texto": "IMAGEN / GENERADA PORIA / Comer a cada rato, / todo el dia",
+   "zona": "centro"
+  },
+  {
+   "desde": 148.0,
+   "hasta": 148.0,
+   "texto": "IMAGEN / GENERADA PORIA",
+   "zona": "arriba"
+  },
+  {
+   "desde": 148.5,
+   "hasta": 148.5,
+   "texto": "IMAGEN / GENERADAPORIA",
+   "zona": "arriba"
+  },
+  {
+   "desde": 149.0,
+   "hasta": 150.5,
+   "texto": "IMAGEN / GENERADA PORIA",
+   "zona": "arriba"
+  },
+  {
+   "desde": 151.0,
+   "hasta": 151.0,
+   "texto": "IMAGEN / GENERADAPORIA",
+   "zona": "arriba"
+  },
+  {
+   "desde": 151.5,
+   "hasta": 152.0,
+   "texto": "IMAGEN / GENERADA PORIA",
+   "zona": "arriba"
+  },
+  {
+   "desde": 152.5,
+   "hasta": 155.5,
+   "texto": "IMAGEN / GENERADAPORIA",
+   "zona": "arriba"
+  },
+  {
+   "desde": 163.0,
+   "hasta": 163.5,
+   "texto": "MAGEN / GENERADAPORIA / Mas azucar / = mas combustible",
+   "zona": "centro"
+  },
+  {
+   "desde": 164.0,
+   "hasta": 164.0,
+   "texto": "IMAGEN / GENERADAPORIA / Mas azucar / = mas combustible",
+   "zona": "centro"
+  },
+  {
+   "desde": 164.5,
+   "hasta": 164.5,
+   "texto": "IMAGEN / GENERADAPORI / Mas azucar / = mas combustible",
+   "zona": "centro"
+  },
+  {
+   "desde": 165.0,
+   "hasta": 165.0,
+   "texto": "MAGR / GENERAPAPORI / Mas azucar / = mas combustible",
+   "zona": "centro"
+  },
+  {
+   "desde": 165.5,
+   "hasta": 165.5,
+   "texto": "GENERADAPORIA / Mas azucar / =mas combustible",
+   "zona": "centro"
+  },
+  {
+   "desde": 166.0,
+   "hasta": 166.0,
+   "texto": "IMAGEN GENERADA PORIA",
+   "zona": "arriba"
+  },
+  {
+   "desde": 166.5,
+   "hasta": 166.5,
+   "texto": "IMAGEN / GENERADAPORIA / NO NACIMOSPARA COMER",
+   "zona": "arriba"
+  },
+  {
+   "desde": 167.0,
+   "hasta": 167.0,
+   "texto": "IMAGEN / GENERADAPORIA / NO NACIMOSPARA COMER / TODO",
+   "zona": "arriba"
+  },
+  {
+   "desde": 167.5,
+   "hasta": 167.5,
+   "texto": "IMAGEN / GENERADAPORIA / NO NACIMOS PARA COMER / TODOELDIA",
+   "zona": "arriba"
+  },
+  {
+   "desde": 168.0,
+   "hasta": 168.5,
+   "texto": "IMAGEN / GENERADAPORIA / NO NACIMOSPARA COMER / TODOELDIA",
+   "zona": "arriba"
+  },
+  {
+   "desde": 169.0,
+   "hasta": 169.0,
+   "texto": "IMAGEN / GENERADAPORIA / NO NACIMOS PARA COMER / TODOELDIA",
+   "zona": "arriba"
+  },
+  {
+   "desde": 169.5,
+   "hasta": 169.5,
+   "texto": "IMAGEN / GENERADAPORIA / NO NACIMOSPARA COMER / TODOELDIA",
+   "zona": "arriba"
+  },
+  {
+   "desde": 170.0,
+   "hasta": 170.0,
+   "texto": "IMAGEN / GENERADAPORIA / NO NACIMOS PARA COMER / TODOELDIA",
+   "zona": "arriba"
+  },
+  {
+   "desde": 170.5,
+   "hasta": 170.5,
+   "texto": "IMAGEN / GENERADAPORIA / NO NACIMOSPARA COMER / TODOELDIA",
+   "zona": "arriba"
+  },
+  {
+   "desde": 171.0,
+   "hasta": 171.5,
+   "texto": "IMAGEN / GENERADAPORIA / NONACIMOSPARA COMER / TODOELDIA",
+   "zona": "arriba"
+  },
+  {
+   "desde": 175.5,
+   "hasta": 175.5,
+   "texto": "NO SUSTITUYE / RECOMENDACIONES / MEDICASO SANITARIAS / PROFESIONALES",
+   "zona": "abajo"
+  },
+  {
+   "desde": 176.0,
+   "hasta": 176.0,
+   "texto": "NOSUSTITUYE / RECOMENDACIONES / MEDICAS O SANITARIAS / PROFESIONALES",
+   "zona": "abajo"
+  },
+  {
+   "desde": 176.5,
+   "hasta": 176.5,
+   "texto": "NO SUSTITUYE / RECOMENDACIONES / MEDICAS O SANITARIAS / PROFESIONALES",
+   "zona": "abajo"
+  },
+  {
+   "desde": 177.0,
+   "hasta": 177.0,
+   "texto": "NOSUSTITUYE / RECOMENDACIONES / MEDICAS O SANITARIAS / PROFESIONALES",
+   "zona": "abajo"
+  },
+  {
+   "desde": 177.5,
+   "hasta": 177.5,
+   "texto": "NO SUSTITUYE / RECOMENDACIONES / MEDICAS O SANITARIAS / PROFESIONALES",
+   "zona": "abajo"
+  }
+ ],
+ "primer_texto_s": 0.0,
+ "texto_gancho": "RADAPORIA / 6 habitos que estan / alimentandoelcancer / y nadie te lo dijo | BENERADAPORIA / 6 habitos que estan / alimentandoelcancer / y nadie te lo dijo | IMAGEN / GENERADAPORIA / 6 habitos que estan / alimentando el cancer / y nadie te lo dijo | IMAGEN / GENERADAPORIA / 6 habitos que estan / alimentandoelcancer / y nadie te lo dijo | IMAGEN / GENERADAPORIA / 6 habitos que estan / alimentando el cancer / y nadie te lo dijo | EN / ERADAPORIA / 6 habitos que estan / alimentandoelcancer / y nadie te lo dijo",
+ "palabras_texto_gancho": 74,
+ "pct_tiempo_con_texto": 70,
+ "habla": {
+  "hay_voz": true,
+  "primera_palabra_s": 0.0,
+  "palabras": 466,
+  "palabras_por_seg": 2.63,
+  "palabras_por_seg_hablando": 3.05,
+  "palabras_primeros_3s": 9,
+  "frase_primeros_3s": "Seis hábitos que están alimentando el cáncer y nadie"
+ },
+ "volumen": {
+  "integrado_lufs": -15.8,
+  "por_segundo": [
+   -44.7,
+   -11.7,
+   -14.4,
+   -16.1,
+   -19.7,
+   -11.0,
+   -11.3,
+   -15.4,
+   -18.0,
+   -26.8,
+   -10.7,
+   -14.2,
+   -14.5,
+   -14.4,
+   -13.7,
+   -13.1,
+   -14.5,
+   -9.7,
+   -12.7,
+   -12.6,
+   -14.5,
+   -13.9,
+   -19.3,
+   -16.2,
+   -14.6,
+   -18.7,
+   -20.9,
+   -20.3,
+   -18.5,
+   -16.1,
+   -17.7,
+   -19.2,
+   -17.8,
+   -19.1,
+   -15.9,
+   -17.7,
+   -18.2,
+   -20.2,
+   -19.8,
+   -16.5,
+   -17.9,
+   -20.9,
+   -18.9,
+   -17.0,
+   -18.5,
+   -21.3,
+   -21.0,
+   -21.0,
+   -15.6,
+   -20.0,
+   -22.0,
+   -24.9,
+   -20.6,
+   -18.5,
+   -19.2,
+   -22.8,
+   -23.4,
+   -23.2,
+   -16.1,
+   -20.0,
+   -19.5,
+   -23.1,
+   -23.0,
+   -16.4,
+   -22.4,
+   -23.4,
+   -19.8,
+   -24.0,
+   -19.6,
+   -16.8,
+   -18.1,
+   -24.9,
+   -17.4,
+   -15.8,
+   -16.2,
+   -18.0,
+   -17.4,
+   -16.6,
+   -25.7,
+   -15.0,
+   -15.1,
+   -17.2,
+   -14.6,
+   -17.2,
+   -18.7,
+   -24.1,
+   -20.4,
+   -20.1,
+   -19.9,
+   -17.7,
+   -16.2,
+   -14.6,
+   -24.0,
+   -18.7,
+   -16.0,
+   -21.1,
+   -19.5,
+   -22.8,
+   -18.9,
+   -20.7,
+   -17.4,
+   -20.4,
+   -18.7,
+   -21.5,
+   -17.8,
+   -20.4,
+   -15.7,
+   -12.2,
+   -15.6,
+   -19.4,
+   -21.1,
+   -21.9,
+   -13.6,
+   -14.8,
+   -19.3,
+   -17.0,
+   -12.6,
+   -16.5,
+   -15.9,
+   -19.8,
+   -23.9,
+   -20.0,
+   -13.4,
+   -12.1,
+   -14.2,
+   -22.4,
+   -16.5,
+   -17.2,
+   -18.5,
+   -19.1,
+   -20.1,
+   -25.6,
+   -17.9,
+   -15.8,
+   -19.8,
+   -15.0,
+   -18.1,
+   -18.6,
+   -19.4,
+   -21.2,
+   -34.7,
+   -24.3,
+   -22.0,
+   -22.8,
+   -27.9,
+   -21.5,
+   -22.5,
+   -27.2,
+   -22.6,
+   -21.7,
+   -19.4,
+   -17.8,
+   -15.7,
+   -17.3,
+   -16.7,
+   -25.4,
+   -12.9,
+   -16.4,
+   -19.5,
+   -14.9,
+   -18.2,
+   -19.0,
+   -23.5,
+   -14.2,
+   -15.0,
+   -18.5,
+   -18.1,
+   -13.6,
+   -19.7,
+   -19.8,
+   -23.5,
+   -20.1,
+   -21.0,
+   -18.9,
+   -22.5,
+   -17.6,
+   -22.4,
+   -36.9
+  ],
+  "silencios": [
+   {
+    "desde": 139.6,
+    "hasta": 140.5
+   },
+   {
+    "desde": 177.5,
+    "hasta": 178.0
+   }
+  ]
+ }
+}

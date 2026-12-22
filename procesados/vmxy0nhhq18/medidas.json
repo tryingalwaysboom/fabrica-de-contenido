@@ -1,0 +1,3956 @@
+{
+ "cortes": [
+  3.1,
+  15.63,
+  30.2,
+  35.17,
+  39.63,
+  50.87,
+  55.07,
+  64.1,
+  105.4,
+  111.53,
+  116.07,
+  121.5,
+  127.07,
+  143.2,
+  153.03,
+  158.37,
+  169.2,
+  174.7,
+  191.1,
+  196.2,
+  198.63,
+  202.57,
+  207.67,
+  222.03,
+  234.47,
+  241.3,
+  244.33,
+  249.53,
+  271.0,
+  275.93,
+  280.07,
+  283.47,
+  289.87,
+  296.27,
+  304.9,
+  308.63,
+  313.2,
+  321.33
+ ],
+ "n_cortes": 38,
+ "primer_corte_s": 3.1,
+ "cortes_por_10s": 1.17,
+ "plano_medio_s": 8.31,
+ "plano_mas_largo_s": 41.3,
+ "texto_pantalla": [
+  {
+   "desde": 0.0,
+   "hasta": 0.0,
+   "texto": "Por que",
+   "zona": "arriba"
+  },
+  {
+   "desde": 0.5,
+   "hasta": 0.5,
+   "texto": "Por que no podemos",
+   "zona": "arriba"
+  },
+  {
+   "desde": 1.5,
+   "hasta": 1.5,
+   "texto": "las profundidades",
+   "zona": "arriba"
+  },
+  {
+   "desde": 2.0,
+   "hasta": 2.5,
+   "texto": "Amazonas?",
+   "zona": "arriba"
+  },
+  {
+   "desde": 3.0,
+   "hasta": 3.0,
+   "texto": "Un",
+   "zona": "arriba"
+  },
+  {
+   "desde": 3.5,
+   "hasta": 3.5,
+   "texto": "Un rio tan",
+   "zona": "arriba"
+  },
+  {
+   "desde": 4.0,
+   "hasta": 4.0,
+   "texto": "Un rio tan turbio que",
+   "zona": "arriba"
+  },
+  {
+   "desde": 4.5,
+   "hasta": 4.5,
+   "texto": "mano",
+   "zona": "arriba"
+  },
+  {
+   "desde": 5.0,
+   "hasta": 5.5,
+   "texto": "la mano bajo el agua,",
+   "zona": "arriba"
+  },
+  {
+   "desde": 6.0,
+   "hasta": 6.0,
+   "texto": "desaparece.",
+   "zona": "arriba"
+  },
+  {
+   "desde": 6.5,
+   "hasta": 6.5,
+   "texto": "Una",
+   "zona": "arriba"
+  },
+  {
+   "desde": 7.0,
+   "hasta": 7.0,
+   "texto": "Una selva",
+   "zona": "arriba"
+  },
+  {
+   "desde": 7.5,
+   "hasta": 7.5,
+   "texto": "Una selva tah cerrada",
+   "zona": "arriba"
+  },
+  {
+   "desde": 8.0,
+   "hasta": 8.0,
+   "texto": "mediodia,",
+   "zona": "arriba"
+  },
+  {
+   "desde": 8.5,
+   "hasta": 8.5,
+   "texto": "mediodia / 12:00",
+   "zona": "arriba"
+  },
+  {
+   "desde": 9.0,
+   "hasta": 9.0,
+   "texto": "suelo, / 12:00",
+   "zona": "arriba"
+  },
+  {
+   "desde": 9.5,
+   "hasta": 9.5,
+   "texto": "mediodiaen el suelo, / parece / 12:00",
+   "zona": "arriba"
+  },
+  {
+   "desde": 10.0,
+   "hasta": 10.0,
+   "texto": "de noche. / 12:00",
+   "zona": "arriba"
+  },
+  {
+   "desde": 11.0,
+   "hasta": 11.0,
+   "texto": "Y debajo de esos",
+   "zona": "arriba"
+  },
+  {
+   "desde": 11.5,
+   "hasta": 11.5,
+   "texto": "debajo de esos / arboles,",
+   "zona": "arriba"
+  },
+  {
+   "desde": 12.0,
+   "hasta": 12.0,
+   "texto": "todavia",
+   "zona": "arriba"
+  },
+  {
+   "desde": 12.5,
+   "hasta": 12.5,
+   "texto": "todavia aparecen",
+   "zona": "arriba"
+  },
+  {
+   "desde": 13.0,
+   "hasta": 13.0,
+   "texto": "todavia aparecek / ciudades",
+   "zona": "arriba"
+  },
+  {
+   "desde": 13.5,
+   "hasta": 13.5,
+   "texto": "enteras",
+   "zona": "arriba"
+  },
+  {
+   "desde": 14.0,
+   "hasta": 14.0,
+   "texto": "ertteras que nadie",
+   "zona": "arriba"
+  },
+  {
+   "desde": 15.0,
+   "hasta": 15.0,
+   "texto": "existian.",
+   "zona": "arriba"
+  },
+  {
+   "desde": 15.5,
+   "hasta": 15.5,
+   "texto": "Para",
+   "zona": "arriba"
+  },
+  {
+   "desde": 16.0,
+   "hasta": 16.0,
+   "texto": "Para entender por",
+   "zona": "arriba"
+  },
+  {
+   "desde": 16.5,
+   "hasta": 16.5,
+   "texto": "Para entender por / qué,",
+   "zona": "arriba"
+  },
+  {
+   "desde": 17.0,
+   "hasta": 17.0,
+   "texto": "hay",
+   "zona": "arriba"
+  },
+  {
+   "desde": 17.5,
+   "hasta": 17.5,
+   "texto": "hay que ver lo grande",
+   "zona": "arriba"
+  },
+  {
+   "desde": 18.0,
+   "hasta": 18.0,
+   "texto": "hay que ver lo grande / que",
+   "zona": "arriba"
+  },
+  {
+   "desde": 18.5,
+   "hasta": 18.5,
+   "texto": "es.",
+   "zona": "arriba"
+  },
+  {
+   "desde": 19.0,
+   "hasta": 19.0,
+   "texto": "La selva",
+   "zona": "arriba"
+  },
+  {
+   "desde": 19.5,
+   "hasta": 19.5,
+   "texto": "La selva amazonica",
+   "zona": "arriba"
+  },
+  {
+   "desde": 20.0,
+   "hasta": 20.0,
+   "texto": "La selva amazonica / soun ednoo",
+   "zona": "arriba"
+  },
+  {
+   "desde": 20.5,
+   "hasta": 20.5,
+   "texto": "seis millones / 6 millones de km2",
+   "zona": "arriba"
+  },
+  {
+   "desde": 21.0,
+   "hasta": 21.0,
+   "texto": "seis millones de / kilometros / 6 millones de km²",
+   "zona": "arriba"
+  },
+  {
+   "desde": 21.5,
+   "hasta": 22.0,
+   "texto": "cuadrados, / 6 millones de km2",
+   "zona": "arriba"
+  },
+  {
+   "desde": 22.5,
+   "hasta": 22.5,
+   "texto": "cuadrados, / repartidos / 6 millones de km2",
+   "zona": "arriba"
+  },
+  {
+   "desde": 23.0,
+   "hasta": 23.0,
+   "texto": "nueve",
+   "zona": "arriba"
+  },
+  {
+   "desde": 23.5,
+   "hasta": 24.0,
+   "texto": "nueve paises. / 9 paises",
+   "zona": "arriba"
+  },
+  {
+   "desde": 24.5,
+   "hasta": 24.5,
+   "texto": "Ahi adentro",
+   "zona": "arriba"
+  },
+  {
+   "desde": 25.0,
+   "hasta": 25.0,
+   "texto": "Ahi adentro cabria",
+   "zona": "arriba"
+  },
+  {
+   "desde": 25.5,
+   "hasta": 25.5,
+   "texto": "Ahi adentro cabria / Mexico",
+   "zona": "arriba"
+  },
+  {
+   "desde": 26.0,
+   "hasta": 26.5,
+   "texto": "veces. / Mexico x3",
+   "zona": "arriba"
+  },
+  {
+   "desde": 27.0,
+   "hasta": 27.0,
+   "texto": "Y por el medio",
+   "zona": "arriba"
+  },
+  {
+   "desde": 27.5,
+   "hasta": 27.5,
+   "texto": "por el medio la / atraviesa",
+   "zona": "arriba"
+  },
+  {
+   "desde": 28.0,
+   "hasta": 28.0,
+   "texto": "el rio",
+   "zona": "arriba"
+  },
+  {
+   "desde": 28.5,
+   "hasta": 28.5,
+   "texto": "rio mas caudaloso",
+   "zona": "arriba"
+  },
+  {
+   "desde": 29.0,
+   "hasta": 29.0,
+   "texto": "rio Imas caudaloso / del",
+   "zona": "arriba"
+  },
+  {
+   "desde": 29.5,
+   "hasta": 29.5,
+   "texto": "planeta.",
+   "zona": "arriba"
+  },
+  {
+   "desde": 30.0,
+   "hasta": 30.0,
+   "texto": "Cada",
+   "zona": "arriba"
+  },
+  {
+   "desde": 30.5,
+   "hasta": 30.5,
+   "texto": "Cada segundo, / 1 segundo",
+   "zona": "arriba"
+  },
+  {
+   "desde": 31.0,
+   "hasta": 31.0,
+   "texto": "Cada segundo,el / 1 segundo",
+   "zona": "arriba"
+  },
+  {
+   "desde": 31.5,
+   "hasta": 31.5,
+   "texto": "Cada segundo,el / Amazonas / 1 segundo",
+   "zona": "arriba"
+  },
+  {
+   "desde": 32.0,
+   "hasta": 32.0,
+   "texto": "al / 1 segundo",
+   "zona": "arriba"
+  },
+  {
+   "desde": 32.5,
+   "hasta": 32.5,
+   "texto": "al mar el agua / 1 segundo",
+   "zona": "arriba"
+  },
+  {
+   "desde": 33.0,
+   "hasta": 33.0,
+   "texto": "al mar el agua de mas / 1 segundo",
+   "zona": "arriba"
+  },
+  {
+   "desde": 33.5,
+   "hasta": 33.5,
+   "texto": "de ochenta / 14 piscinas",
+   "zona": "arriba"
+  },
+  {
+   "desde": 34.0,
+   "hasta": 34.0,
+   "texto": "de ochenta piscinas / 65 piscinas",
+   "zona": "arriba"
+  },
+  {
+   "desde": 34.5,
+   "hasta": 34.5,
+   "texto": "de ochenta piscinas / olimpicas. / 80 piscinas",
+   "zona": "arriba"
+  },
+  {
+   "desde": 35.0,
+   "hasta": 35.0,
+   "texto": "De",
+   "zona": "arriba"
+  },
+  {
+   "desde": 35.5,
+   "hasta": 35.5,
+   "texto": "De cada cinco",
+   "zona": "arriba"
+  },
+  {
+   "desde": 36.0,
+   "hasta": 36.0,
+   "texto": "De cada cinco gotas",
+   "zona": "arriba"
+  },
+  {
+   "desde": 36.5,
+   "hasta": 36.5,
+   "texto": "que",
+   "zona": "arriba"
+  },
+  {
+   "desde": 37.0,
+   "hasta": 37.0,
+   "texto": "que llegan al mar",
+   "zona": "arriba"
+  },
+  {
+   "desde": 37.5,
+   "hasta": 38.0,
+   "texto": "mundo,",
+   "zona": "arriba"
+  },
+  {
+   "desde": 38.5,
+   "hasta": 38.5,
+   "texto": "el mundo, una sale",
+   "zona": "arriba"
+  },
+  {
+   "desde": 39.0,
+   "hasta": 39.0,
+   "texto": "Imundo, una sale de / aqui. / Amazonas",
+   "zona": "centro"
+  },
+  {
+   "desde": 40.0,
+   "hasta": 40.5,
+   "texto": "en algunos tramos,",
+   "zona": "arriba"
+  },
+  {
+   "desde": 41.0,
+   "hasta": 41.0,
+   "texto": "en algunos tramos, / SU fondo",
+   "zona": "arriba"
+  },
+  {
+   "desde": 41.5,
+   "hasta": 41.5,
+   "texto": "esta a mas / 50m",
+   "zona": "centro"
+  },
+  {
+   "desde": 42.0,
+   "hasta": 42.5,
+   "texto": "esta a mas de cien / metros. / 100m / 50m / 100m",
+   "zona": "centro"
+  },
+  {
+   "desde": 43.0,
+   "hasta": 43.0,
+   "texto": "Podrias / 100 m / 50m / 100m",
+   "zona": "centro"
+  },
+  {
+   "desde": 43.5,
+   "hasta": 43.5,
+   "texto": "Podrias hundir ahi / 50m / 100m",
+   "zona": "centro"
+  },
+  {
+   "desde": 44.0,
+   "hasta": 44.0,
+   "texto": "Podrias hundir ahi un / edificio / 50m / 100m",
+   "zona": "centro"
+  },
+  {
+   "desde": 44.5,
+   "hasta": 44.5,
+   "texto": "de treinta / 30 pisos / 50m / 100m",
+   "zona": "centro"
+  },
+  {
+   "desde": 45.0,
+   "hasta": 45.5,
+   "texto": "de treinta pisos, / 30 pisos / 50m / 100m",
+   "zona": "centro"
+  },
+  {
+   "desde": 46.0,
+   "hasta": 46.0,
+   "texto": "de treinta pisos,y / le / 30 pisos / 50m / 100m",
+   "zona": "centro"
+  },
+  {
+   "desde": 46.5,
+   "hasta": 46.5,
+   "texto": "pasarian / 50m / 100m",
+   "zona": "centro"
+  },
+  {
+   "desde": 47.0,
+   "hasta": 47.0,
+   "texto": "pasarian barcos por / 50m / 100m",
+   "zona": "centro"
+  },
+  {
+   "desde": 47.5,
+   "hasta": 47.5,
+   "texto": "pasarian barcos por / encima. / 50m / 100m",
+   "zona": "centro"
+  },
+  {
+   "desde": 48.0,
+   "hasta": 48.0,
+   "texto": "Pero el / 50m / 100m",
+   "zona": "centro"
+  },
+  {
+   "desde": 48.5,
+   "hasta": 48.5,
+   "texto": "Pero el problema no / 50m / 100m",
+   "zona": "centro"
+  },
+  {
+   "desde": 49.0,
+   "hasta": 49.0,
+   "texto": "hondo: / 50m / 100m",
+   "zona": "centro"
+  },
+  {
+   "desde": 49.5,
+   "hasta": 49.5,
+   "texto": "hondo:es / 50m / 100m",
+   "zona": "centro"
+  },
+  {
+   "desde": 50.0,
+   "hasta": 50.0,
+   "texto": "hondo:es lo que no / se / 50m / 100m",
+   "zona": "centro"
+  },
+  {
+   "desde": 50.5,
+   "hasta": 50.5,
+   "texto": "ve. / 50m / 100m",
+   "zona": "centro"
+  },
+  {
+   "desde": 51.0,
+   "hasta": 51.0,
+   "texto": "El agua",
+   "zona": "arriba"
+  },
+  {
+   "desde": 51.5,
+   "hasta": 51.5,
+   "texto": "El agua baja de los",
+   "zona": "arriba"
+  },
+  {
+   "desde": 52.0,
+   "hasta": 52.0,
+   "texto": "cargada",
+   "zona": "arriba"
+  },
+  {
+   "desde": 52.5,
+   "hasta": 52.5,
+   "texto": "cargada de barro,",
+   "zona": "arriba"
+  },
+  {
+   "desde": 53.0,
+   "hasta": 53.0,
+   "texto": "cargada de barro, / tanto",
+   "zona": "arriba"
+  },
+  {
+   "desde": 53.5,
+   "hasta": 53.5,
+   "texto": "parece",
+   "zona": "arriba"
+  },
+  {
+   "desde": 54.0,
+   "hasta": 54.0,
+   "texto": "parece Afe",
+   "zona": "arriba"
+  },
+  {
+   "desde": 54.5,
+   "hasta": 54.5,
+   "texto": "parece cfe con / leche.",
+   "zona": "arriba"
+  },
+  {
+   "desde": 55.0,
+   "hasta": 55.0,
+   "texto": "Un",
+   "zona": "arriba"
+  },
+  {
+   "desde": 55.5,
+   "hasta": 55.5,
+   "texto": "Un buzo ahi abajo",
+   "zona": "arriba"
+  },
+  {
+   "desde": 56.0,
+   "hasta": 56.0,
+   "texto": "Un buzo ahi abajo / deja de",
+   "zona": "arriba"
+  },
+  {
+   "desde": 56.5,
+   "hasta": 56.5,
+   "texto": "ver su propia",
+   "zona": "arriba"
+  },
+  {
+   "desde": 57.0,
+   "hasta": 57.0,
+   "texto": "ver su propia mano",
+   "zona": "arriba"
+  },
+  {
+   "desde": 57.5,
+   "hasta": 57.5,
+   "texto": "centimetros",
+   "zona": "arriba"
+  },
+  {
+   "desde": 58.0,
+   "hasta": 58.0,
+   "texto": "centimetros de",
+   "zona": "arriba"
+  },
+  {
+   "desde": 58.5,
+   "hasta": 58.5,
+   "texto": "centimetros de la / cara.",
+   "zona": "arriba"
+  },
+  {
+   "desde": 59.0,
+   "hasta": 59.0,
+   "texto": "soun",
+   "zona": "arriba"
+  },
+  {
+   "desde": 59.5,
+   "hasta": 59.5,
+   "texto": "unos metros mas",
+   "zona": "arriba"
+  },
+  {
+   "desde": 60.0,
+   "hasta": 60.0,
+   "texto": "unos metros mas / abajo,",
+   "zona": "arriba"
+  },
+  {
+   "desde": 60.5,
+   "hasta": 60.5,
+   "texto": "no llega",
+   "zona": "arriba"
+  },
+  {
+   "desde": 61.0,
+   "hasta": 61.0,
+   "texto": "no llega la luz:",
+   "zona": "arriba"
+  },
+  {
+   "desde": 61.5,
+   "hasta": 61.5,
+   "texto": "no llega la luz: todo",
+   "zona": "arriba"
+  },
+  {
+   "desde": 62.0,
+   "hasta": 62.0,
+   "texto": "negro,",
+   "zona": "arriba"
+  },
+  {
+   "desde": 62.5,
+   "hasta": 62.5,
+   "texto": "negro,, aunque",
+   "zona": "arriba"
+  },
+  {
+   "desde": 63.0,
+   "hasta": 63.0,
+   "texto": "negro, aunque arriba / brille",
+   "zona": "arriba"
+  },
+  {
+   "desde": 63.5,
+   "hasta": 63.5,
+   "texto": "sol.",
+   "zona": "arriba"
+  },
+  {
+   "desde": 64.0,
+   "hasta": 64.0,
+   "texto": "Por eso",
+   "zona": "arriba"
+  },
+  {
+   "desde": 64.5,
+   "hasta": 64.5,
+   "texto": "Por eso una camara",
+   "zona": "arriba"
+  },
+  {
+   "desde": 65.0,
+   "hasta": 65.0,
+   "texto": "Por eso una camara / sirve de",
+   "zona": "arriba"
+  },
+  {
+   "desde": 65.5,
+   "hasta": 65.5,
+   "texto": "poco:",
+   "zona": "arriba"
+  },
+  {
+   "desde": 66.0,
+   "hasta": 66.0,
+   "texto": "poco:el fondo",
+   "zona": "arriba"
+  },
+  {
+   "desde": 67.0,
+   "hasta": 67.0,
+   "texto": "mapea a ciegas,",
+   "zona": "arriba"
+  },
+  {
+   "desde": 67.5,
+   "hasta": 67.5,
+   "texto": "mapea a ciegas,con / Sonar",
+   "zona": "arriba"
+  },
+  {
+   "desde": 68.0,
+   "hasta": 68.0,
+   "texto": "mapea a ciegas,con / sonar, / Sonar",
+   "zona": "arriba"
+  },
+  {
+   "desde": 68.5,
+   "hasta": 68.5,
+   "texto": "como lo haria / Sonar",
+   "zona": "arriba"
+  },
+  {
+   "desde": 69.0,
+   "hasta": 69.5,
+   "texto": "como lo haria un / murcielago.",
+   "zona": "arriba"
+  },
+  {
+   "desde": 70.0,
+   "hasta": 70.0,
+   "texto": "no",
+   "zona": "arriba"
+  },
+  {
+   "desde": 71.0,
+   "hasta": 71.0,
+   "texto": "quieto:",
+   "zona": "arriba"
+  },
+  {
+   "desde": 71.5,
+   "hasta": 71.5,
+   "texto": "quleto:la corriente",
+   "zona": "arriba"
+  },
+  {
+   "desde": 72.0,
+   "hasta": 72.0,
+   "texto": "arrastra",
+   "zona": "arriba"
+  },
+  {
+   "desde": 72.5,
+   "hasta": 72.5,
+   "texto": "troncos",
+   "zona": "arriba"
+  },
+  {
+   "desde": 73.0,
+   "hasta": 73.0,
+   "texto": "troncos enteros",
+   "zona": "arriba"
+  },
+  {
+   "desde": 73.5,
+   "hasta": 73.5,
+   "texto": "troncos / debajo",
+   "zona": "arriba"
+  },
+  {
+   "desde": 74.0,
+   "hasta": 74.0,
+   "texto": "agua,",
+   "zona": "arriba"
+  },
+  {
+   "desde": 74.5,
+   "hasta": 74.5,
+   "texto": "oul anb enbe",
+   "zona": "arriba"
+  },
+  {
+   "desde": 75.0,
+   "hasta": 75.0,
+   "texto": "agua / venir.",
+   "zona": "arriba"
+  },
+  {
+   "desde": 75.5,
+   "hasta": 75.5,
+   "texto": "Hay dias",
+   "zona": "arriba"
+  },
+  {
+   "desde": 76.0,
+   "hasta": 76.0,
+   "texto": "Hay dias en que el / mar",
+   "zona": "arriba"
+  },
+  {
+   "desde": 76.5,
+   "hasta": 76.5,
+   "texto": "se mete",
+   "zona": "arriba"
+  },
+  {
+   "desde": 77.0,
+   "hasta": 77.0,
+   "texto": "se mete rio arriba",
+   "zona": "arriba"
+  },
+  {
+   "desde": 77.5,
+   "hasta": 77.5,
+   "texto": "ola",
+   "zona": "arriba"
+  },
+  {
+   "desde": 78.0,
+   "hasta": 78.0,
+   "texto": "ola de hasta",
+   "zona": "arriba"
+  },
+  {
+   "desde": 78.5,
+   "hasta": 78.5,
+   "texto": "ola de hasta cuatro / metros, / 4 metros",
+   "zona": "arriba"
+  },
+  {
+   "desde": 79.0,
+   "hasta": 79.0,
+   "texto": "4 metros",
+   "zona": "centro"
+  },
+  {
+   "desde": 79.5,
+   "hasta": 79.5,
+   "texto": "que la gente de / 4 metros",
+   "zona": "arriba"
+  },
+  {
+   "desde": 80.0,
+   "hasta": 80.0,
+   "texto": "que la gente de alla / llama / Pororca",
+   "zona": "arriba"
+  },
+  {
+   "desde": 80.5,
+   "hasta": 81.0,
+   "texto": "pororoca. / Pororoca",
+   "zona": "arriba"
+  },
+  {
+   "desde": 81.5,
+   "hasta": 81.5,
+   "texto": "Avanza por / Pororoca",
+   "zona": "arriba"
+  },
+  {
+   "desde": 82.0,
+   "hasta": 82.0,
+   "texto": "Avanza por el rio / durante / Pororoca",
+   "zona": "arriba"
+  },
+  {
+   "desde": 82.5,
+   "hasta": 83.0,
+   "texto": "kilometros, / Pororoca",
+   "zona": "arriba"
+  },
+  {
+   "desde": 83.5,
+   "hasta": 83.5,
+   "texto": "kilometros, y arranca",
+   "zona": "arriba"
+  },
+  {
+   "desde": 84.0,
+   "hasta": 84.0,
+   "texto": "a su",
+   "zona": "arriba"
+  },
+  {
+   "desde": 84.5,
+   "hasta": 84.5,
+   "texto": "a su paso.",
+   "zona": "arriba"
+  },
+  {
+   "desde": 85.0,
+   "hasta": 85.0,
+   "texto": "Manaos / Manaos",
+   "zona": "arriba"
+  },
+  {
+   "desde": 85.5,
+   "hasta": 85.5,
+   "texto": "Manaos pasa / Manaos",
+   "zona": "arriba"
+  },
+  {
+   "desde": 86.0,
+   "hasta": 86.0,
+   "texto": "Manaos pasa / todavia / Manaos",
+   "zona": "arriba"
+  },
+  {
+   "desde": 86.5,
+   "hasta": 86.5,
+   "texto": "mas / Manaos",
+   "zona": "arriba"
+  },
+  {
+   "desde": 87.0,
+   "hasta": 87.0,
+   "texto": "raro. / Manaos",
+   "zona": "arriba"
+  },
+  {
+   "desde": 87.5,
+   "hasta": 87.5,
+   "texto": "rio / Manaos",
+   "zona": "arriba"
+  },
+  {
+   "desde": 88.0,
+   "hasta": 88.0,
+   "texto": "o Negro, / Negro",
+   "zona": "arriba"
+  },
+  {
+   "desde": 88.5,
+   "hasta": 88.5,
+   "texto": "oscuro / Negro",
+   "zona": "arriba"
+  },
+  {
+   "desde": 89.0,
+   "hasta": 89.0,
+   "texto": "té, / Negro",
+   "zona": "arriba"
+  },
+  {
+   "desde": 89.5,
+   "hasta": 89.5,
+   "texto": "junta / Negro",
+   "zona": "arriba"
+  },
+  {
+   "desde": 90.0,
+   "hasta": 90.0,
+   "texto": "acone / Negro",
+   "zona": "arriba"
+  },
+  {
+   "desde": 90.5,
+   "hasta": 90.5,
+   "texto": "color / Negro",
+   "zona": "arriba"
+  },
+  {
+   "desde": 91.0,
+   "hasta": 91.0,
+   "texto": "lor cafe, / Negro",
+   "zona": "arriba"
+  },
+  {
+   "desde": 91.5,
+   "hasta": 91.5,
+   "texto": "lor cafeyno se",
+   "zona": "arriba"
+  },
+  {
+   "desde": 92.0,
+   "hasta": 92.0,
+   "texto": "eyno se / mezclan. / No se mezclan",
+   "zona": "arriba"
+  },
+  {
+   "desde": 92.5,
+   "hasta": 92.5,
+   "texto": "Corren / No se mezclan",
+   "zona": "arriba"
+  },
+  {
+   "desde": 93.0,
+   "hasta": 93.0,
+   "texto": "lado / No se mezclan",
+   "zona": "arriba"
+  },
+  {
+   "desde": 93.5,
+   "hasta": 93.5,
+   "texto": "lado / durante / No se mezclan",
+   "zona": "arriba"
+  },
+  {
+   "desde": 94.0,
+   "hasta": 94.0,
+   "texto": "kilometros, / No se mezclan",
+   "zona": "arriba"
+  },
+  {
+   "desde": 94.5,
+   "hasta": 94.5,
+   "texto": "como / No se mezclan",
+   "zona": "arriba"
+  },
+  {
+   "desde": 95.0,
+   "hasta": 95.0,
+   "texto": "una / No se mezclan",
+   "zona": "arriba"
+  },
+  {
+   "desde": 95.5,
+   "hasta": 95.5,
+   "texto": "pared invisible / No se mezclan",
+   "zona": "arriba"
+  },
+  {
+   "desde": 96.0,
+   "hasta": 96.0,
+   "texto": "pared vsbleen / No se mezclan",
+   "zona": "arriba"
+  },
+  {
+   "desde": 96.5,
+   "hasta": 96.5,
+   "texto": "medio. / No se mezclan",
+   "zona": "arriba"
+  },
+  {
+   "desde": 97.0,
+   "hasta": 97.0,
+   "texto": "es",
+   "zona": "arriba"
+  },
+  {
+   "desde": 97.5,
+   "hasta": 97.5,
+   "texto": "es mascaliente",
+   "zona": "arriba"
+  },
+  {
+   "desde": 98.0,
+   "hasta": 98.0,
+   "texto": "mas caliente y / lento;",
+   "zona": "arriba"
+  },
+  {
+   "desde": 98.5,
+   "hasta": 98.5,
+   "texto": "el",
+   "zona": "arriba"
+  },
+  {
+   "desde": 99.0,
+   "hasta": 99.0,
+   "texto": "otro,",
+   "zona": "arriba"
+  },
+  {
+   "desde": 99.5,
+   "hasta": 99.5,
+   "texto": "frio,",
+   "zona": "arriba"
+  },
+  {
+   "desde": 100.0,
+   "hasta": 100.0,
+   "texto": "frio,mas",
+   "zona": "arriba"
+  },
+  {
+   "desde": 100.5,
+   "hasta": 100.5,
+   "texto": "frio,mas / pesado",
+   "zona": "arriba"
+  },
+  {
+   "desde": 101.0,
+   "hasta": 101.5,
+   "texto": "rapido.",
+   "zona": "arriba"
+  },
+  {
+   "desde": 102.0,
+   "hasta": 102.0,
+   "texto": "prueba",
+   "zona": "arriba"
+  },
+  {
+   "desde": 102.5,
+   "hasta": 102.5,
+   "texto": "prueba de lo poco",
+   "zona": "arriba"
+  },
+  {
+   "desde": 103.0,
+   "hasta": 103.0,
+   "texto": "sabemos",
+   "zona": "arriba"
+  },
+  {
+   "desde": 103.5,
+   "hasta": 103.5,
+   "texto": "sabemos llego en",
+   "zona": "arriba"
+  },
+  {
+   "desde": 104.0,
+   "hasta": 104.0,
+   "texto": "sabemos llego en dos / mil / 2016",
+   "zona": "arriba"
+  },
+  {
+   "desde": 104.5,
+   "hasta": 105.0,
+   "texto": "dieciseis. / 2016",
+   "zona": "arriba"
+  },
+  {
+   "desde": 105.5,
+   "hasta": 105.5,
+   "texto": "Justo donde",
+   "zona": "arriba"
+  },
+  {
+   "desde": 106.0,
+   "hasta": 106.0,
+   "texto": "Justo donde el / Amazonas",
+   "zona": "arriba"
+  },
+  {
+   "desde": 106.5,
+   "hasta": 106.5,
+   "texto": "al",
+   "zona": "arriba"
+  },
+  {
+   "desde": 107.0,
+   "hasta": 107.0,
+   "texto": "al mar,",
+   "zona": "arriba"
+  },
+  {
+   "desde": 107.5,
+   "hasta": 107.5,
+   "texto": "al mar, debajo",
+   "zona": "arriba"
+  },
+  {
+   "desde": 108.0,
+   "hasta": 108.0,
+   "texto": "al mar, debajo de esa / mancha",
+   "zona": "arriba"
+  },
+  {
+   "desde": 108.5,
+   "hasta": 108.5,
+   "texto": "de barro,",
+   "zona": "arriba"
+  },
+  {
+   "desde": 109.0,
+   "hasta": 109.0,
+   "texto": "de barro, / encontraron",
+   "zona": "arriba"
+  },
+  {
+   "desde": 109.5,
+   "hasta": 109.5,
+   "texto": "de barro, / encontraron un",
+   "zona": "arriba"
+  },
+  {
+   "desde": 110.0,
+   "hasta": 110.0,
+   "texto": "arrecife",
+   "zona": "arriba"
+  },
+  {
+   "desde": 110.5,
+   "hasta": 111.0,
+   "texto": "arrecife de coral / gigante.",
+   "zona": "arriba"
+  },
+  {
+   "desde": 111.5,
+   "hasta": 111.5,
+   "texto": "Mide",
+   "zona": "arriba"
+  },
+  {
+   "desde": 112.0,
+   "hasta": 112.0,
+   "texto": "Mide unos nueve / 9500km²",
+   "zona": "arriba"
+  },
+  {
+   "desde": 112.5,
+   "hasta": 112.5,
+   "texto": "Mide unos nueve mil / quinientos / 9500km²",
+   "zona": "arriba"
+  },
+  {
+   "desde": 113.0,
+   "hasta": 113.0,
+   "texto": "kilometros / 9 500 km2",
+   "zona": "arriba"
+  },
+  {
+   "desde": 113.5,
+   "hasta": 114.0,
+   "texto": "kilometros / cuadrados: / 9 500 km²",
+   "zona": "arriba"
+  },
+  {
+   "desde": 114.5,
+   "hasta": 114.5,
+   "texto": "kilometros / cuadrados: es mas / 9500km²",
+   "zona": "arriba"
+  },
+  {
+   "desde": 115.0,
+   "hasta": 115.0,
+   "texto": "grande que Puerto / Puerto Rico",
+   "zona": "arriba"
+  },
+  {
+   "desde": 115.5,
+   "hasta": 115.5,
+   "texto": "grande que Puerto / Rico. / Puerto Rico",
+   "zona": "arriba"
+  },
+  {
+   "desde": 116.0,
+   "hasta": 116.0,
+   "texto": "Llevaba",
+   "zona": "arriba"
+  },
+  {
+   "desde": 116.5,
+   "hasta": 116.5,
+   "texto": "Llevaba ahi miles",
+   "zona": "arriba"
+  },
+  {
+   "desde": 117.0,
+   "hasta": 117.0,
+   "texto": "Llevaba ahi miles de / Miles de anos",
+   "zona": "arriba"
+  },
+  {
+   "desde": 117.5,
+   "hasta": 117.5,
+   "texto": "Llevaba ahi miles de / anos, / Miles de anos",
+   "zona": "arriba"
+  },
+  {
+   "desde": 118.0,
+   "hasta": 118.0,
+   "texto": "nadie / Miles de anos",
+   "zona": "arriba"
+  },
+  {
+   "desde": 118.5,
+   "hasta": 118.5,
+   "texto": "nadie lo habia visto, / Miles de anos",
+   "zona": "arriba"
+  },
+  {
+   "desde": 119.0,
+   "hasta": 119.0,
+   "texto": "nadie lo habia visto, / porque / Miles de anos",
+   "zona": "arriba"
+  },
+  {
+   "desde": 119.5,
+   "hasta": 119.5,
+   "texto": "el barro del",
+   "zona": "arriba"
+  },
+  {
+   "desde": 120.0,
+   "hasta": 120.0,
+   "texto": "el barro del rio",
+   "zona": "arriba"
+  },
+  {
+   "desde": 120.5,
+   "hasta": 120.5,
+   "texto": "el barro del rio lo / tapaba",
+   "zona": "arriba"
+  },
+  {
+   "desde": 121.0,
+   "hasta": 121.0,
+   "texto": "todo.",
+   "zona": "arriba"
+  },
+  {
+   "desde": 121.5,
+   "hasta": 121.5,
+   "texto": "agua",
+   "zona": "arriba"
+  },
+  {
+   "desde": 122.0,
+   "hasta": 122.0,
+   "texto": "El agua dulce de",
+   "zona": "arriba"
+  },
+  {
+   "desde": 122.5,
+   "hasta": 122.5,
+   "texto": "El agua dulce del rio / flota / Agua dulce",
+   "zona": "arriba"
+  },
+  {
+   "desde": 123.0,
+   "hasta": 123.0,
+   "texto": "encima del / Agua dulce",
+   "zona": "arriba"
+  },
+  {
+   "desde": 123.5,
+   "hasta": 123.5,
+   "texto": "encima del agua del / mar, / Agua dulce",
+   "zona": "arriba"
+  },
+  {
+   "desde": 124.0,
+   "hasta": 124.0,
+   "texto": "encima del agua del / como / Agua dulce",
+   "zona": "arriba"
+  },
+  {
+   "desde": 124.5,
+   "hasta": 124.5,
+   "texto": "aceite",
+   "zona": "arriba"
+  },
+  {
+   "desde": 125.0,
+   "hasta": 125.0,
+   "texto": "aceite sobre la / sopa,",
+   "zona": "arriba"
+  },
+  {
+   "desde": 125.5,
+   "hasta": 125.5,
+   "texto": "aceite sobre la",
+   "zona": "arriba"
+  },
+  {
+   "desde": 126.0,
+   "hasta": 126.0,
+   "texto": "lo dejaa",
+   "zona": "arriba"
+  },
+  {
+   "desde": 126.5,
+   "hasta": 126.5,
+   "texto": "lo deja a la sombra.",
+   "zona": "arriba"
+  },
+  {
+   "desde": 127.0,
+   "hasta": 127.0,
+   "texto": "esa",
+   "zona": "arriba"
+  },
+  {
+   "desde": 127.5,
+   "hasta": 127.5,
+   "texto": "esa vez, / 20",
+   "zona": "centro"
+  },
+  {
+   "desde": 128.0,
+   "hasta": 128.0,
+   "texto": "esa vez,los / cientificos",
+   "zona": "arriba"
+  },
+  {
+   "desde": 128.5,
+   "hasta": 128.5,
+   "texto": "solo",
+   "zona": "arriba"
+  },
+  {
+   "desde": 129.0,
+   "hasta": 129.0,
+   "texto": "solo alcanzaron",
+   "zona": "arriba"
+  },
+  {
+   "desde": 129.5,
+   "hasta": 129.5,
+   "texto": "solo alcanzaron a / recorrer / 90",
+   "zona": "arriba"
+  },
+  {
+   "desde": 130.0,
+   "hasta": 130.0,
+   "texto": "solo alcanzaron a / recorrer una",
+   "zona": "arriba"
+  },
+  {
+   "desde": 130.5,
+   "hasta": 131.0,
+   "texto": "decima parte. / 1/10",
+   "zona": "arriba"
+  },
+  {
+   "desde": 131.5,
+   "hasta": 131.5,
+   "texto": "Ademas,",
+   "zona": "arriba"
+  },
+  {
+   "desde": 132.0,
+   "hasta": 132.0,
+   "texto": "Ademas, en esa",
+   "zona": "arriba"
+  },
+  {
+   "desde": 132.5,
+   "hasta": 132.5,
+   "texto": "Ademas,en esa agua / turbia",
+   "zona": "arriba"
+  },
+  {
+   "desde": 133.0,
+   "hasta": 133.0,
+   "texto": "nunca",
+   "zona": "arriba"
+  },
+  {
+   "desde": 133.5,
+   "hasta": 133.5,
+   "texto": "nunca estas solo.",
+   "zona": "arriba"
+  },
+  {
+   "desde": 134.0,
+   "hasta": 134.0,
+   "texto": "Ahi",
+   "zona": "arriba"
+  },
+  {
+   "desde": 134.5,
+   "hasta": 134.5,
+   "texto": "Ahi vive la anguila",
+   "zona": "arriba"
+  },
+  {
+   "desde": 135.0,
+   "hasta": 135.0,
+   "texto": "Ahi vive la anguila / electrica",
+   "zona": "arriba"
+  },
+  {
+   "desde": 135.5,
+   "hasta": 135.5,
+   "texto": "mas potente",
+   "zona": "arriba"
+  },
+  {
+   "desde": 136.0,
+   "hasta": 136.0,
+   "texto": "mas potente del",
+   "zona": "arriba"
+  },
+  {
+   "desde": 136.5,
+   "hasta": 136.5,
+   "texto": "mas potente del / mundo,",
+   "zona": "arriba"
+  },
+  {
+   "desde": 137.0,
+   "hasta": 137.0,
+   "texto": "descargas",
+   "zona": "arriba"
+  },
+  {
+   "desde": 137.5,
+   "hasta": 137.5,
+   "texto": "descargas de hasta",
+   "zona": "arriba"
+  },
+  {
+   "desde": 138.0,
+   "hasta": 138.0,
+   "texto": "descargas de hasta / ochocientos / 860V",
+   "zona": "arriba"
+  },
+  {
+   "desde": 138.5,
+   "hasta": 138.5,
+   "texto": "sesenta / 860V",
+   "zona": "arriba"
+  },
+  {
+   "desde": 139.0,
+   "hasta": 139.0,
+   "texto": "sesenta voltios. / 860V",
+   "zona": "arriba"
+  },
+  {
+   "desde": 139.5,
+   "hasta": 139.5,
+   "texto": "Eso / 860V",
+   "zona": "arriba"
+  },
+  {
+   "desde": 140.0,
+   "hasta": 140.0,
+   "texto": "Eso es mas",
+   "zona": "arriba"
+  },
+  {
+   "desde": 140.5,
+   "hasta": 140.5,
+   "texto": "Eso es mas de cuatro / x4 / 11",
+   "zona": "centro"
+  },
+  {
+   "desde": 141.0,
+   "hasta": 141.0,
+   "texto": "Eso es mas de cuatro / veces",
+   "zona": "arriba"
+  },
+  {
+   "desde": 141.5,
+   "hasta": 141.5,
+   "texto": "lo que sale",
+   "zona": "arriba"
+  },
+  {
+   "desde": 142.0,
+   "hasta": 142.0,
+   "texto": "loque sale del / enchufe de",
+   "zona": "arriba"
+  },
+  {
+   "desde": 142.5,
+   "hasta": 142.5,
+   "texto": "tu casa.",
+   "zona": "arriba"
+  },
+  {
+   "desde": 143.0,
+   "hasta": 143.0,
+   "texto": "Hay",
+   "zona": "arriba"
+  },
+  {
+   "desde": 143.5,
+   "hasta": 143.5,
+   "texto": "Hay caimanes",
+   "zona": "arriba"
+  },
+  {
+   "desde": 144.0,
+   "hasta": 144.0,
+   "texto": "Hay caimanes negros / de",
+   "zona": "arriba"
+  },
+  {
+   "desde": 144.5,
+   "hasta": 144.5,
+   "texto": "cuatro / Mas de 4 m",
+   "zona": "arriba"
+  },
+  {
+   "desde": 145.0,
+   "hasta": 145.0,
+   "texto": "cuatro metros, / Mas de 4 m",
+   "zona": "arriba"
+  },
+  {
+   "desde": 145.5,
+   "hasta": 145.5,
+   "texto": "cuatro metros,que / Mas de 4 m",
+   "zona": "arriba"
+  },
+  {
+   "desde": 146.0,
+   "hasta": 146.0,
+   "texto": "cuatro metros, que / esperan con / Mas de 4 m",
+   "zona": "arriba"
+  },
+  {
+   "desde": 146.5,
+   "hasta": 146.5,
+   "texto": "solo los",
+   "zona": "arriba"
+  },
+  {
+   "desde": 147.0,
+   "hasta": 147.0,
+   "texto": "solo los ojos afuera.",
+   "zona": "arriba"
+  },
+  {
+   "desde": 147.5,
+   "hasta": 147.5,
+   "texto": "AAAAL",
+   "zona": "centro"
+  },
+  {
+   "desde": 148.0,
+   "hasta": 148.5,
+   "texto": "Yell pirarucu,",
+   "zona": "arriba"
+  },
+  {
+   "desde": 149.0,
+   "hasta": 149.0,
+   "texto": "peces",
+   "zona": "arriba"
+  },
+  {
+   "desde": 149.5,
+   "hasta": 149.5,
+   "texto": "peces de rio",
+   "zona": "arriba"
+  },
+  {
+   "desde": 150.0,
+   "hasta": 150.0,
+   "texto": "peces de rio mas / grandes",
+   "zona": "arriba"
+  },
+  {
+   "desde": 150.5,
+   "hasta": 150.5,
+   "texto": "mundo,",
+   "zona": "arriba"
+  },
+  {
+   "desde": 151.0,
+   "hasta": 151.0,
+   "texto": "mundo, llega",
+   "zona": "arriba"
+  },
+  {
+   "desde": 151.5,
+   "hasta": 151.5,
+   "texto": "mundo, llega a medir",
+   "zona": "arriba"
+  },
+  {
+   "desde": 152.0,
+   "hasta": 152.0,
+   "texto": "tres / 3metros",
+   "zona": "arriba"
+  },
+  {
+   "desde": 152.5,
+   "hasta": 152.5,
+   "texto": "tres metros. / 3metros",
+   "zona": "arriba"
+  },
+  {
+   "desde": 153.0,
+   "hasta": 153.0,
+   "texto": "Yhasta",
+   "zona": "arriba"
+  },
+  {
+   "desde": 153.5,
+   "hasta": 154.0,
+   "texto": "Yhasta tiburones:",
+   "zona": "arriba"
+  },
+  {
+   "desde": 154.5,
+   "hasta": 154.5,
+   "texto": "visto",
+   "zona": "arriba"
+  },
+  {
+   "desde": 155.0,
+   "hasta": 155.0,
+   "texto": "visto tiburones",
+   "zona": "arriba"
+  },
+  {
+   "desde": 155.5,
+   "hasta": 155.5,
+   "texto": "visto tiburones toro / en Peru, / Peru",
+   "zona": "arriba"
+  },
+  {
+   "desde": 156.0,
+   "hasta": 156.0,
+   "texto": "a casi / Peru",
+   "zona": "centro"
+  },
+  {
+   "desde": 156.5,
+   "hasta": 156.5,
+   "texto": "a casi cuatro / Casi4 000 km / Peru",
+   "zona": "centro"
+  },
+  {
+   "desde": 157.0,
+   "hasta": 157.0,
+   "texto": "a casi cuatro mil / kilometros / Casi4 000 km / Peru",
+   "zona": "arriba"
+  },
+  {
+   "desde": 157.5,
+   "hasta": 157.5,
+   "texto": "del / Casi 4 000 km / Peru",
+   "zona": "centro"
+  },
+  {
+   "desde": 158.0,
+   "hasta": 158.0,
+   "texto": "del mar. / Casi 4 000 km / Peru",
+   "zona": "centro"
+  },
+  {
+   "desde": 158.5,
+   "hasta": 158.5,
+   "texto": "Suben desde",
+   "zona": "arriba"
+  },
+  {
+   "desde": 159.0,
+   "hasta": 159.0,
+   "texto": "Suben desde el / oceano",
+   "zona": "arriba"
+  },
+  {
+   "desde": 159.5,
+   "hasta": 159.5,
+   "texto": "Suben desde el / oceano nadando",
+   "zona": "arriba"
+  },
+  {
+   "desde": 160.0,
+   "hasta": 160.0,
+   "texto": "contra la",
+   "zona": "arriba"
+  },
+  {
+   "desde": 160.5,
+   "hasta": 160.5,
+   "texto": "contra la corriente,",
+   "zona": "arriba"
+  },
+  {
+   "desde": 161.0,
+   "hasta": 161.0,
+   "texto": "contra la corriente, / porque",
+   "zona": "arriba"
+  },
+  {
+   "desde": 161.5,
+   "hasta": 161.5,
+   "texto": "aguantan",
+   "zona": "arriba"
+  },
+  {
+   "desde": 162.0,
+   "hasta": 162.0,
+   "texto": "aguantan el agua / dulce. / Aguanta el agua dulce",
+   "zona": "arriba"
+  },
+  {
+   "desde": 162.5,
+   "hasta": 162.5,
+   "texto": "Todo / Aguanta el agua dulce",
+   "zona": "arriba"
+  },
+  {
+   "desde": 163.0,
+   "hasta": 163.0,
+   "texto": "Todo eso,",
+   "zona": "arriba"
+  },
+  {
+   "desde": 163.5,
+   "hasta": 163.5,
+   "texto": "Todo eso, en un agua",
+   "zona": "arriba"
+  },
+  {
+   "desde": 164.0,
+   "hasta": 164.0,
+   "texto": "no ves",
+   "zona": "arriba"
+  },
+  {
+   "desde": 164.5,
+   "hasta": 164.5,
+   "texto": "no ves mas",
+   "zona": "arriba"
+  },
+  {
+   "desde": 165.0,
+   "hasta": 165.0,
+   "texto": "no ves mas alla de tu",
+   "zona": "arriba"
+  },
+  {
+   "desde": 165.5,
+   "hasta": 165.5,
+   "texto": "nariz.",
+   "zona": "arriba"
+  },
+  {
+   "desde": 166.0,
+   "hasta": 166.0,
+   "texto": "Ysiel rio",
+   "zona": "arriba"
+  },
+  {
+   "desde": 166.5,
+   "hasta": 166.5,
+   "texto": "Y si el rio es dificil,",
+   "zona": "arriba"
+  },
+  {
+   "desde": 167.0,
+   "hasta": 167.0,
+   "texto": "dificil,",
+   "zona": "arriba"
+  },
+  {
+   "desde": 167.5,
+   "hasta": 167.5,
+   "texto": "selva",
+   "zona": "arriba"
+  },
+  {
+   "desde": 168.0,
+   "hasta": 168.0,
+   "texto": "selva todavia",
+   "zona": "arriba"
+  },
+  {
+   "desde": 168.5,
+   "hasta": 168.5,
+   "texto": "selva ltopa / mas.",
+   "zona": "arriba"
+  },
+  {
+   "desde": 169.0,
+   "hasta": 169.0,
+   "texto": "Los",
+   "zona": "arriba"
+  },
+  {
+   "desde": 170.0,
+   "hasta": 170.0,
+   "texto": "Los arboles forman / techo",
+   "zona": "arriba"
+  },
+  {
+   "desde": 170.5,
+   "hasta": 170.5,
+   "texto": "tan / CC",
+   "zona": "centro"
+  },
+  {
+   "desde": 171.0,
+   "hasta": 171.0,
+   "texto": "tan cerrado",
+   "zona": "arriba"
+  },
+  {
+   "desde": 171.5,
+   "hasta": 171.5,
+   "texto": "tan cerrado que al / suelo",
+   "zona": "arriba"
+  },
+  {
+   "desde": 172.0,
+   "hasta": 172.0,
+   "texto": "apenas / CC",
+   "zona": "centro"
+  },
+  {
+   "desde": 172.5,
+   "hasta": 172.5,
+   "texto": "apenas un",
+   "zona": "arriba"
+  },
+  {
+   "desde": 173.0,
+   "hasta": 173.0,
+   "texto": "apenas un dos por",
+   "zona": "arriba"
+  },
+  {
+   "desde": 173.5,
+   "hasta": 173.5,
+   "texto": "la luz",
+   "zona": "arriba"
+  },
+  {
+   "desde": 174.0,
+   "hasta": 174.0,
+   "texto": "luzdel sol.",
+   "zona": "arriba"
+  },
+  {
+   "desde": 174.5,
+   "hasta": 174.5,
+   "texto": "Desde",
+   "zona": "arriba"
+  },
+  {
+   "desde": 175.0,
+   "hasta": 175.0,
+   "texto": "Desde un avion",
+   "zona": "arriba"
+  },
+  {
+   "desde": 175.5,
+   "hasta": 176.0,
+   "texto": "Desde un avion o un / satelite,",
+   "zona": "arriba"
+  },
+  {
+   "desde": 176.5,
+   "hasta": 176.5,
+   "texto": "solo",
+   "zona": "arriba"
+  },
+  {
+   "desde": 177.0,
+   "hasta": 177.5,
+   "texto": "solo se ve un mar / verde:",
+   "zona": "arriba"
+  },
+  {
+   "desde": 178.0,
+   "hasta": 178.0,
+   "texto": "lo que pasa",
+   "zona": "arriba"
+  },
+  {
+   "desde": 178.5,
+   "hasta": 178.5,
+   "texto": "lo que pasa abajo",
+   "zona": "arriba"
+  },
+  {
+   "desde": 179.0,
+   "hasta": 179.5,
+   "texto": "escondido.",
+   "zona": "arriba"
+  },
+  {
+   "desde": 180.0,
+   "hasta": 180.0,
+   "texto": "Ahi casi",
+   "zona": "arriba"
+  },
+  {
+   "desde": 180.5,
+   "hasta": 181.0,
+   "texto": "Ahi casi no hay / carreteras,",
+   "zona": "arriba"
+  },
+  {
+   "desde": 181.5,
+   "hasta": 181.5,
+   "texto": "sobre el",
+   "zona": "arriba"
+  },
+  {
+   "desde": 182.0,
+   "hasta": 182.0,
+   "texto": "sobre el rio / Amazonas",
+   "zona": "arriba"
+  },
+  {
+   "desde": 182.5,
+   "hasta": 182.5,
+   "texto": "sobre el rio / Amazonas no hay",
+   "zona": "arriba"
+  },
+  {
+   "desde": 183.0,
+   "hasta": 183.0,
+   "texto": "ni un solo",
+   "zona": "arriba"
+  },
+  {
+   "desde": 183.5,
+   "hasta": 183.5,
+   "texto": "ni un solo puente. / puentes",
+   "zona": "arriba"
+  },
+  {
+   "desde": 184.0,
+   "hasta": 184.0,
+   "texto": "Para ir",
+   "zona": "arriba"
+  },
+  {
+   "desde": 184.5,
+   "hasta": 184.5,
+   "texto": "Para ir de una orilla",
+   "zona": "arriba"
+  },
+  {
+   "desde": 185.0,
+   "hasta": 185.0,
+   "texto": "la otra,",
+   "zona": "arriba"
+  },
+  {
+   "desde": 185.5,
+   "hasta": 185.5,
+   "texto": "la otra, se cruza",
+   "zona": "arriba"
+  },
+  {
+   "desde": 186.0,
+   "hasta": 186.0,
+   "texto": "la otra, se cruza en / lancha.",
+   "zona": "arriba"
+  },
+  {
+   "desde": 186.5,
+   "hasta": 186.5,
+   "texto": "Para",
+   "zona": "arriba"
+  },
+  {
+   "desde": 187.0,
+   "hasta": 187.0,
+   "texto": "aa moverte,",
+   "zona": "arriba"
+  },
+  {
+   "desde": 187.5,
+   "hasta": 187.5,
+   "texto": "queda",
+   "zona": "arriba"
+  },
+  {
+   "desde": 188.0,
+   "hasta": 188.0,
+   "texto": "elrio",
+   "zona": "arriba"
+  },
+  {
+   "desde": 188.5,
+   "hasta": 188.5,
+   "texto": "abrirte",
+   "zona": "arriba"
+  },
+  {
+   "desde": 189.0,
+   "hasta": 189.0,
+   "texto": "iite/bas",
+   "zona": "arriba"
+  },
+  {
+   "desde": 189.5,
+   "hasta": 189.5,
+   "texto": "machetazos,",
+   "zona": "arriba"
+  },
+  {
+   "desde": 190.0,
+   "hasta": 190.0,
+   "texto": "metro / 0m",
+   "zona": "arriba"
+  },
+  {
+   "desde": 190.5,
+   "hasta": 190.5,
+   "texto": "retdametro. / 1m",
+   "zona": "arriba"
+  },
+  {
+   "desde": 191.0,
+   "hasta": 191.0,
+   "texto": "Llueve / 1.1",
+   "zona": "centro"
+  },
+  {
+   "desde": 191.5,
+   "hasta": 191.5,
+   "texto": "Llueve casi todos",
+   "zona": "arriba"
+  },
+  {
+   "desde": 192.0,
+   "hasta": 192.0,
+   "texto": "Llueve casi todos los",
+   "zona": "arriba"
+  },
+  {
+   "desde": 192.5,
+   "hasta": 192.5,
+   "texto": "Llueve casi todos los / dias,",
+   "zona": "arriba"
+  },
+  {
+   "desde": 193.0,
+   "hasta": 193.0,
+   "texto": "humedad",
+   "zona": "arriba"
+  },
+  {
+   "desde": 193.5,
+   "hasta": 193.5,
+   "texto": "humedad pudre la",
+   "zona": "arriba"
+  },
+  {
+   "desde": 194.0,
+   "hasta": 194.0,
+   "texto": "humedad pudre la / ropa,",
+   "zona": "arriba"
+  },
+  {
+   "desde": 194.5,
+   "hasta": 194.5,
+   "texto": "comida",
+   "zona": "arriba"
+  },
+  {
+   "desde": 195.0,
+   "hasta": 195.0,
+   "texto": "comida y los",
+   "zona": "arriba"
+  },
+  {
+   "desde": 195.5,
+   "hasta": 195.5,
+   "texto": "comida y los / aparatos.",
+   "zona": "arriba"
+  },
+  {
+   "desde": 196.0,
+   "hasta": 196.0,
+   "texto": "Los",
+   "zona": "arriba"
+  },
+  {
+   "desde": 196.5,
+   "hasta": 196.5,
+   "texto": "OS mosquitos",
+   "zona": "arriba"
+  },
+  {
+   "desde": 197.0,
+   "hasta": 197.0,
+   "texto": "mosquitos traen / malaria / Malaria",
+   "zona": "centro"
+  },
+  {
+   "desde": 197.5,
+   "hasta": 197.5,
+   "texto": "fiebre / Malaria / Fiebre amarilla",
+   "zona": "centro"
+  },
+  {
+   "desde": 198.0,
+   "hasta": 198.0,
+   "texto": "fiebre amarilla. / Malaria / Fiebre amarilla",
+   "zona": "centro"
+  },
+  {
+   "desde": 198.5,
+   "hasta": 198.5,
+   "texto": "Con",
+   "zona": "arriba"
+  },
+  {
+   "desde": 199.0,
+   "hasta": 199.0,
+   "texto": "Con tanta humedad,",
+   "zona": "arriba"
+  },
+  {
+   "desde": 199.5,
+   "hasta": 199.5,
+   "texto": "Con tanta humedad, / una",
+   "zona": "arriba"
+  },
+  {
+   "desde": 200.0,
+   "hasta": 200.0,
+   "texto": "Con tanta humedad, / una simple",
+   "zona": "arriba"
+  },
+  {
+   "desde": 200.5,
+   "hasta": 200.5,
+   "texto": "herida en el / Dia 1",
+   "zona": "arriba"
+  },
+  {
+   "desde": 201.0,
+   "hasta": 201.0,
+   "texto": "herida en el pie se / infecta / Dia 1",
+   "zona": "arriba"
+  },
+  {
+   "desde": 201.5,
+   "hasta": 201.5,
+   "texto": "en pocos / Dia 2",
+   "zona": "arriba"
+  },
+  {
+   "desde": 202.0,
+   "hasta": 202.0,
+   "texto": "en pocos dias. / Dia3",
+   "zona": "arriba"
+  },
+  {
+   "desde": 202.5,
+   "hasta": 202.5,
+   "texto": "perderse",
+   "zona": "arriba"
+  },
+  {
+   "desde": 203.0,
+   "hasta": 203.5,
+   "texto": "perderse / facilisimo",
+   "zona": "arriba"
+  },
+  {
+   "desde": 204.0,
+   "hasta": 204.0,
+   "texto": "todos",
+   "zona": "arriba"
+  },
+  {
+   "desde": 204.5,
+   "hasta": 204.5,
+   "texto": "arboles",
+   "zona": "arriba"
+  },
+  {
+   "desde": 205.0,
+   "hasta": 205.0,
+   "texto": "oles / parecen,",
+   "zona": "arriba"
+  },
+  {
+   "desde": 205.5,
+   "hasta": 205.5,
+   "texto": "boles5 / parecen,",
+   "zona": "arriba"
+  },
+  {
+   "desde": 206.0,
+   "hasta": 206.0,
+   "texto": "ves",
+   "zona": "arriba"
+  },
+  {
+   "desde": 207.0,
+   "hasta": 207.0,
+   "texto": "orientarte",
+   "zona": "arriba"
+  },
+  {
+   "desde": 207.5,
+   "hasta": 207.5,
+   "texto": "Cada",
+   "zona": "arriba"
+  },
+  {
+   "desde": 208.0,
+   "hasta": 208.5,
+   "texto": "Cada ano, ademas,",
+   "zona": "arriba"
+  },
+  {
+   "desde": 209.0,
+   "hasta": 209.0,
+   "texto": "entera",
+   "zona": "arriba"
+  },
+  {
+   "desde": 209.5,
+   "hasta": 210.0,
+   "texto": "entera se inunda.",
+   "zona": "arriba"
+  },
+  {
+   "desde": 210.5,
+   "hasta": 210.5,
+   "texto": "En temporada",
+   "zona": "arriba"
+  },
+  {
+   "desde": 211.0,
+   "hasta": 211.5,
+   "texto": "En temporada de / lluvias,",
+   "zona": "arriba"
+  },
+  {
+   "desde": 212.0,
+   "hasta": 212.0,
+   "texto": "rio sube / 5m",
+   "zona": "centro"
+  },
+  {
+   "desde": 212.5,
+   "hasta": 212.5,
+   "texto": "rio sube mas de / 5m",
+   "zona": "centro"
+  },
+  {
+   "desde": 213.0,
+   "hasta": 213.0,
+   "texto": "rio sube mas de diez / metros / 10m +10 m / 5m",
+   "zona": "centro"
+  },
+  {
+   "desde": 213.5,
+   "hasta": 213.5,
+   "texto": "y se mete / 10m +10m / 5m",
+   "zona": "centro"
+  },
+  {
+   "desde": 214.0,
+   "hasta": 214.0,
+   "texto": "y se mete entre los / 10m +10m / 5m",
+   "zona": "centro"
+  },
+  {
+   "desde": 214.5,
+   "hasta": 214.5,
+   "texto": "y se mete entre los / arboles. / 10m +10m / 5m",
+   "zona": "centro"
+  },
+  {
+   "desde": 215.0,
+   "hasta": 215.0,
+   "texto": "Donde",
+   "zona": "arriba"
+  },
+  {
+   "desde": 215.5,
+   "hasta": 216.0,
+   "texto": "Donde antes / caminabas,",
+   "zona": "arriba"
+  },
+  {
+   "desde": 216.5,
+   "hasta": 216.5,
+   "texto": "Donde antes / ahora",
+   "zona": "arriba"
+  },
+  {
+   "desde": 217.0,
+   "hasta": 217.0,
+   "texto": "pasasen",
+   "zona": "arriba"
+  },
+  {
+   "desde": 217.5,
+   "hasta": 217.5,
+   "texto": "pasas en canoa entre",
+   "zona": "arriba"
+  },
+  {
+   "desde": 218.0,
+   "hasta": 218.5,
+   "texto": "ramas.",
+   "zona": "arriba"
+  },
+  {
+   "desde": 219.0,
+   "hasta": 219.0,
+   "texto": "caminos",
+   "zona": "arriba"
+  },
+  {
+   "desde": 219.5,
+   "hasta": 219.5,
+   "texto": "caminosgue / abriste",
+   "zona": "arriba"
+  },
+  {
+   "desde": 220.0,
+   "hasta": 220.0,
+   "texto": "ano,",
+   "zona": "arriba"
+  },
+  {
+   "desde": 220.5,
+   "hasta": 220.5,
+   "texto": "ano desaparecen",
+   "zona": "arriba"
+  },
+  {
+   "desde": 221.0,
+   "hasta": 221.0,
+   "texto": "anotesaparecen / bajo",
+   "zona": "arriba"
+  },
+  {
+   "desde": 221.5,
+   "hasta": 221.5,
+   "texto": "anodesaparecer / baoe agua.",
+   "zona": "arriba"
+  },
+  {
+   "desde": 222.0,
+   "hasta": 222.0,
+   "texto": "En mil",
+   "zona": "arriba"
+  },
+  {
+   "desde": 222.5,
+   "hasta": 222.5,
+   "texto": "En mil novecientos / 1925",
+   "zona": "arriba"
+  },
+  {
+   "desde": 223.0,
+   "hasta": 223.0,
+   "texto": "veinticinco, / 1925",
+   "zona": "arriba"
+  },
+  {
+   "desde": 223.5,
+   "hasta": 223.5,
+   "texto": "veinticinco, el / 1925",
+   "zona": "arriba"
+  },
+  {
+   "desde": 224.0,
+   "hasta": 224.0,
+   "texto": "veinticinco,el / explorador / 1925",
+   "zona": "arriba"
+  },
+  {
+   "desde": 224.5,
+   "hasta": 224.5,
+   "texto": "Percy / 1925",
+   "zona": "arriba"
+  },
+  {
+   "desde": 225.0,
+   "hasta": 225.0,
+   "texto": "Percy Fawcett se / PercyFawcett",
+   "zona": "centro"
+  },
+  {
+   "desde": 225.5,
+   "hasta": 225.5,
+   "texto": "Percy Fawcett se / metio en la / Percy Fawcett",
+   "zona": "centro"
+  },
+  {
+   "desde": 226.0,
+   "hasta": 226.0,
+   "texto": "selva buscando / PercyFawcett",
+   "zona": "centro"
+  },
+  {
+   "desde": 226.5,
+   "hasta": 226.5,
+   "texto": "selva buscando una / ciudad / PercyFawcett",
+   "zona": "centro"
+  },
+  {
+   "desde": 227.0,
+   "hasta": 227.0,
+   "texto": "perdida, / Percy Fawcett",
+   "zona": "centro"
+  },
+  {
+   "desde": 227.5,
+   "hasta": 227.5,
+   "texto": "perdida, con / Percy Fawcett",
+   "zona": "centro"
+  },
+  {
+   "desde": 228.0,
+   "hasta": 228.0,
+   "texto": "perdida,con dos / companeros. / Percy Fawcett",
+   "zona": "centro"
+  },
+  {
+   "desde": 228.5,
+   "hasta": 228.5,
+   "texto": "perdida,con dos / companeros. / PercyFawcett",
+   "zona": "centro"
+  },
+  {
+   "desde": 229.0,
+   "hasta": 229.0,
+   "texto": "La llamaba / Percy Fawcett",
+   "zona": "centro"
+  },
+  {
+   "desde": 229.5,
+   "hasta": 229.5,
+   "texto": "La llamaba la ciudad / PercyFawcett",
+   "zona": "centro"
+  },
+  {
+   "desde": 230.0,
+   "hasta": 230.0,
+   "texto": "La llamaba la ciudad / Ciudad z / PercyFawcett",
+   "zona": "centro"
+  },
+  {
+   "desde": 230.5,
+   "hasta": 230.5,
+   "texto": "La llamaba la ciudad / Zy / Ciudad z / PercyFawcett",
+   "zona": "centro"
+  },
+  {
+   "desde": 231.0,
+   "hasta": 231.0,
+   "texto": "en su ultima / Ciudad z / 《NO / fraco / PercyFawcett",
+   "zona": "centro"
+  },
+  {
+   "desde": 231.5,
+   "hasta": 231.5,
+   "texto": "en su ultima carta le / 《Notemas / ningun / fracaso> / PercyFawcett",
+   "zona": "centro"
+  },
+  {
+   "desde": 232.0,
+   "hasta": 232.0,
+   "texto": "a su / 《No temas / ningun / fracaso> / PercyFawcett",
+   "zona": "centro"
+  },
+  {
+   "desde": 232.5,
+   "hasta": 232.5,
+   "texto": "a su esposa que / 《Notemas / ningun / fracaso> / PercyFawcett",
+   "zona": "centro"
+  },
+  {
+   "desde": 233.0,
+   "hasta": 233.0,
+   "texto": "a su esposa que no / temiera / 《Notemas / ningun / fracaso> / PercyFawcett",
+   "zona": "centro"
+  },
+  {
+   "desde": 233.5,
+   "hasta": 234.0,
+   "texto": "ningun fracaso. / 《Notemas / ningin / fracaso> / PercyFawcett",
+   "zona": "centro"
+  },
+  {
+   "desde": 234.5,
+   "hasta": 234.5,
+   "texto": "Nunca",
+   "zona": "arriba"
+  },
+  {
+   "desde": 235.0,
+   "hasta": 235.0,
+   "texto": "Nunca volvieron",
+   "zona": "arriba"
+  },
+  {
+   "desde": 235.5,
+   "hasta": 235.5,
+   "texto": "Nunca volvieron a / salir,",
+   "zona": "arriba"
+  },
+  {
+   "desde": 236.0,
+   "hasta": 236.0,
+   "texto": "nadie",
+   "zona": "arriba"
+  },
+  {
+   "desde": 236.5,
+   "hasta": 236.5,
+   "texto": "nadie sabe que les",
+   "zona": "arriba"
+  },
+  {
+   "desde": 237.0,
+   "hasta": 237.0,
+   "texto": "nadie sabe que les / paso.",
+   "zona": "arriba"
+  },
+  {
+   "desde": 237.5,
+   "hasta": 237.5,
+   "texto": "Decenas",
+   "zona": "arriba"
+  },
+  {
+   "desde": 238.0,
+   "hasta": 238.0,
+   "texto": "Decenas de personas",
+   "zona": "arriba"
+  },
+  {
+   "desde": 238.5,
+   "hasta": 238.5,
+   "texto": "buscarlos",
+   "zona": "arriba"
+  },
+  {
+   "desde": 239.0,
+   "hasta": 239.0,
+   "texto": "buscarlos despues,",
+   "zona": "arriba"
+  },
+  {
+   "desde": 239.5,
+   "hasta": 239.5,
+   "texto": "buscarlos despues,y",
+   "zona": "arriba"
+  },
+  {
+   "desde": 240.0,
+   "hasta": 240.0,
+   "texto": "buscarlos despues,y / tampoco",
+   "zona": "arriba"
+  },
+  {
+   "desde": 240.5,
+   "hasta": 241.0,
+   "texto": "los encontraron.",
+   "zona": "arriba"
+  },
+  {
+   "desde": 241.5,
+   "hasta": 241.5,
+   "texto": "Pero lo mas",
+   "zona": "arriba"
+  },
+  {
+   "desde": 242.0,
+   "hasta": 242.0,
+   "texto": "Pero lo mas / impresionante",
+   "zona": "arriba"
+  },
+  {
+   "desde": 242.5,
+   "hasta": 242.5,
+   "texto": "lo que la",
+   "zona": "arriba"
+  },
+  {
+   "desde": 243.0,
+   "hasta": 243.0,
+   "texto": "lo que la selva / todavia",
+   "zona": "arriba"
+  },
+  {
+   "desde": 243.5,
+   "hasta": 244.0,
+   "texto": "esconde.",
+   "zona": "arriba"
+  },
+  {
+   "desde": 244.5,
+   "hasta": 244.5,
+   "texto": "En dos mil / 2024",
+   "zona": "arriba"
+  },
+  {
+   "desde": 245.0,
+   "hasta": 245.0,
+   "texto": "En dos mil / veinticuatro, / 2024",
+   "zona": "arriba"
+  },
+  {
+   "desde": 245.5,
+   "hasta": 245.5,
+   "texto": "En dos mil / veinticuatro,unos / 2024",
+   "zona": "arriba"
+  },
+  {
+   "desde": 246.0,
+   "hasta": 246.0,
+   "texto": "cientificos / 2024",
+   "zona": "arriba"
+  },
+  {
+   "desde": 246.5,
+   "hasta": 246.5,
+   "texto": "cientificos / sobrevolaron / 2024",
+   "zona": "arriba"
+  },
+  {
+   "desde": 247.0,
+   "hasta": 247.0,
+   "texto": "Ecuador / Ecuador",
+   "zona": "arriba"
+  },
+  {
+   "desde": 247.5,
+   "hasta": 247.5,
+   "texto": "Ecuador con un / Ecuador",
+   "zona": "arriba"
+  },
+  {
+   "desde": 248.0,
+   "hasta": 248.0,
+   "texto": "atraviesa / Ecuador",
+   "zona": "arriba"
+  },
+  {
+   "desde": 248.5,
+   "hasta": 248.5,
+   "texto": "atraviesa las / Ecuador",
+   "zona": "arriba"
+  },
+  {
+   "desde": 249.0,
+   "hasta": 249.0,
+   "texto": "atraviesa las hojas. / Ecuador",
+   "zona": "arriba"
+  },
+  {
+   "desde": 249.5,
+   "hasta": 249.5,
+   "texto": "debajo",
+   "zona": "arriba"
+  },
+  {
+   "desde": 250.0,
+   "hasta": 250.0,
+   "texto": "debajode-los / arboles",
+   "zona": "arriba"
+  },
+  {
+   "desde": 250.5,
+   "hasta": 250.5,
+   "texto": "aparecio",
+   "zona": "arriba"
+  },
+  {
+   "desde": 251.0,
+   "hasta": 251.0,
+   "texto": "apareciouna/f",
+   "zona": "arriba"
+  },
+  {
+   "desde": 251.5,
+   "hasta": 251.5,
+   "texto": "aparecio una red / ciudades",
+   "zona": "arriba"
+  },
+  {
+   "desde": 252.0,
+   "hasta": 252.0,
+   "texto": "de mas",
+   "zona": "arriba"
+  },
+  {
+   "desde": 252.5,
+   "hasta": 252.5,
+   "texto": "demas dedosmil / 2 0o0 anos",
+   "zona": "arriba"
+  },
+  {
+   "desde": 253.0,
+   "hasta": 253.0,
+   "texto": "demas dedosmil / anos, / 2 0o0 anos",
+   "zona": "arriba"
+  },
+  {
+   "desde": 253.5,
+   "hasta": 253.5,
+   "texto": "con / 2 000 anos",
+   "zona": "arriba"
+  },
+  {
+   "desde": 254.0,
+   "hasta": 254.0,
+   "texto": "con mas deseis / 410 plataformas",
+   "zona": "arriba"
+  },
+  {
+   "desde": 254.5,
+   "hasta": 254.5,
+   "texto": "plataformas / 4.520 plataformas",
+   "zona": "arriba"
+  },
+  {
+   "desde": 255.0,
+   "hasta": 255.0,
+   "texto": "plataformas / 6.0oo plataformas",
+   "zona": "arriba"
+  },
+  {
+   "desde": 255.5,
+   "hasta": 255.5,
+   "texto": "lataformasde tierra / 6.0oo plataformas",
+   "zona": "arriba"
+  },
+  {
+   "desde": 256.0,
+   "hasta": 256.5,
+   "texto": "caminos rectos. / 6.0oo plataformas",
+   "zona": "arriba"
+  },
+  {
+   "desde": 257.0,
+   "hasta": 257.0,
+   "texto": "Durante",
+   "zona": "arriba"
+  },
+  {
+   "desde": 257.5,
+   "hasta": 257.5,
+   "texto": "Durante siglos,",
+   "zona": "arriba"
+  },
+  {
+   "desde": 258.0,
+   "hasta": 258.0,
+   "texto": "Durante siglos,las / raices",
+   "zona": "arriba"
+  },
+  {
+   "desde": 258.5,
+   "hasta": 258.5,
+   "texto": "Durante siglos,las / raices yo",
+   "zona": "arriba"
+  },
+  {
+   "desde": 259.0,
+   "hasta": 259.0,
+   "texto": "las hojas las",
+   "zona": "arriba"
+  },
+  {
+   "desde": 259.5,
+   "hasta": 259.5,
+   "texto": "lashojaslas / cubrieron,",
+   "zona": "arriba"
+  },
+  {
+   "desde": 260.0,
+   "hasta": 260.0,
+   "texto": "desde",
+   "zona": "arriba"
+  },
+  {
+   "desde": 260.5,
+   "hasta": 260.5,
+   "texto": "desde arriba parecian",
+   "zona": "arriba"
+  },
+  {
+   "desde": 261.0,
+   "hasta": 261.0,
+   "texto": "desde arriba parecian / cerros",
+   "zona": "arriba"
+  },
+  {
+   "desde": 261.5,
+   "hasta": 261.5,
+   "texto": "llenos",
+   "zona": "arriba"
+  },
+  {
+   "desde": 262.0,
+   "hasta": 262.5,
+   "texto": "llenos de arboles.",
+   "zona": "arriba"
+  },
+  {
+   "desde": 263.0,
+   "hasta": 263.0,
+   "texto": "El laser",
+   "zona": "arriba"
+  },
+  {
+   "desde": 263.5,
+   "hasta": 263.5,
+   "texto": "El laser quito los",
+   "zona": "arriba"
+  },
+  {
+   "desde": 264.5,
+   "hasta": 264.5,
+   "texto": "la computadora,",
+   "zona": "arriba"
+  },
+  {
+   "desde": 265.0,
+   "hasta": 265.0,
+   "texto": "la computadora / como",
+   "zona": "arriba"
+  },
+  {
+   "desde": 265.5,
+   "hasta": 265.5,
+   "texto": "quita",
+   "zona": "arriba"
+  },
+  {
+   "desde": 266.0,
+   "hasta": 266.5,
+   "texto": "quita la sabana",
+   "zona": "arriba"
+  },
+  {
+   "desde": 267.0,
+   "hasta": 267.0,
+   "texto": "viejo",
+   "zona": "arriba"
+  },
+  {
+   "desde": 268.0,
+   "hasta": 268.0,
+   "texto": "Estuvieronahi",
+   "zona": "arriba"
+  },
+  {
+   "desde": 268.5,
+   "hasta": 268.5,
+   "texto": "Estuvieronahi todo",
+   "zona": "arriba"
+  },
+  {
+   "desde": 269.0,
+   "hasta": 269.0,
+   "texto": "Estuvieron Bhi todo / el tiempo,",
+   "zona": "arriba"
+  },
+  {
+   "desde": 269.5,
+   "hasta": 269.5,
+   "texto": "nadie",
+   "zona": "arriba"
+  },
+  {
+   "desde": 270.0,
+   "hasta": 270.0,
+   "texto": "y nadte Tas habia",
+   "zona": "arriba"
+  },
+  {
+   "desde": 270.5,
+   "hasta": 270.5,
+   "texto": "nadte Tas habia / visto.",
+   "zona": "arriba"
+  },
+  {
+   "desde": 271.0,
+   "hasta": 271.0,
+   "texto": "Cada dos",
+   "zona": "arriba"
+  },
+  {
+   "desde": 271.5,
+   "hasta": 271.5,
+   "texto": "Cada dos dias,",
+   "zona": "arriba"
+  },
+  {
+   "desde": 272.0,
+   "hasta": 272.5,
+   "texto": "Cada dos dias, mas o / menos,",
+   "zona": "arriba"
+  },
+  {
+   "desde": 273.0,
+   "hasta": 273.0,
+   "texto": "los cientificos",
+   "zona": "arriba"
+  },
+  {
+   "desde": 273.5,
+   "hasta": 273.5,
+   "texto": "los cientificos / describen",
+   "zona": "arriba"
+  },
+  {
+   "desde": 274.0,
+   "hasta": 274.0,
+   "texto": "especie / Especie nueva",
+   "zona": "arriba"
+  },
+  {
+   "desde": 274.5,
+   "hasta": 274.5,
+   "texto": "especie nueva / Especie nueva",
+   "zona": "arriba"
+  },
+  {
+   "desde": 275.0,
+   "hasta": 275.5,
+   "texto": "especie nueva del / Amazonas. / Especie nueva",
+   "zona": "arriba"
+  },
+  {
+   "desde": 276.0,
+   "hasta": 276.0,
+   "texto": "Y en lomas",
+   "zona": "arriba"
+  },
+  {
+   "desde": 276.5,
+   "hasta": 276.5,
+   "texto": "Y en lo mas profundo",
+   "zona": "arriba"
+  },
+  {
+   "desde": 277.0,
+   "hasta": 277.0,
+   "texto": "pueblos",
+   "zona": "arriba"
+  },
+  {
+   "desde": 277.5,
+   "hasta": 277.5,
+   "texto": "pueblos que nunca",
+   "zona": "arriba"
+  },
+  {
+   "desde": 278.0,
+   "hasta": 278.0,
+   "texto": "pueblos que nunca / han tenido",
+   "zona": "arriba"
+  },
+  {
+   "desde": 278.5,
+   "hasta": 278.5,
+   "texto": "contacto",
+   "zona": "arriba"
+  },
+  {
+   "desde": 279.0,
+   "hasta": 279.0,
+   "texto": "contacto con el resto",
+   "zona": "arriba"
+  },
+  {
+   "desde": 279.5,
+   "hasta": 279.5,
+   "texto": "mundo.",
+   "zona": "arriba"
+  },
+  {
+   "desde": 280.0,
+   "hasta": 280.0,
+   "texto": "Solo",
+   "zona": "arriba"
+  },
+  {
+   "desde": 280.5,
+   "hasta": 280.5,
+   "texto": "Solo en Brasil,",
+   "zona": "arriba"
+  },
+  {
+   "desde": 281.0,
+   "hasta": 281.0,
+   "texto": "Solo en Brasil, hay / registros",
+   "zona": "arriba"
+  },
+  {
+   "desde": 281.5,
+   "hasta": 281.5,
+   "texto": "de mas",
+   "zona": "arriba"
+  },
+  {
+   "desde": 282.0,
+   "hasta": 282.0,
+   "texto": "de mas de cien / +14",
+   "zona": "arriba"
+  },
+  {
+   "desde": 282.5,
+   "hasta": 282.5,
+   "texto": "de mas de cien / grupos / +72",
+   "zona": "arriba"
+  },
+  {
+   "desde": 283.0,
+   "hasta": 283.0,
+   "texto": "de mas de cien / grupos asi. / +100",
+   "zona": "arriba"
+  },
+  {
+   "desde": 283.5,
+   "hasta": 283.5,
+   "texto": "A veces,",
+   "zona": "arriba"
+  },
+  {
+   "desde": 284.0,
+   "hasta": 284.0,
+   "texto": "A veces, lo",
+   "zona": "arriba"
+  },
+  {
+   "desde": 284.5,
+   "hasta": 284.5,
+   "texto": "A veces, lo unico que / se",
+   "zona": "arriba"
+  },
+  {
+   "desde": 285.0,
+   "hasta": 285.0,
+   "texto": "sabe de ellos",
+   "zona": "arriba"
+  },
+  {
+   "desde": 285.5,
+   "hasta": 285.5,
+   "texto": "sabe de ellos es una",
+   "zona": "arriba"
+  },
+  {
+   "desde": 286.0,
+   "hasta": 286.0,
+   "texto": "tomada",
+   "zona": "arriba"
+  },
+  {
+   "desde": 286.5,
+   "hasta": 286.5,
+   "texto": "tomada desde un",
+   "zona": "arriba"
+  },
+  {
+   "desde": 287.0,
+   "hasta": 287.0,
+   "texto": "tomada desde un / avi6n:",
+   "zona": "arriba"
+  },
+  {
+   "desde": 288.0,
+   "hasta": 288.0,
+   "texto": "que le apunta",
+   "zona": "arriba"
+  },
+  {
+   "desde": 288.5,
+   "hasta": 288.5,
+   "texto": "que le apunta con / arcos",
+   "zona": "arriba"
+  },
+  {
+   "desde": 289.0,
+   "hasta": 289.5,
+   "texto": "flechas.",
+   "zona": "arriba"
+  },
+  {
+   "desde": 290.0,
+   "hasta": 290.0,
+   "texto": "Y laregla / NO PASAR",
+   "zona": "centro"
+  },
+  {
+   "desde": 290.5,
+   "hasta": 290.5,
+   "texto": "Y la reglalalla es / clara: / NO PASAR",
+   "zona": "arriba"
+  },
+  {
+   "desde": 291.0,
+   "hasta": 291.0,
+   "texto": "Y la reglalalla es / clara: / NOPASAR",
+   "zona": "arriba"
+  },
+  {
+   "desde": 291.5,
+   "hasta": 291.5,
+   "texto": "no se les / NO PASAR",
+   "zona": "centro"
+  },
+  {
+   "desde": 292.0,
+   "hasta": 292.0,
+   "texto": "no se les busca. / NO PASAR",
+   "zona": "centro"
+  },
+  {
+   "desde": 292.5,
+   "hasta": 292.5,
+   "texto": "Porque / NO PASAR",
+   "zona": "centro"
+  },
+  {
+   "desde": 293.0,
+   "hasta": 293.0,
+   "texto": "Porque un simple / resfriado / NO PASAR",
+   "zona": "arriba"
+  },
+  {
+   "desde": 293.5,
+   "hasta": 293.5,
+   "texto": "nuestro / NO PASAR",
+   "zona": "centro"
+  },
+  {
+   "desde": 294.0,
+   "hasta": 294.0,
+   "texto": "nuestro podrin / NO PASAR",
+   "zona": "centro"
+  },
+  {
+   "desde": 294.5,
+   "hasta": 294.5,
+   "texto": "nuestro podria / acabar / NO PASAR",
+   "zona": "arriba"
+  },
+  {
+   "desde": 295.0,
+   "hasta": 295.0,
+   "texto": "nuestro podria / acabar con un / NO PASAR",
+   "zona": "arriba"
+  },
+  {
+   "desde": 295.5,
+   "hasta": 295.5,
+   "texto": "pueblo entero. / NO PASAR",
+   "zona": "centro"
+  },
+  {
+   "desde": 296.0,
+   "hasta": 296.0,
+   "texto": "Asi / NO PASAR",
+   "zona": "centro"
+  },
+  {
+   "desde": 296.5,
+   "hasta": 296.5,
+   "texto": "Asi que no es que",
+   "zona": "arriba"
+  },
+  {
+   "desde": 297.0,
+   "hasta": 297.0,
+   "texto": "podamos",
+   "zona": "arriba"
+  },
+  {
+   "desde": 297.5,
+   "hasta": 297.5,
+   "texto": "podamos llegar.",
+   "zona": "arriba"
+  },
+  {
+   "desde": 298.0,
+   "hasta": 298.0,
+   "texto": "Es que",
+   "zona": "arriba"
+  },
+  {
+   "desde": 298.5,
+   "hasta": 298.5,
+   "texto": "Es que el Amazonas / Se defiende",
+   "zona": "arriba"
+  },
+  {
+   "desde": 299.0,
+   "hasta": 299.0,
+   "texto": "defiende: / Se defiende",
+   "zona": "arriba"
+  },
+  {
+   "desde": 299.5,
+   "hasta": 299.5,
+   "texto": "defiende:con / Se defiende",
+   "zona": "arriba"
+  },
+  {
+   "desde": 300.0,
+   "hasta": 300.0,
+   "texto": "defiende:con agua / que no dojo",
+   "zona": "arriba"
+  },
+  {
+   "desde": 300.5,
+   "hasta": 300.5,
+   "texto": "ver,",
+   "zona": "arriba"
+  },
+  {
+   "desde": 301.0,
+   "hasta": 301.0,
+   "texto": "ver, arboles",
+   "zona": "arriba"
+  },
+  {
+   "desde": 301.5,
+   "hasta": 301.5,
+   "texto": "ver, arboles que no / dejan",
+   "zona": "arriba"
+  },
+  {
+   "desde": 302.0,
+   "hasta": 302.5,
+   "texto": "pasar la luz",
+   "zona": "arriba"
+  },
+  {
+   "desde": 303.0,
+   "hasta": 303.0,
+   "texto": "pasar la luz, y una / selva",
+   "zona": "arriba"
+  },
+  {
+   "desde": 303.5,
+   "hasta": 303.5,
+   "texto": "que se traga",
+   "zona": "arriba"
+  },
+  {
+   "desde": 304.0,
+   "hasta": 304.5,
+   "texto": "que se traga los / caminos.",
+   "zona": "arriba"
+  },
+  {
+   "desde": 305.0,
+   "hasta": 305.0,
+   "texto": "Y a veces,",
+   "zona": "arriba"
+  },
+  {
+   "desde": 305.5,
+   "hasta": 305.5,
+   "texto": "a veces,explorarlo",
+   "zona": "arriba"
+  },
+  {
+   "desde": 306.0,
+   "hasta": 306.0,
+   "texto": "a veces,explorarlo / menos",
+   "zona": "arriba"
+  },
+  {
+   "desde": 306.5,
+   "hasta": 306.5,
+   "texto": "a veces,explorarlo / menos es",
+   "zona": "arriba"
+  },
+  {
+   "desde": 307.0,
+   "hasta": 307.0,
+   "texto": "la mejor",
+   "zona": "arriba"
+  },
+  {
+   "desde": 307.5,
+   "hasta": 308.0,
+   "texto": "la mejor forma de / protegerlo.",
+   "zona": "arriba"
+  },
+  {
+   "desde": 308.5,
+   "hasta": 308.5,
+   "texto": "Tenemos",
+   "zona": "arriba"
+  },
+  {
+   "desde": 309.0,
+   "hasta": 309.0,
+   "texto": "Tenemos mapas de",
+   "zona": "arriba"
+  },
+  {
+   "desde": 309.5,
+   "hasta": 309.5,
+   "texto": "Tenemos mapas de / todo Marte, / 100% mapeado",
+   "zona": "arriba"
+  },
+  {
+   "desde": 310.0,
+   "hasta": 310.0,
+   "texto": "Tenemos mapas de / todo Marte, / 100 % mapeado",
+   "zona": "arriba"
+  },
+  {
+   "desde": 310.5,
+   "hasta": 310.5,
+   "texto": "pero del fondo",
+   "zona": "arriba"
+  },
+  {
+   "desde": 311.0,
+   "hasta": 311.0,
+   "texto": "pero del fondo de / este rio",
+   "zona": "arriba"
+  },
+  {
+   "desde": 311.5,
+   "hasta": 311.5,
+   "texto": "solo",
+   "zona": "arriba"
+  },
+  {
+   "desde": 312.0,
+   "hasta": 312.0,
+   "texto": "solo conocemos",
+   "zona": "arriba"
+  },
+  {
+   "desde": 312.5,
+   "hasta": 312.5,
+   "texto": "solo conocemos / pedazos.",
+   "zona": "arriba"
+  },
+  {
+   "desde": 313.0,
+   "hasta": 313.0,
+   "texto": "La",
+   "zona": "arriba"
+  },
+  {
+   "desde": 313.5,
+   "hasta": 313.5,
+   "texto": "La proxima vez",
+   "zona": "arriba"
+  },
+  {
+   "desde": 314.0,
+   "hasta": 314.0,
+   "texto": "La proxima vez que / veas",
+   "zona": "arriba"
+  },
+  {
+   "desde": 314.5,
+   "hasta": 314.5,
+   "texto": "Amazonas",
+   "zona": "arriba"
+  },
+  {
+   "desde": 315.0,
+   "hasta": 315.0,
+   "texto": "Amazonas en un / mapa,",
+   "zona": "arriba"
+  },
+  {
+   "desde": 315.5,
+   "hasta": 315.5,
+   "texto": "Amazonas en un / mapa,todo",
+   "zona": "arriba"
+  },
+  {
+   "desde": 316.0,
+   "hasta": 316.0,
+   "texto": "pintado",
+   "zona": "arriba"
+  },
+  {
+   "desde": 316.5,
+   "hasta": 316.5,
+   "texto": "pintado de verde,",
+   "zona": "arriba"
+  },
+  {
+   "desde": 317.0,
+   "hasta": 317.5,
+   "texto": "pintado de verde, / acuerdate:",
+   "zona": "arriba"
+  },
+  {
+   "desde": 318.0,
+   "hasta": 318.0,
+   "texto": "debajo",
+   "zona": "arriba"
+  },
+  {
+   "desde": 318.5,
+   "hasta": 318.5,
+   "texto": "debajo de ese verde",
+   "zona": "arriba"
+  },
+  {
+   "desde": 319.0,
+   "hasta": 319.0,
+   "texto": "ciudades",
+   "zona": "arriba"
+  },
+  {
+   "desde": 319.5,
+   "hasta": 319.5,
+   "texto": "ciudades que",
+   "zona": "arriba"
+  },
+  {
+   "desde": 320.0,
+   "hasta": 320.0,
+   "texto": "Lcludades quetodavia",
+   "zona": "arriba"
+  },
+  {
+   "desde": 320.5,
+   "hasta": 321.0,
+   "texto": "visto.",
+   "zona": "arriba"
+  },
+  {
+   "desde": 321.5,
+   "hasta": 321.5,
+   "texto": "Mandaselo",
+   "zona": "arriba"
+  },
+  {
+   "desde": 322.0,
+   "hasta": 322.0,
+   "texto": "siempre",
+   "zona": "arriba"
+  },
+  {
+   "desde": 322.5,
+   "hasta": 322.5,
+   "texto": "sono",
+   "zona": "arriba"
+  },
+  {
+   "desde": 323.0,
+   "hasta": 324.0,
+   "texto": "explorador",
+   "zona": "arriba"
+  }
+ ],
+ "primer_texto_s": 0.0,
+ "texto_gancho": "Por que | Por que no podemos | las profundidades | Amazonas?",
+ "palabras_texto_gancho": 9,
+ "pct_tiempo_con_texto": 98,
+ "habla": {
+  "hay_voz": true,
+  "primera_palabra_s": 0.0,
+  "palabras": 1086,
+  "palabras_por_seg": 3.35,
+  "palabras_por_seg_hablando": 3.85,
+  "palabras_primeros_3s": 10,
+  "frase_primeros_3s": "¿Por qué no podemos explorar las profundidades de la Amazonas?"
+ },
+ "volumen": {
+  "integrado_lufs": -21.0,
+  "por_segundo": [
+   -50.5,
+   -20.5,
+   -25.0,
+   -21.2,
+   -19.5,
+   -22.0,
+   -25.4,
+   -19.9,
+   -20.2,
+   -21.3,
+   -25.7,
+   -20.9,
+   -21.6,
+   -21.0,
+   -22.2,
+   -27.6,
+   -22.8,
+   -19.5,
+   -25.9,
+   -19.9,
+   -20.3,
+   -21.5,
+   -22.2,
+   -20.7,
+   -25.5,
+   -21.0,
+   -27.2,
+   -20.0,
+   -20.3,
+   -24.3,
+   -23.9,
+   -21.3,
+   -19.9,
+   -20.5,
+   -25.3,
+   -24.6,
+   -19.8,
+   -19.8,
+   -21.8,
+   -25.9,
+   -21.5,
+   -20.4,
+   -26.4,
+   -20.8,
+   -20.1,
+   -28.2,
+   -19.8,
+   -27.2,
+   -19.6,
+   -23.1,
+   -23.8,
+   -19.5,
+   -21.6,
+   -23.5,
+   -25.6,
+   -21.6,
+   -21.4,
+   -20.7,
+   -25.9,
+   -21.2,
+   -21.6,
+   -26.0,
+   -25.2,
+   -22.3,
+   -22.0,
+   -25.6,
+   -19.9,
+   -22.9,
+   -21.5,
+   -25.6,
+   -20.2,
+   -25.5,
+   -20.6,
+   -21.4,
+   -22.5,
+   -24.6,
+   -19.7,
+   -18.5,
+   -22.0,
+   -23.5,
+   -21.9,
+   -24.5,
+   -19.7,
+   -22.1,
+   -27.1,
+   -20.2,
+   -19.9,
+   -24.7,
+   -21.4,
+   -23.3,
+   -20.7,
+   -23.2,
+   -24.5,
+   -19.6,
+   -22.9,
+   -19.8,
+   -24.8,
+   -20.2,
+   -25.3,
+   -21.5,
+   -21.6,
+   -26.7,
+   -20.3,
+   -21.3,
+   -20.8,
+   -25.8,
+   -19.6,
+   -21.6,
+   -20.4,
+   -20.8,
+   -21.5,
+   -25.6,
+   -19.2,
+   -22.9,
+   -25.9,
+   -24.7,
+   -22.1,
+   -23.8,
+   -19.9,
+   -22.3,
+   -21.7,
+   -24.4,
+   -20.1,
+   -20.4,
+   -22.7,
+   -23.2,
+   -25.8,
+   -22.9,
+   -21.6,
+   -20.7,
+   -21.6,
+   -25.4,
+   -20.6,
+   -22.8,
+   -22.0,
+   -19.9,
+   -21.2,
+   -20.9,
+   -22.3,
+   -27.3,
+   -20.0,
+   -21.2,
+   -24.7,
+   -23.2,
+   -20.5,
+   -24.1,
+   -21.1,
+   -26.1,
+   -20.7,
+   -19.5,
+   -19.8,
+   -20.7,
+   -24.6,
+   -23.7,
+   -25.1,
+   -19.5,
+   -23.3,
+   -21.6,
+   -24.9,
+   -19.5,
+   -21.5,
+   -21.7,
+   -24.3,
+   -20.1,
+   -19.6,
+   -24.4,
+   -20.7,
+   -23.2,
+   -23.3,
+   -23.8,
+   -21.0,
+   -21.1,
+   -20.3,
+   -20.8,
+   -25.7,
+   -19.7,
+   -22.0,
+   -23.9,
+   -21.0,
+   -26.4,
+   -22.0,
+   -24.9,
+   -19.9,
+   -24.2,
+   -19.3,
+   -23.0,
+   -25.0,
+   -21.2,
+   -23.7,
+   -22.1,
+   -24.0,
+   -22.6,
+   -21.9,
+   -19.8,
+   -22.1,
+   -23.9,
+   -19.9,
+   -18.9,
+   -24.2,
+   -20.0,
+   -18.9,
+   -22.0,
+   -27.2,
+   -21.8,
+   -22.5,
+   -22.8,
+   -19.9,
+   -25.5,
+   -22.0,
+   -21.4,
+   -25.6,
+   -21.1,
+   -19.4,
+   -21.8,
+   -25.5,
+   -23.7,
+   -21.3,
+   -21.9,
+   -27.0,
+   -20.0,
+   -21.8,
+   -25.9,
+   -20.7,
+   -21.7,
+   -20.3,
+   -21.7,
+   -21.1,
+   -22.3,
+   -28.1,
+   -20.2,
+   -24.1,
+   -20.0,
+   -21.8,
+   -20.7,
+   -24.9,
+   -20.1,
+   -22.3,
+   -25.7,
+   -21.2,
+   -23.7,
+   -24.9,
+   -23.5,
+   -21.2,
+   -22.9,
+   -24.3,
+   -20.5,
+   -19.5,
+   -19.3,
+   -22.2,
+   -26.8,
+   -20.6,
+   -20.2,
+   -20.8,
+   -23.0,
+   -20.0,
+   -21.5,
+   -27.7,
+   -22.6,
+   -21.8,
+   -22.6,
+   -21.8,
+   -21.0,
+   -27.6,
+   -20.1,
+   -23.5,
+   -24.5,
+   -21.7,
+   -25.1,
+   -19.7,
+   -25.7,
+   -25.6,
+   -19.6,
+   -22.1,
+   -20.2,
+   -19.4,
+   -26.8,
+   -19.8,
+   -19.6,
+   -20.8,
+   -24.8,
+   -22.9,
+   -21.7,
+   -20.9,
+   -25.2,
+   -23.0,
+   -20.3,
+   -21.0,
+   -24.9,
+   -21.8,
+   -28.8,
+   -19.9,
+   -25.2,
+   -26.5,
+   -19.3,
+   -21.3,
+   -22.4,
+   -24.2,
+   -22.3,
+   -22.9,
+   -26.1,
+   -20.4,
+   -21.9,
+   -22.9,
+   -20.7,
+   -29.3,
+   -23.0,
+   -20.0,
+   -21.0,
+   -26.0,
+   -19.7,
+   -23.0,
+   -20.5,
+   -25.0,
+   -23.7,
+   -21.1,
+   -22.7,
+   -20.2,
+   -24.9,
+   -21.3,
+   -21.7,
+   -20.7,
+   -24.9,
+   -21.6,
+   -24.0,
+   -42.9
+  ],
+  "silencios": [
+   {
+    "desde": 323.9,
+    "hasta": 324.7
+   }
+  ]
+ }
+}

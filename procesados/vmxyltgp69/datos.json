@@ -1,0 +1,993 @@
+{
+ "id": "vmxyltgp69",
+ "url": "https://vm.tiktok.com/YGWaDu4wU/",
+ "tiktok_id": "7707752654478429443",
+ "titulo": "¿Por qué duermes 8 horas y despiertas cansado? La culpa es del momento en que suena la alarma 😴 #sueño #dormir #ciclosdelsueño #curiosidades #cuerpohu",
+ "cuenta": "@detrasdeloobvio1",
+ "duracion": 59.0,
+ "ancho": 720,
+ "alto": 1280,
+ "frames": 199,
+ "paso": 0.3,
+ "hojas": [
+  {
+   "file": "hoja-01.jpg",
+   "desde": 0.0,
+   "hasta": 4.5
+  },
+  {
+   "file": "hoja-02.jpg",
+   "desde": 4.8,
+   "hasta": 9.3
+  },
+  {
+   "file": "hoja-03.jpg",
+   "desde": 9.6,
+   "hasta": 14.1
+  },
+  {
+   "file": "hoja-04.jpg",
+   "desde": 14.4,
+   "hasta": 18.9
+  },
+  {
+   "file": "hoja-05.jpg",
+   "desde": 19.2,
+   "hasta": 23.7
+  },
+  {
+   "file": "hoja-06.jpg",
+   "desde": 24.0,
+   "hasta": 28.5
+  },
+  {
+   "file": "hoja-07.jpg",
+   "desde": 28.8,
+   "hasta": 33.3
+  },
+  {
+   "file": "hoja-08.jpg",
+   "desde": 33.6,
+   "hasta": 38.1
+  },
+  {
+   "file": "hoja-09.jpg",
+   "desde": 38.4,
+   "hasta": 42.9
+  },
+  {
+   "file": "hoja-10.jpg",
+   "desde": 43.2,
+   "hasta": 47.7
+  },
+  {
+   "file": "hoja-11.jpg",
+   "desde": 48.0,
+   "hasta": 52.5
+  },
+  {
+   "file": "hoja-12.jpg",
+   "desde": 52.8,
+   "hasta": 57.3
+  },
+  {
+   "file": "hoja-13.jpg",
+   "desde": 57.6,
+   "hasta": 59.4
+  }
+ ],
+ "portada": "portada.jpg",
+ "medidas": {
+  "cortes": [
+   11.2,
+   30.0,
+   31.9,
+   41.27,
+   54.8
+  ],
+  "n_cortes": 5,
+  "primer_corte_s": 11.2,
+  "cortes_por_10s": 0.85,
+  "plano_medio_s": 9.83,
+  "plano_mas_largo_s": 18.8,
+  "texto_pantalla": [
+   {
+    "desde": 0.0,
+    "hasta": 0.0,
+    "texto": "Por que / 12 / de loab",
+    "zona": "centro"
+   },
+   {
+    "desde": 0.5,
+    "hasta": 0.5,
+    "texto": "Por que a veces / duermes / Detras de lo abvio",
+    "zona": "centro"
+   },
+   {
+    "desde": 1.0,
+    "hasta": 1.0,
+    "texto": "Por que a veces / duermes ocho / horas / Detras de lo obvio",
+    "zona": "centro"
+   },
+   {
+    "desde": 1.5,
+    "hasta": 1.5,
+    "texto": "horas / horas / 12 / Detras de lo obvio",
+    "zona": "centro"
+   },
+   {
+    "desde": 2.0,
+    "hasta": 2.0,
+    "texto": "horas y despiertas / horas / 12 / Detras de lo obvio",
+    "zona": "centro"
+   },
+   {
+    "desde": 2.5,
+    "hasta": 3.0,
+    "texto": "horas y despiertas / destruido, / horas / 12 / Detras de lo obvio",
+    "zona": "centro"
+   },
+   {
+    "desde": 3.5,
+    "hasta": 3.5,
+    "texto": "otras / 12 / Detras de lo obvio",
+    "zona": "centro"
+   },
+   {
+    "desde": 4.0,
+    "hasta": 4.0,
+    "texto": "y otras duermes / Detras de lo obvio",
+    "zona": "centro"
+   },
+   {
+    "desde": 4.5,
+    "hasta": 4.5,
+    "texto": "y otras duermes seis / horas / 12 / Detras de lo obvio",
+    "zona": "centro"
+   },
+   {
+    "desde": 5.0,
+    "hasta": 5.0,
+    "texto": "levantas / horas / Detras de lo obvio",
+    "zona": "centro"
+   },
+   {
+    "desde": 5.5,
+    "hasta": 5.5,
+    "texto": "levantas.como / nuevo? / horas / 12 / Detras de lo obvio",
+    "zona": "centro"
+   },
+   {
+    "desde": 6.0,
+    "hasta": 6.0,
+    "texto": "levantas como / nuevo? / horas / 12 / Detras de lo obvio",
+    "zona": "centro"
+   },
+   {
+    "desde": 6.5,
+    "hasta": 6.5,
+    "texto": "No / horas / 12 / Detras de lo obvio",
+    "zona": "centro"
+   },
+   {
+    "desde": 7.0,
+    "hasta": 7.0,
+    "texto": "No es cuanto / 12 / Detras de lo obvio",
+    "zona": "centro"
+   },
+   {
+    "desde": 7.5,
+    "hasta": 7.5,
+    "texto": "No es cuanto / duermes: / Detras de lo obvio",
+    "zona": "centro"
+   },
+   {
+    "desde": 8.0,
+    "hasta": 8.0,
+    "texto": "No es cuanto / duermes: / 12 / Detias de lo obvic",
+    "zona": "centro"
+   },
+   {
+    "desde": 8.5,
+    "hasta": 8.5,
+    "texto": "No es cuanto / duermes: es en / 12 / Detras de leobvio",
+    "zona": "centro"
+   },
+   {
+    "desde": 9.0,
+    "hasta": 9.0,
+    "texto": "quel momento / Detras de lo obvio",
+    "zona": "centro"
+   },
+   {
+    "desde": 9.5,
+    "hasta": 9.5,
+    "texto": "que momento te / 1p / Detras de lo obvio",
+    "zona": "centro"
+   },
+   {
+    "desde": 10.0,
+    "hasta": 10.0,
+    "texto": "alarma. / 1P / Detras de lo obvio",
+    "zona": "centro"
+   },
+   {
+    "desde": 10.5,
+    "hasta": 10.5,
+    "texto": "alarma. / 12 / Detras de lo obvio",
+    "zona": "centro"
+   },
+   {
+    "desde": 11.0,
+    "hasta": 11.0,
+    "texto": "n1 / Detras de lo obvio",
+    "zona": "centro"
+   },
+   {
+    "desde": 11.5,
+    "hasta": 11.5,
+    "texto": "sueno / DESPIERTO / Detras de lo obvio",
+    "zona": "centro"
+   },
+   {
+    "desde": 12.0,
+    "hasta": 12.0,
+    "texto": "Tu suena no es una / DESPIERTO / Detras de lo obvio",
+    "zona": "centro"
+   },
+   {
+    "desde": 12.5,
+    "hasta": 12.5,
+    "texto": "recta: / DESPIERTO / Detras de lo obvio",
+    "zona": "centro"
+   },
+   {
+    "desde": 13.0,
+    "hasta": 13.0,
+    "texto": "recta: / DESPIERTO / Detras de lo obvic",
+    "zona": "centro"
+   },
+   {
+    "desde": 13.5,
+    "hasta": 13.5,
+    "texto": "recte:es una / DESPIERTO / Detras de lo obvio",
+    "zona": "centro"
+   },
+   {
+    "desde": 14.0,
+    "hasta": 14.0,
+    "texto": "recta:es una / montana rusa / DESPIEDTO / Detras de lo obvio",
+    "zona": "centro"
+   },
+   {
+    "desde": 14.5,
+    "hasta": 14.5,
+    "texto": "baja / DESPIFnTO / Detras de lo obvio",
+    "zona": "centro"
+   },
+   {
+    "desde": 15.0,
+    "hasta": 15.0,
+    "texto": "baja y sube / DESPIERTO / Detras de lo obvio",
+    "zona": "centro"
+   },
+   {
+    "desde": 15.5,
+    "hasta": 15.5,
+    "texto": "baja y sube cada / 90 min / Detras de lo obvio",
+    "zona": "centro"
+   },
+   {
+    "desde": 16.0,
+    "hasta": 16.5,
+    "texto": "media. / 90 min / Detras de lo obvio",
+    "zona": "centro"
+   },
+   {
+    "desde": 17.0,
+    "hasta": 17.0,
+    "texto": "Arriba, / Detras de lo obvio",
+    "zona": "centro"
+   },
+   {
+    "desde": 17.5,
+    "hasta": 17.5,
+    "texto": "Arriba,el sueno / petras de lo obvid",
+    "zona": "centro"
+   },
+   {
+    "desde": 18.0,
+    "hasta": 18.0,
+    "texto": "Arriba, el sueno / ligero: / Detras de lo obvi",
+    "zona": "centro"
+   },
+   {
+    "desde": 18.5,
+    "hasta": 18.5,
+    "texto": "Arriba,el sueno / ligero:tu / Detras de lo oby",
+    "zona": "centro"
+   },
+   {
+    "desde": 19.0,
+    "hasta": 19.0,
+    "texto": "Cerebroo / Detras de lo ob",
+    "zona": "centro"
+   },
+   {
+    "desde": 19.5,
+    "hasta": 19.5,
+    "texto": "cerebro esta casi / Detras de lo ob",
+    "zona": "centro"
+   },
+   {
+    "desde": 20.0,
+    "hasta": 20.0,
+    "texto": "cerebro esta casi / despierto. / Detras de lo obvi",
+    "zona": "centro"
+   },
+   {
+    "desde": 20.5,
+    "hasta": 20.5,
+    "texto": "cerebro esta casi / despierto. / Detras de lo obv",
+    "zona": "centro"
+   },
+   {
+    "desde": 21.0,
+    "hasta": 21.0,
+    "texto": "Abajo, / Detras de lo obv",
+    "zona": "centro"
+   },
+   {
+    "desde": 21.5,
+    "hasta": 21.5,
+    "texto": "Abajo,el / Detras do",
+    "zona": "centro"
+   },
+   {
+    "desde": 22.0,
+    "hasta": 22.0,
+    "texto": "Abajo,el sueno / profundo: / Detrasde lo obvic",
+    "zona": "centro"
+   },
+   {
+    "desde": 22.5,
+    "hasta": 22.5,
+    "texto": "Abajo,el suen / profundo: / Detras de lo obvio",
+    "zona": "centro"
+   },
+   {
+    "desde": 23.0,
+    "hasta": 23.0,
+    "texto": "cerebro / Detras de lo obvio",
+    "zona": "centro"
+   },
+   {
+    "desde": 23.5,
+    "hasta": 23.5,
+    "texto": "cerebro va / Detras de lo obvio",
+    "zona": "centro"
+   },
+   {
+    "desde": 24.0,
+    "hasta": 24.0,
+    "texto": "cerebro va tan lento / Detras de lo obvio",
+    "zona": "centro"
+   },
+   {
+    "desde": 24.5,
+    "hasta": 24.5,
+    "texto": "cuesta / Detras de lo obvio",
+    "zona": "centro"
+   },
+   {
+    "desde": 25.0,
+    "hasta": 25.5,
+    "texto": "cuesta muchisimo / Detras de lo obvio",
+    "zona": "centro"
+   },
+   {
+    "desde": 26.0,
+    "hasta": 26.0,
+    "texto": "cuesta mucl isimo / sacarlo de / Detras de lo obvio",
+    "zona": "centro"
+   },
+   {
+    "desde": 26.5,
+    "hasta": 26.5,
+    "texto": "ahi. / Detras de lo obvio",
+    "zona": "centro"
+   },
+   {
+    "desde": 27.0,
+    "hasta": 27.0,
+    "texto": "12 / Si la alarma / Detras de lo obvio",
+    "zona": "centro"
+   },
+   {
+    "desde": 27.5,
+    "hasta": 27.5,
+    "texto": "Si la alarma suena / Detras de lo obvio",
+    "zona": "centro"
+   },
+   {
+    "desde": 28.0,
+    "hasta": 28.0,
+    "texto": "estas / 12 / Detras de lo obvio",
+    "zona": "centro"
+   },
+   {
+    "desde": 28.5,
+    "hasta": 28.5,
+    "texto": "estas en el fondo / Detras de lo obvio",
+    "zona": "centro"
+   },
+   {
+    "desde": 29.0,
+    "hasta": 29.5,
+    "texto": "despiertas / 12 / Detras de lo obvio",
+    "zona": "centro"
+   },
+   {
+    "desde": 30.0,
+    "hasta": 30.0,
+    "texto": "despiertas con el / cerebro / Detras de lo obvio",
+    "zona": "centro"
+   },
+   {
+    "desde": 30.5,
+    "hasta": 30.5,
+    "texto": "medio / Detras de lo obvig",
+    "zona": "centro"
+   },
+   {
+    "desde": 31.0,
+    "hasta": 31.0,
+    "texto": "medio prender. / Detras de lo obvio",
+    "zona": "centro"
+   },
+   {
+    "desde": 31.5,
+    "hasta": 31.5,
+    "texto": "Es / Detras de lo obvio",
+    "zona": "centro"
+   },
+   {
+    "desde": 32.0,
+    "hasta": 32.0,
+    "texto": "Es como querer / Iniciando / Detras de lo obvio",
+    "zona": "centro"
+   },
+   {
+    "desde": 32.5,
+    "hasta": 32.5,
+    "texto": "Es como querer usar / el / Detras de lo obvio",
+    "zona": "centro"
+   },
+   {
+    "desde": 33.0,
+    "hasta": 33.0,
+    "texto": "Es como querer usar / el celular / Iniciar / Detras de lo obvio",
+    "zona": "centro"
+   },
+   {
+    "desde": 33.5,
+    "hasta": 33.5,
+    "texto": "mientras todavia / Iniciando.. / Detras de lo obvio",
+    "zona": "centro"
+   },
+   {
+    "desde": 34.0,
+    "hasta": 34.0,
+    "texto": "mientras todavia se / esta / Iniciando... / Detras de lo obvio",
+    "zona": "centro"
+   },
+   {
+    "desde": 34.5,
+    "hasta": 34.5,
+    "texto": "prendiendo: / Iniciana / Detras de lo obvio",
+    "zona": "centro"
+   },
+   {
+    "desde": 35.0,
+    "hasta": 35.0,
+    "texto": "prendiendo: / Detras de lo obvic",
+    "zona": "centro"
+   },
+   {
+    "desde": 35.5,
+    "hasta": 36.0,
+    "texto": "prendiendo:todo va / lento. / Detras de lo obvi",
+    "zona": "centro"
+   },
+   {
+    "desde": 36.5,
+    "hasta": 36.5,
+    "texto": "Esa / Detras de",
+    "zona": "centro"
+   },
+   {
+    "desde": 37.0,
+    "hasta": 37.0,
+    "texto": "Esa niebla / Detras de obvio",
+    "zona": "centro"
+   },
+   {
+    "desde": 37.5,
+    "hasta": 37.5,
+    "texto": "Esa niebla se llama / Detras de lo obvio",
+    "zona": "centro"
+   },
+   {
+    "desde": 38.0,
+    "hasta": 38.0,
+    "texto": "Esa niebla se llama / inercia / Detras de lo obvio",
+    "zona": "centro"
+   },
+   {
+    "desde": 38.5,
+    "hasta": 38.5,
+    "texto": "del sueno, / Detras de lo obvio",
+    "zona": "centro"
+   },
+   {
+    "desde": 39.0,
+    "hasta": 39.0,
+    "texto": "del sueno,ypuede / Detras de lo obviq",
+    "zona": "centro"
+   },
+   {
+    "desde": 39.5,
+    "hasta": 39.5,
+    "texto": "del sueno, y puede / durar / Detras de lo obvio",
+    "zona": "centro"
+   },
+   {
+    "desde": 40.0,
+    "hasta": 40.0,
+    "texto": "de / 30 min / Detras de lo obvic",
+    "zona": "centro"
+   },
+   {
+    "desde": 40.5,
+    "hasta": 40.5,
+    "texto": "de media hora. / 30 min / 12 / Detras de lo obvio",
+    "zona": "centro"
+   },
+   {
+    "desde": 41.0,
+    "hasta": 41.0,
+    "texto": "Pero / 12 / Detras de lo obvio",
+    "zona": "centro"
+   },
+   {
+    "desde": 41.5,
+    "hasta": 41.5,
+    "texto": "Pero si suena / SS / Detras de lo obvlc",
+    "zona": "centro"
+   },
+   {
+    "desde": 42.0,
+    "hasta": 42.0,
+    "texto": "Pero si suena cuandc / vas / Detras de lo obvic",
+    "zona": "centro"
+   },
+   {
+    "desde": 42.5,
+    "hasta": 42.5,
+    "texto": "arriba, / Detras de lo obvio",
+    "zona": "centro"
+   },
+   {
+    "desde": 43.0,
+    "hasta": 43.0,
+    "texto": "arriba,abres / Detras de lo obvic",
+    "zona": "centro"
+   },
+   {
+    "desde": 43.5,
+    "hasta": 43.5,
+    "texto": "arriba, Jabres los ojos / Detras de lo obvic",
+    "zona": "centro"
+   },
+   {
+    "desde": 44.0,
+    "hasta": 44.0,
+    "texto": "arriba,labres los djos / ya / Detras de lo obv",
+    "zona": "centro"
+   },
+   {
+    "desde": 44.5,
+    "hasta": 44.5,
+    "texto": "estas despierto. / Detras de lo oby",
+    "zona": "centro"
+   },
+   {
+    "desde": 45.0,
+    "hasta": 45.0,
+    "texto": "estas despierto. / Detras de lo obv",
+    "zona": "centro"
+   },
+   {
+    "desde": 45.5,
+    "hasta": 45.5,
+    "texto": "Por / Detras de lo obvi",
+    "zona": "centro"
+   },
+   {
+    "desde": 46.0,
+    "hasta": 46.0,
+    "texto": "Por eso, seis / HHras de loobvio",
+    "zona": "centro"
+   },
+   {
+    "desde": 46.5,
+    "hasta": 46.5,
+    "texto": "Por eso, seis hdra / que / horas / Detras de lo obvio",
+    "zona": "centro"
+   },
+   {
+    "desde": 47.0,
+    "hasta": 47.0,
+    "texto": "terminan / horas / Detras de lo obvio",
+    "zona": "centro"
+   },
+   {
+    "desde": 47.5,
+    "hasta": 47.5,
+    "texto": "terminan arriba / pueden' / horas / Detras de lo obvio",
+    "zona": "centro"
+   },
+   {
+    "desde": 48.0,
+    "hasta": 48.0,
+    "texto": "sentirse / horas / MWL / Detras de lo obvio",
+    "zona": "centro"
+   },
+   {
+    "desde": 48.5,
+    "hasta": 48.5,
+    "texto": "sentirse mejor / horas / WWVL / Detras de lo obvio",
+    "zona": "centro"
+   },
+   {
+    "desde": 49.0,
+    "hasta": 49.0,
+    "texto": "sentirse [mejor / ocho / horas / WW / horas / Detras de lo obvio",
+    "zona": "centro"
+   },
+   {
+    "desde": 49.5,
+    "hasta": 49.5,
+    "texto": "terminan / horas / WW / horas / Detras de lo obvio",
+    "zona": "centro"
+   },
+   {
+    "desde": 50.0,
+    "hasta": 50.0,
+    "texto": "terminan en / horas / WW / horas / Detras de lo obvio",
+    "zona": "centro"
+   },
+   {
+    "desde": 50.5,
+    "hasta": 50.5,
+    "texto": "terminan en el fondo. / horas / WW / horas / Detras de lo obvio",
+    "zona": "centro"
+   },
+   {
+    "desde": 51.0,
+    "hasta": 51.0,
+    "texto": "que / horas / horas / Detras de lo obvia",
+    "zona": "centro"
+   },
+   {
+    "desde": 51.5,
+    "hasta": 51.5,
+    "texto": "Asi que no te / horas / horas / Detras de lo obvio",
+    "zona": "centro"
+   },
+   {
+    "desde": 52.0,
+    "hasta": 52.0,
+    "texto": "Asi que no te falto / sueno: / Detres de lo obvic",
+    "zona": "centro"
+   },
+   {
+    "desde": 52.5,
+    "hasta": 52.5,
+    "texto": "Asi que no te falto / sueno: / Detras de lo obvio",
+    "zona": "centro"
+   },
+   {
+    "desde": 53.0,
+    "hasta": 53.0,
+    "texto": "la alarma / Detras de lo obvio",
+    "zona": "centro"
+   },
+   {
+    "desde": 53.5,
+    "hasta": 53.5,
+    "texto": "la alarma te saco / 12 / Detras de lo obvio",
+    "zona": "centro"
+   },
+   {
+    "desde": 54.0,
+    "hasta": 54.0,
+    "texto": "la alarma te saco del / fondo. / Detras de lo obvio",
+    "zona": "centro"
+   },
+   {
+    "desde": 54.5,
+    "hasta": 54.5,
+    "texto": "laalarma te sacodel / fondo. / Detras de lo obvio",
+    "zona": "centro"
+   },
+   {
+    "desde": 55.0,
+    "hasta": 55.0,
+    "texto": "Y si te gusta / SEGUIR / 12 / Detras de lo obvio",
+    "zona": "centro"
+   },
+   {
+    "desde": 55.5,
+    "hasta": 55.5,
+    "texto": "Y si te gusta / descubrir / SEGUIR / 12 / Detras de lo obvio",
+    "zona": "centro"
+   },
+   {
+    "desde": 56.0,
+    "hasta": 56.0,
+    "texto": "funciona / SEGUIR / 12 / Detras de lo obvio",
+    "zona": "centro"
+   },
+   {
+    "desde": 56.5,
+    "hasta": 57.0,
+    "texto": "funciona tu cuerpo, / SEGUIR / 12 / Detras de lo obvio",
+    "zona": "centro"
+   },
+   {
+    "desde": 57.5,
+    "hasta": 57.5,
+    "texto": "funciona tu cuerpo, / sigueme / SIGUIENDO / 12 / Detras de lo obvio",
+    "zona": "centro"
+   },
+   {
+    "desde": 58.0,
+    "hasta": 58.0,
+    "texto": "para el proximo / SIGUIENDO / Detras de lo obvio",
+    "zona": "centro"
+   },
+   {
+    "desde": 58.5,
+    "hasta": 58.5,
+    "texto": "SIGUIENDO / para el proximo viaje. / 12 / Detras de loobvio",
+    "zona": "centro"
+   },
+   {
+    "desde": 59.0,
+    "hasta": 59.0,
+    "texto": "para el proximo viaje. / 12 / Detras de lo obvic",
+    "zona": "centro"
+   },
+   {
+    "desde": 59.5,
+    "hasta": 59.5,
+    "texto": "para el proximo viaje. / 12 / Detras de lo obvio",
+    "zona": "centro"
+   }
+  ],
+  "primer_texto_s": 0.0,
+  "texto_gancho": "Por que / 12 / de loab | Por que a veces / duermes / Detras de lo abvio | Por que a veces / duermes ocho / horas / Detras de lo obvio | horas / horas / 12 / Detras de lo obvio | horas y despiertas / horas / 12 / Detras de lo obvio | horas y despiertas / destruido, / horas / 12 / Detras de lo obvio",
+  "palabras_texto_gancho": 51,
+  "pct_tiempo_con_texto": 100,
+  "habla": {
+   "hay_voz": true,
+   "primera_palabra_s": 0.0,
+   "palabras": 174,
+   "palabras_por_seg": 2.95,
+   "palabras_por_seg_hablando": 3.43,
+   "palabras_primeros_3s": 10,
+   "frase_primeros_3s": "¿Por qué a veces duermes ocho horas y despiertas destruido"
+  },
+  "volumen": {
+   "integrado_lufs": -21.1,
+   "por_segundo": [
+    -49.8,
+    -20.2,
+    -21.9,
+    -24.2,
+    -21.2,
+    -21.4,
+    -40.0,
+    -21.3,
+    -26.1,
+    -20.2,
+    -24.5,
+    -27.5,
+    -19.7,
+    -27.2,
+    -20.6,
+    -22.3,
+    -37.1,
+    -22.1,
+    -26.7,
+    -23.0,
+    -35.2,
+    -23.9,
+    -22.6,
+    -26.3,
+    -22.1,
+    -21.8,
+    -32.8,
+    -21.0,
+    -21.1,
+    -21.9,
+    -20.6,
+    -30.7,
+    -19.7,
+    -19.9,
+    -23.1,
+    -27.7,
+    -37.5,
+    -20.3,
+    -22.1,
+    -22.8,
+    -21.4,
+    -29.4,
+    -20.3,
+    -21.1,
+    -23.4,
+    -31.4,
+    -21.5,
+    -20.0,
+    -21.2,
+    -22.1,
+    -26.2,
+    -20.8,
+    -25.1,
+    -21.1,
+    -33.1,
+    -20.0,
+    -20.4,
+    -22.0,
+    -25.3,
+    -56.4
+   ],
+   "silencios": [
+    {
+     "desde": 5.8,
+     "hasta": 6.5
+    },
+    {
+     "desde": 10.7,
+     "hasta": 11.2
+    },
+    {
+     "desde": 16.4,
+     "hasta": 17.0
+    },
+    {
+     "desde": 20.5,
+     "hasta": 21.0
+    },
+    {
+     "desde": 22.7,
+     "hasta": 23.2
+    },
+    {
+     "desde": 26.4,
+     "hasta": 27.0
+    },
+    {
+     "desde": 31.3,
+     "hasta": 31.8
+    },
+    {
+     "desde": 34.8,
+     "hasta": 35.2
+    },
+    {
+     "desde": 36.0,
+     "hasta": 36.7
+    },
+    {
+     "desde": 40.9,
+     "hasta": 41.3
+    },
+    {
+     "desde": 45.1,
+     "hasta": 45.6
+    },
+    {
+     "desde": 50.5,
+     "hasta": 51.0
+    },
+    {
+     "desde": 54.3,
+     "hasta": 54.8
+    },
+    {
+     "desde": 58.8,
+     "hasta": 59.8
+    }
+   ]
+  }
+ },
+ "m": {
+  "vistas": 4600000,
+  "likes": 575300,
+  "coment": 1611,
+  "compart": 87300,
+  "guard": 64162
+ },
+ "audio": {
+  "url": "https://vm.tiktok.com/YGWaDu4wU/",
+  "idioma": "es",
+  "modelo": "small",
+  "texto": "¿Por qué a veces duermes ocho horas y despiertas destruido y otras duerme seis y te levantas como nuevo? No es cuánto duermes, es en qué momento te agarra la alarma. Tu sueño no es una línea recta, es una montaña rusa que baja y sube cada hora y media. Arriba el sueño ligero, tu cerebro está casi despierto, abajo el sueño profundo, tu cerebro va tan lento que cuesta muchísimo sacarlo de ahí. Si la alarma suena cuando estás en el fondo, te despiertas con el cerebro a medio prender. Es como querer usar el celular mientras todavía se está prendiendo. Todo valento. Esa niebla se llama inercia del sueño y puede durar cerca de media hora, pero si suena cuando vas arriba, abres los ojos y ya estás despierto. Por eso, seis horas que terminan arriba pueden sentirse mejor que ocho que terminan en el fondo. Así que no te faltó sueño. La alarma te sacó del fondo. Y si te gusta descubrir cómo funciona tu cuerpo, sígueme para el próximo viaje.",
+  "segmentos": [
+   {
+    "inicio": 0.0,
+    "fin": 5.4,
+    "texto": "¿Por qué a veces duermes ocho horas y despiertas destruido y otras duerme seis y te levantas"
+   },
+   {
+    "inicio": 5.4,
+    "fin": 12.2,
+    "texto": "como nuevo? No es cuánto duermes, es en qué momento te agarra la alarma. Tu sueño no es"
+   },
+   {
+    "inicio": 12.2,
+    "fin": 16.4,
+    "texto": "una línea recta, es una montaña rusa que baja y sube cada hora y media."
+   },
+   {
+    "inicio": 17.0,
+    "fin": 22.7,
+    "texto": "Arriba el sueño ligero, tu cerebro está casi despierto, abajo el sueño profundo,"
+   },
+   {
+    "inicio": 23.1,
+    "fin": 26.5,
+    "texto": "tu cerebro va tan lento que cuesta muchísimo sacarlo de ahí."
+   },
+   {
+    "inicio": 26.5,
+    "fin": 31.4,
+    "texto": "Si la alarma suena cuando estás en el fondo, te despiertas con el cerebro a medio prender."
+   },
+   {
+    "inicio": 31.7,
+    "fin": 36.1,
+    "texto": "Es como querer usar el celular mientras todavía se está prendiendo. Todo valento."
+   },
+   {
+    "inicio": 36.6,
+    "fin": 40.8,
+    "texto": "Esa niebla se llama inercia del sueño y puede durar cerca de media hora,"
+   },
+   {
+    "inicio": 41.2,
+    "fin": 45.9,
+    "texto": "pero si suena cuando vas arriba, abres los ojos y ya estás despierto. Por eso,"
+   },
+   {
+    "inicio": 46.2,
+    "fin": 50.5,
+    "texto": "seis horas que terminan arriba pueden sentirse mejor que ocho que terminan en el fondo."
+   },
+   {
+    "inicio": 50.9,
+    "fin": 54.3,
+    "texto": "Así que no te faltó sueño. La alarma te sacó del fondo."
+   },
+   {
+    "inicio": 54.3,
+    "fin": 58.7,
+    "texto": "Y si te gusta descubrir cómo funciona tu cuerpo, sígueme para el próximo viaje."
+   }
+  ],
+  "descripcion": "¿Por qué duermes 8 horas y despiertas cansado? La culpa es del momento en que suena la alarma 😴 #sueño #dormir #ciclosdelsueño #curiosidades #cuerpohumano ",
+  "musica": "original sound - Detras de lo obvio – Detras de lo obvio"
+ }
+}

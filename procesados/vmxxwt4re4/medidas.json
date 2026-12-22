@@ -1,0 +1,849 @@
+{
+ "cortes": [
+  5.93,
+  33.83,
+  60.37,
+  64.13,
+  86.87,
+  109.67,
+  120.03,
+  140.77
+ ],
+ "n_cortes": 8,
+ "primer_corte_s": 5.93,
+ "cortes_por_10s": 0.49,
+ "plano_medio_s": 18.0,
+ "plano_mas_largo_s": 27.9,
+ "texto_pantalla": [
+  {
+   "desde": 0.0,
+   "hasta": 0.0,
+   "texto": "ASiSON LOS4DiAS / DE LA MENSTRUACION",
+   "zona": "arriba"
+  },
+  {
+   "desde": 0.5,
+   "hasta": 0.5,
+   "texto": "ASi SON LOS 4DiAS / DE LA MENSTRUACION",
+   "zona": "arriba"
+  },
+  {
+   "desde": 1.0,
+   "hasta": 5.5,
+   "texto": "ASi SON LOS 4 DiAS / DE LA MENSTRUACION",
+   "zona": "arriba"
+  },
+  {
+   "desde": 7.5,
+   "hasta": 9.0,
+   "texto": "CO",
+   "zona": "centro"
+  },
+  {
+   "desde": 10.0,
+   "hasta": 11.0,
+   "texto": "CO",
+   "zona": "centro"
+  },
+  {
+   "desde": 15.0,
+   "hasta": 15.0,
+   "texto": "SOPORTANDODOLOR / ENSILENCIO",
+   "zona": "centro"
+  },
+  {
+   "desde": 15.5,
+   "hasta": 17.0,
+   "texto": "SOPORTANDO DOLOR / ENSILENCIO",
+   "zona": "centro"
+  },
+  {
+   "desde": 18.0,
+   "hasta": 18.0,
+   "texto": "OG",
+   "zona": "arriba"
+  },
+  {
+   "desde": 18.5,
+   "hasta": 19.0,
+   "texto": "CO",
+   "zona": "centro"
+  },
+  {
+   "desde": 21.0,
+   "hasta": 21.5,
+   "texto": "CO",
+   "zona": "centro"
+  },
+  {
+   "desde": 23.0,
+   "hasta": 23.5,
+   "texto": "CO",
+   "zona": "centro"
+  },
+  {
+   "desde": 25.5,
+   "hasta": 25.5,
+   "texto": "CO ARTE",
+   "zona": "centro"
+  },
+  {
+   "desde": 26.0,
+   "hasta": 28.0,
+   "texto": "COMPARTE",
+   "zona": "centro"
+  },
+  {
+   "desde": 29.0,
+   "hasta": 29.0,
+   "texto": "URATORRES",
+   "zona": "centro"
+  },
+  {
+   "desde": 29.5,
+   "hasta": 29.5,
+   "texto": "LAURATORRES",
+   "zona": "centro"
+  },
+  {
+   "desde": 30.0,
+   "hasta": 33.5,
+   "texto": "LAURATORRES / PRIMEROSAUXILIOS",
+   "zona": "centro"
+  },
+  {
+   "desde": 34.0,
+   "hasta": 34.5,
+   "texto": "NOESDRAMA",
+   "zona": "centro"
+  },
+  {
+   "desde": 35.0,
+   "hasta": 35.0,
+   "texto": "NCNO ES DRAMA",
+   "zona": "centro"
+  },
+  {
+   "desde": 35.5,
+   "hasta": 35.5,
+   "texto": "NO ESEXAGERACION",
+   "zona": "centro"
+  },
+  {
+   "desde": 36.0,
+   "hasta": 36.0,
+   "texto": "NOESEXAGERACION",
+   "zona": "centro"
+  },
+  {
+   "desde": 41.5,
+   "hasta": 42.5,
+   "texto": "UN SUFRIMIENTO / QUEMUCHOSNOVEN",
+   "zona": "centro"
+  },
+  {
+   "desde": 43.0,
+   "hasta": 43.0,
+   "texto": "UNSUFRIMIENTO / QUEMUCHOSNOVEN",
+   "zona": "centro"
+  },
+  {
+   "desde": 43.5,
+   "hasta": 43.5,
+   "texto": "CO",
+   "zona": "centro"
+  },
+  {
+   "desde": 48.5,
+   "hasta": 48.5,
+   "texto": "DD",
+   "zona": "abajo"
+  },
+  {
+   "desde": 56.5,
+   "hasta": 56.5,
+   "texto": "TJO",
+   "zona": "abajo"
+  },
+  {
+   "desde": 57.5,
+   "hasta": 57.5,
+   "texto": "DIA1:",
+   "zona": "centro"
+  },
+  {
+   "desde": 58.0,
+   "hasta": 58.0,
+   "texto": "DiA 1:",
+   "zona": "centro"
+  },
+  {
+   "desde": 58.5,
+   "hasta": 58.5,
+   "texto": "DiA 1: / ELGOLPEMASFUERTE",
+   "zona": "centro"
+  },
+  {
+   "desde": 59.0,
+   "hasta": 59.0,
+   "texto": "DiA 1: / ELGOLPE MAS FUERTE",
+   "zona": "centro"
+  },
+  {
+   "desde": 59.5,
+   "hasta": 60.0,
+   "texto": "DiA 1: / ELGOLPEMASFUERTE",
+   "zona": "centro"
+  },
+  {
+   "desde": 60.5,
+   "hasta": 60.5,
+   "texto": "AAAA",
+   "zona": "arriba"
+  },
+  {
+   "desde": 61.0,
+   "hasta": 61.0,
+   "texto": "SAAA",
+   "zona": "arriba"
+  },
+  {
+   "desde": 61.5,
+   "hasta": 61.5,
+   "texto": "AAAA",
+   "zona": "arriba"
+  },
+  {
+   "desde": 62.0,
+   "hasta": 62.0,
+   "texto": "BAAA",
+   "zona": "arriba"
+  },
+  {
+   "desde": 64.5,
+   "hasta": 64.5,
+   "texto": "COLICOS INTENSOS / TJO",
+   "zona": "centro"
+  },
+  {
+   "desde": 65.0,
+   "hasta": 65.5,
+   "texto": "COLICOS INTENSOS",
+   "zona": "centro"
+  },
+  {
+   "desde": 66.0,
+   "hasta": 66.5,
+   "texto": "COLICOS INTENSOS / PRESION ABDOMINAL",
+   "zona": "centro"
+  },
+  {
+   "desde": 67.0,
+   "hasta": 68.0,
+   "texto": "COLICOS INTENSOS / PRESION ABDOMINAL / CANSANCIO EXTREMO",
+   "zona": "centro"
+  },
+  {
+   "desde": 69.5,
+   "hasta": 69.5,
+   "texto": "NAUSEAS",
+   "zona": "centro"
+  },
+  {
+   "desde": 70.0,
+   "hasta": 70.0,
+   "texto": "NAUSEAS / OMAREO",
+   "zona": "centro"
+  },
+  {
+   "desde": 70.5,
+   "hasta": 70.5,
+   "texto": "NAUSEAS / OMAREO / DCD",
+   "zona": "centro"
+  },
+  {
+   "desde": 72.0,
+   "hasta": 72.0,
+   "texto": "DCD",
+   "zona": "abajo"
+  },
+  {
+   "desde": 72.5,
+   "hasta": 73.0,
+   "texto": "PACIENCIA",
+   "zona": "centro"
+  },
+  {
+   "desde": 73.5,
+   "hasta": 74.0,
+   "texto": "COMPRENSION",
+   "zona": "centro"
+  },
+  {
+   "desde": 74.5,
+   "hasta": 74.5,
+   "texto": "VOZ SUAVE",
+   "zona": "centro"
+  },
+  {
+   "desde": 75.0,
+   "hasta": 75.0,
+   "texto": "VOZSUAVE",
+   "zona": "centro"
+  },
+  {
+   "desde": 75.5,
+   "hasta": 75.5,
+   "texto": "COMPANIA / VOZSUAVE",
+   "zona": "centro"
+  },
+  {
+   "desde": 76.0,
+   "hasta": 76.0,
+   "texto": "COMPANIA / DD",
+   "zona": "centro"
+  },
+  {
+   "desde": 76.5,
+   "hasta": 76.5,
+   "texto": "COMPAN",
+   "zona": "centro"
+  },
+  {
+   "desde": 77.5,
+   "hasta": 77.5,
+   "texto": "DCD",
+   "zona": "abajo"
+  },
+  {
+   "desde": 79.5,
+   "hasta": 79.5,
+   "texto": "DIA2: / CO",
+   "zona": "centro"
+  },
+  {
+   "desde": 80.0,
+   "hasta": 80.0,
+   "texto": "DiA 2:",
+   "zona": "centro"
+  },
+  {
+   "desde": 80.5,
+   "hasta": 80.5,
+   "texto": "DiA 2: / ELDOLORCONTINUA",
+   "zona": "centro"
+  },
+  {
+   "desde": 81.0,
+   "hasta": 81.0,
+   "texto": "DiA 2: / ELDOLOR CONTINUA",
+   "zona": "centro"
+  },
+  {
+   "desde": 81.5,
+   "hasta": 82.0,
+   "texto": "DiA 2: / ELDOLORCONTINUA",
+   "zona": "centro"
+  },
+  {
+   "desde": 82.5,
+   "hasta": 82.5,
+   "texto": "DiA 2: / EL DOLOR CONTINUA",
+   "zona": "centro"
+  },
+  {
+   "desde": 84.0,
+   "hasta": 84.0,
+   "texto": "DD",
+   "zona": "abajo"
+  },
+  {
+   "desde": 85.5,
+   "hasta": 85.5,
+   "texto": "O.D",
+   "zona": "abajo"
+  },
+  {
+   "desde": 86.0,
+   "hasta": 86.0,
+   "texto": "D.OED",
+   "zona": "abajo"
+  },
+  {
+   "desde": 91.0,
+   "hasta": 91.5,
+   "texto": "OFRECEAYUDAREAL",
+   "zona": "centro"
+  },
+  {
+   "desde": 92.0,
+   "hasta": 92.0,
+   "texto": "OFRECEAYUDAREAL / DCD",
+   "zona": "centro"
+  },
+  {
+   "desde": 92.5,
+   "hasta": 92.5,
+   "texto": "BFSECTAAYUEAPREAL",
+   "zona": "centro"
+  },
+  {
+   "desde": 93.0,
+   "hasta": 94.0,
+   "texto": "RESPETASUESPACIO",
+   "zona": "centro"
+  },
+  {
+   "desde": 94.5,
+   "hasta": 94.5,
+   "texto": "PREGUNTA / QUENECESITAS?",
+   "zona": "centro"
+  },
+  {
+   "desde": 95.0,
+   "hasta": 95.0,
+   "texto": "PREGUNTA / EQUE NECESITAS?",
+   "zona": "centro"
+  },
+  {
+   "desde": 95.5,
+   "hasta": 95.5,
+   "texto": "PREGUNTA / EQUENECESITAS?",
+   "zona": "centro"
+  },
+  {
+   "desde": 96.0,
+   "hasta": 96.0,
+   "texto": "PREGUNTA / QUENECESITAS?",
+   "zona": "centro"
+  },
+  {
+   "desde": 96.5,
+   "hasta": 96.5,
+   "texto": "NO BROMEES",
+   "zona": "centro"
+  },
+  {
+   "desde": 97.0,
+   "hasta": 97.0,
+   "texto": "NOBROMEES",
+   "zona": "centro"
+  },
+  {
+   "desde": 97.5,
+   "hasta": 97.5,
+   "texto": "NO CUESTIONES / SU ANIMO / D.CD",
+   "zona": "centro"
+  },
+  {
+   "desde": 98.0,
+   "hasta": 98.0,
+   "texto": "NO CUESTIONES / SU ANIMO",
+   "zona": "centro"
+  },
+  {
+   "desde": 98.5,
+   "hasta": 98.5,
+   "texto": "NOCUESTIONES / SU ANIMO",
+   "zona": "centro"
+  },
+  {
+   "desde": 99.0,
+   "hasta": 99.0,
+   "texto": "NO CUESTIONES / SU ANIMO",
+   "zona": "centro"
+  },
+  {
+   "desde": 99.5,
+   "hasta": 99.5,
+   "texto": "DiA3:",
+   "zona": "centro"
+  },
+  {
+   "desde": 100.0,
+   "hasta": 100.5,
+   "texto": "DiA 3:",
+   "zona": "centro"
+  },
+  {
+   "desde": 101.0,
+   "hasta": 102.5,
+   "texto": "DiA 3: / ELCUERPOEMPIEZA / A SOLTAR",
+   "zona": "centro"
+  },
+  {
+   "desde": 104.0,
+   "hasta": 104.0,
+   "texto": "DD",
+   "zona": "abajo"
+  },
+  {
+   "desde": 105.5,
+   "hasta": 105.5,
+   "texto": "DD",
+   "zona": "abajo"
+  },
+  {
+   "desde": 106.5,
+   "hasta": 106.5,
+   "texto": "OD",
+   "zona": "abajo"
+  },
+  {
+   "desde": 110.5,
+   "hasta": 110.5,
+   "texto": "CO",
+   "zona": "centro"
+  },
+  {
+   "desde": 111.0,
+   "hasta": 111.5,
+   "texto": "ESCUCHA",
+   "zona": "centro"
+  },
+  {
+   "desde": 112.0,
+   "hasta": 112.5,
+   "texto": "VALIDA",
+   "zona": "centro"
+  },
+  {
+   "desde": 113.0,
+   "hasta": 113.0,
+   "texto": "ACOMPANA",
+   "zona": "centro"
+  },
+  {
+   "desde": 113.5,
+   "hasta": 113.5,
+   "texto": "ACOMPANA / OD",
+   "zona": "abajo"
+  },
+  {
+   "desde": 114.0,
+   "hasta": 114.0,
+   "texto": "DTmD",
+   "zona": "abajo"
+  },
+  {
+   "desde": 117.0,
+   "hasta": 117.5,
+   "texto": "DiA 4:",
+   "zona": "centro"
+  },
+  {
+   "desde": 118.0,
+   "hasta": 119.5,
+   "texto": "DiA 4: / CIERREYCANSANCIO",
+   "zona": "centro"
+  },
+  {
+   "desde": 122.5,
+   "hasta": 122.5,
+   "texto": "CO",
+   "zona": "centro"
+  },
+  {
+   "desde": 129.0,
+   "hasta": 129.0,
+   "texto": "0D",
+   "zona": "abajo"
+  },
+  {
+   "desde": 131.5,
+   "hasta": 131.5,
+   "texto": "OD",
+   "zona": "abajo"
+  },
+  {
+   "desde": 135.5,
+   "hasta": 135.5,
+   "texto": "PARA MUCHAS MUJERES / DURA4DIAS",
+   "zona": "centro"
+  },
+  {
+   "desde": 136.0,
+   "hasta": 136.0,
+   "texto": "PARA MUCHAS MUJERES / CO DURA4DIAS",
+   "zona": "centro"
+  },
+  {
+   "desde": 136.5,
+   "hasta": 137.0,
+   "texto": "PARA MUCHAS MUJERES / DURA4DIAS",
+   "zona": "centro"
+  },
+  {
+   "desde": 137.5,
+   "hasta": 137.5,
+   "texto": "PARAOTRAS,MAS",
+   "zona": "centro"
+  },
+  {
+   "desde": 138.0,
+   "hasta": 139.0,
+   "texto": "PARA OTRAS, MAS",
+   "zona": "centro"
+  },
+  {
+   "desde": 139.5,
+   "hasta": 139.5,
+   "texto": "PAPA OTRAS,MAS",
+   "zona": "centro"
+  },
+  {
+   "desde": 141.0,
+   "hasta": 141.0,
+   "texto": "LA MENSTRUACION",
+   "zona": "centro"
+  },
+  {
+   "desde": 141.5,
+   "hasta": 142.0,
+   "texto": "LA MENSTRUACION / NO ESESCANDALO",
+   "zona": "centro"
+  },
+  {
+   "desde": 142.5,
+   "hasta": 142.5,
+   "texto": "LA MENSTRUACION / NO ES ESCANDALO",
+   "zona": "centro"
+  },
+  {
+   "desde": 143.0,
+   "hasta": 144.0,
+   "texto": "LA MENSTRUACION / NOESEXAGERACION",
+   "zona": "centro"
+  },
+  {
+   "desde": 148.5,
+   "hasta": 148.5,
+   "texto": "60",
+   "zona": "arriba"
+  },
+  {
+   "desde": 151.5,
+   "hasta": 151.5,
+   "texto": "DMDAPT / OD",
+   "zona": "abajo"
+  },
+  {
+   "desde": 152.0,
+   "hasta": 154.5,
+   "texto": "COMPARTE",
+   "zona": "centro"
+  },
+  {
+   "desde": 155.0,
+   "hasta": 155.0,
+   "texto": "DO",
+   "zona": "arriba"
+  },
+  {
+   "desde": 157.5,
+   "hasta": 157.5,
+   "texto": "60",
+   "zona": "arriba"
+  },
+  {
+   "desde": 158.5,
+   "hasta": 158.5,
+   "texto": "OCD",
+   "zona": "abajo"
+  },
+  {
+   "desde": 159.0,
+   "hasta": 159.0,
+   "texto": "DO / CO",
+   "zona": "centro"
+  },
+  {
+   "desde": 160.0,
+   "hasta": 160.0,
+   "texto": "CO",
+   "zona": "centro"
+  }
+ ],
+ "primer_texto_s": 0.0,
+ "texto_gancho": "ASiSON LOS4DiAS / DE LA MENSTRUACION | ASi SON LOS 4DiAS / DE LA MENSTRUACION | ASi SON LOS 4 DiAS / DE LA MENSTRUACION",
+ "palabras_texto_gancho": 20,
+ "pct_tiempo_con_texto": 54,
+ "habla": {
+  "hay_voz": true,
+  "primera_palabra_s": 0.0,
+  "palabras": 346,
+  "palabras_por_seg": 2.14,
+  "palabras_por_seg_hablando": 2.61,
+  "palabras_primeros_3s": 8,
+  "frase_primeros_3s": "Así son los cuatro días de la menstruación,"
+ },
+ "volumen": {
+  "integrado_lufs": -10.2,
+  "por_segundo": [
+   -42.5,
+   -9.3,
+   -11.2,
+   -12.7,
+   -9.7,
+   -21.1,
+   -9.9,
+   -9.9,
+   -16.5,
+   -9.4,
+   -12.9,
+   -8.8,
+   -10.6,
+   -14.7,
+   -11.8,
+   -10.6,
+   -10.3,
+   -17.5,
+   -9.8,
+   -9.8,
+   -9.4,
+   -9.5,
+   -12.7,
+   -8.6,
+   -11.3,
+   -14.4,
+   -9.9,
+   -14.8,
+   -13.3,
+   -10.1,
+   -12.0,
+   -13.7,
+   -8.1,
+   -13.8,
+   -11.1,
+   -11.3,
+   -20.5,
+   -8.6,
+   -9.6,
+   -9.0,
+   -13.8,
+   -8.9,
+   -12.4,
+   -12.2,
+   -10.3,
+   -11.8,
+   -14.8,
+   -11.8,
+   -9.8,
+   -10.5,
+   -12.5,
+   -10.8,
+   -14.0,
+   -19.1,
+   -8.5,
+   -14.2,
+   -10.7,
+   -18.5,
+   -13.6,
+   -10.3,
+   -16.7,
+   -9.6,
+   -9.8,
+   -12.7,
+   -13.7,
+   -11.5,
+   -10.5,
+   -11.2,
+   -12.6,
+   -8.1,
+   -16.1,
+   -16.1,
+   -21.5,
+   -12.0,
+   -12.4,
+   -12.7,
+   -17.1,
+   -9.6,
+   -12.1,
+   -18.4,
+   -14.8,
+   -12.3,
+   -13.8,
+   -9.6,
+   -14.3,
+   -11.5,
+   -21.6,
+   -7.4,
+   -8.6,
+   -14.5,
+   -18.7,
+   -8.9,
+   -13.9,
+   -11.9,
+   -13.3,
+   -13.4,
+   -14.8,
+   -10.3,
+   -11.2,
+   -19.2,
+   -16.9,
+   -8.6,
+   -17.1,
+   -14.1,
+   -11.0,
+   -10.8,
+   -15.8,
+   -9.7,
+   -10.5,
+   -15.4,
+   -17.6,
+   -14.0,
+   -12.2,
+   -16.8,
+   -9.8,
+   -9.6,
+   -25.0,
+   -14.3,
+   -16.9,
+   -18.6,
+   -10.8,
+   -12.6,
+   -8.9,
+   -9.1,
+   -14.5,
+   -9.0,
+   -14.3,
+   -14.6,
+   -14.8,
+   -14.6,
+   -12.2,
+   -10.1,
+   -10.1,
+   -17.8,
+   -11.9,
+   -13.1,
+   -8.5,
+   -13.2,
+   -10.8,
+   -12.1,
+   -16.4,
+   -8.3,
+   -9.0,
+   -10.1,
+   -15.2,
+   -9.4,
+   -14.8,
+   -9.4,
+   -17.2,
+   -11.7,
+   -8.7,
+   -12.8,
+   -18.3,
+   -12.7,
+   -9.1,
+   -11.3,
+   -11.6,
+   -14.4,
+   -9.7,
+   -10.0,
+   -10.7,
+   -11.6,
+   -26.2
+  ],
+  "silencios": []
+ }
+}

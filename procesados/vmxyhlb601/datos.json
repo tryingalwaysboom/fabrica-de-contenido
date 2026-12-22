@@ -1,0 +1,237 @@
+{
+ "id": "vmxyhlb601",
+ "url": "https://vm.tiktok.com/YGWaDdaNu/",
+ "tiktok_id": "7630851169212058902",
+ "titulo": "México ha enfrentado a casi todas las grandes potencias del mundo? #méxico #españa #francia",
+ "cuenta": "@mundocompacto20",
+ "duracion": 78.0,
+ "ancho": 1080,
+ "alto": 1920,
+ "frames": 263,
+ "paso": 0.3,
+ "hojas": [
+  {
+   "file": "hoja-01.jpg",
+   "desde": 0.0,
+   "hasta": 4.5
+  },
+  {
+   "file": "hoja-02.jpg",
+   "desde": 4.8,
+   "hasta": 9.3
+  },
+  {
+   "file": "hoja-03.jpg",
+   "desde": 9.6,
+   "hasta": 14.1
+  },
+  {
+   "file": "hoja-04.jpg",
+   "desde": 14.4,
+   "hasta": 18.9
+  },
+  {
+   "file": "hoja-05.jpg",
+   "desde": 19.2,
+   "hasta": 23.7
+  },
+  {
+   "file": "hoja-06.jpg",
+   "desde": 24.0,
+   "hasta": 28.5
+  },
+  {
+   "file": "hoja-07.jpg",
+   "desde": 28.8,
+   "hasta": 33.3
+  },
+  {
+   "file": "hoja-08.jpg",
+   "desde": 33.6,
+   "hasta": 38.1
+  },
+  {
+   "file": "hoja-09.jpg",
+   "desde": 38.4,
+   "hasta": 42.9
+  },
+  {
+   "file": "hoja-10.jpg",
+   "desde": 43.2,
+   "hasta": 47.7
+  },
+  {
+   "file": "hoja-11.jpg",
+   "desde": 48.0,
+   "hasta": 52.5
+  },
+  {
+   "file": "hoja-12.jpg",
+   "desde": 52.8,
+   "hasta": 57.3
+  },
+  {
+   "file": "hoja-13.jpg",
+   "desde": 57.6,
+   "hasta": 62.1
+  },
+  {
+   "file": "hoja-14.jpg",
+   "desde": 62.4,
+   "hasta": 66.9
+  },
+  {
+   "file": "hoja-15.jpg",
+   "desde": 67.2,
+   "hasta": 71.7
+  },
+  {
+   "file": "hoja-16.jpg",
+   "desde": 72.0,
+   "hasta": 76.5
+  },
+  {
+   "file": "hoja-17.jpg",
+   "desde": 76.8,
+   "hasta": 78.6
+  }
+ ],
+ "portada": "portada.jpg",
+ "m": {
+  "vistas": 4700000,
+  "likes": 161900,
+  "coment": 2908,
+  "compart": 22000,
+  "guard": 17333
+ },
+ "audio": {
+  "url": "https://vm.tiktok.com/YGWaDdaNu/",
+  "idioma": "es",
+  "modelo": "small",
+  "texto": "México es el único país de América Latina que ha enfrentado casi a todas las grandes potencias del mundo. Después de permitir que México obtuviera su independencia, España intentó recuperar este territorio, lanzando varios intentos de reconquista, pero todos fracasaron. Luego vino Estados Unidos. En la invasión de México por parte de Estados Unidos, México perdió casi la mitad de su territorio a manos de este país. Cuando México luchaba por recuperarse, Francia invadió en 1862, intentando imponer un imperio europeo en suelo mexicano. Pero los franceses no vinieron solos. México también tuvo que enfrentarse al cuerpo de ejército belga. Arregimientos argelinos, soldados austro-húngaros, incluso tropas polacas. Finalmente, durante la Segunda Guerra Mundial, México luchó contra el Imperio de Japón al enviar al escuadrón 201 para participar en la campaña de liberación de Filipinas. En poco más de un siglo, México se enfrentó a ejércitos de al menos nueve países diferentes, luchó contra invasión tras invasión y sobrevivió a todas las guerras.",
+  "segmentos": [
+   {
+    "inicio": 0.0,
+    "fin": 2.7,
+    "texto": "México es el único país de América Latina"
+   },
+   {
+    "inicio": 2.7,
+    "fin": 6.8,
+    "texto": "que ha enfrentado casi a todas las grandes potencias del mundo."
+   },
+   {
+    "inicio": 6.8,
+    "fin": 10.2,
+    "texto": "Después de permitir que México obtuviera su independencia,"
+   },
+   {
+    "inicio": 10.2,
+    "fin": 13.0,
+    "texto": "España intentó recuperar este territorio,"
+   },
+   {
+    "inicio": 13.0,
+    "fin": 17.8,
+    "texto": "lanzando varios intentos de reconquista, pero todos fracasaron."
+   },
+   {
+    "inicio": 17.8,
+    "fin": 19.8,
+    "texto": "Luego vino Estados Unidos."
+   },
+   {
+    "inicio": 19.8,
+    "fin": 23.1,
+    "texto": "En la invasión de México por parte de Estados Unidos,"
+   },
+   {
+    "inicio": 23.1,
+    "fin": 26.2,
+    "texto": "México perdió casi la mitad de su territorio"
+   },
+   {
+    "inicio": 26.2,
+    "fin": 28.1,
+    "texto": "a manos de este país."
+   },
+   {
+    "inicio": 28.2,
+    "fin": 31.0,
+    "texto": "Cuando México luchaba por recuperarse,"
+   },
+   {
+    "inicio": 31.0,
+    "fin": 34.8,
+    "texto": "Francia invadió en 1862,"
+   },
+   {
+    "inicio": 34.8,
+    "fin": 38.5,
+    "texto": "intentando imponer un imperio europeo en suelo mexicano."
+   },
+   {
+    "inicio": 38.5,
+    "fin": 41.0,
+    "texto": "Pero los franceses no vinieron solos."
+   },
+   {
+    "inicio": 41.0,
+    "fin": 45.0,
+    "texto": "México también tuvo que enfrentarse al cuerpo de ejército belga."
+   },
+   {
+    "inicio": 45.0,
+    "fin": 48.7,
+    "texto": "Arregimientos argelinos, soldados austro-húngaros,"
+   },
+   {
+    "inicio": 48.7,
+    "fin": 50.8,
+    "texto": "incluso tropas polacas."
+   },
+   {
+    "inicio": 50.8,
+    "fin": 54.0,
+    "texto": "Finalmente, durante la Segunda Guerra Mundial,"
+   },
+   {
+    "inicio": 54.0,
+    "fin": 56.4,
+    "texto": "México luchó contra el Imperio de Japón"
+   },
+   {
+    "inicio": 56.5,
+    "fin": 59.3,
+    "texto": "al enviar al escuadrón 201"
+   },
+   {
+    "inicio": 59.3,
+    "fin": 63.6,
+    "texto": "para participar en la campaña de liberación de Filipinas."
+   },
+   {
+    "inicio": 63.6,
+    "fin": 65.4,
+    "texto": "En poco más de un siglo,"
+   },
+   {
+    "inicio": 65.4,
+    "fin": 70.0,
+    "texto": "México se enfrentó a ejércitos de al menos nueve países diferentes,"
+   },
+   {
+    "inicio": 70.0,
+    "fin": 72.6,
+    "texto": "luchó contra invasión tras invasión"
+   },
+   {
+    "inicio": 72.6,
+    "fin": 74.8,
+    "texto": "y sobrevivió a todas las guerras."
+   }
+  ],
+  "descripcion": "México ha enfrentado a casi todas las grandes potencias del mundo? #méxico #españa #francia ",
+  "musica": "original sound – mundocompacto20"
+ }
+}

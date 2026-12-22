@@ -1,0 +1,4064 @@
+{
+ "cortes": [
+  3.27,
+  13.33,
+  24.47,
+  38.63,
+  39.63,
+  45.33,
+  60.83,
+  62.07,
+  85.03,
+  87.2,
+  89.13,
+  97.6,
+  128.8,
+  149.0,
+  209.5,
+  213.27,
+  233.13,
+  239.17,
+  243.5,
+  248.4,
+  253.37,
+  256.83,
+  258.3,
+  270.77,
+  274.2,
+  286.6,
+  290.5,
+  300.23,
+  304.23,
+  308.7,
+  313.23,
+  316.97
+ ],
+ "n_cortes": 32,
+ "primer_corte_s": 3.27,
+ "cortes_por_10s": 0.99,
+ "plano_medio_s": 9.79,
+ "plano_mas_largo_s": 60.5,
+ "texto_pantalla": [
+  {
+   "desde": 0.0,
+   "hasta": 0.0,
+   "texto": "Esta",
+   "zona": "arriba"
+  },
+  {
+   "desde": 0.5,
+   "hasta": 0.5,
+   "texto": "Esta nina de un ano",
+   "zona": "arriba"
+  },
+  {
+   "desde": 1.0,
+   "hasta": 1.0,
+   "texto": "medio",
+   "zona": "arriba"
+  },
+  {
+   "desde": 1.5,
+   "hasta": 1.5,
+   "texto": "medio dayo a un",
+   "zona": "arriba"
+  },
+  {
+   "desde": 2.0,
+   "hasta": 2.0,
+   "texto": "medio dayo a un / pozo del",
+   "zona": "arriba"
+  },
+  {
+   "desde": 2.5,
+   "hasta": 2.5,
+   "texto": "ancho de un",
+   "zona": "arriba"
+  },
+  {
+   "desde": 3.0,
+   "hasta": 3.0,
+   "texto": "ancho de un plato. / 20cm",
+   "zona": "arriba"
+  },
+  {
+   "desde": 3.5,
+   "hasta": 3.5,
+   "texto": "Durante dos / EN VIVO / MIDLAND,TEXAS",
+   "zona": "centro"
+  },
+  {
+   "desde": 4.0,
+   "hasta": 4.0,
+   "texto": "ENVIVO / Durante dos dias y / medio, / MIDLAND,TEXAS / ENVIVO / MIL 58 horas / ENVIVO / ENVIVO / MIDLAND,TEXAS",
+   "zona": "centro"
+  },
+  {
+   "desde": 4.5,
+   "hasta": 4.5,
+   "texto": "ENVIVO ENVIVO / MIDLAND,TEXAS MIDLAND,TEXAS / Durante dos dias / medio, todo ENVIVO / MIDLAND,TEXAS MIDLAND,TEXAS / ENVIVO ENVIVO / MIDLAND,TEXAS MIDLAND,TEXAS / 58horas / ENVIVO ENVIVO / MIDLAND,TEXAS MIDLAND,TEXAS / ENVIVO ENVIVO",
+   "zona": "centro"
+  },
+  {
+   "desde": 5.0,
+   "hasta": 5.0,
+   "texto": "DNVINO Estados ENVVO / MIDLAND,TEXAS MIDLAND,TEXAS / INVIVO ENVIVO ENVINO / MIDLAND,TEXAS MIDLAND,TEXAS / DNVIVO DNVIVO OAIANE / MIDLAND,TEXAS MIDLAND,TEXAS MIDLAND,TEXAS / ENVIVO 58horas / ENVIVO / MIDLAND,TEXAS MIDLAND,TEXAS MIDLAND,TEXAS / OMAKI· ENVIVO -ENVIVO / MIDLAND,TEXAS MIDLAND,TEXAS",
+   "zona": "centro"
+  },
+  {
+   "desde": 5.5,
+   "hasta": 5.5,
+   "texto": "Estados Unidos se / quedo / MIDLAND,TEXAS MIDLAND,TEXAS MIDLAND,TEXAS / OAIANE· ENVIVO ENVIVO / MIDLAND,TEXAS MIDLAND,TEXAS / ENVIVO +ENVIVO OAIAN3· / MIDLAND,TEXAS MIDLAND,TEXAS MIDLAND,TEXAS / OAIAN3· 58horas / ENVIVO / MIDLAND,TEXAS MIDLAND,TEXAS MIDLAND,TEXAS / ENVIVO ENVIVO ENVIVO / MIDL",
+   "zona": "centro"
+  },
+  {
+   "desde": 6.0,
+   "hasta": 6.0,
+   "texto": "la / MIDLAND,TEXAS MIDLAND,TEXAS MIDLAND,TEXAS / ENVIVO ENVIVO ENVIVO / MIDLAND,TEXAS MIDLAND,TEXAS MIDLAND,TEXAS / ENVIVO +ENVIVO / MIDLAND,TEXAS MIDLAND,TEXAS MIDLAND,TEXAS / OAIANE· 58horas / ENVIVO / MIDLAND,TEXAS MIDLAND,TEXAS / ENVIVO ENVIVO ENVIVO / MIDL",
+   "zona": "centro"
+  },
+  {
+   "desde": 6.5,
+   "hasta": 6.5,
+   "texto": "ala tele,esperando. / MIDLAND,TEXAS MIDLAND,TEXAS MIDLAND,TEXAS / OAIANZ· ENVIVO ENVIVO / MIDLAND,TEXAS MIDLAND,TEXAS MIDLAND,TEXAS / QAIANG· +ENVIVO ONIAN3· / MIDLAND,TEXAS MIDLAND,TEXAS MIDLAND,TEXAS / OAIANE- 58horas / ENVIVO / MIDLAND,TEXAS MIDLAND,TEXAS MIDLAND,TEXAS / ENVIVO ENVIVO ENVIVO / MIDL",
+   "zona": "centro"
+  },
+  {
+   "desde": 7.0,
+   "hasta": 7.0,
+   "texto": "ala tele,esperando. / MIDLAND,TEXAS MIDLAND,TEXAS MIDLAND,TEXAS / OAIANZ· ENVIVO ENVIVO / MIDLAND,TEXAS MIDLAND,TEXAS MIDLAND,TEXAS / DNVIVO +ENVIVO OAIAN3· / MIDLAND,TEXAS MIDLAND,TEXAS MIDLAND,TEXAS / OAIANE- 58horas / ENVIVO / MIDLAND,TEXAS MIDLAND,TEXAS MIDLAND,TEXAS / ENVIVO ENVIVO ENVIVO / MIDL",
+   "zona": "centro"
+  },
+  {
+   "desde": 7.5,
+   "hasta": 7.5,
+   "texto": "Para sacarla,",
+   "zona": "arriba"
+  },
+  {
+   "desde": 8.0,
+   "hasta": 8.0,
+   "texto": "Para sacarla, tuvieron / onb",
+   "zona": "arriba"
+  },
+  {
+   "desde": 8.5,
+   "hasta": 8.5,
+   "texto": "atravesar",
+   "zona": "arriba"
+  },
+  {
+   "desde": 9.0,
+   "hasta": 9.0,
+   "texto": "atravesar roca solida,",
+   "zona": "arriba"
+  },
+  {
+   "desde": 9.5,
+   "hasta": 10.0,
+   "texto": "centimetro / +1cm",
+   "zona": "centro"
+  },
+  {
+   "desde": 10.5,
+   "hasta": 11.0,
+   "texto": "centimetro a / centimetro. / +1cm",
+   "zona": "arriba"
+  },
+  {
+   "desde": 11.5,
+   "hasta": 11.5,
+   "texto": "Estaes",
+   "zona": "arriba"
+  },
+  {
+   "desde": 12.0,
+   "hasta": 12.0,
+   "texto": "Esta es la historia",
+   "zona": "arriba"
+  },
+  {
+   "desde": 12.5,
+   "hasta": 13.0,
+   "texto": "Jessica. / Baby Jessica / MIDLAND,TEXAS·1987",
+   "zona": "centro"
+  },
+  {
+   "desde": 13.5,
+   "hasta": 14.0,
+   "texto": "Midland, Texas, / MIDLAND / CITYLIMIT",
+   "zona": "centro"
+  },
+  {
+   "desde": 14.5,
+   "hasta": 14.5,
+   "texto": "novecientos / 1987 / MIDLAND,TEXAS / MIDLAND / CITYLIMIT",
+   "zona": "centro"
+  },
+  {
+   "desde": 15.0,
+   "hasta": 15.0,
+   "texto": "novecientos ochenta / 1987 / MIDLAND,TEXAS / MIDLAND / CITYLIMIT",
+   "zona": "centro"
+  },
+  {
+   "desde": 15.5,
+   "hasta": 15.5,
+   "texto": "novecientos ochenta / siete. / 1987 / MIDLAND,TEXAS / MIDLAND / CITYLIMIT",
+   "zona": "centro"
+  },
+  {
+   "desde": 16.0,
+   "hasta": 16.0,
+   "texto": "Un pueblo de / IIDLAND / CITYLIMIT",
+   "zona": "centro"
+  },
+  {
+   "desde": 16.5,
+   "hasta": 16.5,
+   "texto": "petroleo, / AND / LIMIT",
+   "zona": "centro"
+  },
+  {
+   "desde": 17.0,
+   "hasta": 17.0,
+   "texto": "petroleo,en",
+   "zona": "arriba"
+  },
+  {
+   "desde": 17.5,
+   "hasta": 17.5,
+   "texto": "petroleo,len medio / del",
+   "zona": "arriba"
+  },
+  {
+   "desde": 18.0,
+   "hasta": 18.0,
+   "texto": "desierto.",
+   "zona": "arriba"
+  },
+  {
+   "desde": 18.5,
+   "hasta": 18.5,
+   "texto": "Ese ano",
+   "zona": "arriba"
+  },
+  {
+   "desde": 19.0,
+   "hasta": 19.0,
+   "texto": "Ese ano el precio del / PRECIO DELBARRIL / $30 / 1985 1986",
+   "zona": "centro"
+  },
+  {
+   "desde": 19.5,
+   "hasta": 19.5,
+   "texto": "se / PRECIO DELBARRIL / $30 / 1985 1986",
+   "zona": "centro"
+  },
+  {
+   "desde": 20.0,
+   "hasta": 20.5,
+   "texto": "se habia desplomado, / PRECIO DELBARRIL / $30 / $10 / 1985 1986",
+   "zona": "centro"
+  },
+  {
+   "desde": 21.0,
+   "hasta": 21.0,
+   "texto": "hombres del / PRECIO DELBARR / $30",
+   "zona": "arriba"
+  },
+  {
+   "desde": 21.5,
+   "hasta": 21.5,
+   "texto": "hombres del pueblo / se habian",
+   "zona": "arriba"
+  },
+  {
+   "desde": 22.0,
+   "hasta": 22.0,
+   "texto": "quedado",
+   "zona": "arriba"
+  },
+  {
+   "desde": 22.5,
+   "hasta": 22.5,
+   "texto": "quedado sin trabajo.",
+   "zona": "arriba"
+  },
+  {
+   "desde": 23.0,
+   "hasta": 23.0,
+   "texto": "Recuerda",
+   "zona": "arriba"
+  },
+  {
+   "desde": 23.5,
+   "hasta": 23.5,
+   "texto": "Recuerda eso, / porque",
+   "zona": "arriba"
+  },
+  {
+   "desde": 24.0,
+   "hasta": 24.0,
+   "texto": "importar.",
+   "zona": "arriba"
+  },
+  {
+   "desde": 24.5,
+   "hasta": 24.5,
+   "texto": "Miercoles / OCTUBRE1987 / 14 / MIERCOLES",
+   "zona": "centro"
+  },
+  {
+   "desde": 25.0,
+   "hasta": 25.0,
+   "texto": "Miercoles catorce de / OCTUBRE1987 / 14 / MIERCOLES",
+   "zona": "centro"
+  },
+  {
+   "desde": 25.5,
+   "hasta": 25.5,
+   "texto": "por / OCTUBRE1987 / 14 / MIERCOLES",
+   "zona": "centro"
+  },
+  {
+   "desde": 26.0,
+   "hasta": 26.0,
+   "texto": "por la manana. / OCTUBRE1987 / 14 / MIERCOLES",
+   "zona": "centro"
+  },
+  {
+   "desde": 26.5,
+   "hasta": 26.5,
+   "texto": "patio",
+   "zona": "arriba"
+  },
+  {
+   "desde": 27.0,
+   "hasta": 27.0,
+   "texto": "En elpatio de una / casa,",
+   "zona": "arriba"
+  },
+  {
+   "desde": 27.5,
+   "hasta": 27.5,
+   "texto": "soun / all / llr",
+   "zona": "centro"
+  },
+  {
+   "desde": 28.0,
+   "hasta": 28.0,
+   "texto": "sinnpt juegan.",
+   "zona": "arriba"
+  },
+  {
+   "desde": 28.5,
+   "hasta": 28.5,
+   "texto": "a duena",
+   "zona": "arriba"
+  },
+  {
+   "desde": 29.0,
+   "hasta": 29.0,
+   "texto": "La duena de la casa / cuidaba",
+   "zona": "arriba"
+  },
+  {
+   "desde": 29.5,
+   "hasta": 29.5,
+   "texto": "ninos,",
+   "zona": "arriba"
+  },
+  {
+   "desde": 30.0,
+   "hasta": 30.0,
+   "texto": "ninos,y entre",
+   "zona": "arriba"
+  },
+  {
+   "desde": 30.5,
+   "hasta": 30.5,
+   "texto": "ninos,y entre ellos / estaba",
+   "zona": "arriba"
+  },
+  {
+   "desde": 31.0,
+   "hasta": 31.0,
+   "texto": "sobrina: / ll",
+   "zona": "centro"
+  },
+  {
+   "desde": 31.5,
+   "hasta": 31.5,
+   "texto": "sobrina: Jessica / Jessica / 18 meses",
+   "zona": "centro"
+  },
+  {
+   "desde": 32.0,
+   "hasta": 32.0,
+   "texto": "sobrina: Jessica / McClure, / dhll / Jessica / 18meses",
+   "zona": "centro"
+  },
+  {
+   "desde": 32.5,
+   "hasta": 32.5,
+   "texto": "dieciocho / Jessica / 18meses",
+   "zona": "centro"
+  },
+  {
+   "desde": 33.0,
+   "hasta": 33.0,
+   "texto": "dieciocho meses. / Jessica / 18meses",
+   "zona": "centro"
+  },
+  {
+   "desde": 33.5,
+   "hasta": 33.5,
+   "texto": "Su / hllr / Jessica / 18 meses",
+   "zona": "centro"
+  },
+  {
+   "desde": 34.0,
+   "hasta": 34.0,
+   "texto": "Su mama, / hll / Mi",
+   "zona": "centro"
+  },
+  {
+   "desde": 34.5,
+   "hasta": 34.5,
+   "texto": "Su mama, Cissy, / hll",
+   "zona": "arriba"
+  },
+  {
+   "desde": 35.0,
+   "hasta": 35.0,
+   "texto": "Su mama, Cissy / tenia apenas",
+   "zona": "arriba"
+  },
+  {
+   "desde": 35.5,
+   "hasta": 35.5,
+   "texto": "diecisiete / Cissy, su mama / 17anos",
+   "zona": "centro"
+  },
+  {
+   "desde": 36.0,
+   "hasta": 36.0,
+   "texto": "diecisiete anos. / Cissy, su mama / 17anos",
+   "zona": "centro"
+  },
+  {
+   "desde": 36.5,
+   "hasta": 36.5,
+   "texto": "el",
+   "zona": "arriba"
+  },
+  {
+   "desde": 37.0,
+   "hasta": 37.0,
+   "texto": "Suena ell telefono,",
+   "zona": "arriba"
+  },
+  {
+   "desde": 37.5,
+   "hasta": 37.5,
+   "texto": "Suena el telefono, / Cissy",
+   "zona": "arriba"
+  },
+  {
+   "desde": 38.0,
+   "hasta": 38.0,
+   "texto": "entra a contestar.",
+   "zona": "arriba"
+  },
+  {
+   "desde": 38.5,
+   "hasta": 38.5,
+   "texto": "Fueron",
+   "zona": "arriba"
+  },
+  {
+   "desde": 39.0,
+   "hasta": 39.0,
+   "texto": "Fueron unos minutos.",
+   "zona": "arriba"
+  },
+  {
+   "desde": 39.5,
+   "hasta": 39.5,
+   "texto": "Cuando",
+   "zona": "arriba"
+  },
+  {
+   "desde": 40.0,
+   "hasta": 40.0,
+   "texto": "Cuando sale, / 017",
+   "zona": "centro"
+  },
+  {
+   "desde": 40.5,
+   "hasta": 40.5,
+   "texto": "war Jessica",
+   "zona": "arriba"
+  },
+  {
+   "desde": 41.0,
+   "hasta": 41.0,
+   "texto": "esta.",
+   "zona": "arriba"
+  },
+  {
+   "desde": 41.5,
+   "hasta": 41.5,
+   "texto": "Escondido",
+   "zona": "arriba"
+  },
+  {
+   "desde": 42.0,
+   "hasta": 42.0,
+   "texto": "MVM / Escondido entre el",
+   "zona": "arriba"
+  },
+  {
+   "desde": 42.5,
+   "hasta": 42.5,
+   "texto": "Escondido entre el l",
+   "zona": "arriba"
+  },
+  {
+   "desde": 43.0,
+   "hasta": 43.0,
+   "texto": "un pozo de / Pozo de agua / abandonado",
+   "zona": "centro"
+  },
+  {
+   "desde": 43.5,
+   "hasta": 43.5,
+   "texto": "un pozo de agua / viejo, / Pozo de agua / abandonado",
+   "zona": "centro"
+  },
+  {
+   "desde": 44.0,
+   "hasta": 44.0,
+   "texto": "un pozo de agua / Viejo,seco / WI / Pozo de agua / abandonado",
+   "zona": "centro"
+  },
+  {
+   "desde": 44.5,
+   "hasta": 45.0,
+   "texto": "abandonado. / Pozo de agua / abandonado",
+   "zona": "centro"
+  },
+  {
+   "desde": 45.5,
+   "hasta": 45.5,
+   "texto": "del",
+   "zona": "arriba"
+  },
+  {
+   "desde": 46.0,
+   "hasta": 46.0,
+   "texto": "media",
+   "zona": "arriba"
+  },
+  {
+   "desde": 46.5,
+   "hasta": 47.0,
+   "texto": "centimetros: / 20cm",
+   "zona": "arriba"
+  },
+  {
+   "desde": 47.5,
+   "hasta": 47.5,
+   "texto": "menos / 20cm",
+   "zona": "arriba"
+  },
+  {
+   "desde": 48.0,
+   "hasta": 48.5,
+   "texto": "20cm",
+   "zona": "arriba"
+  },
+  {
+   "desde": 49.0,
+   "hasta": 49.0,
+   "texto": "Jessica",
+   "zona": "arriba"
+  },
+  {
+   "desde": 49.5,
+   "hasta": 49.5,
+   "texto": "Y Jessida habia caido",
+   "zona": "arriba"
+  },
+  {
+   "desde": 50.0,
+   "hasta": 50.0,
+   "texto": "Y Jessida habia caido / adentro.",
+   "zona": "arriba"
+  },
+  {
+   "desde": 50.5,
+   "hasta": 50.5,
+   "texto": "Bajo",
+   "zona": "arriba"
+  },
+  {
+   "desde": 51.0,
+   "hasta": 51.0,
+   "texto": "Bajo casi siete / 6.0m",
+   "zona": "arriba"
+  },
+  {
+   "desde": 51.5,
+   "hasta": 51.5,
+   "texto": "Bajo casi siete / metros, / 6.7 m",
+   "zona": "arriba"
+  },
+  {
+   "desde": 52.0,
+   "hasta": 52.0,
+   "texto": "altura / 6.7 m",
+   "zona": "centro"
+  },
+  {
+   "desde": 52.5,
+   "hasta": 52.5,
+   "texto": "altura de un edificio / 6.7 m / 2PISOS",
+   "zona": "centro"
+  },
+  {
+   "desde": 53.0,
+   "hasta": 53.0,
+   "texto": "altura de un edificio / de dos / 2PISOS / 6.7m",
+   "zona": "centro"
+  },
+  {
+   "desde": 53.5,
+   "hasta": 53.5,
+   "texto": "pisos. / 2PISOS / 6.7 m",
+   "zona": "centro"
+  },
+  {
+   "desde": 54.0,
+   "hasta": 54.0,
+   "texto": "Ahi",
+   "zona": "arriba"
+  },
+  {
+   "desde": 54.5,
+   "hasta": 54.5,
+   "texto": "Ahiel tubo se",
+   "zona": "arriba"
+  },
+  {
+   "desde": 55.0,
+   "hasta": 55.0,
+   "texto": "Ahi el tubo se / angostaba,",
+   "zona": "arriba"
+  },
+  {
+   "desde": 55.5,
+   "hasta": 55.5,
+   "texto": "se'quedo",
+   "zona": "arriba"
+  },
+  {
+   "desde": 56.0,
+   "hasta": 56.0,
+   "texto": "se'qyedol atorada.",
+   "zona": "arriba"
+  },
+  {
+   "desde": 56.5,
+   "hasta": 56.5,
+   "texto": "Con una",
+   "zona": "arriba"
+  },
+  {
+   "desde": 57.0,
+   "hasta": 57.0,
+   "texto": "Con una pierna hacia / arriba,",
+   "zona": "arriba"
+  },
+  {
+   "desde": 57.5,
+   "hasta": 57.5,
+   "texto": "Con una pierna hacia / rriba,",
+   "zona": "arriba"
+  },
+  {
+   "desde": 58.0,
+   "hasta": 58.0,
+   "texto": "la frente",
+   "zona": "arriba"
+  },
+  {
+   "desde": 58.5,
+   "hasta": 58.5,
+   "texto": "la frente pegada al / metal.",
+   "zona": "arriba"
+  },
+  {
+   "desde": 59.0,
+   "hasta": 59.0,
+   "texto": "Desde",
+   "zona": "arriba"
+  },
+  {
+   "desde": 59.5,
+   "hasta": 59.5,
+   "texto": "Desde arriba se",
+   "zona": "arriba"
+  },
+  {
+   "desde": 60.0,
+   "hasta": 60.0,
+   "texto": "Desog arriba se / escuchaba",
+   "zona": "arriba"
+  },
+  {
+   "desde": 60.5,
+   "hasta": 60.5,
+   "texto": "llanto.",
+   "zona": "arriba"
+  },
+  {
+   "desde": 61.0,
+   "hasta": 61.0,
+   "texto": "emergencias.",
+   "zona": "arriba"
+  },
+  {
+   "desde": 61.5,
+   "hasta": 61.5,
+   "texto": "emergencias. / 911",
+   "zona": "arriba"
+  },
+  {
+   "desde": 62.0,
+   "hasta": 62.0,
+   "texto": "primeros",
+   "zona": "arriba"
+  },
+  {
+   "desde": 62.5,
+   "hasta": 62.5,
+   "texto": "llegar",
+   "zona": "arriba"
+  },
+  {
+   "desde": 63.0,
+   "hasta": 63.0,
+   "texto": "bomberos",
+   "zona": "arriba"
+  },
+  {
+   "desde": 63.5,
+   "hasta": 63.5,
+   "texto": "bomberos / Midland.",
+   "zona": "arriba"
+  },
+  {
+   "desde": 64.0,
+   "hasta": 64.0,
+   "texto": "primero",
+   "zona": "arriba"
+  },
+  {
+   "desde": 64.5,
+   "hasta": 64.5,
+   "texto": "Lo primero era",
+   "zona": "arriba"
+  },
+  {
+   "desde": 65.0,
+   "hasta": 65.0,
+   "texto": "Lo primero era que / pudiera",
+   "zona": "arriba"
+  },
+  {
+   "desde": 65.5,
+   "hasta": 65.5,
+   "texto": "respirar.",
+   "zona": "arriba"
+  },
+  {
+   "desde": 66.0,
+   "hasta": 66.0,
+   "texto": "Un bombero",
+   "zona": "arriba"
+  },
+  {
+   "desde": 66.5,
+   "hasta": 66.5,
+   "texto": "una / 02",
+   "zona": "centro"
+  },
+  {
+   "desde": 67.0,
+   "hasta": 67.5,
+   "texto": "jardin, / 02",
+   "zona": "centro"
+  },
+  {
+   "desde": 68.0,
+   "hasta": 68.0,
+   "texto": "02",
+   "zona": "centro"
+  },
+  {
+   "desde": 68.5,
+   "hasta": 68.5,
+   "texto": "oxigeno / 02",
+   "zona": "centro"
+  },
+  {
+   "desde": 69.0,
+   "hasta": 69.0,
+   "texto": "02",
+   "zona": "centro"
+  },
+  {
+   "desde": 69.5,
+   "hasta": 69.5,
+   "texto": "02 / por",
+   "zona": "arriba"
+  },
+  {
+   "desde": 70.0,
+   "hasta": 70.0,
+   "texto": "pore tubo.",
+   "zona": "arriba"
+  },
+  {
+   "desde": 70.5,
+   "hasta": 70.5,
+   "texto": "Pero sacarla",
+   "zona": "arriba"
+  },
+  {
+   "desde": 71.0,
+   "hasta": 71.0,
+   "texto": "Pero sacarla era otra",
+   "zona": "arriba"
+  },
+  {
+   "desde": 71.5,
+   "hasta": 71.5,
+   "texto": "Pero sacarla lera otra / cosa.",
+   "zona": "arriba"
+  },
+  {
+   "desde": 72.0,
+   "hasta": 72.0,
+   "texto": "tubo",
+   "zona": "arriba"
+  },
+  {
+   "desde": 72.5,
+   "hasta": 72.5,
+   "texto": "ningun",
+   "zona": "arriba"
+  },
+  {
+   "desde": 73.0,
+   "hasta": 73.0,
+   "texto": "adulto. / XI",
+   "zona": "arriba"
+  },
+  {
+   "desde": 73.5,
+   "hasta": 73.5,
+   "texto": "O2 TT",
+   "zona": "arriba"
+  },
+  {
+   "desde": 74.0,
+   "hasta": 74.0,
+   "texto": "siintentaban / romperlo",
+   "zona": "arriba"
+  },
+  {
+   "desde": 74.5,
+   "hasta": 74.5,
+   "texto": "siintentaban / romperlo para",
+   "zona": "arriba"
+  },
+  {
+   "desde": 75.0,
+   "hasta": 75.0,
+   "texto": "hacerlo-mas",
+   "zona": "arriba"
+  },
+  {
+   "desde": 75.5,
+   "hasta": 75.5,
+   "texto": "hacerlo-Hnasancho,",
+   "zona": "arriba"
+  },
+  {
+   "desde": 76.0,
+   "hasta": 76.0,
+   "texto": "podia",
+   "zona": "arriba"
+  },
+  {
+   "desde": 76.5,
+   "hasta": 76.5,
+   "texto": "O2 / podla caerle",
+   "zona": "arriba"
+  },
+  {
+   "desde": 77.0,
+   "hasta": 77.0,
+   "texto": "puulaCaerleencima.",
+   "zona": "arriba"
+  },
+  {
+   "desde": 77.5,
+   "hasta": 77.5,
+   "texto": "O2 / naue tuvieron",
+   "zona": "arriba"
+  },
+  {
+   "desde": 78.0,
+   "hasta": 78.0,
+   "texto": "O2 / aue.tumieron.Lna / idea.",
+   "zona": "arriba"
+  },
+  {
+   "desde": 78.5,
+   "hasta": 78.5,
+   "texto": "aman",
+   "zona": "arriba"
+  },
+  {
+   "desde": 79.0,
+   "hasta": 79.0,
+   "texto": "O2 / amam segundo",
+   "zona": "arriba"
+  },
+  {
+   "desde": 79.5,
+   "hasta": 79.5,
+   "texto": "O2 / aman segundo / pozo,",
+   "zona": "arriba"
+  },
+  {
+   "desde": 80.0,
+   "hasta": 80.0,
+   "texto": "O2",
+   "zona": "arriba"
+  },
+  {
+   "desde": 80.5,
+   "hasta": 80.5,
+   "texto": "O2 / el primero",
+   "zona": "arriba"
+  },
+  {
+   "desde": 81.0,
+   "hasta": 81.0,
+   "texto": "O2 / el-bnmerommas / profundo / mas profundo",
+   "zona": "centro"
+  },
+  {
+   "desde": 81.5,
+   "hasta": 81.5,
+   "texto": "O2 / ella. / mas profundo",
+   "zona": "centro"
+  },
+  {
+   "desde": 82.0,
+   "hasta": 82.5,
+   "texto": "O2 / desde abajo / mas profundo",
+   "zona": "centro"
+  },
+  {
+   "desde": 83.0,
+   "hasta": 83.0,
+   "texto": "O2 / desdeahaiouabrin / un tunel / mas profundo",
+   "zona": "centro"
+  },
+  {
+   "desde": 83.5,
+   "hasta": 83.5,
+   "texto": "O2 / de lado / mas profundo",
+   "zona": "centro"
+  },
+  {
+   "desde": 84.0,
+   "hasta": 84.0,
+   "texto": "O2 / delladohasta llegar / mas profundo",
+   "zona": "centro"
+  },
+  {
+   "desde": 84.5,
+   "hasta": 84.5,
+   "texto": "O2 / Jessica / mas profundo",
+   "zona": "centro"
+  },
+  {
+   "desde": 85.0,
+   "hasta": 85.0,
+   "texto": "Para eso",
+   "zona": "arriba"
+  },
+  {
+   "desde": 85.5,
+   "hasta": 85.5,
+   "texto": "Para eso necesitaban",
+   "zona": "arriba"
+  },
+  {
+   "desde": 86.0,
+   "hasta": 86.0,
+   "texto": "maquina",
+   "zona": "arriba"
+  },
+  {
+   "desde": 86.5,
+   "hasta": 86.5,
+   "texto": "maquinade perforar.",
+   "zona": "arriba"
+  },
+  {
+   "desde": 87.0,
+   "hasta": 87.0,
+   "texto": "TT-TT",
+   "zona": "abajo"
+  },
+  {
+   "desde": 87.5,
+   "hasta": 87.5,
+   "texto": "Y aqui es",
+   "zona": "arriba"
+  },
+  {
+   "desde": 88.0,
+   "hasta": 88.0,
+   "texto": "aqui es donde / importa",
+   "zona": "arriba"
+  },
+  {
+   "desde": 88.5,
+   "hasta": 88.5,
+   "texto": "dell petroleo.",
+   "zona": "arriba"
+  },
+  {
+   "desde": 89.0,
+   "hasta": 89.0,
+   "texto": "unos",
+   "zona": "arriba"
+  },
+  {
+   "desde": 89.5,
+   "hasta": 89.5,
+   "texto": "unos kilometros,",
+   "zona": "arriba"
+  },
+  {
+   "desde": 90.0,
+   "hasta": 90.0,
+   "texto": "kilometros, / tres",
+   "zona": "arriba"
+  },
+  {
+   "desde": 90.5,
+   "hasta": 90.5,
+   "texto": "nombre trabajaban",
+   "zona": "arriba"
+  },
+  {
+   "desde": 91.0,
+   "hasta": 91.0,
+   "texto": "trabajaban / una",
+   "zona": "arriba"
+  },
+  {
+   "desde": 91.5,
+   "hasta": 91.5,
+   "texto": "carretera",
+   "zona": "arriba"
+  },
+  {
+   "desde": 92.0,
+   "hasta": 92.0,
+   "texto": "onuna / perforadora.",
+   "zona": "arriba"
+  },
+  {
+   "desde": 92.5,
+   "hasta": 92.5,
+   "texto": "on una / perforadora.",
+   "zona": "arriba"
+  },
+  {
+   "desde": 93.0,
+   "hasta": 93.0,
+   "texto": "Rentarla",
+   "zona": "arriba"
+  },
+  {
+   "desde": 93.5,
+   "hasta": 93.5,
+   "texto": "costaba / doscientos / $250 / POR HORA",
+   "zona": "arriba"
+  },
+  {
+   "desde": 94.0,
+   "hasta": 94.0,
+   "texto": "cincuenta / $250 / POR HORA",
+   "zona": "centro"
+  },
+  {
+   "desde": 94.5,
+   "hasta": 94.5,
+   "texto": "incuenta dolares / $250 / POR HORA",
+   "zona": "centro"
+  },
+  {
+   "desde": 95.0,
+   "hasta": 95.0,
+   "texto": "nta dolares la / hora. / $250 / POR HORA",
+   "zona": "arriba"
+  },
+  {
+   "desde": 95.5,
+   "hasta": 95.5,
+   "texto": "llevaron / $250 / POR HORA",
+   "zona": "centro"
+  },
+  {
+   "desde": 96.0,
+   "hasta": 96.0,
+   "texto": "La llevaron patio, / $250 / POR HORA",
+   "zona": "centro"
+  },
+  {
+   "desde": 96.5,
+   "hasta": 96.5,
+   "texto": "cobraron / $250 / POR HORA / GRATIS",
+   "zona": "centro"
+  },
+  {
+   "desde": 97.0,
+   "hasta": 97.0,
+   "texto": "cobraro nada. / $250 / POR HORA / GRATIS",
+   "zona": "centro"
+  },
+  {
+   "desde": 97.5,
+   "hasta": 97.5,
+   "texto": "Detras",
+   "zona": "arriba"
+  },
+  {
+   "desde": 98.0,
+   "hasta": 98.0,
+   "texto": "Detras de ellos",
+   "zona": "arriba"
+  },
+  {
+   "desde": 98.5,
+   "hasta": 98.5,
+   "texto": "decenas",
+   "zona": "arriba"
+  },
+  {
+   "desde": 99.0,
+   "hasta": 99.0,
+   "texto": "decenas de / petroleros",
+   "zona": "arriba"
+  },
+  {
+   "desde": 99.5,
+   "hasta": 99.5,
+   "texto": "ecenas / petroleros sin",
+   "zona": "arriba"
+  },
+  {
+   "desde": 100.0,
+   "hasta": 100.0,
+   "texto": "trabajo,",
+   "zona": "arriba"
+  },
+  {
+   "desde": 100.5,
+   "hasta": 100.5,
+   "texto": "trabajo, gNe sabian / hacer",
+   "zona": "arriba"
+  },
+  {
+   "desde": 101.0,
+   "hasta": 101.0,
+   "texto": "exactamente",
+   "zona": "arriba"
+  },
+  {
+   "desde": 101.5,
+   "hasta": 101.5,
+   "texto": "exactamente / 100",
+   "zona": "centro"
+  },
+  {
+   "desde": 102.0,
+   "hasta": 102.0,
+   "texto": "exactamnte esto: / 100",
+   "zona": "centro"
+  },
+  {
+   "desde": 102.5,
+   "hasta": 102.5,
+   "texto": "exactannte esto / agujeros",
+   "zona": "arriba"
+  },
+  {
+   "desde": 103.0,
+   "hasta": 103.0,
+   "texto": "a tierra.",
+   "zona": "arriba"
+  },
+  {
+   "desde": 103.5,
+   "hasta": 103.5,
+   "texto": "perforadora / 0.0m",
+   "zona": "arriba"
+  },
+  {
+   "desde": 104.0,
+   "hasta": 104.0,
+   "texto": "empezo / 0.0m",
+   "zona": "arriba"
+  },
+  {
+   "desde": 104.5,
+   "hasta": 104.5,
+   "texto": "dora / bajar. / 0.6m",
+   "zona": "arriba"
+  },
+  {
+   "desde": 105.0,
+   "hasta": 105.0,
+   "texto": "primeros / 1.9m",
+   "zona": "arriba"
+  },
+  {
+   "desde": 105.5,
+   "hasta": 105.5,
+   "texto": "etros / fueron / 2.9m",
+   "zona": "arriba"
+  },
+  {
+   "desde": 106.0,
+   "hasta": 106.0,
+   "texto": "faciles. / 3.3m",
+   "zona": "centro"
+  },
+  {
+   "desde": 106.5,
+   "hasta": 106.5,
+   "texto": "entonces / 4.5m",
+   "zona": "centro"
+  },
+  {
+   "desde": 107.0,
+   "hasta": 107.0,
+   "texto": "entonces / 4.7m",
+   "zona": "centro"
+  },
+  {
+   "desde": 107.5,
+   "hasta": 107.5,
+   "texto": "entonces choco / con roca. / 4.7m",
+   "zona": "arriba"
+  },
+  {
+   "desde": 108.0,
+   "hasta": 108.0,
+   "texto": "Roca / 4.7m",
+   "zona": "centro"
+  },
+  {
+   "desde": 108.5,
+   "hasta": 108.5,
+   "texto": "Roca solida, / 4.7m",
+   "zona": "centro"
+  },
+  {
+   "desde": 109.0,
+   "hasta": 109.0,
+   "texto": "Roca solida, mucho / 4.7m",
+   "zona": "centro"
+  },
+  {
+   "desde": 109.5,
+   "hasta": 109.5,
+   "texto": "Roca solida, mucho / mas / 4.7m",
+   "zona": "arriba"
+  },
+  {
+   "desde": 110.0,
+   "hasta": 110.0,
+   "texto": "lo que / 4.7m",
+   "zona": "centro"
+  },
+  {
+   "desde": 110.5,
+   "hasta": 110.5,
+   "texto": "lo que nadie / esperaba. / 4.7m",
+   "zona": "arriba"
+  },
+  {
+   "desde": 111.0,
+   "hasta": 111.0,
+   "texto": "Lasbrocas / 475cm / GASTADAS",
+   "zona": "centro"
+  },
+  {
+   "desde": 111.5,
+   "hasta": 111.5,
+   "texto": "Las brocas se / gastaban, / 475cm / GASTADAS",
+   "zona": "centro"
+  },
+  {
+   "desde": 112.0,
+   "hasta": 112.0,
+   "texto": "Las brocas se / gastaban,y / 476cm / GASTADAS",
+   "zona": "centro"
+  },
+  {
+   "desde": 112.5,
+   "hasta": 112.5,
+   "texto": "abia horas / 477cm / GASTADAS",
+   "zona": "centro"
+  },
+  {
+   "desde": 113.0,
+   "hasta": 113.0,
+   "texto": "habia horas en que / avanzaban / 477cm / GASTADAS",
+   "zona": "centro"
+  },
+  {
+   "desde": 113.5,
+   "hasta": 113.5,
+   "texto": "apenas / 478cm / GASTADAS",
+   "zona": "centro"
+  },
+  {
+   "desde": 114.0,
+   "hasta": 114.0,
+   "texto": "apenas unos / centimetros. / 478cm / GASTADAS",
+   "zona": "centro"
+  },
+  {
+   "desde": 114.5,
+   "hasta": 114.5,
+   "texto": "479cm / GASTADAS",
+   "zona": "centro"
+  },
+  {
+   "desde": 115.0,
+   "hasta": 115.0,
+   "texto": "Mientras tanto,",
+   "zona": "arriba"
+  },
+  {
+   "desde": 115.5,
+   "hasta": 115.5,
+   "texto": "Mientras tanto,en e",
+   "zona": "arriba"
+  },
+  {
+   "desde": 116.0,
+   "hasta": 116.0,
+   "texto": "'ozod iep",
+   "zona": "arriba"
+  },
+  {
+   "desde": 116.5,
+   "hasta": 116.5,
+   "texto": "del dozo, pas6",
+   "zona": "arriba"
+  },
+  {
+   "desde": 117.0,
+   "hasta": 117.0,
+   "texto": "del pozo, paso algo / que",
+   "zona": "arriba"
+  },
+  {
+   "desde": 117.5,
+   "hasta": 117.5,
+   "texto": "olvido.",
+   "zona": "arriba"
+  },
+  {
+   "desde": 118.0,
+   "hasta": 118.0,
+   "texto": "Los",
+   "zona": "arriba"
+  },
+  {
+   "desde": 118.5,
+   "hasta": 118.5,
+   "texto": "Los rescatistas",
+   "zona": "arriba"
+  },
+  {
+   "desde": 119.0,
+   "hasta": 119.0,
+   "texto": "Los rescatistas / pidieron",
+   "zona": "arriba"
+  },
+  {
+   "desde": 119.5,
+   "hasta": 119.5,
+   "texto": "silencio. / al",
+   "zona": "centro"
+  },
+  {
+   "desde": 120.0,
+   "hasta": 120.0,
+   "texto": "Y desde abajo",
+   "zona": "arriba"
+  },
+  {
+   "desde": 120.5,
+   "hasta": 120.5,
+   "texto": "Y desde abajo subio",
+   "zona": "arriba"
+  },
+  {
+   "desde": 121.0,
+   "hasta": 121.5,
+   "texto": "vocecita.",
+   "zona": "arriba"
+  },
+  {
+   "desde": 122.0,
+   "hasta": 122.0,
+   "texto": "Jessica estaba",
+   "zona": "arriba"
+  },
+  {
+   "desde": 122.5,
+   "hasta": 122.5,
+   "texto": "Jessica estaba / cantando.",
+   "zona": "arriba"
+  },
+  {
+   "desde": 123.0,
+   "hasta": 123.0,
+   "texto": "Cantaba",
+   "zona": "arriba"
+  },
+  {
+   "desde": 123.5,
+   "hasta": 123.5,
+   "texto": "Cantaba lacancion",
+   "zona": "arriba"
+  },
+  {
+   "desde": 124.0,
+   "hasta": 124.0,
+   "texto": "Cantaba la cancion / de Winnie / 《Winnie Pooh》",
+   "zona": "arriba"
+  },
+  {
+   "desde": 124.5,
+   "hasta": 125.0,
+   "texto": "Arriba,",
+   "zona": "arriba"
+  },
+  {
+   "desde": 125.5,
+   "hasta": 125.5,
+   "texto": "Arriba, a hombres",
+   "zona": "arriba"
+  },
+  {
+   "desde": 126.0,
+   "hasta": 126.0,
+   "texto": "Arriba, a hombres / enormes,",
+   "zona": "arriba"
+  },
+  {
+   "desde": 126.5,
+   "hasta": 126.5,
+   "texto": "llenos",
+   "zona": "arriba"
+  },
+  {
+   "desde": 127.0,
+   "hasta": 127.0,
+   "texto": "llenos de lodo,",
+   "zona": "arriba"
+  },
+  {
+   "desde": 127.5,
+   "hasta": 127.5,
+   "texto": "salieron",
+   "zona": "arriba"
+  },
+  {
+   "desde": 128.0,
+   "hasta": 128.0,
+   "texto": "salieron las lagrimas.",
+   "zona": "arriba"
+  },
+  {
+   "desde": 128.5,
+   "hasta": 128.5,
+   "texto": "salieron laslagrimas.",
+   "zona": "arriba"
+  },
+  {
+   "desde": 129.0,
+   "hasta": 129.0,
+   "texto": "A veces tambien",
+   "zona": "arriba"
+  },
+  {
+   "desde": 129.5,
+   "hasta": 129.5,
+   "texto": "A veces tambien la / oian",
+   "zona": "arriba"
+  },
+  {
+   "desde": 130.0,
+   "hasta": 130.0,
+   "texto": "asu / mama",
+   "zona": "arriba"
+  },
+  {
+   "desde": 130.5,
+   "hasta": 130.5,
+   "texto": "desde",
+   "zona": "arriba"
+  },
+  {
+   "desde": 131.0,
+   "hasta": 131.0,
+   "texto": "Y desde arriba le",
+   "zona": "arriba"
+  },
+  {
+   "desde": 131.5,
+   "hasta": 131.5,
+   "texto": "/desde arriba le / hablaban,",
+   "zona": "arriba"
+  },
+  {
+   "desde": 132.0,
+   "hasta": 132.0,
+   "texto": "para que no",
+   "zona": "arriba"
+  },
+  {
+   "desde": 132.5,
+   "hasta": 132.5,
+   "texto": "para que no se / sintiera",
+   "zona": "arriba"
+  },
+  {
+   "desde": 133.0,
+   "hasta": 133.0,
+   "texto": "Para",
+   "zona": "arriba"
+  },
+  {
+   "desde": 133.5,
+   "hasta": 133.5,
+   "texto": "Para la noche, / OTOL",
+   "zona": "centro"
+  },
+  {
+   "desde": 134.0,
+   "hasta": 134.0,
+   "texto": "Para la noche, el / patio",
+   "zona": "arriba"
+  },
+  {
+   "desde": 134.5,
+   "hasta": 134.5,
+   "texto": "estaba",
+   "zona": "arriba"
+  },
+  {
+   "desde": 135.0,
+   "hasta": 135.0,
+   "texto": "estaba lleno",
+   "zona": "arriba"
+  },
+  {
+   "desde": 135.5,
+   "hasta": 135.5,
+   "texto": "estaba lleno de / camaras.",
+   "zona": "arriba"
+  },
+  {
+   "desde": 136.0,
+   "hasta": 136.0,
+   "texto": "Los canales",
+   "zona": "arriba"
+  },
+  {
+   "desde": 136.5,
+   "hasta": 136.5,
+   "texto": "Los canales de / television",
+   "zona": "arriba"
+  },
+  {
+   "desde": 137.0,
+   "hasta": 137.0,
+   "texto": "cortaron / BOLETIN ESPECIAL / MIDLAND,TEXA",
+   "zona": "centro"
+  },
+  {
+   "desde": 137.5,
+   "hasta": 137.5,
+   "texto": "cortaron su / programacion. / BOLETIN ESPECIAL / MIDLAND,TEXAS",
+   "zona": "centro"
+  },
+  {
+   "desde": 138.0,
+   "hasta": 138.0,
+   "texto": "BOLETIN ESPECIAL / MIDLAND,TEXAS",
+   "zona": "centro"
+  },
+  {
+   "desde": 138.5,
+   "hasta": 138.5,
+   "texto": "una cadena / OENVIVO / RESCATE EN MIDLAND·24HOR",
+   "zona": "centro"
+  },
+  {
+   "desde": 139.0,
+   "hasta": 139.0,
+   "texto": "una cadena nueva, / que / ·ENVIVO / RESCATE EN MIDLAND·24 HOR",
+   "zona": "centro"
+  },
+  {
+   "desde": 139.5,
+   "hasta": 139.5,
+   "texto": "transmitia / ·ENVIVO / RESCATE EN MIDLAND·24 HOR",
+   "zona": "centro"
+  },
+  {
+   "desde": 140.0,
+   "hasta": 140.0,
+   "texto": "transmitia noticias / las / ·ENVIVO / RESCATE EN MIDLAND·24 HOR",
+   "zona": "centro"
+  },
+  {
+   "desde": 140.5,
+   "hasta": 140.5,
+   "texto": "veinticuatro / 24horas / SINPARAR / ·ENVIVO / RESCATE EN MIDLAND·24 HOR",
+   "zona": "centro"
+  },
+  {
+   "desde": 141.0,
+   "hasta": 141.0,
+   "texto": "veinticuatro horas, / 24horas / SINPARAR / OENVIVO / RESCATE EN MIDLAND·24 HOR",
+   "zona": "centro"
+  },
+  {
+   "desde": 141.5,
+   "hasta": 141.5,
+   "texto": "veinticuatro horas, lo / puso en / 24horas / SINPARAR / OENVIVO / RESCATE EN MIDLAND·24HOR",
+   "zona": "centro"
+  },
+  {
+   "desde": 142.0,
+   "hasta": 142.0,
+   "texto": "vivo / 24horas / SINPARAR / OENVIVO / RESCATE EN MIDLAND·24 HOR",
+   "zona": "centro"
+  },
+  {
+   "desde": 142.5,
+   "hasta": 142.5,
+   "texto": "vivo sin parar. / 24horas / SINPARAR / OENVIVO / RESCATE EN MIDLAND·24 HOR",
+   "zona": "centro"
+  },
+  {
+   "desde": 143.0,
+   "hasta": 143.0,
+   "texto": "Fue de las",
+   "zona": "arriba"
+  },
+  {
+   "desde": 143.5,
+   "hasta": 143.5,
+   "texto": "Fue de las primeras",
+   "zona": "arriba"
+  },
+  {
+   "desde": 144.0,
+   "hasta": 144.0,
+   "texto": "un",
+   "zona": "arriba"
+  },
+  {
+   "desde": 144.5,
+   "hasta": 144.5,
+   "texto": "un pais entero",
+   "zona": "arriba"
+  },
+  {
+   "desde": 145.0,
+   "hasta": 145.0,
+   "texto": "un pais entero mir6",
+   "zona": "arriba"
+  },
+  {
+   "desde": 145.5,
+   "hasta": 145.5,
+   "texto": "un pais entero .miro / un rescate",
+   "zona": "arriba"
+  },
+  {
+   "desde": 146.0,
+   "hasta": 146.0,
+   "texto": "en directo.",
+   "zona": "arriba"
+  },
+  {
+   "desde": 146.5,
+   "hasta": 146.5,
+   "texto": "Y desde otros",
+   "zona": "arriba"
+  },
+  {
+   "desde": 147.0,
+   "hasta": 147.0,
+   "texto": "Y desde otros paises",
+   "zona": "arriba"
+  },
+  {
+   "desde": 147.5,
+   "hasta": 148.0,
+   "texto": "lo seguian.",
+   "zona": "arriba"
+  },
+  {
+   "desde": 148.5,
+   "hasta": 148.5,
+   "texto": "lo seguian, hora por / hora.",
+   "zona": "arriba"
+  },
+  {
+   "desde": 149.0,
+   "hasta": 149.0,
+   "texto": "Los restaurantes",
+   "zona": "arriba"
+  },
+  {
+   "desde": 149.5,
+   "hasta": 149.5,
+   "texto": "Los restaurantes del",
+   "zona": "arriba"
+  },
+  {
+   "desde": 150.0,
+   "hasta": 150.0,
+   "texto": "mandaban",
+   "zona": "arriba"
+  },
+  {
+   "desde": 150.5,
+   "hasta": 150.5,
+   "texto": "mandaban|comida / GRATIS",
+   "zona": "centro"
+  },
+  {
+   "desde": 151.0,
+   "hasta": 151.0,
+   "texto": "mandeban comida / gratis. / GRATIS",
+   "zona": "arriba"
+  },
+  {
+   "desde": 151.5,
+   "hasta": 152.0,
+   "texto": "Llegaban cartas,",
+   "zona": "arriba"
+  },
+  {
+   "desde": 152.5,
+   "hasta": 152.5,
+   "texto": "Llegaban cartas, / juguetes",
+   "zona": "arriba"
+  },
+  {
+   "desde": 153.0,
+   "hasta": 153.0,
+   "texto": "dinero",
+   "zona": "arriba"
+  },
+  {
+   "desde": 153.5,
+   "hasta": 153.5,
+   "texto": "dinero de todo",
+   "zona": "arriba"
+  },
+  {
+   "desde": 154.0,
+   "hasta": 154.0,
+   "texto": "dinero de todo el / opais.",
+   "zona": "arriba"
+  },
+  {
+   "desde": 154.5,
+   "hasta": 154.5,
+   "texto": "Y un hombre",
+   "zona": "arriba"
+  },
+  {
+   "desde": 155.0,
+   "hasta": 155.0,
+   "texto": "Y un hombre llego / con",
+   "zona": "arriba"
+  },
+  {
+   "desde": 155.5,
+   "hasta": 155.5,
+   "texto": "oferta",
+   "zona": "arriba"
+  },
+  {
+   "desde": 156.0,
+   "hasta": 156.0,
+   "texto": "oferta muy rara.",
+   "zona": "arriba"
+  },
+  {
+   "desde": 156.5,
+   "hasta": 156.5,
+   "texto": "Se llamaba",
+   "zona": "arriba"
+  },
+  {
+   "desde": 157.0,
+   "hasta": 157.0,
+   "texto": "Se llamaba Ron / Ron Short",
+   "zona": "arriba"
+  },
+  {
+   "desde": 157.5,
+   "hasta": 157.5,
+   "texto": "Se Ron Short on / Short,",
+   "zona": "arriba"
+  },
+  {
+   "desde": 158.0,
+   "hasta": 158.0,
+   "texto": "nacidoRon Short",
+   "zona": "arriba"
+  },
+  {
+   "desde": 158.5,
+   "hasta": 159.0,
+   "texto": "nacido sin claviculas. / sin claviculas",
+   "zona": "arriba"
+  },
+  {
+   "desde": 159.5,
+   "hasta": 159.5,
+   "texto": "Podia juntar",
+   "zona": "arriba"
+  },
+  {
+   "desde": 160.0,
+   "hasta": 160.0,
+   "texto": "Podia juntar los / hombros",
+   "zona": "arriba"
+  },
+  {
+   "desde": 160.5,
+   "hasta": 160.5,
+   "texto": "delante",
+   "zona": "arriba"
+  },
+  {
+   "desde": 161.0,
+   "hasta": 161.0,
+   "texto": "delante del pecho,",
+   "zona": "arriba"
+  },
+  {
+   "desde": 161.5,
+   "hasta": 161.5,
+   "texto": "delante,del pecho / caber",
+   "zona": "arriba"
+  },
+  {
+   "desde": 162.0,
+   "hasta": 162.0,
+   "texto": "donde nadie",
+   "zona": "arriba"
+  },
+  {
+   "desde": 162.5,
+   "hasta": 162.5,
+   "texto": "donde nadie-mas / cabia.",
+   "zona": "arriba"
+  },
+  {
+   "desde": 163.5,
+   "hasta": 163.5,
+   "texto": "Se ofrecio a bajar.",
+   "zona": "arriba"
+  },
+  {
+   "desde": 164.0,
+   "hasta": 164.0,
+   "texto": "AI",
+   "zona": "arriba"
+  },
+  {
+   "desde": 164.5,
+   "hasta": 164.5,
+   "texto": "Al final no hizo",
+   "zona": "arriba"
+  },
+  {
+   "desde": 165.0,
+   "hasta": 165.0,
+   "texto": "Al final no hizo falta,",
+   "zona": "arriba"
+  },
+  {
+   "desde": 165.5,
+   "hasta": 165.5,
+   "texto": "nadie",
+   "zona": "arriba"
+  },
+  {
+   "desde": 166.0,
+   "hasta": 166.0,
+   "texto": "nadie olvid6 que",
+   "zona": "arriba"
+  },
+  {
+   "desde": 166.5,
+   "hasta": 166.5,
+   "texto": "nadie olvid6 que / estuvo ahi,",
+   "zona": "arriba"
+  },
+  {
+   "desde": 167.0,
+   "hasta": 167.0,
+   "texto": "listo. / Ron Short / listo para bajar",
+   "zona": "arriba"
+  },
+  {
+   "desde": 167.5,
+   "hasta": 167.5,
+   "texto": "Paso el primer",
+   "zona": "arriba"
+  },
+  {
+   "desde": 168.0,
+   "hasta": 168.0,
+   "texto": "dia. / Dia 1 / 10OLI",
+   "zona": "centro"
+  },
+  {
+   "desde": 168.5,
+   "hasta": 168.5,
+   "texto": "primera / Dia 1 / MOOLI",
+   "zona": "centro"
+  },
+  {
+   "desde": 169.0,
+   "hasta": 169.0,
+   "texto": "primera noche. / Noche 1",
+   "zona": "arriba"
+  },
+  {
+   "desde": 169.5,
+   "hasta": 169.5,
+   "texto": "segundo",
+   "zona": "arriba"
+  },
+  {
+   "desde": 170.0,
+   "hasta": 170.0,
+   "texto": "EI segundo pozo",
+   "zona": "arriba"
+  },
+  {
+   "desde": 170.5,
+   "hasta": 170.5,
+   "texto": "EI segundo pozo por / fin llego",
+   "zona": "arriba"
+  },
+  {
+   "desde": 171.0,
+   "hasta": 171.0,
+   "texto": "mas",
+   "zona": "arriba"
+  },
+  {
+   "desde": 171.5,
+   "hasta": 171.5,
+   "texto": "mas abajo que / Jessica.",
+   "zona": "arriba"
+  },
+  {
+   "desde": 172.0,
+   "hasta": 172.0,
+   "texto": "as abajo que / Jessica.",
+   "zona": "arriba"
+  },
+  {
+   "desde": 172.5,
+   "hasta": 172.5,
+   "texto": "Ahora venia",
+   "zona": "arriba"
+  },
+  {
+   "desde": 173.0,
+   "hasta": 173.5,
+   "texto": "Ahora venia lo mas / dificil:",
+   "zona": "arriba"
+  },
+  {
+   "desde": 174.0,
+   "hasta": 174.0,
+   "texto": "tunel",
+   "zona": "arriba"
+  },
+  {
+   "desde": 174.5,
+   "hasta": 174.5,
+   "texto": "tunel de lado.",
+   "zona": "arriba"
+  },
+  {
+   "desde": 175.0,
+   "hasta": 175.0,
+   "texto": "Lasmaquinas que",
+   "zona": "arriba"
+  },
+  {
+   "desde": 175.5,
+   "hasta": 175.5,
+   "texto": "Las maquinas que / tenian",
+   "zona": "arriba"
+  },
+  {
+   "desde": 176.0,
+   "hasta": 176.0,
+   "texto": "estaban hechas",
+   "zona": "arriba"
+  },
+  {
+   "desde": 176.5,
+   "hasta": 176.5,
+   "texto": "estaban hechas para / cavar",
+   "zona": "arriba"
+  },
+  {
+   "desde": 177.0,
+   "hasta": 177.0,
+   "texto": "hacia abajo,",
+   "zona": "arriba"
+  },
+  {
+   "desde": 177.5,
+   "hasta": 177.5,
+   "texto": "hacia abajo, no hacia",
+   "zona": "arriba"
+  },
+  {
+   "desde": 178.0,
+   "hasta": 178.0,
+   "texto": "costado.",
+   "zona": "arriba"
+  },
+  {
+   "desde": 178.5,
+   "hasta": 178.5,
+   "texto": "Asi que",
+   "zona": "arriba"
+  },
+  {
+   "desde": 179.0,
+   "hasta": 179.0,
+   "texto": "Asi que los hombres / ueqereg",
+   "zona": "arriba"
+  },
+  {
+   "desde": 180.0,
+   "hasta": 180.0,
+   "texto": "uno por uno,",
+   "zona": "arriba"
+  },
+  {
+   "desde": 180.5,
+   "hasta": 180.5,
+   "texto": "uno por uno, se / acostaban",
+   "zona": "arriba"
+  },
+  {
+   "desde": 181.5,
+   "hasta": 181.5,
+   "texto": "tunel",
+   "zona": "arriba"
+  },
+  {
+   "desde": 182.0,
+   "hasta": 182.0,
+   "texto": "el tunel y golpeaban",
+   "zona": "arriba"
+  },
+  {
+   "desde": 182.5,
+   "hasta": 182.5,
+   "texto": "tunel y golpeaban / la roca",
+   "zona": "arriba"
+  },
+  {
+   "desde": 183.0,
+   "hasta": 183.0,
+   "texto": "con martillos",
+   "zona": "arriba"
+  },
+  {
+   "desde": 183.5,
+   "hasta": 183.5,
+   "texto": "con martillos de aire.",
+   "zona": "arriba"
+  },
+  {
+   "desde": 184.0,
+   "hasta": 184.0,
+   "texto": "Cada uno",
+   "zona": "arriba"
+  },
+  {
+   "desde": 184.5,
+   "hasta": 184.5,
+   "texto": "Cada uno aguantaba / unos",
+   "zona": "arriba"
+  },
+  {
+   "desde": 185.0,
+   "hasta": 185.0,
+   "texto": "minutos,",
+   "zona": "arriba"
+  },
+  {
+   "desde": 185.5,
+   "hasta": 185.5,
+   "texto": "minutos,y lo subian",
+   "zona": "arriba"
+  },
+  {
+   "desde": 186.0,
+   "hasta": 186.5,
+   "texto": "minutos,y lo subian / agotado.",
+   "zona": "arriba"
+  },
+  {
+   "desde": 187.0,
+   "hasta": 187.0,
+   "texto": "cada",
+   "zona": "arriba"
+  },
+  {
+   "desde": 187.5,
+   "hasta": 187.5,
+   "texto": "cada golpe hacia",
+   "zona": "arriba"
+  },
+  {
+   "desde": 188.0,
+   "hasta": 188.0,
+   "texto": "cada golpe hacia / temblar",
+   "zona": "arriba"
+  },
+  {
+   "desde": 188.5,
+   "hasta": 188.5,
+   "texto": "tlerra alrededor",
+   "zona": "arriba"
+  },
+  {
+   "desde": 189.0,
+   "hasta": 189.0,
+   "texto": "tlerra alrededor de la",
+   "zona": "arriba"
+  },
+  {
+   "desde": 189.5,
+   "hasta": 189.5,
+   "texto": "Entonces",
+   "zona": "arriba"
+  },
+  {
+   "desde": 190.0,
+   "hasta": 190.0,
+   "texto": "Entonces trajeron",
+   "zona": "arriba"
+  },
+  {
+   "desde": 190.5,
+   "hasta": 190.5,
+   "texto": "Entonces trajeron / algo / ALTAPRESION",
+   "zona": "arriba"
+  },
+  {
+   "desde": 191.0,
+   "hasta": 191.0,
+   "texto": "casi / ALTAPRESION / oTol",
+   "zona": "centro"
+  },
+  {
+   "desde": 191.5,
+   "hasta": 191.5,
+   "texto": "casi nadie habia / ALTAPRESION",
+   "zona": "centro"
+  },
+  {
+   "desde": 192.0,
+   "hasta": 192.0,
+   "texto": "casi nadie habia / visto. / ALTA PRESION",
+   "zona": "arriba"
+  },
+  {
+   "desde": 192.5,
+   "hasta": 192.5,
+   "texto": "Un chorro",
+   "zona": "arriba"
+  },
+  {
+   "desde": 193.0,
+   "hasta": 193.0,
+   "texto": "Un chorro de agua",
+   "zona": "arriba"
+  },
+  {
+   "desde": 193.5,
+   "hasta": 193.5,
+   "texto": "Un chorro de agua / tan fino",
+   "zona": "arriba"
+  },
+  {
+   "desde": 194.0,
+   "hasta": 194.0,
+   "texto": "con",
+   "zona": "arriba"
+  },
+  {
+   "desde": 194.5,
+   "hasta": 195.0,
+   "texto": "y con tanta presion,",
+   "zona": "arriba"
+  },
+  {
+   "desde": 195.5,
+   "hasta": 195.5,
+   "texto": "cortaba",
+   "zona": "arriba"
+  },
+  {
+   "desde": 196.0,
+   "hasta": 196.0,
+   "texto": "cortaba la piedra / como",
+   "zona": "arriba"
+  },
+  {
+   "desde": 196.5,
+   "hasta": 196.5,
+   "texto": "cuchillo.",
+   "zona": "arriba"
+  },
+  {
+   "desde": 197.0,
+   "hasta": 197.0,
+   "texto": "Era",
+   "zona": "arriba"
+  },
+  {
+   "desde": 197.5,
+   "hasta": 197.5,
+   "texto": "Era una tecnologia",
+   "zona": "arriba"
+  },
+  {
+   "desde": 198.0,
+   "hasta": 198.0,
+   "texto": "Era una tecnologia / nueva, / Corte con chorro de agua / nuevoen1987",
+   "zona": "centro"
+  },
+  {
+   "desde": 198.5,
+   "hasta": 198.5,
+   "texto": "fue la que / Corte con chorro de agua / nuevoen1987",
+   "zona": "centro"
+  },
+  {
+   "desde": 199.0,
+   "hasta": 199.0,
+   "texto": "fue la que abrio el / ultimo / Corte con chorro de agua / nuevoen1987",
+   "zona": "centro"
+  },
+  {
+   "desde": 199.5,
+   "hasta": 199.5,
+   "texto": "tramo. / Corte con chorro de agua / nuevoen1987",
+   "zona": "centro"
+  },
+  {
+   "desde": 200.0,
+   "hasta": 200.0,
+   "texto": "Cuarenta / 45horas / DESPUESDE LA CAiDA",
+   "zona": "centro"
+  },
+  {
+   "desde": 200.5,
+   "hasta": 200.5,
+   "texto": "Duarenta y cinco / 45horas / DESPUES DE LA CAiDA",
+   "zona": "centro"
+  },
+  {
+   "desde": 201.0,
+   "hasta": 201.0,
+   "texto": "uarenta y.cinco / noras despues / 45 horas / DESPUES DE LA CAiDA",
+   "zona": "centro"
+  },
+  {
+   "desde": 201.5,
+   "hasta": 201.5,
+   "texto": "de la caida, / 45 horas / DESPUES DE LA CAiDA",
+   "zona": "centro"
+  },
+  {
+   "desde": 202.0,
+   "hasta": 202.0,
+   "texto": "de la caida,el tunel / 45horas / DESPUESDE LA CAiDA",
+   "zona": "centro"
+  },
+  {
+   "desde": 202.5,
+   "hasta": 202.5,
+   "texto": "al / 45horas / DESPUES DE LA CAiDA",
+   "zona": "centro"
+  },
+  {
+   "desde": 203.0,
+   "hasta": 203.0,
+   "texto": "45horas / DESPUES DE LA CAIDA",
+   "zona": "abajo"
+  },
+  {
+   "desde": 203.5,
+   "hasta": 203.5,
+   "texto": "Por fi la",
+   "zona": "arriba"
+  },
+  {
+   "desde": 204.0,
+   "hasta": 204.0,
+   "texto": "or fin la tenian a un",
+   "zona": "arriba"
+  },
+  {
+   "desde": 204.5,
+   "hasta": 205.0,
+   "texto": "brazolde distancia. / a un brazo",
+   "zona": "arriba"
+  },
+  {
+   "desde": 205.5,
+   "hasta": 205.5,
+   "texto": "Pero Jessica",
+   "zona": "arriba"
+  },
+  {
+   "desde": 206.0,
+   "hasta": 206.0,
+   "texto": "Pero Jessica no salia.",
+   "zona": "arriba"
+  },
+  {
+   "desde": 206.5,
+   "hasta": 206.5,
+   "texto": "Estaba",
+   "zona": "arriba"
+  },
+  {
+   "desde": 207.0,
+   "hasta": 207.0,
+   "texto": "Estaba tan apretada",
+   "zona": "arriba"
+  },
+  {
+   "desde": 207.5,
+   "hasta": 207.5,
+   "texto": "Estaba tan apretada / anb",
+   "zona": "arriba"
+  },
+  {
+   "desde": 208.0,
+   "hasta": 208.0,
+   "texto": "podian",
+   "zona": "arriba"
+  },
+  {
+   "desde": 208.5,
+   "hasta": 208.5,
+   "texto": "odian jalarla sin",
+   "zona": "arriba"
+  },
+  {
+   "desde": 209.0,
+   "hasta": 209.0,
+   "texto": "podian jalarla sin / lastimarla.",
+   "zona": "arriba"
+  },
+  {
+   "desde": 209.5,
+   "hasta": 209.5,
+   "texto": "Bajo un",
+   "zona": "arriba"
+  },
+  {
+   "desde": 210.0,
+   "hasta": 210.0,
+   "texto": "Bajo unparamedico,",
+   "zona": "arriba"
+  },
+  {
+   "desde": 210.5,
+   "hasta": 210.5,
+   "texto": "Bajo un paramedico, / Robert / Robert O'Donnell / paramedico",
+   "zona": "arriba"
+  },
+  {
+   "desde": 211.0,
+   "hasta": 211.5,
+   "texto": "O'Donnell, / Robert O'Donnell / paramedico",
+   "zona": "arriba"
+  },
+  {
+   "desde": 212.0,
+   "hasta": 212.0,
+   "texto": "O'Donnell, elegido / Robert O'Donnell / paramedico",
+   "zona": "arriba"
+  },
+  {
+   "desde": 212.5,
+   "hasta": 212.5,
+   "texto": "mas / Robert O'Donnell / paramedico",
+   "zona": "arriba"
+  },
+  {
+   "desde": 213.0,
+   "hasta": 213.0,
+   "texto": "mas delgado. / Robert O'Donnell / paramedico",
+   "zona": "arriba"
+  },
+  {
+   "desde": 213.5,
+   "hasta": 213.5,
+   "texto": "Se arrastro",
+   "zona": "arriba"
+  },
+  {
+   "desde": 214.0,
+   "hasta": 214.0,
+   "texto": "arrastro por el / tunel",
+   "zona": "arriba"
+  },
+  {
+   "desde": 214.5,
+   "hasta": 214.5,
+   "texto": "el I tubo.",
+   "zona": "arriba"
+  },
+  {
+   "desde": 215.0,
+   "hasta": 215.0,
+   "texto": "con",
+   "zona": "arriba"
+  },
+  {
+   "desde": 215.5,
+   "hasta": 215.5,
+   "texto": "cpn mucho / cuidado,",
+   "zona": "arriba"
+  },
+  {
+   "desde": 216.0,
+   "hasta": 216.0,
+   "texto": "Y con mucho / cuidadp, empez6",
+   "zona": "arriba"
+  },
+  {
+   "desde": 216.5,
+   "hasta": 216.5,
+   "texto": "soltarla,",
+   "zona": "arriba"
+  },
+  {
+   "desde": 217.0,
+   "hasta": 217.0,
+   "texto": "soltarla  poco",
+   "zona": "arriba"
+  },
+  {
+   "desde": 217.5,
+   "hasta": 217.5,
+   "texto": "soltarla  poco a poco.",
+   "zona": "arriba"
+  },
+  {
+   "desde": 218.0,
+   "hasta": 218.0,
+   "texto": "EI primer",
+   "zona": "arriba"
+  },
+  {
+   "desde": 218.5,
+   "hasta": 218.5,
+   "texto": "EI primer intento no / Intento 1 / nofunciono",
+   "zona": "arriba"
+  },
+  {
+   "desde": 219.0,
+   "hasta": 219.0,
+   "texto": "EI primer intento no / funciono. / Intento 1 / no funciond",
+   "zona": "arriba"
+  },
+  {
+   "desde": 219.5,
+   "hasta": 219.5,
+   "texto": "Subio,",
+   "zona": "arriba"
+  },
+  {
+   "desde": 220.0,
+   "hasta": 220.0,
+   "texto": "Subio, descanso",
+   "zona": "arriba"
+  },
+  {
+   "desde": 220.5,
+   "hasta": 220.5,
+   "texto": "Subio, descanso y",
+   "zona": "arriba"
+  },
+  {
+   "desde": 221.0,
+   "hasta": 221.0,
+   "texto": "bajar. al / Intento 2",
+   "zona": "centro"
+  },
+  {
+   "desde": 221.5,
+   "hasta": 221.5,
+   "texto": "Viernes / OCTUBRE1987 / 16 / VIERNES",
+   "zona": "arriba"
+  },
+  {
+   "desde": 222.0,
+   "hasta": 222.0,
+   "texto": "Viernes dieciseis / OCTUBRE1987 / 16 / VIERNES",
+   "zona": "centro"
+  },
+  {
+   "desde": 222.5,
+   "hasta": 222.5,
+   "texto": "Viernes dieciseis de / octubre, / OCTUBRE1987 / 16 / VIERNES",
+   "zona": "centro"
+  },
+  {
+   "desde": 223.0,
+   "hasta": 223.0,
+   "texto": "en / OCTUBRE1987 / 16 / VIERNES",
+   "zona": "centro"
+  },
+  {
+   "desde": 223.5,
+   "hasta": 223.5,
+   "texto": "en la noche. / OCTUBRE1987 / 16 / VIERNES",
+   "zona": "centro"
+  },
+  {
+   "desde": 224.0,
+   "hasta": 224.0,
+   "texto": "Arriba, / olo",
+   "zona": "centro"
+  },
+  {
+   "desde": 224.5,
+   "hasta": 224.5,
+   "texto": "Arriba, miles / ao",
+   "zona": "centro"
+  },
+  {
+   "desde": 225.0,
+   "hasta": 225.0,
+   "texto": "Arriba, miles de / personas",
+   "zona": "arriba"
+  },
+  {
+   "desde": 225.5,
+   "hasta": 225.5,
+   "texto": "esperaban",
+   "zona": "arriba"
+  },
+  {
+   "desde": 226.0,
+   "hasta": 226.0,
+   "texto": "esperaban en / silencio.",
+   "zona": "arriba"
+  },
+  {
+   "desde": 226.5,
+   "hasta": 226.5,
+   "texto": "Y de pronto,",
+   "zona": "arriba"
+  },
+  {
+   "desde": 227.0,
+   "hasta": 227.0,
+   "texto": "Y de pronto, / O'Donnell",
+   "zona": "arriba"
+  },
+  {
+   "desde": 227.5,
+   "hasta": 227.5,
+   "texto": "Y de pronto, / O'Donnell empezo",
+   "zona": "arriba"
+  },
+  {
+   "desde": 228.0,
+   "hasta": 228.0,
+   "texto": "a subir",
+   "zona": "arriba"
+  },
+  {
+   "desde": 228.5,
+   "hasta": 228.5,
+   "texto": "a subir con ella en",
+   "zona": "arriba"
+  },
+  {
+   "desde": 229.0,
+   "hasta": 229.0,
+   "texto": "a subir con ella en / brazos.",
+   "zona": "arriba"
+  },
+  {
+   "desde": 229.5,
+   "hasta": 229.5,
+   "texto": "Arriba la",
+   "zona": "arriba"
+  },
+  {
+   "desde": 230.0,
+   "hasta": 230.0,
+   "texto": "Arriba la recibi6",
+   "zona": "arriba"
+  },
+  {
+   "desde": 230.5,
+   "hasta": 231.0,
+   "texto": "paramedico,",
+   "zona": "arriba"
+  },
+  {
+   "desde": 231.5,
+   "hasta": 231.5,
+   "texto": "paramedico,Steve / Forbes, / Steve Forbes / paramedico",
+   "zona": "arriba"
+  },
+  {
+   "desde": 232.0,
+   "hasta": 232.0,
+   "texto": "la / Steve Forbes / paramedico",
+   "zona": "arriba"
+  },
+  {
+   "desde": 232.5,
+   "hasta": 232.5,
+   "texto": "la saco a la / Steve Forbes / paramedico",
+   "zona": "arriba"
+  },
+  {
+   "desde": 233.0,
+   "hasta": 233.5,
+   "texto": "Envuelta,",
+   "zona": "arriba"
+  },
+  {
+   "desde": 234.0,
+   "hasta": 234.0,
+   "texto": "Envuelta, sucia",
+   "zona": "arriba"
+  },
+  {
+   "desde": 234.5,
+   "hasta": 234.5,
+   "texto": "Envuelta, sucia y",
+   "zona": "arriba"
+  },
+  {
+   "desde": 235.0,
+   "hasta": 235.0,
+   "texto": "despues",
+   "zona": "arriba"
+  },
+  {
+   "desde": 235.5,
+   "hasta": 235.5,
+   "texto": "después de",
+   "zona": "arriba"
+  },
+  {
+   "desde": 236.0,
+   "hasta": 236.0,
+   "texto": "después de / cincuenta / 58 horas",
+   "zona": "arriba"
+  },
+  {
+   "desde": 236.5,
+   "hasta": 236.5,
+   "texto": "horas. / 58 horas",
+   "zona": "arriba"
+  },
+  {
+   "desde": 237.0,
+   "hasta": 237.0,
+   "texto": "EI / 58 horas",
+   "zona": "arriba"
+  },
+  {
+   "desde": 237.5,
+   "hasta": 238.0,
+   "texto": "El patio explot6",
+   "zona": "arriba"
+  },
+  {
+   "desde": 238.5,
+   "hasta": 238.5,
+   "texto": "El patio exploto en / aplausos.",
+   "zona": "arriba"
+  },
+  {
+   "desde": 239.0,
+   "hasta": 239.0,
+   "texto": "Sonaron",
+   "zona": "arriba"
+  },
+  {
+   "desde": 239.5,
+   "hasta": 239.5,
+   "texto": "Sonaron las / campanas",
+   "zona": "arriba"
+  },
+  {
+   "desde": 240.0,
+   "hasta": 240.0,
+   "texto": "Sonaron las / campanas de las",
+   "zona": "arriba"
+  },
+  {
+   "desde": 240.5,
+   "hasta": 240.5,
+   "texto": "iglesias,",
+   "zona": "arriba"
+  },
+  {
+   "desde": 241.0,
+   "hasta": 241.0,
+   "texto": "iglesi y los",
+   "zona": "arriba"
+  },
+  {
+   "desde": 241.5,
+   "hasta": 241.5,
+   "texto": "iglesias, y los carros / tocaron",
+   "zona": "arriba"
+  },
+  {
+   "desde": 242.0,
+   "hasta": 242.0,
+   "texto": "el claxon",
+   "zona": "arriba"
+  },
+  {
+   "desde": 242.5,
+   "hasta": 242.5,
+   "texto": "el claxon por todo",
+   "zona": "arriba"
+  },
+  {
+   "desde": 243.0,
+   "hasta": 243.0,
+   "texto": "el claxon por todo el / pueblo.",
+   "zona": "arriba"
+  },
+  {
+   "desde": 243.5,
+   "hasta": 243.5,
+   "texto": "Un fotografo",
+   "zona": "arriba"
+  },
+  {
+   "desde": 244.0,
+   "hasta": 244.0,
+   "texto": "Un fotografo del / peri6dico",
+   "zona": "arriba"
+  },
+  {
+   "desde": 244.5,
+   "hasta": 244.5,
+   "texto": "local",
+   "zona": "arriba"
+  },
+  {
+   "desde": 245.0,
+   "hasta": 245.0,
+   "texto": "local tomo la",
+   "zona": "arriba"
+  },
+  {
+   "desde": 245.5,
+   "hasta": 245.5,
+   "texto": "local tomolafotol de / ese / MidlandTxas18 de octue de 1987",
+   "zona": "centro"
+  },
+  {
+   "desde": 246.0,
+   "hasta": 246.0,
+   "texto": "momento. / Midland,Texas·16deoctubrede1987",
+   "zona": "centro"
+  },
+  {
+   "desde": 246.5,
+   "hasta": 246.5,
+   "texto": "Esa foto / Midland,Texas·16deoctubrede1987",
+   "zona": "centro"
+  },
+  {
+   "desde": 247.0,
+   "hasta": 247.0,
+   "texto": "Esa foto gano / Midland,Texas·16deoctubrede1987",
+   "zona": "centro"
+  },
+  {
+   "desde": 247.5,
+   "hasta": 247.5,
+   "texto": "Esa foto gano el / premio / Midland,Texas·16deoctubrede19",
+   "zona": "centro"
+  },
+  {
+   "desde": 248.0,
+   "hasta": 248.0,
+   "texto": "Pulitzer. / Premio Pulitzer / 1988 / Midland,Texas·16deoctubre",
+   "zona": "centro"
+  },
+  {
+   "desde": 248.5,
+   "hasta": 248.5,
+   "texto": "Tres dias / Lunes 19 / OCTUBREDE1987 / BOLSA DENUEVA YORK",
+   "zona": "arriba"
+  },
+  {
+   "desde": 249.0,
+   "hasta": 249.0,
+   "texto": "Tres dias despues, / Lunes 19 / OCTUBREDE1987 / BOLSA DENUEVA YORK",
+   "zona": "arriba"
+  },
+  {
+   "desde": 249.5,
+   "hasta": 249.5,
+   "texto": "Tres dias después, la / bolsa / Lunes 19 / OCTUBREDE1987 / BOLSA DENUEVA YORK",
+   "zona": "arriba"
+  },
+  {
+   "desde": 250.0,
+   "hasta": 250.0,
+   "texto": "Nueva York / Lunes 19 / OCTUBREDE1987 / BOLSA DENUEVA YORK",
+   "zona": "arriba"
+  },
+  {
+   "desde": 250.5,
+   "hasta": 250.5,
+   "texto": "Nueva York tuvo / Lunes 19 / OCTUBREDE1987 / BOLSA DENUEVA YORK",
+   "zona": "arriba"
+  },
+  {
+   "desde": 251.0,
+   "hasta": 251.0,
+   "texto": "Nueva York tuvo la / peor / Lunes 19 / OCTUBREDE1987 / BOLSA DENUEVA YORK",
+   "zona": "arriba"
+  },
+  {
+   "desde": 251.5,
+   "hasta": 251.5,
+   "texto": "de / 22.6% / EN UN SOLO DIA / BOLSA DE NUEVA YORK / Wm",
+   "zona": "centro"
+  },
+  {
+   "desde": 252.0,
+   "hasta": 252.0,
+   "texto": "de su historia / 22.6% / EN UN SOLO DIA / BOLSA DENUEVA YORK / WM",
+   "zona": "centro"
+  },
+  {
+   "desde": 252.5,
+   "hasta": 252.5,
+   "texto": "de su historia en un / solo / 22.6% / EN UN SOLO DIA / BOLSA DENUEVA YORK / WM",
+   "zona": "centro"
+  },
+  {
+   "desde": 253.0,
+   "hasta": 253.0,
+   "texto": "dia. / 22.6% / EN UN SOLO DIA / BOLSA DENUEVA YORK / Wm",
+   "zona": "centro"
+  },
+  {
+   "desde": 253.5,
+   "hasta": 253.5,
+   "texto": "aun asi, / EL DIARIO / WALLSTREET SE / DESPLOMA",
+   "zona": "centro"
+  },
+  {
+   "desde": 254.0,
+   "hasta": 254.0,
+   "texto": "aun asi, esa / EL DIARIO / jA SALVO!",
+   "zona": "arriba"
+  },
+  {
+   "desde": 254.5,
+   "hasta": 254.5,
+   "texto": "aun asi, esa semana / ELDIARIO / JESSICA,FUERA / ELPEROOZO / jA SALVO!",
+   "zona": "arriba"
+  },
+  {
+   "desde": 255.0,
+   "hasta": 255.0,
+   "texto": "pais / EL DIARIO / ELDIARIO / JESSICA,FUERA / DEL POZO",
+   "zona": "centro"
+  },
+  {
+   "desde": 255.5,
+   "hasta": 255.5,
+   "texto": "pais seguia / EL DIARIO / ELDIARIO / JESSICA,FUERA / DEL POZO",
+   "zona": "centro"
+  },
+  {
+   "desde": 256.0,
+   "hasta": 256.0,
+   "texto": "EL DIARIO / jJESSICA VIVE!",
+   "zona": "centro"
+  },
+  {
+   "desde": 256.5,
+   "hasta": 256.5,
+   "texto": "Jessica. / EL DIARIO / JESSICA VIVE!",
+   "zona": "arriba"
+  },
+  {
+   "desde": 257.0,
+   "hasta": 257.0,
+   "texto": "Pero la historia / HOSPITAL",
+   "zona": "arriba"
+  },
+  {
+   "desde": 257.5,
+   "hasta": 257.5,
+   "texto": "Pero la historia no / acabo / HOSPITAL",
+   "zona": "arriba"
+  },
+  {
+   "desde": 258.0,
+   "hasta": 258.0,
+   "texto": "Pero la historia no / acabo ahi. / HOSPITAL",
+   "zona": "arriba"
+  },
+  {
+   "desde": 258.5,
+   "hasta": 258.5,
+   "texto": "Su pie habia",
+   "zona": "arriba"
+  },
+  {
+   "desde": 259.0,
+   "hasta": 259.0,
+   "texto": "Su pie habia pasado",
+   "zona": "arriba"
+  },
+  {
+   "desde": 259.5,
+   "hasta": 259.5,
+   "texto": "Su pie habia pasado / dos dias / 2 dias / in sangr",
+   "zona": "arriba"
+  },
+  {
+   "desde": 260.0,
+   "hasta": 260.0,
+   "texto": "sin sangre, / 2 dias / sin sangre",
+   "zona": "arriba"
+  },
+  {
+   "desde": 260.5,
+   "hasta": 260.5,
+   "texto": "sin sangre, y los / 2 dias / sin sangre",
+   "zona": "arriba"
+  },
+  {
+   "desde": 261.0,
+   "hasta": 261.0,
+   "texto": "temian / 2 dias / sin sangre",
+   "zona": "arriba"
+  },
+  {
+   "desde": 261.5,
+   "hasta": 261.5,
+   "texto": "temian perderlo. / 2 dias / sin sangre",
+   "zona": "arriba"
+  },
+  {
+   "desde": 262.0,
+   "hasta": 262.0,
+   "texto": "La",
+   "zona": "arriba"
+  },
+  {
+   "desde": 262.5,
+   "hasta": 262.5,
+   "texto": "La metieron en una",
+   "zona": "arriba"
+  },
+  {
+   "desde": 263.0,
+   "hasta": 263.5,
+   "texto": "oxigeno, / X1 / SESIONES",
+   "zona": "arriba"
+  },
+  {
+   "desde": 264.0,
+   "hasta": 264.0,
+   "texto": "oxigeno, una / x2 / SESIONES",
+   "zona": "arriba"
+  },
+  {
+   "desde": 264.5,
+   "hasta": 264.5,
+   "texto": "oxigeno, una y otra / x4 / SESIONES",
+   "zona": "arriba"
+  },
+  {
+   "desde": 265.5,
+   "hasta": 265.5,
+   "texto": "Al final",
+   "zona": "arriba"
+  },
+  {
+   "desde": 266.0,
+   "hasta": 266.0,
+   "texto": "Al final se salvo el / Se salvo el pie",
+   "zona": "arriba"
+  },
+  {
+   "desde": 266.5,
+   "hasta": 266.5,
+   "texto": "y solo / Se salvo el pie",
+   "zona": "arriba"
+  },
+  {
+   "desde": 267.0,
+   "hasta": 267.0,
+   "texto": "y solo perdio / Se salvo el pie",
+   "zona": "arriba"
+  },
+  {
+   "desde": 267.5,
+   "hasta": 267.5,
+   "texto": "y solo perdio un / dedito. / Perdi6 un dedito",
+   "zona": "arriba"
+  },
+  {
+   "desde": 268.0,
+   "hasta": 268.0,
+   "texto": "Le qued6",
+   "zona": "arriba"
+  },
+  {
+   "desde": 268.5,
+   "hasta": 268.5,
+   "texto": "Le quedo una cicatriz / cicatriz",
+   "zona": "arriba"
+  },
+  {
+   "desde": 269.0,
+   "hasta": 269.0,
+   "texto": "frente, / cicatriz",
+   "zona": "arriba"
+  },
+  {
+   "desde": 269.5,
+   "hasta": 269.5,
+   "texto": "frente, donde estuvo / cicatriz",
+   "zona": "arriba"
+  },
+  {
+   "desde": 270.0,
+   "hasta": 270.0,
+   "texto": "frente, donde estuvo / pegada / cicatriz",
+   "zona": "arriba"
+  },
+  {
+   "desde": 270.5,
+   "hasta": 270.5,
+   "texto": "metal. / cicatriz",
+   "zona": "arriba"
+  },
+  {
+   "desde": 271.0,
+   "hasta": 271.0,
+   "texto": "El presidente",
+   "zona": "arriba"
+  },
+  {
+   "desde": 271.5,
+   "hasta": 271.5,
+   "texto": "El presidente Reagan",
+   "zona": "arriba"
+  },
+  {
+   "desde": 272.0,
+   "hasta": 272.0,
+   "texto": "El presidente Reagan / dijo que",
+   "zona": "arriba"
+  },
+  {
+   "desde": 272.5,
+   "hasta": 272.5,
+   "texto": "todo el pais / 《Todo el pais se volvio / su padrino> / Ronald Reagan,presidente",
+   "zona": "arriba"
+  },
+  {
+   "desde": 273.0,
+   "hasta": 273.0,
+   "texto": "todo el pais se habia / 《Todo el pais se volvi6 / su padrino> / Ronald Reagan,presidente",
+   "zona": "arriba"
+  },
+  {
+   "desde": 273.5,
+   "hasta": 273.5,
+   "texto": "su padrino. / 《Todo el pais se volvi6 / su padrino> / Ronald Reagan,presidente",
+   "zona": "arriba"
+  },
+  {
+   "desde": 274.0,
+   "hasta": 274.0,
+   "texto": "Hasta",
+   "zona": "arriba"
+  },
+  {
+   "desde": 274.5,
+   "hasta": 274.5,
+   "texto": "Hasta le hicieron",
+   "zona": "arriba"
+  },
+  {
+   "desde": 275.0,
+   "hasta": 275.0,
+   "texto": "pelicula. / EVERYBODY'S / BABY / iculadeTV·1989",
+   "zona": "centro"
+  },
+  {
+   "desde": 275.5,
+   "hasta": 275.5,
+   "texto": "Y la",
+   "zona": "arriba"
+  },
+  {
+   "desde": 276.0,
+   "hasta": 276.0,
+   "texto": "Y la gente mand6",
+   "zona": "arriba"
+  },
+  {
+   "desde": 276.5,
+   "hasta": 277.0,
+   "texto": "donaciones",
+   "zona": "arriba"
+  },
+  {
+   "desde": 277.5,
+   "hasta": 277.5,
+   "texto": "donaciones que le / abrieron",
+   "zona": "arriba"
+  },
+  {
+   "desde": 278.0,
+   "hasta": 278.0,
+   "texto": "fondo / Un fondo / PARAJESSICA",
+   "zona": "arriba"
+  },
+  {
+   "desde": 278.5,
+   "hasta": 278.5,
+   "texto": "fondopara cuando / cumpliera / Un fondo / PARAJESSICA",
+   "zona": "arriba"
+  },
+  {
+   "desde": 279.0,
+   "hasta": 279.0,
+   "texto": "veinticinco / Un fondo / PARAJESSICA / 25 / ANOS",
+   "zona": "centro"
+  },
+  {
+   "desde": 279.5,
+   "hasta": 279.5,
+   "texto": "veinticinco anos. / Un fondo / PARAJESSICA / 25 / ANOS",
+   "zona": "centro"
+  },
+  {
+   "desde": 280.0,
+   "hasta": 280.0,
+   "texto": "aqui",
+   "zona": "arriba"
+  },
+  {
+   "desde": 280.5,
+   "hasta": 280.5,
+   "texto": "Y aqui viene lo",
+   "zona": "arriba"
+  },
+  {
+   "desde": 281.0,
+   "hasta": 281.0,
+   "texto": "aqui viene lo mas / curioso.",
+   "zona": "arriba"
+  },
+  {
+   "desde": 281.5,
+   "hasta": 282.0,
+   "texto": "Jessica",
+   "zona": "arriba"
+  },
+  {
+   "desde": 282.5,
+   "hasta": 282.5,
+   "texto": "Jessica no se / acuerda",
+   "zona": "arriba"
+  },
+  {
+   "desde": 283.0,
+   "hasta": 283.0,
+   "texto": "Jessica no se / acuerda de",
+   "zona": "arriba"
+  },
+  {
+   "desde": 283.5,
+   "hasta": 283.5,
+   "texto": "Jessica no se / acuerda de nada.",
+   "zona": "arriba"
+  },
+  {
+   "desde": 284.0,
+   "hasta": 284.0,
+   "texto": "Ni del pozo,",
+   "zona": "arriba"
+  },
+  {
+   "desde": 284.5,
+   "hasta": 284.5,
+   "texto": "Ni del pozo, ni",
+   "zona": "arriba"
+  },
+  {
+   "desde": 285.0,
+   "hasta": 285.0,
+   "texto": "cancion,",
+   "zona": "arriba"
+  },
+  {
+   "desde": 285.5,
+   "hasta": 285.5,
+   "texto": "canci6n,Ini",
+   "zona": "arriba"
+  },
+  {
+   "desde": 286.0,
+   "hasta": 286.0,
+   "texto": "cancion, ni de las / camaras.",
+   "zona": "arriba"
+  },
+  {
+   "desde": 286.5,
+   "hasta": 286.5,
+   "texto": "Se entero / 1987",
+   "zona": "centro"
+  },
+  {
+   "desde": 287.0,
+   "hasta": 287.0,
+   "texto": "Se entero de su / propia / ·1987",
+   "zona": "arriba"
+  },
+  {
+   "desde": 287.5,
+   "hasta": 287.5,
+   "texto": "historia / 1987",
+   "zona": "centro"
+  },
+  {
+   "desde": 288.0,
+   "hasta": 288.0,
+   "texto": "historia a los cinco / 5 anos ·1987",
+   "zona": "centro"
+  },
+  {
+   "desde": 288.5,
+   "hasta": 288.5,
+   "texto": "historia a los cinco / anos, / 5 anos ·1987",
+   "zona": "arriba"
+  },
+  {
+   "desde": 289.0,
+   "hasta": 289.0,
+   "texto": "viéndola / 5 anos 1987",
+   "zona": "centro"
+  },
+  {
+   "desde": 289.5,
+   "hasta": 289.5,
+   "texto": "viendola en un / programa / 5 anos ·1987",
+   "zona": "arriba"
+  },
+  {
+   "desde": 290.0,
+   "hasta": 290.0,
+   "texto": "televisi6n. / 5 anos 1987",
+   "zona": "centro"
+  },
+  {
+   "desde": 290.5,
+   "hasta": 290.5,
+   "texto": "Pero el que",
+   "zona": "arriba"
+  },
+  {
+   "desde": 291.0,
+   "hasta": 291.0,
+   "texto": "Pero el que la saco",
+   "zona": "arriba"
+  },
+  {
+   "desde": 291.5,
+   "hasta": 291.5,
+   "texto": "se acordaba",
+   "zona": "arriba"
+  },
+  {
+   "desde": 292.0,
+   "hasta": 292.0,
+   "texto": "se acordaba de toda",
+   "zona": "arriba"
+  },
+  {
+   "desde": 292.5,
+   "hasta": 292.5,
+   "texto": "Robert",
+   "zona": "arriba"
+  },
+  {
+   "desde": 293.0,
+   "hasta": 293.0,
+   "texto": "Robert O'Donnell",
+   "zona": "arriba"
+  },
+  {
+   "desde": 293.5,
+   "hasta": 293.5,
+   "texto": "Robert O'Donnell / paso",
+   "zona": "arriba"
+  },
+  {
+   "desde": 294.0,
+   "hasta": 294.0,
+   "texto": "Robert O'Donnell / paso de heroe / Heroe nacional",
+   "zona": "centro"
+  },
+  {
+   "desde": 294.5,
+   "hasta": 294.5,
+   "texto": "nacional / Heroe nacional",
+   "zona": "centro"
+  },
+  {
+   "desde": 295.0,
+   "hasta": 295.0,
+   "texto": "nacional a no / Heroe nacional",
+   "zona": "centro"
+  },
+  {
+   "desde": 295.5,
+   "hasta": 295.5,
+   "texto": "nacional a no poder / sacarse",
+   "zona": "arriba"
+  },
+  {
+   "desde": 296.0,
+   "hasta": 296.0,
+   "texto": "esos",
+   "zona": "arriba"
+  },
+  {
+   "desde": 296.5,
+   "hasta": 296.5,
+   "texto": "esos dias de la / cabeza.",
+   "zona": "arriba"
+  },
+  {
+   "desde": 297.0,
+   "hasta": 297.0,
+   "texto": "Muri6 / Robert O'Donnell / 1995.",
+   "zona": "centro"
+  },
+  {
+   "desde": 297.5,
+   "hasta": 297.5,
+   "texto": "Murio en mil / novecientos / Robert O'Donnell / 1995.",
+   "zona": "centro"
+  },
+  {
+   "desde": 298.0,
+   "hasta": 298.0,
+   "texto": "noventa / Robert O'Donnell / 1995.",
+   "zona": "centro"
+  },
+  {
+   "desde": 298.5,
+   "hasta": 298.5,
+   "texto": "noventa y cinco, / Robert O'Donnell / 1995.",
+   "zona": "centro"
+  },
+  {
+   "desde": 299.0,
+   "hasta": 299.0,
+   "texto": "noventa y cinco, con / treinta / Robert O'Donnell / 1995·37anios",
+   "zona": "centro"
+  },
+  {
+   "desde": 299.5,
+   "hasta": 299.5,
+   "texto": "siete / Robert O'Donnell / 1995·37anios",
+   "zona": "centro"
+  },
+  {
+   "desde": 300.5,
+   "hasta": 300.5,
+   "texto": "Jessica? / EY Jessica?",
+   "zona": "arriba"
+  },
+  {
+   "desde": 301.0,
+   "hasta": 301.0,
+   "texto": "Crecio,",
+   "zona": "arriba"
+  },
+  {
+   "desde": 301.5,
+   "hasta": 301.5,
+   "texto": "Crecio,termin6",
+   "zona": "arriba"
+  },
+  {
+   "desde": 302.0,
+   "hasta": 302.0,
+   "texto": "Crecio,termino la / escuela, / La escuela",
+   "zona": "arriba"
+  },
+  {
+   "desde": 302.5,
+   "hasta": 302.5,
+   "texto": "caso / Se caso",
+   "zona": "arriba"
+  },
+  {
+   "desde": 303.0,
+   "hasta": 303.0,
+   "texto": "casoy / Se caso",
+   "zona": "arriba"
+  },
+  {
+   "desde": 303.5,
+   "hasta": 303.5,
+   "texto": "caso y tuvo dos hljos / Dos hijos",
+   "zona": "arriba"
+  },
+  {
+   "desde": 304.5,
+   "hasta": 304.5,
+   "texto": "A los veinticinco / 25 anos / RECIBIO ELFONDO",
+   "zona": "arriba"
+  },
+  {
+   "desde": 305.0,
+   "hasta": 305.0,
+   "texto": "A los veinticinco / anos / 25 anos / RECIBIO ELFONDO",
+   "zona": "arriba"
+  },
+  {
+   "desde": 305.5,
+   "hasta": 305.5,
+   "texto": "el fondo, / 25 anos / RECIBIO ELFONDO",
+   "zona": "arriba"
+  },
+  {
+   "desde": 306.0,
+   "hasta": 306.0,
+   "texto": "el fondo, aunque / 25 anos / RECIBIO ELFONDO",
+   "zona": "arriba"
+  },
+  {
+   "desde": 306.5,
+   "hasta": 306.5,
+   "texto": "el fondo, aunque una / parte / 25 anos / RECIBIOELFONDO",
+   "zona": "arriba"
+  },
+  {
+   "desde": 307.0,
+   "hasta": 307.0,
+   "texto": "habia perdido / 25 anos / RECIBIO EL FONDO",
+   "zona": "arriba"
+  },
+  {
+   "desde": 307.5,
+   "hasta": 307.5,
+   "texto": "habia perdido en la / crisis / Crisis de 2008",
+   "zona": "arriba"
+  },
+  {
+   "desde": 308.0,
+   "hasta": 308.0,
+   "texto": "dos mil / Crisis de 2008",
+   "zona": "arriba"
+  },
+  {
+   "desde": 308.5,
+   "hasta": 308.5,
+   "texto": "Nunca",
+   "zona": "arriba"
+  },
+  {
+   "desde": 309.0,
+   "hasta": 309.0,
+   "texto": "Nunca se quiso",
+   "zona": "arriba"
+  },
+  {
+   "desde": 309.5,
+   "hasta": 309.5,
+   "texto": "cicatriz / cicatriz",
+   "zona": "arriba"
+  },
+  {
+   "desde": 310.0,
+   "hasta": 310.0,
+   "texto": "cicatriz de la / cicatriz",
+   "zona": "arriba"
+  },
+  {
+   "desde": 310.5,
+   "hasta": 310.5,
+   "texto": "el patio",
+   "zona": "centro"
+  },
+  {
+   "desde": 311.0,
+   "hasta": 311.0,
+   "texto": "Y vive a / su casa / el patio",
+   "zona": "centro"
+  },
+  {
+   "desde": 311.5,
+   "hasta": 311.5,
+   "texto": "Y vive a menos de / su casa / el patio",
+   "zona": "centro"
+  },
+  {
+   "desde": 312.0,
+   "hasta": 312.0,
+   "texto": "kilometros / <3km / su casa / el patio",
+   "zona": "centro"
+  },
+  {
+   "desde": 312.5,
+   "hasta": 312.5,
+   "texto": "kilometros de aquel / <3km / su casa / el patio",
+   "zona": "centro"
+  },
+  {
+   "desde": 313.5,
+   "hasta": 313.5,
+   "texto": "despues",
+   "zona": "arriba"
+  },
+  {
+   "desde": 314.0,
+   "hasta": 314.0,
+   "texto": "rescate,",
+   "zona": "arriba"
+  },
+  {
+   "desde": 314.5,
+   "hasta": 314.5,
+   "texto": "ella / Jessica / 2anosy medio",
+   "zona": "centro"
+  },
+  {
+   "desde": 315.0,
+   "hasta": 315.0,
+   "texto": "destapo / Jessica / 2anosymedio",
+   "zona": "centro"
+  },
+  {
+   "desde": 315.5,
+   "hasta": 315.5,
+   "texto": "monumento / Jessica / A LOSQUE 2anosymedio / LA RESCATARON / 1988",
+   "zona": "centro"
+  },
+  {
+   "desde": 316.0,
+   "hasta": 316.0,
+   "texto": "monumento los / Jessica / 2anosymedio / ALOSQUE / LA RESCATARON / 1988",
+   "zona": "centro"
+  },
+  {
+   "desde": 316.5,
+   "hasta": 316.5,
+   "texto": "sacaron. / Jessica / ALOSQUE 2anosymedio / LA RESCATARON / 1988",
+   "zona": "centro"
+  },
+  {
+   "desde": 317.0,
+   "hasta": 317.0,
+   "texto": "Todo un",
+   "zona": "arriba"
+  },
+  {
+   "desde": 317.5,
+   "hasta": 317.5,
+   "texto": "Todo un pais la vio",
+   "zona": "arriba"
+  },
+  {
+   "desde": 318.0,
+   "hasta": 318.0,
+   "texto": "de",
+   "zona": "arriba"
+  },
+  {
+   "desde": 318.5,
+   "hasta": 318.5,
+   "texto": "de ese tubo de",
+   "zona": "arriba"
+  },
+  {
+   "desde": 319.0,
+   "hasta": 319.5,
+   "texto": "centimetros. / 20 cm",
+   "zona": "centro"
+  },
+  {
+   "desde": 320.0,
+   "hasta": 320.0,
+   "texto": "Y la / 20 cm",
+   "zona": "centro"
+  },
+  {
+   "desde": 320.5,
+   "hasta": 320.5,
+   "texto": "Y la unica persona",
+   "zona": "arriba"
+  },
+  {
+   "desde": 321.0,
+   "hasta": 321.0,
+   "texto": "Y la unica persona / que",
+   "zona": "arriba"
+  },
+  {
+   "desde": 321.5,
+   "hasta": 321.5,
+   "texto": "recuerda",
+   "zona": "arriba"
+  },
+  {
+   "desde": 322.0,
+   "hasta": 322.0,
+   "texto": "recuerda esas / cincuenta / 58 horas",
+   "zona": "arriba"
+  },
+  {
+   "desde": 322.5,
+   "hasta": 322.5,
+   "texto": "58 horas",
+   "zona": "centro"
+  },
+  {
+   "desde": 323.0,
+   "hasta": 323.0,
+   "texto": "horas... / 58horas",
+   "zona": "arriba"
+  }
+ ],
+ "primer_texto_s": 0.0,
+ "texto_gancho": "Esta | Esta nina de un ano | medio | medio dayo a un | medio dayo a un / pozo del | ancho de un",
+ "palabras_texto_gancho": 20,
+ "pct_tiempo_con_texto": 99,
+ "habla": {
+  "hay_voz": true,
+  "primera_palabra_s": 0.0,
+  "palabras": 1140,
+  "palabras_por_seg": 3.53,
+  "palabras_por_seg_hablando": 4.0,
+  "palabras_primeros_3s": 16,
+  "frase_primeros_3s": "Esta niña de un año y medio cayó a un pozo del ancho de un plato."
+ },
+ "volumen": {
+  "integrado_lufs": -8.2,
+  "por_segundo": [
+   -40.4,
+   -6.3,
+   -7.1,
+   -9.7,
+   -7.3,
+   -7.4,
+   -10.3,
+   -10.3,
+   -8.0,
+   -9.1,
+   -7.1,
+   -10.5,
+   -8.1,
+   -9.3,
+   -8.5,
+   -9.3,
+   -7.9,
+   -8.3,
+   -9.2,
+   -8.3,
+   -9.0,
+   -7.9,
+   -9.3,
+   -11.0,
+   -9.8,
+   -8.4,
+   -8.8,
+   -7.8,
+   -9.1,
+   -7.7,
+   -7.9,
+   -9.7,
+   -9.2,
+   -10.2,
+   -8.7,
+   -7.9,
+   -10.3,
+   -9.3,
+   -10.9,
+   -9.2,
+   -8.2,
+   -9.6,
+   -7.4,
+   -7.7,
+   -8.9,
+   -9.2,
+   -6.8,
+   -10.6,
+   -8.4,
+   -7.7,
+   -9.6,
+   -7.0,
+   -8.5,
+   -8.0,
+   -8.6,
+   -9.6,
+   -9.5,
+   -7.8,
+   -8.5,
+   -8.6,
+   -10.2,
+   -8.5,
+   -9.2,
+   -8.0,
+   -9.8,
+   -10.2,
+   -8.3,
+   -7.8,
+   -8.7,
+   -8.1,
+   -11.0,
+   -10.2,
+   -7.4,
+   -7.4,
+   -7.9,
+   -8.9,
+   -8.2,
+   -9.5,
+   -8.3,
+   -8.1,
+   -8.1,
+   -8.7,
+   -9.8,
+   -6.5,
+   -9.0,
+   -9.4,
+   -8.4,
+   -10.6,
+   -8.9,
+   -10.4,
+   -10.2,
+   -9.5,
+   -10.5,
+   -8.9,
+   -7.7,
+   -9.5,
+   -8.6,
+   -10.1,
+   -7.1,
+   -7.8,
+   -10.8,
+   -9.4,
+   -9.4,
+   -10.8,
+   -10.5,
+   -9.2,
+   -11.1,
+   -9.9,
+   -10.5,
+   -8.0,
+   -7.5,
+   -10.2,
+   -9.2,
+   -8.3,
+   -10.4,
+   -9.3,
+   -9.0,
+   -7.1,
+   -9.4,
+   -7.9,
+   -8.7,
+   -8.3,
+   -7.7,
+   -10.2,
+   -7.5,
+   -8.3,
+   -6.2,
+   -7.0,
+   -9.6,
+   -7.0,
+   -7.2,
+   -7.2,
+   -8.0,
+   -9.4,
+   -8.7,
+   -9.6,
+   -9.9,
+   -9.1,
+   -8.6,
+   -8.8,
+   -8.8,
+   -8.3,
+   -7.6,
+   -7.5,
+   -6.6,
+   -6.8,
+   -8.8,
+   -7.1,
+   -8.5,
+   -8.9,
+   -6.8,
+   -10.2,
+   -9.2,
+   -7.6,
+   -8.6,
+   -7.4,
+   -8.1,
+   -8.5,
+   -7.5,
+   -10.1,
+   -8.3,
+   -8.3,
+   -6.2,
+   -10.3,
+   -9.5,
+   -10.2,
+   -8.1,
+   -10.0,
+   -9.5,
+   -7.6,
+   -7.4,
+   -7.5,
+   -9.5,
+   -8.6,
+   -8.4,
+   -7.4,
+   -8.9,
+   -9.6,
+   -10.2,
+   -7.9,
+   -9.2,
+   -7.7,
+   -8.1,
+   -8.7,
+   -7.5,
+   -9.0,
+   -10.2,
+   -9.1,
+   -7.7,
+   -9.3,
+   -8.0,
+   -7.7,
+   -8.0,
+   -7.1,
+   -7.1,
+   -10.2,
+   -7.3,
+   -9.5,
+   -9.8,
+   -7.7,
+   -7.7,
+   -8.3,
+   -7.9,
+   -9.5,
+   -6.7,
+   -9.3,
+   -7.5,
+   -9.0,
+   -7.6,
+   -8.9,
+   -10.0,
+   -10.8,
+   -8.8,
+   -8.2,
+   -8.3,
+   -7.8,
+   -8.3,
+   -12.3,
+   -8.6,
+   -9.7,
+   -9.4,
+   -8.8,
+   -6.7,
+   -8.2,
+   -7.4,
+   -7.1,
+   -8.5,
+   -8.1,
+   -7.2,
+   -10.4,
+   -8.0,
+   -9.9,
+   -10.1,
+   -8.7,
+   -7.5,
+   -8.0,
+   -6.8,
+   -8.6,
+   -8.2,
+   -9.2,
+   -7.6,
+   -8.6,
+   -8.4,
+   -9.5,
+   -7.8,
+   -7.4,
+   -9.0,
+   -7.7,
+   -9.4,
+   -8.2,
+   -7.5,
+   -7.8,
+   -6.9,
+   -8.6,
+   -8.3,
+   -6.1,
+   -9.9,
+   -7.5,
+   -8.8,
+   -7.9,
+   -8.0,
+   -7.3,
+   -9.4,
+   -8.9,
+   -7.2,
+   -10.8,
+   -9.0,
+   -8.0,
+   -9.5,
+   -9.0,
+   -9.2,
+   -7.8,
+   -8.3,
+   -7.8,
+   -9.7,
+   -9.9,
+   -7.8,
+   -8.8,
+   -7.8,
+   -8.3,
+   -8.9,
+   -9.8,
+   -7.2,
+   -9.0,
+   -8.3,
+   -8.0,
+   -10.0,
+   -7.9,
+   -7.8,
+   -8.0,
+   -9.2,
+   -8.1,
+   -10.0,
+   -8.6,
+   -8.0,
+   -7.2,
+   -8.2,
+   -7.7,
+   -7.7,
+   -10.0,
+   -11.4,
+   -9.0,
+   -8.9,
+   -8.8,
+   -10.2,
+   -7.1,
+   -10.2,
+   -8.5,
+   -8.3,
+   -7.9,
+   -11.0,
+   -6.7,
+   -8.2,
+   -9.7,
+   -9.5,
+   -6.7,
+   -9.5,
+   -8.5,
+   -7.1,
+   -8.5,
+   -8.4,
+   -8.9,
+   -8.5,
+   -11.1
+  ],
+  "silencios": []
+ }
+}

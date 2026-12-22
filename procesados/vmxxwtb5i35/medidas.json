@@ -1,0 +1,735 @@
+{
+ "cortes": [
+  2.05,
+  4.8,
+  8.41,
+  13.4,
+  14.93,
+  32.85,
+  34.42,
+  36.82,
+  37.92,
+  42.74,
+  46.83,
+  49.28,
+  51.53,
+  52.99
+ ],
+ "n_cortes": 14,
+ "primer_corte_s": 2.05,
+ "cortes_por_10s": 2.33,
+ "plano_medio_s": 4.0,
+ "plano_mas_largo_s": 17.92,
+ "texto_pantalla": [
+  {
+   "desde": 0.0,
+   "hasta": 0.0,
+   "texto": "Cuando / SAPIENS",
+   "zona": "abajo"
+  },
+  {
+   "desde": 0.5,
+   "hasta": 0.5,
+   "texto": "3001 / 30 / un medico / SAPIENS",
+   "zona": "centro"
+  },
+  {
+   "desde": 1.0,
+   "hasta": 1.5,
+   "texto": "una inyecci6n / SAPIENS",
+   "zona": "abajo"
+  },
+  {
+   "desde": 2.0,
+   "hasta": 2.0,
+   "texto": "aveces / SAPIENS",
+   "zona": "abajo"
+  },
+  {
+   "desde": 2.5,
+   "hasta": 2.5,
+   "texto": "puede / SAPIENS",
+   "zona": "abajo"
+  },
+  {
+   "desde": 3.0,
+   "hasta": 3.0,
+   "texto": "empujar / SAPIENS",
+   "zona": "abajo"
+  },
+  {
+   "desde": 3.5,
+   "hasta": 3.5,
+   "texto": "accidentalmente / SAPIENS",
+   "zona": "abajo"
+  },
+  {
+   "desde": 4.0,
+   "hasta": 4.0,
+   "texto": "la aguja / SAPIENS",
+   "zona": "abajo"
+  },
+  {
+   "desde": 4.5,
+   "hasta": 4.5,
+   "texto": "laaguja / SAPIENS",
+   "zona": "abajo"
+  },
+  {
+   "desde": 5.0,
+   "hasta": 5.0,
+   "texto": "atravesar / SAPIENS",
+   "zona": "abajo"
+  },
+  {
+   "desde": 5.5,
+   "hasta": 5.5,
+   "texto": "por completo / SAPIENS",
+   "zona": "abajo"
+  },
+  {
+   "desde": 6.0,
+   "hasta": 6.0,
+   "texto": "unavena / SAPIENS",
+   "zona": "abajo"
+  },
+  {
+   "desde": 6.5,
+   "hasta": 6.5,
+   "texto": "perforando / SAPIENS",
+   "zona": "abajo"
+  },
+  {
+   "desde": 7.0,
+   "hasta": 7.0,
+   "texto": "ambos / SAPIENS",
+   "zona": "abajo"
+  },
+  {
+   "desde": 7.5,
+   "hasta": 8.0,
+   "texto": "lados / SAPIENS",
+   "zona": "abajo"
+  },
+  {
+   "desde": 8.5,
+   "hasta": 8.5,
+   "texto": "retiran / SAPIENS",
+   "zona": "abajo"
+  },
+  {
+   "desde": 9.0,
+   "hasta": 9.0,
+   "texto": "la aguja / SAPIENS",
+   "zona": "abajo"
+  },
+  {
+   "desde": 9.5,
+   "hasta": 9.5,
+   "texto": "quedan / SAPIENS",
+   "zona": "abajo"
+  },
+  {
+   "desde": 10.0,
+   "hasta": 10.0,
+   "texto": "dos pequenos / SAPIENS",
+   "zona": "abajo"
+  },
+  {
+   "desde": 10.5,
+   "hasta": 11.0,
+   "texto": "agujeros / SAPIENS",
+   "zona": "abajo"
+  },
+  {
+   "desde": 11.5,
+   "hasta": 11.5,
+   "texto": "en la vena / SAPIENS",
+   "zona": "abajo"
+  },
+  {
+   "desde": 12.0,
+   "hasta": 12.0,
+   "texto": "Antes / SAPIENS",
+   "zona": "abajo"
+  },
+  {
+   "desde": 12.5,
+   "hasta": 12.5,
+   "texto": "el cuerpo / SAPIENS",
+   "zona": "abajo"
+  },
+  {
+   "desde": 13.0,
+   "hasta": 13.0,
+   "texto": "espesar / SAPIENS",
+   "zona": "abajo"
+  },
+  {
+   "desde": 13.5,
+   "hasta": 13.5,
+   "texto": "la sangre / SAPIENS",
+   "zona": "abajo"
+  },
+  {
+   "desde": 14.0,
+   "hasta": 14.5,
+   "texto": "ysellarlos / SAPIENS",
+   "zona": "abajo"
+  },
+  {
+   "desde": 15.0,
+   "hasta": 15.0,
+   "texto": "de esa sangre / SAPIENS",
+   "zona": "abajo"
+  },
+  {
+   "desde": 15.5,
+   "hasta": 16.0,
+   "texto": "se filtra / SAPIENS",
+   "zona": "abajo"
+  },
+  {
+   "desde": 16.5,
+   "hasta": 16.5,
+   "texto": "los tejidos / SAPIENS",
+   "zona": "abajo"
+  },
+  {
+   "desde": 17.0,
+   "hasta": 17.5,
+   "texto": "cercanos / SAPIENS",
+   "zona": "abajo"
+  },
+  {
+   "desde": 18.0,
+   "hasta": 18.0,
+   "texto": "Esa sangre / SAPIENS",
+   "zona": "abajo"
+  },
+  {
+   "desde": 18.5,
+   "hasta": 18.5,
+   "texto": "acumulada / SAPIENS",
+   "zona": "abajo"
+  },
+  {
+   "desde": 19.0,
+   "hasta": 19.0,
+   "texto": "debajo / SAPIENS",
+   "zona": "abajo"
+  },
+  {
+   "desde": 19.5,
+   "hasta": 19.5,
+   "texto": "de la piel / SAPIENS",
+   "zona": "abajo"
+  },
+  {
+   "desde": 20.0,
+   "hasta": 20.0,
+   "texto": "unazona / SAPIENS",
+   "zona": "abajo"
+  },
+  {
+   "desde": 20.5,
+   "hasta": 20.5,
+   "texto": "oscura / SAPIENS",
+   "zona": "abajo"
+  },
+  {
+   "desde": 21.0,
+   "hasta": 21.5,
+   "texto": "ysensible / SAPIENS",
+   "zona": "abajo"
+  },
+  {
+   "desde": 22.0,
+   "hasta": 22.0,
+   "texto": "asiaparecen / SAPIENS",
+   "zona": "abajo"
+  },
+  {
+   "desde": 22.5,
+   "hasta": 23.0,
+   "texto": "los moretones / SAPIENS",
+   "zona": "abajo"
+  },
+  {
+   "desde": 23.5,
+   "hasta": 23.5,
+   "texto": "manchas / SAPIENS",
+   "zona": "abajo"
+  },
+  {
+   "desde": 24.0,
+   "hasta": 24.0,
+   "texto": "irregulares / SAPIENS",
+   "zona": "abajo"
+  },
+  {
+   "desde": 24.5,
+   "hasta": 24.5,
+   "texto": "aveces / SAPIENS",
+   "zona": "abajo"
+  },
+  {
+   "desde": 25.0,
+   "hasta": 25.0,
+   "texto": "vez / SAPIENS",
+   "zona": "abajo"
+  },
+  {
+   "desde": 25.5,
+   "hasta": 25.5,
+   "texto": "despues de / SAPIENS",
+   "zona": "abajo"
+  },
+  {
+   "desde": 26.0,
+   "hasta": 26.0,
+   "texto": "una inyeccion / SAPIENS",
+   "zona": "abajo"
+  },
+  {
+   "desde": 26.5,
+   "hasta": 26.5,
+   "texto": "una inyecci6n / SAPIENS",
+   "zona": "abajo"
+  },
+  {
+   "desde": 27.0,
+   "hasta": 27.0,
+   "texto": "Oextraccion / SAPIENS",
+   "zona": "abajo"
+  },
+  {
+   "desde": 27.5,
+   "hasta": 28.0,
+   "texto": "de sangre / SAPIENS",
+   "zona": "abajo"
+  },
+  {
+   "desde": 28.5,
+   "hasta": 28.5,
+   "texto": "siuna / SAPIENS",
+   "zona": "abajo"
+  },
+  {
+   "desde": 29.0,
+   "hasta": 29.0,
+   "texto": "aguja / SAPIENS",
+   "zona": "abajo"
+  },
+  {
+   "desde": 29.5,
+   "hasta": 29.5,
+   "texto": "10 / entra / SAPIENS",
+   "zona": "centro"
+  },
+  {
+   "desde": 30.0,
+   "hasta": 30.0,
+   "texto": "poraccidente / SAPIENS",
+   "zona": "abajo"
+  },
+  {
+   "desde": 30.5,
+   "hasta": 30.5,
+   "texto": "en una arteria / SAPIENS",
+   "zona": "abajo"
+  },
+  {
+   "desde": 31.0,
+   "hasta": 31.0,
+   "texto": "el problema / SAPIENS",
+   "zona": "abajo"
+  },
+  {
+   "desde": 31.5,
+   "hasta": 31.5,
+   "texto": "puede ser / SAPIENS",
+   "zona": "abajo"
+  },
+  {
+   "desde": 32.0,
+   "hasta": 32.0,
+   "texto": "mucho / SAPIENS",
+   "zona": "abajo"
+  },
+  {
+   "desde": 32.5,
+   "hasta": 32.5,
+   "texto": "mas serio / SAPIENS",
+   "zona": "abajo"
+  },
+  {
+   "desde": 33.0,
+   "hasta": 33.0,
+   "texto": "que un simple / SAPIENS",
+   "zona": "abajo"
+  },
+  {
+   "desde": 33.5,
+   "hasta": 34.0,
+   "texto": "moreton / SAPIENS",
+   "zona": "abajo"
+  },
+  {
+   "desde": 34.5,
+   "hasta": 34.5,
+   "texto": "El medicamento / SAPIEI",
+   "zona": "abajo"
+  },
+  {
+   "desde": 35.0,
+   "hasta": 35.0,
+   "texto": "puedeir / ENS",
+   "zona": "abajo"
+  },
+  {
+   "desde": 35.5,
+   "hasta": 35.5,
+   "texto": "directo",
+   "zona": "abajo"
+  },
+  {
+   "desde": 36.0,
+   "hasta": 36.0,
+   "texto": "unazona / SA NS",
+   "zona": "abajo"
+  },
+  {
+   "desde": 36.5,
+   "hasta": 36.5,
+   "texto": "delcuerpo / APIENS",
+   "zona": "abajo"
+  },
+  {
+   "desde": 37.0,
+   "hasta": 37.5,
+   "texto": "velocidad / SAPIENS",
+   "zona": "abajo"
+  },
+  {
+   "desde": 38.0,
+   "hasta": 38.0,
+   "texto": "El problema / SAPIENS",
+   "zona": "abajo"
+  },
+  {
+   "desde": 38.5,
+   "hasta": 38.5,
+   "texto": "algunas / SAPIENS",
+   "zona": "abajo"
+  },
+  {
+   "desde": 39.0,
+   "hasta": 39.0,
+   "texto": "sustancias / APIENS",
+   "zona": "abajo"
+  },
+  {
+   "desde": 39.5,
+   "hasta": 39.5,
+   "texto": "pueden / SAPIENS",
+   "zona": "abajo"
+  },
+  {
+   "desde": 40.0,
+   "hasta": 40.5,
+   "texto": "elvaso / SAPiENS",
+   "zona": "abajo"
+  },
+  {
+   "desde": 41.0,
+   "hasta": 41.5,
+   "texto": "que se cierre / SAPIENS",
+   "zona": "abajo"
+  },
+  {
+   "desde": 42.0,
+   "hasta": 42.0,
+   "texto": "por dentro / SAPIENS",
+   "zona": "abajo"
+  },
+  {
+   "desde": 42.5,
+   "hasta": 42.5,
+   "texto": "Sieso / SAPIENS",
+   "zona": "abajo"
+  },
+  {
+   "desde": 43.0,
+   "hasta": 43.0,
+   "texto": "pasa / SAPIENS",
+   "zona": "abajo"
+  },
+  {
+   "desde": 43.5,
+   "hasta": 43.5,
+   "texto": "deja / SAPIENS",
+   "zona": "abajo"
+  },
+  {
+   "desde": 44.0,
+   "hasta": 44.0,
+   "texto": "dellegar / SAPIENS",
+   "zona": "abajo"
+  },
+  {
+   "desde": 44.5,
+   "hasta": 44.5,
+   "texto": "correctamente / SAPIENS",
+   "zona": "abajo"
+  },
+  {
+   "desde": 45.0,
+   "hasta": 45.0,
+   "texto": "puede / SAPIEN",
+   "zona": "abajo"
+  },
+  {
+   "desde": 45.5,
+   "hasta": 45.5,
+   "texto": "ponerse / SAPIENS",
+   "zona": "abajo"
+  },
+  {
+   "desde": 46.0,
+   "hasta": 46.0,
+   "texto": "Omorada / SAPIEN",
+   "zona": "abajo"
+  },
+  {
+   "desde": 46.5,
+   "hasta": 46.5,
+   "texto": "Omorada / SAPIENS",
+   "zona": "abajo"
+  },
+  {
+   "desde": 47.0,
+   "hasta": 47.0,
+   "texto": "a doler / SAPIENS",
+   "zona": "abajo"
+  },
+  {
+   "desde": 47.5,
+   "hasta": 47.5,
+   "texto": "muchisimo / SAPIENS",
+   "zona": "abajo"
+  },
+  {
+   "desde": 48.0,
+   "hasta": 48.0,
+   "texto": "y perder / SAPIENS",
+   "zona": "abajo"
+  },
+  {
+   "desde": 48.5,
+   "hasta": 49.0,
+   "texto": "sensibilidad / SAPIENS",
+   "zona": "abajo"
+  },
+  {
+   "desde": 49.5,
+   "hasta": 49.5,
+   "texto": "tejido / SAPIENS",
+   "zona": "abajo"
+  },
+  {
+   "desde": 50.0,
+   "hasta": 50.0,
+   "texto": "demasiado / SAPIENS",
+   "zona": "abajo"
+  },
+  {
+   "desde": 50.5,
+   "hasta": 50.5,
+   "texto": "tiempo / SAPIENS",
+   "zona": "abajo"
+  },
+  {
+   "desde": 51.0,
+   "hasta": 51.0,
+   "texto": "sin sangre / SAPIENS",
+   "zona": "abajo"
+  },
+  {
+   "desde": 51.5,
+   "hasta": 51.5,
+   "texto": "empieza / SAI",
+   "zona": "abajo"
+  },
+  {
+   "desde": 52.0,
+   "hasta": 52.0,
+   "texto": "a danarse / SAPIEN",
+   "zona": "abajo"
+  },
+  {
+   "desde": 52.5,
+   "hasta": 52.5,
+   "texto": "a danarse / SAPIENS",
+   "zona": "abajo"
+  },
+  {
+   "desde": 53.0,
+   "hasta": 53.0,
+   "texto": "yen casos / SAPIENS",
+   "zona": "abajo"
+  },
+  {
+   "desde": 53.5,
+   "hasta": 53.5,
+   "texto": "graves / SAPIENS",
+   "zona": "abajo"
+  },
+  {
+   "desde": 54.0,
+   "hasta": 54.0,
+   "texto": "morir / SAPIEN",
+   "zona": "abajo"
+  },
+  {
+   "desde": 54.5,
+   "hasta": 54.5,
+   "texto": "parte / SAPi",
+   "zona": "abajo"
+  },
+  {
+   "desde": 55.0,
+   "hasta": 55.0,
+   "texto": "zona / SAPi",
+   "zona": "abajo"
+  },
+  {
+   "desde": 55.5,
+   "hasta": 55.5,
+   "texto": "anboi / SAPIENS",
+   "zona": "abajo"
+  },
+  {
+   "desde": 56.0,
+   "hasta": 56.0,
+   "texto": "significa / SAPIENS",
+   "zona": "abajo"
+  },
+  {
+   "desde": 56.5,
+   "hasta": 56.5,
+   "texto": "que / SAPIENS",
+   "zona": "abajo"
+  },
+  {
+   "desde": 57.0,
+   "hasta": 57.0,
+   "texto": "sufriran / SAPIENS",
+   "zona": "abajo"
+  },
+  {
+   "desde": 57.5,
+   "hasta": 57.5,
+   "texto": "necrosis / SAPIENS",
+   "zona": "abajo"
+  },
+  {
+   "desde": 58.0,
+   "hasta": 58.0,
+   "texto": "esgrave / SAPIENS",
+   "zona": "abajo"
+  },
+  {
+   "desde": 58.5,
+   "hasta": 58.5,
+   "texto": "debera / SAPIENS",
+   "zona": "abajo"
+  },
+  {
+   "desde": 59.0,
+   "hasta": 59.5,
+   "texto": "serretirado / SAPIENS",
+   "zona": "abajo"
+  }
+ ],
+ "primer_texto_s": 0.0,
+ "texto_gancho": "Cuando / SAPIENS | 3001 / 30 / un medico / SAPIENS | una inyecci6n / SAPIENS | aveces / SAPIENS | puede / SAPIENS",
+ "palabras_texto_gancho": 14,
+ "pct_tiempo_con_texto": 100,
+ "habla": {
+  "hay_voz": true,
+  "primera_palabra_s": 0.0,
+  "palabras": 197,
+  "palabras_por_seg": 3.28,
+  "palabras_por_seg_hablando": 3.59,
+  "palabras_primeros_3s": 11,
+  "frase_primeros_3s": "Cuando un médico te pone una inyección, a veces puede empujar"
+ },
+ "volumen": {
+  "integrado_lufs": -26.5,
+  "por_segundo": [
+   -54.5,
+   -26.3,
+   -27.1,
+   -26.8,
+   -27.2,
+   -28.4,
+   -27.4,
+   -26.6,
+   -27.4,
+   -26.3,
+   -26.6,
+   -26.7,
+   -27.5,
+   -26.2,
+   -26.4,
+   -26.1,
+   -26.6,
+   -26.7,
+   -26.4,
+   -26.2,
+   -26.4,
+   -26.4,
+   -26.0,
+   -26.6,
+   -26.8,
+   -26.8,
+   -26.1,
+   -26.1,
+   -26.2,
+   -26.4,
+   -26.3,
+   -26.1,
+   -26.0,
+   -26.0,
+   -26.2,
+   -26.8,
+   -26.9,
+   -27.4,
+   -26.9,
+   -26.2,
+   -26.0,
+   -26.1,
+   -26.7,
+   -25.9,
+   -27.2,
+   -26.9,
+   -26.7,
+   -26.9,
+   -26.7,
+   -27.7,
+   -27.0,
+   -27.4,
+   -26.4,
+   -26.2,
+   -26.1,
+   -27.7,
+   -26.8,
+   -26.2,
+   -26.2,
+   -27.4,
+   -34.8
+  ],
+  "silencios": []
+ }
+}

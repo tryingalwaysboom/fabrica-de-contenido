@@ -233,6 +233,20 @@ def main(a):
               f"# Cerebro v{c.get('version')} · {c.get('actualizado')} · {c.get('modo')}\n\n"
               f"{c.get('cambios', '')}\n\n{c.get('resumen', '')}")
     write("cerebro/en-comun-medido.md", estadisticas(videos))
+    # Cerebros por categoría y lo medido de cada categoría
+    cats = load(a[3] if len(a) > 3 else None)
+    porc = {}
+    for v in videos:
+        porc.setdefault(v.get("categoria") or (v.get("estudio") or {}).get("categoria") or "Sin categoría", []).append(v)
+    for cat, vs in porc.items():
+        base = "cerebro/categorias/" + carpeta_cat(cat)
+        write(base + "/en-comun-medido.md", estadisticas(vs).replace("# Lo que tienen en común (medido)", f"# {cat}: lo que tienen en común (medido)", 1))
+    for c in cats:
+        cat = c.get("categoria") or c["id"]
+        hdr = f"_Cerebro de {cat} v{c.get('version')} · {c.get('n_videos')} vídeos · {c.get('actualizado')}_\n"
+        write("cerebro/categorias/" + carpeta_cat(cat) + "/formulas.md", f"# {cat}\n{hdr}\n{c.get('resumen', '')}\n\n"
+              + (f"**Frente al general:** {c.get('vs_general')}\n\n" if c.get("vs_general") else "")
+              + "\n\n".join(f"## {t}\n{items(c.get(k), names)}" for k, t in SECS))
     # Borrados: lo que ya no está en la app sale también del repo
     ids = {v["id"] for v in todos}
     if ids:  # si la lectura vino vacía no se borra nada, por seguridad

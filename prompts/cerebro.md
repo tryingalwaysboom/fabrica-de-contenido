@@ -19,3 +19,13 @@ Forma del documento (set completo):
 "actualizado": fecha ISO, "modo":"incremental", "ultimo_video": id o null}
 
 Guarda el mismo documento también en cerebro_versiones/vNNNN (versión con 4 cifras).
+
+
+## Cerebros por categoría (colección cerebros_cat)
+
+Además del general, cada categoría con 8 o más vídeos completos tiene su propio cerebro en cerebros_cat/<clave>, donde la clave es el nombre de la categoría en minúsculas, sin tildes y con guiones (ej. "Salud, cuerpo y belleza" → "salud-cuerpo-y-belleza"). Con menos de 8 vídeos no se crea: sacaría conclusiones por casualidad.
+
+- Recoge SOLO lo propio de esa categoría: lo que la diferencia del cerebro general o lo que en ella funciona distinto. No copies las reglas generales.
+- Misma forma que el general (sin n_reconstruccion de otro), y además: "categoria": nombre exacto, "vs_general": "en qué se diferencia de las reglas generales", "n_videos": completos de la categoría.
+- "en X de N": N son los vídeos completos de esa categoría.
+- Si la categoría llega a 8 y aún no tiene cerebro, créalo una vez con todos sus estudios (modo "creacion", n_reconstruccion = n_videos). A partir de ahí, siempre incremental con cada vídeo nuevo de esa categoría; la reconstrucción desde cero solo la lanza el usuario con el botón de la app.

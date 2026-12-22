@@ -1,0 +1,776 @@
+{
+ "cortes": [
+  12.93,
+  15.03
+ ],
+ "n_cortes": 2,
+ "primer_corte_s": 12.93,
+ "cortes_por_10s": 0.33,
+ "plano_medio_s": 20.0,
+ "plano_mas_largo_s": 44.97,
+ "texto_pantalla": [
+  {
+   "desde": 0.0,
+   "hasta": 0.0,
+   "texto": "Subscribe",
+   "zona": "abajo"
+  },
+  {
+   "desde": 0.5,
+   "hasta": 0.5,
+   "texto": "ES / Subscribe",
+   "zona": "abajo"
+  },
+  {
+   "desde": 1.0,
+   "hasta": 1.0,
+   "texto": "Ml / Subscribe",
+   "zona": "abajo"
+  },
+  {
+   "desde": 1.5,
+   "hasta": 1.5,
+   "texto": "LARGO / Subscribe",
+   "zona": "abajo"
+  },
+  {
+   "desde": 2.0,
+   "hasta": 2.0,
+   "texto": "Subscribe",
+   "zona": "abajo"
+  },
+  {
+   "desde": 2.5,
+   "hasta": 2.5,
+   "texto": "ANGOSTO / DSubscribe",
+   "zona": "abajo"
+  },
+  {
+   "desde": 3.0,
+   "hasta": 3.0,
+   "texto": "Subscribe",
+   "zona": "abajo"
+  },
+  {
+   "desde": 3.5,
+   "hasta": 3.5,
+   "texto": "EXTIENDE / Subscribe",
+   "zona": "abajo"
+  },
+  {
+   "desde": 4.0,
+   "hasta": 4.0,
+   "texto": "MAS / Subscribe",
+   "zona": "abajo"
+  },
+  {
+   "desde": 4.5,
+   "hasta": 4.5,
+   "texto": "Subscribe",
+   "zona": "abajo"
+  },
+  {
+   "desde": 5.0,
+   "hasta": 5.0,
+   "texto": "wy 7s / Subscribe",
+   "zona": "centro"
+  },
+  {
+   "desde": 5.5,
+   "hasta": 5.5,
+   "texto": "4270 km / MIENTRAS / Subscribe",
+   "zona": "centro"
+  },
+  {
+   "desde": 6.0,
+   "hasta": 6.0,
+   "texto": "4270km / SU / Subscribe",
+   "zona": "centro"
+  },
+  {
+   "desde": 6.5,
+   "hasta": 6.5,
+   "texto": "4270 km / MAS / Subscribe",
+   "zona": "centro"
+  },
+  {
+   "desde": 7.0,
+   "hasta": 7.0,
+   "texto": "ANGOSTO / Subscribe",
+   "zona": "abajo"
+  },
+  {
+   "desde": 7.5,
+   "hasta": 7.5,
+   "texto": "O10S / Subscribe",
+   "zona": "abajo"
+  },
+  {
+   "desde": 8.0,
+   "hasta": 8.0,
+   "texto": "TIENE / Subscribe",
+   "zona": "abajo"
+  },
+  {
+   "desde": 8.5,
+   "hasta": 8.5,
+   "texto": "18km / 64KM / Subscribe",
+   "zona": "abajo"
+  },
+  {
+   "desde": 9.0,
+   "hasta": 9.0,
+   "texto": "48km / 64KM / Subscribe",
+   "zona": "abajo"
+  },
+  {
+   "desde": 9.5,
+   "hasta": 9.5,
+   "texto": "64km / Subscribe",
+   "zona": "centro"
+  },
+  {
+   "desde": 10.0,
+   "hasta": 10.0,
+   "texto": "64km / UN / Subscribe",
+   "zona": "abajo"
+  },
+  {
+   "desde": 10.5,
+   "hasta": 10.5,
+   "texto": "ESTA / Subscribe",
+   "zona": "abajo"
+  },
+  {
+   "desde": 11.0,
+   "hasta": 11.0,
+   "texto": "DESIERTO / Subscribe",
+   "zona": "abajo"
+  },
+  {
+   "desde": 11.5,
+   "hasta": 12.0,
+   "texto": "Atacama / ATACAMA / Subscribe",
+   "zona": "centro"
+  },
+  {
+   "desde": 12.5,
+   "hasta": 12.5,
+   "texto": "Atacama / LUGAR / Subscribe",
+   "zona": "centro"
+  },
+  {
+   "desde": 13.0,
+   "hasta": 13.0,
+   "texto": "SECO / Subscribe",
+   "zona": "abajo"
+  },
+  {
+   "desde": 13.5,
+   "hasta": 13.5,
+   "texto": "MUNDO / Subscribe",
+   "zona": "abajo"
+  },
+  {
+   "desde": 14.0,
+   "hasta": 14.0,
+   "texto": "Subscribe",
+   "zona": "abajo"
+  },
+  {
+   "desde": 14.5,
+   "hasta": 14.5,
+   "texto": "OTRO / Subscribe",
+   "zona": "abajo"
+  },
+  {
+   "desde": 15.0,
+   "hasta": 15.0,
+   "texto": "Atacama / EXTREMO / Subscribe",
+   "zona": "centro"
+  },
+  {
+   "desde": 15.5,
+   "hasta": 15.5,
+   "texto": "Atacama / Subscribe",
+   "zona": "centro"
+  },
+  {
+   "desde": 16.0,
+   "hasta": 16.0,
+   "texto": "NIEVE / Subscribe",
+   "zona": "abajo"
+  },
+  {
+   "desde": 16.5,
+   "hasta": 16.5,
+   "texto": "FUERTES / Subscribe",
+   "zona": "abajo"
+  },
+  {
+   "desde": 17.0,
+   "hasta": 17.5,
+   "texto": "LLUVIAS / Subscribe",
+   "zona": "abajo"
+  },
+  {
+   "desde": 18.0,
+   "hasta": 18.0,
+   "texto": "CHILE / Subscribe",
+   "zona": "abajo"
+  },
+  {
+   "desde": 18.5,
+   "hasta": 18.5,
+   "texto": "OBLIGADO / Subscribe",
+   "zona": "abajo"
+  },
+  {
+   "desde": 19.0,
+   "hasta": 19.0,
+   "texto": "SER / Subscribe",
+   "zona": "abajo"
+  },
+  {
+   "desde": 19.5,
+   "hasta": 19.5,
+   "texto": "ESTRECHO / Subscribe",
+   "zona": "abajo"
+  },
+  {
+   "desde": 20.0,
+   "hasta": 20.0,
+   "texto": "ESTRECHO / DSubscribe",
+   "zona": "abajo"
+  },
+  {
+   "desde": 20.5,
+   "hasta": 20.5,
+   "texto": "LOSANDES / Subscribe",
+   "zona": "abajo"
+  },
+  {
+   "desde": 21.0,
+   "hasta": 21.0,
+   "texto": "BLOQUEAN / Subscribe",
+   "zona": "abajo"
+  },
+  {
+   "desde": 21.5,
+   "hasta": 21.5,
+   "texto": "DSubscribe",
+   "zona": "abajo"
+  },
+  {
+   "desde": 22.0,
+   "hasta": 22.0,
+   "texto": "Subscribe",
+   "zona": "abajo"
+  },
+  {
+   "desde": 22.5,
+   "hasta": 22.5,
+   "texto": "OCEANO PACIFICO / Subscribe",
+   "zona": "abajo"
+  },
+  {
+   "desde": 23.0,
+   "hasta": 23.0,
+   "texto": "Pacific / Ocean / OCEANO PACIFICO / Subscribe",
+   "zona": "centro"
+  },
+  {
+   "desde": 23.5,
+   "hasta": 23.5,
+   "texto": "Pacific / Ocean / BLOQUEA / DSubscribe",
+   "zona": "centro"
+  },
+  {
+   "desde": 24.0,
+   "hasta": 24.0,
+   "texto": "Pacific / Ocean / AL / Subscribe",
+   "zona": "centro"
+  },
+  {
+   "desde": 24.5,
+   "hasta": 24.5,
+   "texto": "Pacific / Ocean / OESTE / Subscribe",
+   "zona": "centro"
+  },
+  {
+   "desde": 25.0,
+   "hasta": 25.0,
+   "texto": "Pacific / Ocean / DSubscribe",
+   "zona": "centro"
+  },
+  {
+   "desde": 25.5,
+   "hasta": 25.5,
+   "texto": "O10S / Subscribe",
+   "zona": "abajo"
+  },
+  {
+   "desde": 26.0,
+   "hasta": 26.0,
+   "texto": "EXPANDIR / DSubscribe",
+   "zona": "abajo"
+  },
+  {
+   "desde": 26.5,
+   "hasta": 26.5,
+   "texto": "EXPANDIR / Subscribe",
+   "zona": "abajo"
+  },
+  {
+   "desde": 27.0,
+   "hasta": 27.0,
+   "texto": "Subscribe",
+   "zona": "abajo"
+  },
+  {
+   "desde": 27.5,
+   "hasta": 27.5,
+   "texto": "ARRIBA / Subscribe",
+   "zona": "abajo"
+  },
+  {
+   "desde": 28.0,
+   "hasta": 28.0,
+   "texto": "HACIA / Subscribe",
+   "zona": "abajo"
+  },
+  {
+   "desde": 28.5,
+   "hasta": 28.5,
+   "texto": "Subscribe",
+   "zona": "abajo"
+  },
+  {
+   "desde": 29.0,
+   "hasta": 29.0,
+   "texto": "2005 / DSubscribe",
+   "zona": "centro"
+  },
+  {
+   "desde": 29.5,
+   "hasta": 29.5,
+   "texto": "1938 / 6L / DSubscribe",
+   "zona": "centro"
+  },
+  {
+   "desde": 30.0,
+   "hasta": 30.0,
+   "texto": "1871 / 6L / Subscribe",
+   "zona": "centro"
+  },
+  {
+   "desde": 30.5,
+   "hasta": 30.5,
+   "texto": "INDEPENDIZARSE / DSubscribe",
+   "zona": "abajo"
+  },
+  {
+   "desde": 31.0,
+   "hasta": 31.0,
+   "texto": "INDEPENDIZARSE / Subscribe",
+   "zona": "abajo"
+  },
+  {
+   "desde": 31.5,
+   "hasta": 31.5,
+   "texto": "DE / Subscribe",
+   "zona": "abajo"
+  },
+  {
+   "desde": 32.0,
+   "hasta": 32.0,
+   "texto": "Subscribe",
+   "zona": "abajo"
+  },
+  {
+   "desde": 32.5,
+   "hasta": 32.5,
+   "texto": "CHILE / Subscribe",
+   "zona": "abajo"
+  },
+  {
+   "desde": 33.0,
+   "hasta": 33.0,
+   "texto": "FRANJA / DSubscribe",
+   "zona": "abajo"
+  },
+  {
+   "desde": 33.5,
+   "hasta": 33.5,
+   "texto": "ESTRECHA / Subscribe",
+   "zona": "abajo"
+  },
+  {
+   "desde": 34.0,
+   "hasta": 34.5,
+   "texto": "ALREDEDOR / Subscribe",
+   "zona": "abajo"
+  },
+  {
+   "desde": 35.0,
+   "hasta": 35.0,
+   "texto": "Sant / SANTIAGO / Subscribe",
+   "zona": "centro"
+  },
+  {
+   "desde": 35.5,
+   "hasta": 35.5,
+   "texto": "Santiago / Subscribe",
+   "zona": "centro"
+  },
+  {
+   "desde": 36.0,
+   "hasta": 36.0,
+   "texto": "Santiago / BOLIVIA / Subscribe",
+   "zona": "centro"
+  },
+  {
+   "desde": 36.5,
+   "hasta": 36.5,
+   "texto": "Bolivia / Subscribe",
+   "zona": "centro"
+  },
+  {
+   "desde": 37.0,
+   "hasta": 37.0,
+   "texto": "peru / Bolivia / Subscribe",
+   "zona": "centro"
+  },
+  {
+   "desde": 37.5,
+   "hasta": 37.5,
+   "texto": "Peru / Bolivia / DISPUTABAN / Subscribe",
+   "zona": "centro"
+  },
+  {
+   "desde": 38.0,
+   "hasta": 38.0,
+   "texto": "Bolivia / Subscribe",
+   "zona": "centro"
+  },
+  {
+   "desde": 38.5,
+   "hasta": 38.5,
+   "texto": "Boli / SOBERANIA / Subscribe",
+   "zona": "centro"
+  },
+  {
+   "desde": 39.0,
+   "hasta": 39.0,
+   "texto": "Boliy / DESIERTO / Subscribe",
+   "zona": "centro"
+  },
+  {
+   "desde": 39.5,
+   "hasta": 39.5,
+   "texto": "Peru / Bolivia / ATACAMAI / Subscribe",
+   "zona": "centro"
+  },
+  {
+   "desde": 40.0,
+   "hasta": 40.0,
+   "texto": "Peru / Bolivia / ATACAMA / Subscribe",
+   "zona": "centro"
+  },
+  {
+   "desde": 40.5,
+   "hasta": 40.5,
+   "texto": "Peru / Bolivia / Ata / DSubscribe",
+   "zona": "centro"
+  },
+  {
+   "desde": 41.0,
+   "hasta": 41.5,
+   "texto": "Peru / Bolivia / Atacama / TENSIONES / Subscribe",
+   "zona": "centro"
+  },
+  {
+   "desde": 42.0,
+   "hasta": 42.0,
+   "texto": "Peru / Bolivia / Atacama / ESTALLARON / Subscribe",
+   "zona": "centro"
+  },
+  {
+   "desde": 42.5,
+   "hasta": 42.5,
+   "texto": "Peru / Bolivia / GUERRA / Subscribe",
+   "zona": "centro"
+  },
+  {
+   "desde": 43.0,
+   "hasta": 43.0,
+   "texto": "er / Bolivia / PACIFICO / Subscribe",
+   "zona": "centro"
+  },
+  {
+   "desde": 43.5,
+   "hasta": 43.5,
+   "texto": "Bolivi / Subscribe",
+   "zona": "centro"
+  },
+  {
+   "desde": 44.0,
+   "hasta": 44.0,
+   "texto": "Boliv / CHILE / Subscribe",
+   "zona": "centro"
+  },
+  {
+   "desde": 44.5,
+   "hasta": 44.5,
+   "texto": "Boliv / LA / Subscribe",
+   "zona": "centro"
+  },
+  {
+   "desde": 45.0,
+   "hasta": 45.0,
+   "texto": "Bolivi / ARMADA / DSubscribe",
+   "zona": "centro"
+  },
+  {
+   "desde": 45.5,
+   "hasta": 45.5,
+   "texto": "eru / Bolivi / FUERTE / Subscribe",
+   "zona": "centro"
+  },
+  {
+   "desde": 46.0,
+   "hasta": 46.0,
+   "texto": "eru / Bolivia / DSubscribe",
+   "zona": "centro"
+  },
+  {
+   "desde": 46.5,
+   "hasta": 46.5,
+   "texto": "eru / Bolivia / CHILE / Subscribe",
+   "zona": "centro"
+  },
+  {
+   "desde": 47.0,
+   "hasta": 47.0,
+   "texto": "eru / Bolivi / DSubscribe",
+   "zona": "centro"
+  },
+  {
+   "desde": 47.5,
+   "hasta": 47.5,
+   "texto": "Bolivi / CONTROL / DSubscribe",
+   "zona": "centro"
+  },
+  {
+   "desde": 48.0,
+   "hasta": 48.0,
+   "texto": "Bolivi / DESIERTO / DSubscribe",
+   "zona": "centro"
+  },
+  {
+   "desde": 48.5,
+   "hasta": 48.5,
+   "texto": "Bolivi / DE / Subscribe",
+   "zona": "centro"
+  },
+  {
+   "desde": 49.0,
+   "hasta": 49.0,
+   "texto": "Bolivi / ATACAMA / DSubscribe",
+   "zona": "centro"
+  },
+  {
+   "desde": 49.5,
+   "hasta": 49.5,
+   "texto": "BOIlVIE / Subscribe",
+   "zona": "centro"
+  },
+  {
+   "desde": 50.0,
+   "hasta": 50.0,
+   "texto": "DSubscribe",
+   "zona": "abajo"
+  },
+  {
+   "desde": 50.5,
+   "hasta": 50.5,
+   "texto": "SUR / Subscribe",
+   "zona": "abajo"
+  },
+  {
+   "desde": 51.0,
+   "hasta": 51.0,
+   "texto": "EXPANDIO / Subscribe",
+   "zona": "abajo"
+  },
+  {
+   "desde": 51.5,
+   "hasta": 51.5,
+   "texto": "HACIA / Subscribe",
+   "zona": "abajo"
+  },
+  {
+   "desde": 52.0,
+   "hasta": 52.0,
+   "texto": "PATAGONIA / Subscribe",
+   "zona": "abajo"
+  },
+  {
+   "desde": 52.5,
+   "hasta": 52.5,
+   "texto": "Subscribe",
+   "zona": "abajo"
+  },
+  {
+   "desde": 53.0,
+   "hasta": 53.0,
+   "texto": "ESTRECHA / Subscribe",
+   "zona": "abajo"
+  },
+  {
+   "desde": 53.5,
+   "hasta": 53.5,
+   "texto": "REGION / Subscribe",
+   "zona": "abajo"
+  },
+  {
+   "desde": 54.0,
+   "hasta": 54.5,
+   "texto": "FIORDOS / Subscribe",
+   "zona": "abajo"
+  },
+  {
+   "desde": 55.0,
+   "hasta": 55.0,
+   "texto": "MAS / Subscribe",
+   "zona": "abajo"
+  },
+  {
+   "desde": 55.5,
+   "hasta": 55.5,
+   "texto": "DSubscribe",
+   "zona": "abajo"
+  },
+  {
+   "desde": 56.0,
+   "hasta": 56.0,
+   "texto": "Subscribe",
+   "zona": "abajo"
+  },
+  {
+   "desde": 56.5,
+   "hasta": 56.5,
+   "texto": "EXTENDIENDO / Subscribe",
+   "zona": "abajo"
+  },
+  {
+   "desde": 57.0,
+   "hasta": 57.0,
+   "texto": "DSubscribe",
+   "zona": "abajo"
+  },
+  {
+   "desde": 57.5,
+   "hasta": 57.5,
+   "texto": "HASTA / Subscribe",
+   "zona": "abajo"
+  },
+  {
+   "desde": 58.0,
+   "hasta": 58.0,
+   "texto": "Subscribe",
+   "zona": "abajo"
+  },
+  {
+   "desde": 58.5,
+   "hasta": 58.5,
+   "texto": "TIERRADELFUEGO / Subscribe",
+   "zona": "abajo"
+  },
+  {
+   "desde": 59.0,
+   "hasta": 59.5,
+   "texto": "TIERRA DELFUEGO / Subscribe",
+   "zona": "abajo"
+  }
+ ],
+ "primer_texto_s": 0.0,
+ "texto_gancho": "Subscribe | ES / Subscribe | Ml / Subscribe | LARGO / Subscribe | Subscribe | ANGOSTO / DSubscribe",
+ "palabras_texto_gancho": 10,
+ "pct_tiempo_con_texto": 100,
+ "habla": {
+  "hay_voz": true,
+  "primera_palabra_s": 0.0,
+  "palabras": 165,
+  "palabras_por_seg": 2.75,
+  "palabras_por_seg_hablando": 3.26,
+  "palabras_primeros_3s": 10,
+  "frase_primeros_3s": "Chile es un país muy largo, pero también muy angosto."
+ },
+ "volumen": {
+  "integrado_lufs": -11.2,
+  "por_segundo": [
+   -43.1,
+   -13.1,
+   -10.2,
+   -12.7,
+   -10.2,
+   -12.9,
+   -10.5,
+   -11.0,
+   -11.0,
+   -15.0,
+   -10.0,
+   -11.7,
+   -13.0,
+   -12.4,
+   -14.2,
+   -10.7,
+   -10.8,
+   -11.8,
+   -10.3,
+   -10.8,
+   -11.5,
+   -12.4,
+   -13.9,
+   -10.4,
+   -13.3,
+   -13.5,
+   -10.7,
+   -10.8,
+   -14.6,
+   -11.1,
+   -14.1,
+   -10.3,
+   -11.5,
+   -11.4,
+   -11.0,
+   -13.5,
+   -9.6,
+   -11.7,
+   -9.9,
+   -11.8,
+   -14.6,
+   -10.0,
+   -10.4,
+   -12.1,
+   -10.4,
+   -13.3,
+   -12.4,
+   -10.4,
+   -11.1,
+   -12.7,
+   -10.8,
+   -10.5,
+   -11.0,
+   -11.5,
+   -14.8,
+   -11.1,
+   -10.0,
+   -11.6,
+   -11.2,
+   -14.7
+  ],
+  "silencios": []
+ }
+}

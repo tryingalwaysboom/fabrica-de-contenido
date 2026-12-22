@@ -1,0 +1,980 @@
+{
+ "cortes": [
+  2.2,
+  7.1,
+  8.1,
+  15.57,
+  33.67,
+  40.7,
+  55.9,
+  59.77,
+  66.0,
+  70.77,
+  74.73
+ ],
+ "n_cortes": 11,
+ "primer_corte_s": 2.2,
+ "cortes_por_10s": 1.39,
+ "plano_medio_s": 6.58,
+ "plano_mas_largo_s": 18.1,
+ "texto_pantalla": [
+  {
+   "desde": 0.0,
+   "hasta": 0.0,
+   "texto": "Si tu",
+   "zona": "arriba"
+  },
+  {
+   "desde": 0.5,
+   "hasta": 0.5,
+   "texto": "Si tu novia te pide / Deja de hablarle / a tu amiga.",
+   "zona": "centro"
+  },
+  {
+   "desde": 1.0,
+   "hasta": 1.0,
+   "texto": "dejes / Deja de hablarle / a tu amiga.",
+   "zona": "centro"
+  },
+  {
+   "desde": 1.5,
+   "hasta": 1.5,
+   "texto": "dejes de hablarle / Deja de hablarle / a tu amiga.",
+   "zona": "centro"
+  },
+  {
+   "desde": 2.0,
+   "hasta": 2.0,
+   "texto": "mejor amiga, / LLA / Deja de hablarle / a tu amiga.",
+   "zona": "centro"
+  },
+  {
+   "desde": 2.5,
+   "hasta": 2.5,
+   "texto": "mejor amiga, / ELLAOYO! / Deja de hablarle / a tu amiga.",
+   "zona": "centro"
+  },
+  {
+   "desde": 3.0,
+   "hasta": 3.0,
+   "texto": "no cortes / NOCORTESDEGOLPE / Mejoramiga / Nosvemoselsabado?",
+   "zona": "centro"
+  },
+  {
+   "desde": 3.5,
+   "hasta": 3.5,
+   "texto": "no cortes la amistad / NOCORTESDEGOLPE / Mejoramiga / BLOQUEADA / Nosvemoselsabado?",
+   "zona": "centro"
+  },
+  {
+   "desde": 4.0,
+   "hasta": 4.0,
+   "texto": "golpe, / NOCORTESDEGOLPE / Mejoramiga / BLOQUEADA / Nosvemoselsabado?",
+   "zona": "centro"
+  },
+  {
+   "desde": 4.5,
+   "hasta": 4.5,
+   "texto": "golpe, ni",
+   "zona": "arriba"
+  },
+  {
+   "desde": 5.0,
+   "hasta": 5.0,
+   "texto": "golpe,ni le digas que / NILEDIGASLOCA / jEstas loca!",
+   "zona": "arriba"
+  },
+  {
+   "desde": 5.5,
+   "hasta": 5.5,
+   "texto": "esta loca / NILEDIGASLOCA / jEstas loca!",
+   "zona": "arriba"
+  },
+  {
+   "desde": 6.0,
+   "hasta": 6.0,
+   "texto": "esta loca por sentir / NILEDIGASLOCA / jEstas loca!",
+   "zona": "arriba"
+  },
+  {
+   "desde": 6.5,
+   "hasta": 6.5,
+   "texto": "esta loca Ipor sentir celos. / NILEDIGASLOCA / Estaloca!",
+   "zona": "arriba"
+  },
+  {
+   "desde": 7.0,
+   "hasta": 7.0,
+   "texto": "Haz / HAZ ESTO",
+   "zona": "arriba"
+  },
+  {
+   "desde": 7.5,
+   "hasta": 7.5,
+   "texto": "Haz esto. / HAZ ESTO",
+   "zona": "arriba"
+  },
+  {
+   "desde": 8.0,
+   "hasta": 8.0,
+   "texto": "La / Mejoramiga / Estas bien?",
+   "zona": "centro"
+  },
+  {
+   "desde": 8.5,
+   "hasta": 8.5,
+   "texto": "La mayoria comete / Mejor amiga / Estas bien?",
+   "zona": "centro"
+  },
+  {
+   "desde": 9.0,
+   "hasta": 9.0,
+   "texto": "La mayoria comete uno / Mejoramiga / Estasbien?",
+   "zona": "centro"
+  },
+  {
+   "desde": 9.5,
+   "hasta": 9.5,
+   "texto": "sop / Mejor amiga / Estas bien?",
+   "zona": "centro"
+  },
+  {
+   "desde": 10.0,
+   "hasta": 10.0,
+   "texto": "dos errores. / Mejor amiga / Estas bien?",
+   "zona": "centro"
+  },
+  {
+   "desde": 10.5,
+   "hasta": 10.5,
+   "texto": "dos errores. / Mejoramiga / Estas bien?",
+   "zona": "centro"
+  },
+  {
+   "desde": 11.0,
+   "hasta": 11.0,
+   "texto": "El primero: / ERROR 1 / Mejor amiga / Estas bien?",
+   "zona": "centro"
+  },
+  {
+   "desde": 11.5,
+   "hasta": 11.5,
+   "texto": "cortar / ERROR 1 / CORTARLAAMISTAD / Mejoramiga / Estasbien?",
+   "zona": "centro"
+  },
+  {
+   "desde": 12.0,
+   "hasta": 12.0,
+   "texto": "cortar la amistad / ERROR 1 / CORTARLAAMISTAD / Mejoramiga / Estasbien?",
+   "zona": "centro"
+  },
+  {
+   "desde": 12.5,
+   "hasta": 12.5,
+   "texto": "evitar / ERROR 1 / CORTARLAAMISTAD / Mejoramiga / Estasbien?",
+   "zona": "centro"
+  },
+  {
+   "desde": 13.0,
+   "hasta": 13.5,
+   "texto": "evitar problemas. / ERROR 1 / CORTARLAAMISTAD / Mejoramiga / Estasbien?",
+   "zona": "centro"
+  },
+  {
+   "desde": 14.0,
+   "hasta": 14.0,
+   "texto": "Dejas / ERROR 1 / CORTARLAAMISTAD / Mejoramiga / Estasbien?",
+   "zona": "centro"
+  },
+  {
+   "desde": 14.5,
+   "hasta": 14.5,
+   "texto": "Dejas de contestarle, / ERROR 1 / CORTARLAAMISTAD / Mejoramiga / Estasbien? / Hola?",
+   "zona": "centro"
+  },
+  {
+   "desde": 15.0,
+   "hasta": 15.0,
+   "texto": "Dejas de contestarle, / ERROR 1 / CORTARLAAMISTAD / Mejoramiga / Estas bien? / Hola? / Hice algo mal?",
+   "zona": "centro"
+  },
+  {
+   "desde": 15.5,
+   "hasta": 15.5,
+   "texto": "bloqueas, / ERROR 1 / CORTARLAAMISTAD / Mejoramiga / BLOQUEADA / Estas bien? / Hola? / Hice algo mal?",
+   "zona": "centro"
+  },
+  {
+   "desde": 16.0,
+   "hasta": 16.0,
+   "texto": "ERROR 1 / CORTARLAAMISTAD / Mejoramiga / BLOQUEADA / Estas bien? / Hola? / Hice algo mal?",
+   "zona": "centro"
+  },
+  {
+   "desde": 16.5,
+   "hasta": 16.5,
+   "texto": "y pierdes / ERROR 1 / CORTARLAAMISTAD / 2016",
+   "zona": "centro"
+  },
+  {
+   "desde": 17.0,
+   "hasta": 17.0,
+   "texto": "y pierdes a alguien / ERROR 1 / CORTARLAAMISTAD / 2016",
+   "zona": "centro"
+  },
+  {
+   "desde": 17.5,
+   "hasta": 17.5,
+   "texto": "estuvo contigo / ERROR 1 / CORTARLAAMISTAD / 2016",
+   "zona": "centro"
+  },
+  {
+   "desde": 18.0,
+   "hasta": 18.0,
+   "texto": "estuvo contigo por / ERROR 1 / CORTARLAAMISTAD / 2016 / ANOS DE AMISTAD",
+   "zona": "centro"
+  },
+  {
+   "desde": 18.5,
+   "hasta": 18.5,
+   "texto": "estuvo contigo por anos. / ERROR 1 / CORTARLAAMISTAD / 2016 / ANOS DE AMISTAD",
+   "zona": "centro"
+  },
+  {
+   "desde": 19.5,
+   "hasta": 19.5,
+   "texto": "Y tu novia",
+   "zona": "arriba"
+  },
+  {
+   "desde": 20.0,
+   "hasta": 20.0,
+   "texto": "Y tu novia aprende",
+   "zona": "arriba"
+  },
+  {
+   "desde": 20.5,
+   "hasta": 20.5,
+   "texto": "cada vez",
+   "zona": "arriba"
+  },
+  {
+   "desde": 21.0,
+   "hasta": 21.0,
+   "texto": "cada vez que se sienta / Deja a tu amiga",
+   "zona": "arriba"
+  },
+  {
+   "desde": 21.5,
+   "hasta": 21.5,
+   "texto": "insegura, / Deja a tu amiga / Deja el gimnasio",
+   "zona": "centro"
+  },
+  {
+   "desde": 22.0,
+   "hasta": 22.0,
+   "texto": "insegura, tu vas / Deja a tu amiga / Deja el gimnasio / Deja a tus amigos",
+   "zona": "centro"
+  },
+  {
+   "desde": 22.5,
+   "hasta": 22.5,
+   "texto": "insegura, tu vasa ceder / CEDESENTODO / Deja a tu amiga / Deja el gimnasio / Deja a tus amigos",
+   "zona": "centro"
+  },
+  {
+   "desde": 23.0,
+   "hasta": 23.0,
+   "texto": "en todo. / CEDESENTODO / Deja a tu amiga / Deja el gimnasio / Deja a tus amigos",
+   "zona": "centro"
+  },
+  {
+   "desde": 23.5,
+   "hasta": 23.5,
+   "texto": "en todo.",
+   "zona": "arriba"
+  },
+  {
+   "desde": 24.0,
+   "hasta": 24.0,
+   "texto": "El segundo error / ERROR 2",
+   "zona": "arriba"
+  },
+  {
+   "desde": 24.5,
+   "hasta": 24.5,
+   "texto": "El segundo error es / ERROR2 / BURLARTE",
+   "zona": "arriba"
+  },
+  {
+   "desde": 25.0,
+   "hasta": 25.0,
+   "texto": "El segundo error es burlarte / ERROR 2 / BURLARTE",
+   "zona": "arriba"
+  },
+  {
+   "desde": 25.5,
+   "hasta": 26.0,
+   "texto": "de lo que siente. / ERROR 2 / BURLARTE",
+   "zona": "arriba"
+  },
+  {
+   "desde": 26.5,
+   "hasta": 26.5,
+   "texto": "《Estas / ERROR 2 / BURLARTE / jEstas loca! / Es solo mi amiga.",
+   "zona": "centro"
+  },
+  {
+   "desde": 27.0,
+   "hasta": 27.0,
+   "texto": "《Estas loca, / ERROR 2 / BURLARTE / jEstas loca! / Es solo mi amiga.",
+   "zona": "centro"
+  },
+  {
+   "desde": 27.5,
+   "hasta": 27.5,
+   "texto": "es solo / ERROR 2 / BURLARTE / jEstas loca! / Es solo mi amiga.",
+   "zona": "centro"
+  },
+  {
+   "desde": 28.0,
+   "hasta": 28.0,
+   "texto": "Glla / ERROR 2 / BURLARTE / jEstas loca! / Es solo mi amiga.",
+   "zona": "centro"
+  },
+  {
+   "desde": 28.5,
+   "hasta": 28.5,
+   "texto": "Ella / ERROR 2 / BURLARTE / jEstas loca! / Es solo mi amiga.",
+   "zona": "centro"
+  },
+  {
+   "desde": 29.0,
+   "hasta": 29.0,
+   "texto": "Ella se siente / ERROR 2 / BURLARTE / jEstas loca! / Es solo mi amiga.",
+   "zona": "centro"
+  },
+  {
+   "desde": 29.5,
+   "hasta": 30.0,
+   "texto": "Ella se siente ignorada, / ERROR 2 / BURLARTE / jEstas loca! / Es solo mi amiga.",
+   "zona": "centro"
+  },
+  {
+   "desde": 30.5,
+   "hasta": 30.5,
+   "texto": "los celos crecen, / ERROR 2 / BURLARTE / LOS CELOS CRECEN",
+   "zona": "arriba"
+  },
+  {
+   "desde": 31.0,
+   "hasta": 31.0,
+   "texto": "ERROR 2 / BURLARTE / LOS CELOS CRECEN",
+   "zona": "centro"
+  },
+  {
+   "desde": 31.5,
+   "hasta": 31.5,
+   "texto": "y la pelea / ERROR 2 / BURLARTE / LOS CELOS CRECEN",
+   "zona": "arriba"
+  },
+  {
+   "desde": 32.0,
+   "hasta": 32.0,
+   "texto": "y la pelea vuelve cada / ERROR 2 / BURLARTE / LOS CELOS CRECEN / PELEACADASEMANA",
+   "zona": "centro"
+  },
+  {
+   "desde": 32.5,
+   "hasta": 33.0,
+   "texto": "semana. / ERROR 2 / BURLARTE / LOS CELOS CRECEN / PELEACADASEMANA",
+   "zona": "centro"
+  },
+  {
+   "desde": 33.5,
+   "hasta": 33.5,
+   "texto": "semana. Si",
+   "zona": "arriba"
+  },
+  {
+   "desde": 34.0,
+   "hasta": 34.0,
+   "texto": "semana. [Si alguna vez te",
+   "zona": "arriba"
+  },
+  {
+   "desde": 34.5,
+   "hasta": 34.5,
+   "texto": "pusieron entre",
+   "zona": "arriba"
+  },
+  {
+   "desde": 35.0,
+   "hasta": 35.0,
+   "texto": "pusieron entre tu pareja",
+   "zona": "arriba"
+  },
+  {
+   "desde": 35.5,
+   "hasta": 35.5,
+   "texto": "y tu mejor",
+   "zona": "arriba"
+  },
+  {
+   "desde": 36.0,
+   "hasta": 36.0,
+   "texto": "y tu mejor amiga, / Te paso? / No pierdas a ninguna / SEGUIR",
+   "zona": "centro"
+  },
+  {
+   "desde": 36.5,
+   "hasta": 36.5,
+   "texto": "Te paso? / No pierdas a ninguna / SEGUIR",
+   "zona": "centro"
+  },
+  {
+   "desde": 37.0,
+   "hasta": 37.0,
+   "texto": "siguenos, / Te paso? / No pierdas a ninguna / SIGUIENDO",
+   "zona": "centro"
+  },
+  {
+   "desde": 37.5,
+   "hasta": 37.5,
+   "texto": "siguenos, porque lo que / Te paso? / No pierdas a ninguna / SIGUIENDO",
+   "zona": "centro"
+  },
+  {
+   "desde": 38.0,
+   "hasta": 38.0,
+   "texto": "viene evita / ETe paso? / No pierdas 2 ninguna / SIGUIENDO",
+   "zona": "centro"
+  },
+  {
+   "desde": 38.5,
+   "hasta": 38.5,
+   "texto": "viene evita que pierdas / Te paso? / No pierdas a ninguna / SIGUIENDO",
+   "zona": "centro"
+  },
+  {
+   "desde": 39.0,
+   "hasta": 39.0,
+   "texto": "a cualquiera / Te paso? / No pierdas a ninguna / SIGUIENDO",
+   "zona": "centro"
+  },
+  {
+   "desde": 39.5,
+   "hasta": 39.5,
+   "texto": "a cualquiera de / ETe paso? / No pierdas a ninguna / SIGUIENDO",
+   "zona": "centro"
+  },
+  {
+   "desde": 40.0,
+   "hasta": 40.0,
+   "texto": "a cualquiera de las dos. / Te paso? / Nopierdasaninguna / SIGUIENDO",
+   "zona": "centro"
+  },
+  {
+   "desde": 40.5,
+   "hasta": 40.5,
+   "texto": "a cualquiera de las dos.",
+   "zona": "arriba"
+  },
+  {
+   "desde": 41.0,
+   "hasta": 41.0,
+   "texto": "En cambio,",
+   "zona": "arriba"
+  },
+  {
+   "desde": 41.5,
+   "hasta": 41.5,
+   "texto": "sientate / SIENTATE CON ELLA",
+   "zona": "arriba"
+  },
+  {
+   "desde": 42.0,
+   "hasta": 42.0,
+   "texto": "sientate con ella / SIENTATECON ELLA",
+   "zona": "arriba"
+  },
+  {
+   "desde": 42.5,
+   "hasta": 42.5,
+   "texto": "sientate con ella y dile / SIENTATECON ELLA",
+   "zona": "arriba"
+  },
+  {
+   "desde": 43.0,
+   "hasta": 43.5,
+   "texto": "con calma: / SIENTATECON ELLA",
+   "zona": "arriba"
+  },
+  {
+   "desde": 44.0,
+   "hasta": 44.0,
+   "texto": "《Entiendo / Entiendo que te incomoda. / Quiero saber que te / hace sentirasi.",
+   "zona": "centro"
+  },
+  {
+   "desde": 44.5,
+   "hasta": 45.0,
+   "texto": "《Entiendo que te / incomoda. / Entiendo que te incomoda. / Quiero saber que te / hace sentir asi.",
+   "zona": "arriba"
+  },
+  {
+   "desde": 45.5,
+   "hasta": 45.5,
+   "texto": "Quiero saber / Entiendo que te incomoda. / Quiero saber que te / hace sentir asi.",
+   "zona": "centro"
+  },
+  {
+   "desde": 46.0,
+   "hasta": 46.0,
+   "texto": "Quiero saber qué te / Entiendo que te incomoda. / Quiero saber que te / hace sentir asi.",
+   "zona": "centro"
+  },
+  {
+   "desde": 46.5,
+   "hasta": 46.5,
+   "texto": "sentir / Entiendo que te incomoda. / Quiero saber que te / hace sentir asi.",
+   "zona": "centro"
+  },
+  {
+   "desde": 47.0,
+   "hasta": 47.0,
+   "texto": "sentir asi>. / Entiendo que te incomoda. / Quiero saber qué te / hace sentir asi.",
+   "zona": "centro"
+  },
+  {
+   "desde": 47.5,
+   "hasta": 47.5,
+   "texto": "ESCUCHA",
+   "zona": "arriba"
+  },
+  {
+   "desde": 48.0,
+   "hasta": 48.0,
+   "texto": "escucha. / ESCUCHA",
+   "zona": "arriba"
+  },
+  {
+   "desde": 48.5,
+   "hasta": 48.5,
+   "texto": "Quiza / ESCUCHA",
+   "zona": "arriba"
+  },
+  {
+   "desde": 49.0,
+   "hasta": 49.0,
+   "texto": "Quiza paso algo / ESCUCHA",
+   "zona": "arriba"
+  },
+  {
+   "desde": 49.5,
+   "hasta": 50.0,
+   "texto": "Quiza paso algo concreto: / ESCUCHA",
+   "zona": "arriba"
+  },
+  {
+   "desde": 50.5,
+   "hasta": 50.5,
+   "texto": "mensajes de / ESCUCHA / MENSAJES DE MADRUGADA",
+   "zona": "centro"
+  },
+  {
+   "desde": 51.0,
+   "hasta": 51.0,
+   "texto": "mensajes de madrugada, / ESCUCHA / MENSAJES DE MADRUGADA",
+   "zona": "arriba"
+  },
+  {
+   "desde": 51.5,
+   "hasta": 51.5,
+   "texto": "chistes / ESCUCHA / jajaja (chiste interno)",
+   "zona": "arriba"
+  },
+  {
+   "desde": 52.0,
+   "hasta": 52.0,
+   "texto": "chistes que la hicieron / ESCUCHA / jajaja (chiste interno) / LA DEJARON DE LADO",
+   "zona": "centro"
+  },
+  {
+   "desde": 52.5,
+   "hasta": 52.5,
+   "texto": "sentir / ESCUCHA / jajaja (chiste interno) / LA DEJARON DE LADO",
+   "zona": "centro"
+  },
+  {
+   "desde": 53.0,
+   "hasta": 53.0,
+   "texto": "sentir de lado. / ESCUCHA / jajaja (chiste interno) / LA DEJARON DE LADO",
+   "zona": "centro"
+  },
+  {
+   "desde": 53.5,
+   "hasta": 53.5,
+   "texto": "Si / ESCUCHA / jajaja (chiste interno) / LA DEJARON DE LADO",
+   "zona": "centro"
+  },
+  {
+   "desde": 54.0,
+   "hasta": 54.0,
+   "texto": "Si es asi, / ESCUCHA / jajaja (chiste interno) / LA DEJARON DE LADO",
+   "zona": "centro"
+  },
+  {
+   "desde": 54.5,
+   "hasta": 54.5,
+   "texto": "ajusta / ESCUCHA / AJUSTA ESO",
+   "zona": "arriba"
+  },
+  {
+   "desde": 55.0,
+   "hasta": 55.0,
+   "texto": "ajusta eso. / ESCUCHA / AJUSTA ESO",
+   "zona": "arriba"
+  },
+  {
+   "desde": 55.5,
+   "hasta": 55.5,
+   "texto": "ajusta eso. / ESCUCHA / AJUSTAESO",
+   "zona": "arriba"
+  },
+  {
+   "desde": 56.0,
+   "hasta": 56.0,
+   "texto": "Presentalas, / PRESENTALAS",
+   "zona": "arriba"
+  },
+  {
+   "desde": 56.5,
+   "hasta": 56.5,
+   "texto": "Presentalas, sé / PRESENTALAS",
+   "zona": "arriba"
+  },
+  {
+   "desde": 57.0,
+   "hasta": 57.5,
+   "texto": "Presentalas, sé / transparente, / PRESENTALAS / TRANSPARENTE",
+   "zona": "arriba"
+  },
+  {
+   "desde": 58.0,
+   "hasta": 58.0,
+   "texto": "no hables con / PRESENTALAS / TRANSPARENTE NADAAESCONDIDAS",
+   "zona": "arriba"
+  },
+  {
+   "desde": 58.5,
+   "hasta": 59.5,
+   "texto": "escondidas. / PRESENTALAS / TRANSPARENTE NADAAESCONDIDAS",
+   "zona": "arriba"
+  },
+  {
+   "desde": 60.0,
+   "hasta": 60.0,
+   "texto": "Y luego deja / DEJA CLARA TU POSICION",
+   "zona": "arriba"
+  },
+  {
+   "desde": 60.5,
+   "hasta": 60.5,
+   "texto": "Y luego deja clara / DEJA CLARA TU POSICION",
+   "zona": "arriba"
+  },
+  {
+   "desde": 61.0,
+   "hasta": 61.5,
+   "texto": "luego deja clara tu / posicion: / DEJA CLARA TU POSICION",
+   "zona": "arriba"
+  },
+  {
+   "desde": 62.0,
+   "hasta": 62.0,
+   "texto": "《No / DEJA CLARA TU POSICION / Novoy a dejarami amiga, / pero si voyahacer / que tesientassegura.",
+   "zona": "centro"
+  },
+  {
+   "desde": 62.5,
+   "hasta": 62.5,
+   "texto": "《No voy a dejar / DEJA CLARA TU POSICION / No voy a dejar a mi amiga, / pero sivoy ahacer / que te sientas segura.",
+   "zona": "centro"
+  },
+  {
+   "desde": 63.0,
+   "hasta": 63.0,
+   "texto": "《No voy a dejar a mi a amiga, / DEJA CLARA TU POSICION / No voy a dejar a mi amiga, / pero si voy a hacer / que te sientas segura.",
+   "zona": "centro"
+  },
+  {
+   "desde": 63.5,
+   "hasta": 63.5,
+   "texto": "pero / DEJA CLARA TU POSICION / No voy a dejar a mi amiga, / pero sivoy a hacer / que te sientas segura.",
+   "zona": "centro"
+  },
+  {
+   "desde": 64.0,
+   "hasta": 64.0,
+   "texto": "pero si voy / DEJA CLARA TU POSICION / No voy a dejar a mi amiga, / perosivoyahacer / que te sientas segura.",
+   "zona": "centro"
+  },
+  {
+   "desde": 64.5,
+   "hasta": 64.5,
+   "texto": "te / DEJA CLARA TU POSICION / No voy a dejar a mi amiga, / pero si voy a hacer / que te sientas segura.",
+   "zona": "centro"
+  },
+  {
+   "desde": 65.0,
+   "hasta": 65.5,
+   "texto": "te sientas segura> / DEJA CLARA TU POSICION / No voy a dejar a mi amiga, / pero si voy ahacer / que te sientas segura.",
+   "zona": "centro"
+  },
+  {
+   "desde": 66.0,
+   "hasta": 66.0,
+   "texto": "Si aun",
+   "zona": "arriba"
+  },
+  {
+   "desde": 66.5,
+   "hasta": 66.5,
+   "texto": "Si aun asi te exige / ;Elige!",
+   "zona": "arriba"
+  },
+  {
+   "desde": 67.0,
+   "hasta": 67.0,
+   "texto": "elijas, / jElige!",
+   "zona": "arriba"
+  },
+  {
+   "desde": 67.5,
+   "hasta": 67.5,
+   "texto": "elijas, / NO ES INSEGURIDAD / iElige!",
+   "zona": "arriba"
+  },
+  {
+   "desde": 68.0,
+   "hasta": 68.0,
+   "texto": "elijas, esoya / NO ES INSEGURIDAD / jElige!",
+   "zona": "arriba"
+  },
+  {
+   "desde": 68.5,
+   "hasta": 68.5,
+   "texto": "elijas, eso ya no es / inseguridad. / NO ES INSEGURIDAD / jElige!",
+   "zona": "arriba"
+  },
+  {
+   "desde": 69.0,
+   "hasta": 69.0,
+   "texto": "elijas, lesoyanoes / inseguridad. / NO ES INSEGURIDAD / jElige!",
+   "zona": "arriba"
+  },
+  {
+   "desde": 69.5,
+   "hasta": 69.5,
+   "texto": "elijas, eso ya no es / inseguridad. / NO ES INSEGURIDAD / jElige!",
+   "zona": "arriba"
+  },
+  {
+   "desde": 70.0,
+   "hasta": 70.5,
+   "texto": "Es control. / NO ES INSEGURIDAD / ESCONTROL / jElige!",
+   "zona": "arriba"
+  },
+  {
+   "desde": 71.0,
+   "hasta": 71.0,
+   "texto": "Quien corta",
+   "zona": "arriba"
+  },
+  {
+   "desde": 71.5,
+   "hasta": 71.5,
+   "texto": "Quien corta amistades por",
+   "zona": "arriba"
+  },
+  {
+   "desde": 72.0,
+   "hasta": 72.0,
+   "texto": "miedo",
+   "zona": "arriba"
+  },
+  {
+   "desde": 72.5,
+   "hasta": 72.5,
+   "texto": "miedo construye / 00",
+   "zona": "centro"
+  },
+  {
+   "desde": 73.0,
+   "hasta": 73.0,
+   "texto": "miedo construye una / relacion / 00",
+   "zona": "centro"
+  },
+  {
+   "desde": 73.5,
+   "hasta": 74.0,
+   "texto": "con cadenas. / UNARELACIONCONCADENAS",
+   "zona": "arriba"
+  },
+  {
+   "desde": 74.5,
+   "hasta": 74.5,
+   "texto": "con cadenas.",
+   "zona": "arriba"
+  },
+  {
+   "desde": 75.0,
+   "hasta": 75.0,
+   "texto": "Quien da seguridad",
+   "zona": "arriba"
+  },
+  {
+   "desde": 75.5,
+   "hasta": 76.0,
+   "texto": "perderse",
+   "zona": "arriba"
+  },
+  {
+   "desde": 76.5,
+   "hasta": 76.5,
+   "texto": "perderse construye / CONFIANZA",
+   "zona": "centro"
+  },
+  {
+   "desde": 77.0,
+   "hasta": 79.0,
+   "texto": "perderse construye / confianza. / CONFIANZA",
+   "zona": "centro"
+  }
+ ],
+ "primer_texto_s": 0.0,
+ "texto_gancho": "Si tu | Si tu novia te pide / Deja de hablarle / a tu amiga. | dejes / Deja de hablarle / a tu amiga. | dejes de hablarle / Deja de hablarle / a tu amiga. | mejor amiga, / LLA / Deja de hablarle / a tu amiga. | mejor amiga, / ELLAOYO! / Deja de hablarle / a tu amiga.",
+ "palabras_texto_gancho": 47,
+ "pct_tiempo_con_texto": 100,
+ "habla": {
+  "hay_voz": true,
+  "primera_palabra_s": 0.0,
+  "palabras": 232,
+  "palabras_por_seg": 2.94,
+  "palabras_por_seg_hablando": 3.82,
+  "palabras_primeros_3s": 14,
+  "frase_primeros_3s": "Si tu novia te pide que dejes de hablarle a tu mejor amiga, no"
+ },
+ "volumen": {
+  "integrado_lufs": -18.0,
+  "por_segundo": [
+   -47.5,
+   -16.2,
+   -17.1,
+   -17.1,
+   -18.2,
+   -16.7,
+   -20.9,
+   -25.9,
+   -19.8,
+   -16.5,
+   -23.2,
+   -19.6,
+   -16.6,
+   -21.9,
+   -20.6,
+   -17.1,
+   -20.0,
+   -17.3,
+   -18.7,
+   -20.7,
+   -17.2,
+   -17.2,
+   -19.1,
+   -24.4,
+   -15.7,
+   -17.5,
+   -22.8,
+   -16.0,
+   -20.7,
+   -16.9,
+   -19.8,
+   -17.7,
+   -17.9,
+   -23.9,
+   -15.8,
+   -18.4,
+   -18.2,
+   -19.4,
+   -17.2,
+   -18.5,
+   -24.6,
+   -17.4,
+   -17.2,
+   -23.1,
+   -17.9,
+   -20.3,
+   -19.2,
+   -22.3,
+   -22.0,
+   -17.1,
+   -21.0,
+   -17.1,
+   -17.9,
+   -19.9,
+   -19.1,
+   -21.2,
+   -19.2,
+   -18.4,
+   -16.8,
+   -21.5,
+   -17.5,
+   -23.3,
+   -26.1,
+   -21.5,
+   -18.3,
+   -33.4,
+   -22.2,
+   -19.6,
+   -18.8,
+   -25.3,
+   -33.5,
+   -16.8,
+   -17.3,
+   -18.1,
+   -27.6,
+   -16.4,
+   -19.8,
+   -25.9,
+   -104.3,
+   -107.2
+  ],
+  "silencios": [
+   {
+    "desde": 61.7,
+    "hasta": 62.2
+   },
+   {
+    "desde": 65.5,
+    "hasta": 66.1
+   },
+   {
+    "desde": 69.3,
+    "hasta": 69.8
+   },
+   {
+    "desde": 70.4,
+    "hasta": 70.9
+   },
+   {
+    "desde": 74.4,
+    "hasta": 74.8
+   },
+   {
+    "desde": 77.6,
+    "hasta": 79.6
+   }
+  ]
+ }
+}

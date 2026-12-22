@@ -1,0 +1,867 @@
+{
+ "cortes": [
+  0.87,
+  2.03,
+  4.67,
+  6.07,
+  7.73,
+  9.4,
+  10.6,
+  11.97,
+  18.23,
+  20.0,
+  26.83,
+  31.77,
+  37.37,
+  46.5,
+  47.5,
+  51.57,
+  53.63,
+  56.37,
+  57.6,
+  60.13,
+  62.2,
+  63.77
+ ],
+ "n_cortes": 22,
+ "primer_corte_s": 0.87,
+ "cortes_por_10s": 3.38,
+ "plano_medio_s": 2.83,
+ "plano_mas_largo_s": 9.13,
+ "texto_pantalla": [
+  {
+   "desde": 0.5,
+   "hasta": 0.5,
+   "texto": "Te dejan detarea",
+   "zona": "arriba"
+  },
+  {
+   "desde": 1.0,
+   "hasta": 1.0,
+   "texto": "TAREA: / Un TRiPTICO / aloondra_tejedaa / un triptico,",
+   "zona": "centro"
+  },
+  {
+   "desde": 1.5,
+   "hasta": 1.5,
+   "texto": "TAREA: / Un TRiPTICO / @aioondra_tejedaa / un triptico,",
+   "zona": "centro"
+  },
+  {
+   "desde": 2.0,
+   "hasta": 2.0,
+   "texto": "seiqop / eiedda",
+   "zona": "centro"
+  },
+  {
+   "desde": 2.5,
+   "hasta": 2.5,
+   "texto": "ondrdtejedao",
+   "zona": "abajo"
+  },
+  {
+   "desde": 3.0,
+   "hasta": 3.0,
+   "texto": "doblas tuhoja en tres... / @aloondra_tejedaa",
+   "zona": "centro"
+  },
+  {
+   "desde": 3.5,
+   "hasta": 3.5,
+   "texto": "doblas tuhojaen tres... / @aloondra_tejedaa",
+   "zona": "centro"
+  },
+  {
+   "desde": 4.0,
+   "hasta": 4.0,
+   "texto": "yte queda / @alsondra_tejedao",
+   "zona": "centro"
+  },
+  {
+   "desde": 4.5,
+   "hasta": 4.5,
+   "texto": "urpedazo / @aloondra_tejedo",
+   "zona": "centro"
+  },
+  {
+   "desde": 5.0,
+   "hasta": 5.0,
+   "texto": "i2QuE?! / un pedazo chueco. / @aloondra_tejea",
+   "zona": "arriba"
+  },
+  {
+   "desde": 5.5,
+   "hasta": 5.5,
+   "texto": "i2QuE?! / ozepad un chueco. / daa",
+   "zona": "arriba"
+  },
+  {
+   "desde": 6.0,
+   "hasta": 6.0,
+   "texto": "La / @aloondrdtejedo",
+   "zona": "centro"
+  },
+  {
+   "desde": 6.5,
+   "hasta": 6.5,
+   "texto": "La vuelves / @ado drd_tejedao",
+   "zona": "centro"
+  },
+  {
+   "desde": 7.0,
+   "hasta": 7.0,
+   "texto": "La vuelvesadoblar.. / @aloondra_tejedag",
+   "zona": "centro"
+  },
+  {
+   "desde": 8.0,
+   "hasta": 8.0,
+   "texto": "y ya parece / @raloondratejedo / 11",
+   "zona": "centro"
+  },
+  {
+   "desde": 8.5,
+   "hasta": 8.5,
+   "texto": "y ya parece acordeon. / dluondra_tejedao",
+   "zona": "arriba"
+  },
+  {
+   "desde": 9.0,
+   "hasta": 9.0,
+   "texto": "y ya parece acordeon. / @aloondi",
+   "zona": "centro"
+  },
+  {
+   "desde": 9.5,
+   "hasta": 9.5,
+   "texto": "Saca otra / @aloondrd tejedac",
+   "zona": "centro"
+  },
+  {
+   "desde": 10.0,
+   "hasta": 10.0,
+   "texto": "Saca otra hoja, / banboontatejedad",
+   "zona": "centro"
+  },
+  {
+   "desde": 11.0,
+   "hasta": 11.0,
+   "texto": "ALTO! / l ou ojad / @aloondfdtejeda",
+   "zona": "centro"
+  },
+  {
+   "desde": 11.5,
+   "hasta": 11.5,
+   "texto": "iALTO! / pero no la dobles: / @dloondra_teje",
+   "zona": "centro"
+  },
+  {
+   "desde": 12.0,
+   "hasta": 12.0,
+   "texto": "enrollala / @aloondrdtejedad",
+   "zona": "centro"
+  },
+  {
+   "desde": 12.5,
+   "hasta": 12.5,
+   "texto": "enrollala como / taquito, / @alocndrae",
+   "zona": "centro"
+  },
+  {
+   "desde": 13.0,
+   "hasta": 13.0,
+   "texto": "enrollalacomo taquito, / Saloondrd_tejedao",
+   "zona": "centro"
+  },
+  {
+   "desde": 13.5,
+   "hasta": 13.5,
+   "texto": "acomoda / @aloondra_tejedaa",
+   "zona": "centro"
+  },
+  {
+   "desde": 14.0,
+   "hasta": 14.0,
+   "texto": "selepowose / waioondra_tejedaa",
+   "zona": "centro"
+  },
+  {
+   "desde": 14.5,
+   "hasta": 14.5,
+   "texto": "selepowose / ondra_tejedaa",
+   "zona": "centro"
+  },
+  {
+   "desde": 15.0,
+   "hasta": 15.0,
+   "texto": "elenseide / @aloondra_iejedaa",
+   "zona": "centro"
+  },
+  {
+   "desde": 15.5,
+   "hasta": 15.5,
+   "texto": "@aoondra_tejedaa",
+   "zona": "centro"
+  },
+  {
+   "desde": 16.0,
+   "hasta": 16.0,
+   "texto": "yaplastala suavecito. / @alcondra_tejedaa",
+   "zona": "arriba"
+  },
+  {
+   "desde": 16.5,
+   "hasta": 16.5,
+   "texto": "yaplastala suavecito. / @aloondra_tejedaa",
+   "zona": "arriba"
+  },
+  {
+   "desde": 17.0,
+   "hasta": 17.0,
+   "texto": "iSalen / @aloordra_tejedaa",
+   "zona": "arriba"
+  },
+  {
+   "desde": 17.5,
+   "hasta": 17.5,
+   "texto": "iSalen tres / @alaondratejedad",
+   "zona": "arriba"
+  },
+  {
+   "desde": 18.0,
+   "hasta": 18.0,
+   "texto": "iSalentrespartes / parejitas! / @aloondratejed",
+   "zona": "centro"
+  },
+  {
+   "desde": 18.5,
+   "hasta": 18.5,
+   "texto": "iSalentrespartes / parejitas! / @aloondra_teje",
+   "zona": "centro"
+  },
+  {
+   "desde": 19.0,
+   "hasta": 19.0,
+   "texto": "iSalen tres partes / parejitas! / @dloondra_tancdd",
+   "zona": "centro"
+  },
+  {
+   "desde": 19.5,
+   "hasta": 19.5,
+   "texto": "Para eltuyo, / @dloondra ejeduo",
+   "zona": "centro"
+  },
+  {
+   "desde": 20.0,
+   "hasta": 20.0,
+   "texto": "LOS / PULPOS / y sus secretos / @aioondra_tejedd",
+   "zona": "centro"
+  },
+  {
+   "desde": 20.5,
+   "hasta": 20.5,
+   "texto": "LOS / PULPOS / y sus secretos / oondrd_tejeddo / manchitas rosas:",
+   "zona": "centro"
+  },
+  {
+   "desde": 21.0,
+   "hasta": 21.0,
+   "texto": "LOS / PULPOS / y sus secretos / @aloondra_tejedaa / manchitas rosas:",
+   "zona": "centro"
+  },
+  {
+   "desde": 21.5,
+   "hasta": 21.5,
+   "texto": "@dlodndratejedaa / seje!nq!p",
+   "zona": "centro"
+  },
+  {
+   "desde": 22.0,
+   "hasta": 22.0,
+   "texto": "@dloondra_tejedaa / vos sejeinqip",
+   "zona": "centro"
+  },
+  {
+   "desde": 22.5,
+   "hasta": 22.5,
+   "texto": "@aloondra / dibujalas con curvas,",
+   "zona": "centro"
+  },
+  {
+   "desde": 23.0,
+   "hasta": 23.0,
+   "texto": "@alool / como",
+   "zona": "centro"
+  },
+  {
+   "desde": 23.5,
+   "hasta": 23.5,
+   "texto": "@aloondra / como nubes...",
+   "zona": "centro"
+  },
+  {
+   "desde": 24.0,
+   "hasta": 24.0,
+   "texto": "@dloondra_tejeaad / encima,",
+   "zona": "centro"
+  },
+  {
+   "desde": 24.5,
+   "hasta": 24.5,
+   "texto": "naloondra_tejecaa / Tiene / y encima,tu",
+   "zona": "centro"
+  },
+  {
+   "desde": 25.0,
+   "hasta": 25.0,
+   "texto": "Tienen / 8br / y encima, tu texto.",
+   "zona": "centro"
+  },
+  {
+   "desde": 25.5,
+   "hasta": 25.5,
+   "texto": "@aloonurd_tejeda. / Tienen / 8brazos / y encima, tu texto.",
+   "zona": "centro"
+  },
+  {
+   "desde": 26.0,
+   "hasta": 26.0,
+   "texto": "A un ladito, / @aloondrd ejedac",
+   "zona": "arriba"
+  },
+  {
+   "desde": 26.5,
+   "hasta": 26.5,
+   "texto": "un / @dloondratejedda",
+   "zona": "arriba"
+  },
+  {
+   "desde": 27.0,
+   "hasta": 27.0,
+   "texto": "Tienen / 8brazos / @aloondrdtejedao / pulpito",
+   "zona": "centro"
+  },
+  {
+   "desde": 27.5,
+   "hasta": 27.5,
+   "texto": "Tienen / 8brazos / @aioandratejedaa / pulpito asomado:",
+   "zona": "centro"
+  },
+  {
+   "desde": 28.0,
+   "hasta": 28.0,
+   "texto": "Tienen / 8brazos / @aloondratejedaa / cabeza",
+   "zona": "centro"
+  },
+  {
+   "desde": 28.5,
+   "hasta": 28.5,
+   "texto": "Tienen / 8brazos / @aloondraLtejedaa / cabeza redonda,",
+   "zona": "centro"
+  },
+  {
+   "desde": 29.0,
+   "hasta": 29.0,
+   "texto": "Tienen / 8brazos / @aloondragieiedaa / cabeza redonda,",
+   "zona": "centro"
+  },
+  {
+   "desde": 29.5,
+   "hasta": 30.0,
+   "texto": "Tienen / 8brazos / @aloondra_tejedaa / dos ojitos...",
+   "zona": "centro"
+  },
+  {
+   "desde": 30.5,
+   "hasta": 30.5,
+   "texto": "Tienen / 8brazos / @aloondra_tejedaa / SUS",
+   "zona": "centro"
+  },
+  {
+   "desde": 31.0,
+   "hasta": 31.0,
+   "texto": "Tienen / 8brazos / @aloondra_te / ysus patitas.",
+   "zona": "centro"
+  },
+  {
+   "desde": 31.5,
+   "hasta": 31.5,
+   "texto": "Tienen / 8brazos edaa / ysus patitas.",
+   "zona": "centro"
+  },
+  {
+   "desde": 32.0,
+   "hasta": 32.0,
+   "texto": "8brazos / @alaon / Yalrededorde",
+   "zona": "centro"
+  },
+  {
+   "desde": 32.5,
+   "hasta": 32.5,
+   "texto": "8drazos / @albondra_tejedad / Y alrededor de tus / imagenes,",
+   "zona": "centro"
+  },
+  {
+   "desde": 33.0,
+   "hasta": 33.0,
+   "texto": "@aibonuiNtejedad / olitas",
+   "zona": "centro"
+  },
+  {
+   "desde": 33.5,
+   "hasta": 33.5,
+   "texto": "buiazos / @dludndrdtejea / olitas",
+   "zona": "centro"
+  },
+  {
+   "desde": 34.0,
+   "hasta": 34.0,
+   "texto": "8brazos / litas sueltas",
+   "zona": "centro"
+  },
+  {
+   "desde": 34.5,
+   "hasta": 34.5,
+   "texto": "loondra_tejedad / LOS Tienen / PULPOS 8brazos / y sus secretos Ytienen / 3corazones / iCambian / de color! / nombre: / maestra:",
+   "zona": "centro"
+  },
+  {
+   "desde": 35.0,
+   "hasta": 35.0,
+   "texto": "clarito. / tejedaa / LOS Tienen / PULPOS 8brazos / y sus secretos Ytienen / 3corazones / iCambian / de color! / nombre: / maestra:",
+   "zona": "centro"
+  },
+  {
+   "desde": 35.5,
+   "hasta": 35.5,
+   "texto": "eaao / aalocnan / LOS Tienen / PULPOS 8brazos / ysus secretos Ytienen / 3corazones / Cambian / decolor!",
+   "zona": "centro"
+  },
+  {
+   "desde": 36.0,
+   "hasta": 36.0,
+   "texto": "tu mejor / daa / LOS Tienen / PULPOS 8brazos / ysussecretos / 3corazones Ytienen / decolor",
+   "zona": "centro"
+  },
+  {
+   "desde": 36.5,
+   "hasta": 36.5,
+   "texto": "tu mejor 'ebiwe / @alonndra_tejedaa / LOS Tienen / PULPOS sozejq8 / ysus secretos Ytienen / 3corazones / decolor!",
+   "zona": "centro"
+  },
+  {
+   "desde": 37.0,
+   "hasta": 37.0,
+   "texto": "tu mejor 'ebiwe / eda / LOS Tienen / PULPOS 8brazos / ywussecretos Ytienen / 3corazones / Cambiar / decolor!",
+   "zona": "centro"
+  },
+  {
+   "desde": 37.5,
+   "hasta": 37.5,
+   "texto": "LA SA / @alcondra_tejeuad / libretitas:",
+   "zona": "centro"
+  },
+  {
+   "desde": 38.0,
+   "hasta": 38.0,
+   "texto": "LA SANDiA / @aloondra_tejedaa / libretitas:",
+   "zona": "centro"
+  },
+  {
+   "desde": 38.5,
+   "hasta": 38.5,
+   "texto": "LA SANDiA / @dloondra_tejedad / ejnq!p",
+   "zona": "centro"
+  },
+  {
+   "desde": 39.0,
+   "hasta": 39.0,
+   "texto": "LA SANDiA / @arcondra_tejedaa / dibuja un rectangulo..",
+   "zona": "centro"
+  },
+  {
+   "desde": 39.5,
+   "hasta": 39.5,
+   "texto": "LA BANDiA / @olosndragtejedaa / dibuja un rectangulo...",
+   "zona": "centro"
+  },
+  {
+   "desde": 40.0,
+   "hasta": 40.0,
+   "texto": "LA SNDiA / @aloondra / 'eqye",
+   "zona": "centro"
+  },
+  {
+   "desde": 40.5,
+   "hasta": 40.5,
+   "texto": "LA SANDiA / y arriba, sus arillos",
+   "zona": "centro"
+  },
+  {
+   "desde": 41.0,
+   "hasta": 41.0,
+   "texto": "LA SANDi / @aloondrdtejedaa / y arriba, sus arillos / chiquitos.",
+   "zona": "centro"
+  },
+  {
+   "desde": 41.5,
+   "hasta": 41.5,
+   "texto": "LA SANDiA / @aloondratejeaaa / y arriba, sus arillos / chiquitos.",
+   "zona": "centro"
+  },
+  {
+   "desde": 42.0,
+   "hasta": 42.0,
+   "texto": "LA SANDiA / &De / @aloondra_tejedao / Un lado",
+   "zona": "centro"
+  },
+  {
+   "desde": 42.5,
+   "hasta": 42.5,
+   "texto": "LA SANDiA / De donde / @aloondra_tejeca / loremarcas",
+   "zona": "centro"
+  },
+  {
+   "desde": 43.0,
+   "hasta": 43.0,
+   "texto": "LA SANDiA / EDe donde / vie @aloondra_tejedap / loremarcas de rosa...",
+   "zona": "centro"
+  },
+  {
+   "desde": 43.5,
+   "hasta": 43.5,
+   "texto": "LA SANDIA / eDe donde / viene? / @aloondrd_uejedai",
+   "zona": "arriba"
+  },
+  {
+   "desde": 44.0,
+   "hasta": 44.0,
+   "texto": "LA SANDIA / De donde / viene? / @aloondrd / yel de abajo,",
+   "zona": "arriba"
+  },
+  {
+   "desde": 44.5,
+   "hasta": 44.5,
+   "texto": "EDe donde / viene? / ap / verde.",
+   "zona": "centro"
+  },
+  {
+   "desde": 45.0,
+   "hasta": 45.0,
+   "texto": "EDe donde / viene? / @dloondrd_tejedad / Jap verde.",
+   "zona": "centro"
+  },
+  {
+   "desde": 45.5,
+   "hasta": 45.5,
+   "texto": "LA SANDiA / eDe donde / viene? / iParece que",
+   "zona": "centro"
+  },
+  {
+   "desde": 46.0,
+   "hasta": 46.0,
+   "texto": "LA SANDiA / EDe donde / viene? / iParecequese levanta",
+   "zona": "centro"
+  },
+  {
+   "desde": 46.5,
+   "hasta": 46.5,
+   "texto": "iGUAU! / dela / edad",
+   "zona": "arriba"
+  },
+  {
+   "desde": 47.0,
+   "hasta": 47.0,
+   "texto": "iGUAU! / jeloy elap / @aloondra_tejeda 0000",
+   "zona": "arriba"
+  },
+  {
+   "desde": 47.5,
+   "hasta": 47.5,
+   "texto": "En otro / @alodndi",
+   "zona": "arriba"
+  },
+  {
+   "desde": 48.0,
+   "hasta": 48.0,
+   "texto": "En otro cuadro,",
+   "zona": "arriba"
+  },
+  {
+   "desde": 48.5,
+   "hasta": 48.5,
+   "texto": "rayas / dra tejedad",
+   "zona": "arriba"
+  },
+  {
+   "desde": 49.0,
+   "hasta": 49.0,
+   "texto": "rayas verdes / ondra_tejedaa",
+   "zona": "arriba"
+  },
+  {
+   "desde": 49.5,
+   "hasta": 50.0,
+   "texto": "rayas verdes hacia abajo... / @aloondra_tejedaa",
+   "zona": "arriba"
+  },
+  {
+   "desde": 50.5,
+   "hasta": 50.5,
+   "texto": "rayas / @aloondra_tejedaa",
+   "zona": "arriba"
+  },
+  {
+   "desde": 51.0,
+   "hasta": 51.0,
+   "texto": "rayas de lado... / @aloondra tejedaa",
+   "zona": "arriba"
+  },
+  {
+   "desde": 51.5,
+   "hasta": 51.5,
+   "texto": "iyya / tejeo",
+   "zona": "arriba"
+  },
+  {
+   "desde": 52.0,
+   "hasta": 52.0,
+   "texto": "mantelito",
+   "zona": "arriba"
+  },
+  {
+   "desde": 52.5,
+   "hasta": 52.5,
+   "texto": "mantelitode",
+   "zona": "arriba"
+  },
+  {
+   "desde": 53.0,
+   "hasta": 53.0,
+   "texto": "mantelito de picnic! / @aloo",
+   "zona": "arriba"
+  },
+  {
+   "desde": 53.5,
+   "hasta": 53.5,
+   "texto": "LA SANDiA / iCa / es / De donde / viene? / Jod / Fuera / en",
+   "zona": "centro"
+  },
+  {
+   "desde": 54.0,
+   "hasta": 54.0,
+   "texto": "LA SANDiA / iCa / es / EDe donde / viene? / Jod / Fuera / Yen las esquinas,",
+   "zona": "centro"
+  },
+  {
+   "desde": 54.5,
+   "hasta": 54.5,
+   "texto": "LA SANDiA / iCasi to / es agu / EDe donde / viene? / ondrol / por / Fuera / rebanaditas",
+   "zona": "centro"
+  },
+  {
+   "desde": 55.0,
+   "hasta": 55.0,
+   "texto": "LA SANDiA / iCasi toda / es agua! / EDe donde 1.0 1.2 / viene? / por por / Fuera dentro",
+   "zona": "centro"
+  },
+  {
+   "desde": 55.5,
+   "hasta": 55.5,
+   "texto": "de sandia. / LA SANDIA 000000000 / 888888888 / 000000000 iCasi toda / 888888888 es agua! / eDe donde / viene? / por por iquerica! / Fuera dentro / 888888888 / nombre: / maestra:",
+   "zona": "centro"
+  },
+  {
+   "desde": 56.0,
+   "hasta": 56.0,
+   "texto": "de 'eipues / LA SANDiA 000000000 / 888888888 / 000000000 iCasi toda / 888888888 esagua! / EDe donde / viene? / por Jod iquerica! / Fuera dentro / 888888888 / maestra:",
+   "zona": "centro"
+  },
+  {
+   "desde": 56.5,
+   "hasta": 56.5,
+   "texto": "@aloondp / LASANDIA / PULPOS LOS / Oedond / YFUEsecretes",
+   "zona": "centro"
+  },
+  {
+   "desde": 57.0,
+   "hasta": 57.0,
+   "texto": "@dloondray / LA SANDIA / PULPOS LOS 00000009 / Vsussecreto / maestra",
+   "zona": "centro"
+  },
+  {
+   "desde": 57.5,
+   "hasta": 57.5,
+   "texto": "abre / @aloondra_tejedaa / LOS / PULPOS / ysus secretos / nombre: / maestra:",
+   "zona": "centro"
+  },
+  {
+   "desde": 58.0,
+   "hasta": 58.0,
+   "texto": "tuyo... / naloondra_tejedaa / LOS Tienen / PULPOS 8brazos / ysus secretos Ytienen / 3corazones / iCambian / decolor! / nombre: / maestra:",
+   "zona": "centro"
+  },
+  {
+   "desde": 58.5,
+   "hasta": 58.5,
+   "texto": "tuyo... / loondra_tejedaa / LOS Tienen / PULPOS 8brazos / y sus secretos Ytienen / 3corazones / iCambian / nombre: / maestra:",
+   "zona": "centro"
+  },
+  {
+   "desde": 59.0,
+   "hasta": 59.0,
+   "texto": "abreel de / @aloondra tejedaa / LA SANDiA / 000000000 iCasi toda / jenbesa / EDe donde / viene? / por por / Fuera dentro / nombre: / maestra:",
+   "zona": "centro"
+  },
+  {
+   "desde": 59.5,
+   "hasta": 59.5,
+   "texto": "abreel detu ebiwe / tejedaa / LA SANDiA 000000000 / 888888888 / 000000000 iCasi toda / esagua! / De donde / viene? / por por iquerica! / Fuera dentro / 000000000 / 888888888 / nombre: / maestra:",
+   "zona": "centro"
+  },
+  {
+   "desde": 60.0,
+   "hasta": 60.0,
+   "texto": "LASANDIA / ICasi toda / LOS esagua! / PULPOS 8brazos / secretol / AAA",
+   "zona": "centro"
+  },
+  {
+   "desde": 60.5,
+   "hasta": 60.5,
+   "texto": "@dloonuro ejedaa / LOS Tienen LASANDIA / PULPOS 8brazos Casi toda / Dedonc esagua! / viene? / yno sabe",
+   "zona": "centro"
+  },
+  {
+   "desde": 61.0,
+   "hasta": 61.0,
+   "texto": "LASANDIA / iCasitoda / Tienen es agua! / LOS 8brazos / PULPOS / scorazones rtienen / le",
+   "zona": "centro"
+  },
+  {
+   "desde": 61.5,
+   "hasta": 61.5,
+   "texto": "dllodndra_tejedaa / LOS Tienen LASANDIA / PULPOS ;Casi toda / Dedond es agua! / gusta mas.",
+   "zona": "centro"
+  },
+  {
+   "desde": 62.0,
+   "hasta": 62.0,
+   "texto": "mdra_tejedad / LASANDIA / PULPOS LOS / Le",
+   "zona": "centro"
+  },
+  {
+   "desde": 62.5,
+   "hasta": 62.5,
+   "texto": "iLOSAMO! / 0000 / LASANDIA / PULPOS LOS 00 / Le encantan",
+   "zona": "centro"
+  },
+  {
+   "desde": 63.0,
+   "hasta": 63.0,
+   "texto": "iLOSAMO! / LASANDIA / PULPOS LOS / Le encantan tanto...",
+   "zona": "centro"
+  },
+  {
+   "desde": 63.5,
+   "hasta": 63.5,
+   "texto": "iLOSAMO! / LASANDIA / PULPOS LOS 00600066 / De d / Le encantan tanto...",
+   "zona": "centro"
+  },
+  {
+   "desde": 64.0,
+   "hasta": 64.0,
+   "texto": "que a la semana siguiente, / ondra_tejedaa / @alo 0000",
+   "zona": "arriba"
+  },
+  {
+   "desde": 64.5,
+   "hasta": 64.5,
+   "texto": "que a la semana siguiente, / @aloondra tejedaa / 0000",
+   "zona": "arriba"
+  }
+ ],
+ "primer_texto_s": 0.5,
+ "texto_gancho": "Te dejan detarea | TAREA: / Un TRiPTICO / aloondra_tejedaa / un triptico, | TAREA: / Un TRiPTICO / @aioondra_tejedaa / un triptico, | seiqop / eiedda | ondrdtejedao",
+ "palabras_texto_gancho": 18,
+ "pct_tiempo_con_texto": 98,
+ "habla": {
+  "hay_voz": true,
+  "primera_palabra_s": 0.0,
+  "palabras": 170,
+  "palabras_por_seg": 2.62,
+  "palabras_por_seg_hablando": 3.13,
+  "palabras_primeros_3s": 11,
+  "frase_primeros_3s": "Te dejan de tarea un triptico. Doblas tu hoja en tres"
+ },
+ "volumen": {
+  "integrado_lufs": -19.0,
+  "por_segundo": [
+   -48.0,
+   -24.5,
+   -22.5,
+   -23.6,
+   -18.8,
+   -20.2,
+   -18.7,
+   -19.5,
+   -15.9,
+   -17.8,
+   -19.3,
+   -24.4,
+   -20.2,
+   -23.4,
+   -19.4,
+   -20.9,
+   -23.7,
+   -18.8,
+   -17.3,
+   -20.7,
+   -20.4,
+   -25.7,
+   -22.4,
+   -22.8,
+   -21.1,
+   -24.5,
+   -19.1,
+   -24.8,
+   -24.9,
+   -18.8,
+   -18.9,
+   -20.9,
+   -17.4,
+   -21.0,
+   -18.8,
+   -20.9,
+   -17.0,
+   -23.2,
+   -23.6,
+   -25.7,
+   -19.9,
+   -23.2,
+   -19.0,
+   -22.5,
+   -19.9,
+   -19.9,
+   -15.0,
+   -20.7,
+   -20.2,
+   -23.0,
+   -27.1,
+   -19.2,
+   -18.8,
+   -22.1,
+   -19.7,
+   -19.2,
+   -17.6,
+   -21.9,
+   -23.5,
+   -20.9,
+   -20.3,
+   -19.1,
+   -19.6,
+   -23.0,
+   -19.9
+  ],
+  "silencios": []
+ }
+}

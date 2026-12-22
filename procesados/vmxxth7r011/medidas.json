@@ -1,0 +1,1286 @@
+{
+ "cortes": [
+  2.07,
+  3.73,
+  7.5,
+  8.77,
+  11.7,
+  12.93,
+  15.07,
+  19.27,
+  21.8,
+  22.83,
+  23.93,
+  24.7,
+  26.1,
+  27.5,
+  28.63,
+  32.2,
+  33.43,
+  34.27,
+  39.8,
+  41.87,
+  44.13,
+  45.7,
+  47.87,
+  48.5,
+  49.5,
+  57.6,
+  61.27,
+  63.07,
+  64.43,
+  65.37,
+  66.97,
+  68.67,
+  70.17,
+  71.37,
+  73.37,
+  74.67,
+  76.23,
+  78.17,
+  80.47,
+  83.53,
+  84.63,
+  86.63,
+  89.2,
+  90.57,
+  91.63,
+  92.23,
+  93.97,
+  96.07,
+  98.47,
+  100.67,
+  102.47,
+  103.13,
+  105.57,
+  107.87,
+  109.7,
+  110.6,
+  112.37,
+  115.23
+ ],
+ "n_cortes": 58,
+ "primer_corte_s": 2.07,
+ "cortes_por_10s": 4.96,
+ "plano_medio_s": 1.98,
+ "plano_mas_largo_s": 8.1,
+ "texto_pantalla": [
+  {
+   "desde": 0.0,
+   "hasta": 0.0,
+   "texto": "En este pueblo",
+   "zona": "abajo"
+  },
+  {
+   "desde": 1.0,
+   "hasta": 1.0,
+   "texto": "pand apeu",
+   "zona": "abajo"
+  },
+  {
+   "desde": 1.5,
+   "hasta": 1.5,
+   "texto": "caminar derecho",
+   "zona": "abajo"
+  },
+  {
+   "desde": 2.0,
+   "hasta": 2.0,
+   "texto": "Las veredas",
+   "zona": "abajo"
+  },
+  {
+   "desde": 2.5,
+   "hasta": 2.5,
+   "texto": "tienen dibujos",
+   "zona": "abajo"
+  },
+  {
+   "desde": 3.0,
+   "hasta": 3.0,
+   "texto": "bezbiz ap",
+   "zona": "abajo"
+  },
+  {
+   "desde": 3.5,
+   "hasta": 4.0,
+   "texto": "Todos los siguen",
+   "zona": "abajo"
+  },
+  {
+   "desde": 4.5,
+   "hasta": 5.0,
+   "texto": "tres pasos, giro",
+   "zona": "abajo"
+  },
+  {
+   "desde": 5.5,
+   "hasta": 5.5,
+   "texto": "El cartero tarda",
+   "zona": "abajo"
+  },
+  {
+   "desde": 6.0,
+   "hasta": 6.0,
+   "texto": "eueyew eun",
+   "zona": "abajo"
+  },
+  {
+   "desde": 6.5,
+   "hasta": 6.5,
+   "texto": "en cruzar",
+   "zona": "abajo"
+  },
+  {
+   "desde": 7.0,
+   "hasta": 7.0,
+   "texto": "la calle",
+   "zona": "abajo"
+  },
+  {
+   "desde": 7.5,
+   "hasta": 7.5,
+   "texto": "Todaslas casas",
+   "zona": "abajo"
+  },
+  {
+   "desde": 8.0,
+   "hasta": 8.5,
+   "texto": "tienen rueditas",
+   "zona": "abajo"
+  },
+  {
+   "desde": 9.0,
+   "hasta": 9.0,
+   "texto": "para que",
+   "zona": "abajo"
+  },
+  {
+   "desde": 9.5,
+   "hasta": 9.5,
+   "texto": "Y los abuelos",
+   "zona": "abajo"
+  },
+  {
+   "desde": 10.0,
+   "hasta": 10.5,
+   "texto": "suspiran",
+   "zona": "abajo"
+  },
+  {
+   "desde": 11.0,
+   "hasta": 11.0,
+   "texto": "Ya falta poco",
+   "zona": "abajo"
+  },
+  {
+   "desde": 11.5,
+   "hasta": 11.5,
+   "texto": "Porque dicen",
+   "zona": "abajo"
+  },
+  {
+   "desde": 12.0,
+   "hasta": 12.0,
+   "texto": "que al que",
+   "zona": "abajo"
+  },
+  {
+   "desde": 12.5,
+   "hasta": 12.5,
+   "texto": "camina derecho",
+   "zona": "abajo"
+  },
+  {
+   "desde": 13.0,
+   "hasta": 13.5,
+   "texto": "una mano gigante",
+   "zona": "abajo"
+  },
+  {
+   "desde": 14.0,
+   "hasta": 14.0,
+   "texto": "alFin delMundo",
+   "zona": "abajo"
+  },
+  {
+   "desde": 14.5,
+   "hasta": 14.5,
+   "texto": "alFindelMundo",
+   "zona": "abajo"
+  },
+  {
+   "desde": 15.0,
+   "hasta": 15.0,
+   "texto": "sowepnw son",
+   "zona": "abajo"
+  },
+  {
+   "desde": 15.5,
+   "hasta": 15.5,
+   "texto": "un sabado",
+   "zona": "abajo"
+  },
+  {
+   "desde": 16.0,
+   "hasta": 16.0,
+   "texto": "y nadie",
+   "zona": "abajo"
+  },
+  {
+   "desde": 16.5,
+   "hasta": 16.5,
+   "texto": "nos avis?",
+   "zona": "abajo"
+  },
+  {
+   "desde": 17.0,
+   "hasta": 17.0,
+   "texto": "Bajé del cami6n",
+   "zona": "abajo"
+  },
+  {
+   "desde": 17.5,
+   "hasta": 18.0,
+   "texto": "y caminé derecho",
+   "zona": "abajo"
+  },
+  {
+   "desde": 18.5,
+   "hasta": 18.5,
+   "texto": "cuesta abajo",
+   "zona": "abajo"
+  },
+  {
+   "desde": 19.0,
+   "hasta": 19.5,
+   "texto": "Una mano gigante",
+   "zona": "abajo"
+  },
+  {
+   "desde": 20.0,
+   "hasta": 20.0,
+   "texto": "bajo del cielo...",
+   "zona": "abajo"
+  },
+  {
+   "desde": 20.5,
+   "hasta": 21.5,
+   "texto": "y se fue",
+   "zona": "abajo"
+  },
+  {
+   "desde": 22.0,
+   "hasta": 22.0,
+   "texto": "No me paso nada",
+   "zona": "abajo"
+  },
+  {
+   "desde": 22.5,
+   "hasta": 23.0,
+   "texto": "Pero una senora",
+   "zona": "abajo"
+  },
+  {
+   "desde": 23.5,
+   "hasta": 23.5,
+   "texto": "se desmayo...",
+   "zona": "abajo"
+  },
+  {
+   "desde": 24.0,
+   "hasta": 24.0,
+   "texto": "en zigzag",
+   "zona": "abajo"
+  },
+  {
+   "desde": 24.5,
+   "hasta": 24.5,
+   "texto": "En la escuela",
+   "zona": "abajo"
+  },
+  {
+   "desde": 25.0,
+   "hasta": 25.5,
+   "texto": "me decian Yoyo",
+   "zona": "abajo"
+  },
+  {
+   "desde": 26.0,
+   "hasta": 26.0,
+   "texto": "Si alguien",
+   "zona": "abajo"
+  },
+  {
+   "desde": 26.5,
+   "hasta": 26.5,
+   "texto": "preguntaba",
+   "zona": "abajo"
+  },
+  {
+   "desde": 27.0,
+   "hasta": 27.0,
+   "texto": "&quién?",
+   "zona": "abajo"
+  },
+  {
+   "desde": 27.5,
+   "hasta": 27.5,
+   "texto": "yo gritaba",
+   "zona": "abajo"
+  },
+  {
+   "desde": 28.0,
+   "hasta": 28.0,
+   "texto": "iYo,yo!",
+   "zona": "abajo"
+  },
+  {
+   "desde": 28.5,
+   "hasta": 28.5,
+   "texto": "Noté cosasraras",
+   "zona": "abajo"
+  },
+  {
+   "desde": 29.0,
+   "hasta": 29.0,
+   "texto": "Noté cosas raras",
+   "zona": "abajo"
+  },
+  {
+   "desde": 29.5,
+   "hasta": 30.0,
+   "texto": "Entrelosfaroles",
+   "zona": "abajo"
+  },
+  {
+   "desde": 30.5,
+   "hasta": 30.5,
+   "texto": "colgaban cordones",
+   "zona": "abajo"
+  },
+  {
+   "desde": 31.0,
+   "hasta": 31.5,
+   "texto": "como en losbancos",
+   "zona": "abajo"
+  },
+  {
+   "desde": 32.0,
+   "hasta": 32.0,
+   "texto": "8765 / El alcalde",
+   "zona": "centro"
+  },
+  {
+   "desde": 32.5,
+   "hasta": 32.5,
+   "texto": "876 / op aw",
+   "zona": "centro"
+  },
+  {
+   "desde": 33.0,
+   "hasta": 33.0,
+   "texto": "98765 / un numero",
+   "zona": "centro"
+  },
+  {
+   "desde": 33.5,
+   "hasta": 33.5,
+   "texto": "98765 / Altisimo",
+   "zona": "centro"
+  },
+  {
+   "desde": 34.0,
+   "hasta": 34.0,
+   "texto": "98765 / Su casa",
+   "zona": "centro"
+  },
+  {
+   "desde": 34.5,
+   "hasta": 35.0,
+   "texto": "era la primera",
+   "zona": "abajo"
+  },
+  {
+   "desde": 35.5,
+   "hasta": 35.5,
+   "texto": "arriba del cerro",
+   "zona": "abajo"
+  },
+  {
+   "desde": 36.0,
+   "hasta": 36.5,
+   "texto": "junto a una reja",
+   "zona": "abajo"
+  },
+  {
+   "desde": 37.0,
+   "hasta": 37.5,
+   "texto": "Detras del cerro",
+   "zona": "abajo"
+  },
+  {
+   "desde": 38.0,
+   "hasta": 38.5,
+   "texto": "unas vias",
+   "zona": "abajo"
+  },
+  {
+   "desde": 39.0,
+   "hasta": 39.0,
+   "texto": "hasta las nubes",
+   "zona": "abajo"
+  },
+  {
+   "desde": 39.5,
+   "hasta": 39.5,
+   "texto": "hastalas nubes",
+   "zona": "abajo"
+  },
+  {
+   "desde": 40.0,
+   "hasta": 40.0,
+   "texto": "desde ahi",
+   "zona": "abajo"
+  },
+  {
+   "desde": 40.5,
+   "hasta": 40.5,
+   "texto": "retumbaba",
+   "zona": "abajo"
+  },
+  {
+   "desde": 41.0,
+   "hasta": 41.5,
+   "texto": "un rugido",
+   "zona": "abajo"
+  },
+  {
+   "desde": 42.0,
+   "hasta": 42.0,
+   "texto": "El jueves",
+   "zona": "abajo"
+  },
+  {
+   "desde": 42.5,
+   "hasta": 42.5,
+   "texto": "onne uop",
+   "zona": "abajo"
+  },
+  {
+   "desde": 43.0,
+   "hasta": 44.0,
+   "texto": "iba tardisimo",
+   "zona": "abajo"
+  },
+  {
+   "desde": 44.5,
+   "hasta": 45.5,
+   "texto": "Es solo un atajito",
+   "zona": "abajo"
+  },
+  {
+   "desde": 46.0,
+   "hasta": 46.0,
+   "texto": "Camin6 derecho",
+   "zona": "abajo"
+  },
+  {
+   "desde": 46.5,
+   "hasta": 46.5,
+   "texto": "Bajo la mano..",
+   "zona": "abajo"
+  },
+  {
+   "desde": 47.0,
+   "hasta": 47.0,
+   "texto": "y se lo llev?",
+   "zona": "abajo"
+  },
+  {
+   "desde": 47.5,
+   "hasta": 47.5,
+   "texto": "y se lo llevo",
+   "zona": "abajo"
+  },
+  {
+   "desde": 48.0,
+   "hasta": 48.0,
+   "texto": "Qued6 su bolso",
+   "zona": "abajo"
+  },
+  {
+   "desde": 48.5,
+   "hasta": 48.5,
+   "texto": "Elpueblo",
+   "zona": "abajo"
+  },
+  {
+   "desde": 49.0,
+   "hasta": 49.0,
+   "texto": "me rodeo",
+   "zona": "abajo"
+  },
+  {
+   "desde": 49.5,
+   "hasta": 49.5,
+   "texto": "Adelante",
+   "zona": "abajo"
+  },
+  {
+   "desde": 50.0,
+   "hasta": 50.0,
+   "texto": "elalcalde",
+   "zona": "abajo"
+  },
+  {
+   "desde": 50.5,
+   "hasta": 50.5,
+   "texto": "con su medalla",
+   "zona": "abajo"
+  },
+  {
+   "desde": 51.0,
+   "hasta": 51.0,
+   "texto": "delnumero uno",
+   "zona": "abajo"
+  },
+  {
+   "desde": 51.5,
+   "hasta": 51.5,
+   "texto": "delnumerouno",
+   "zona": "abajo"
+  },
+  {
+   "desde": 52.0,
+   "hasta": 52.5,
+   "texto": "Desde quellegaste",
+   "zona": "abajo"
+  },
+  {
+   "desde": 53.0,
+   "hasta": 53.0,
+   "texto": "todos quieren",
+   "zona": "abajo"
+  },
+  {
+   "desde": 53.5,
+   "hasta": 54.0,
+   "texto": "caminar derecho",
+   "zona": "abajo"
+  },
+  {
+   "desde": 54.5,
+   "hasta": 54.5,
+   "texto": "Estanoche",
+   "zona": "abajo"
+  },
+  {
+   "desde": 55.0,
+   "hasta": 55.0,
+   "texto": "duermes",
+   "zona": "abajo"
+  },
+  {
+   "desde": 55.5,
+   "hasta": 55.5,
+   "texto": "en elcerro",
+   "zona": "abajo"
+  },
+  {
+   "desde": 56.0,
+   "hasta": 56.0,
+   "texto": "enelcerro",
+   "zona": "abajo"
+  },
+  {
+   "desde": 56.5,
+   "hasta": 56.5,
+   "texto": "Delante",
+   "zona": "abajo"
+  },
+  {
+   "desde": 57.5,
+   "hasta": 57.5,
+   "texto": "A medianoche",
+   "zona": "abajo"
+  },
+  {
+   "desde": 58.0,
+   "hasta": 58.5,
+   "texto": "detras de la reja",
+   "zona": "abajo"
+  },
+  {
+   "desde": 59.0,
+   "hasta": 59.0,
+   "texto": "se encendieron",
+   "zona": "abajo"
+  },
+  {
+   "desde": 59.5,
+   "hasta": 59.5,
+   "texto": "luces",
+   "zona": "abajo"
+  },
+  {
+   "desde": 60.0,
+   "hasta": 60.0,
+   "texto": "Y selevant6",
+   "zona": "abajo"
+  },
+  {
+   "desde": 60.5,
+   "hasta": 60.5,
+   "texto": "un gigante",
+   "zona": "abajo"
+  },
+  {
+   "desde": 61.0,
+   "hasta": 61.0,
+   "texto": "De cerca",
+   "zona": "abajo"
+  },
+  {
+   "desde": 61.5,
+   "hasta": 61.5,
+   "texto": "el rugido",
+   "zona": "abajo"
+  },
+  {
+   "desde": 62.0,
+   "hasta": 62.5,
+   "texto": "era una palabra",
+   "zona": "abajo"
+  },
+  {
+   "desde": 63.0,
+   "hasta": 64.0,
+   "texto": "iSiguiente!",
+   "zona": "abajo"
+  },
+  {
+   "desde": 64.5,
+   "hasta": 65.0,
+   "texto": "Entonces entendi",
+   "zona": "abajo"
+  },
+  {
+   "desde": 65.5,
+   "hasta": 65.5,
+   "texto": "Detrasdeélhabia",
+   "zona": "abajo"
+  },
+  {
+   "desde": 66.5,
+   "hasta": 66.5,
+   "texto": "unamontanarusa",
+   "zona": "abajo"
+  },
+  {
+   "desde": 67.0,
+   "hasta": 67.0,
+   "texto": "Y el pueblo",
+   "zona": "abajo"
+  },
+  {
+   "desde": 67.5,
+   "hasta": 67.5,
+   "texto": "entero...",
+   "zona": "abajo"
+  },
+  {
+   "desde": 68.0,
+   "hasta": 68.0,
+   "texto": "erala fila",
+   "zona": "abajo"
+  },
+  {
+   "desde": 68.5,
+   "hasta": 69.0,
+   "texto": "Los zigzags",
+   "zona": "abajo"
+  },
+  {
+   "desde": 69.5,
+   "hasta": 69.5,
+   "texto": "los cordones",
+   "zona": "abajo"
+  },
+  {
+   "desde": 70.0,
+   "hasta": 70.0,
+   "texto": "98765 / mi turno",
+   "zona": "centro"
+  },
+  {
+   "desde": 70.5,
+   "hasta": 71.0,
+   "texto": "98765 / lasrueditas",
+   "zona": "centro"
+  },
+  {
+   "desde": 71.5,
+   "hasta": 72.0,
+   "texto": "Y el ya falta poco...",
+   "zona": "abajo"
+  },
+  {
+   "desde": 72.5,
+   "hasta": 73.0,
+   "texto": "cincuenta anos",
+   "zona": "abajo"
+  },
+  {
+   "desde": 73.5,
+   "hasta": 73.5,
+   "texto": "Caminar derecho",
+   "zona": "abajo"
+  },
+  {
+   "desde": 74.0,
+   "hasta": 74.0,
+   "texto": "era colarse",
+   "zona": "abajo"
+  },
+  {
+   "desde": 74.5,
+   "hasta": 74.5,
+   "texto": "Y al colado",
+   "zona": "abajo"
+  },
+  {
+   "desde": 75.0,
+   "hasta": 75.0,
+   "texto": "Yal colado",
+   "zona": "abajo"
+  },
+  {
+   "desde": 75.5,
+   "hasta": 75.5,
+   "texto": "el gigante",
+   "zona": "abajo"
+  },
+  {
+   "desde": 76.0,
+   "hasta": 76.0,
+   "texto": "alfinaldela fila",
+   "zona": "abajo"
+  },
+  {
+   "desde": 76.5,
+   "hasta": 76.5,
+   "texto": "alfinaldelafila",
+   "zona": "abajo"
+  },
+  {
+   "desde": 77.0,
+   "hasta": 77.5,
+   "texto": "elFindelMundo",
+   "zona": "abajo"
+  },
+  {
+   "desde": 78.0,
+   "hasta": 78.0,
+   "texto": "Amino",
+   "zona": "abajo"
+  },
+  {
+   "desde": 78.5,
+   "hasta": 78.5,
+   "texto": "yo camine",
+   "zona": "abajo"
+  },
+  {
+   "desde": 79.0,
+   "hasta": 79.5,
+   "texto": "cuesta abajo",
+   "zona": "abajo"
+  },
+  {
+   "desde": 80.0,
+   "hasta": 80.0,
+   "texto": "Para atras",
+   "zona": "abajo"
+  },
+  {
+   "desde": 80.5,
+   "hasta": 80.5,
+   "texto": "Alfinal estaban",
+   "zona": "abajo"
+  },
+  {
+   "desde": 81.0,
+   "hasta": 81.5,
+   "texto": "los desaparecidos",
+   "zona": "abajo"
+  },
+  {
+   "desde": 82.0,
+   "hasta": 82.0,
+   "texto": "opuebn! 'soues",
+   "zona": "abajo"
+  },
+  {
+   "desde": 82.5,
+   "hasta": 82.5,
+   "texto": "sanos, jugando",
+   "zona": "abajo"
+  },
+  {
+   "desde": 83.0,
+   "hasta": 83.0,
+   "texto": "a las cartas",
+   "zona": "abajo"
+  },
+  {
+   "desde": 83.5,
+   "hasta": 83.5,
+   "texto": "Volver",
+   "zona": "abajo"
+  },
+  {
+   "desde": 84.0,
+   "hasta": 84.0,
+   "texto": "era colarse",
+   "zona": "abajo"
+  },
+  {
+   "desde": 84.5,
+   "hasta": 85.0,
+   "texto": "En cincuenta anos",
+   "zona": "abajo"
+  },
+  {
+   "desde": 85.5,
+   "hasta": 85.5,
+   "texto": "le habia contestado",
+   "zona": "abajo"
+  },
+  {
+   "desde": 86.0,
+   "hasta": 86.0,
+   "texto": "lehabia contestado",
+   "zona": "abajo"
+  },
+  {
+   "desde": 86.5,
+   "hasta": 86.5,
+   "texto": "Y elalcalde",
+   "zona": "abajo"
+  },
+  {
+   "desde": 87.0,
+   "hasta": 87.0,
+   "texto": "Yelalcalde",
+   "zona": "abajo"
+  },
+  {
+   "desde": 87.5,
+   "hasta": 87.5,
+   "texto": "para librarse",
+   "zona": "abajo"
+  },
+  {
+   "desde": 88.0,
+   "hasta": 88.5,
+   "texto": "me habia puesto",
+   "zona": "abajo"
+  },
+  {
+   "desde": 89.0,
+   "hasta": 89.0,
+   "texto": "primero",
+   "zona": "abajo"
+  },
+  {
+   "desde": 89.5,
+   "hasta": 90.0,
+   "texto": "iSiguiente!",
+   "zona": "abajo"
+  },
+  {
+   "desde": 90.5,
+   "hasta": 90.5,
+   "texto": "Yyo hice",
+   "zona": "abajo"
+  },
+  {
+   "desde": 91.0,
+   "hasta": 91.5,
+   "texto": "lo de siempre",
+   "zona": "abajo"
+  },
+  {
+   "desde": 92.0,
+   "hasta": 92.5,
+   "texto": "El gigante sonri6",
+   "zona": "abajo"
+  },
+  {
+   "desde": 93.0,
+   "hasta": 93.5,
+   "texto": "y abri6 la reja",
+   "zona": "abajo"
+  },
+  {
+   "desde": 94.0,
+   "hasta": 94.0,
+   "texto": "En el primer carrito",
+   "zona": "abajo"
+  },
+  {
+   "desde": 94.5,
+   "hasta": 95.0,
+   "texto": "entramostodos",
+   "zona": "abajo"
+  },
+  {
+   "desde": 95.5,
+   "hasta": 95.5,
+   "texto": "Hasta losdelfinal",
+   "zona": "abajo"
+  },
+  {
+   "desde": 96.0,
+   "hasta": 96.5,
+   "texto": "Y la montana rusa",
+   "zona": "abajo"
+  },
+  {
+   "desde": 97.0,
+   "hasta": 97.0,
+   "texto": "arranco",
+   "zona": "abajo"
+  },
+  {
+   "desde": 97.5,
+   "hasta": 98.0,
+   "texto": "Por primera vez",
+   "zona": "abajo"
+  },
+  {
+   "desde": 98.5,
+   "hasta": 98.5,
+   "texto": "Desde ese dia",
+   "zona": "abajo"
+  },
+  {
+   "desde": 99.0,
+   "hasta": 99.0,
+   "texto": "se camina",
+   "zona": "abajo"
+  },
+  {
+   "desde": 99.5,
+   "hasta": 99.5,
+   "texto": "derecho...",
+   "zona": "abajo"
+  },
+  {
+   "desde": 100.0,
+   "hasta": 100.0,
+   "texto": "sin colarse",
+   "zona": "abajo"
+  },
+  {
+   "desde": 100.5,
+   "hasta": 101.0,
+   "texto": "Y las casas ya van",
+   "zona": "abajo"
+  },
+  {
+   "desde": 101.5,
+   "hasta": 101.5,
+   "texto": "por la mitad",
+   "zona": "abajo"
+  },
+  {
+   "desde": 102.0,
+   "hasta": 102.0,
+   "texto": "del cerro",
+   "zona": "abajo"
+  },
+  {
+   "desde": 102.5,
+   "hasta": 102.5,
+   "texto": "&Y el alcalde?",
+   "zona": "abajo"
+  },
+  {
+   "desde": 103.0,
+   "hasta": 103.0,
+   "texto": "Le daba miedo",
+   "zona": "abajo"
+  },
+  {
+   "desde": 103.5,
+   "hasta": 103.5,
+   "texto": "subir",
+   "zona": "abajo"
+  },
+  {
+   "desde": 104.0,
+   "hasta": 104.5,
+   "texto": "pero le encantaba",
+   "zona": "abajo"
+  },
+  {
+   "desde": 105.0,
+   "hasta": 105.0,
+   "texto": "ser el primero",
+   "zona": "abajo"
+  },
+  {
+   "desde": 105.5,
+   "hasta": 105.5,
+   "texto": "Por eso prohibi6",
+   "zona": "abajo"
+  },
+  {
+   "desde": 106.0,
+   "hasta": 106.5,
+   "texto": "caminar derecho",
+   "zona": "abajo"
+  },
+  {
+   "desde": 107.0,
+   "hasta": 107.5,
+   "texto": "nadie lo pasaba",
+   "zona": "abajo"
+  },
+  {
+   "desde": 108.0,
+   "hasta": 108.0,
+   "texto": "Al otro dia",
+   "zona": "abajo"
+  },
+  {
+   "desde": 108.5,
+   "hasta": 108.5,
+   "texto": "corri6 derecho",
+   "zona": "abajo"
+  },
+  {
+   "desde": 109.0,
+   "hasta": 109.5,
+   "texto": "hasta la reja",
+   "zona": "abajo"
+  },
+  {
+   "desde": 110.0,
+   "hasta": 110.0,
+   "texto": "00 / iYo primero!",
+   "zona": "centro"
+  },
+  {
+   "desde": 110.5,
+   "hasta": 110.5,
+   "texto": "iYo primero!",
+   "zona": "abajo"
+  },
+  {
+   "desde": 111.0,
+   "hasta": 111.0,
+   "texto": "Al final",
+   "zona": "abajo"
+  },
+  {
+   "desde": 111.5,
+   "hasta": 111.5,
+   "texto": "de la fila",
+   "zona": "abajo"
+  },
+  {
+   "desde": 112.5,
+   "hasta": 113.0,
+   "texto": "Ahoraeselultimo",
+   "zona": "abajo"
+  },
+  {
+   "desde": 113.5,
+   "hasta": 113.5,
+   "texto": "que es el primero..",
+   "zona": "abajo"
+  },
+  {
+   "desde": 114.0,
+   "hasta": 114.0,
+   "texto": "contando",
+   "zona": "abajo"
+  },
+  {
+   "desde": 114.5,
+   "hasta": 114.5,
+   "texto": "desde atras",
+   "zona": "abajo"
+  },
+  {
+   "desde": 115.0,
+   "hasta": 115.0,
+   "texto": "Dale like",
+   "zona": "abajo"
+  },
+  {
+   "desde": 115.5,
+   "hasta": 116.0,
+   "texto": "suscribete...",
+   "zona": "abajo"
+  },
+  {
+   "desde": 116.5,
+   "hasta": 116.5,
+   "texto": "y si alguien grita",
+   "zona": "abajo"
+  },
+  {
+   "desde": 117.0,
+   "hasta": 117.0,
+   "texto": "iSiguiente!",
+   "zona": "abajo"
+  },
+  {
+   "desde": 117.5,
+   "hasta": 117.5,
+   "texto": "tu di;Yo!",
+   "zona": "abajo"
+  }
+ ],
+ "primer_texto_s": 0.0,
+ "texto_gancho": "En este pueblo | pand apeu | caminar derecho | Las veredas | tienen dibujos",
+ "palabras_texto_gancho": 11,
+ "pct_tiempo_con_texto": 99,
+ "habla": {
+  "hay_voz": true,
+  "primera_palabra_s": 0.0,
+  "palabras": 436,
+  "palabras_por_seg": 3.73,
+  "palabras_por_seg_hablando": 4.38,
+  "palabras_primeros_3s": 12,
+  "frase_primeros_3s": "En este pueblo nadie puede caminar derecho, las veredas tienen dibujos de"
+ },
+ "volumen": {
+  "integrado_lufs": -15.1,
+  "por_segundo": [
+   -46.4,
+   -15.3,
+   -15.3,
+   -16.0,
+   -15.5,
+   -16.0,
+   -14.6,
+   -15.8,
+   -15.4,
+   -16.5,
+   -15.6,
+   -18.1,
+   -15.9,
+   -15.9,
+   -15.4,
+   -16.7,
+   -15.0,
+   -16.6,
+   -15.7,
+   -16.3,
+   -15.7,
+   -15.1,
+   -15.5,
+   -14.9,
+   -16.5,
+   -14.5,
+   -15.5,
+   -16.0,
+   -16.6,
+   -17.2,
+   -15.5,
+   -16.1,
+   -15.9,
+   -14.9,
+   -16.1,
+   -16.7,
+   -16.5,
+   -16.9,
+   -15.1,
+   -15.8,
+   -15.5,
+   -16.0,
+   -15.3,
+   -16.2,
+   -13.9,
+   -17.7,
+   -15.7,
+   -15.6,
+   -16.6,
+   -16.0,
+   -16.1,
+   -15.3,
+   -12.4,
+   -12.6,
+   -15.0,
+   -12.1,
+   -15.0,
+   -18.8,
+   -15.5,
+   -14.0,
+   -14.7,
+   -16.5,
+   -15.5,
+   -11.7,
+   -13.5,
+   -15.5,
+   -15.0,
+   -16.1,
+   -16.0,
+   -15.3,
+   -15.8,
+   -16.0,
+   -15.9,
+   -16.2,
+   -15.4,
+   -15.4,
+   -15.5,
+   -15.7,
+   -15.9,
+   -17.5,
+   -17.0,
+   -16.1,
+   -16.3,
+   -16.7,
+   -15.8,
+   -15.2,
+   -17.3,
+   -16.8,
+   -16.5,
+   -11.6,
+   -11.9,
+   -16.9,
+   -17.2,
+   -15.0,
+   -16.2,
+   -16.6,
+   -15.8,
+   -16.0,
+   -15.5,
+   -14.4,
+   -15.5,
+   -15.5,
+   -15.6,
+   -15.6,
+   -15.8,
+   -15.6,
+   -15.6,
+   -17.1,
+   -15.9,
+   -18.7,
+   -14.9,
+   -9.4,
+   -15.2,
+   -17.2,
+   -16.2,
+   -16.6,
+   -16.5,
+   -15.2
+  ],
+  "silencios": []
+ }
+}

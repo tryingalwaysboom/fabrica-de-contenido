@@ -1,0 +1,1661 @@
+{
+ "cortes": [
+  1.43,
+  2.77,
+  6.5,
+  8.07,
+  9.23,
+  10.57,
+  11.9,
+  14.1,
+  15.23,
+  16.37,
+  16.97,
+  17.47,
+  17.73,
+  18.13,
+  18.6,
+  19.6,
+  20.6,
+  21.97,
+  23.17,
+  24.6,
+  25.97,
+  27.3,
+  28.57,
+  30.33,
+  31.97,
+  35.4,
+  38.07,
+  39.6,
+  43.57,
+  46.13,
+  47.4,
+  49.0,
+  51.13,
+  53.33,
+  56.27,
+  57.5,
+  58.77,
+  60.3,
+  61.9,
+  63.77,
+  64.83,
+  66.63,
+  68.9,
+  71.03,
+  81.87,
+  83.67,
+  85.27,
+  86.87,
+  88.27,
+  89.87,
+  91.33,
+  102.03,
+  102.77,
+  103.3,
+  104.5,
+  106.2,
+  107.73,
+  108.47,
+  109.23,
+  110.5,
+  114.27,
+  116.17,
+  117.37,
+  120.23,
+  123.53,
+  125.07,
+  126.63,
+  128.47,
+  129.97,
+  131.67,
+  133.6
+ ],
+ "n_cortes": 71,
+ "primer_corte_s": 1.43,
+ "cortes_por_10s": 5.18,
+ "plano_medio_s": 1.9,
+ "plano_mas_largo_s": 10.84,
+ "texto_pantalla": [
+  {
+   "desde": 0.0,
+   "hasta": 0.0,
+   "texto": "En este pueblo",
+   "zona": "abajo"
+  },
+  {
+   "desde": 0.5,
+   "hasta": 0.5,
+   "texto": "cuando",
+   "zona": "abajo"
+  },
+  {
+   "desde": 1.0,
+   "hasta": 1.0,
+   "texto": "te mueres",
+   "zona": "abajo"
+  },
+  {
+   "desde": 1.5,
+   "hasta": 1.5,
+   "texto": "te conviertes",
+   "zona": "abajo"
+  },
+  {
+   "desde": 2.0,
+   "hasta": 2.5,
+   "texto": "que te mato",
+   "zona": "abajo"
+  },
+  {
+   "desde": 3.0,
+   "hasta": 3.0,
+   "texto": "NOPASAR / el unico chico",
+   "zona": "centro"
+  },
+  {
+   "desde": 3.5,
+   "hasta": 3.5,
+   "texto": "NORASAR / del pueblo",
+   "zona": "centro"
+  },
+  {
+   "desde": 4.0,
+   "hasta": 4.0,
+   "texto": "NOPASAR / que todavia",
+   "zona": "centro"
+  },
+  {
+   "desde": 4.5,
+   "hasta": 4.5,
+   "texto": "NOPASAR / no se muri6",
+   "zona": "centro"
+  },
+  {
+   "desde": 5.0,
+   "hasta": 5.0,
+   "texto": "Los que",
+   "zona": "abajo"
+  },
+  {
+   "desde": 5.5,
+   "hasta": 5.5,
+   "texto": "se ahogan",
+   "zona": "abajo"
+  },
+  {
+   "desde": 6.0,
+   "hasta": 6.0,
+   "texto": "vuelvenazules",
+   "zona": "abajo"
+  },
+  {
+   "desde": 6.5,
+   "hasta": 6.5,
+   "texto": "con branquias",
+   "zona": "abajo"
+  },
+  {
+   "desde": 7.0,
+   "hasta": 7.0,
+   "texto": "y viven",
+   "zona": "abajo"
+  },
+  {
+   "desde": 7.5,
+   "hasta": 7.5,
+   "texto": "en el lago",
+   "zona": "abajo"
+  },
+  {
+   "desde": 8.0,
+   "hasta": 8.0,
+   "texto": "Los que",
+   "zona": "abajo"
+  },
+  {
+   "desde": 8.5,
+   "hasta": 9.0,
+   "texto": "vuelven rojos",
+   "zona": "abajo"
+  },
+  {
+   "desde": 9.5,
+   "hasta": 9.5,
+   "texto": "el fuego con",
+   "zona": "abajo"
+  },
+  {
+   "desde": 10.0,
+   "hasta": 10.0,
+   "texto": "la mano",
+   "zona": "abajo"
+  },
+  {
+   "desde": 10.5,
+   "hasta": 10.5,
+   "texto": "Si te muerde",
+   "zona": "abajo"
+  },
+  {
+   "desde": 11.0,
+   "hasta": 11.0,
+   "texto": "un lobo",
+   "zona": "abajo"
+  },
+  {
+   "desde": 11.5,
+   "hasta": 11.5,
+   "texto": "vuelves con",
+   "zona": "abajo"
+  },
+  {
+   "desde": 12.0,
+   "hasta": 12.0,
+   "texto": "ojos amarillos",
+   "zona": "abajo"
+  },
+  {
+   "desde": 12.5,
+   "hasta": 12.5,
+   "texto": "y en cuatro",
+   "zona": "abajo"
+  },
+  {
+   "desde": 13.0,
+   "hasta": 13.0,
+   "texto": "patas",
+   "zona": "abajo"
+  },
+  {
+   "desde": 13.5,
+   "hasta": 13.5,
+   "texto": "sepienb son",
+   "zona": "abajo"
+  },
+  {
+   "desde": 14.0,
+   "hasta": 14.0,
+   "texto": "Muerte tienes",
+   "zona": "abajo"
+  },
+  {
+   "desde": 14.5,
+   "hasta": 14.5,
+   "texto": "una sola",
+   "zona": "abajo"
+  },
+  {
+   "desde": 15.0,
+   "hasta": 15.0,
+   "texto": "TT / La segunda",
+   "zona": "centro"
+  },
+  {
+   "desde": 15.5,
+   "hasta": 15.5,
+   "texto": "es para",
+   "zona": "abajo"
+  },
+  {
+   "desde": 16.0,
+   "hasta": 16.0,
+   "texto": "siempre",
+   "zona": "abajo"
+  },
+  {
+   "desde": 16.5,
+   "hasta": 17.0,
+   "texto": "cada cien anos",
+   "zona": "abajo"
+  },
+  {
+   "desde": 17.5,
+   "hasta": 17.5,
+   "texto": "un rayo mata",
+   "zona": "abajo"
+  },
+  {
+   "desde": 18.0,
+   "hasta": 18.0,
+   "texto": "a un chico",
+   "zona": "abajo"
+  },
+  {
+   "desde": 18.5,
+   "hasta": 18.5,
+   "texto": "Vuelve con",
+   "zona": "abajo"
+  },
+  {
+   "desde": 19.0,
+   "hasta": 19.0,
+   "texto": "en las manos...",
+   "zona": "abajo"
+  },
+  {
+   "desde": 19.5,
+   "hasta": 19.5,
+   "texto": "y manda",
+   "zona": "abajo"
+  },
+  {
+   "desde": 20.0,
+   "hasta": 20.0,
+   "texto": "en el pueblo",
+   "zona": "abajo"
+  },
+  {
+   "desde": 20.5,
+   "hasta": 20.5,
+   "texto": "sia",
+   "zona": "abajo"
+  },
+  {
+   "desde": 21.5,
+   "hasta": 21.5,
+   "texto": "no te moriste",
+   "zona": "abajo"
+  },
+  {
+   "desde": 22.0,
+   "hasta": 22.0,
+   "texto": "tu familia",
+   "zona": "abajo"
+  },
+  {
+   "desde": 22.5,
+   "hasta": 22.5,
+   "texto": "elige por ti",
+   "zona": "abajo"
+  },
+  {
+   "desde": 23.0,
+   "hasta": 23.0,
+   "texto": "Los pescadores",
+   "zona": "abajo"
+  },
+  {
+   "desde": 23.5,
+   "hasta": 24.0,
+   "texto": "eligen el lago",
+   "zona": "abajo"
+  },
+  {
+   "desde": 24.5,
+   "hasta": 25.0,
+   "texto": "Los herreros",
+   "zona": "abajo"
+  },
+  {
+   "desde": 25.5,
+   "hasta": 25.5,
+   "texto": "la fragua",
+   "zona": "abajo"
+  },
+  {
+   "desde": 26.0,
+   "hasta": 26.0,
+   "texto": "iFELIZ ELECCION! / En mi elecci6n",
+   "zona": "centro"
+  },
+  {
+   "desde": 26.5,
+   "hasta": 26.5,
+   "texto": "iFELIZ ELECCION! / hubo torta",
+   "zona": "centro"
+  },
+  {
+   "desde": 27.0,
+   "hasta": 27.0,
+   "texto": "FELIZ ELECCION! / hubo torta",
+   "zona": "centro"
+  },
+  {
+   "desde": 27.5,
+   "hasta": 28.0,
+   "texto": "eligi6 el lago",
+   "zona": "abajo"
+  },
+  {
+   "desde": 28.5,
+   "hasta": 28.5,
+   "texto": "Estuve una hora",
+   "zona": "abajo"
+  },
+  {
+   "desde": 29.0,
+   "hasta": 29.0,
+   "texto": "en el fondo...",
+   "zona": "abajo"
+  },
+  {
+   "desde": 29.5,
+   "hasta": 29.5,
+   "texto": "y no me",
+   "zona": "abajo"
+  },
+  {
+   "desde": 30.0,
+   "hasta": 30.0,
+   "texto": "ahogué",
+   "zona": "abajo"
+  },
+  {
+   "desde": 30.5,
+   "hasta": 30.5,
+   "texto": "Me quede ahi",
+   "zona": "abajo"
+  },
+  {
+   "desde": 31.0,
+   "hasta": 31.0,
+   "texto": "para arriba",
+   "zona": "abajo"
+  },
+  {
+   "desde": 31.5,
+   "hasta": 31.5,
+   "texto": "a papa",
+   "zona": "abajo"
+  },
+  {
+   "desde": 32.0,
+   "hasta": 32.0,
+   "texto": "siguiente",
+   "zona": "abajo"
+  },
+  {
+   "desde": 32.5,
+   "hasta": 33.0,
+   "texto": "la fragua",
+   "zona": "abajo"
+  },
+  {
+   "desde": 33.5,
+   "hasta": 33.5,
+   "texto": "Elfuegome",
+   "zona": "abajo"
+  },
+  {
+   "desde": 34.0,
+   "hasta": 34.0,
+   "texto": "como un rio",
+   "zona": "abajo"
+  },
+  {
+   "desde": 34.5,
+   "hasta": 35.0,
+   "texto": "a una piedra",
+   "zona": "abajo"
+  },
+  {
+   "desde": 35.5,
+   "hasta": 35.5,
+   "texto": "Al otro ano",
+   "zona": "abajo"
+  },
+  {
+   "desde": 36.0,
+   "hasta": 36.0,
+   "texto": "los lobos",
+   "zona": "abajo"
+  },
+  {
+   "desde": 36.5,
+   "hasta": 37.0,
+   "texto": "Me olieron...",
+   "zona": "abajo"
+  },
+  {
+   "desde": 37.5,
+   "hasta": 37.5,
+   "texto": "y se fueron",
+   "zona": "abajo"
+  },
+  {
+   "desde": 38.0,
+   "hasta": 38.0,
+   "texto": "Ni la muerte",
+   "zona": "abajo"
+  },
+  {
+   "desde": 38.5,
+   "hasta": 38.5,
+   "texto": "lo quiere",
+   "zona": "abajo"
+  },
+  {
+   "desde": 39.0,
+   "hasta": 39.0,
+   "texto": "decian",
+   "zona": "abajo"
+  },
+  {
+   "desde": 39.5,
+   "hasta": 40.0,
+   "texto": "Nos mudamos aca",
+   "zona": "abajo"
+  },
+  {
+   "desde": 40.5,
+   "hasta": 40.5,
+   "texto": "untunes",
+   "zona": "abajo"
+  },
+  {
+   "desde": 41.0,
+   "hasta": 41.0,
+   "texto": "cuando yo era",
+   "zona": "abajo"
+  },
+  {
+   "desde": 41.5,
+   "hasta": 41.5,
+   "texto": "bebé",
+   "zona": "abajo"
+  },
+  {
+   "desde": 42.0,
+   "hasta": 42.0,
+   "texto": "NOPASAR / Mamavenia",
+   "zona": "centro"
+  },
+  {
+   "desde": 42.5,
+   "hasta": 42.5,
+   "texto": "NOPASAR / del medio",
+   "zona": "centro"
+  },
+  {
+   "desde": 43.0,
+   "hasta": 43.0,
+   "texto": "NOPASAR / del lago",
+   "zona": "centro"
+  },
+  {
+   "desde": 43.5,
+   "hasta": 43.5,
+   "texto": "NOPASA NOPASAR / Una noche",
+   "zona": "centro"
+  },
+  {
+   "desde": 44.0,
+   "hasta": 44.0,
+   "texto": "las boyas",
+   "zona": "abajo"
+  },
+  {
+   "desde": 44.5,
+   "hasta": 44.5,
+   "texto": "NOPASA / las boyas",
+   "zona": "centro"
+  },
+  {
+   "desde": 45.0,
+   "hasta": 45.0,
+   "texto": "NO PASAR / va...",
+   "zona": "centro"
+  },
+  {
+   "desde": 45.5,
+   "hasta": 45.5,
+   "texto": "NO PASAR / y no volvi6",
+   "zona": "centro"
+  },
+  {
+   "desde": 46.0,
+   "hasta": 46.0,
+   "texto": "Hasta que",
+   "zona": "abajo"
+  },
+  {
+   "desde": 46.5,
+   "hasta": 46.5,
+   "texto": "en una",
+   "zona": "abajo"
+  },
+  {
+   "desde": 47.0,
+   "hasta": 47.0,
+   "texto": "tormenta",
+   "zona": "abajo"
+  },
+  {
+   "desde": 47.5,
+   "hasta": 47.5,
+   "texto": "un rayo mat6",
+   "zona": "abajo"
+  },
+  {
+   "desde": 48.0,
+   "hasta": 48.0,
+   "texto": "a un chico",
+   "zona": "abajo"
+  },
+  {
+   "desde": 48.5,
+   "hasta": 48.5,
+   "texto": "en plena plaza...",
+   "zona": "abajo"
+  },
+  {
+   "desde": 49.0,
+   "hasta": 49.0,
+   "texto": "y se levant6",
+   "zona": "abajo"
+  },
+  {
+   "desde": 49.5,
+   "hasta": 49.5,
+   "texto": "con chispas",
+   "zona": "abajo"
+  },
+  {
+   "desde": 50.0,
+   "hasta": 50.5,
+   "texto": "en el pelo",
+   "zona": "abajo"
+  },
+  {
+   "desde": 51.0,
+   "hasta": 51.0,
+   "texto": "Y le puede",
+   "zona": "abajo"
+  },
+  {
+   "desde": 51.5,
+   "hasta": 51.5,
+   "texto": "tirar un rayo",
+   "zona": "abajo"
+  },
+  {
+   "desde": 52.0,
+   "hasta": 52.0,
+   "texto": "a cualquiera",
+   "zona": "abajo"
+  },
+  {
+   "desde": 52.5,
+   "hasta": 53.0,
+   "texto": "desde lejos",
+   "zona": "abajo"
+  },
+  {
+   "desde": 53.5,
+   "hasta": 53.5,
+   "texto": "Para la noche",
+   "zona": "abajo"
+  },
+  {
+   "desde": 54.0,
+   "hasta": 54.0,
+   "texto": "el pueblo era",
+   "zona": "abajo"
+  },
+  {
+   "desde": 54.5,
+   "hasta": 54.5,
+   "texto": "14 / suyo",
+   "zona": "centro"
+  },
+  {
+   "desde": 55.0,
+   "hasta": 55.0,
+   "texto": "el alcalde",
+   "zona": "abajo"
+  },
+  {
+   "desde": 55.5,
+   "hasta": 56.0,
+   "texto": "reverencias",
+   "zona": "abajo"
+  },
+  {
+   "desde": 56.5,
+   "hasta": 56.5,
+   "texto": "La eleccion era",
+   "zona": "abajo"
+  },
+  {
+   "desde": 57.0,
+   "hasta": 57.0,
+   "texto": "enunasemana",
+   "zona": "abajo"
+  },
+  {
+   "desde": 57.5,
+   "hasta": 57.5,
+   "texto": "cuarenta chicos",
+   "zona": "abajo"
+  },
+  {
+   "desde": 58.0,
+   "hasta": 58.5,
+   "texto": "de diez anos",
+   "zona": "abajo"
+  },
+  {
+   "desde": 59.0,
+   "hasta": 60.0,
+   "texto": "Este ano",
+   "zona": "abajo"
+  },
+  {
+   "desde": 60.5,
+   "hasta": 60.5,
+   "texto": "nada de lago",
+   "zona": "abajo"
+  },
+  {
+   "desde": 61.0,
+   "hasta": 61.5,
+   "texto": "ni fragua",
+   "zona": "abajo"
+  },
+  {
+   "desde": 62.0,
+   "hasta": 62.5,
+   "texto": "a la torre",
+   "zona": "abajo"
+  },
+  {
+   "desde": 63.0,
+   "hasta": 63.5,
+   "texto": "en la tormenta...",
+   "zona": "abajo"
+  },
+  {
+   "desde": 64.0,
+   "hasta": 64.5,
+   "texto": "y bajan con",
+   "zona": "abajo"
+  },
+  {
+   "desde": 65.0,
+   "hasta": 65.0,
+   "texto": "chispas",
+   "zona": "abajo"
+  },
+  {
+   "desde": 65.5,
+   "hasta": 66.0,
+   "texto": "Todos mios",
+   "zona": "abajo"
+  },
+  {
+   "desde": 66.5,
+   "hasta": 66.5,
+   "texto": "Yel",
+   "zona": "abajo"
+  },
+  {
+   "desde": 67.0,
+   "hasta": 67.0,
+   "texto": "que nadie",
+   "zona": "abajo"
+  },
+  {
+   "desde": 67.5,
+   "hasta": 68.0,
+   "texto": "quiere... Me",
+   "zona": "abajo"
+  },
+  {
+   "desde": 68.5,
+   "hasta": 68.5,
+   "texto": "mir6",
+   "zona": "abajo"
+  },
+  {
+   "desde": 69.0,
+   "hasta": 69.5,
+   "texto": "El tambien",
+   "zona": "abajo"
+  },
+  {
+   "desde": 70.0,
+   "hasta": 70.0,
+   "texto": "Yo no iba",
+   "zona": "abajo"
+  },
+  {
+   "desde": 70.5,
+   "hasta": 70.5,
+   "texto": "a ser suyo",
+   "zona": "abajo"
+  },
+  {
+   "desde": 71.0,
+   "hasta": 71.0,
+   "texto": "Esa noche",
+   "zona": "abajo"
+  },
+  {
+   "desde": 71.5,
+   "hasta": 71.5,
+   "texto": "agarré el bote",
+   "zona": "abajo"
+  },
+  {
+   "desde": 72.0,
+   "hasta": 72.0,
+   "texto": "de mama",
+   "zona": "abajo"
+  },
+  {
+   "desde": 72.5,
+   "hasta": 72.5,
+   "texto": "NO PASAR / OPASAR / y cruce",
+   "zona": "centro"
+  },
+  {
+   "desde": 73.0,
+   "hasta": 73.0,
+   "texto": "NO PASAR / las boyas",
+   "zona": "centro"
+  },
+  {
+   "desde": 73.5,
+   "hasta": 73.5,
+   "texto": "NOPASAR / Adonde se fue",
+   "zona": "centro"
+  },
+  {
+   "desde": 74.0,
+   "hasta": 74.0,
+   "texto": "PASAR / ella",
+   "zona": "centro"
+  },
+  {
+   "desde": 74.5,
+   "hasta": 74.5,
+   "texto": "El lago",
+   "zona": "abajo"
+  },
+  {
+   "desde": 75.0,
+   "hasta": 75.0,
+   "texto": "quieto",
+   "zona": "abajo"
+  },
+  {
+   "desde": 75.5,
+   "hasta": 75.5,
+   "texto": "Ydesde",
+   "zona": "abajo"
+  },
+  {
+   "desde": 76.0,
+   "hasta": 76.0,
+   "texto": "lo oscuro",
+   "zona": "abajo"
+  },
+  {
+   "desde": 76.5,
+   "hasta": 76.5,
+   "texto": "abajo mio",
+   "zona": "abajo"
+  },
+  {
+   "desde": 77.0,
+   "hasta": 77.0,
+   "texto": "subi6 algo",
+   "zona": "abajo"
+  },
+  {
+   "desde": 77.5,
+   "hasta": 77.5,
+   "texto": "Un ojo",
+   "zona": "abajo"
+  },
+  {
+   "desde": 78.0,
+   "hasta": 78.0,
+   "texto": "Del tamano",
+   "zona": "abajo"
+  },
+  {
+   "desde": 78.5,
+   "hasta": 79.0,
+   "texto": "del bote",
+   "zona": "abajo"
+  },
+  {
+   "desde": 79.5,
+   "hasta": 79.5,
+   "texto": "Después abri6",
+   "zona": "abajo"
+  },
+  {
+   "desde": 80.0,
+   "hasta": 80.0,
+   "texto": "todo lo demas..",
+   "zona": "abajo"
+  },
+  {
+   "desde": 80.5,
+   "hasta": 80.5,
+   "texto": "y me trago",
+   "zona": "abajo"
+  },
+  {
+   "desde": 81.0,
+   "hasta": 81.0,
+   "texto": "Con bote",
+   "zona": "abajo"
+  },
+  {
+   "desde": 81.5,
+   "hasta": 81.5,
+   "texto": "y todo",
+   "zona": "abajo"
+  },
+  {
+   "desde": 82.0,
+   "hasta": 82.0,
+   "texto": "Me desperte",
+   "zona": "abajo"
+  },
+  {
+   "desde": 82.5,
+   "hasta": 82.5,
+   "texto": "en la isla",
+   "zona": "abajo"
+  },
+  {
+   "desde": 83.0,
+   "hasta": 83.0,
+   "texto": "alamanecer",
+   "zona": "abajo"
+  },
+  {
+   "desde": 83.5,
+   "hasta": 83.5,
+   "texto": "Con escamas",
+   "zona": "abajo"
+  },
+  {
+   "desde": 84.0,
+   "hasta": 84.0,
+   "texto": "oscuras como",
+   "zona": "abajo"
+  },
+  {
+   "desde": 84.5,
+   "hasta": 84.5,
+   "texto": "el lago",
+   "zona": "abajo"
+  },
+  {
+   "desde": 85.0,
+   "hasta": 85.0,
+   "texto": "de noche",
+   "zona": "abajo"
+  },
+  {
+   "desde": 85.5,
+   "hasta": 85.5,
+   "texto": "Y ojos",
+   "zona": "abajo"
+  },
+  {
+   "desde": 86.0,
+   "hasta": 86.5,
+   "texto": "de blanco",
+   "zona": "abajo"
+  },
+  {
+   "desde": 87.0,
+   "hasta": 87.0,
+   "texto": "Y el agua...",
+   "zona": "abajo"
+  },
+  {
+   "desde": 87.5,
+   "hasta": 88.0,
+   "texto": "se me arrimaba",
+   "zona": "abajo"
+  },
+  {
+   "desde": 88.5,
+   "hasta": 88.5,
+   "texto": "por la playa",
+   "zona": "abajo"
+  },
+  {
+   "desde": 89.0,
+   "hasta": 89.5,
+   "texto": "como un perro",
+   "zona": "abajo"
+  },
+  {
+   "desde": 90.0,
+   "hasta": 90.0,
+   "texto": "teconviertes",
+   "zona": "abajo"
+  },
+  {
+   "desde": 90.5,
+   "hasta": 91.0,
+   "texto": "que te mata",
+   "zona": "abajo"
+  },
+  {
+   "desde": 91.5,
+   "hasta": 91.5,
+   "texto": "de la eleccion",
+   "zona": "abajo"
+  },
+  {
+   "desde": 92.0,
+   "hasta": 92.0,
+   "texto": "de la elecci6n",
+   "zona": "abajo"
+  },
+  {
+   "desde": 92.5,
+   "hasta": 92.5,
+   "texto": "lvan levantaba",
+   "zona": "abajo"
+  },
+  {
+   "desde": 93.0,
+   "hasta": 93.0,
+   "texto": "al primer chico",
+   "zona": "abajo"
+  },
+  {
+   "desde": 93.5,
+   "hasta": 94.0,
+   "texto": "de la torre",
+   "zona": "abajo"
+  },
+  {
+   "desde": 94.5,
+   "hasta": 94.5,
+   "texto": "60 / la tormenta",
+   "zona": "centro"
+  },
+  {
+   "desde": 95.0,
+   "hasta": 95.0,
+   "texto": "Subi del lago",
+   "zona": "abajo"
+  },
+  {
+   "desde": 95.5,
+   "hasta": 95.5,
+   "texto": "ADEPM / a la plaza...",
+   "zona": "centro"
+  },
+  {
+   "desde": 96.0,
+   "hasta": 96.0,
+   "texto": "PANLADERA / y el lago",
+   "zona": "centro"
+  },
+  {
+   "desde": 96.5,
+   "hasta": 96.5,
+   "texto": "PANADERON / vino conmigo",
+   "zona": "centro"
+  },
+  {
+   "desde": 97.0,
+   "hasta": 97.0,
+   "texto": "hasta",
+   "zona": "abajo"
+  },
+  {
+   "desde": 97.5,
+   "hasta": 97.5,
+   "texto": "lostobillos",
+   "zona": "abajo"
+  },
+  {
+   "desde": 98.5,
+   "hasta": 98.5,
+   "texto": "ALCALDE / iDesde",
+   "zona": "centro"
+  },
+  {
+   "desde": 99.0,
+   "hasta": 99.5,
+   "texto": "ALCALDE / que llegaste",
+   "zona": "centro"
+  },
+  {
+   "desde": 100.0,
+   "hasta": 100.0,
+   "texto": "tengo peces",
+   "zona": "abajo"
+  },
+  {
+   "desde": 100.5,
+   "hasta": 100.5,
+   "texto": "en los zapatos!",
+   "zona": "abajo"
+  },
+  {
+   "desde": 101.0,
+   "hasta": 101.5,
+   "texto": "Ivan se ri6",
+   "zona": "abajo"
+  },
+  {
+   "desde": 102.0,
+   "hasta": 102.0,
+   "texto": "un rayo",
+   "zona": "abajo"
+  },
+  {
+   "desde": 102.5,
+   "hasta": 102.5,
+   "texto": "ds/ / un rayo",
+   "zona": "centro"
+  },
+  {
+   "desde": 103.0,
+   "hasta": 103.0,
+   "texto": "y se apag6",
+   "zona": "abajo"
+  },
+  {
+   "desde": 103.5,
+   "hasta": 103.5,
+   "texto": "y se apago",
+   "zona": "abajo"
+  },
+  {
+   "desde": 104.0,
+   "hasta": 104.0,
+   "texto": "chisporroteando",
+   "zona": "abajo"
+  },
+  {
+   "desde": 104.5,
+   "hasta": 104.5,
+   "texto": "A un lago",
+   "zona": "abajo"
+  },
+  {
+   "desde": 105.0,
+   "hasta": 105.0,
+   "texto": "no le puedes",
+   "zona": "abajo"
+  },
+  {
+   "desde": 105.5,
+   "hasta": 105.5,
+   "texto": "tirar un rayo",
+   "zona": "abajo"
+  },
+  {
+   "desde": 106.0,
+   "hasta": 106.5,
+   "texto": "Probo otra vez",
+   "zona": "abajo"
+  },
+  {
+   "desde": 107.0,
+   "hasta": 107.0,
+   "texto": "Levante",
+   "zona": "abajo"
+  },
+  {
+   "desde": 107.5,
+   "hasta": 107.5,
+   "texto": "y el agua",
+   "zona": "abajo"
+  },
+  {
+   "desde": 108.0,
+   "hasta": 108.0,
+   "texto": "se paro como",
+   "zona": "abajo"
+  },
+  {
+   "desde": 108.5,
+   "hasta": 108.5,
+   "texto": "una pared",
+   "zona": "abajo"
+  },
+  {
+   "desde": 109.0,
+   "hasta": 109.5,
+   "texto": "Con peces",
+   "zona": "abajo"
+  },
+  {
+   "desde": 110.0,
+   "hasta": 110.0,
+   "texto": "adentro",
+   "zona": "abajo"
+  },
+  {
+   "desde": 110.5,
+   "hasta": 111.0,
+   "texto": "del pueblo",
+   "zona": "abajo"
+  },
+  {
+   "desde": 111.5,
+   "hasta": 111.5,
+   "texto": "se levanto",
+   "zona": "abajo"
+  },
+  {
+   "desde": 112.0,
+   "hasta": 112.0,
+   "texto": "mas alto",
+   "zona": "abajo"
+  },
+  {
+   "desde": 112.5,
+   "hasta": 112.5,
+   "texto": "que la torre",
+   "zona": "abajo"
+  },
+  {
+   "desde": 113.0,
+   "hasta": 113.0,
+   "texto": "de los techos",
+   "zona": "abajo"
+  },
+  {
+   "desde": 113.5,
+   "hasta": 113.5,
+   "texto": "se abri6",
+   "zona": "abajo"
+  },
+  {
+   "desde": 114.0,
+   "hasta": 114.0,
+   "texto": "el ojo...",
+   "zona": "abajo"
+  },
+  {
+   "desde": 114.5,
+   "hasta": 115.0,
+   "texto": "60 / a lvan",
+   "zona": "centro"
+  },
+  {
+   "desde": 115.5,
+   "hasta": 115.5,
+   "texto": "Y lo bajó",
+   "zona": "abajo"
+  },
+  {
+   "desde": 116.0,
+   "hasta": 116.5,
+   "texto": "PANADERIA / Papa me conto",
+   "zona": "centro"
+  },
+  {
+   "desde": 117.0,
+   "hasta": 117.0,
+   "texto": "PANADE / el resto",
+   "zona": "centro"
+  },
+  {
+   "desde": 117.5,
+   "hasta": 117.5,
+   "texto": "de mama",
+   "zona": "abajo"
+  },
+  {
+   "desde": 118.0,
+   "hasta": 118.0,
+   "texto": "ap son",
+   "zona": "abajo"
+  },
+  {
+   "desde": 118.5,
+   "hasta": 118.5,
+   "texto": "la isla",
+   "zona": "abajo"
+  },
+  {
+   "desde": 119.0,
+   "hasta": 119.0,
+   "texto": "se morian",
+   "zona": "abajo"
+  },
+  {
+   "desde": 119.5,
+   "hasta": 119.5,
+   "texto": "en su elecci6n",
+   "zona": "abajo"
+  },
+  {
+   "desde": 120.0,
+   "hasta": 120.0,
+   "texto": "NOPASAR / Asi que",
+   "zona": "centro"
+  },
+  {
+   "desde": 120.5,
+   "hasta": 120.5,
+   "texto": "IOPASAR / unopor uno",
+   "zona": "centro"
+  },
+  {
+   "desde": 121.0,
+   "hasta": 121.0,
+   "texto": "IOPASAR / NOPAS / uno por uno",
+   "zona": "centro"
+  },
+  {
+   "desde": 121.5,
+   "hasta": 121.5,
+   "texto": "NOF / NOPAS / las boyas...",
+   "zona": "centro"
+  },
+  {
+   "desde": 122.0,
+   "hasta": 122.0,
+   "texto": "NO PASAR / IPA / las boyas...",
+   "zona": "centro"
+  },
+  {
+   "desde": 122.5,
+   "hasta": 122.5,
+   "texto": "y la cosa",
+   "zona": "abajo"
+  },
+  {
+   "desde": 123.0,
+   "hasta": 123.0,
+   "texto": "les daba",
+   "zona": "abajo"
+  },
+  {
+   "desde": 123.5,
+   "hasta": 123.5,
+   "texto": "su muerte",
+   "zona": "abajo"
+  },
+  {
+   "desde": 124.0,
+   "hasta": 124.0,
+   "texto": "Yse volvian",
+   "zona": "abajo"
+  },
+  {
+   "desde": 124.5,
+   "hasta": 124.5,
+   "texto": "ella",
+   "zona": "abajo"
+  },
+  {
+   "desde": 125.0,
+   "hasta": 125.0,
+   "texto": "WO PASAR / NO PASAR / La ultima",
+   "zona": "centro"
+  },
+  {
+   "desde": 125.5,
+   "hasta": 125.5,
+   "texto": "WOPASAR / NOPASAR / en cruzar... fue",
+   "zona": "centro"
+  },
+  {
+   "desde": 126.0,
+   "hasta": 126.0,
+   "texto": "NOPASAR / NOPASA / mama",
+   "zona": "centro"
+  },
+  {
+   "desde": 126.5,
+   "hasta": 126.5,
+   "texto": "\"ANADERIA / Entonces",
+   "zona": "centro"
+  },
+  {
+   "desde": 127.0,
+   "hasta": 127.0,
+   "texto": "entendi",
+   "zona": "abajo"
+  },
+  {
+   "desde": 127.5,
+   "hasta": 127.5,
+   "texto": "No me estaba",
+   "zona": "abajo"
+  },
+  {
+   "desde": 128.0,
+   "hasta": 128.0,
+   "texto": "cazando",
+   "zona": "abajo"
+  },
+  {
+   "desde": 128.5,
+   "hasta": 128.5,
+   "texto": "PANADERIA / Era la unica",
+   "zona": "centro"
+  },
+  {
+   "desde": 129.0,
+   "hasta": 129.0,
+   "texto": "PANADERIA / muerte que me",
+   "zona": "centro"
+  },
+  {
+   "desde": 129.5,
+   "hasta": 129.5,
+   "texto": "PANADERIA / queria",
+   "zona": "centro"
+  },
+  {
+   "desde": 130.0,
+   "hasta": 130.0,
+   "texto": "Los cuarenta",
+   "zona": "abajo"
+  },
+  {
+   "desde": 130.5,
+   "hasta": 130.5,
+   "texto": "volvieron",
+   "zona": "abajo"
+  },
+  {
+   "desde": 131.0,
+   "hasta": 131.0,
+   "texto": "secos",
+   "zona": "abajo"
+  },
+  {
+   "desde": 131.5,
+   "hasta": 131.5,
+   "texto": "Ivan se sento",
+   "zona": "abajo"
+  },
+  {
+   "desde": 132.0,
+   "hasta": 132.0,
+   "texto": "en el muro...",
+   "zona": "abajo"
+  },
+  {
+   "desde": 132.5,
+   "hasta": 132.5,
+   "texto": "y nadie",
+   "zona": "abajo"
+  },
+  {
+   "desde": 133.0,
+   "hasta": 133.0,
+   "texto": "se arrodil?",
+   "zona": "abajo"
+  },
+  {
+   "desde": 133.5,
+   "hasta": 133.5,
+   "texto": "NOPASAR / Y ahora",
+   "zona": "centro"
+  },
+  {
+   "desde": 134.0,
+   "hasta": 134.0,
+   "texto": "NOPASAR / cada tarde",
+   "zona": "centro"
+  },
+  {
+   "desde": 134.5,
+   "hasta": 134.5,
+   "texto": "NOPASAR / papa me lleva",
+   "zona": "centro"
+  },
+  {
+   "desde": 135.0,
+   "hasta": 135.0,
+   "texto": "NOPASA / en bote mas",
+   "zona": "centro"
+  },
+  {
+   "desde": 135.5,
+   "hasta": 135.5,
+   "texto": "NOPASAR / NOPASAR / alla de",
+   "zona": "centro"
+  },
+  {
+   "desde": 136.0,
+   "hasta": 136.0,
+   "texto": "NOPASAR / las boyas",
+   "zona": "centro"
+  },
+  {
+   "desde": 136.5,
+   "hasta": 136.5,
+   "texto": "A visitar",
+   "zona": "abajo"
+  },
+  {
+   "desde": 137.0,
+   "hasta": 137.0,
+   "texto": "a mama",
+   "zona": "abajo"
+  }
+ ],
+ "primer_texto_s": 0.0,
+ "texto_gancho": "En este pueblo | cuando | te mueres | te conviertes | que te mato",
+ "palabras_texto_gancho": 11,
+ "pct_tiempo_con_texto": 100,
+ "habla": {
+  "hay_voz": true,
+  "primera_palabra_s": 0.0,
+  "palabras": 596,
+  "palabras_por_seg": 4.35,
+  "palabras_por_seg_hablando": 5.03,
+  "palabras_primeros_3s": 16,
+  "frase_primeros_3s": "En este pueblo, cuando te mueres te conviertes en lo que te mató y yo soy"
+ },
+ "volumen": {
+  "integrado_lufs": -15.2,
+  "por_segundo": [
+   -46.6,
+   -15.3,
+   -15.8,
+   -14.0,
+   -14.8,
+   -14.4,
+   -14.4,
+   -14.5,
+   -14.5,
+   -15.8,
+   -15.3,
+   -14.0,
+   -14.1,
+   -14.2,
+   -14.7,
+   -16.0,
+   -15.9,
+   -14.3,
+   -15.9,
+   -15.1,
+   -16.6,
+   -14.7,
+   -15.8,
+   -15.6,
+   -16.5,
+   -16.6,
+   -15.1,
+   -15.6,
+   -14.8,
+   -14.3,
+   -15.2,
+   -17.3,
+   -16.6,
+   -16.6,
+   -15.0,
+   -16.9,
+   -17.1,
+   -16.1,
+   -16.0,
+   -17.4,
+   -14.6,
+   -16.2,
+   -14.7,
+   -15.5,
+   -15.8,
+   -15.8,
+   -15.7,
+   -13.9,
+   -14.2,
+   -15.3,
+   -16.1,
+   -14.8,
+   -17.1,
+   -16.7,
+   -16.7,
+   -16.5,
+   -14.9,
+   -15.8,
+   -17.8,
+   -15.2,
+   -13.0,
+   -16.9,
+   -15.6,
+   -17.3,
+   -15.2,
+   -15.5,
+   -15.5,
+   -15.4,
+   -17.0,
+   -16.6,
+   -14.7,
+   -15.6,
+   -15.5,
+   -14.8,
+   -15.3,
+   -15.9,
+   -15.3,
+   -14.7,
+   -15.7,
+   -16.0,
+   -14.8,
+   -16.0,
+   -15.0,
+   -15.8,
+   -14.8,
+   -15.6,
+   -15.3,
+   -15.7,
+   -15.3,
+   -16.1,
+   -15.8,
+   -16.1,
+   -13.2,
+   -15.2,
+   -15.9,
+   -15.0,
+   -14.2,
+   -16.4,
+   -17.4,
+   -16.1,
+   -15.7,
+   -16.0,
+   -14.6,
+   -13.6,
+   -14.8,
+   -15.3,
+   -15.6,
+   -14.8,
+   -13.8,
+   -15.5,
+   -16.2,
+   -14.0,
+   -17.1,
+   -14.9,
+   -14.5,
+   -15.7,
+   -16.2,
+   -16.1,
+   -14.9,
+   -15.2,
+   -15.5,
+   -15.6,
+   -15.8,
+   -15.1,
+   -15.2,
+   -15.1,
+   -15.4,
+   -15.6,
+   -15.8,
+   -16.1,
+   -14.9,
+   -15.3,
+   -14.1,
+   -15.1,
+   -15.8,
+   -15.0,
+   -15.6,
+   -15.7
+  ],
+  "silencios": []
+ }
+}

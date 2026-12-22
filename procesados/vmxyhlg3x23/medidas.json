@@ -1,0 +1,3694 @@
+{
+ "cortes": [
+  7.27,
+  9.67,
+  13.37,
+  23.3,
+  26.0,
+  30.47,
+  33.47,
+  37.0,
+  39.93,
+  44.97,
+  51.47,
+  81.3,
+  86.13,
+  95.77,
+  98.97,
+  103.43,
+  108.1,
+  121.13,
+  139.87,
+  141.93,
+  147.27,
+  152.03,
+  164.07,
+  188.13,
+  203.0,
+  221.83,
+  240.13,
+  244.53,
+  249.17,
+  254.33,
+  260.63,
+  269.83,
+  275.3,
+  280.43
+ ],
+ "n_cortes": 34,
+ "primer_corte_s": 7.27,
+ "cortes_por_10s": 1.18,
+ "plano_medio_s": 8.2,
+ "plano_mas_largo_s": 29.83,
+ "texto_pantalla": [
+  {
+   "desde": 0.0,
+   "hasta": 0.0,
+   "texto": "Lamborghini",
+   "zona": "arriba"
+  },
+  {
+   "desde": 0.5,
+   "hasta": 0.5,
+   "texto": "Lamborghini existe",
+   "zona": "arriba"
+  },
+  {
+   "desde": 1.0,
+   "hasta": 1.0,
+   "texto": "Lamborghini existe / porque",
+   "zona": "arriba"
+  },
+  {
+   "desde": 1.5,
+   "hasta": 1.5,
+   "texto": "Lamborghini existe / porque Enzo / Enzo Ferrari / Maranello,Italia",
+   "zona": "arriba"
+  },
+  {
+   "desde": 2.0,
+   "hasta": 2.0,
+   "texto": "Ferrari le / Enzo Ferrari / Maranello,Italia",
+   "zona": "arriba"
+  },
+  {
+   "desde": 2.5,
+   "hasta": 2.5,
+   "texto": "Ferrari le dijo a un / hombre / Enzo Ferrari / Maranello,Italia",
+   "zona": "arriba"
+  },
+  {
+   "desde": 3.0,
+   "hasta": 3.0,
+   "texto": "que solo / Enzo Ferrari / Maranello,Italia",
+   "zona": "arriba"
+  },
+  {
+   "desde": 3.5,
+   "hasta": 3.5,
+   "texto": "que solo servia para / Enzo Ferrari / Maranello,Italia",
+   "zona": "arriba"
+  },
+  {
+   "desde": 4.0,
+   "hasta": 4.5,
+   "texto": "tractores.",
+   "zona": "arriba"
+  },
+  {
+   "desde": 5.0,
+   "hasta": 5.0,
+   "texto": "Ese hombre",
+   "zona": "arriba"
+  },
+  {
+   "desde": 5.5,
+   "hasta": 5.5,
+   "texto": "Ese hombre se / llamaba",
+   "zona": "arriba"
+  },
+  {
+   "desde": 6.0,
+   "hasta": 6.0,
+   "texto": "Ferruccio / Ferruccio Lamborghini / fabricante detractores",
+   "zona": "arriba"
+  },
+  {
+   "desde": 6.5,
+   "hasta": 6.5,
+   "texto": "Ferruccio / Lamborghini, / Ferruccio Lamborghini / fabricante detractores",
+   "zona": "arriba"
+  },
+  {
+   "desde": 7.0,
+   "hasta": 7.0,
+   "texto": "venganza / Ferruccio Lamborghini / fabricante detractores",
+   "zona": "arriba"
+  },
+  {
+   "desde": 7.5,
+   "hasta": 7.5,
+   "texto": "venganza",
+   "zona": "arriba"
+  },
+  {
+   "desde": 8.0,
+   "hasta": 8.0,
+   "texto": "venganza todavia",
+   "zona": "arriba"
+  },
+  {
+   "desde": 8.5,
+   "hasta": 8.5,
+   "texto": "venganza todavia / rueda por las",
+   "zona": "arriba"
+  },
+  {
+   "desde": 9.0,
+   "hasta": 9.0,
+   "texto": "calles.",
+   "zona": "arriba"
+  },
+  {
+   "desde": 9.5,
+   "hasta": 9.5,
+   "texto": "Y todo empezo",
+   "zona": "arriba"
+  },
+  {
+   "desde": 10.0,
+   "hasta": 10.0,
+   "texto": "Y todo empezo con",
+   "zona": "arriba"
+  },
+  {
+   "desde": 10.5,
+   "hasta": 10.5,
+   "texto": "Y todo empezo con / una pieza / El embrague",
+   "zona": "arriba"
+  },
+  {
+   "desde": 11.0,
+   "hasta": 11.0,
+   "texto": "de tractor / El embrague / lapieza escondida",
+   "zona": "arriba"
+  },
+  {
+   "desde": 11.5,
+   "hasta": 11.5,
+   "texto": "de tractor escondida / Elembrague / lapieza escondida",
+   "zona": "arriba"
+  },
+  {
+   "desde": 12.0,
+   "hasta": 12.0,
+   "texto": "de tractor escondida / dentro de / El embrague / lapieza escondida",
+   "zona": "arriba"
+  },
+  {
+   "desde": 12.5,
+   "hasta": 12.5,
+   "texto": "un Ferrari. / TIILIT",
+   "zona": "arriba"
+  },
+  {
+   "desde": 13.0,
+   "hasta": 13.0,
+   "texto": "Ferruccio",
+   "zona": "arriba"
+  },
+  {
+   "desde": 13.5,
+   "hasta": 13.5,
+   "texto": "Ferruccio nacio en / Italia,",
+   "zona": "arriba"
+  },
+  {
+   "desde": 14.0,
+   "hasta": 14.0,
+   "texto": "Ferruccio nacio en / ltalia en",
+   "zona": "arriba"
+  },
+  {
+   "desde": 14.5,
+   "hasta": 14.5,
+   "texto": "mil novecientos",
+   "zona": "arriba"
+  },
+  {
+   "desde": 15.0,
+   "hasta": 15.0,
+   "texto": "mminovecientos / dieciseis, / Renazzo, Italia / 1916",
+   "zona": "arriba"
+  },
+  {
+   "desde": 15.5,
+   "hasta": 15.5,
+   "texto": "un pueblito / Renazzo, Italia / 1916",
+   "zona": "arriba"
+  },
+  {
+   "desde": 16.0,
+   "hasta": 16.0,
+   "texto": "un pueblito llamado / Renazzo, Italia / 1916",
+   "zona": "arriba"
+  },
+  {
+   "desde": 16.5,
+   "hasta": 16.5,
+   "texto": "un pueblitollamado / Renazzo, / Renazzo, Italia / 1916",
+   "zona": "arriba"
+  },
+  {
+   "desde": 17.0,
+   "hasta": 17.0,
+   "texto": "hijo",
+   "zona": "arriba"
+  },
+  {
+   "desde": 17.5,
+   "hasta": 17.5,
+   "texto": "hijo de campesinos / Antonio y Evelina / sus padres,campesinos",
+   "zona": "arriba"
+  },
+  {
+   "desde": 18.0,
+   "hasta": 18.0,
+   "texto": "cultivaban / Antonio y Evelina / sus padres,campesinos",
+   "zona": "arriba"
+  },
+  {
+   "desde": 18.5,
+   "hasta": 18.5,
+   "texto": "cultivaban uvas. / Antonio y Evelina / sus padres,campesinos",
+   "zona": "arriba"
+  },
+  {
+   "desde": 19.0,
+   "hasta": 19.0,
+   "texto": "Pero / Antonio y Evelina / sus padres,campesinos",
+   "zona": "arriba"
+  },
+  {
+   "desde": 19.5,
+   "hasta": 19.5,
+   "texto": "Pero aelnole / interesaba / Antonio y Evelina / sus padres,campesinos",
+   "zona": "arriba"
+  },
+  {
+   "desde": 20.0,
+   "hasta": 20.0,
+   "texto": "campo:",
+   "zona": "arriba"
+  },
+  {
+   "desde": 20.5,
+   "hasta": 20.5,
+   "texto": "elcampo: / interesaban",
+   "zona": "arriba"
+  },
+  {
+   "desde": 21.0,
+   "hasta": 21.0,
+   "texto": "campo: / interesaban las",
+   "zona": "arriba"
+  },
+  {
+   "desde": 21.5,
+   "hasta": 21.5,
+   "texto": "maquinas / Una maquina de vapor / lo que a el le gustaba",
+   "zona": "arriba"
+  },
+  {
+   "desde": 22.0,
+   "hasta": 22.0,
+   "texto": "maquinas que / trabajaban / Una maquina de vapor / loque a el le gustaba",
+   "zona": "arriba"
+  },
+  {
+   "desde": 22.5,
+   "hasta": 22.5,
+   "texto": "campo. / Una maquina de vapor / loque a el le gustaba",
+   "zona": "arriba"
+  },
+  {
+   "desde": 23.0,
+   "hasta": 23.0,
+   "texto": "Asi que / Una maquina de vapor / loque a el le gustaba",
+   "zona": "arriba"
+  },
+  {
+   "desde": 23.5,
+   "hasta": 23.5,
+   "texto": "Asi que estudio / mecanica",
+   "zona": "arriba"
+  },
+  {
+   "desde": 24.0,
+   "hasta": 24.0,
+   "texto": "una",
+   "zona": "arriba"
+  },
+  {
+   "desde": 24.5,
+   "hasta": 24.5,
+   "texto": "una escuela tecnica / Escuela tecnica / cerca de Bolonia",
+   "zona": "arriba"
+  },
+  {
+   "desde": 25.0,
+   "hasta": 25.0,
+   "texto": "una escuela tecnica / cerca / Escuela tecnica / cerca de Bolonia",
+   "zona": "arriba"
+  },
+  {
+   "desde": 25.5,
+   "hasta": 25.5,
+   "texto": "Bolonia. / Escuela tecnica / cerca de Bolonia",
+   "zona": "arriba"
+  },
+  {
+   "desde": 26.0,
+   "hasta": 26.0,
+   "texto": "En mil novecientos",
+   "zona": "arriba"
+  },
+  {
+   "desde": 26.5,
+   "hasta": 26.5,
+   "texto": "En mil novecientos / cuarenta, / 1940 / Segunda Guerra Mundial",
+   "zona": "arriba"
+  },
+  {
+   "desde": 27.0,
+   "hasta": 27.0,
+   "texto": "en / 1940 / Segunda Guerra Mundial",
+   "zona": "arriba"
+  },
+  {
+   "desde": 27.5,
+   "hasta": 27.5,
+   "texto": "en plena Segunda / 1940 / Segunda Guerra Mundial",
+   "zona": "arriba"
+  },
+  {
+   "desde": 28.0,
+   "hasta": 28.5,
+   "texto": "Mundial, / 1940 / Segunda Guerra Mundial",
+   "zona": "arriba"
+  },
+  {
+   "desde": 29.0,
+   "hasta": 29.0,
+   "texto": "Mundial, lo llamarona / la",
+   "zona": "arriba"
+  },
+  {
+   "desde": 29.5,
+   "hasta": 29.5,
+   "texto": "Fuerza Aerea / Fuerza Aerea italiana / mecanico",
+   "zona": "arriba"
+  },
+  {
+   "desde": 30.0,
+   "hasta": 30.0,
+   "texto": "Fuerza Aerea italiana. / Fuerza Aerea italiana / mecanico",
+   "zona": "arriba"
+  },
+  {
+   "desde": 30.5,
+   "hasta": 30.5,
+   "texto": "Lo mandaron / Italia / Mar Mediterraneo",
+   "zona": "centro"
+  },
+  {
+   "desde": 31.0,
+   "hasta": 31.0,
+   "texto": "Lo mandaron de / mecanico / Italia / Mar Egeo / Mar Mediterraneo",
+   "zona": "centro"
+  },
+  {
+   "desde": 31.5,
+   "hasta": 31.5,
+   "texto": "Rodas, / Italia / Rodas / una isla del mar Ege / Mar Ege / Mar Mediterraneo",
+   "zona": "centro"
+  },
+  {
+   "desde": 32.0,
+   "hasta": 32.0,
+   "texto": "Rodas,una / Rodas / una isla del mar Egeo / Mar Mediterraneo",
+   "zona": "centro"
+  },
+  {
+   "desde": 32.5,
+   "hasta": 32.5,
+   "texto": "Rodas,una isla del / mar Egeo / Mar Rodas / una isla del mar Egeo",
+   "zona": "arriba"
+  },
+  {
+   "desde": 33.0,
+   "hasta": 33.0,
+   "texto": "Rodas, Juna isla dell / mar Egeo, / Mar Rodas / una isla del mar Egeo",
+   "zona": "arriba"
+  },
+  {
+   "desde": 33.5,
+   "hasta": 33.5,
+   "texto": "termino",
+   "zona": "arriba"
+  },
+  {
+   "desde": 34.0,
+   "hasta": 34.0,
+   "texto": "terminocon jefe / Jefe del taller / devehiculos,en Rodas",
+   "zona": "arriba"
+  },
+  {
+   "desde": 34.5,
+   "hasta": 34.5,
+   "texto": "de / Jefe del taller / de vehiculos,en Rodas",
+   "zona": "arriba"
+  },
+  {
+   "desde": 35.0,
+   "hasta": 35.0,
+   "texto": "de vehiculos. / Jefe del taller / de vehiculos,en Rodas",
+   "zona": "arriba"
+  },
+  {
+   "desde": 35.5,
+   "hasta": 35.5,
+   "texto": "Cuando lo alemanes",
+   "zona": "arriba"
+  },
+  {
+   "desde": 36.0,
+   "hasta": 36.0,
+   "texto": "Cuando log / tomaron / Los alemanes / toman laisla,1943",
+   "zona": "arriba"
+  },
+  {
+   "desde": 36.5,
+   "hasta": 36.5,
+   "texto": "isla, / Los alemanes / toman la isla,1943",
+   "zona": "centro"
+  },
+  {
+   "desde": 37.0,
+   "hasta": 37.0,
+   "texto": "isla_se escapo, / TALLER",
+   "zona": "arriba"
+  },
+  {
+   "desde": 37.5,
+   "hasta": 37.5,
+   "texto": "sla se escapose / vistio / TALLER",
+   "zona": "arriba"
+  },
+  {
+   "desde": 38.0,
+   "hasta": 38.0,
+   "texto": "civil, / Vestido de civil / para que no lo atrapen / TALLER",
+   "zona": "arriba"
+  },
+  {
+   "desde": 38.5,
+   "hasta": 38.5,
+   "texto": "abrio / TALLER",
+   "zona": "arriba"
+  },
+  {
+   "desde": 39.0,
+   "hasta": 39.0,
+   "texto": "pequeno / TALLER",
+   "zona": "arriba"
+  },
+  {
+   "desde": 39.5,
+   "hasta": 39.5,
+   "texto": "taller. / Su pequeno taller / en Rodas / TALLER",
+   "zona": "arriba"
+  },
+  {
+   "desde": 40.0,
+   "hasta": 40.0,
+   "texto": "Al final de / ABRIL / 1945",
+   "zona": "arriba"
+  },
+  {
+   "desde": 40.5,
+   "hasta": 40.5,
+   "texto": "Al final del / ABRIL / 1945",
+   "zona": "arriba"
+  },
+  {
+   "desde": 41.0,
+   "hasta": 41.0,
+   "texto": "britanicos / ABRIL / 1945",
+   "zona": "arriba"
+  },
+  {
+   "desde": 41.5,
+   "hasta": 41.5,
+   "texto": "britanicg / arrestaron, / Arrestado / por los britanicos,1945 / ABRIL / 1945",
+   "zona": "arriba"
+  },
+  {
+   "desde": 42.0,
+   "hasta": 42.0,
+   "texto": "britanicg / arrestaron, no / Arrestado / por los britanicos,1945 / ABRIL / 1945",
+   "zona": "arriba"
+  },
+  {
+   "desde": 42.5,
+   "hasta": 42.5,
+   "texto": "pudo volyer / MAYO / 1945",
+   "zona": "arriba"
+  },
+  {
+   "desde": 43.0,
+   "hasta": 43.0,
+   "texto": "pudo volye / hasta / SEPT. / 1945",
+   "zona": "arriba"
+  },
+  {
+   "desde": 43.5,
+   "hasta": 43.5,
+   "texto": "novecientos / ENERO / 1946",
+   "zona": "arriba"
+  },
+  {
+   "desde": 44.0,
+   "hasta": 44.0,
+   "texto": "novecientos / ENERO / 1946 Devuelta a Italia / 1946",
+   "zona": "arriba"
+  },
+  {
+   "desde": 44.5,
+   "hasta": 44.5,
+   "texto": "novecientos / seis. / ENERO / 1946 Devuelta a Italia / 1946",
+   "zona": "arriba"
+  },
+  {
+   "desde": 45.0,
+   "hasta": 45.0,
+   "texto": "De vuelta,",
+   "zona": "arriba"
+  },
+  {
+   "desde": 45.5,
+   "hasta": 45.5,
+   "texto": "De vuelta, agarr6",
+   "zona": "arriba"
+  },
+  {
+   "desde": 46.0,
+   "hasta": 46.0,
+   "texto": "De vuelta,agarro un / Fiat",
+   "zona": "arriba"
+  },
+  {
+   "desde": 46.5,
+   "hasta": 46.5,
+   "texto": "Topolino, / Fiat Topolino / un auto chiquitito",
+   "zona": "centro"
+  },
+  {
+   "desde": 47.0,
+   "hasta": 47.0,
+   "texto": "Topolino,lun auto / Fiat Topolino / un auto chiquitito",
+   "zona": "centro"
+  },
+  {
+   "desde": 47.5,
+   "hasta": 47.5,
+   "texto": "Topolino,lun auto / chiquitito, / Fiat Topolino / un auto chiquitito",
+   "zona": "centro"
+  },
+  {
+   "desde": 48.0,
+   "hasta": 48.0,
+   "texto": "Fiat Topolino / un auto chiquitito",
+   "zona": "centro"
+  },
+  {
+   "desde": 48.5,
+   "hasta": 48.5,
+   "texto": "y lo truco",
+   "zona": "arriba"
+  },
+  {
+   "desde": 49.0,
+   "hasta": 49.0,
+   "texto": "y lo truco hasta / convertirlo",
+   "zona": "arriba"
+  },
+  {
+   "desde": 49.5,
+   "hasta": 49.5,
+   "texto": "en un / 35",
+   "zona": "centro"
+  },
+  {
+   "desde": 50.0,
+   "hasta": 50.0,
+   "texto": "en un auto de / carreras. / Auto de carreras / trucado porél / 35",
+   "zona": "centro"
+  },
+  {
+   "desde": 50.5,
+   "hasta": 50.5,
+   "texto": "Auto de carreras / trucadoporel / 35",
+   "zona": "centro"
+  },
+  {
+   "desde": 51.0,
+   "hasta": 51.0,
+   "texto": "Y lo metio / 35",
+   "zona": "centro"
+  },
+  {
+   "desde": 51.5,
+   "hasta": 51.5,
+   "texto": "Y lo metio en la / carrera / MILLEMIGLIA / 1948 / 35",
+   "zona": "centro"
+  },
+  {
+   "desde": 52.0,
+   "hasta": 52.0,
+   "texto": "mast famosa / MILLEMIGLIA / 1948 / 35",
+   "zona": "centro"
+  },
+  {
+   "desde": 52.5,
+   "hasta": 52.5,
+   "texto": "mas famosa de Italia: / MILLEMIGLIA / 1948 / 35",
+   "zona": "centro"
+  },
+  {
+   "desde": 53.0,
+   "hasta": 53.0,
+   "texto": "mas famosa de Italia: / Mille / MILLEMIGLIA / 1948 / La Mille Miglia / 1.600 kropor las carreterasde ltall / 35",
+   "zona": "centro"
+  },
+  {
+   "desde": 53.5,
+   "hasta": 53.5,
+   "texto": "Miglia. / MILLEMIGLIA / 1948 / La Mille Miglia / 1.60okmporlascarreterasdeItalia",
+   "zona": "centro"
+  },
+  {
+   "desde": 54.0,
+   "hasta": 54.0,
+   "texto": "Aguanto / km / 35",
+   "zona": "centro"
+  },
+  {
+   "desde": 54.5,
+   "hasta": 54.5,
+   "texto": "Aguanto mas de / 379 km / 35",
+   "zona": "centro"
+  },
+  {
+   "desde": 55.0,
+   "hasta": 55.0,
+   "texto": "Aguanto mas de mil / kilometros... / 970 km / 35",
+   "zona": "centro"
+  },
+  {
+   "desde": 55.5,
+   "hasta": 55.5,
+   "texto": "Aguanto mas de mil / kilometros... / 1.100 km / 35",
+   "zona": "centro"
+  },
+  {
+   "desde": 56.0,
+   "hasta": 56.0,
+   "texto": "hasta que / 1.100 km / RI / 35",
+   "zona": "centro"
+  },
+  {
+   "desde": 56.5,
+   "hasta": 56.5,
+   "texto": "hasta que se estrello / contra / RISTORANTE / 35",
+   "zona": "centro"
+  },
+  {
+   "desde": 57.0,
+   "hasta": 57.0,
+   "texto": "la pared / RISTORANTE / 35",
+   "zona": "centro"
+  },
+  {
+   "desde": 57.5,
+   "hasta": 57.5,
+   "texto": "pared de un / restaurante. / RISTORANTE / 35",
+   "zona": "centro"
+  },
+  {
+   "desde": 58.0,
+   "hasta": 58.0,
+   "texto": "Pero Italia / Italia, 1946 / despues dela guerra",
+   "zona": "arriba"
+  },
+  {
+   "desde": 58.5,
+   "hasta": 58.5,
+   "texto": "Pero Italia estaba / Italia, 1946 / despues de la guerra",
+   "zona": "arriba"
+  },
+  {
+   "desde": 59.0,
+   "hasta": 59.0,
+   "texto": "Pero Italia estaba en / ruinas, / Italia, 1946 / despues dela guerra",
+   "zona": "arriba"
+  },
+  {
+   "desde": 59.5,
+   "hasta": 59.5,
+   "texto": "y los campesinos / Italia, 1946 / despues de la guerra",
+   "zona": "arriba"
+  },
+  {
+   "desde": 60.0,
+   "hasta": 60.0,
+   "texto": "y los campesinos / necesitaban / Italia, 1946 / despues de la guerra",
+   "zona": "arriba"
+  },
+  {
+   "desde": 60.5,
+   "hasta": 60.5,
+   "texto": "y los campesinos / necesitaban",
+   "zona": "arriba"
+  },
+  {
+   "desde": 61.0,
+   "hasta": 61.0,
+   "texto": "tractores / Hacian falta tractores / para volver a sembrar",
+   "zona": "centro"
+  },
+  {
+   "desde": 61.5,
+   "hasta": 61.5,
+   "texto": "sembrar. / Hacian falta tractores / para volver a sembrar",
+   "zona": "centro"
+  },
+  {
+   "desde": 62.5,
+   "hasta": 62.5,
+   "texto": "Y la guerra habia",
+   "zona": "arriba"
+  },
+  {
+   "desde": 63.0,
+   "hasta": 63.0,
+   "texto": "Y la guerra habia / dejado",
+   "zona": "arriba"
+  },
+  {
+   "desde": 63.5,
+   "hasta": 63.5,
+   "texto": "montones",
+   "zona": "arriba"
+  },
+  {
+   "desde": 64.0,
+   "hasta": 64.0,
+   "texto": "montones de / camiones militares / Camiones militares / abandonados",
+   "zona": "arriba"
+  },
+  {
+   "desde": 64.5,
+   "hasta": 64.5,
+   "texto": "Camiones militares / abandonados",
+   "zona": "centro"
+  },
+  {
+   "desde": 65.0,
+   "hasta": 65.0,
+   "texto": "que ya nadie usaba. / Camiones militares / abandonados",
+   "zona": "arriba"
+  },
+  {
+   "desde": 65.5,
+   "hasta": 65.5,
+   "texto": "Ferruccio",
+   "zona": "arriba"
+  },
+  {
+   "desde": 66.0,
+   "hasta": 66.0,
+   "texto": "Ferruccio los compro, / COMPRADO",
+   "zona": "centro"
+  },
+  {
+   "desde": 66.5,
+   "hasta": 66.5,
+   "texto": "Ferruccio los compro / les / COMPRADO",
+   "zona": "centro"
+  },
+  {
+   "desde": 67.0,
+   "hasta": 67.5,
+   "texto": "los motores,",
+   "zona": "arriba"
+  },
+  {
+   "desde": 68.0,
+   "hasta": 68.0,
+   "texto": "los motores,y los / convirtio",
+   "zona": "arriba"
+  },
+  {
+   "desde": 68.5,
+   "hasta": 69.0,
+   "texto": "en tractores. / Un tractor! / hecho con piezas del ejercito",
+   "zona": "centro"
+  },
+  {
+   "desde": 69.5,
+   "hasta": 69.5,
+   "texto": "Al primero",
+   "zona": "arriba"
+  },
+  {
+   "desde": 70.0,
+   "hasta": 70.0,
+   "texto": "primero lo llamo / Carioca, / Carioca / su primer tractor",
+   "zona": "centro"
+  },
+  {
+   "desde": 70.5,
+   "hasta": 70.5,
+   "texto": "Al primero lo llamo / Carioca, / Carioca / su primertractor",
+   "zona": "centro"
+  },
+  {
+   "desde": 71.0,
+   "hasta": 71.0,
+   "texto": "tenia un truco: / GASOLINA DIESEL",
+   "zona": "arriba"
+  },
+  {
+   "desde": 71.5,
+   "hasta": 71.5,
+   "texto": "tenia un truco: / gasolina / GASOLINA DIESEL / cara mas barato",
+   "zona": "centro"
+  },
+  {
+   "desde": 72.0,
+   "hasta": 72.0,
+   "texto": "era / GASOLINA DIESEL / cara mas barato",
+   "zona": "centro"
+  },
+  {
+   "desde": 72.5,
+   "hasta": 72.5,
+   "texto": "era carisima, / GASOLINA DIESEL / icarisima! mas barato",
+   "zona": "centro"
+  },
+  {
+   "desde": 73.0,
+   "hasta": 73.0,
+   "texto": "era carisima,asi que / GASOLINA DIESEL / icarisima! mas barato",
+   "zona": "centro"
+  },
+  {
+   "desde": 73.5,
+   "hasta": 73.5,
+   "texto": "arrancaba con / GASOLINA DIESEL / icarfsima! masbarato",
+   "zona": "centro"
+  },
+  {
+   "desde": 74.0,
+   "hasta": 74.0,
+   "texto": "arrancaba con / gasolina / GASOLINA DIESEL / icarisima! masbarato",
+   "zona": "centro"
+  },
+  {
+   "desde": 74.5,
+   "hasta": 74.5,
+   "texto": "arrancaba con / gasolina y luego / GASOLINA DIESEL / icarisima! mas barato",
+   "zona": "centro"
+  },
+  {
+   "desde": 75.0,
+   "hasta": 75.5,
+   "texto": "seguia con diesel, / GASOLINA DIESEL / icarisima! masbarato",
+   "zona": "centro"
+  },
+  {
+   "desde": 76.0,
+   "hasta": 76.0,
+   "texto": "barato. / GASOLINA DIESEL / icarisima! jbarato!",
+   "zona": "centro"
+  },
+  {
+   "desde": 76.5,
+   "hasta": 76.5,
+   "texto": "Fue / LAMBORGHINITRATTORI",
+   "zona": "arriba"
+  },
+  {
+   "desde": 77.0,
+   "hasta": 77.0,
+   "texto": "Fue un exito, / LAMBORGHINITRATTORI",
+   "zona": "arriba"
+  },
+  {
+   "desde": 77.5,
+   "hasta": 77.5,
+   "texto": "Fue un exito en / LAMBORGHINITRATTORI",
+   "zona": "arriba"
+  },
+  {
+   "desde": 78.0,
+   "hasta": 78.0,
+   "texto": "novecientos / LAMBORGHINITRATTORI",
+   "zona": "arriba"
+  },
+  {
+   "desde": 78.5,
+   "hasta": 78.5,
+   "texto": "novecientos cuarenta / ocho / Lamborghini Tractores / 1948 / LAMBORGHINITRATTORI",
+   "zona": "arriba"
+  },
+  {
+   "desde": 79.0,
+   "hasta": 79.0,
+   "texto": "fundo / Lamborghini Tractores / 1948 / LAMBORGHINITRATTORI",
+   "zona": "arriba"
+  },
+  {
+   "desde": 79.5,
+   "hasta": 79.5,
+   "texto": "fundo su fabrica: / Lamborghini Tractores / 1948 / LAMBORGHINI TRATTORI",
+   "zona": "arriba"
+  },
+  {
+   "desde": 80.0,
+   "hasta": 80.0,
+   "texto": "fundo su fabrica: / Lamborghini / Lamborghini Tractores / 1948 / LAMBORGHINITRATTORI",
+   "zona": "arriba"
+  },
+  {
+   "desde": 80.5,
+   "hasta": 81.0,
+   "texto": "Tractores. / Lamborghini Tractores / 1948 / LAMBORGHINITRATTORI",
+   "zona": "arriba"
+  },
+  {
+   "desde": 81.5,
+   "hasta": 81.5,
+   "texto": "Luego abrio",
+   "zona": "arriba"
+  },
+  {
+   "desde": 82.0,
+   "hasta": 82.0,
+   "texto": "Luego abrio otra,",
+   "zona": "arriba"
+  },
+  {
+   "desde": 82.5,
+   "hasta": 82.5,
+   "texto": "calefacciones / Calefacciones / y aires acondicionados",
+   "zona": "centro"
+  },
+  {
+   "desde": 83.0,
+   "hasta": 83.0,
+   "texto": "calefacciones y aires / Calefacciones / y airesacondicionados",
+   "zona": "centro"
+  },
+  {
+   "desde": 83.5,
+   "hasta": 83.5,
+   "texto": "acondicionados, / TTTT / Calefacciones / y aires acondicionados",
+   "zona": "centro"
+  },
+  {
+   "desde": 84.0,
+   "hasta": 84.0,
+   "texto": "acondicionados,y / Calefacciones",
+   "zona": "arriba"
+  },
+  {
+   "desde": 84.5,
+   "hasta": 84.5,
+   "texto": "acondicionados,y / Ferruccio",
+   "zona": "arriba"
+  },
+  {
+   "desde": 85.0,
+   "hasta": 85.0,
+   "texto": "hizo",
+   "zona": "arriba"
+  },
+  {
+   "desde": 85.5,
+   "hasta": 85.5,
+   "texto": "hizomillonario. / Millonario / con tractores,calderasy aires",
+   "zona": "arriba"
+  },
+  {
+   "desde": 86.0,
+   "hasta": 86.0,
+   "texto": "se",
+   "zona": "arriba"
+  },
+  {
+   "desde": 86.5,
+   "hasta": 86.5,
+   "texto": "se dio un gusto:",
+   "zona": "arriba"
+  },
+  {
+   "desde": 87.0,
+   "hasta": 87.0,
+   "texto": "LUN a tener / MAR / MIE / JUE / VIE / SAB / DOM",
+   "zona": "centro"
+  },
+  {
+   "desde": 87.5,
+   "hasta": 87.5,
+   "texto": "a tener un auto / LUN / MAR / MIE / VIE / SAB / DOM",
+   "zona": "centro"
+  },
+  {
+   "desde": 88.0,
+   "hasta": 88.5,
+   "texto": "distinto / LUN / MAR / MIE / VIE / SAB / DOM",
+   "zona": "centro"
+  },
+  {
+   "desde": 89.0,
+   "hasta": 89.0,
+   "texto": "distinto para cada / LUN / MAR / MIE / VIE / SAB / DOM",
+   "zona": "centro"
+  },
+  {
+   "desde": 89.5,
+   "hasta": 89.5,
+   "texto": "semana / LUN / MAR / MIE / JUE / VIE / SAB / DOM",
+   "zona": "centro"
+  },
+  {
+   "desde": 90.0,
+   "hasta": 90.0,
+   "texto": "Un / UN / IAR / MIE / UE / VIE / AB / OM",
+   "zona": "centro"
+  },
+  {
+   "desde": 90.5,
+   "hasta": 90.5,
+   "texto": "Unl Mercedes / Mercedes / puertas de ala de gaviota",
+   "zona": "arriba"
+  },
+  {
+   "desde": 91.0,
+   "hasta": 91.0,
+   "texto": "Un! Mercedes con / puertas de / Mercedes / puertas de ala de gaviota",
+   "zona": "arriba"
+  },
+  {
+   "desde": 91.5,
+   "hasta": 91.5,
+   "texto": "de gaviota, / Mercedes / puertas de ala de gaviota",
+   "zona": "arriba"
+  },
+  {
+   "desde": 92.0,
+   "hasta": 92.0,
+   "texto": "de gaviota, un",
+   "zona": "arriba"
+  },
+  {
+   "desde": 92.5,
+   "hasta": 92.5,
+   "texto": "de gaviota,un / Jaguar, / Jaguar",
+   "zona": "arriba"
+  },
+  {
+   "desde": 93.0,
+   "hasta": 93.5,
+   "texto": "Maserati. / Dos Maserati / 《pesados y lentos》,decia él",
+   "zona": "arriba"
+  },
+  {
+   "desde": 94.0,
+   "hasta": 94.5,
+   "texto": "Pero sus favoritos",
+   "zona": "arriba"
+  },
+  {
+   "desde": 95.0,
+   "hasta": 95.5,
+   "texto": "Ferrari: / Ferrari / su favorito",
+   "zona": "arriba"
+  },
+  {
+   "desde": 96.0,
+   "hasta": 96.0,
+   "texto": "Ferrari:en mil / novecientos / MARANELLO",
+   "zona": "arriba"
+  },
+  {
+   "desde": 96.5,
+   "hasta": 96.5,
+   "texto": "cincuenta y / MARANELLO",
+   "zona": "arriba"
+  },
+  {
+   "desde": 97.0,
+   "hasta": 97.0,
+   "texto": "cincuenta y ocho fue / hasta / MARANELLO",
+   "zona": "arriba"
+  },
+  {
+   "desde": 97.5,
+   "hasta": 97.5,
+   "texto": "Maranello / MARANELLO / Maranello, 1958 / su primer Ferrari",
+   "zona": "arriba"
+  },
+  {
+   "desde": 98.0,
+   "hasta": 98.0,
+   "texto": "Maranello-a / comprarse / MARANELLO / Maranello, 1958 / su primer Ferrari",
+   "zona": "arriba"
+  },
+  {
+   "desde": 98.5,
+   "hasta": 98.5,
+   "texto": "primero. / MARANELLO / Maranello, 1958 / su primer Ferrari",
+   "zona": "arriba"
+  },
+  {
+   "desde": 99.0,
+   "hasta": 99.0,
+   "texto": "habia",
+   "zona": "arriba"
+  },
+  {
+   "desde": 99.5,
+   "hasta": 99.5,
+   "texto": "Y habia un problema:",
+   "zona": "arriba"
+  },
+  {
+   "desde": 100.0,
+   "hasta": 100.0,
+   "texto": "Ferrari",
+   "zona": "arriba"
+  },
+  {
+   "desde": 100.5,
+   "hasta": 100.5,
+   "texto": "Ferrari se le danaba",
+   "zona": "arriba"
+  },
+  {
+   "desde": 101.0,
+   "hasta": 101.0,
+   "texto": "embrague, / El embrague / se le daniaba",
+   "zona": "centro"
+  },
+  {
+   "desde": 101.5,
+   "hasta": 101.5,
+   "texto": "embrague,la pieza / El embrague / se le danaba",
+   "zona": "centro"
+  },
+  {
+   "desde": 102.0,
+   "hasta": 102.0,
+   "texto": "embrague, la pieza / que Line el / El embrague / se le danaba",
+   "zona": "centro"
+  },
+  {
+   "desde": 102.5,
+   "hasta": 102.5,
+   "texto": "motor con / El embrague / se le danaba / motor",
+   "zona": "centro"
+  },
+  {
+   "desde": 103.0,
+   "hasta": 103.0,
+   "texto": "motor con las ruedas. / El embrague / se ledanaba / ruedas / motor",
+   "zona": "centro"
+  },
+  {
+   "desde": 103.5,
+   "hasta": 103.5,
+   "texto": "Cada vez",
+   "zona": "arriba"
+  },
+  {
+   "desde": 104.0,
+   "hasta": 104.0,
+   "texto": "Cada vez tenia que / llevarlo",
+   "zona": "arriba"
+  },
+  {
+   "desde": 104.5,
+   "hasta": 104.5,
+   "texto": "hasta Maranello, / Maranello / la fabrica de Ferrari",
+   "zona": "arriba"
+  },
+  {
+   "desde": 105.0,
+   "hasta": 105.0,
+   "texto": "hasta Maranello, y / Maranello / la fabrica de Ferrari",
+   "zona": "arriba"
+  },
+  {
+   "desde": 105.5,
+   "hasta": 105.5,
+   "texto": "Maranello / la fabrica de Ferrari",
+   "zona": "arriba"
+  },
+  {
+   "desde": 106.0,
+   "hasta": 106.0,
+   "texto": "llevaban a / escondidas / Maranello / la fabrica de Ferrari",
+   "zona": "arriba"
+  },
+  {
+   "desde": 106.5,
+   "hasta": 106.5,
+   "texto": "llevaban a / escondidas durante / Maranello / la fabrica deFerrari",
+   "zona": "arriba"
+  },
+  {
+   "desde": 107.0,
+   "hasta": 107.0,
+   "texto": "horas / Horas / esperando",
+   "zona": "arriba"
+  },
+  {
+   "desde": 107.5,
+   "hasta": 107.5,
+   "texto": "horas para arreglarlo. / Horas / esperando",
+   "zona": "arriba"
+  },
+  {
+   "desde": 108.0,
+   "hasta": 108.0,
+   "texto": "Cansado,",
+   "zona": "arriba"
+  },
+  {
+   "desde": 108.5,
+   "hasta": 108.5,
+   "texto": "Cansado, se lo",
+   "zona": "arriba"
+  },
+  {
+   "desde": 109.0,
+   "hasta": 109.0,
+   "texto": "propia",
+   "zona": "arriba"
+  },
+  {
+   "desde": 109.5,
+   "hasta": 109.5,
+   "texto": "propia fabrica, / Su propia fabrica / sus mecanicos",
+   "zona": "arriba"
+  },
+  {
+   "desde": 110.0,
+   "hasta": 110.0,
+   "texto": "propia fabrica,y les / pidio / Su propia fabrica / sus mecanicos",
+   "zona": "arriba"
+  },
+  {
+   "desde": 110.5,
+   "hasta": 110.5,
+   "texto": "sus mecanicos / Su propia fabrica / sus mecanicos",
+   "zona": "arriba"
+  },
+  {
+   "desde": 111.0,
+   "hasta": 111.0,
+   "texto": "sus mecanicos gue / abrieran. / Su propia fabrica / sus mecanicos",
+   "zona": "arriba"
+  },
+  {
+   "desde": 111.5,
+   "hasta": 111.5,
+   "texto": "descubrieron",
+   "zona": "arriba"
+  },
+  {
+   "desde": 112.0,
+   "hasta": 112.0,
+   "texto": "descubrieron / del Ferrari del tractor",
+   "zona": "arriba"
+  },
+  {
+   "desde": 112.5,
+   "hasta": 112.5,
+   "texto": "Y descubrieron algo / increible: / del Ferrari del tractor",
+   "zona": "arriba"
+  },
+  {
+   "desde": 113.0,
+   "hasta": 113.0,
+   "texto": "descubrieron algo / increible: / del Ferrari del tractor",
+   "zona": "arriba"
+  },
+  {
+   "desde": 113.5,
+   "hasta": 113.5,
+   "texto": "era / del Ferrari del tractor",
+   "zona": "arriba"
+  },
+  {
+   "desde": 114.0,
+   "hasta": 114.0,
+   "texto": "era casi la misma / del Ferrari del tractor",
+   "zona": "arriba"
+  },
+  {
+   "desde": 114.5,
+   "hasta": 114.5,
+   "texto": "era casi la misma / pieza / jcasi iguales!",
+   "zona": "arriba"
+  },
+  {
+   "desde": 115.0,
+   "hasta": 115.0,
+   "texto": "usaban sus / jcasi iguales!",
+   "zona": "arriba"
+  },
+  {
+   "desde": 115.5,
+   "hasta": 115.5,
+   "texto": "usaban sus tractores. / jcasi iguales!",
+   "zona": "arriba"
+  },
+  {
+   "desde": 116.0,
+   "hasta": 116.0,
+   "texto": "Solo que / jcasi iguales!",
+   "zona": "arriba"
+  },
+  {
+   "desde": 116.5,
+   "hasta": 116.5,
+   "texto": "Solo que a ele / jcasi iguales!",
+   "zona": "arriba"
+  },
+  {
+   "desde": 117.0,
+   "hasta": 117.0,
+   "texto": "diez / jcasi iguales!",
+   "zona": "arriba"
+  },
+  {
+   "desde": 117.5,
+   "hasta": 117.5,
+   "texto": "diez liras, / jcasi iguales! / 10 liras / en sustractores",
+   "zona": "centro"
+  },
+  {
+   "desde": 118.0,
+   "hasta": 118.0,
+   "texto": "diez liras, y Ferrari / jcasi iguales! / 10 liras / en sustractores",
+   "zona": "centro"
+  },
+  {
+   "desde": 118.5,
+   "hasta": 118.5,
+   "texto": "cobraba / jcasi iguales! / 10 liras / en sustractores",
+   "zona": "centro"
+  },
+  {
+   "desde": 119.0,
+   "hasta": 119.0,
+   "texto": "cobraba a / jcasi iguales! / 10 liras / en sustractores",
+   "zona": "centro"
+  },
+  {
+   "desde": 119.5,
+   "hasta": 119.5,
+   "texto": "cobraba a mil: / jcasi iguales! / 1.000liras / en Ferrari / 10 liras / en sustractores",
+   "zona": "centro"
+  },
+  {
+   "desde": 120.0,
+   "hasta": 120.0,
+   "texto": "cobraba a milcien / veces / jcasi iguales! / ×100 / 1.0ooliras / enFerrari / 10 liras / en sustractores",
+   "zona": "centro"
+  },
+  {
+   "desde": 120.5,
+   "hasta": 120.5,
+   "texto": "cara. / jcasi iguales! / ×100 / 1.000 liras / en Ferrari / 10 liras / en sustractores",
+   "zona": "centro"
+  },
+  {
+   "desde": 121.0,
+   "hasta": 121.5,
+   "texto": "Furioso, / DIRECCION",
+   "zona": "centro"
+  },
+  {
+   "desde": 122.0,
+   "hasta": 122.0,
+   "texto": "Furioso,fue a ver a / Enzo / Enzo Ferrari / lohace esperar / DIRECCION",
+   "zona": "arriba"
+  },
+  {
+   "desde": 122.5,
+   "hasta": 122.5,
+   "texto": "Ferrari en / Enzo Ferrari / lohace esperar / DIRECCION",
+   "zona": "arriba"
+  },
+  {
+   "desde": 123.0,
+   "hasta": 123.0,
+   "texto": "Ferrari en persona, / Enzo Ferrari / lohace esperar / DIRECCION",
+   "zona": "arriba"
+  },
+  {
+   "desde": 123.5,
+   "hasta": 123.5,
+   "texto": "Ferrari en persona,y / Enzo / Enzo Ferrari / lohaceesperar / DIRECCION",
+   "zona": "arriba"
+  },
+  {
+   "desde": 124.0,
+   "hasta": 124.0,
+   "texto": "hizo esperar / Enzo Ferrari / lohace esperar / DIRECCION",
+   "zona": "arriba"
+  },
+  {
+   "desde": 124.5,
+   "hasta": 124.5,
+   "texto": "hizol esperar / muchisimo. / Enzo Ferrari / lohace esperar / DIRECCION",
+   "zona": "arriba"
+  },
+  {
+   "desde": 125.0,
+   "hasta": 125.0,
+   "texto": "Cuando",
+   "zona": "arriba"
+  },
+  {
+   "desde": 125.5,
+   "hasta": 125.5,
+   "texto": "Cuando por fin lo / atendio,",
+   "zona": "arriba"
+  },
+  {
+   "desde": 126.0,
+   "hasta": 126.0,
+   "texto": "Ferruccio",
+   "zona": "arriba"
+  },
+  {
+   "desde": 126.5,
+   "hasta": 126.5,
+   "texto": "Ferruccio le dijo:",
+   "zona": "arriba"
+  },
+  {
+   "desde": 127.0,
+   "hasta": 127.0,
+   "texto": "Ferruccio le dijo: / 《Ferrari,",
+   "zona": "arriba"
+  },
+  {
+   "desde": 127.5,
+   "hasta": 127.5,
+   "texto": "tus autos",
+   "zona": "arriba"
+  },
+  {
+   "desde": 128.0,
+   "hasta": 128.0,
+   "texto": "tus autos son",
+   "zona": "arriba"
+  },
+  {
+   "desde": 128.5,
+   "hasta": 128.5,
+   "texto": "tus autos son / basura》 / 《iTus autos son basura!>> / Ferruccio",
+   "zona": "arriba"
+  },
+  {
+   "desde": 129.0,
+   "hasta": 129.0,
+   "texto": "Enzo se / 《iTus autos son basura!》 / Ferruccio",
+   "zona": "arriba"
+  },
+  {
+   "desde": 129.5,
+   "hasta": 130.0,
+   "texto": "Enzo se puso furioso, / Enzo, furioso",
+   "zona": "arriba"
+  },
+  {
+   "desde": 130.5,
+   "hasta": 130.5,
+   "texto": "contesto: / Enzo, furioso",
+   "zona": "arriba"
+  },
+  {
+   "desde": 131.0,
+   "hasta": 131.5,
+   "texto": "contesto: / 《Lamborghini,",
+   "zona": "arriba"
+  },
+  {
+   "desde": 132.0,
+   "hasta": 132.0,
+   "texto": "sabras manejar",
+   "zona": "arriba"
+  },
+  {
+   "desde": 132.5,
+   "hasta": 132.5,
+   "texto": "sabras manejar un / tractor,",
+   "zona": "arriba"
+  },
+  {
+   "desde": 133.0,
+   "hasta": 133.0,
+   "texto": "pero",
+   "zona": "arriba"
+  },
+  {
+   "desde": 133.5,
+   "hasta": 133.5,
+   "texto": "pero nunca vas",
+   "zona": "arriba"
+  },
+  {
+   "desde": 134.0,
+   "hasta": 134.0,
+   "texto": "pero nunca vas a / saber manejar",
+   "zona": "arriba"
+  },
+  {
+   "desde": 134.5,
+   "hasta": 134.5,
+   "texto": "un Ferrari>.",
+   "zona": "arriba"
+  },
+  {
+   "desde": 135.0,
+   "hasta": 135.0,
+   "texto": "Ferrari",
+   "zona": "arriba"
+  },
+  {
+   "desde": 135.5,
+   "hasta": 135.5,
+   "texto": "Ferrari inunca / Nunca mas se hablaron",
+   "zona": "arriba"
+  },
+  {
+   "desde": 136.0,
+   "hasta": 136.0,
+   "texto": "Ferrari nunca masle / volvi6 / Nunca mas se hablaron",
+   "zona": "arriba"
+  },
+  {
+   "desde": 136.5,
+   "hasta": 136.5,
+   "texto": "hablar. / Nunca mas se hablaron",
+   "zona": "arriba"
+  },
+  {
+   "desde": 137.0,
+   "hasta": 137.0,
+   "texto": "Ferruccio volvio",
+   "zona": "arriba"
+  },
+  {
+   "desde": 137.5,
+   "hasta": 137.5,
+   "texto": "Ferruccio volvio a su / fabrica,",
+   "zona": "arriba"
+  },
+  {
+   "desde": 138.0,
+   "hasta": 138.0,
+   "texto": "le puso",
+   "zona": "arriba"
+  },
+  {
+   "desde": 138.5,
+   "hasta": 138.5,
+   "texto": "le puso a su Ferrari",
+   "zona": "arriba"
+  },
+  {
+   "desde": 139.0,
+   "hasta": 139.0,
+   "texto": "le puso a su Ferrari / piezas / Piezas propias / de su fabrica",
+   "zona": "arriba"
+  },
+  {
+   "desde": 139.5,
+   "hasta": 139.5,
+   "texto": "propias, / Piezas propias / de su fabrica",
+   "zona": "centro"
+  },
+  {
+   "desde": 140.0,
+   "hasta": 140.0,
+   "texto": "propias,y quedo mas",
+   "zona": "arriba"
+  },
+  {
+   "desde": 140.5,
+   "hasta": 140.5,
+   "texto": "que / El suyo / masrapido quelosnormales",
+   "zona": "centro"
+  },
+  {
+   "desde": 141.0,
+   "hasta": 141.5,
+   "texto": "que los Ferrari / normales. / El suyo / masrapido quelosnormales",
+   "zona": "centro"
+  },
+  {
+   "desde": 142.0,
+   "hasta": 142.0,
+   "texto": "Y ahi decidi6",
+   "zona": "arriba"
+  },
+  {
+   "desde": 142.5,
+   "hasta": 142.5,
+   "texto": "Y ahi decidio que",
+   "zona": "arriba"
+  },
+  {
+   "desde": 143.0,
+   "hasta": 143.0,
+   "texto": "hacer",
+   "zona": "arriba"
+  },
+  {
+   "desde": 143.5,
+   "hasta": 143.5,
+   "texto": "hacer él mismo",
+   "zona": "arriba"
+  },
+  {
+   "desde": 144.0,
+   "hasta": 144.5,
+   "texto": "perfecto: / El auto perfecto / loharia el mismo",
+   "zona": "arriba"
+  },
+  {
+   "desde": 145.0,
+   "hasta": 145.0,
+   "texto": "perfecto:rapido / como / El auto perfecto / lohariaelmismo / RAPIDO",
+   "zona": "centro"
+  },
+  {
+   "desde": 145.5,
+   "hasta": 145.5,
+   "texto": "Ferrari, / El auto perfecto / loharia el mismo / RAPIDO",
+   "zona": "centro"
+  },
+  {
+   "desde": 146.0,
+   "hasta": 146.0,
+   "texto": "Ferrari, pero comodo / El auto perfecto / lohariaelmismo / RAPIDO OMODO",
+   "zona": "centro"
+  },
+  {
+   "desde": 146.5,
+   "hasta": 146.5,
+   "texto": "Ferrari, pero comodo / bien / El auto perfecto / lohariaelmismo / RAPIDO COMODO / BIEN HECH",
+   "zona": "centro"
+  },
+  {
+   "desde": 147.0,
+   "hasta": 147.0,
+   "texto": "En / El auto perfecto / loharia el mismo / RAPIDO bOMODO / BIENHECHO",
+   "zona": "centro"
+  },
+  {
+   "desde": 147.5,
+   "hasta": 147.5,
+   "texto": "En mil novecientos",
+   "zona": "arriba"
+  },
+  {
+   "desde": 148.0,
+   "hasta": 148.0,
+   "texto": "En mil novecientos / sesept",
+   "zona": "arriba"
+  },
+  {
+   "desde": 148.5,
+   "hasta": 148.5,
+   "texto": "tres levanto / FABRICA DE AUTOS",
+   "zona": "arriba"
+  },
+  {
+   "desde": 149.0,
+   "hasta": 149.0,
+   "texto": "tres levanto una / fabrica / FABRICA DE AUTOS",
+   "zona": "arriba"
+  },
+  {
+   "desde": 149.5,
+   "hasta": 149.5,
+   "texto": "autos / FABRICA DE AUTOS",
+   "zona": "arriba"
+  },
+  {
+   "desde": 150.0,
+   "hasta": 150.0,
+   "texto": "autos en Sant'Agata, / Sant'Agata Bolognese / 1963 / FABRICA DE AUTOS",
+   "zona": "arriba"
+  },
+  {
+   "desde": 150.5,
+   "hasta": 150.5,
+   "texto": "autos en Sant'Agata / a menos / FABRICA DE AUTOS",
+   "zona": "arriba"
+  },
+  {
+   "desde": 151.0,
+   "hasta": 151.0,
+   "texto": "de una / Sant'Agata / Maranello / menos de 1hora",
+   "zona": "centro"
+  },
+  {
+   "desde": 151.5,
+   "hasta": 151.5,
+   "texto": "de una hora de / Ferrari. / Sant'Agata / Maranello / menosde1hora",
+   "zona": "arriba"
+  },
+  {
+   "desde": 152.0,
+   "hasta": 152.0,
+   "texto": "Para el motor",
+   "zona": "arriba"
+  },
+  {
+   "desde": 152.5,
+   "hasta": 152.5,
+   "texto": "Para el motor / contrato",
+   "zona": "arriba"
+  },
+  {
+   "desde": 153.0,
+   "hasta": 153.0,
+   "texto": "Giotto",
+   "zona": "arriba"
+  },
+  {
+   "desde": 153.5,
+   "hasta": 153.5,
+   "texto": "Giotto Bizzarrini, / Giotto Bizzarrini / ingeniero de motores",
+   "zona": "arriba"
+  },
+  {
+   "desde": 154.0,
+   "hasta": 154.0,
+   "texto": "ingeniero / Giotto Bizzarrini / ingeniero de motores",
+   "zona": "arriba"
+  },
+  {
+   "desde": 154.5,
+   "hasta": 154.5,
+   "texto": "ingeniero que habia / Giotto Bizzarrini / ingeniero de motores",
+   "zona": "arriba"
+  },
+  {
+   "desde": 155.0,
+   "hasta": 155.0,
+   "texto": "Giotto Bizzarrini / ingeniero de motores",
+   "zona": "arriba"
+  },
+  {
+   "desde": 155.5,
+   "hasta": 155.5,
+   "texto": "crear el Ferrari / Giotto Bizzarrini / ingeniero de motores",
+   "zona": "arriba"
+  },
+  {
+   "desde": 156.0,
+   "hasta": 156.0,
+   "texto": "crear el Ferrari 250",
+   "zona": "arriba"
+  },
+  {
+   "desde": 156.5,
+   "hasta": 156.5,
+   "texto": "crear el Ferrari 250 / GTO, / Ferrari 250 GTO / loayud6acrear",
+   "zona": "arriba"
+  },
+  {
+   "desde": 157.0,
+   "hasta": 157.0,
+   "texto": "crear el Ferrari 250 / GTO, / Ferrari 250 GTO / lo ayud6acrear",
+   "zona": "arriba"
+  },
+  {
+   "desde": 157.5,
+   "hasta": 157.5,
+   "texto": "que se habia / Ferrari250",
+   "zona": "arriba"
+  },
+  {
+   "desde": 158.0,
+   "hasta": 158.0,
+   "texto": "que se habia ido de / Ferrari",
+   "zona": "arriba"
+  },
+  {
+   "desde": 158.5,
+   "hasta": 158.5,
+   "texto": "peleado / Salio peleado con Enzo",
+   "zona": "arriba"
+  },
+  {
+   "desde": 159.0,
+   "hasta": 159.0,
+   "texto": "Bizzarrini",
+   "zona": "arriba"
+  },
+  {
+   "desde": 159.5,
+   "hasta": 159.5,
+   "texto": "Bizzarrini / 10 / x1000rpm 12",
+   "zona": "arriba"
+  },
+  {
+   "desde": 160.0,
+   "hasta": 160.0,
+   "texto": "Bizzarrini le hizo un / motor / x1000rpm 12",
+   "zona": "arriba"
+  },
+  {
+   "desde": 160.5,
+   "hasta": 160.5,
+   "texto": "V12 / x1000rpm 12 / Motor V12 / de carreras",
+   "zona": "centro"
+  },
+  {
+   "desde": 161.0,
+   "hasta": 161.0,
+   "texto": "V12de carreras, / x1000rpm 12 / Motor V12 / de carreras",
+   "zona": "centro"
+  },
+  {
+   "desde": 161.5,
+   "hasta": 161.5,
+   "texto": "V12 2de carreras, / capaz / 1000rpm 12 / Motor V12 / de carreras",
+   "zona": "centro"
+  },
+  {
+   "desde": 162.0,
+   "hasta": 162.0,
+   "texto": "girar / 10 / x1000rpm 12 / Motor V12 / de carreras",
+   "zona": "centro"
+  },
+  {
+   "desde": 162.5,
+   "hasta": 162.5,
+   "texto": "girar a once / x1000rpm 12",
+   "zona": "arriba"
+  },
+  {
+   "desde": 163.0,
+   "hasta": 163.0,
+   "texto": "girar a once mil / vueltas / 10 11.000 / rpm / x1000rpm 12",
+   "zona": "arriba"
+  },
+  {
+   "desde": 163.5,
+   "hasta": 163.5,
+   "texto": "minuto. / 10 11.000 / rpm / x1000rpm 12",
+   "zona": "centro"
+  },
+  {
+   "desde": 164.0,
+   "hasta": 164.0,
+   "texto": "Ese mismo / SALON DETURIN·1963",
+   "zona": "arriba"
+  },
+  {
+   "desde": 164.5,
+   "hasta": 164.5,
+   "texto": "Ese mismo ano / SALON DETURIN·1963",
+   "zona": "arriba"
+  },
+  {
+   "desde": 165.0,
+   "hasta": 165.0,
+   "texto": "primer / SALON DETURIN·1963",
+   "zona": "arriba"
+  },
+  {
+   "desde": 165.5,
+   "hasta": 165.5,
+   "texto": "primer auto / SALON DETURIN·1963",
+   "zona": "arriba"
+  },
+  {
+   "desde": 166.0,
+   "hasta": 166.0,
+   "texto": "SALON DE TURIN·1963 / on de Turin",
+   "zona": "arriba"
+  },
+  {
+   "desde": 166.5,
+   "hasta": 166.5,
+   "texto": "Turin: / SALON DETURIN ·1963 / Salon de Turin / 1963",
+   "zona": "arriba"
+  },
+  {
+   "desde": 167.0,
+   "hasta": 167.0,
+   "texto": "Turin: el 350 / SALON DETURIN ·1963 / Salon de Turin / 1963",
+   "zona": "arriba"
+  },
+  {
+   "desde": 167.5,
+   "hasta": 167.5,
+   "texto": "Turin:el 350 GTV. / SALON DETURIN·1963 / 350GTV / su primer auto",
+   "zona": "arriba"
+  },
+  {
+   "desde": 168.0,
+   "hasta": 168.0,
+   "texto": "Turin:el 350 GTV. / SALON DETURIN·1963 / 350GTV / suprimer auto",
+   "zona": "arriba"
+  },
+  {
+   "desde": 168.5,
+   "hasta": 168.5,
+   "texto": "Pero escondia / SALON DETURIN·1963 / 350GTV / suprimer auto",
+   "zona": "arriba"
+  },
+  {
+   "desde": 169.0,
+   "hasta": 169.0,
+   "texto": "Pero escondia un / secreto: / SALONDE TURIN·1963",
+   "zona": "arriba"
+  },
+  {
+   "desde": 169.5,
+   "hasta": 169.5,
+   "texto": "SALON MotOIRiN·1963",
+   "zona": "arriba"
+  },
+  {
+   "desde": 170.0,
+   "hasta": 170.0,
+   "texto": "NDETURIN·1963 / motor no",
+   "zona": "arriba"
+  },
+  {
+   "desde": 170.5,
+   "hasta": 170.5,
+   "texto": "IDETURIN·1963 / motor no cabia / debajo / El motor no cabia / debajo del cap6",
+   "zona": "arriba"
+  },
+  {
+   "desde": 171.0,
+   "hasta": 171.0,
+   "texto": "IDETURIN·1963 / capo. / El motor no cabia / debajo del cap6",
+   "zona": "arriba"
+  },
+  {
+   "desde": 171.5,
+   "hasta": 171.5,
+   "texto": "NDETURIN·1963 / Asi que llenaron / El motor no cabia / debajo del capo",
+   "zona": "arriba"
+  },
+  {
+   "desde": 172.0,
+   "hasta": 172.0,
+   "texto": "NDETURIN·1963 / Asi que llenaron el / hueco / El motor no cabia / debajo del capo",
+   "zona": "arriba"
+  },
+  {
+   "desde": 172.5,
+   "hasta": 172.5,
+   "texto": "NDETURIN·1963 / ladrillos, / Ladrillos / enlugardel motor",
+   "zona": "arriba"
+  },
+  {
+   "desde": 173.0,
+   "hasta": 173.0,
+   "texto": "NDETURIN·1963 / ladrillos,y no dejaron / Ladrillos / enlugardelmotor",
+   "zona": "arriba"
+  },
+  {
+   "desde": 173.5,
+   "hasta": 173.5,
+   "texto": "NDETURIN·1963 / Ladrillos / enlugardelmotor / NOABRIR",
+   "zona": "arriba"
+  },
+  {
+   "desde": 174.0,
+   "hasta": 174.0,
+   "texto": "DETURIN·1963 / el capo en / Ladrillos / enlugardelmotor / NOABRIR",
+   "zona": "arriba"
+  },
+  {
+   "desde": 174.5,
+   "hasta": 174.5,
+   "texto": "·1963 / el capo en todo el / salon. / Ladrillos / en lugardelmotor / NOABRIR",
+   "zona": "arriba"
+  },
+  {
+   "desde": 175.0,
+   "hasta": 175.0,
+   "texto": "EI / IR",
+   "zona": "centro"
+  },
+  {
+   "desde": 175.5,
+   "hasta": 175.5,
+   "texto": "El motor de verdad",
+   "zona": "arriba"
+  },
+  {
+   "desde": 176.0,
+   "hasta": 176.0,
+   "texto": "El motor de verdad lo / pusieron",
+   "zona": "arriba"
+  },
+  {
+   "desde": 176.5,
+   "hasta": 176.5,
+   "texto": "al lado,",
+   "zona": "arriba"
+  },
+  {
+   "desde": 177.0,
+   "hasta": 177.0,
+   "texto": "al lado, en exhibici6n,",
+   "zona": "arriba"
+  },
+  {
+   "desde": 177.5,
+   "hasta": 177.5,
+   "texto": "al lado, en exhibicion, / como",
+   "zona": "arriba"
+  },
+  {
+   "desde": 178.0,
+   "hasta": 178.5,
+   "texto": "si fuera una / escultura. / El motor de verdad / como una escultura",
+   "zona": "arriba"
+  },
+  {
+   "desde": 179.0,
+   "hasta": 179.0,
+   "texto": "eso no era / RiN·1963 / El motor de verdad / como una escultura / NOABRIR",
+   "zona": "arriba"
+  },
+  {
+   "desde": 179.5,
+   "hasta": 179.5,
+   "texto": "eso no era todo: / SALON DE TURIN·1963 / NOABRIR",
+   "zona": "arriba"
+  },
+  {
+   "desde": 180.0,
+   "hasta": 180.0,
+   "texto": "tenia pedales, / SALON DE TURIN·1963 / NOABRIR",
+   "zona": "arriba"
+  },
+  {
+   "desde": 180.5,
+   "hasta": 180.5,
+   "texto": "tenia pedales, / SALON DETURIN·1963 / NOABRIR",
+   "zona": "arriba"
+  },
+  {
+   "desde": 181.0,
+   "hasta": 181.0,
+   "texto": "SALON DETURIN·1963 / NOABRIR",
+   "zona": "centro"
+  },
+  {
+   "desde": 181.5,
+   "hasta": 181.5,
+   "texto": "completos. / SALON DETURIN·1963 / NOABRIR",
+   "zona": "arriba"
+  },
+  {
+   "desde": 182.0,
+   "hasta": 182.0,
+   "texto": "completos. Nadie / SALON DETURIN·1963 / Nadie lo podia manejar / NOABRIR",
+   "zona": "arriba"
+  },
+  {
+   "desde": 182.5,
+   "hasta": 182.5,
+   "texto": "manejar. / SALON DETURIN·1963 / Nadie lo podia manejar / NOABRIR",
+   "zona": "arriba"
+  },
+  {
+   "desde": 183.0,
+   "hasta": 183.0,
+   "texto": "SALON DE TURIN·1963 / Nadie lo podia manejar / NOABRIR",
+   "zona": "centro"
+  },
+  {
+   "desde": 183.5,
+   "hasta": 183.5,
+   "texto": "A la prensa",
+   "zona": "arriba"
+  },
+  {
+   "desde": 184.0,
+   "hasta": 184.0,
+   "texto": "A la prensa no la / convenci6 / La prensa / no qued6 convencida",
+   "zona": "arriba"
+  },
+  {
+   "desde": 184.5,
+   "hasta": 184.5,
+   "texto": "del todo, / La prensa / no qued6 convencida",
+   "zona": "arriba"
+  },
+  {
+   "desde": 185.0,
+   "hasta": 185.0,
+   "texto": "del todo, asi que / Ferruccio",
+   "zona": "arriba"
+  },
+  {
+   "desde": 185.5,
+   "hasta": 185.5,
+   "texto": "mand6",
+   "zona": "arriba"
+  },
+  {
+   "desde": 186.0,
+   "hasta": 186.0,
+   "texto": "mando aredisenar, / Redisenado / mascomodo,para la calle",
+   "zona": "arriba"
+  },
+  {
+   "desde": 186.5,
+   "hasta": 186.5,
+   "texto": "mando a redisenar, / domaron / 10 / ×1000rpm 12 / 11.000 rpm",
+   "zona": "centro"
+  },
+  {
+   "desde": 187.0,
+   "hasta": 187.0,
+   "texto": "el motor / 10 / ×1000rpm 12 / 9.500 rpm",
+   "zona": "centro"
+  },
+  {
+   "desde": 187.5,
+   "hasta": 187.5,
+   "texto": "el motor para la calle. / 10 / ×1000rpm 12 / 6.700 rpm",
+   "zona": "centro"
+  },
+  {
+   "desde": 188.0,
+   "hasta": 188.0,
+   "texto": "En mil / SALON DE GINEBRA·1964",
+   "zona": "arriba"
+  },
+  {
+   "desde": 188.5,
+   "hasta": 188.5,
+   "texto": "Eh mil novecientos / SALON DEGINEBRA·1964",
+   "zona": "arriba"
+  },
+  {
+   "desde": 189.0,
+   "hasta": 189.0,
+   "texto": "cuatro, / SALON DE GINEBRA·1964",
+   "zona": "arriba"
+  },
+  {
+   "desde": 189.5,
+   "hasta": 189.5,
+   "texto": "cuatro, en el salon / SALON DE GINEBRA·1964",
+   "zona": "arriba"
+  },
+  {
+   "desde": 190.0,
+   "hasta": 190.0,
+   "texto": "Ginebra, / SALON DE GINEBRA·1964",
+   "zona": "arriba"
+  },
+  {
+   "desde": 190.5,
+   "hasta": 190.5,
+   "texto": "Ginebra,,presento / SALON DE GINEBRA·1964",
+   "zona": "arriba"
+  },
+  {
+   "desde": 191.0,
+   "hasta": 191.0,
+   "texto": "Ginebra,presento el / 350 / SALON DE GINEBRA·1964",
+   "zona": "arriba"
+  },
+  {
+   "desde": 191.5,
+   "hasta": 191.5,
+   "texto": "Ginebra,presento el / 350GT, / SALONDE GINEBRA·1964 / su primer euto a la venta",
+   "zona": "arriba"
+  },
+  {
+   "desde": 192.0,
+   "hasta": 192.0,
+   "texto": "Ginebra, presento el / 350GT, / SAL 350 GT 1964 / su primer auto a la venta",
+   "zona": "arriba"
+  },
+  {
+   "desde": 192.5,
+   "hasta": 192.5,
+   "texto": "primer / SAL 350 GT 1964 / su primer auto a la venta",
+   "zona": "arriba"
+  },
+  {
+   "desde": 193.0,
+   "hasta": 193.0,
+   "texto": "su primer auto a la / venta. / SAL 350 GT 1964 / su primer auto a la venta",
+   "zona": "arriba"
+  },
+  {
+   "desde": 193.5,
+   "hasta": 193.5,
+   "texto": "Llegaba / SAL 350 GT 1964 / su primer auto a la venta / ALAVENTA",
+   "zona": "centro"
+  },
+  {
+   "desde": 194.0,
+   "hasta": 194.0,
+   "texto": "Llegaba a doscientos / SALONDEGINEBRA·1964 / 120160 / 200 / 80 / 240- / 40 / 280 / km/h / km/h",
+   "zona": "centro"
+  },
+  {
+   "desde": 194.5,
+   "hasta": 194.5,
+   "texto": "Llegaba a doscientos / cincuenta / SALONDEGINEBRA·1964 / 120 160 / 200 / 80 / 240- / 40 / 280 / km/h / 96km/h",
+   "zona": "centro"
+  },
+  {
+   "desde": 195.0,
+   "hasta": 195.0,
+   "texto": "cuatro / SALONDEGINEBRA·1964 / 120 160 / 200 / 80 / 40 / 280 / km/h / 236 km/h",
+   "zona": "centro"
+  },
+  {
+   "desde": 195.5,
+   "hasta": 195.5,
+   "texto": "y cuatro kilometros / por / SALONDEGINEBRA·1964 / 120160 / 200 / 80 / 240 / 40 / 280 / km/h / 254 km/h",
+   "zona": "centro"
+  },
+  {
+   "desde": 196.0,
+   "hasta": 196.0,
+   "texto": "fabrico / SALONDEGINEBRA·1964 / 120 160 / 200 / 80 / 240 / 280 / 254",
+   "zona": "centro"
+  },
+  {
+   "desde": 196.5,
+   "hasta": 196.5,
+   "texto": "fabrico / SALON DE GINEBRA ·1964 / 10 autos",
+   "zona": "centro"
+  },
+  {
+   "desde": 197.0,
+   "hasta": 197.0,
+   "texto": "yfabrico ciento / veinte. / SALON DE GINEBRA ·1964 / 115 autos",
+   "zona": "centro"
+  },
+  {
+   "desde": 197.5,
+   "hasta": 197.5,
+   "texto": "Para el emblema",
+   "zona": "arriba"
+  },
+  {
+   "desde": 198.0,
+   "hasta": 198.0,
+   "texto": "Para el emblema / eligio",
+   "zona": "arriba"
+  },
+  {
+   "desde": 198.5,
+   "hasta": 198.5,
+   "texto": "Para el emblema / eligio un",
+   "zona": "arriba"
+  },
+  {
+   "desde": 199.0,
+   "hasta": 199.0,
+   "texto": "bravo. / Un toro bravo / para su emblema",
+   "zona": "centro"
+  },
+  {
+   "desde": 199.5,
+   "hasta": 199.5,
+   "texto": "Ferruccio / Un toro bravo / para su emblema",
+   "zona": "centro"
+  },
+  {
+   "desde": 200.0,
+   "hasta": 200.0,
+   "texto": "Ferruccio era de / signo",
+   "zona": "arriba"
+  },
+  {
+   "desde": 200.5,
+   "hasta": 200.5,
+   "texto": "Ferruccio era de / signo Tauro, / Tauro / su signo:naci6 el 28 de abril",
+   "zona": "arriba"
+  },
+  {
+   "desde": 201.0,
+   "hasta": 201.0,
+   "texto": "y en mil novecientos / Tauro / su signo:naci6el 28 de abril",
+   "zona": "arriba"
+  },
+  {
+   "desde": 201.5,
+   "hasta": 201.5,
+   "texto": "y en mil novecientos / sesenta / Tauro / su signo:naci6el 28 de abril",
+   "zona": "arriba"
+  },
+  {
+   "desde": 202.0,
+   "hasta": 202.0,
+   "texto": "sop / Tauro / su signo:naci6el 28 de abril",
+   "zona": "arriba"
+  },
+  {
+   "desde": 202.5,
+   "hasta": 202.5,
+   "texto": "dos habia visitado / Tauro / su signo:naci6el 28 de abril",
+   "zona": "arriba"
+  },
+  {
+   "desde": 203.0,
+   "hasta": 203.0,
+   "texto": "dos habia visitado en / Sevilla / Sevilla, 1962 / rancho de toros de lidia",
+   "zona": "arriba"
+  },
+  {
+   "desde": 203.5,
+   "hasta": 203.5,
+   "texto": "rancho / Sevilla, 1962 / rancho de torosdelidia",
+   "zona": "arriba"
+  },
+  {
+   "desde": 204.0,
+   "hasta": 204.0,
+   "texto": "el rancho de toros de / Sevilla, 1962 / rancho de torosdelidia",
+   "zona": "arriba"
+  },
+  {
+   "desde": 204.5,
+   "hasta": 204.5,
+   "texto": "de / Sevilla,1962 / rancho de torosdelidia",
+   "zona": "arriba"
+  },
+  {
+   "desde": 205.0,
+   "hasta": 205.0,
+   "texto": "de un criador llamado / Sevilla,1962 / rancho de torosdelidia",
+   "zona": "arriba"
+  },
+  {
+   "desde": 205.5,
+   "hasta": 205.5,
+   "texto": "de un criador llamado / Eduardo / Eduardo Miura / criador de toros",
+   "zona": "arriba"
+  },
+  {
+   "desde": 206.0,
+   "hasta": 206.0,
+   "texto": "Miura / Eduardo Miura / criador de toros",
+   "zona": "arriba"
+  },
+  {
+   "desde": 206.5,
+   "hasta": 206.5,
+   "texto": "Quedo / Eduardo Miura / criador de toros",
+   "zona": "arriba"
+  },
+  {
+   "desde": 207.0,
+   "hasta": 207.0,
+   "texto": "Quedo tan / impresionado / Eduardo Miura / criador de toros",
+   "zona": "arriba"
+  },
+  {
+   "desde": 207.5,
+   "hasta": 207.5,
+   "texto": "Quedo tan / mpresion que",
+   "zona": "arriba"
+  },
+  {
+   "desde": 208.0,
+   "hasta": 208.0,
+   "texto": "toro furioso",
+   "zona": "arriba"
+  },
+  {
+   "desde": 208.5,
+   "hasta": 208.5,
+   "texto": "toro furioso se",
+   "zona": "arriba"
+  },
+  {
+   "desde": 209.0,
+   "hasta": 209.0,
+   "texto": "el",
+   "zona": "arriba"
+  },
+  {
+   "desde": 209.5,
+   "hasta": 209.5,
+   "texto": "simbolo de / El simbolo de su marca / un toro furioso",
+   "zona": "arriba"
+  },
+  {
+   "desde": 210.0,
+   "hasta": 210.0,
+   "texto": "simbololde su / marca. / El simbolo de su marca / un toro furioso",
+   "zona": "arriba"
+  },
+  {
+   "desde": 210.5,
+   "hasta": 210.5,
+   "texto": "entonces,",
+   "zona": "arriba"
+  },
+  {
+   "desde": 211.0,
+   "hasta": 211.0,
+   "texto": "entonces,sus / ingenieros",
+   "zona": "arriba"
+  },
+  {
+   "desde": 211.5,
+   "hasta": 211.5,
+   "texto": "hicieron",
+   "zona": "arriba"
+  },
+  {
+   "desde": 212.0,
+   "hasta": 212.0,
+   "texto": "hicieron algo",
+   "zona": "arriba"
+  },
+  {
+   "desde": 212.5,
+   "hasta": 212.5,
+   "texto": "hicieron algo a / escondidas / De noche / a escondidas de Ferruccio",
+   "zona": "arriba"
+  },
+  {
+   "desde": 213.0,
+   "hasta": 213.0,
+   "texto": "Ferruccio. / De noche / a escondidas de Ferruccio",
+   "zona": "arriba"
+  },
+  {
+   "desde": 213.5,
+   "hasta": 213.5,
+   "texto": "Der noche, / De noche / a escondidas de Ferruccio",
+   "zona": "arriba"
+  },
+  {
+   "desde": 214.0,
+   "hasta": 214.0,
+   "texto": "De noche,len su / tiempo / De noche / a escondidas de Ferruccio",
+   "zona": "arriba"
+  },
+  {
+   "desde": 214.5,
+   "hasta": 214.5,
+   "texto": "De noche,en su / tiempo libre, / De noche / a escondidas de Ferruccio",
+   "zona": "arriba"
+  },
+  {
+   "desde": 215.0,
+   "hasta": 215.0,
+   "texto": "disenaron / De noche / a escondidas de Ferruccio",
+   "zona": "arriba"
+  },
+  {
+   "desde": 215.5,
+   "hasta": 215.5,
+   "texto": "disenaron un auto / De noche / a escondidas de Ferruccio",
+   "zona": "arriba"
+  },
+  {
+   "desde": 216.0,
+   "hasta": 216.0,
+   "texto": "De noche / a escondidas de Ferruccio",
+   "zona": "arriba"
+  },
+  {
+   "desde": 216.5,
+   "hasta": 216.5,
+   "texto": "para la calle, / De noche / a escondidas de Ferruccio",
+   "zona": "arriba"
+  },
+  {
+   "desde": 217.0,
+   "hasta": 217.0,
+   "texto": "para la calle, con el / motor",
+   "zona": "arriba"
+  },
+  {
+   "desde": 217.5,
+   "hasta": 217.5,
+   "texto": "detras / Motor detras del piloto / como un auto de carreras",
+   "zona": "arriba"
+  },
+  {
+   "desde": 218.0,
+   "hasta": 218.0,
+   "texto": "detras del piloto. / Motor detras del piloto / comoun autodecarreras",
+   "zona": "arriba"
+  },
+  {
+   "desde": 218.5,
+   "hasta": 218.5,
+   "texto": "Ferruccio",
+   "zona": "arriba"
+  },
+  {
+   "desde": 219.0,
+   "hasta": 219.0,
+   "texto": "Ferruccio no queria / Ferruccio no queria / autos de carreras",
+   "zona": "arriba"
+  },
+  {
+   "desde": 219.5,
+   "hasta": 219.5,
+   "texto": "carreras, / Ferruccio no queria / autos de carreras",
+   "zona": "arriba"
+  },
+  {
+   "desde": 220.0,
+   "hasta": 220.0,
+   "texto": "carreras,pero / Ferruccio no queria / autos de carreras",
+   "zona": "arriba"
+  },
+  {
+   "desde": 220.5,
+   "hasta": 220.5,
+   "texto": "carreras,pero / cuando lo vio, / Ferruccio no queria / autosde carreras",
+   "zona": "arriba"
+  },
+  {
+   "desde": 221.0,
+   "hasta": 221.0,
+   "texto": "les dijo / Ferruccio no queria / autos de carreras",
+   "zona": "arriba"
+  },
+  {
+   "desde": 221.5,
+   "hasta": 221.5,
+   "texto": "les dijo quesi. / TTT / ils",
+   "zona": "arriba"
+  },
+  {
+   "desde": 222.0,
+   "hasta": 222.0,
+   "texto": "En mil novecientos / SALON DE TURIN·1965",
+   "zona": "arriba"
+  },
+  {
+   "desde": 222.5,
+   "hasta": 222.5,
+   "texto": "En mil novecientos / sesentay / SALON DE TURIN·1965",
+   "zona": "arriba"
+  },
+  {
+   "desde": 223.0,
+   "hasta": 223.0,
+   "texto": "cinco, / SALON DE TURIN·1965",
+   "zona": "arriba"
+  },
+  {
+   "desde": 223.5,
+   "hasta": 223.5,
+   "texto": "cinco, en Turin, / SALON DE TURIN·1965",
+   "zona": "arriba"
+  },
+  {
+   "desde": 224.0,
+   "hasta": 224.0,
+   "texto": "cinco, en Turin, / ensenaron / SALON DE TURIN·1965",
+   "zona": "arriba"
+  },
+  {
+   "desde": 224.5,
+   "hasta": 224.5,
+   "texto": "solo el chasis, / SALON DE TURIN ·1965 / Soloelchasis / Turin,1965",
+   "zona": "arriba"
+  },
+  {
+   "desde": 225.0,
+   "hasta": 225.0,
+   "texto": "solo el chasis, / SAL 1965 / Solo el chasis / Turin,1965",
+   "zona": "arriba"
+  },
+  {
+   "desde": 225.5,
+   "hasta": 225.5,
+   "texto": "carroceria, / SAL 1965 / Solo el chasis / Turin,1965",
+   "zona": "arriba"
+  },
+  {
+   "desde": 226.0,
+   "hasta": 226.0,
+   "texto": "carroceria, y aun / SAL 1965 / Solo el chasis / Turin,1965",
+   "zona": "arriba"
+  },
+  {
+   "desde": 226.5,
+   "hasta": 226.5,
+   "texto": "carroceria, y aun asi / la / SAL 1965 / Solo el chasis / Turin,1965",
+   "zona": "arriba"
+  },
+  {
+   "desde": 227.0,
+   "hasta": 227.0,
+   "texto": "ya / SAL 1965 / Solo el chasis / Turin,1965",
+   "zona": "arriba"
+  },
+  {
+   "desde": 227.5,
+   "hasta": 227.5,
+   "texto": "ya lo queria comprar. / SALON PEDIDO TURIN·1965 / Taloo an comprai / PEDIDO PEDIDO PEDIDO / PEDIDO EDIDO / PEDIDO \"EDIDO / PEr PEDIDO / PEDIDO / PEDIDO",
+   "zona": "centro"
+  },
+  {
+   "desde": 228.0,
+   "hasta": 228.0,
+   "texto": "SALON DE TURiN · 1965 / Ya lo querian comprar",
+   "zona": "arriba"
+  },
+  {
+   "desde": 228.5,
+   "hasta": 228.5,
+   "texto": "En mil novecientos / SALON DE GINEBRA·1966",
+   "zona": "arriba"
+  },
+  {
+   "desde": 229.0,
+   "hasta": 229.0,
+   "texto": "En mil novecientos / sesentay / SALONDEGINEBRA·1966",
+   "zona": "arriba"
+  },
+  {
+   "desde": 229.5,
+   "hasta": 229.5,
+   "texto": "seis,en / SALON DEGINEBRA·1966",
+   "zona": "arriba"
+  },
+  {
+   "desde": 230.0,
+   "hasta": 230.0,
+   "texto": "seis, en Ginebra, / SALONDEGINEBRA·1966",
+   "zona": "arriba"
+  },
+  {
+   "desde": 230.5,
+   "hasta": 230.5,
+   "texto": "seis, en Ginebra, / estrenaron / SALON DEGINEBRA·1966",
+   "zona": "arriba"
+  },
+  {
+   "desde": 231.0,
+   "hasta": 231.0,
+   "texto": "el auto entero, / SALON DEGINEBRA·1966",
+   "zona": "arriba"
+  },
+  {
+   "desde": 231.5,
+   "hasta": 231.5,
+   "texto": "auto entero,y / SALON DEGINEBRA·1966",
+   "zona": "arriba"
+  },
+  {
+   "desde": 232.0,
+   "hasta": 232.0,
+   "texto": "SALON DEGINEBRA·1966",
+   "zona": "arriba"
+  },
+  {
+   "desde": 232.5,
+   "hasta": 232.5,
+   "texto": "el nombre de aquel / SALONDEGINEBRA·1966",
+   "zona": "arriba"
+  },
+  {
+   "desde": 233.0,
+   "hasta": 233.0,
+   "texto": "el nombre de aquel / criador de / SALON DEGINEBRA·1966",
+   "zona": "arriba"
+  },
+  {
+   "desde": 233.5,
+   "hasta": 233.5,
+   "texto": "toros: / SALON DEGINEBRA·1966",
+   "zona": "arriba"
+  },
+  {
+   "desde": 234.0,
+   "hasta": 234.0,
+   "texto": "toros: Miura. / SALON Miura 1966 / Ginebra,1966",
+   "zona": "arriba"
+  },
+  {
+   "desde": 234.5,
+   "hasta": 234.5,
+   "texto": "si: / SALON DEGINEBRA·1966",
+   "zona": "arriba"
+  },
+  {
+   "desde": 235.0,
+   "hasta": 235.0,
+   "texto": "Y si: otra vez, / SALON DEGINEBRA·1966",
+   "zona": "arriba"
+  },
+  {
+   "desde": 235.5,
+   "hasta": 235.5,
+   "texto": "Y si: otra vez,nadie / SALON DEGINEBRA·1966",
+   "zona": "arriba"
+  },
+  {
+   "desde": 236.0,
+   "hasta": 236.0,
+   "texto": "Y si: otra vez, nadie / habia / SALON DEGINEBRA·1966",
+   "zona": "arriba"
+  },
+  {
+   "desde": 236.5,
+   "hasta": 236.5,
+   "texto": "comprobado si / SALON DEGINEBRA·1966",
+   "zona": "arriba"
+  },
+  {
+   "desde": 237.0,
+   "hasta": 237.0,
+   "texto": "comprobado si cabia / el I motor, / Otra vez, cerrado con llave / elmotornocabia",
+   "zona": "arriba"
+  },
+  {
+   "desde": 237.5,
+   "hasta": 237.5,
+   "texto": "asi / Otra vez, cerrado con llave / elmotornocabia",
+   "zona": "arriba"
+  },
+  {
+   "desde": 238.0,
+   "hasta": 238.0,
+   "texto": "asi que el capo / estuvo / Otra vez, cerrado con llave / elmotornocabia",
+   "zona": "arriba"
+  },
+  {
+   "desde": 238.5,
+   "hasta": 238.5,
+   "texto": "asi que el capo / estuvo cerrado / Otra vez, cerrado con llave / el motornocabia",
+   "zona": "arriba"
+  },
+  {
+   "desde": 239.0,
+   "hasta": 239.0,
+   "texto": "conllave / Otra vez, cerrado con llave / elmotornocabia",
+   "zona": "arriba"
+  },
+  {
+   "desde": 239.5,
+   "hasta": 239.5,
+   "texto": "con llave.todo el / salon. / Otra vez, cerrado con llave / elmotornocabia",
+   "zona": "arriba"
+  },
+  {
+   "desde": 240.0,
+   "hasta": 240.0,
+   "texto": "Era el",
+   "zona": "arriba"
+  },
+  {
+   "desde": 240.5,
+   "hasta": 240.5,
+   "texto": "Era el auto de calle",
+   "zona": "arriba"
+  },
+  {
+   "desde": 241.0,
+   "hasta": 241.0,
+   "texto": "Era el auto de calle / mas",
+   "zona": "arriba"
+  },
+  {
+   "desde": 241.5,
+   "hasta": 241.5,
+   "texto": "rapido del / El mas rapido del mundo / entre los autos de calle",
+   "zona": "arriba"
+  },
+  {
+   "desde": 242.0,
+   "hasta": 242.0,
+   "texto": "rapido del mundo, / El mas rapido del mundo / entre los autos de calle",
+   "zona": "arriba"
+  },
+  {
+   "desde": 242.5,
+   "hasta": 242.5,
+   "texto": "rapido ldel mundo, / costaba / El mas rapido del mundo / entre los autos de calle",
+   "zona": "arriba"
+  },
+  {
+   "desde": 243.0,
+   "hasta": 243.0,
+   "texto": "veinte / 20.000$ / dolares de1966",
+   "zona": "centro"
+  },
+  {
+   "desde": 243.5,
+   "hasta": 243.5,
+   "texto": "veinte mil dolares / 20.000$ / dolares de1966",
+   "zona": "centro"
+  },
+  {
+   "desde": 244.0,
+   "hasta": 244.0,
+   "texto": "epoca. / 20.000$ / dolaresde1966",
+   "zona": "centro"
+  },
+  {
+   "desde": 244.5,
+   "hasta": 244.5,
+   "texto": "cuando",
+   "zona": "arriba"
+  },
+  {
+   "desde": 245.0,
+   "hasta": 245.0,
+   "texto": "cuando Eduardo / Miura / Eduardo Miura / su nombre,en un auto",
+   "zona": "arriba"
+  },
+  {
+   "desde": 245.5,
+   "hasta": 245.5,
+   "texto": "que / Eduardo Miura / su nombre,en un auto",
+   "zona": "arriba"
+  },
+  {
+   "desde": 246.0,
+   "hasta": 246.0,
+   "texto": "que un auto llevaba / Eduardo Miura / su nombre,en un auto",
+   "zona": "arriba"
+  },
+  {
+   "desde": 246.5,
+   "hasta": 246.5,
+   "texto": "que un auto llevaba / su nombre, / Eduardo Miura / su nombre,en un auto",
+   "zona": "arriba"
+  },
+  {
+   "desde": 247.0,
+   "hasta": 247.0,
+   "texto": "Ferruccio / Eduardo Miura / su nombre,en un auto",
+   "zona": "arriba"
+  },
+  {
+   "desde": 247.5,
+   "hasta": 247.5,
+   "texto": "Ferruccio se lollevo / hasta / Eduardo Miura / su nombre,en un auto",
+   "zona": "arriba"
+  },
+  {
+   "desde": 248.0,
+   "hasta": 248.0,
+   "texto": "rancho, / Su rancho / Sevilla",
+   "zona": "arriba"
+  },
+  {
+   "desde": 248.5,
+   "hasta": 248.5,
+   "texto": "rancho,len Sevilla. / Su rancho / Sevilla",
+   "zona": "arriba"
+  },
+  {
+   "desde": 249.0,
+   "hasta": 249.0,
+   "texto": "El hombre",
+   "zona": "arriba"
+  },
+  {
+   "desde": 249.5,
+   "hasta": 249.5,
+   "texto": "El hombre que segun",
+   "zona": "arriba"
+  },
+  {
+   "desde": 250.0,
+   "hasta": 250.0,
+   "texto": "solo / Segun Ferrari: / 《solo sabe manejar tractores》",
+   "zona": "arriba"
+  },
+  {
+   "desde": 250.5,
+   "hasta": 250.5,
+   "texto": "solo sabia manejar / Segun Ferrari: / 《solo sabe manejar tractores》",
+   "zona": "arriba"
+  },
+  {
+   "desde": 251.0,
+   "hasta": 251.0,
+   "texto": "solo sabia manejar / tractores / Segun Ferrari: / 《solo sabe manejar tractores》",
+   "zona": "arriba"
+  },
+  {
+   "desde": 251.5,
+   "hasta": 251.5,
+   "texto": "acababa / Segun Ferrari: / 《solo sabe manejar tractores》",
+   "zona": "arriba"
+  },
+  {
+   "desde": 252.0,
+   "hasta": 252.0,
+   "texto": "acababa de construir",
+   "zona": "arriba"
+  },
+  {
+   "desde": 252.5,
+   "hasta": 252.5,
+   "texto": "acababa de construir / elauto",
+   "zona": "arriba"
+  },
+  {
+   "desde": 253.0,
+   "hasta": 253.0,
+   "texto": "mas",
+   "zona": "arriba"
+  },
+  {
+   "desde": 253.5,
+   "hasta": 253.5,
+   "texto": "mas rapido del / El mas rapido / del planeta",
+   "zona": "arriba"
+  },
+  {
+   "desde": 254.0,
+   "hasta": 254.0,
+   "texto": "mas rapido del / planeta. / El mas rapido / del planeta",
+   "zona": "arriba"
+  },
+  {
+   "desde": 254.5,
+   "hasta": 254.5,
+   "texto": "Pero en mil / novecientos / 1971 / todo se torci6",
+   "zona": "arriba"
+  },
+  {
+   "desde": 255.0,
+   "hasta": 255.0,
+   "texto": "setenta / 1971 / todo se torci6",
+   "zona": "arriba"
+  },
+  {
+   "desde": 255.5,
+   "hasta": 255.5,
+   "texto": "setenta y uno, / 1971 / todo se torci6",
+   "zona": "arriba"
+  },
+  {
+   "desde": 256.0,
+   "hasta": 256.0,
+   "texto": "setenta y uno, todo / se torcio. / 1971 / todo se torci6",
+   "zona": "arriba"
+  },
+  {
+   "desde": 256.5,
+   "hasta": 256.5,
+   "texto": "1971 / todo se torci6",
+   "zona": "arriba"
+  },
+  {
+   "desde": 257.0,
+   "hasta": 257.0,
+   "texto": "EnBolivia, / Bolivia / un nuevogobiernomilitar / PEDIDO DETRACTORES / paraBolivia",
+   "zona": "arriba"
+  },
+  {
+   "desde": 257.5,
+   "hasta": 257.5,
+   "texto": "EnBolivia, lun nuevo / Bolivia / un nuevogobiernomilitar / PEDIDO DETRACTORES / paraBolivia",
+   "zona": "arriba"
+  },
+  {
+   "desde": 258.0,
+   "hasta": 258.0,
+   "texto": "militar / Bolivia / un nuevogobiernomilitar / PEDIDO DETRACTORES / paraBolivia",
+   "zona": "arriba"
+  },
+  {
+   "desde": 258.5,
+   "hasta": 258.5,
+   "texto": "militar cancelo / Bolivia / un nuevogobiernomilitar / PEDIDO DETRACTORES / paraBolivia / CANCELADO",
+   "zona": "centro"
+  },
+  {
+   "desde": 259.0,
+   "hasta": 259.0,
+   "texto": "enorme / Bolivia / un nuevogobiernomilitar / PEDIDO DETRACTORES / paraBolivia / CANCELADO",
+   "zona": "centro"
+  },
+  {
+   "desde": 259.5,
+   "hasta": 259.5,
+   "texto": "enorme de / Bolivia / un nuevogobiernomilitar / PEDIDO DETRACTORES / paraBolivia / CANCELADO",
+   "zona": "centro"
+  },
+  {
+   "desde": 260.0,
+   "hasta": 260.0,
+   "texto": "enorme de tractores. / Bolivia / un nuevogobiernomilitar / PEDIDO DETRACTORES / paraBolivia / CANCELADO",
+   "zona": "centro"
+  },
+  {
+   "desde": 260.5,
+   "hasta": 260.5,
+   "texto": "Con la fabrica / TRACTORES / AUTOS",
+   "zona": "centro"
+  },
+  {
+   "desde": 261.0,
+   "hasta": 261.0,
+   "texto": "Con la fabrica de / tractores / TRACTORES / AUTOS",
+   "zona": "centro"
+  },
+  {
+   "desde": 261.5,
+   "hasta": 261.5,
+   "texto": "problemas, / TRACTORES / AUTOS",
+   "zona": "centro"
+  },
+  {
+   "desde": 262.0,
+   "hasta": 262.0,
+   "texto": "problemas, tuvo que / TRACTORES / AUTOS",
+   "zona": "centro"
+  },
+  {
+   "desde": 262.5,
+   "hasta": 262.5,
+   "texto": "problemas, tuvo que / venderla, / TRACTORES / VENDIDA / AUTOS",
+   "zona": "centro"
+  },
+  {
+   "desde": 263.0,
+   "hasta": 263.0,
+   "texto": "despues, / TRACTORES / VENDIDA / AUTOS",
+   "zona": "centro"
+  },
+  {
+   "desde": 263.5,
+   "hasta": 263.5,
+   "texto": "y despues, mas de / TRACTORES / VENDIDA / AUTOS",
+   "zona": "centro"
+  },
+  {
+   "desde": 264.0,
+   "hasta": 264.0,
+   "texto": "y despues, mas de la / mitad / TRACTORES / VENDIDA / AUTOS / 38% vendido",
+   "zona": "centro"
+  },
+  {
+   "desde": 264.5,
+   "hasta": 264.5,
+   "texto": "de su fabrica / TRACTORES / VENDIDA / AUTOS / 51% vendido",
+   "zona": "centro"
+  },
+  {
+   "desde": 265.0,
+   "hasta": 265.0,
+   "texto": "de su fabrica de / autos. / TRACTORES / VENDIDA / AUTOS / 51% vendido",
+   "zona": "centro"
+  },
+  {
+   "desde": 265.5,
+   "hasta": 265.5,
+   "texto": "en mil novecientos / GASOLINA / 0.63 / subeysube / PETROLEO",
+   "zona": "centro"
+  },
+  {
+   "desde": 266.0,
+   "hasta": 266.0,
+   "texto": "en mil novecientos / setenta / GASOLINA / 1,07 / subeysube / PETROLEO",
+   "zona": "centro"
+  },
+  {
+   "desde": 266.5,
+   "hasta": 266.5,
+   "texto": "tres, / GASOLINA / 1973 1,97 / crisis del petroleo / subey sube / PETROLEO",
+   "zona": "centro"
+  },
+  {
+   "desde": 267.0,
+   "hasta": 267.0,
+   "texto": "tres, la crisis / GASOLINA / 1973 2,82 / crisis del petroleo / subey sube / PETROLEO",
+   "zona": "centro"
+  },
+  {
+   "desde": 267.5,
+   "hasta": 267.5,
+   "texto": "tres, la crisis del / petroleo / GASOLINA / 1973 3,19 / crisis del petroleo / subey sube / PETROLEO",
+   "zona": "centro"
+  },
+  {
+   "desde": 268.0,
+   "hasta": 268.0,
+   "texto": "hundi6 / GASOLINA / 1973 3,20 / crisis del petroleo / subey sube / SEVENDE / PETROLEO",
+   "zona": "centro"
+  },
+  {
+   "desde": 268.5,
+   "hasta": 268.5,
+   "texto": "hundio las ventas de / GASOLINA / 1973 3,20 / crisis del petroleo / subey sube / SEVENDE / PETROLEO",
+   "zona": "centro"
+  },
+  {
+   "desde": 269.0,
+   "hasta": 269.5,
+   "texto": "deportivos. / GASOLINA / 1973 3,20 / crisis del petroleo / subey sube / SEVENDE / PETROLEO",
+   "zona": "centro"
+  },
+  {
+   "desde": 270.0,
+   "hasta": 270.0,
+   "texto": "En mil novecientos / FABRICA DE AUTOS",
+   "zona": "centro"
+  },
+  {
+   "desde": 270.5,
+   "hasta": 270.5,
+   "texto": "En mil novecientos / setenta y / FABRICA DE AUTOS",
+   "zona": "arriba"
+  },
+  {
+   "desde": 271.0,
+   "hasta": 271.0,
+   "texto": "cuatro, / 1974 / vende lo ultimo que le quedaba / FABRICA DEAUTOS",
+   "zona": "arriba"
+  },
+  {
+   "desde": 271.5,
+   "hasta": 271.5,
+   "texto": "cuatro,Ferruccio / vendio / 1974 / vende lo ultimo que le quedaba / FABRICA DEAUTOS",
+   "zona": "arriba"
+  },
+  {
+   "desde": 272.0,
+   "hasta": 272.0,
+   "texto": "ultimo / 1974 / vende lo ultimo que le quedaba / FABRICA DEAUTOS",
+   "zona": "arriba"
+  },
+  {
+   "desde": 272.5,
+   "hasta": 272.5,
+   "texto": "ultimo que le / quedaba, / 1974 / vende lo ultimo que le quedaba / FABRICA DEAUTOS",
+   "zona": "arriba"
+  },
+  {
+   "desde": 273.0,
+   "hasta": 273.0,
+   "texto": "FABRICA DE AUTOS",
+   "zona": "centro"
+  },
+  {
+   "desde": 273.5,
+   "hasta": 273.5,
+   "texto": "alejopara / Se aleja para siempre / de los autos con su nombre / FABRICA DEAUTOS",
+   "zona": "arriba"
+  },
+  {
+   "desde": 274.0,
+   "hasta": 274.0,
+   "texto": "alejo para siempre de / los / Se aleja para siempre / de los autos con su nombre / FABRICA DE AUTOS",
+   "zona": "arriba"
+  },
+  {
+   "desde": 274.5,
+   "hasta": 274.5,
+   "texto": "autos con su / Se aleja para siempre / de los autos con su nombre / FABRICA DEAUTOS",
+   "zona": "arriba"
+  },
+  {
+   "desde": 275.0,
+   "hasta": 275.0,
+   "texto": "autos con su nombre. / Se aleja para siempre / de losautos con su nombre / FABRICA DEAUTOS",
+   "zona": "arriba"
+  },
+  {
+   "desde": 275.5,
+   "hasta": 275.5,
+   "texto": "Se retiro a",
+   "zona": "arriba"
+  },
+  {
+   "desde": 276.0,
+   "hasta": 276.0,
+   "texto": "Se retiro a una finca / junto",
+   "zona": "arriba"
+  },
+  {
+   "desde": 276.5,
+   "hasta": 276.5,
+   "texto": "a un lago, / Una finca junto a un lago / enUmbria,Italia",
+   "zona": "arriba"
+  },
+  {
+   "desde": 277.0,
+   "hasta": 277.0,
+   "texto": "a un lago, y alli / Una finca junto a un lago / enUmbria,Italia",
+   "zona": "arriba"
+  },
+  {
+   "desde": 277.5,
+   "hasta": 277.5,
+   "texto": "sus ultimos / Una finca junto a un lago / enUmbria,Italia",
+   "zona": "arriba"
+  },
+  {
+   "desde": 278.0,
+   "hasta": 278.0,
+   "texto": "sus ultimos anos / Una finca junto a un lago / enUmbria,Italia",
+   "zona": "arriba"
+  },
+  {
+   "desde": 278.5,
+   "hasta": 278.5,
+   "texto": "vino, / Su propio vino / con sus uvas",
+   "zona": "arriba"
+  },
+  {
+   "desde": 279.0,
+   "hasta": 279.0,
+   "texto": "vino, con las uvas, / Su propio vino / con sus uvas",
+   "zona": "arriba"
+  },
+  {
+   "desde": 279.5,
+   "hasta": 279.5,
+   "texto": "vino, con las uvas, / como sus",
+   "zona": "arriba"
+  },
+  {
+   "desde": 280.0,
+   "hasta": 280.0,
+   "texto": "padres. / Como sus padres",
+   "zona": "arriba"
+  },
+  {
+   "desde": 280.5,
+   "hasta": 280.5,
+   "texto": "Hoy. / Hoy / de los autos mas deseados del mundo",
+   "zona": "arriba"
+  },
+  {
+   "desde": 281.0,
+   "hasta": 281.0,
+   "texto": "Hoy, Lamborghini / Hoy / de los autos mas deseados del mundo",
+   "zona": "arriba"
+  },
+  {
+   "desde": 281.5,
+   "hasta": 281.5,
+   "texto": "algunos / Hoy / de los autos mas deseados del mundo",
+   "zona": "arriba"
+  },
+  {
+   "desde": 282.0,
+   "hasta": 282.0,
+   "texto": "algunos de los autos / Hoy / de los autos mas deseados del mundo",
+   "zona": "arriba"
+  },
+  {
+   "desde": 282.5,
+   "hasta": 282.5,
+   "texto": "deseados / Hoy / de los autos mas deseados del mundo",
+   "zona": "arriba"
+  },
+  {
+   "desde": 283.0,
+   "hasta": 283.0,
+   "texto": "deseados delmundo, / Hoy / de los autos mas deseados del mundo",
+   "zona": "arriba"
+  },
+  {
+   "desde": 283.5,
+   "hasta": 283.5,
+   "texto": "deseadosdel mundo, / y sigue / Hoy / de los autos mas deseados del mundo",
+   "zona": "arriba"
+  },
+  {
+   "desde": 284.0,
+   "hasta": 284.0,
+   "texto": "siendoel / Hoy / de los autos mas deseados del mundo",
+   "zona": "arriba"
+  },
+  {
+   "desde": 284.5,
+   "hasta": 284.5,
+   "texto": "siendo el granrival / Rivales / hasta hoy",
+   "zona": "arriba"
+  },
+  {
+   "desde": 285.0,
+   "hasta": 285.0,
+   "texto": "Ferrari. / Rivales / hasta hoy",
+   "zona": "arriba"
+  },
+  {
+   "desde": 285.5,
+   "hasta": 285.5,
+   "texto": "Y todo empez6",
+   "zona": "arriba"
+  },
+  {
+   "desde": 286.0,
+   "hasta": 286.0,
+   "texto": "Y todo empezo por",
+   "zona": "arriba"
+  },
+  {
+   "desde": 286.5,
+   "hasta": 286.5,
+   "texto": "Y todo empezo por / unembrague / II",
+   "zona": "arriba"
+  },
+  {
+   "desde": 287.0,
+   "hasta": 287.5,
+   "texto": "de tractor.",
+   "zona": "arriba"
+  }
+ ],
+ "primer_texto_s": 0.0,
+ "texto_gancho": "Lamborghini | Lamborghini existe | Lamborghini existe / porque | Lamborghini existe / porque Enzo / Enzo Ferrari / Maranello,Italia | Ferrari le / Enzo Ferrari / Maranello,Italia | Ferrari le dijo a un / hombre / Enzo Ferrari / Maranello,Italia",
+ "palabras_texto_gancho": 27,
+ "pct_tiempo_con_texto": 100,
+ "habla": {
+  "hay_voz": true,
+  "primera_palabra_s": 0.0,
+  "palabras": 1031,
+  "palabras_por_seg": 3.59,
+  "palabras_por_seg_hablando": 4.1,
+  "palabras_primeros_3s": 12,
+  "frase_primeros_3s": "La hamburguina existe porque Enzo Ferrari le dijo a un hombre que"
+ },
+ "volumen": {
+  "integrado_lufs": -8.2,
+  "por_segundo": [
+   -40.4,
+   -9.4,
+   -7.1,
+   -7.2,
+   -12.3,
+   -7.6,
+   -7.8,
+   -10.1,
+   -8.0,
+   -10.7,
+   -8.0,
+   -9.0,
+   -8.6,
+   -8.4,
+   -8.4,
+   -7.1,
+   -7.5,
+   -9.0,
+   -8.2,
+   -7.3,
+   -10.3,
+   -7.7,
+   -10.4,
+   -9.7,
+   -7.8,
+   -8.7,
+   -8.4,
+   -10.1,
+   -7.4,
+   -7.5,
+   -9.1,
+   -8.7,
+   -8.1,
+   -10.1,
+   -7.8,
+   -10.2,
+   -6.9,
+   -10.4,
+   -8.8,
+   -8.9,
+   -8.5,
+   -9.1,
+   -8.1,
+   -8.0,
+   -10.5,
+   -10.1,
+   -9.0,
+   -10.2,
+   -10.9,
+   -8.0,
+   -9.6,
+   -8.1,
+   -8.1,
+   -7.9,
+   -7.7,
+   -8.8,
+   -9.6,
+   -9.7,
+   -9.1,
+   -9.4,
+   -8.0,
+   -9.1,
+   -8.1,
+   -6.8,
+   -7.5,
+   -9.7,
+   -9.4,
+   -8.5,
+   -9.1,
+   -10.4,
+   -10.1,
+   -9.7,
+   -8.2,
+   -10.1,
+   -7.4,
+   -8.5,
+   -10.6,
+   -8.3,
+   -7.2,
+   -9.9,
+   -8.3,
+   -10.0,
+   -10.1,
+   -8.0,
+   -10.2,
+   -7.2,
+   -9.0,
+   -7.3,
+   -7.4,
+   -8.6,
+   -9.9,
+   -8.4,
+   -8.6,
+   -9.4,
+   -8.5,
+   -9.8,
+   -7.1,
+   -8.0,
+   -10.4,
+   -8.8,
+   -8.2,
+   -8.8,
+   -7.9,
+   -10.3,
+   -8.3,
+   -8.8,
+   -7.2,
+   -9.0,
+   -10.3,
+   -9.2,
+   -8.6,
+   -9.7,
+   -7.2,
+   -9.8,
+   -7.2,
+   -10.8,
+   -8.7,
+   -8.4,
+   -10.9,
+   -8.1,
+   -6.6,
+   -9.7,
+   -7.7,
+   -10.2,
+   -7.5,
+   -8.9,
+   -8.6,
+   -10.8,
+   -7.5,
+   -8.3,
+   -9.3,
+   -8.8,
+   -8.1,
+   -7.8,
+   -8.7,
+   -8.3,
+   -8.5,
+   -8.4,
+   -9.5,
+   -9.2,
+   -6.9,
+   -10.2,
+   -6.7,
+   -6.0,
+   -11.1,
+   -8.5,
+   -8.2,
+   -7.9,
+   -7.9,
+   -7.4,
+   -11.0,
+   -7.2,
+   -9.1,
+   -7.8,
+   -8.1,
+   -7.5,
+   -8.0,
+   -9.8,
+   -7.8,
+   -8.4,
+   -6.4,
+   -9.9,
+   -7.8,
+   -6.9,
+   -7.7,
+   -7.3,
+   -9.3,
+   -8.4,
+   -9.3,
+   -8.7,
+   -7.0,
+   -9.8,
+   -7.4,
+   -8.3,
+   -8.0,
+   -9.6,
+   -8.2,
+   -9.0,
+   -9.2,
+   -9.9,
+   -9.2,
+   -9.6,
+   -7.6,
+   -10.5,
+   -7.8,
+   -8.4,
+   -8.7,
+   -8.3,
+   -8.4,
+   -8.9,
+   -8.1,
+   -7.8,
+   -10.3,
+   -8.3,
+   -7.2,
+   -8.7,
+   -8.4,
+   -9.1,
+   -6.9,
+   -9.1,
+   -8.4,
+   -7.3,
+   -7.2,
+   -7.4,
+   -6.9,
+   -7.0,
+   -8.4,
+   -7.5,
+   -7.5,
+   -7.0,
+   -9.3,
+   -7.6,
+   -7.8,
+   -9.2,
+   -8.7,
+   -7.7,
+   -10.0,
+   -10.1,
+   -10.5,
+   -7.4,
+   -9.6,
+   -9.4,
+   -6.6,
+   -7.8,
+   -7.3,
+   -9.2,
+   -8.6,
+   -8.2,
+   -8.5,
+   -8.9,
+   -9.1,
+   -8.7,
+   -7.3,
+   -9.1,
+   -10.0,
+   -9.0,
+   -7.4,
+   -9.1,
+   -8.4,
+   -8.5,
+   -8.9,
+   -7.2,
+   -9.2,
+   -6.3,
+   -11.5,
+   -7.0,
+   -7.4,
+   -8.0,
+   -10.4,
+   -8.6,
+   -7.4,
+   -10.7,
+   -8.0,
+   -7.3,
+   -9.4,
+   -7.5,
+   -11.5,
+   -7.0,
+   -7.3,
+   -6.3,
+   -12.1,
+   -8.4,
+   -8.8,
+   -8.6,
+   -8.7,
+   -11.1,
+   -8.5,
+   -8.2,
+   -6.3,
+   -11.7,
+   -7.9,
+   -9.4,
+   -6.5,
+   -9.7,
+   -8.6,
+   -9.4,
+   -7.8,
+   -8.9,
+   -7.5,
+   -9.7,
+   -12.3,
+   -7.5,
+   -6.7,
+   -8.9,
+   -6.9,
+   -10.3,
+   -7.4,
+   -14.7
+  ],
+  "silencios": []
+ }
+}

@@ -1,0 +1,237 @@
+{
+ "id": "vmxyhlciy7",
+ "url": "https://vm.tiktok.com/YGWntK75P/",
+ "tiktok_id": "7631655326802103574",
+ "titulo": "Este hombre ha caminado alrededor del mundo durante 27 años. #karlbushby #hull #reinounido",
+ "cuenta": "@mundocompacto20",
+ "duracion": 108.0,
+ "ancho": 1080,
+ "alto": 1920,
+ "frames": 363,
+ "paso": 0.3,
+ "hojas": [
+  {
+   "file": "hoja-01.jpg",
+   "desde": 0.0,
+   "hasta": 4.5
+  },
+  {
+   "file": "hoja-02.jpg",
+   "desde": 4.8,
+   "hasta": 9.3
+  },
+  {
+   "file": "hoja-03.jpg",
+   "desde": 9.6,
+   "hasta": 14.1
+  },
+  {
+   "file": "hoja-04.jpg",
+   "desde": 14.4,
+   "hasta": 18.9
+  },
+  {
+   "file": "hoja-05.jpg",
+   "desde": 19.2,
+   "hasta": 23.7
+  },
+  {
+   "file": "hoja-06.jpg",
+   "desde": 24.0,
+   "hasta": 28.5
+  },
+  {
+   "file": "hoja-07.jpg",
+   "desde": 28.8,
+   "hasta": 33.3
+  },
+  {
+   "file": "hoja-08.jpg",
+   "desde": 33.6,
+   "hasta": 38.1
+  },
+  {
+   "file": "hoja-09.jpg",
+   "desde": 38.4,
+   "hasta": 42.9
+  },
+  {
+   "file": "hoja-10.jpg",
+   "desde": 43.2,
+   "hasta": 47.7
+  },
+  {
+   "file": "hoja-11.jpg",
+   "desde": 48.0,
+   "hasta": 52.5
+  },
+  {
+   "file": "hoja-12.jpg",
+   "desde": 52.8,
+   "hasta": 57.3
+  },
+  {
+   "file": "hoja-13.jpg",
+   "desde": 57.6,
+   "hasta": 62.1
+  },
+  {
+   "file": "hoja-14.jpg",
+   "desde": 62.4,
+   "hasta": 66.9
+  },
+  {
+   "file": "hoja-15.jpg",
+   "desde": 67.2,
+   "hasta": 71.7
+  },
+  {
+   "file": "hoja-16.jpg",
+   "desde": 72.0,
+   "hasta": 76.5
+  },
+  {
+   "file": "hoja-17.jpg",
+   "desde": 76.8,
+   "hasta": 81.3
+  },
+  {
+   "file": "hoja-18.jpg",
+   "desde": 81.6,
+   "hasta": 86.1
+  },
+  {
+   "file": "hoja-19.jpg",
+   "desde": 86.4,
+   "hasta": 90.9
+  },
+  {
+   "file": "hoja-20.jpg",
+   "desde": 91.2,
+   "hasta": 95.7
+  },
+  {
+   "file": "hoja-21.jpg",
+   "desde": 96.0,
+   "hasta": 100.5
+  },
+  {
+   "file": "hoja-22.jpg",
+   "desde": 100.8,
+   "hasta": 105.3
+  },
+  {
+   "file": "hoja-23.jpg",
+   "desde": 105.6,
+   "hasta": 108.6
+  }
+ ],
+ "portada": "portada.jpg",
+ "m": {
+  "vistas": 3200000,
+  "likes": 61400,
+  "coment": 924,
+  "compart": 6120,
+  "guard": 6043
+ },
+ "audio": {
+  "url": "https://vm.tiktok.com/YGWntK75P/",
+  "idioma": "es",
+  "modelo": "small",
+  "texto": "Este hombre ha caminado durante 27 años para convertirse en la única persona en la historia en dar la vuelta al mundo sin utilizar ningún medio de transporte. Se trata de Carl Bushby, quien caminó desde Chile hasta Hull, Reino Unido. Él partió desde Punta Arenas, Chile, en 1998. Caminó a través de los países de Sudamérica para adentrarse en la selva más peligrosa del mundo, el Tapón del Darien. Afortunadamente logró superarlo y continuó hacia Centroamérica y países como México, Estados Unidos y Canadá. En 2006 cruzó a Alaska y llegó al estrecho de Bering. Esta fue la parte más difícil ya que es Mar. Carl Bushby esperó hasta el invierno, cuando el mar se congela para poder seguir caminando. Cruzó este estrecho en más de 20 días y oficialmente entró en territorio ruso. Después fue arrestado y deportado en Rusia por entrar ilegalmente. Cinco años después, Rusia le permitió continuar el viaje. Desde ahí comenzó a caminar a través de Siberia, con temperaturas que bajan hasta menos 60 grados Celsius. Luego llegó a Kazajistán y quedó atrapado en el Mar Caspio debido al COVID-19. Decidió nadar a través del Mar Caspio durante 31 días, utilizando solo un bote para descansar y dormir durante el día para llegar a Servayan y después Georgia. Actualmente está en Turquía. Carl solo tiene unos 3.000 kilómetros para llegar a Hall, Inglaterra. Ha pasado por los lugares más difíciles y peligrosos del mundo como la selva del Darien Gap, la cordillera de los Andes y el frío penetrante en Alaska, Siberia y el estrecho de Bering.",
+  "segmentos": [
+   {
+    "inicio": 0.0,
+    "fin": 9.7,
+    "texto": "Este hombre ha caminado durante 27 años para convertirse en la única persona en la historia en dar la vuelta al mundo sin utilizar ningún medio de transporte."
+   },
+   {
+    "inicio": 9.7,
+    "fin": 15.4,
+    "texto": "Se trata de Carl Bushby, quien caminó desde Chile hasta Hull, Reino Unido."
+   },
+   {
+    "inicio": 15.4,
+    "fin": 20.6,
+    "texto": "Él partió desde Punta Arenas, Chile, en 1998."
+   },
+   {
+    "inicio": 20.6,
+    "fin": 28.2,
+    "texto": "Caminó a través de los países de Sudamérica para adentrarse en la selva más peligrosa del mundo, el Tapón del Darien."
+   },
+   {
+    "inicio": 28.3,
+    "fin": 36.0,
+    "texto": "Afortunadamente logró superarlo y continuó hacia Centroamérica y países como México, Estados Unidos y Canadá."
+   },
+   {
+    "inicio": 36.0,
+    "fin": 40.2,
+    "texto": "En 2006 cruzó a Alaska y llegó al estrecho de Bering."
+   },
+   {
+    "inicio": 40.2,
+    "fin": 43.2,
+    "texto": "Esta fue la parte más difícil ya que es Mar."
+   },
+   {
+    "inicio": 43.2,
+    "fin": 48.8,
+    "texto": "Carl Bushby esperó hasta el invierno, cuando el mar se congela para poder seguir caminando."
+   },
+   {
+    "inicio": 48.8,
+    "fin": 53.8,
+    "texto": "Cruzó este estrecho en más de 20 días y oficialmente entró en territorio ruso."
+   },
+   {
+    "inicio": 53.8,
+    "fin": 58.1,
+    "texto": "Después fue arrestado y deportado en Rusia por entrar ilegalmente."
+   },
+   {
+    "inicio": 58.1,
+    "fin": 62.0,
+    "texto": "Cinco años después, Rusia le permitió continuar el viaje."
+   },
+   {
+    "inicio": 62.0,
+    "fin": 69.8,
+    "texto": "Desde ahí comenzó a caminar a través de Siberia, con temperaturas que bajan hasta menos 60 grados Celsius."
+   },
+   {
+    "inicio": 69.8,
+    "fin": 76.4,
+    "texto": "Luego llegó a Kazajistán y quedó atrapado en el Mar Caspio debido al COVID-19."
+   },
+   {
+    "inicio": 76.4,
+    "fin": 80.1,
+    "texto": "Decidió nadar a través del Mar Caspio durante 31 días,"
+   },
+   {
+    "inicio": 80.1,
+    "fin": 87.5,
+    "texto": "utilizando solo un bote para descansar y dormir durante el día para llegar a Servayan y después Georgia."
+   },
+   {
+    "inicio": 87.5,
+    "fin": 95.1,
+    "texto": "Actualmente está en Turquía. Carl solo tiene unos 3.000 kilómetros para llegar a Hall, Inglaterra."
+   },
+   {
+    "inicio": 95.1,
+    "fin": 101.7,
+    "texto": "Ha pasado por los lugares más difíciles y peligrosos del mundo como la selva del Darien Gap,"
+   },
+   {
+    "inicio": 101.7,
+    "fin": 108.8,
+    "texto": "la cordillera de los Andes y el frío penetrante en Alaska, Siberia y el estrecho de Bering."
+   }
+  ],
+  "descripcion": "Este hombre ha caminado alrededor del mundo durante 27 años. #karlbushby #hull #reinounido ",
+  "musica": "original sound – mundocompacto20"
+ }
+}

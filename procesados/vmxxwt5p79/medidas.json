@@ -1,0 +1,1750 @@
+{
+ "cortes": [
+  1.0,
+  5.84,
+  10.11,
+  11.91,
+  13.51,
+  18.62,
+  20.42,
+  22.02,
+  22.39,
+  22.86,
+  23.29,
+  23.79,
+  24.22,
+  24.66,
+  25.23,
+  26.26,
+  26.63,
+  27.59,
+  29.03,
+  29.96,
+  30.56,
+  32.67,
+  34.6,
+  38.87,
+  45.58,
+  52.05,
+  55.59,
+  61.56,
+  64.86,
+  66.37,
+  74.11,
+  82.32,
+  90.16,
+  95.26,
+  103.04,
+  112.15,
+  117.28,
+  119.72,
+  125.89,
+  131.53,
+  138.41,
+  143.94,
+  147.41,
+  150.32,
+  153.65,
+  158.19,
+  163.46,
+  174.81,
+  177.38,
+  181.21,
+  185.52,
+  189.52,
+  200.33,
+  209.01,
+  215.58,
+  227.59,
+  234.93,
+  238.47
+ ],
+ "n_cortes": 58,
+ "primer_corte_s": 1.0,
+ "cortes_por_10s": 2.44,
+ "plano_medio_s": 4.03,
+ "plano_mas_largo_s": 12.01,
+ "texto_pantalla": [
+  {
+   "desde": 0.0,
+   "hasta": 0.5,
+   "texto": "EPOR QUE SALEN / PIEDRASENLA / VESiCULA?",
+   "zona": "arriba"
+  },
+  {
+   "desde": 1.0,
+   "hasta": 1.0,
+   "texto": "iPor que salen piedras / en la vesicula?",
+   "zona": "abajo"
+  },
+  {
+   "desde": 1.5,
+   "hasta": 5.5,
+   "texto": "EPor que salen piedras / en la vesicula?",
+   "zona": "abajo"
+  },
+  {
+   "desde": 6.0,
+   "hasta": 6.0,
+   "texto": "Por que salen piedras / en la vesicula?",
+   "zona": "abajo"
+  },
+  {
+   "desde": 6.5,
+   "hasta": 9.5,
+   "texto": "EPor qué salen piedras / en la vesicula?",
+   "zona": "abajo"
+  },
+  {
+   "desde": 10.0,
+   "hasta": 10.0,
+   "texto": "TE DAN UN DOLOR / QUENO TEDEJA NI",
+   "zona": "abajo"
+  },
+  {
+   "desde": 10.5,
+   "hasta": 11.0,
+   "texto": "TE DAN UN DOLOR / QUE NO TE DEJA NI",
+   "zona": "abajo"
+  },
+  {
+   "desde": 11.5,
+   "hasta": 11.5,
+   "texto": "TE DAN UN DOLOR / QUENO TEDEJA NI",
+   "zona": "abajo"
+  },
+  {
+   "desde": 12.0,
+   "hasta": 13.5,
+   "texto": "PARARTE DE LA CAMA.",
+   "zona": "abajo"
+  },
+  {
+   "desde": 14.0,
+   "hasta": 14.0,
+   "texto": "YLOPEOR",
+   "zona": "centro"
+  },
+  {
+   "desde": 14.5,
+   "hasta": 14.5,
+   "texto": "ES QUE ESE PROBLEMA / PUEDEESTAR",
+   "zona": "centro"
+  },
+  {
+   "desde": 15.0,
+   "hasta": 15.0,
+   "texto": "ES QUE ESE PROBLEMA / PUEDE ESTAR",
+   "zona": "centro"
+  },
+  {
+   "desde": 15.5,
+   "hasta": 15.5,
+   "texto": "ES QUE ESE PROBLEMA / PUEDEESTAR",
+   "zona": "centro"
+  },
+  {
+   "desde": 16.0,
+   "hasta": 16.5,
+   "texto": "ES QUE ESE PROBLEMA / PUEDE ESTAR",
+   "zona": "centro"
+  },
+  {
+   "desde": 17.0,
+   "hasta": 18.0,
+   "texto": "DENTRODETI / EN ESTE MOMENTO.",
+   "zona": "centro"
+  },
+  {
+   "desde": 18.5,
+   "hasta": 18.5,
+   "texto": "DENTRO DETI / ENESTEMOMENTO.",
+   "zona": "centro"
+  },
+  {
+   "desde": 19.0,
+   "hasta": 19.0,
+   "texto": "DENTRODETI / EN ESTE MOMENTO.",
+   "zona": "centro"
+  },
+  {
+   "desde": 19.5,
+   "hasta": 20.0,
+   "texto": "Y TUNO LOSABES.",
+   "zona": "abajo"
+  },
+  {
+   "desde": 20.5,
+   "hasta": 20.5,
+   "texto": "YTU NO LO SABES.",
+   "zona": "abajo"
+  },
+  {
+   "desde": 21.0,
+   "hasta": 21.5,
+   "texto": "Y TU NO LO SABES",
+   "zona": "abajo"
+  },
+  {
+   "desde": 22.0,
+   "hasta": 22.0,
+   "texto": "EXCIPO / Y TU NO LO SABES.",
+   "zona": "centro"
+  },
+  {
+   "desde": 22.5,
+   "hasta": 22.5,
+   "texto": "SI COMES FRITURAS / VARIASVECES",
+   "zona": "abajo"
+  },
+  {
+   "desde": 23.0,
+   "hasta": 24.0,
+   "texto": "SICOMESFRITURAS / VARIASVECES",
+   "zona": "abajo"
+  },
+  {
+   "desde": 24.5,
+   "hasta": 25.0,
+   "texto": "POR SEMANA,",
+   "zona": "abajo"
+  },
+  {
+   "desde": 25.5,
+   "hasta": 26.0,
+   "texto": "SI TE ENCANTAN / LOS TACOS,",
+   "zona": "abajo"
+  },
+  {
+   "desde": 26.5,
+   "hasta": 27.0,
+   "texto": "SITE ENCANTAN / LOS TACOS,",
+   "zona": "abajo"
+  },
+  {
+   "desde": 27.5,
+   "hasta": 27.5,
+   "texto": "LA COMIDA GRASOSA, / LOS ANTOJITOS,",
+   "zona": "abajo"
+  },
+  {
+   "desde": 28.0,
+   "hasta": 28.5,
+   "texto": "LA COMIDA GRASOSA, / LOSANTOJITOS,",
+   "zona": "abajo"
+  },
+  {
+   "desde": 29.0,
+   "hasta": 29.0,
+   "texto": "LA COMIDA GRASOSA / LOS ANTOJITOS,",
+   "zona": "abajo"
+  },
+  {
+   "desde": 29.5,
+   "hasta": 30.0,
+   "texto": "LA COMIDA GRASOSA, / LOSANTOJITOS,",
+   "zona": "abajo"
+  },
+  {
+   "desde": 30.5,
+   "hasta": 32.0,
+   "texto": "SICASI NO TOMAS / AGUA,",
+   "zona": "abajo"
+  },
+  {
+   "desde": 32.5,
+   "hasta": 34.0,
+   "texto": "SI PASAS HORAS / SENTADO,",
+   "zona": "abajo"
+  },
+  {
+   "desde": 34.5,
+   "hasta": 36.0,
+   "texto": "ENTONCES / TUVESICULA",
+   "zona": "centro"
+  },
+  {
+   "desde": 36.5,
+   "hasta": 38.0,
+   "texto": "YAESTA / TRABAJANDO DE MAS.",
+   "zona": "centro"
+  },
+  {
+   "desde": 39.0,
+   "hasta": 40.0,
+   "texto": "IMAGINATE ESTO.",
+   "zona": "centro"
+  },
+  {
+   "desde": 40.5,
+   "hasta": 41.0,
+   "texto": "LA VESICULA",
+   "zona": "centro"
+  },
+  {
+   "desde": 41.5,
+   "hasta": 41.5,
+   "texto": "ES COMO",
+   "zona": "centro"
+  },
+  {
+   "desde": 42.0,
+   "hasta": 42.5,
+   "texto": "UNA BOLSA PEQUENA",
+   "zona": "centro"
+  },
+  {
+   "desde": 43.0,
+   "hasta": 45.0,
+   "texto": "QUE TIENES ABAJO / DE TU HIGADO.",
+   "zona": "centro"
+  },
+  {
+   "desde": 45.5,
+   "hasta": 45.5,
+   "texto": "QUE TIENES ABAJO / DE TUHIGADO.",
+   "zona": "centro"
+  },
+  {
+   "desde": 46.0,
+   "hasta": 46.0,
+   "texto": "ESA BOLSA",
+   "zona": "centro"
+  },
+  {
+   "desde": 46.5,
+   "hasta": 47.5,
+   "texto": "GUARDA / UN JUGO ESPECIAL",
+   "zona": "centro"
+  },
+  {
+   "desde": 48.0,
+   "hasta": 48.0,
+   "texto": "QUE ELCUERPO USA",
+   "zona": "centro"
+  },
+  {
+   "desde": 48.5,
+   "hasta": 48.5,
+   "texto": "QUEELCUERPOUSA",
+   "zona": "centro"
+  },
+  {
+   "desde": 49.0,
+   "hasta": 51.5,
+   "texto": "PARA DESHACER LA / GRASA DELA COMIDA",
+   "zona": "centro"
+  },
+  {
+   "desde": 52.0,
+   "hasta": 52.0,
+   "texto": "COMOSI",
+   "zona": "centro"
+  },
+  {
+   "desde": 52.5,
+   "hasta": 54.0,
+   "texto": "FUERA UN JABON / PARA LIMPIAR",
+   "zona": "centro"
+  },
+  {
+   "desde": 54.5,
+   "hasta": 55.5,
+   "texto": "UN PLATO SUCIO.",
+   "zona": "centro"
+  },
+  {
+   "desde": 56.0,
+   "hasta": 56.0,
+   "texto": "ELPROBLEMA ES QUE",
+   "zona": "centro"
+  },
+  {
+   "desde": 56.5,
+   "hasta": 57.0,
+   "texto": "SITODOS",
+   "zona": "centro"
+  },
+  {
+   "desde": 57.5,
+   "hasta": 58.0,
+   "texto": "LOS DIAS COMES",
+   "zona": "centro"
+  },
+  {
+   "desde": 58.5,
+   "hasta": 58.5,
+   "texto": "GRASA AZUCARES Y / COMIDA PESADA,",
+   "zona": "centro"
+  },
+  {
+   "desde": 59.0,
+   "hasta": 59.0,
+   "texto": "GRASA,AZUCARESY / COMIDA PESADA",
+   "zona": "centro"
+  },
+  {
+   "desde": 59.5,
+   "hasta": 59.5,
+   "texto": "GRASA,AZUCARES Y / COMIDA PESADA",
+   "zona": "centro"
+  },
+  {
+   "desde": 60.0,
+   "hasta": 61.0,
+   "texto": "GRASA, AZUCARES Y / COMIDA PESADA",
+   "zona": "centro"
+  },
+  {
+   "desde": 61.5,
+   "hasta": 63.0,
+   "texto": "ESE JUGO EMPIEZA / A PONERSE ESPESO",
+   "zona": "centro"
+  },
+  {
+   "desde": 63.5,
+   "hasta": 64.5,
+   "texto": "ESEJUGO EMPIEZA / A PONERSE ESPESO",
+   "zona": "centro"
+  },
+  {
+   "desde": 65.0,
+   "hasta": 65.0,
+   "texto": "COMO SIFUERA LODO.",
+   "zona": "centro"
+  },
+  {
+   "desde": 65.5,
+   "hasta": 65.5,
+   "texto": "COMO SI FUERA LODO.",
+   "zona": "centro"
+  },
+  {
+   "desde": 66.0,
+   "hasta": 66.0,
+   "texto": "COMO SIFUERA LODO.",
+   "zona": "centro"
+  },
+  {
+   "desde": 66.5,
+   "hasta": 66.5,
+   "texto": "Y ESE LODO SE QUEDA / AHI,SEJUNTAY",
+   "zona": "centro"
+  },
+  {
+   "desde": 67.0,
+   "hasta": 67.0,
+   "texto": "Y ESE LODO SE QUEDA / AHI,SE JUNTAY",
+   "zona": "centro"
+  },
+  {
+   "desde": 67.5,
+   "hasta": 68.5,
+   "texto": "YESE LODO SEQUEDA / AHI,SEJUNTAY",
+   "zona": "centro"
+  },
+  {
+   "desde": 69.0,
+   "hasta": 69.0,
+   "texto": "Y ESE LODO SEQUEDA / AHL,SE JUNTAY",
+   "zona": "centro"
+  },
+  {
+   "desde": 69.5,
+   "hasta": 69.5,
+   "texto": "Y ESE LODO SEQUEDA / AHI,SE JUNTAY",
+   "zona": "centro"
+  },
+  {
+   "desde": 70.0,
+   "hasta": 70.0,
+   "texto": "POCOA POCO / SEENDURECE",
+   "zona": "centro"
+  },
+  {
+   "desde": 70.5,
+   "hasta": 71.5,
+   "texto": "POCO A POCO / SE ENDURECE",
+   "zona": "centro"
+  },
+  {
+   "desde": 72.0,
+   "hasta": 73.5,
+   "texto": "HASTA FORMAR / PIEDRAS.",
+   "zona": "centro"
+  },
+  {
+   "desde": 74.0,
+   "hasta": 75.0,
+   "texto": "PIEDRAS / QUEPUEDEN ESTAR",
+   "zona": "centro"
+  },
+  {
+   "desde": 75.5,
+   "hasta": 77.0,
+   "texto": "DENTRODETI, / SINAVISAR,",
+   "zona": "centro"
+  },
+  {
+   "desde": 77.5,
+   "hasta": 77.5,
+   "texto": "DENTRODETI, / SIN AVISAR,",
+   "zona": "centro"
+  },
+  {
+   "desde": 78.0,
+   "hasta": 79.5,
+   "texto": "SIN DAR SENALES, / SINSINTOMAS,",
+   "zona": "centro"
+  },
+  {
+   "desde": 80.0,
+   "hasta": 80.0,
+   "texto": "SIN QUE NUNCA / SIENTAS NADA.",
+   "zona": "centro"
+  },
+  {
+   "desde": 80.5,
+   "hasta": 80.5,
+   "texto": "SIN QUENUNCA / SIENTAS NADA.",
+   "zona": "centro"
+  },
+  {
+   "desde": 81.0,
+   "hasta": 82.0,
+   "texto": "SIN QUE NUNCA / SIENTAS NADA.",
+   "zona": "centro"
+  },
+  {
+   "desde": 82.5,
+   "hasta": 83.5,
+   "texto": "HASTA QUE UN DIA / Vesiculabiliar / Conducto / biliar / comun",
+   "zona": "abajo"
+  },
+  {
+   "desde": 84.0,
+   "hasta": 84.0,
+   "texto": "UNA DE ESAS PIEDRAS / INTENTA SALIRPOR / Vesiculabiliar / Conducto / biliar / comun",
+   "zona": "abajo"
+  },
+  {
+   "desde": 84.5,
+   "hasta": 84.5,
+   "texto": "UNA DE ESAS PIEDRAS / INTENTA SALIR POR / Vesiculabiliar / Conducto / biliar / comun",
+   "zona": "abajo"
+  },
+  {
+   "desde": 85.0,
+   "hasta": 85.0,
+   "texto": "UNA DE ESAS PIEDRAS / INTENTASALIRPOR / Vesiculabiliar / Conducto / biliar / comun",
+   "zona": "abajo"
+  },
+  {
+   "desde": 85.5,
+   "hasta": 86.0,
+   "texto": "UNA DE ESAS PIEDRAS / INTENTA SALIR POR / Vesiculabiliar / Conducto / biliar / comun",
+   "zona": "abajo"
+  },
+  {
+   "desde": 86.5,
+   "hasta": 88.0,
+   "texto": "UN TUBITO / MUY DELGADO, / Vesiculabiliar / Conducto / biliar / comun",
+   "zona": "abajo"
+  },
+  {
+   "desde": 88.5,
+   "hasta": 88.5,
+   "texto": "MAS DELGADO / QUE UN POPOTE. / Vesiculabiliar / Conducto / biliar / comun",
+   "zona": "abajo"
+  },
+  {
+   "desde": 89.0,
+   "hasta": 89.0,
+   "texto": "MAS DELGADO / QUE UN POPOTE. / Vesicula biliar / Conducto / biliar / comun",
+   "zona": "abajo"
+  },
+  {
+   "desde": 89.5,
+   "hasta": 89.5,
+   "texto": "MAS DELGADO / QUE UN POPOTE. / Vesiculabiliar / Conducto / biliar / comun",
+   "zona": "abajo"
+  },
+  {
+   "desde": 90.0,
+   "hasta": 92.0,
+   "texto": "PERO SILA PIEDRA / YA CRECIO MAS",
+   "zona": "centro"
+  },
+  {
+   "desde": 92.5,
+   "hasta": 93.0,
+   "texto": "QUE LOQUEMIDE",
+   "zona": "centro"
+  },
+  {
+   "desde": 93.5,
+   "hasta": 95.0,
+   "texto": "ELPOPOTE, / GQUE PASA?",
+   "zona": "centro"
+  },
+  {
+   "desde": 95.5,
+   "hasta": 96.5,
+   "texto": "LA PIEDRA / SE QUEDAATORADA",
+   "zona": "centro"
+  },
+  {
+   "desde": 97.0,
+   "hasta": 97.0,
+   "texto": "LA PIEDRA / SE QUEDA ATORADA",
+   "zona": "centro"
+  },
+  {
+   "desde": 97.5,
+   "hasta": 98.5,
+   "texto": "YCUANDOSEATORA",
+   "zona": "centro"
+  },
+  {
+   "desde": 99.0,
+   "hasta": 100.0,
+   "texto": "EL JUGOQUE ESTABA / ENLAVESICULA",
+   "zona": "centro"
+  },
+  {
+   "desde": 100.5,
+   "hasta": 100.5,
+   "texto": "EL JUGOQUEESTABA / ENLAVESICULA",
+   "zona": "centro"
+  },
+  {
+   "desde": 101.0,
+   "hasta": 101.0,
+   "texto": "EL JUGOQUE ESTABA / ENLAVESICULA",
+   "zona": "centro"
+  },
+  {
+   "desde": 101.5,
+   "hasta": 102.0,
+   "texto": "YA NOPUEDESALIR",
+   "zona": "centro"
+  },
+  {
+   "desde": 102.5,
+   "hasta": 102.5,
+   "texto": "YA NO PUEDESALIR",
+   "zona": "centro"
+  },
+  {
+   "desde": 103.0,
+   "hasta": 103.0,
+   "texto": "YA'NO PUEDE SALIR",
+   "zona": "centro"
+  },
+  {
+   "desde": 103.5,
+   "hasta": 103.5,
+   "texto": "ESEJUGO",
+   "zona": "centro"
+  },
+  {
+   "desde": 104.0,
+   "hasta": 105.0,
+   "texto": "SE EMPIEZA / A ACUMULAR,",
+   "zona": "centro"
+  },
+  {
+   "desde": 105.5,
+   "hasta": 107.5,
+   "texto": "LA PRESION CRECE / YCRECE.",
+   "zona": "centro"
+  },
+  {
+   "desde": 108.0,
+   "hasta": 108.5,
+   "texto": "LAVESICULA",
+   "zona": "centro"
+  },
+  {
+   "desde": 109.0,
+   "hasta": 109.5,
+   "texto": "SE INFLA / COMO UN GLOBO",
+   "zona": "centro"
+  },
+  {
+   "desde": 110.0,
+   "hasta": 110.0,
+   "texto": "SEINFLA / COMO UN GLOBO",
+   "zona": "centro"
+  },
+  {
+   "desde": 110.5,
+   "hasta": 111.5,
+   "texto": "A PUNTO DE / REVENTAR.",
+   "zona": "centro"
+  },
+  {
+   "desde": 112.0,
+   "hasta": 113.0,
+   "texto": "SI NO TE ATIENDES",
+   "zona": "centro"
+  },
+  {
+   "desde": 113.5,
+   "hasta": 113.5,
+   "texto": "LA VESICULA",
+   "zona": "centro"
+  },
+  {
+   "desde": 114.0,
+   "hasta": 114.0,
+   "texto": "LAVESICULA",
+   "zona": "centro"
+  },
+  {
+   "desde": 114.5,
+   "hasta": 114.5,
+   "texto": "PUEDE LLEGAR A",
+   "zona": "centro"
+  },
+  {
+   "desde": 115.0,
+   "hasta": 115.0,
+   "texto": "REVENTAR DENTRO / DETUCUERPO.",
+   "zona": "centro"
+  },
+  {
+   "desde": 115.5,
+   "hasta": 115.5,
+   "texto": "REVENTAR DENTRO / DE TUCUERPO.",
+   "zona": "centro"
+  },
+  {
+   "desde": 116.0,
+   "hasta": 117.0,
+   "texto": "REVENTAR DENTRO / DETUCUERPO.",
+   "zona": "centro"
+  },
+  {
+   "desde": 117.5,
+   "hasta": 118.5,
+   "texto": "GQUE PASA / SISE REVIENTA?",
+   "zona": "centro"
+  },
+  {
+   "desde": 119.0,
+   "hasta": 119.0,
+   "texto": "GQUE PASA / SISEREVIENTA?",
+   "zona": "centro"
+  },
+  {
+   "desde": 119.5,
+   "hasta": 119.5,
+   "texto": "GQUE PASA / SISE REVIENTA?",
+   "zona": "centro"
+  },
+  {
+   "desde": 120.0,
+   "hasta": 121.0,
+   "texto": "ESEJUGO / YBACTERIAS",
+   "zona": "abajo"
+  },
+  {
+   "desde": 121.5,
+   "hasta": 121.5,
+   "texto": "QUE CONTENIA",
+   "zona": "abajo"
+  },
+  {
+   "desde": 122.0,
+   "hasta": 123.0,
+   "texto": "LA VESICULA",
+   "zona": "abajo"
+  },
+  {
+   "desde": 123.5,
+   "hasta": 125.5,
+   "texto": "SE ESPARCEN DENTRO / DETUCUERPO.",
+   "zona": "abajo"
+  },
+  {
+   "desde": 126.0,
+   "hasta": 126.0,
+   "texto": "wwv / SE TEPUEDEN",
+   "zona": "centro"
+  },
+  {
+   "desde": 126.5,
+   "hasta": 126.5,
+   "texto": "www / INFECTAR / VARIAS PARTES",
+   "zona": "centro"
+  },
+  {
+   "desde": 127.0,
+   "hasta": 127.5,
+   "texto": "www / INFECTAR / VARIASPARTES",
+   "zona": "centro"
+  },
+  {
+   "desde": 128.0,
+   "hasta": 128.0,
+   "texto": "MMM / INFECTAR / VARIASPARTES",
+   "zona": "centro"
+  },
+  {
+   "desde": 128.5,
+   "hasta": 128.5,
+   "texto": "www. / YESO",
+   "zona": "centro"
+  },
+  {
+   "desde": 129.0,
+   "hasta": 129.5,
+   "texto": "www.k / SE PUEDE VOLVER / MUY GRAVE.",
+   "zona": "centro"
+  },
+  {
+   "desde": 130.0,
+   "hasta": 130.0,
+   "texto": "www.ke / SE PUEDE VOLVER / MUY GRAVE.",
+   "zona": "centro"
+  },
+  {
+   "desde": 130.5,
+   "hasta": 130.5,
+   "texto": "www.ke / SE PUEDE VOLVER / MUYGRAVE.",
+   "zona": "centro"
+  },
+  {
+   "desde": 131.0,
+   "hasta": 131.0,
+   "texto": "www.ker / SE PUEDE VOLVER / MUYGRAVE.",
+   "zona": "centro"
+  },
+  {
+   "desde": 131.5,
+   "hasta": 131.5,
+   "texto": "SE PUEDE VOLVER / MUY GRAVE.",
+   "zona": "abajo"
+  },
+  {
+   "desde": 132.0,
+   "hasta": 132.5,
+   "texto": "YSIESAS BACTERIAS",
+   "zona": "abajo"
+  },
+  {
+   "desde": 133.0,
+   "hasta": 133.0,
+   "texto": "LLEGANATUSANGRE,",
+   "zona": "abajo"
+  },
+  {
+   "desde": 133.5,
+   "hasta": 133.5,
+   "texto": "LLEGANA TUSANGRE,",
+   "zona": "abajo"
+  },
+  {
+   "desde": 134.0,
+   "hasta": 134.0,
+   "texto": "LLEGAN A TU SANGRE,",
+   "zona": "abajo"
+  },
+  {
+   "desde": 134.5,
+   "hasta": 135.0,
+   "texto": "ELPELIGRO ES REAL",
+   "zona": "abajo"
+  },
+  {
+   "desde": 135.5,
+   "hasta": 135.5,
+   "texto": "EL PELIGRO ES REAL",
+   "zona": "abajo"
+  },
+  {
+   "desde": 136.0,
+   "hasta": 138.0,
+   "texto": "Y TUVIDA PUEDE / ESTAR EN RIESGO.",
+   "zona": "abajo"
+  },
+  {
+   "desde": 138.5,
+   "hasta": 139.5,
+   "texto": "CREEME, NO QUIERES",
+   "zona": "abajo"
+  },
+  {
+   "desde": 140.0,
+   "hasta": 141.5,
+   "texto": "LLEGAR A ESE PUNTO.",
+   "zona": "abajo"
+  },
+  {
+   "desde": 142.0,
+   "hasta": 142.5,
+   "texto": "cQUE PUEDES HACER / PARA PREVENIRLO?",
+   "zona": "abajo"
+  },
+  {
+   "desde": 143.0,
+   "hasta": 143.5,
+   "texto": "GQUE PUEDES HACER / PARA PREVENIRLO?",
+   "zona": "abajo"
+  },
+  {
+   "desde": 144.0,
+   "hasta": 144.0,
+   "texto": "COME MENOS / FRITURAS,",
+   "zona": "abajo"
+  },
+  {
+   "desde": 144.5,
+   "hasta": 145.0,
+   "texto": "COMEMENOS / FRITURAS,",
+   "zona": "abajo"
+  },
+  {
+   "desde": 145.5,
+   "hasta": 147.0,
+   "texto": "COMIDA GRASOSA / Y CHATARRA.",
+   "zona": "abajo"
+  },
+  {
+   "desde": 147.5,
+   "hasta": 150.0,
+   "texto": "TOMASUFICIENTE / AGUA TODOS LOS DIAS",
+   "zona": "abajo"
+  },
+  {
+   "desde": 150.5,
+   "hasta": 150.5,
+   "texto": "COME MASFRUTAS,",
+   "zona": "abajo"
+  },
+  {
+   "desde": 151.0,
+   "hasta": 151.0,
+   "texto": "COME MAS FRUTAS,",
+   "zona": "abajo"
+  },
+  {
+   "desde": 151.5,
+   "hasta": 151.5,
+   "texto": "VERDURASYCOMIDA / CASERA.",
+   "zona": "abajo"
+  },
+  {
+   "desde": 152.0,
+   "hasta": 153.0,
+   "texto": "VERDURAS Y COMIDA / CASERA.",
+   "zona": "abajo"
+  },
+  {
+   "desde": 153.5,
+   "hasta": 153.5,
+   "texto": "VERDURASY COMIDA / CASERA.",
+   "zona": "abajo"
+  },
+  {
+   "desde": 154.0,
+   "hasta": 154.0,
+   "texto": "CAMINA O MUEVETE / ALMEN0S20",
+   "zona": "abajo"
+  },
+  {
+   "desde": 154.5,
+   "hasta": 154.5,
+   "texto": "CAMINA O MUEVETE / AL MEN0S20",
+   "zona": "abajo"
+  },
+  {
+   "desde": 155.0,
+   "hasta": 155.0,
+   "texto": "CAMINA OMUEVETE / ALMEN0S20",
+   "zona": "abajo"
+  },
+  {
+   "desde": 155.5,
+   "hasta": 155.5,
+   "texto": "CAMINA O MUEVETE / AL MEN0S20",
+   "zona": "abajo"
+  },
+  {
+   "desde": 156.0,
+   "hasta": 156.0,
+   "texto": "CAMINA O MUEVETE / ALMEN0S20",
+   "zona": "abajo"
+  },
+  {
+   "desde": 156.5,
+   "hasta": 156.5,
+   "texto": "30 MINUTOSALDIA.",
+   "zona": "abajo"
+  },
+  {
+   "desde": 157.0,
+   "hasta": 157.0,
+   "texto": "30 MINUTOS AL DIA.",
+   "zona": "abajo"
+  },
+  {
+   "desde": 157.5,
+   "hasta": 157.5,
+   "texto": "30 MINUTOSALDIA.",
+   "zona": "abajo"
+  },
+  {
+   "desde": 158.0,
+   "hasta": 158.0,
+   "texto": "30MINUTOSALDIA.",
+   "zona": "abajo"
+  },
+  {
+   "desde": 158.5,
+   "hasta": 158.5,
+   "texto": "SISIENTESDOLOR / FUERTE",
+   "zona": "abajo"
+  },
+  {
+   "desde": 159.0,
+   "hasta": 159.5,
+   "texto": "SISIENTES DOLOR / FUERTE",
+   "zona": "abajo"
+  },
+  {
+   "desde": 160.0,
+   "hasta": 160.5,
+   "texto": "DELLADODERECHO, / NOLOIGNORES.",
+   "zona": "abajo"
+  },
+  {
+   "desde": 161.0,
+   "hasta": 161.0,
+   "texto": "DELLADO DERECHO, / NOLOIGNORES.",
+   "zona": "abajo"
+  },
+  {
+   "desde": 161.5,
+   "hasta": 161.5,
+   "texto": "DELLADODERECHO, / NOLOIGNORES.",
+   "zona": "abajo"
+  },
+  {
+   "desde": 162.0,
+   "hasta": 162.0,
+   "texto": "DELLADO DERECHO, / NOLOIGNORES.",
+   "zona": "abajo"
+  },
+  {
+   "desde": 162.5,
+   "hasta": 163.0,
+   "texto": "VEALDOCTOR.",
+   "zona": "abajo"
+  },
+  {
+   "desde": 163.5,
+   "hasta": 164.5,
+   "texto": "LASALUD / ES UN REGALO",
+   "zona": "centro"
+  },
+  {
+   "desde": 165.0,
+   "hasta": 166.0,
+   "texto": "QUE DIOS NOS DIO",
+   "zona": "centro"
+  },
+  {
+   "desde": 166.5,
+   "hasta": 167.5,
+   "texto": "Y CUIDARLA TAMBIEN",
+   "zona": "centro"
+  },
+  {
+   "desde": 168.0,
+   "hasta": 169.5,
+   "texto": "ES UNA FORMA / DE HONRARLO.",
+   "zona": "centro"
+  },
+  {
+   "desde": 170.0,
+   "hasta": 171.0,
+   "texto": "HAZQUE / ESTA HISTORIA",
+   "zona": "centro"
+  },
+  {
+   "desde": 171.5,
+   "hasta": 171.5,
+   "texto": "LELLEGUE / ATUHUA,",
+   "zona": "centro"
+  },
+  {
+   "desde": 172.0,
+   "hasta": 172.0,
+   "texto": "LELLEGUE / ATUHJA,",
+   "zona": "centro"
+  },
+  {
+   "desde": 172.5,
+   "hasta": 172.5,
+   "texto": "A TU HERMANA, / A TU AMIGA,",
+   "zona": "centro"
+  },
+  {
+   "desde": 173.0,
+   "hasta": 173.0,
+   "texto": "A TUHERMANA, / ATUAMIGA,",
+   "zona": "centro"
+  },
+  {
+   "desde": 173.5,
+   "hasta": 173.5,
+   "texto": "A TUHERMANA, / A TUAMIGA,",
+   "zona": "centro"
+  },
+  {
+   "desde": 174.0,
+   "hasta": 174.5,
+   "texto": "A TU HERMANA / A TUAMIGA,",
+   "zona": "centro"
+  },
+  {
+   "desde": 175.0,
+   "hasta": 175.5,
+   "texto": "A ESA PERSONA / QUEAMAS",
+   "zona": "abajo"
+  },
+  {
+   "desde": 176.0,
+   "hasta": 176.0,
+   "texto": "A ESA PERSONA / QUE AMAS",
+   "zona": "abajo"
+  },
+  {
+   "desde": 176.5,
+   "hasta": 177.0,
+   "texto": "YQUENO / SABE",
+   "zona": "abajo"
+  },
+  {
+   "desde": 177.5,
+   "hasta": 178.0,
+   "texto": "ELDANO / QUEPUEDE",
+   "zona": "abajo"
+  },
+  {
+   "desde": 178.5,
+   "hasta": 178.5,
+   "texto": "ELDANO / QUE PUEDE",
+   "zona": "abajo"
+  },
+  {
+   "desde": 179.0,
+   "hasta": 179.0,
+   "texto": "ESTARCAUSANDO / A SU CUERPO.",
+   "zona": "abajo"
+  },
+  {
+   "desde": 179.5,
+   "hasta": 179.5,
+   "texto": "ESTAR CAUSANDO / A SU CUERPO.",
+   "zona": "abajo"
+  },
+  {
+   "desde": 180.0,
+   "hasta": 180.5,
+   "texto": "ESTAR CAUSANDO / ASUCUERPO.",
+   "zona": "abajo"
+  },
+  {
+   "desde": 181.0,
+   "hasta": 182.0,
+   "texto": "PORQUE PREVENIR HOY",
+   "zona": "abajo"
+  },
+  {
+   "desde": 182.5,
+   "hasta": 185.0,
+   "texto": "PUEDE AHORRARLE / MUCHO DOLOR MANANA.",
+   "zona": "abajo"
+  },
+  {
+   "desde": 185.5,
+   "hasta": 186.5,
+   "texto": "SITEINTERESAN / MAS CONSEJOS",
+   "zona": "centro"
+  },
+  {
+   "desde": 187.0,
+   "hasta": 187.0,
+   "texto": "SI TEINTERESAN / MAS CONSEJOS",
+   "zona": "centro"
+  },
+  {
+   "desde": 187.5,
+   "hasta": 189.0,
+   "texto": "Y CASOS MEDICOS / COMOESTE,",
+   "zona": "centro"
+  },
+  {
+   "desde": 189.5,
+   "hasta": 189.5,
+   "texto": "TERECOMIENDO / SEGUIR ALDOCTOR",
+   "zona": "centro"
+  },
+  {
+   "desde": 190.0,
+   "hasta": 190.0,
+   "texto": "TERECOMIENDO / SEGUIRALDOCTOR / antoniogutarra2CirugladeObesidadyVesicula / Segulr Mensaje / 796 SIgulendo255.4K Seguldores 1.5M Me gusta / consultasprevia cita;al telefono+51942966593livestodoslos dlas:20:00hrs",
+   "zona": "abajo"
+  },
+  {
+   "desde": 190.5,
+   "hasta": 190.5,
+   "texto": "TERECOMIENDO / SEGUIRALDOCTOR / antoniogutarra2CirugiadeObesidadyVesicula / Seguir Mensaje / 796 Siguiendo255.4K Seguidores1.5M Me gusta / consultas previa cita; al telefono+51942966593 lives todos los dias:20:00hrs",
+   "zona": "centro"
+  },
+  {
+   "desde": 191.0,
+   "hasta": 191.5,
+   "texto": "ANTONIOGUTARRA / antoniogutarra2CirugiadeObesidadyVesicula / Seguir Mensaje / 796Siguiendo255.4KSeguidores1.5M Me gusta / consultas previa cita;al telefono+51942966593livestodoslos dlas:20:00hrs",
+   "zona": "abajo"
+  },
+  {
+   "desde": 192.0,
+   "hasta": 192.0,
+   "texto": "ANTONIOGUTARRA / antoniogutarra2CirugiadeObesidadyVesicula / Seguir Mensaje / 796 Siguiendo255.4K Seguldores1.5MMe gusta / consultas previa cita;al telefono+51942966593livestodoslos dlas:20:00hrs",
+   "zona": "abajo"
+  },
+  {
+   "desde": 192.5,
+   "hasta": 192.5,
+   "texto": "ENTIKTOK / ANTONIOGUTARRA2 / antoniogutarra2CirugiadeObesidadyVesicula / Seguir Mensaje / 796 Siguiendo255.4K Seguidores 1.5M Me gusta / consultas previa cita;al telefono+51942966593livestodoslos dlas:20:00hrs",
+   "zona": "centro"
+  },
+  {
+   "desde": 193.0,
+   "hasta": 193.0,
+   "texto": "ENTIKTOK / ANTONIOGUTARRA2 / antoniogutarra2CirugiadeObesidadyVesicula / Seguir Mensaje / 796Siguiendo255.4K Seguidores1.5M Me gusta / consultas previa cita; al telefono+51942966593 lives todos los dias:20:00hrs",
+   "zona": "centro"
+  },
+  {
+   "desde": 193.5,
+   "hasta": 194.0,
+   "texto": "ENTIKTOK / ANTONIOGUTARRA2 / antoniogutarra2CirugiadeObesidadyVesicula / Seguir Mensaje / 796 Siguiendo255.4K Seguidores1.5MMe gusta / consultas previa cita; al telefono+51942966593 lives todos los dlas :20:00hrs",
+   "zona": "centro"
+  },
+  {
+   "desde": 194.5,
+   "hasta": 194.5,
+   "texto": "ENTIKTOK / @ANTONIOGUTARRA2, / antoniogutarra2CirugiadeObesidadyVesicula / Seguir Mensaje / 796 Siguliendo255.4K Seguidores1.5MMe gusta / consultas previa cita; al telefono+51942966593 lives todos los dlas :20:00hrs",
+   "zona": "centro"
+  },
+  {
+   "desde": 195.0,
+   "hasta": 195.0,
+   "texto": "ENTIKTOK / ANTONIOGUTARRA2 / antoniogutarra2CirugiadeObesidadyVesicula / Seguir Mensaje / 796 Sigulendo255.4K Seguidores1.5MMe gusta / consultas previa cita; al telefono+51942966593 lives todos los dlas :20:00hrs",
+   "zona": "centro"
+  },
+  {
+   "desde": 195.5,
+   "hasta": 195.5,
+   "texto": "antoniogutarra2CirugiadeObesidadyVesicula / Seguir Mensaje / 796 Sigulendo255.4K Seguidores1.5MMe gusta / consultas previa cita;al telefono+51942966593livestodoslos dlas:20:00hrs",
+   "zona": "abajo"
+  },
+  {
+   "desde": 196.0,
+   "hasta": 196.0,
+   "texto": "DONDECOMPARTE / antoniogutarra2CirugiadeObesidadyVesicula / Seguir Mensaje / 796Siguiendo255.4KSeguidores1.5MMe gusta / consultas previa cita;al telefono+51942966593 lives todos los dlas:20:00hrs",
+   "zona": "abajo"
+  },
+  {
+   "desde": 196.5,
+   "hasta": 196.5,
+   "texto": "INFORMACION / YEXPERIENCIAS / antoniogutarra2CirugiadeObesidadyVesicula / Seguir Mensaje / 796 Sigulendo255.4K Seguidores1.5MMe gusta / consultas previa cita; al telefono+51942966593 lives todos los dias :20:00hrs",
+   "zona": "centro"
+  },
+  {
+   "desde": 197.0,
+   "hasta": 197.5,
+   "texto": "INFORMACION / YEXPERIENCIAS / antoniogutarra2CirugiadeObesidadyVesicula / Seguir Mensaje / 796 Sigulendo255.4K Seguidores1.5MMe gusta / consultas previa cita; al telefono+51942966593 lives todos los dlas :20:00hrs",
+   "zona": "centro"
+  },
+  {
+   "desde": 198.0,
+   "hasta": 200.0,
+   "texto": "MUYVALIOSAS / SOBRESALUD. / antoniogutarra2CirugiadeObesidadyVesicula / Seguir Mensaje / 796 Sigulendo255.4K Seguldores1.5MMe gusta / consultas previa cita; al telefono+51942966593 lives todos los dlas :20:00hrs",
+   "zona": "centro"
+  },
+  {
+   "desde": 200.5,
+   "hasta": 201.5,
+   "texto": "IMAGEN / UTILIZADA CON",
+   "zona": "abajo"
+  },
+  {
+   "desde": 202.0,
+   "hasta": 203.0,
+   "texto": "FINESILUSTRATIVOS",
+   "zona": "abajo"
+  },
+  {
+   "desde": 203.5,
+   "hasta": 204.0,
+   "texto": "TOMADA DE UN VIDEO / DELDOCTOR",
+   "zona": "abajo"
+  },
+  {
+   "desde": 204.5,
+   "hasta": 204.5,
+   "texto": "TOMADA DEUNVIDEO / DELDOCTOR",
+   "zona": "abajo"
+  },
+  {
+   "desde": 205.0,
+   "hasta": 206.5,
+   "texto": "ANTONIO GUTARRA / ENTIKTOK",
+   "zona": "abajo"
+  },
+  {
+   "desde": 207.5,
+   "hasta": 208.5,
+   "texto": "@ANTONIOGUTARRA2",
+   "zona": "centro"
+  },
+  {
+   "desde": 209.0,
+   "hasta": 209.5,
+   "texto": "YBASADA",
+   "zona": "centro"
+  },
+  {
+   "desde": 210.0,
+   "hasta": 211.5,
+   "texto": "EN INFORMACION / RESPALDADA",
+   "zona": "centro"
+  },
+  {
+   "desde": 212.0,
+   "hasta": 212.0,
+   "texto": "PORMEDIOS / COMO",
+   "zona": "centro"
+  },
+  {
+   "desde": 212.5,
+   "hasta": 212.5,
+   "texto": "PORMEDIOS / COMO / verywell health",
+   "zona": "centro"
+  },
+  {
+   "desde": 213.0,
+   "hasta": 213.0,
+   "texto": "VERYWELLHEALTH / Y ESTUDIOS MEDICOS. / verywellhealth",
+   "zona": "centro"
+  },
+  {
+   "desde": 213.5,
+   "hasta": 213.5,
+   "texto": "VERYWELLHEALTH / Y ESTUDIOS MEDICOS. / verywell health",
+   "zona": "centro"
+  },
+  {
+   "desde": 214.0,
+   "hasta": 214.0,
+   "texto": "VERYWELLHEALTH / Y ESTUDIOS MEDICOS. / verywellhealth",
+   "zona": "centro"
+  },
+  {
+   "desde": 214.5,
+   "hasta": 214.5,
+   "texto": "VERYWELLHEALTH / Y ESTUDIOS MEDICOS. / verywell health",
+   "zona": "centro"
+  },
+  {
+   "desde": 215.0,
+   "hasta": 215.0,
+   "texto": "VERYWELLHEALTH / Y ESTUDIOS MEDICOS. / verywellhealth",
+   "zona": "centro"
+  },
+  {
+   "desde": 215.5,
+   "hasta": 216.0,
+   "texto": "ESTA VERSION",
+   "zona": "centro"
+  },
+  {
+   "desde": 216.5,
+   "hasta": 217.0,
+   "texto": "HA SIDO ADAPTADA",
+   "zona": "centro"
+  },
+  {
+   "desde": 217.5,
+   "hasta": 217.5,
+   "texto": "CONUN ESTILO / NARRATIVO EMOCIONAL",
+   "zona": "centro"
+  },
+  {
+   "desde": 218.0,
+   "hasta": 218.5,
+   "texto": "CON UN ESTILO / NARRATIVO EMOCIONAL",
+   "zona": "centro"
+  },
+  {
+   "desde": 219.0,
+   "hasta": 219.5,
+   "texto": "CONUN ESTILO / NARRATIVO EMOCIONAL",
+   "zona": "centro"
+  },
+  {
+   "desde": 220.0,
+   "hasta": 221.5,
+   "texto": "PARA REFLEXION / Y CONCIENCIA.",
+   "zona": "centro"
+  },
+  {
+   "desde": 222.0,
+   "hasta": 222.5,
+   "texto": "EL CONTENIDO",
+   "zona": "centro"
+  },
+  {
+   "desde": 223.0,
+   "hasta": 223.5,
+   "texto": "ES UNICAMENTE",
+   "zona": "centro"
+  },
+  {
+   "desde": 224.0,
+   "hasta": 224.5,
+   "texto": "INFORMATIVO",
+   "zona": "centro"
+  },
+  {
+   "desde": 225.0,
+   "hasta": 225.0,
+   "texto": "Y NO SUSTITUYE",
+   "zona": "centro"
+  },
+  {
+   "desde": 225.5,
+   "hasta": 225.5,
+   "texto": "YNO SUSTITUYE",
+   "zona": "centro"
+  },
+  {
+   "desde": 226.0,
+   "hasta": 227.0,
+   "texto": "LA CONSULTA / PROFESIONAL.",
+   "zona": "centro"
+  },
+  {
+   "desde": 227.5,
+   "hasta": 229.0,
+   "texto": "LA INFORMACION / PRESENTADA",
+   "zona": "centro"
+  },
+  {
+   "desde": 229.5,
+   "hasta": 231.5,
+   "texto": "ES SOLO CON FINES / EDUCATIVOS",
+   "zona": "centro"
+  },
+  {
+   "desde": 232.0,
+   "hasta": 233.0,
+   "texto": "Y NO REEMPLAZA / LA VALORACION",
+   "zona": "centro"
+  },
+  {
+   "desde": 233.5,
+   "hasta": 234.5,
+   "texto": "MEDICA PROFESIONAL.",
+   "zona": "centro"
+  },
+  {
+   "desde": 235.0,
+   "hasta": 236.0,
+   "texto": "ANTECUALQUIER / SINTOMA,",
+   "zona": "centro"
+  },
+  {
+   "desde": 236.5,
+   "hasta": 237.5,
+   "texto": "CONSULTA / A TUDOCTOR.",
+   "zona": "centro"
+  }
+ ],
+ "primer_texto_s": 0.0,
+ "texto_gancho": "EPOR QUE SALEN / PIEDRASENLA / VESiCULA? | iPor que salen piedras / en la vesicula? | EPor que salen piedras / en la vesicula?",
+ "palabras_texto_gancho": 19,
+ "pct_tiempo_con_texto": 100,
+ "habla": {
+  "hay_voz": true,
+  "primera_palabra_s": 0.85,
+  "palabras": 555,
+  "palabras_por_seg": 2.33,
+  "palabras_por_seg_hablando": 2.35,
+  "palabras_primeros_3s": 5,
+  "frase_primeros_3s": "por favor escucha esto las"
+ },
+ "volumen": {
+  "integrado_lufs": -12.4,
+  "por_segundo": [
+   -109.0,
+   -13.3,
+   -16.1,
+   -14.8,
+   -12.5,
+   -13.0,
+   -16.0,
+   -11.6,
+   -15.0,
+   -13.0,
+   -13.4,
+   -11.5,
+   -12.8,
+   -15.2,
+   -12.4,
+   -12.3,
+   -11.5,
+   -12.2,
+   -11.6,
+   -12.8,
+   -13.0,
+   -14.2,
+   -13.2,
+   -12.0,
+   -14.0,
+   -16.9,
+   -12.8,
+   -14.2,
+   -11.4,
+   -13.6,
+   -14.3,
+   -12.1,
+   -14.6,
+   -12.4,
+   -15.6,
+   -16.2,
+   -12.1,
+   -11.9,
+   -13.9,
+   -14.8,
+   -18.4,
+   -12.8,
+   -11.7,
+   -12.7,
+   -12.4,
+   -18.7,
+   -11.4,
+   -12.5,
+   -12.6,
+   -11.8,
+   -13.5,
+   -12.3,
+   -16.4,
+   -11.9,
+   -13.0,
+   -19.3,
+   -11.2,
+   -11.4,
+   -11.9,
+   -15.6,
+   -16.4,
+   -15.4,
+   -12.4,
+   -13.8,
+   -15.8,
+   -14.0,
+   -17.9,
+   -11.3,
+   -15.4,
+   -13.4,
+   -12.1,
+   -12.8,
+   -12.6,
+   -14.7,
+   -18.5,
+   -12.0,
+   -13.1,
+   -16.2,
+   -12.5,
+   -15.8,
+   -17.0,
+   -12.7,
+   -19.5,
+   -11.4,
+   -11.6,
+   -13.7,
+   -13.3,
+   -12.2,
+   -17.8,
+   -10.9,
+   -14.0,
+   -11.3,
+   -11.2,
+   -11.3,
+   -12.8,
+   -19.3,
+   -11.9,
+   -16.2,
+   -11.1,
+   -13.5,
+   -12.0,
+   -13.6,
+   -12.7,
+   -19.4,
+   -11.7,
+   -11.6,
+   -13.3,
+   -16.4,
+   -13.5,
+   -12.5,
+   -11.9,
+   -13.2,
+   -14.8,
+   -12.3,
+   -12.9,
+   -13.7,
+   -14.2,
+   -23.2,
+   -12.7,
+   -19.5,
+   -11.8,
+   -14.3,
+   -11.3,
+   -14.7,
+   -11.9,
+   -19.2,
+   -14.2,
+   -12.2,
+   -13.4,
+   -12.6,
+   -12.6,
+   -19.3,
+   -12.2,
+   -12.0,
+   -13.3,
+   -11.5,
+   -15.1,
+   -12.2,
+   -22.0,
+   -18.9,
+   -11.0,
+   -21.5,
+   -12.4,
+   -12.7,
+   -14.2,
+   -15.0,
+   -13.5,
+   -21.1,
+   -13.3,
+   -11.7,
+   -17.2,
+   -12.6,
+   -13.6,
+   -18.6,
+   -12.3,
+   -11.5,
+   -12.0,
+   -13.5,
+   -19.9,
+   -11.3,
+   -11.3,
+   -12.7,
+   -13.2,
+   -19.9,
+   -11.9,
+   -11.1,
+   -15.3,
+   -12.6,
+   -11.3,
+   -14.2,
+   -18.8,
+   -11.4,
+   -13.9,
+   -14.8,
+   -16.1,
+   -12.4,
+   -13.1,
+   -10.4,
+   -12.3,
+   -13.1,
+   -14.8,
+   -19.8,
+   -11.0,
+   -11.3,
+   -12.0,
+   -18.6,
+   -11.5,
+   -12.4,
+   -12.6,
+   -14.3,
+   -11.2,
+   -13.0,
+   -12.6,
+   -15.9,
+   -11.5,
+   -17.0,
+   -12.5,
+   -13.1,
+   -12.4,
+   -11.8,
+   -19.8,
+   -12.2,
+   -11.5,
+   -11.6,
+   -11.7,
+   -13.3,
+   -13.6,
+   -13.7,
+   -13.1,
+   -16.8,
+   -12.9,
+   -12.9,
+   -12.7,
+   -11.5,
+   -12.6,
+   -19.9,
+   -11.4,
+   -11.2,
+   -11.0,
+   -12.2,
+   -13.8,
+   -14.6,
+   -14.6,
+   -13.7,
+   -12.8,
+   -12.4,
+   -13.2,
+   -16.8,
+   -13.2,
+   -12.7,
+   -12.1,
+   -11.9,
+   -11.7,
+   -11.3,
+   -12.3,
+   -18.3,
+   -12.6,
+   -13.3,
+   -17.7
+  ],
+  "silencios": [
+   {
+    "desde": 0.0,
+    "hasta": 1.0
+   },
+   {
+    "desde": 138.3,
+    "hasta": 138.8
+   },
+   {
+    "desde": 200.1,
+    "hasta": 200.5
+   }
+  ]
+ }
+}

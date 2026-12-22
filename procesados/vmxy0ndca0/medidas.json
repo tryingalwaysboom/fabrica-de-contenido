@@ -1,0 +1,838 @@
+{
+ "cortes": [
+  4.45,
+  43.4,
+  46.05,
+  49.17,
+  53.57
+ ],
+ "n_cortes": 5,
+ "primer_corte_s": 4.45,
+ "cortes_por_10s": 0.77,
+ "plano_medio_s": 10.83,
+ "plano_mas_largo_s": 38.95,
+ "texto_pantalla": [
+  {
+   "desde": 0.0,
+   "hasta": 0.0,
+   "texto": "@importacrew / Sigues",
+   "zona": "arriba"
+  },
+  {
+   "desde": 0.5,
+   "hasta": 0.5,
+   "texto": "@importacrew / Sigues echando",
+   "zona": "arriba"
+  },
+  {
+   "desde": 1.0,
+   "hasta": 1.0,
+   "texto": "@importacrew / Sigues echando / gasolina",
+   "zona": "arriba"
+  },
+  {
+   "desde": 1.5,
+   "hasta": 1.5,
+   "texto": "@importacrew / cuando salta",
+   "zona": "arriba"
+  },
+  {
+   "desde": 2.0,
+   "hasta": 2.5,
+   "texto": "@importacrew / cuando salta la / pistola,",
+   "zona": "arriba"
+  },
+  {
+   "desde": 3.0,
+   "hasta": 3.0,
+   "texto": "@importacrew / llenarlo",
+   "zona": "arriba"
+  },
+  {
+   "desde": 3.5,
+   "hasta": 3.5,
+   "texto": "@importacrew / llenarlo hasta arriba?",
+   "zona": "arriba"
+  },
+  {
+   "desde": 4.0,
+   "hasta": 4.0,
+   "texto": "@importacrew / llenarlo hastala arriba?",
+   "zona": "arriba"
+  },
+  {
+   "desde": 4.5,
+   "hasta": 4.5,
+   "texto": "@importacrew / Pues pagas / Total / 50,00 / Litros / 31,25 / 95",
+   "zona": "centro"
+  },
+  {
+   "desde": 5.0,
+   "hasta": 5.0,
+   "texto": "@importacrew / Pues pagas gasolina / Total / 50,37 / Litros / 31,48L / 95",
+   "zona": "centro"
+  },
+  {
+   "desde": 5.5,
+   "hasta": 5.5,
+   "texto": "@importacrew / Pues pagas gasolina / que no / Total / 50,37 / Litros / 31,48 L / 95",
+   "zona": "centro"
+  },
+  {
+   "desde": 6.0,
+   "hasta": 6.0,
+   "texto": "@importacrew / Illevas, / Total / 50,62 / Litros / 31,64 L / 95",
+   "zona": "centro"
+  },
+  {
+   "desde": 6.5,
+   "hasta": 6.5,
+   "texto": "@importacrew / llevas, y / Total / 50,62 / Litros / 31,64 L / 95",
+   "zona": "centro"
+  },
+  {
+   "desde": 7.0,
+   "hasta": 7.0,
+   "texto": "@importacrew / llevas, y te pueo / cargar / 1333268 / 95999",
+   "zona": "arriba"
+  },
+  {
+   "desde": 7.5,
+   "hasta": 7.5,
+   "texto": "@importacrew / pieza",
+   "zona": "arriba"
+  },
+  {
+   "desde": 8.0,
+   "hasta": 8.0,
+   "texto": "@importacrew / pieza de",
+   "zona": "arriba"
+  },
+  {
+   "desde": 8.5,
+   "hasta": 8.5,
+   "texto": "@importacrew / pieza cientos de",
+   "zona": "arriba"
+  },
+  {
+   "desde": 9.0,
+   "hasta": 9.0,
+   "texto": "@importacrew / pieza cientos de / euros.",
+   "zona": "arriba"
+  },
+  {
+   "desde": 9.5,
+   "hasta": 9.5,
+   "texto": "@importacrew / pieza de cientos de / euros.",
+   "zona": "arriba"
+  },
+  {
+   "desde": 10.0,
+   "hasta": 10.0,
+   "texto": "@importacrew / La pistola",
+   "zona": "arriba"
+  },
+  {
+   "desde": 10.5,
+   "hasta": 10.5,
+   "texto": "@importacrew / La pistola tiene en la",
+   "zona": "arriba"
+  },
+  {
+   "desde": 11.0,
+   "hasta": 11.0,
+   "texto": "@importacrew / un",
+   "zona": "arriba"
+  },
+  {
+   "desde": 11.5,
+   "hasta": 11.5,
+   "texto": "@importacrew / un agujerito",
+   "zona": "arriba"
+  },
+  {
+   "desde": 12.0,
+   "hasta": 12.0,
+   "texto": "@importacrew / un agujerito que va",
+   "zona": "arriba"
+  },
+  {
+   "desde": 12.5,
+   "hasta": 12.5,
+   "texto": "@importacrew / un agujerito que va / chupando",
+   "zona": "arriba"
+  },
+  {
+   "desde": 13.0,
+   "hasta": 13.0,
+   "texto": "@importacrew / aire.",
+   "zona": "arriba"
+  },
+  {
+   "desde": 13.5,
+   "hasta": 13.5,
+   "texto": "@importacrew / Cuando la",
+   "zona": "arriba"
+  },
+  {
+   "desde": 14.0,
+   "hasta": 14.0,
+   "texto": "@importacrew / Cuando la gasolina",
+   "zona": "arriba"
+  },
+  {
+   "desde": 14.5,
+   "hasta": 14.5,
+   "texto": "@importacrew / Cuando la gasolina / tapa,",
+   "zona": "arriba"
+  },
+  {
+   "desde": 15.0,
+   "hasta": 15.0,
+   "texto": "@importacrew / deja de",
+   "zona": "arriba"
+  },
+  {
+   "desde": 15.5,
+   "hasta": 15.5,
+   "texto": "@importacrew / deja de entrar aire",
+   "zona": "arriba"
+  },
+  {
+   "desde": 16.0,
+   "hasta": 16.0,
+   "texto": "@importacrew / deja de entrar aire y,",
+   "zona": "arriba"
+  },
+  {
+   "desde": 16.5,
+   "hasta": 16.5,
+   "texto": "@importacrew / deja de entrar aire y, / iclac!,",
+   "zona": "arriba"
+  },
+  {
+   "desde": 17.0,
+   "hasta": 17.0,
+   "texto": "@importacrew / se cierra",
+   "zona": "arriba"
+  },
+  {
+   "desde": 17.5,
+   "hasta": 18.0,
+   "texto": "@importacrew / se cierra sola.",
+   "zona": "arriba"
+  },
+  {
+   "desde": 18.5,
+   "hasta": 18.5,
+   "texto": "@importacrew / Si sigues",
+   "zona": "arriba"
+  },
+  {
+   "desde": 19.0,
+   "hasta": 19.0,
+   "texto": "@importacrew / Si sigues apretando,",
+   "zona": "arriba"
+  },
+  {
+   "desde": 19.5,
+   "hasta": 19.5,
+   "texto": "@importacrew / Si sigues apretando, / parte",
+   "zona": "arriba"
+  },
+  {
+   "desde": 20.0,
+   "hasta": 20.0,
+   "texto": "@importacrew / que",
+   "zona": "arriba"
+  },
+  {
+   "desde": 20.5,
+   "hasta": 20.5,
+   "texto": "@importacrew / lo gue echas la / pistola",
+   "zona": "arriba"
+  },
+  {
+   "desde": 21.0,
+   "hasta": 21.0,
+   "texto": "@importacrew / lo que echas la / pistola lo",
+   "zona": "arriba"
+  },
+  {
+   "desde": 21.5,
+   "hasta": 21.5,
+   "texto": "@importacrew / chupa de vuelta,",
+   "zona": "arriba"
+  },
+  {
+   "desde": 22.0,
+   "hasta": 22.0,
+   "texto": "@importacrew / chupa de vuelta, y / Total / 50,62 / Litros / 31,64 / 95",
+   "zona": "centro"
+  },
+  {
+   "desde": 22.5,
+   "hasta": 22.5,
+   "texto": "@importacrew / cnupaaevueita,ylo / pagas / Total / 51,04 / Litros / 31,90 L / 95",
+   "zona": "centro"
+  },
+  {
+   "desde": 23.0,
+   "hasta": 23.0,
+   "texto": "@importacrew / igual. / Total / 51,04 / Litros / 31,90 L / 95",
+   "zona": "centro"
+  },
+  {
+   "desde": 23.5,
+   "hasta": 23.5,
+   "texto": "@impor ortacrew / Total / 51,04 / Litros / 31,90 L / 95",
+   "zona": "centro"
+  },
+  {
+   "desde": 24.0,
+   "hasta": 24.0,
+   "texto": "@importacrew / Y lo que entra",
+   "zona": "arriba"
+  },
+  {
+   "desde": 24.5,
+   "hasta": 24.5,
+   "texto": "@importacrew / Y lo que entra te / llena",
+   "zona": "arriba"
+  },
+  {
+   "desde": 25.0,
+   "hasta": 25.0,
+   "texto": "@importacrew / la camara",
+   "zona": "arriba"
+  },
+  {
+   "desde": 25.5,
+   "hasta": 25.5,
+   "texto": "@importacrew / la camara de aire",
+   "zona": "arriba"
+  },
+  {
+   "desde": 26.0,
+   "hasta": 26.0,
+   "texto": "@importacrew / deposito",
+   "zona": "arriba"
+  },
+  {
+   "desde": 26.5,
+   "hasta": 26.5,
+   "texto": "@importacrew / deposito necesita",
+   "zona": "arriba"
+  },
+  {
+   "desde": 27.0,
+   "hasta": 27.5,
+   "texto": "@importacrew / deposito necesita / vacia.",
+   "zona": "arriba"
+  },
+  {
+   "desde": 28.0,
+   "hasta": 28.0,
+   "texto": "@importacrew / Porque la",
+   "zona": "arriba"
+  },
+  {
+   "desde": 28.5,
+   "hasta": 28.5,
+   "texto": "95 / @importacrew / Porque a gasolina",
+   "zona": "arriba"
+  },
+  {
+   "desde": 29.0,
+   "hasta": 29.0,
+   "texto": "95 / @importacrew / Porque la gasolina / sale fria",
+   "zona": "arriba"
+  },
+  {
+   "desde": 29.5,
+   "hasta": 29.5,
+   "texto": "95 / @importacrew / de debajo",
+   "zona": "arriba"
+  },
+  {
+   "desde": 30.0,
+   "hasta": 30.0,
+   "texto": "95 / @importacrew / de de bajo del suelo,",
+   "zona": "arriba"
+  },
+  {
+   "desde": 30.5,
+   "hasta": 30.5,
+   "texto": "95 / @importacrew / de debajo del suelo,",
+   "zona": "arriba"
+  },
+  {
+   "desde": 31.0,
+   "hasta": 31.0,
+   "texto": "@importacrew / tu coche",
+   "zona": "arriba"
+  },
+  {
+   "desde": 31.5,
+   "hasta": 32.0,
+   "texto": "@importacrew / tu coche se calienta",
+   "zona": "arriba"
+  },
+  {
+   "desde": 32.5,
+   "hasta": 33.0,
+   "texto": "@importacrew / tu coche se calienta / crece.",
+   "zona": "arriba"
+  },
+  {
+   "desde": 33.5,
+   "hasta": 33.5,
+   "texto": "@importacrew / Al sol",
+   "zona": "arriba"
+  },
+  {
+   "desde": 34.0,
+   "hasta": 34.0,
+   "texto": "@importacrew / sol de verano,",
+   "zona": "arriba"
+  },
+  {
+   "desde": 34.5,
+   "hasta": 34.5,
+   "texto": "@importacrew / de verano,un / deposito",
+   "zona": "arriba"
+  },
+  {
+   "desde": 35.0,
+   "hasta": 35.0,
+   "texto": "@importacrew / lleno",
+   "zona": "arriba"
+  },
+  {
+   "desde": 35.5,
+   "hasta": 35.5,
+   "texto": "@importacrew / lleno crece casi",
+   "zona": "arriba"
+  },
+  {
+   "desde": 36.0,
+   "hasta": 36.0,
+   "texto": "@importacrew / lleno crece casi una",
+   "zona": "arriba"
+  },
+  {
+   "desde": 36.5,
+   "hasta": 37.0,
+   "texto": "@importacrew / de litro",
+   "zona": "arriba"
+  },
+  {
+   "desde": 37.5,
+   "hasta": 37.5,
+   "texto": "@importacrew / como",
+   "zona": "arriba"
+  },
+  {
+   "desde": 38.0,
+   "hasta": 38.0,
+   "texto": "@importacrew / como no cabe,",
+   "zona": "arriba"
+  },
+  {
+   "desde": 38.5,
+   "hasta": 38.5,
+   "texto": "@importacrew / como no cabe, se / escapa",
+   "zona": "arriba"
+  },
+  {
+   "desde": 39.0,
+   "hasta": 39.0,
+   "texto": "@importacrew / por el",
+   "zona": "arriba"
+  },
+  {
+   "desde": 39.5,
+   "hasta": 39.5,
+   "texto": "@importacrew / por el tubo de los",
+   "zona": "arriba"
+  },
+  {
+   "desde": 40.0,
+   "hasta": 40.0,
+   "texto": "@importacrew / por el tubo de los / vapores",
+   "zona": "arriba"
+  },
+  {
+   "desde": 40.5,
+   "hasta": 41.0,
+   "texto": "@importacrew / hasta elcanister.",
+   "zona": "arriba"
+  },
+  {
+   "desde": 41.5,
+   "hasta": 41.5,
+   "texto": "@importacrew / Es",
+   "zona": "arriba"
+  },
+  {
+   "desde": 42.0,
+   "hasta": 42.0,
+   "texto": "@importacrew / Es un filtro de",
+   "zona": "arriba"
+  },
+  {
+   "desde": 42.5,
+   "hasta": 42.5,
+   "texto": "@importacrew / Es un filtro de / carbon,",
+   "zona": "arriba"
+  },
+  {
+   "desde": 43.0,
+   "hasta": 43.0,
+   "texto": "@importacrew / el de",
+   "zona": "arriba"
+  },
+  {
+   "desde": 43.5,
+   "hasta": 43.5,
+   "texto": "@importacrew / el de la campana",
+   "zona": "arriba"
+  },
+  {
+   "desde": 44.0,
+   "hasta": 44.0,
+   "texto": "@importacrew / cocina,",
+   "zona": "arriba"
+  },
+  {
+   "desde": 44.5,
+   "hasta": 44.5,
+   "texto": "@importacrew / cocina, hecho",
+   "zona": "arriba"
+  },
+  {
+   "desde": 45.0,
+   "hasta": 45.5,
+   "texto": "@importacrew / cocina,hecho para / vapores,",
+   "zona": "arriba"
+  },
+  {
+   "desde": 46.0,
+   "hasta": 46.0,
+   "texto": "@importacrew / para",
+   "zona": "arriba"
+  },
+  {
+   "desde": 46.5,
+   "hasta": 47.0,
+   "texto": "@importacrew / para liquido",
+   "zona": "arriba"
+  },
+  {
+   "desde": 47.5,
+   "hasta": 47.5,
+   "texto": "@importacrew / Empapado",
+   "zona": "arriba"
+  },
+  {
+   "desde": 48.0,
+   "hasta": 48.5,
+   "texto": "@importacrew / Empapado / estropea,",
+   "zona": "arriba"
+  },
+  {
+   "desde": 49.0,
+   "hasta": 49.0,
+   "texto": "@importacrew / enciende",
+   "zona": "arriba"
+  },
+  {
+   "desde": 49.5,
+   "hasta": 49.5,
+   "texto": "@importacrew / enciende eltestigo",
+   "zona": "arriba"
+  },
+  {
+   "desde": 50.0,
+   "hasta": 50.0,
+   "texto": "@importacrew / enciende elltestigo / del",
+   "zona": "arriba"
+  },
+  {
+   "desde": 50.5,
+   "hasta": 50.5,
+   "texto": "@importacrew",
+   "zona": "arriba"
+  },
+  {
+   "desde": 51.0,
+   "hasta": 51.0,
+   "texto": "@importacrew / cambiarlo / 0520",
+   "zona": "arriba"
+  },
+  {
+   "desde": 51.5,
+   "hasta": 51.5,
+   "texto": "@importacrew / y cambiarlo cuesta / 50",
+   "zona": "arriba"
+  },
+  {
+   "desde": 52.0,
+   "hasta": 52.0,
+   "texto": "@importacrew / y cambiarlo cuesta / cientos / 50 / 50",
+   "zona": "centro"
+  },
+  {
+   "desde": 52.5,
+   "hasta": 53.0,
+   "texto": "@importacrew / euros.",
+   "zona": "arriba"
+  },
+  {
+   "desde": 53.5,
+   "hasta": 53.5,
+   "texto": "@importacrew / Asi",
+   "zona": "arriba"
+  },
+  {
+   "desde": 54.0,
+   "hasta": 54.0,
+   "texto": "@importacrew / Asi que cuando",
+   "zona": "arriba"
+  },
+  {
+   "desde": 54.5,
+   "hasta": 55.0,
+   "texto": "@importacrew / pistola,",
+   "zona": "arriba"
+  },
+  {
+   "desde": 55.5,
+   "hasta": 56.0,
+   "texto": "@importacrew / pistola, para:",
+   "zona": "arriba"
+  },
+  {
+   "desde": 56.5,
+   "hasta": 56.5,
+   "texto": "@importacrew / pistola, para: ese / ultimo",
+   "zona": "arriba"
+  },
+  {
+   "desde": 57.0,
+   "hasta": 57.0,
+   "texto": "@importacrew / chorrito",
+   "zona": "arriba"
+  },
+  {
+   "desde": 57.5,
+   "hasta": 58.0,
+   "texto": "@importacrew / chorrito es la / gasolina",
+   "zona": "arriba"
+  },
+  {
+   "desde": 58.5,
+   "hasta": 58.5,
+   "texto": "@importacrew / cara",
+   "zona": "arriba"
+  },
+  {
+   "desde": 59.0,
+   "hasta": 59.5,
+   "texto": "@importacrew / cara que vas a echar.",
+   "zona": "arriba"
+  },
+  {
+   "desde": 60.0,
+   "hasta": 60.0,
+   "texto": "@importacrew",
+   "zona": "arriba"
+  },
+  {
+   "desde": 60.5,
+   "hasta": 60.5,
+   "texto": "@importacrew / Unete a la a comunid#",
+   "zona": "arriba"
+  },
+  {
+   "desde": 61.0,
+   "hasta": 61.0,
+   "texto": "@importacrew / Unete a la comunidad / de",
+   "zona": "arriba"
+  },
+  {
+   "desde": 61.5,
+   "hasta": 61.5,
+   "texto": "@importacrew / ImportaCrew,",
+   "zona": "arriba"
+  },
+  {
+   "desde": 62.0,
+   "hasta": 62.0,
+   "texto": "@importacrew / ImportaCrew,,y",
+   "zona": "arriba"
+  },
+  {
+   "desde": 62.5,
+   "hasta": 62.5,
+   "texto": "@importacrew / ImportaCrew,,y que / note",
+   "zona": "arriba"
+  },
+  {
+   "desde": 63.0,
+   "hasta": 63.0,
+   "texto": "@importacrew / elpelo / 50 / Litro",
+   "zona": "centro"
+  },
+  {
+   "desde": 63.5,
+   "hasta": 63.5,
+   "texto": "@importacrew / el peloen la / gasolinera / 50,00 / 31,25 / 95",
+   "zona": "centro"
+  },
+  {
+   "desde": 64.0,
+   "hasta": 64.0,
+   "texto": "@importacrew / el pelo enla / gasolinera. / 50,00 / Litros 31,25",
+   "zona": "arriba"
+  },
+  {
+   "desde": 64.5,
+   "hasta": 64.5,
+   "texto": "@importacrew / elpelo en la / gasolinera. / 50,00 / Litres 31,25 / 95",
+   "zona": "centro"
+  },
+  {
+   "desde": 65.0,
+   "hasta": 65.0,
+   "texto": "@importacrew / elpelo en la / gasolinera / 50,00 / 31,25 / 95",
+   "zona": "centro"
+  }
+ ],
+ "primer_texto_s": 0.0,
+ "texto_gancho": "@importacrew / Sigues | @importacrew / Sigues echando | @importacrew / Sigues echando / gasolina | @importacrew / cuando salta | @importacrew / cuando salta la / pistola,",
+ "palabras_texto_gancho": 17,
+ "pct_tiempo_con_texto": 100,
+ "habla": {
+  "hay_voz": true,
+  "primera_palabra_s": 0.0,
+  "palabras": 201,
+  "palabras_por_seg": 3.09,
+  "palabras_por_seg_hablando": 3.66,
+  "palabras_primeros_3s": 9,
+  "frase_primeros_3s": "¿Sigues echando gasolina cuando salta la pistola para llenarlo"
+ },
+ "volumen": {
+  "integrado_lufs": -21.1,
+  "por_segundo": [
+   -49.5,
+   -21.2,
+   -22.4,
+   -19.9,
+   -24.8,
+   -20.4,
+   -23.3,
+   -19.7,
+   -24.0,
+   -35.9,
+   -19.4,
+   -23.0,
+   -25.1,
+   -33.1,
+   -19.2,
+   -19.9,
+   -22.1,
+   -25.5,
+   -33.6,
+   -20.4,
+   -21.8,
+   -21.4,
+   -23.3,
+   -38.2,
+   -19.0,
+   -19.5,
+   -24.7,
+   -36.2,
+   -19.9,
+   -21.6,
+   -27.3,
+   -22.5,
+   -25.6,
+   -28.2,
+   -20.0,
+   -24.4,
+   -22.6,
+   -38.2,
+   -20.1,
+   -20.9,
+   -22.9,
+   -35.4,
+   -22.4,
+   -21.8,
+   -25.7,
+   -24.1,
+   -24.1,
+   -23.5,
+   -24.7,
+   -24.4,
+   -22.1,
+   -23.6,
+   -26.4,
+   -34.5,
+   -18.0,
+   -22.9,
+   -22.3,
+   -23.2,
+   -22.1,
+   -34.1,
+   -33.1,
+   -19.8,
+   -22.7,
+   -20.5,
+   -54.4,
+   -106.8
+  ],
+  "silencios": [
+   {
+    "desde": 9.3,
+    "hasta": 9.9
+   },
+   {
+    "desde": 13.0,
+    "hasta": 13.5
+   },
+   {
+    "desde": 17.8,
+    "hasta": 18.4
+   },
+   {
+    "desde": 23.2,
+    "hasta": 23.8
+   },
+   {
+    "desde": 27.5,
+    "hasta": 28.0
+   },
+   {
+    "desde": 37.1,
+    "hasta": 37.6
+   },
+   {
+    "desde": 41.1,
+    "hasta": 41.7
+   },
+   {
+    "desde": 53.0,
+    "hasta": 53.6
+   },
+   {
+    "desde": 59.5,
+    "hasta": 60.3
+   },
+   {
+    "desde": 64.3,
+    "hasta": 65.4
+   }
+  ]
+ }
+}

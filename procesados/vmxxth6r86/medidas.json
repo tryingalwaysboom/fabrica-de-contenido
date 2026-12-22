@@ -1,0 +1,1259 @@
+{
+ "cortes": [
+  19.03,
+  24.03,
+  36.57,
+  57.57,
+  88.63,
+  101.37
+ ],
+ "n_cortes": 6,
+ "primer_corte_s": 19.03,
+ "cortes_por_10s": 0.56,
+ "plano_medio_s": 15.29,
+ "plano_mas_largo_s": 31.06,
+ "texto_pantalla": [
+  {
+   "desde": 0.0,
+   "hasta": 0.0,
+   "texto": "Cada hora, / @PARALISISALDORMIR",
+   "zona": "centro"
+  },
+  {
+   "desde": 0.5,
+   "hasta": 0.5,
+   "texto": "Cada hora, el / @PARALISISALDORMIR",
+   "zona": "centro"
+  },
+  {
+   "desde": 1.0,
+   "hasta": 1.0,
+   "texto": "Cada hora, el agua de / esta / @PARALISISALDORMIR",
+   "zona": "centro"
+  },
+  {
+   "desde": 1.5,
+   "hasta": 1.5,
+   "texto": "piscina / @PARALISISALDORMIR",
+   "zona": "centro"
+  },
+  {
+   "desde": 2.0,
+   "hasta": 2.0,
+   "texto": "piscina se traga / @PARALISISALDORMIR",
+   "zona": "centro"
+  },
+  {
+   "desde": 2.5,
+   "hasta": 2.5,
+   "texto": "piscina se traga a / alguien. / @PARALISISALDORMIR",
+   "zona": "centro"
+  },
+  {
+   "desde": 3.0,
+   "hasta": 3.0,
+   "texto": "piscina se tragaa / alguien. / @PARALISISALDORMIR",
+   "zona": "centro"
+  },
+  {
+   "desde": 3.5,
+   "hasta": 3.5,
+   "texto": "Sois / @PARALISISALDORMIR",
+   "zona": "centro"
+  },
+  {
+   "desde": 4.0,
+   "hasta": 4.0,
+   "texto": "Sois seis. / @PARALISISALDORMIR",
+   "zona": "centro"
+  },
+  {
+   "desde": 4.5,
+   "hasta": 4.5,
+   "texto": "Sois seis. Tu / @PARALISISALDORMIR",
+   "zona": "centro"
+  },
+  {
+   "desde": 5.0,
+   "hasta": 5.0,
+   "texto": "Sois seis. Tu estas en / @PARALISISALDORMIR?",
+   "zona": "centro"
+  },
+  {
+   "desde": 5.5,
+   "hasta": 6.0,
+   "texto": "calle cuatro. / @PARALISISALDORMIR",
+   "zona": "centro"
+  },
+  {
+   "desde": 6.5,
+   "hasta": 6.5,
+   "texto": "Nadie / @PARALISISALDORMIR",
+   "zona": "centro"
+  },
+  {
+   "desde": 7.0,
+   "hasta": 7.0,
+   "texto": "Nadie sabe como / @PARALISISALDORMIR",
+   "zona": "centro"
+  },
+  {
+   "desde": 7.5,
+   "hasta": 7.5,
+   "texto": "Nadie sabe como ha / Ilegado. / @PARALISISALDORMIR",
+   "zona": "centro"
+  },
+  {
+   "desde": 8.0,
+   "hasta": 8.0,
+   "texto": "Nadie sabe como ha / Ilegado. / J@PARALISISALDORMIR",
+   "zona": "centro"
+  },
+  {
+   "desde": 8.5,
+   "hasta": 8.5,
+   "texto": "Cada uno, / @PARALISISALDORMIR",
+   "zona": "centro"
+  },
+  {
+   "desde": 9.0,
+   "hasta": 9.0,
+   "texto": "Cada uno, de pie / @PARALISISALDORMIR",
+   "zona": "centro"
+  },
+  {
+   "desde": 9.5,
+   "hasta": 10.0,
+   "texto": "poyete. / @PARALISISALDORMIR",
+   "zona": "centro"
+  },
+  {
+   "desde": 10.5,
+   "hasta": 10.5,
+   "texto": "En el / SALIDA / @PARALISISALDORMIR",
+   "zona": "centro"
+  },
+  {
+   "desde": 11.0,
+   "hasta": 11.0,
+   "texto": "En el marcador, / SALIDA / @PARALISISALDORMIR",
+   "zona": "centro"
+  },
+  {
+   "desde": 11.5,
+   "hasta": 11.5,
+   "texto": "En el marcador, una / sola / TOQUEIS / AGURHASR / QUERMRNEZCR / SALIDA / @PARALISISALDORMIR",
+   "zona": "centro"
+  },
+  {
+   "desde": 12.0,
+   "hasta": 12.0,
+   "texto": "regla: / NO TOQUEIS / QUE AMANEZCA / SALIDA / @PARALISISALDORMIR",
+   "zona": "centro"
+  },
+  {
+   "desde": 12.5,
+   "hasta": 12.5,
+   "texto": "regla: / NO TOQUEIS / ELAGUAHASTA / QUE AMANEZCA / SALIDA / @PARALISISALDORMIR",
+   "zona": "centro"
+  },
+  {
+   "desde": 13.0,
+   "hasta": 13.0,
+   "texto": "regla: no tocar / NO TOQUEIS / ELAGUAHASTA / QUE AMAN / SALIDA / @PARALISISALDORMIR",
+   "zona": "centro"
+  },
+  {
+   "desde": 13.5,
+   "hasta": 13.5,
+   "texto": "regla: no tocar el / agua hasta / NO TOQUEIS / EL AGUA HASTA / QUE AMANEZCA / SALIDA / @PARALISISALDORMIR",
+   "zona": "centro"
+  },
+  {
+   "desde": 14.0,
+   "hasta": 14.5,
+   "texto": "que amanezca. / @PARALISISALDORMIR",
+   "zona": "centro"
+  },
+  {
+   "desde": 15.0,
+   "hasta": 15.0,
+   "texto": "23159 / @PARALISISALDORMIR",
+   "zona": "centro"
+  },
+  {
+   "desde": 15.5,
+   "hasta": 15.5,
+   "texto": "Y en la mano, / OPARALISISALDORMIR",
+   "zona": "centro"
+  },
+  {
+   "desde": 16.0,
+   "hasta": 16.0,
+   "texto": "691E7 / en la mano, un / cuaderno / OPARALISISALDORMIR",
+   "zona": "arriba"
+  },
+  {
+   "desde": 16.5,
+   "hasta": 17.0,
+   "texto": "con numeros, / OPARALISISALDORMIR",
+   "zona": "centro"
+  },
+  {
+   "desde": 17.5,
+   "hasta": 17.5,
+   "texto": "SALIDA / ,con numeros, del uno / OPARALISISALDORMIR",
+   "zona": "centro"
+  },
+  {
+   "desde": 18.0,
+   "hasta": 18.0,
+   "texto": "can numeros, del uno / al seis. / @PARALISISALDORMIR",
+   "zona": "centro"
+  },
+  {
+   "desde": 18.5,
+   "hasta": 18.5,
+   "texto": ", con numeros, del uno / al seis. / @PARALISISALDORMIIR",
+   "zona": "centro"
+  },
+  {
+   "desde": 19.0,
+   "hasta": 19.0,
+   "texto": "A las doce / 59 / SALIDA / @PARALISISALDORMIR",
+   "zona": "centro"
+  },
+  {
+   "desde": 19.5,
+   "hasta": 19.5,
+   "texto": "A las doce,el / 00:0 00 / SALIDA / @PARALISISALDORMIR",
+   "zona": "centro"
+  },
+  {
+   "desde": 20.0,
+   "hasta": 20.0,
+   "texto": "A las doce,el / marcador / 00:00 / SALIDA / @PARALISISALDORMIR",
+   "zona": "centro"
+  },
+  {
+   "desde": 20.5,
+   "hasta": 20.5,
+   "texto": "cambia: / 00:00 / SALIDA / @PARALISISALDORMIR",
+   "zona": "centro"
+  },
+  {
+   "desde": 21.0,
+   "hasta": 21.5,
+   "texto": "cambia: 《Votad. / VOTAO / SALIDA / @PARALISISALDORMIR",
+   "zona": "centro"
+  },
+  {
+   "desde": 22.0,
+   "hasta": 22.0,
+   "texto": "cambia: 《Votad. Al / elegido / SEL / SALIDA / @PARALISISALDORMIR",
+   "zona": "centro"
+  },
+  {
+   "desde": 22.5,
+   "hasta": 22.5,
+   "texto": "lo lleva / ALELEGII / SE LO LLEL / EL AGUA / SALIDA / @PARALISISALDORMIR",
+   "zona": "centro"
+  },
+  {
+   "desde": 23.0,
+   "hasta": 23.0,
+   "texto": "lo lleva el agua.> / AL ELEGIOO / SE LO LLEVA / ELAGUA / SALIDA / @PARALISISALDORMIR",
+   "zona": "centro"
+  },
+  {
+   "desde": 23.5,
+   "hasta": 23.5,
+   "texto": "lo lleva el agua.> / AL ELEGIOO / SE LOLLEVR / EL AGUA / SALIDA / @PARALISISALDORMIR",
+   "zona": "centro"
+  },
+  {
+   "desde": 24.0,
+   "hasta": 24.0,
+   "texto": "Tu levantas 001 / LLEUA / ELAGUA / SALIDA / @PARALISISALDORMIR",
+   "zona": "arriba"
+  },
+  {
+   "desde": 24.5,
+   "hasta": 24.5,
+   "texto": "Tu levaftas efseis: / @PARALISISALDORMIR",
+   "zona": "centro"
+  },
+  {
+   "desde": 25.0,
+   "hasta": 25.0,
+   "texto": "Tu levahtas efseis: / ELEGIDO / LOLLEVA / ELAGUA / @PARALISISALDORMIR",
+   "zona": "centro"
+  },
+  {
+   "desde": 25.5,
+   "hasta": 25.5,
+   "texto": "no / @PARALISISALDORMIR",
+   "zona": "centro"
+  },
+  {
+   "desde": 26.0,
+   "hasta": 26.5,
+   "texto": "no para de gritar. / @PARALISISALDORMIR",
+   "zona": "centro"
+  },
+  {
+   "desde": 27.0,
+   "hasta": 27.0,
+   "texto": "las / @PARALISISALDORMIR",
+   "zona": "centro"
+  },
+  {
+   "desde": 27.5,
+   "hasta": 27.5,
+   "texto": "Y las luces del / @PARALISISALDORMIR",
+   "zona": "centro"
+  },
+  {
+   "desde": 28.0,
+   "hasta": 28.5,
+   "texto": "apagan. / @PARALISISALDORMIR",
+   "zona": "centro"
+  },
+  {
+   "desde": 29.0,
+   "hasta": 29.5,
+   "texto": "Un chapoteo. / @PARALISISALDORMIR",
+   "zona": "centro"
+  },
+  {
+   "desde": 30.0,
+   "hasta": 30.0,
+   "texto": "Un chapoteo. Un / @PARALISISALDORMIR",
+   "zona": "centro"
+  },
+  {
+   "desde": 30.5,
+   "hasta": 30.5,
+   "texto": "Un chapoteo. Un / grito que / @PARALISISALDORMIR",
+   "zona": "centro"
+  },
+  {
+   "desde": 31.0,
+   "hasta": 31.5,
+   "texto": "corta. / @PARALISISALDORMIR",
+   "zona": "centro"
+  },
+  {
+   "desde": 32.0,
+   "hasta": 32.0,
+   "texto": "Cuando vuelve / @PARALISISALDORMIR",
+   "zona": "centro"
+  },
+  {
+   "desde": 32.5,
+   "hasta": 32.5,
+   "texto": "Cuando vuelve la luz, / @PARALISISALDORMIR",
+   "zona": "centro"
+  },
+  {
+   "desde": 33.0,
+   "hasta": 33.0,
+   "texto": "Cuando vuelve la luz, / falta / @PARALISISALDORMIR",
+   "zona": "centro"
+  },
+  {
+   "desde": 33.5,
+   "hasta": 34.0,
+   "texto": "uno. / @PARALISISALDORMIR",
+   "zona": "centro"
+  },
+  {
+   "desde": 34.5,
+   "hasta": 34.5,
+   "texto": "uno. Su cuaderno / @PARALISISALDORMIR",
+   "zona": "centro"
+  },
+  {
+   "desde": 35.0,
+   "hasta": 35.0,
+   "texto": "uno. Su cuaderno / flota / @PARALISISALDORMIR",
+   "zona": "centro"
+  },
+  {
+   "desde": 35.5,
+   "hasta": 36.0,
+   "texto": "agua. / @PARALISISALDORMIR",
+   "zona": "centro"
+  },
+  {
+   "desde": 36.5,
+   "hasta": 36.5,
+   "texto": "Pero el / SALIDA / @PARALISISALDORMIR",
+   "zona": "centro"
+  },
+  {
+   "desde": 37.0,
+   "hasta": 37.0,
+   "texto": "Pero el mas votado / SALIDA / @PARALISISALDQRMIR",
+   "zona": "centro"
+  },
+  {
+   "desde": 37.5,
+   "hasta": 37.5,
+   "texto": "seis. / SALIDA / @PARALISISALDORMIR",
+   "zona": "centro"
+  },
+  {
+   "desde": 38.0,
+   "hasta": 38.0,
+   "texto": "seis. / 01105 / SALIDA / @PARALISISALDORMIR",
+   "zona": "centro"
+  },
+  {
+   "desde": 38.5,
+   "hasta": 38.5,
+   "texto": "El del / @PARALISISALDORMIR",
+   "zona": "centro"
+  },
+  {
+   "desde": 39.0,
+   "hasta": 39.0,
+   "texto": "El del cinco, / @PARALISISALDORMIR",
+   "zona": "centro"
+  },
+  {
+   "desde": 39.5,
+   "hasta": 39.5,
+   "texto": "El del cinco, a tu lado, / @PARALISISALDORMIR",
+   "zona": "centro"
+  },
+  {
+   "desde": 40.0,
+   "hasta": 40.5,
+   "texto": "te susurra: / @PARALISISALDORMIR",
+   "zona": "centro"
+  },
+  {
+   "desde": 41.0,
+   "hasta": 41.0,
+   "texto": "te susurra: 《Vota / @PARALISISALDORMIR",
+   "zona": "centro"
+  },
+  {
+   "desde": 41.5,
+   "hasta": 41.5,
+   "texto": "yo, / ARALISISALDORMIR",
+   "zona": "centro"
+  },
+  {
+   "desde": 42.0,
+   "hasta": 42.0,
+   "texto": "yo, y / ARALISISALDORMIR",
+   "zona": "centro"
+  },
+  {
+   "desde": 42.5,
+   "hasta": 42.5,
+   "texto": "yo, y salimos los / RALISISALDORMIR",
+   "zona": "centro"
+  },
+  {
+   "desde": 43.0,
+   "hasta": 43.5,
+   "texto": "yo, y salimos los / dos.》 / RALISISALDORMIR",
+   "zona": "centro"
+  },
+  {
+   "desde": 44.0,
+   "hasta": 44.0,
+   "texto": "A la una, / 01:00 / SALIDA / @PARALISISALDORMIR",
+   "zona": "centro"
+  },
+  {
+   "desde": 44.5,
+   "hasta": 44.5,
+   "texto": "A la una, los / SALIDA / @PARALISISALDORMIR",
+   "zona": "centro"
+  },
+  {
+   "desde": 45.0,
+   "hasta": 45.0,
+   "texto": "A la una, los dos / levantais / @PARALISISALDORMIR",
+   "zona": "centro"
+  },
+  {
+   "desde": 45.5,
+   "hasta": 46.0,
+   "texto": "el seis. / @PARALISISALDORMIR",
+   "zona": "centro"
+  },
+  {
+   "desde": 46.5,
+   "hasta": 46.5,
+   "texto": "Y el agua / @PARALISISALDORMIR",
+   "zona": "centro"
+  },
+  {
+   "desde": 47.0,
+   "hasta": 47.0,
+   "texto": "Yel agua se lleva / @PARALISISALDORMIR",
+   "zona": "centro"
+  },
+  {
+   "desde": 47.5,
+   "hasta": 48.0,
+   "texto": "la del dos. / @PARALISISALDORMIR",
+   "zona": "centro"
+  },
+  {
+   "desde": 48.5,
+   "hasta": 48.5,
+   "texto": "El seis / @PARALISISALDORMIR",
+   "zona": "centro"
+  },
+  {
+   "desde": 49.0,
+   "hasta": 49.0,
+   "texto": "El seis sigue ahi, / @PARALISISALDORMIR",
+   "zona": "centro"
+  },
+  {
+   "desde": 49.5,
+   "hasta": 49.5,
+   "texto": "El seis sigue ahi, / gritando / @PARALISIS ALDORMIR",
+   "zona": "centro"
+  },
+  {
+   "desde": 50.0,
+   "hasta": 50.0,
+   "texto": "mas / @PARAL LDORMIR",
+   "zona": "centro"
+  },
+  {
+   "desde": 50.5,
+   "hasta": 51.0,
+   "texto": "mas que nunca. / @PARALISISALDORMIR",
+   "zona": "centro"
+  },
+  {
+   "desde": 51.5,
+   "hasta": 51.5,
+   "texto": "Entonces / @PARALISISALDORMIR",
+   "zona": "centro"
+  },
+  {
+   "desde": 52.0,
+   "hasta": 52.0,
+   "texto": "Entonces miras los / @PARALISISALDORMIR",
+   "zona": "centro"
+  },
+  {
+   "desde": 52.5,
+   "hasta": 52.5,
+   "texto": "Entonces miras los / cuadernos / @PARALISISALDORMIR",
+   "zona": "centro"
+  },
+  {
+   "desde": 53.0,
+   "hasta": 53.0,
+   "texto": "que flotan. / @PARALISISALDORMIR",
+   "zona": "centro"
+  },
+  {
+   "desde": 53.5,
+   "hasta": 53.5,
+   "texto": "Los / 55 / @PARALISISALDORMIR",
+   "zona": "centro"
+  },
+  {
+   "desde": 54.0,
+   "hasta": 54.0,
+   "texto": "Los dos, / @PARALISISALDORMIR",
+   "zona": "centro"
+  },
+  {
+   "desde": 54.5,
+   "hasta": 54.5,
+   "texto": "Los dos, abiertos / @PARALISISALDORMIR",
+   "zona": "centro"
+  },
+  {
+   "desde": 55.0,
+   "hasta": 55.0,
+   "texto": "Los dos,abiertos por / el mismo / nS / @PARALISISALDORMIR",
+   "zona": "centro"
+  },
+  {
+   "desde": 55.5,
+   "hasta": 55.5,
+   "texto": "numero: / @PARALISISALDORMIR",
+   "zona": "centro"
+  },
+  {
+   "desde": 56.0,
+   "hasta": 56.0,
+   "texto": "numero: / SS / @PARALISISALDORMIR",
+   "zona": "centro"
+  },
+  {
+   "desde": 56.5,
+   "hasta": 56.5,
+   "texto": "numero: el cinco. / nS / @PARALISISALDORMIR",
+   "zona": "centro"
+  },
+  {
+   "desde": 57.0,
+   "hasta": 57.0,
+   "texto": "numero: el cinco. / @PARALISISALDORMIR",
+   "zona": "centro"
+  },
+  {
+   "desde": 57.5,
+   "hasta": 57.5,
+   "texto": "No se / @PARALISISALDORMIR",
+   "zona": "centro"
+  },
+  {
+   "desde": 58.0,
+   "hasta": 58.5,
+   "texto": "No se lleva al mas / votado / @PARALISISALDORMIR",
+   "zona": "centro"
+  },
+  {
+   "desde": 59.0,
+   "hasta": 59.0,
+   "texto": "Se lleva / @PARALISISALDORMIR",
+   "zona": "centro"
+  },
+  {
+   "desde": 59.5,
+   "hasta": 59.5,
+   "texto": "Se lleva al que vota / @PARALISISALDORMIR",
+   "zona": "centro"
+  },
+  {
+   "desde": 60.0,
+   "hasta": 60.5,
+   "texto": "cinco. / @PARALISISALDORMIR",
+   "zona": "centro"
+  },
+  {
+   "desde": 61.0,
+   "hasta": 61.0,
+   "texto": "A las / @PARALISISALDORMIR",
+   "zona": "centro"
+  },
+  {
+   "desde": 61.5,
+   "hasta": 61.5,
+   "texto": "A las dos, / @PARALISISALDORMIR",
+   "zona": "centro"
+  },
+  {
+   "desde": 62.0,
+   "hasta": 62.0,
+   "texto": "A las dos, el seis / levanta / QQ / @PARALISISALDORMIR",
+   "zona": "centro"
+  },
+  {
+   "desde": 62.5,
+   "hasta": 62.5,
+   "texto": "el / @PARALISISALDORMIR",
+   "zona": "centro"
+  },
+  {
+   "desde": 63.0,
+   "hasta": 63.0,
+   "texto": "el cinco,furioso / @PARALISISALDORMIR",
+   "zona": "centro"
+  },
+  {
+   "desde": 63.5,
+   "hasta": 63.5,
+   "texto": "el cinco, furioso. / @PARALISISALDORMIR",
+   "zona": "centro"
+  },
+  {
+   "desde": 64.0,
+   "hasta": 64.0,
+   "texto": "@PARALISISALDORMIR",
+   "zona": "abajo"
+  },
+  {
+   "desde": 64.5,
+   "hasta": 64.5,
+   "texto": "desaparece / @PARALISISALDORMIR",
+   "zona": "centro"
+  },
+  {
+   "desde": 65.0,
+   "hasta": 65.5,
+   "texto": "desaparece bajo el / agua. / @PARALISISALDORMIR",
+   "zona": "centro"
+  },
+  {
+   "desde": 66.0,
+   "hasta": 66.0,
+   "texto": "A las / @PARALISISALDORMIR",
+   "zona": "centro"
+  },
+  {
+   "desde": 66.5,
+   "hasta": 66.5,
+   "texto": "A las tres, / @PARALISISALDORMIR",
+   "zona": "centro"
+  },
+  {
+   "desde": 67.0,
+   "hasta": 67.0,
+   "texto": "A las tres, miras el / @PARALISISALDORMIR",
+   "zona": "centro"
+  },
+  {
+   "desde": 67.5,
+   "hasta": 67.5,
+   "texto": "A las tres, miras el / agua: / @PARALISISALDORMIR",
+   "zona": "centro"
+  },
+  {
+   "desde": 68.0,
+   "hasta": 68.0,
+   "texto": "debajo / @PARALISISALDORMIR",
+   "zona": "centro"
+  },
+  {
+   "desde": 68.5,
+   "hasta": 68.5,
+   "texto": "debajo de cada uno, / @PARALISISALDORMIR",
+   "zona": "centro"
+  },
+  {
+   "desde": 69.0,
+   "hasta": 69.5,
+   "texto": "reflejo. / @PARALISISALDORMIR",
+   "zona": "centro"
+  },
+  {
+   "desde": 70.0,
+   "hasta": 70.0,
+   "texto": "Debajo / @PARALISISALDORMIR",
+   "zona": "centro"
+  },
+  {
+   "desde": 70.5,
+   "hasta": 70.5,
+   "texto": "Debajo del cinco, / @PARALISISALDORMIR",
+   "zona": "centro"
+  },
+  {
+   "desde": 71.0,
+   "hasta": 71.0,
+   "texto": "Debajoel cinco, / @PARALISISALDORMIR",
+   "zona": "centro"
+  },
+  {
+   "desde": 71.5,
+   "hasta": 71.5,
+   "texto": "Debajo del cinco, / nada. / @PARALISISALDORMIR",
+   "zona": "centro"
+  },
+  {
+   "desde": 72.0,
+   "hasta": 72.0,
+   "texto": "La / @PARALISISALDORMIR",
+   "zona": "centro"
+  },
+  {
+   "desde": 72.5,
+   "hasta": 72.5,
+   "texto": "La del tres tambien / @PA SISALDORMIR",
+   "zona": "centro"
+  },
+  {
+   "desde": 73.0,
+   "hasta": 73.0,
+   "texto": "La del tres tambien lo / ve. / @PARALISISALDORMIR",
+   "zona": "centro"
+  },
+  {
+   "desde": 73.5,
+   "hasta": 73.5,
+   "texto": "levanta / @PARALISISALDORMIR",
+   "zona": "centro"
+  },
+  {
+   "desde": 74.0,
+   "hasta": 74.5,
+   "texto": "levanta el cinco. / @PARALISISALDORMIR",
+   "zona": "centro"
+  },
+  {
+   "desde": 75.0,
+   "hasta": 75.0,
+   "texto": "Le gritas / @PARALISISALDORMIR",
+   "zona": "centro"
+  },
+  {
+   "desde": 75.5,
+   "hasta": 75.5,
+   "texto": "@PARALISISALDORMIR",
+   "zona": "abajo"
+  },
+  {
+   "desde": 76.0,
+   "hasta": 76.0,
+   "texto": "Tarde. / @PARALISISALDORMIR",
+   "zona": "centro"
+  },
+  {
+   "desde": 76.5,
+   "hasta": 76.5,
+   "texto": "Le gritas que no. / Tarde. / @PARALISISALDORMIR",
+   "zona": "centro"
+  },
+  {
+   "desde": 77.0,
+   "hasta": 77.0,
+   "texto": "Ahora / @PARALISISALDORMIR",
+   "zona": "centro"
+  },
+  {
+   "desde": 77.5,
+   "hasta": 77.5,
+   "texto": "Ahora solo quedais / @PARALISISALDORMIR",
+   "zona": "centro"
+  },
+  {
+   "desde": 78.0,
+   "hasta": 78.0,
+   "texto": "Ahora solo quedais el / cinco / @PARALISISALDORMIR",
+   "zona": "centro"
+  },
+  {
+   "desde": 78.5,
+   "hasta": 79.0,
+   "texto": "tu. / @PARALISISALDORMIR",
+   "zona": "centro"
+  },
+  {
+   "desde": 79.5,
+   "hasta": 79.5,
+   "texto": "《UItima / ULTIMA / VOTACION / SALIDA / @PARALISISALDORMIR",
+   "zona": "centro"
+  },
+  {
+   "desde": 80.0,
+   "hasta": 80.0,
+   "texto": "《Ultima votacion. / ULTIMA / QOTACION / SALIDA / @PARALISISALDORMIR",
+   "zona": "centro"
+  },
+  {
+   "desde": 80.5,
+   "hasta": 80.5,
+   "texto": "《Ultima votacion. / ULTIMA / VOTACION / SALIDA / @PARALISISALDORMIR",
+   "zona": "centro"
+  },
+  {
+   "desde": 81.0,
+   "hasta": 81.0,
+   "texto": "《Uitima votacion. Si / amanece / SI AMRNECE / NAOTE HR / SALIDA / @PARALISISALDORMIR",
+   "zona": "centro"
+  },
+  {
+   "desde": 81.5,
+   "hasta": 81.5,
+   "texto": "nadie / SI AMANECE / NAOIE HR / UOTROO / SALIDA / @PARALISISALDORMIR",
+   "zona": "centro"
+  },
+  {
+   "desde": 82.0,
+   "hasta": 82.0,
+   "texto": "nadie ha votado, / SI AMANECE / NAOIE HA / QOTROO: / SALIDA / @PARALISISALDORMIR",
+   "zona": "centro"
+  },
+  {
+   "desde": 82.5,
+   "hasta": 82.5,
+   "texto": "nadie ha votado, el / agua / EL AGUA SE / EURA / SALIDA / @PARALISISALDORMIR",
+   "zona": "centro"
+  },
+  {
+   "desde": 83.0,
+   "hasta": 83.0,
+   "texto": "lleva / EL AGUA SE / LLEURA / 05005 / SALIDA / @PARALISISALDORMIR",
+   "zona": "centro"
+  },
+  {
+   "desde": 83.5,
+   "hasta": 83.5,
+   "texto": "lleva a los dos.> / EL AGUA SE / LLEURA / SALIDA / @PARALISISALDORMIR",
+   "zona": "centro"
+  },
+  {
+   "desde": 84.0,
+   "hasta": 84.0,
+   "texto": "lleva a los dos.> / EL AGUA SE / LLEUR A / 105005 / SALIDA / @PARALISISALDORMIR",
+   "zona": "centro"
+  },
+  {
+   "desde": 84.5,
+   "hasta": 84.5,
+   "texto": "El cinco / @PARALISISALDORMIR",
+   "zona": "centro"
+  },
+  {
+   "desde": 85.0,
+   "hasta": 85.5,
+   "texto": "El cinco te sonrie: / @PARALISISALDORMIR",
+   "zona": "centro"
+  },
+  {
+   "desde": 86.0,
+   "hasta": 86.5,
+   "texto": "El cinco te sonrie: / 《Votame. / @PARALISISALDORMIR",
+   "zona": "centro"
+  },
+  {
+   "desde": 87.0,
+   "hasta": 87.0,
+   "texto": "Te prometo / @PARALISISALDORMIR",
+   "zona": "centro"
+  },
+  {
+   "desde": 87.5,
+   "hasta": 88.0,
+   "texto": "Te prometo que sales / tu. / @PARALISISALDORMIR",
+   "zona": "centro"
+  },
+  {
+   "desde": 88.5,
+   "hasta": 88.5,
+   "texto": "Pero / 55 / @PARALISISALDORMIR",
+   "zona": "centro"
+  },
+  {
+   "desde": 89.0,
+   "hasta": 89.0,
+   "texto": "Pero ya sabes lo / @PARALISISALDORMIR",
+   "zona": "centro"
+  },
+  {
+   "desde": 89.5,
+   "hasta": 89.5,
+   "texto": "pasa / SS / @PARALISISALDORMIR",
+   "zona": "centro"
+  },
+  {
+   "desde": 90.0,
+   "hasta": 90.0,
+   "texto": "pasa a los que le / votan. / @PARALISISALDORMIR",
+   "zona": "centro"
+  },
+  {
+   "desde": 90.5,
+   "hasta": 90.5,
+   "texto": "pasa a los gue le / votan. / @PARALISISALDORMIR",
+   "zona": "centro"
+  },
+  {
+   "desde": 91.0,
+   "hasta": 91.0,
+   "texto": "Yla unica / SALIDA / @PARALISISALDORMIR",
+   "zona": "centro"
+  },
+  {
+   "desde": 91.5,
+   "hasta": 91.5,
+   "texto": "la.unica puerta / SALIDA / @PARALISISALDORMIR",
+   "zona": "centro"
+  },
+  {
+   "desde": 92.0,
+   "hasta": 92.0,
+   "texto": "otro.... / SALIDA / @PARALISISALDORMIR",
+   "zona": "centro"
+  },
+  {
+   "desde": 92.5,
+   "hasta": 92.5,
+   "texto": "xotro:lado: 8008 / SALIDA / @PARALISISALDORMIR",
+   "zona": "centro"
+  },
+  {
+   "desde": 93.0,
+   "hasta": 93.0,
+   "texto": "otro lado: veinticinco / SALIDA / @PARALISISALDORMIR",
+   "zona": "centro"
+  },
+  {
+   "desde": 93.5,
+   "hasta": 93.5,
+   "texto": "otro lado: veinticinco / 05157 / SALIDA / @PARALISISALDORMIR",
+   "zona": "centro"
+  },
+  {
+   "desde": 94.0,
+   "hasta": 94.0,
+   "texto": "otro lado:veinticinco / metros / 05:57 / SALIDA / @PARALISISALDORMIR",
+   "zona": "centro"
+  },
+  {
+   "desde": 94.5,
+   "hasta": 94.5,
+   "texto": "de agua. / 05:57 / SALIDA / @PARALISISALDORMIR",
+   "zona": "centro"
+  },
+  {
+   "desde": 95.0,
+   "hasta": 95.0,
+   "texto": "agua. / SALIDA / @PARALISISALDORMIR",
+   "zona": "centro"
+  },
+  {
+   "desde": 95.5,
+   "hasta": 95.5,
+   "texto": "Son las / 05:57 / SALIDA / @PARALISISALDORMIR",
+   "zona": "centro"
+  },
+  {
+   "desde": 96.0,
+   "hasta": 97.0,
+   "texto": "Son las 5:58. / 05:58 / SALIDA / @PARALISISALDORMIR",
+   "zona": "centro"
+  },
+  {
+   "desde": 97.5,
+   "hasta": 97.5,
+   "texto": "Qué haces? / 05:58 / SALIDA / @PARALISISALRORMIR",
+   "zona": "centro"
+  },
+  {
+   "desde": 98.0,
+   "hasta": 98.0,
+   "texto": "Qué haces? / @PARALISISALDORMIR",
+   "zona": "centro"
+  },
+  {
+   "desde": 98.5,
+   "hasta": 98.5,
+   "texto": "La / @PARALISISALDORMIR",
+   "zona": "centro"
+  },
+  {
+   "desde": 99.0,
+   "hasta": 99.0,
+   "texto": "La A: / @PARALISISALDORMIR / LE VOTAS",
+   "zona": "centro"
+  },
+  {
+   "desde": 99.5,
+   "hasta": 99.5,
+   "texto": "La A:le haces / @PARALISISALDORMIR / LE VOTAS",
+   "zona": "centro"
+  },
+  {
+   "desde": 100.0,
+   "hasta": 100.0,
+   "texto": "La A: le haces caso / @PARALISISALDORMII / LE VOTAS",
+   "zona": "centro"
+  },
+  {
+   "desde": 100.5,
+   "hasta": 101.0,
+   "texto": "le votas. / @PARALISISALDORMIR / LE VOTAS",
+   "zona": "centro"
+  },
+  {
+   "desde": 101.5,
+   "hasta": 101.5,
+   "texto": "O laB: / ARALISISALDOR / TE TIRAS AL AGUA",
+   "zona": "centro"
+  },
+  {
+   "desde": 102.0,
+   "hasta": 102.0,
+   "texto": "O la B: te / TE TIRAS AL AGUA",
+   "zona": "centro"
+  },
+  {
+   "desde": 102.5,
+   "hasta": 102.5,
+   "texto": "agua / TE TIRAS AL AGUA",
+   "zona": "centro"
+  },
+  {
+   "desde": 103.0,
+   "hasta": 103.0,
+   "texto": "agua y nadas / TE TIRAS AL AGUA",
+   "zona": "centro"
+  },
+  {
+   "desde": 103.5,
+   "hasta": 103.5,
+   "texto": "agua y nadas hacia la / TE TIRAS AL AGUA",
+   "zona": "centro"
+  },
+  {
+   "desde": 104.0,
+   "hasta": 104.5,
+   "texto": "agua y nadas hacia la / puerta. / TE TIRAS AL AGUA",
+   "zona": "centro"
+  },
+  {
+   "desde": 105.0,
+   "hasta": 105.0,
+   "texto": "Sigueme,para / @PARALISISALDQRMIR",
+   "zona": "centro"
+  },
+  {
+   "desde": 105.5,
+   "hasta": 105.5,
+   "texto": "Sigueme para ver / como / GPARALISISALDQRMIR",
+   "zona": "centro"
+  },
+  {
+   "desde": 106.0,
+   "hasta": 106.0,
+   "texto": "Sigueme para ver / como sigue. / @PARALISISALDORMIR",
+   "zona": "centro"
+  },
+  {
+   "desde": 106.5,
+   "hasta": 106.5,
+   "texto": "Sigueme para ver / como sigue. / @RARALISISALDQRMIR",
+   "zona": "centro"
+  }
+ ],
+ "primer_texto_s": 0.0,
+ "texto_gancho": "Cada hora, / @PARALISISALDORMIR | Cada hora, el / @PARALISISALDORMIR | Cada hora, el agua de / esta / @PARALISISALDORMIR | piscina / @PARALISISALDORMIR | piscina se traga / @PARALISISALDORMIR | piscina se traga a / alguien. / @PARALISISALDORMIR",
+ "palabras_texto_gancho": 26,
+ "pct_tiempo_con_texto": 100,
+ "habla": {
+  "hay_voz": true,
+  "primera_palabra_s": 0.0,
+  "palabras": 310,
+  "palabras_por_seg": 2.9,
+  "palabras_por_seg_hablando": 4.05,
+  "palabras_primeros_3s": 11,
+  "frase_primeros_3s": "Cada hora el agua de esta piscina se traga a alguien,"
+ },
+ "volumen": {
+  "integrado_lufs": -21.2,
+  "por_segundo": [
+   -48.8,
+   -18.8,
+   -19.9,
+   -25.6,
+   -27.9,
+   -21.2,
+   -28.2,
+   -26.0,
+   -26.1,
+   -24.5,
+   -29.8,
+   -19.4,
+   -27.9,
+   -19.3,
+   -28.7,
+   -25.0,
+   -20.5,
+   -26.3,
+   -30.0,
+   -21.9,
+   -25.0,
+   -23.3,
+   -18.3,
+   -28.6,
+   -22.0,
+   -27.7,
+   -26.8,
+   -22.5,
+   -26.8,
+   -27.1,
+   -23.3,
+   -31.5,
+   -21.0,
+   -27.0,
+   -26.5,
+   -24.8,
+   -32.7,
+   -23.2,
+   -28.2,
+   -22.4,
+   -29.4,
+   -29.0,
+   -27.0,
+   -31.1,
+   -18.7,
+   -21.6,
+   -25.6,
+   -22.9,
+   -26.1,
+   -22.3,
+   -23.3,
+   -27.7,
+   -22.6,
+   -31.4,
+   -23.4,
+   -23.9,
+   -31.7,
+   -27.9,
+   -26.2,
+   -22.5,
+   -30.6,
+   -22.4,
+   -19.2,
+   -22.5,
+   -23.6,
+   -27.9,
+   -23.3,
+   -27.0,
+   -20.5,
+   -28.7,
+   -24.1,
+   -29.3,
+   -23.1,
+   -23.2,
+   -25.6,
+   -17.8,
+   -28.0,
+   -20.1,
+   -25.2,
+   -26.6,
+   -23.7,
+   -18.2,
+   -18.3,
+   -19.0,
+   -30.1,
+   -28.4,
+   -30.6,
+   -24.1,
+   -32.2,
+   -22.8,
+   -28.3,
+   -20.3,
+   -25.6,
+   -25.2,
+   -27.7,
+   -28.6,
+   -24.4,
+   -31.3,
+   -29.6,
+   -22.7,
+   -23.7,
+   -26.5,
+   -22.9,
+   -21.8,
+   -32.1,
+   -21.8,
+   -39.5,
+   -49.9
+  ],
+  "silencios": [
+   {
+    "desde": 106.5,
+    "hasta": 107.3
+   }
+  ]
+ }
+}

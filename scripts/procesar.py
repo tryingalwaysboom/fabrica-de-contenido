@@ -21,7 +21,7 @@ except Exception:
 def model():
     global _m
     if _m is None:
-        _m = WhisperModel(MODEL, device="cpu", compute_type="int8")
+        _m = WhisperModel(MODEL, device="cpu", compute_type="int8", cpu_threads=os.cpu_count() or 4)
     return _m
 
 
@@ -93,6 +93,21 @@ def run(vid, url):
     print("ok", vid, datos["cuenta"], len(fr), "fotogramas", len(segs), "segmentos")
 
 
+def publicar(vid):
+    """Sube a GitHub cada vídeo en cuanto está listo, para no perder nada si la ejecución se corta."""
+    if not os.environ.get("GITHUB_ACTIONS"):
+        return
+    sh = lambda *c: subprocess.run(list(c), cwd=ROOT, capture_output=True, text=True)
+    sh("git", "add", "procesados")
+    if sh("git", "diff", "--cached", "--quiet").returncode == 0:
+        return
+    sh("git", "commit", "-m", f"Procesado {vid}")
+    for _ in range(3):
+        sh("git", "pull", "--rebase", "-X", "theirs", "origin", "main")
+        if sh("git", "push", "origin", "HEAD:main").returncode == 0:
+            return
+
+
 def main():
     for line in open(os.path.join(ROOT, "pendientes", "urls.txt"), encoding="utf-8").read().splitlines():
         p = line.strip().split()
@@ -100,11 +115,14 @@ def main():
             continue
         try:
             run(p[0], p[1])
+            publicar(p[0])
+            continue
         except Exception as e:
             os.makedirs(os.path.join(OUT, p[0]), exist_ok=True)
             json.dump({"id": p[0], "url": p[1], "error": str(e)[:500]},
                       open(os.path.join(OUT, p[0], "datos.json"), "w", encoding="utf-8"), ensure_ascii=False)
             print("error", p[0], e)
+            publicar(p[0])
 
 
 if __name__ == "__main__":

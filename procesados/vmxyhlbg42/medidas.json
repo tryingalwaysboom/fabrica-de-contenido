@@ -1,0 +1,850 @@
+{
+ "cortes": [
+  12.82,
+  26.3,
+  28.78,
+  30.92,
+  40.98,
+  43.95,
+  46.53
+ ],
+ "n_cortes": 7,
+ "primer_corte_s": 12.82,
+ "cortes_por_10s": 0.93,
+ "plano_medio_s": 9.38,
+ "plano_mas_largo_s": 28.47,
+ "texto_pantalla": [
+  {
+   "desde": 0.5,
+   "hasta": 0.5,
+   "texto": "que",
+   "zona": "abajo"
+  },
+  {
+   "desde": 1.0,
+   "hasta": 1.0,
+   "texto": "isla",
+   "zona": "abajo"
+  },
+  {
+   "desde": 1.5,
+   "hasta": 1.5,
+   "texto": "medio",
+   "zona": "abajo"
+  },
+  {
+   "desde": 2.0,
+   "hasta": 2.5,
+   "texto": "oceano Atlantico",
+   "zona": "abajo"
+  },
+  {
+   "desde": 3.5,
+   "hasta": 3.5,
+   "texto": "viven",
+   "zona": "abajo"
+  },
+  {
+   "desde": 4.0,
+   "hasta": 4.0,
+   "texto": "caballos",
+   "zona": "abajo"
+  },
+  {
+   "desde": 4.5,
+   "hasta": 4.5,
+   "texto": "salvajes",
+   "zona": "abajo"
+  },
+  {
+   "desde": 5.0,
+   "hasta": 5.0,
+   "texto": "en",
+   "zona": "abajo"
+  },
+  {
+   "desde": 5.5,
+   "hasta": 5.5,
+   "texto": "libertad?",
+   "zona": "abajo"
+  },
+  {
+   "desde": 6.5,
+   "hasta": 6.5,
+   "texto": "es",
+   "zona": "abajo"
+  },
+  {
+   "desde": 7.0,
+   "hasta": 7.0,
+   "texto": "isla",
+   "zona": "abajo"
+  },
+  {
+   "desde": 7.5,
+   "hasta": 7.5,
+   "texto": "con",
+   "zona": "abajo"
+  },
+  {
+   "desde": 8.0,
+   "hasta": 8.0,
+   "texto": "de",
+   "zona": "abajo"
+  },
+  {
+   "desde": 8.5,
+   "hasta": 8.5,
+   "texto": "luna",
+   "zona": "abajo"
+  },
+  {
+   "desde": 9.5,
+   "hasta": 9.5,
+   "texto": "situada",
+   "zona": "abajo"
+  },
+  {
+   "desde": 10.5,
+   "hasta": 10.5,
+   "texto": "costa",
+   "zona": "abajo"
+  },
+  {
+   "desde": 11.0,
+   "hasta": 11.0,
+   "texto": "Novas / Nova",
+   "zona": "centro"
+  },
+  {
+   "desde": 11.5,
+   "hasta": 11.5,
+   "texto": "Nova Scotia / Scotia",
+   "zona": "centro"
+  },
+  {
+   "desde": 12.0,
+   "hasta": 12.0,
+   "texto": "Nova Scotia / Canada",
+   "zona": "centro"
+  },
+  {
+   "desde": 12.5,
+   "hasta": 12.5,
+   "texto": "Canada",
+   "zona": "abajo"
+  },
+  {
+   "desde": 13.5,
+   "hasta": 13.5,
+   "texto": "es",
+   "zona": "abajo"
+  },
+  {
+   "desde": 14.0,
+   "hasta": 14.0,
+   "texto": "lugares",
+   "zona": "abajo"
+  },
+  {
+   "desde": 14.5,
+   "hasta": 14.5,
+   "texto": "mas",
+   "zona": "abajo"
+  },
+  {
+   "desde": 15.0,
+   "hasta": 15.0,
+   "texto": "remotos",
+   "zona": "abajo"
+  },
+  {
+   "desde": 15.5,
+   "hasta": 15.5,
+   "texto": "tierra",
+   "zona": "abajo"
+  },
+  {
+   "desde": 16.5,
+   "hasta": 16.5,
+   "texto": "La isi. / llama",
+   "zona": "centro"
+  },
+  {
+   "desde": 17.0,
+   "hasta": 17.0,
+   "texto": "La isla Sable / isla",
+   "zona": "centro"
+  },
+  {
+   "desde": 17.5,
+   "hasta": 17.5,
+   "texto": "La isla Sable / sable",
+   "zona": "centro"
+  },
+  {
+   "desde": 18.0,
+   "hasta": 18.0,
+   "texto": "Sable / La isla",
+   "zona": "centro"
+  },
+  {
+   "desde": 18.5,
+   "hasta": 18.5,
+   "texto": "isla",
+   "zona": "abajo"
+  },
+  {
+   "desde": 19.0,
+   "hasta": 19.0,
+   "texto": "sable",
+   "zona": "abajo"
+  },
+  {
+   "desde": 19.5,
+   "hasta": 19.5,
+   "texto": "unos",
+   "zona": "abajo"
+  },
+  {
+   "desde": 20.0,
+   "hasta": 20.0,
+   "texto": "20kkm / 38km",
+   "zona": "centro"
+  },
+  {
+   "desde": 20.5,
+   "hasta": 20.5,
+   "texto": "31 km / 38km",
+   "zona": "centro"
+  },
+  {
+   "desde": 21.0,
+   "hasta": 21.0,
+   "texto": "38 km / largo",
+   "zona": "centro"
+  },
+  {
+   "desde": 21.5,
+   "hasta": 21.5,
+   "texto": "38 km / pero",
+   "zona": "centro"
+  },
+  {
+   "desde": 22.0,
+   "hasta": 22.0,
+   "texto": "ancho",
+   "zona": "abajo"
+  },
+  {
+   "desde": 22.5,
+   "hasta": 22.5,
+   "texto": "tan",
+   "zona": "abajo"
+  },
+  {
+   "desde": 23.0,
+   "hasta": 23.0,
+   "texto": "estrecho",
+   "zona": "abajo"
+  },
+  {
+   "desde": 23.5,
+   "hasta": 23.5,
+   "texto": "puedes",
+   "zona": "abajo"
+  },
+  {
+   "desde": 24.0,
+   "hasta": 24.0,
+   "texto": "cruzarlo",
+   "zona": "abajo"
+  },
+  {
+   "desde": 25.0,
+   "hasta": 25.0,
+   "texto": "en",
+   "zona": "abajo"
+  },
+  {
+   "desde": 26.5,
+   "hasta": 26.5,
+   "texto": "isla",
+   "zona": "abajo"
+  },
+  {
+   "desde": 27.0,
+   "hasta": 27.0,
+   "texto": "rodeada",
+   "zona": "abajo"
+  },
+  {
+   "desde": 27.5,
+   "hasta": 28.0,
+   "texto": "de",
+   "zona": "abajo"
+  },
+  {
+   "desde": 28.5,
+   "hasta": 28.5,
+   "texto": "arena",
+   "zona": "abajo"
+  },
+  {
+   "desde": 29.0,
+   "hasta": 29.0,
+   "texto": "fuertes",
+   "zona": "abajo"
+  },
+  {
+   "desde": 29.5,
+   "hasta": 29.5,
+   "texto": "corrientes",
+   "zona": "abajo"
+  },
+  {
+   "desde": 30.0,
+   "hasta": 30.0,
+   "texto": "marinas",
+   "zona": "abajo"
+  },
+  {
+   "desde": 31.0,
+   "hasta": 31.0,
+   "texto": "aqui",
+   "zona": "abajo"
+  },
+  {
+   "desde": 31.5,
+   "hasta": 31.5,
+   "texto": "han",
+   "zona": "abajo"
+  },
+  {
+   "desde": 32.0,
+   "hasta": 32.0,
+   "texto": "registrado",
+   "zona": "abajo"
+  },
+  {
+   "desde": 32.5,
+   "hasta": 33.0,
+   "texto": "400",
+   "zona": "abajo"
+  },
+  {
+   "desde": 33.5,
+   "hasta": 34.0,
+   "texto": "naufragios",
+   "zona": "abajo"
+  },
+  {
+   "desde": 35.0,
+   "hasta": 35.0,
+   "texto": "la",
+   "zona": "abajo"
+  },
+  {
+   "desde": 35.5,
+   "hasta": 35.5,
+   "texto": "llama",
+   "zona": "abajo"
+  },
+  {
+   "desde": 36.0,
+   "hasta": 36.0,
+   "texto": "Ceme n: / cementerio",
+   "zona": "centro"
+  },
+  {
+   "desde": 36.5,
+   "hasta": 36.5,
+   "texto": "cementerio / cementerio",
+   "zona": "centro"
+  },
+  {
+   "desde": 37.0,
+   "hasta": 37.0,
+   "texto": "Cementerio / Atlantico",
+   "zona": "centro"
+  },
+  {
+   "desde": 37.5,
+   "hasta": 37.5,
+   "texto": "cementerio",
+   "zona": "arriba"
+  },
+  {
+   "desde": 38.0,
+   "hasta": 38.0,
+   "texto": "la",
+   "zona": "abajo"
+  },
+  {
+   "desde": 38.5,
+   "hasta": 38.5,
+   "texto": "isla",
+   "zona": "abajo"
+  },
+  {
+   "desde": 39.0,
+   "hasta": 39.0,
+   "texto": "mas",
+   "zona": "abajo"
+  },
+  {
+   "desde": 39.5,
+   "hasta": 39.5,
+   "texto": "500",
+   "zona": "abajo"
+  },
+  {
+   "desde": 40.0,
+   "hasta": 40.0,
+   "texto": "caballos",
+   "zona": "abajo"
+  },
+  {
+   "desde": 40.5,
+   "hasta": 40.5,
+   "texto": "salvajes",
+   "zona": "abajo"
+  },
+  {
+   "desde": 41.5,
+   "hasta": 41.5,
+   "texto": "sobreviven",
+   "zona": "abajo"
+  },
+  {
+   "desde": 42.0,
+   "hasta": 42.0,
+   "texto": "si",
+   "zona": "abajo"
+  },
+  {
+   "desde": 42.5,
+   "hasta": 42.5,
+   "texto": "los",
+   "zona": "abajo"
+  },
+  {
+   "desde": 43.0,
+   "hasta": 43.0,
+   "texto": "inviernos",
+   "zona": "abajo"
+  },
+  {
+   "desde": 44.0,
+   "hasta": 44.0,
+   "texto": "beben",
+   "zona": "abajo"
+  },
+  {
+   "desde": 44.5,
+   "hasta": 44.5,
+   "texto": "agua",
+   "zona": "abajo"
+  },
+  {
+   "desde": 45.0,
+   "hasta": 45.0,
+   "texto": "lluvia",
+   "zona": "abajo"
+  },
+  {
+   "desde": 45.5,
+   "hasta": 45.5,
+   "texto": "estanques",
+   "zona": "abajo"
+  },
+  {
+   "desde": 46.0,
+   "hasta": 46.0,
+   "texto": "naturales",
+   "zona": "abajo"
+  },
+  {
+   "desde": 46.5,
+   "hasta": 46.5,
+   "texto": "viven",
+   "zona": "abajo"
+  },
+  {
+   "desde": 47.0,
+   "hasta": 47.0,
+   "texto": "completamente",
+   "zona": "abajo"
+  },
+  {
+   "desde": 47.5,
+   "hasta": 47.5,
+   "texto": "ayuda",
+   "zona": "abajo"
+  },
+  {
+   "desde": 48.0,
+   "hasta": 48.0,
+   "texto": "ser",
+   "zona": "abajo"
+  },
+  {
+   "desde": 49.5,
+   "hasta": 49.5,
+   "texto": "pero",
+   "zona": "abajo"
+  },
+  {
+   "desde": 50.0,
+   "hasta": 50.0,
+   "texto": "de",
+   "zona": "abajo"
+  },
+  {
+   "desde": 50.5,
+   "hasta": 50.5,
+   "texto": "vienen",
+   "zona": "abajo"
+  },
+  {
+   "desde": 51.0,
+   "hasta": 51.0,
+   "texto": "estos",
+   "zona": "abajo"
+  },
+  {
+   "desde": 51.5,
+   "hasta": 51.5,
+   "texto": "caballos",
+   "zona": "abajo"
+  },
+  {
+   "desde": 52.5,
+   "hasta": 52.5,
+   "texto": "quienes",
+   "zona": "abajo"
+  },
+  {
+   "desde": 53.0,
+   "hasta": 53.0,
+   "texto": "que",
+   "zona": "abajo"
+  },
+  {
+   "desde": 53.5,
+   "hasta": 53.5,
+   "texto": "escaparon",
+   "zona": "abajo"
+  },
+  {
+   "desde": 54.0,
+   "hasta": 54.0,
+   "texto": "barcos",
+   "zona": "abajo"
+  },
+  {
+   "desde": 54.5,
+   "hasta": 55.0,
+   "texto": "naufragados",
+   "zona": "abajo"
+  },
+  {
+   "desde": 55.5,
+   "hasta": 55.5,
+   "texto": "transportaban",
+   "zona": "abajo"
+  },
+  {
+   "desde": 56.0,
+   "hasta": 56.0,
+   "texto": "caballos",
+   "zona": "abajo"
+  },
+  {
+   "desde": 57.0,
+   "hasta": 57.0,
+   "texto": "otros",
+   "zona": "abajo"
+  },
+  {
+   "desde": 57.5,
+   "hasta": 57.5,
+   "texto": "dicen",
+   "zona": "abajo"
+  },
+  {
+   "desde": 58.0,
+   "hasta": 58.0,
+   "texto": "llevados",
+   "zona": "abajo"
+  },
+  {
+   "desde": 58.5,
+   "hasta": 58.5,
+   "texto": "por",
+   "zona": "abajo"
+  },
+  {
+   "desde": 59.0,
+   "hasta": 59.0,
+   "texto": "franceses",
+   "zona": "abajo"
+  },
+  {
+   "desde": 59.5,
+   "hasta": 59.5,
+   "texto": "siglo",
+   "zona": "abajo"
+  },
+  {
+   "desde": 60.0,
+   "hasta": 60.0,
+   "texto": "XVIII",
+   "zona": "abajo"
+  },
+  {
+   "desde": 61.0,
+   "hasta": 61.0,
+   "texto": "trabajar",
+   "zona": "abajo"
+  },
+  {
+   "desde": 61.5,
+   "hasta": 61.5,
+   "texto": "la",
+   "zona": "abajo"
+  },
+  {
+   "desde": 62.0,
+   "hasta": 62.0,
+   "texto": "agricultura",
+   "zona": "abajo"
+  },
+  {
+   "desde": 63.0,
+   "hasta": 63.0,
+   "texto": "fueron",
+   "zona": "abajo"
+  },
+  {
+   "desde": 63.5,
+   "hasta": 63.5,
+   "texto": "abandonados",
+   "zona": "abajo"
+  },
+  {
+   "desde": 64.5,
+   "hasta": 64.5,
+   "texto": "solo",
+   "zona": "abajo"
+  },
+  {
+   "desde": 65.0,
+   "hasta": 65.0,
+   "texto": "pocos",
+   "zona": "abajo"
+  },
+  {
+   "desde": 65.5,
+   "hasta": 65.5,
+   "texto": "cientificos",
+   "zona": "abajo"
+  },
+  {
+   "desde": 66.0,
+   "hasta": 66.5,
+   "texto": "guardaparques",
+   "zona": "abajo"
+  },
+  {
+   "desde": 67.5,
+   "hasta": 67.5,
+   "texto": "trabajan",
+   "zona": "abajo"
+  },
+  {
+   "desde": 68.0,
+   "hasta": 68.0,
+   "texto": "isla",
+   "zona": "abajo"
+  },
+  {
+   "desde": 69.0,
+   "hasta": 69.0,
+   "texto": "Canada",
+   "zona": "abajo"
+  },
+  {
+   "desde": 69.5,
+   "hasta": 69.5,
+   "texto": "restringe",
+   "zona": "abajo"
+  },
+  {
+   "desde": 70.0,
+   "hasta": 70.0,
+   "texto": "acceso",
+   "zona": "abajo"
+  },
+  {
+   "desde": 70.5,
+   "hasta": 70.5,
+   "texto": "isla",
+   "zona": "abajo"
+  },
+  {
+   "desde": 71.5,
+   "hasta": 71.5,
+   "texto": "los",
+   "zona": "abajo"
+  },
+  {
+   "desde": 72.0,
+   "hasta": 72.0,
+   "texto": "INVITE / turistas",
+   "zona": "centro"
+  },
+  {
+   "desde": 72.5,
+   "hasta": 72.5,
+   "texto": "INVITE / permiso",
+   "zona": "centro"
+  },
+  {
+   "desde": 73.0,
+   "hasta": 73.0,
+   "texto": "INVITE / especial",
+   "zona": "centro"
+  },
+  {
+   "desde": 73.5,
+   "hasta": 73.5,
+   "texto": "INVITE / pueden",
+   "zona": "centro"
+  },
+  {
+   "desde": 74.0,
+   "hasta": 74.0,
+   "texto": "INVITE / visitarla",
+   "zona": "centro"
+  },
+  {
+   "desde": 74.5,
+   "hasta": 74.5,
+   "texto": "INVITE",
+   "zona": "arriba"
+  }
+ ],
+ "primer_texto_s": 0.5,
+ "texto_gancho": "que | isla | medio | oceano Atlantico",
+ "palabras_texto_gancho": 5,
+ "pct_tiempo_con_texto": 84,
+ "habla": {
+  "hay_voz": true,
+  "primera_palabra_s": 0.0,
+  "palabras": 200,
+  "palabras_por_seg": 2.67,
+  "palabras_por_seg_hablando": 3.02,
+  "palabras_primeros_3s": 10,
+  "frase_primeros_3s": "¿Sabías que hay una isla en medio del Océano Atlántico,"
+ },
+ "volumen": {
+  "integrado_lufs": -27.4,
+  "por_segundo": [
+   -53.5,
+   -26.8,
+   -27.7,
+   -28.4,
+   -27.0,
+   -27.3,
+   -30.3,
+   -26.6,
+   -26.2,
+   -29.8,
+   -27.3,
+   -28.7,
+   -29.8,
+   -24.9,
+   -27.1,
+   -29.4,
+   -26.8,
+   -29.3,
+   -33.9,
+   -27.8,
+   -29.1,
+   -34.8,
+   -26.4,
+   -30.1,
+   -27.8,
+   -31.9,
+   -30.6,
+   -27.0,
+   -28.9,
+   -28.0,
+   -32.2,
+   -25.5,
+   -28.2,
+   -29.3,
+   -36.3,
+   -27.4,
+   -27.2,
+   -37.8,
+   -26.9,
+   -28.1,
+   -31.6,
+   -30.2,
+   -28.5,
+   -33.1,
+   -29.2,
+   -28.6,
+   -28.3,
+   -29.1,
+   -32.2,
+   -31.6,
+   -28.1,
+   -29.5,
+   -29.0,
+   -27.8,
+   -27.9,
+   -29.7,
+   -34.7,
+   -27.0,
+   -27.9,
+   -28.1,
+   -31.8,
+   -26.6,
+   -30.9,
+   -26.1,
+   -32.6,
+   -27.3,
+   -27.9,
+   -29.2,
+   -34.2,
+   -24.4,
+   -29.9,
+   -30.0,
+   -27.1,
+   -29.3,
+   -31.9,
+   -44.2
+  ],
+  "silencios": [
+   {
+    "desde": 17.9,
+    "hasta": 18.4
+   },
+   {
+    "desde": 21.2,
+    "hasta": 21.6
+   },
+   {
+    "desde": 34.1,
+    "hasta": 34.6
+   },
+   {
+    "desde": 37.5,
+    "hasta": 38.0
+   }
+  ]
+ }
+}

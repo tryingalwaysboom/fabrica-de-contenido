@@ -1,0 +1,907 @@
+{
+ "cortes": [
+  4.42,
+  14.47,
+  19.48,
+  26.9,
+  41.83,
+  70.03
+ ],
+ "n_cortes": 6,
+ "primer_corte_s": 4.42,
+ "cortes_por_10s": 0.76,
+ "plano_medio_s": 11.29,
+ "plano_mas_largo_s": 28.2,
+ "texto_pantalla": [
+  {
+   "desde": 0.0,
+   "hasta": 0.5,
+   "texto": "4 habitos que muchas / mujeres hacen y aumentan / el riesgo de cancer",
+   "zona": "arriba"
+  },
+  {
+   "desde": 1.0,
+   "hasta": 1.0,
+   "texto": "4 habitos que muchas / mujeres haceny aumentan / el riesgo de cancer",
+   "zona": "arriba"
+  },
+  {
+   "desde": 1.5,
+   "hasta": 1.5,
+   "texto": "4habitos que muchas / mujeres hacen y aumentan / elriesgo decancer",
+   "zona": "arriba"
+  },
+  {
+   "desde": 2.0,
+   "hasta": 2.0,
+   "texto": "4 habitos que muchas / mujeres hacen y aumentan / el riesgo de cancer",
+   "zona": "arriba"
+  },
+  {
+   "desde": 2.5,
+   "hasta": 2.5,
+   "texto": "4habitos que muchas / mujeres hacen y aumentan / el riesgo de cancer",
+   "zona": "arriba"
+  },
+  {
+   "desde": 3.0,
+   "hasta": 4.0,
+   "texto": "4 habitos que muchas / mujeres hacen y aumentan / el riesgo de cancer",
+   "zona": "arriba"
+  },
+  {
+   "desde": 4.5,
+   "hasta": 4.5,
+   "texto": "EI",
+   "zona": "arriba"
+  },
+  {
+   "desde": 5.0,
+   "hasta": 5.0,
+   "texto": "El dano tarda",
+   "zona": "arriba"
+  },
+  {
+   "desde": 5.5,
+   "hasta": 5.5,
+   "texto": "El dano tarda anos",
+   "zona": "arriba"
+  },
+  {
+   "desde": 6.0,
+   "hasta": 6.0,
+   "texto": "El dano tarda anosen / aparecer,",
+   "zona": "arriba"
+  },
+  {
+   "desde": 6.5,
+   "hasta": 6.5,
+   "texto": "por",
+   "zona": "arriba"
+  },
+  {
+   "desde": 7.0,
+   "hasta": 7.0,
+   "texto": "por eso, si",
+   "zona": "arriba"
+  },
+  {
+   "desde": 7.5,
+   "hasta": 7.5,
+   "texto": "por eso, si haces alguno",
+   "zona": "arriba"
+  },
+  {
+   "desde": 8.0,
+   "hasta": 8.0,
+   "texto": "de estos",
+   "zona": "arriba"
+  },
+  {
+   "desde": 8.5,
+   "hasta": 8.5,
+   "texto": "todavia",
+   "zona": "arriba"
+  },
+  {
+   "desde": 9.0,
+   "hasta": 9.0,
+   "texto": "todavia estas",
+   "zona": "arriba"
+  },
+  {
+   "desde": 9.5,
+   "hasta": 9.5,
+   "texto": "todavia estas muy a",
+   "zona": "arriba"
+  },
+  {
+   "desde": 10.0,
+   "hasta": 10.0,
+   "texto": "de cai mbiarlo / 00",
+   "zona": "centro"
+  },
+  {
+   "desde": 10.5,
+   "hasta": 10.5,
+   "texto": "de cambiarlo. / 00",
+   "zona": "centro"
+  },
+  {
+   "desde": 12.0,
+   "hasta": 12.0,
+   "texto": "Meter",
+   "zona": "arriba"
+  },
+  {
+   "desde": 12.5,
+   "hasta": 12.5,
+   "texto": "Meter las manos a",
+   "zona": "arriba"
+  },
+  {
+   "desde": 13.0,
+   "hasta": 13.0,
+   "texto": "lampara de",
+   "zona": "arriba"
+  },
+  {
+   "desde": 13.5,
+   "hasta": 13.5,
+   "texto": "lampara de unas sin",
+   "zona": "arriba"
+  },
+  {
+   "desde": 14.0,
+   "hasta": 14.0,
+   "texto": "lampara de unas sin / proteccion.",
+   "zona": "arriba"
+  },
+  {
+   "desde": 14.5,
+   "hasta": 14.5,
+   "texto": "Esa",
+   "zona": "arriba"
+  },
+  {
+   "desde": 15.0,
+   "hasta": 15.0,
+   "texto": "Esa luz ultravioleta",
+   "zona": "arriba"
+  },
+  {
+   "desde": 15.5,
+   "hasta": 15.5,
+   "texto": "Esa luz ultravioleta entra",
+   "zona": "arriba"
+  },
+  {
+   "desde": 16.0,
+   "hasta": 16.0,
+   "texto": "Esa luz ultravioleta entra / directo",
+   "zona": "arriba"
+  },
+  {
+   "desde": 16.5,
+   "hasta": 16.5,
+   "texto": "a la pielde / odopobe / pooboo",
+   "zona": "centro"
+  },
+  {
+   "desde": 17.0,
+   "hasta": 17.0,
+   "texto": "dedos / opooa",
+   "zona": "centro"
+  },
+  {
+   "desde": 17.5,
+   "hasta": 17.5,
+   "texto": "dedos y con las / repeticiones",
+   "zona": "arriba"
+  },
+  {
+   "desde": 18.0,
+   "hasta": 18.0,
+   "texto": "va",
+   "zona": "arriba"
+  },
+  {
+   "desde": 18.5,
+   "hasta": 18.5,
+   "texto": "va danando",
+   "zona": "arriba"
+  },
+  {
+   "desde": 19.0,
+   "hasta": 19.0,
+   "texto": "va danandolas celulas.",
+   "zona": "arriba"
+  },
+  {
+   "desde": 19.5,
+   "hasta": 19.5,
+   "texto": "No",
+   "zona": "arriba"
+  },
+  {
+   "desde": 20.0,
+   "hasta": 20.0,
+   "texto": "No tienes que dejar",
+   "zona": "arriba"
+  },
+  {
+   "desde": 20.5,
+   "hasta": 20.5,
+   "texto": "arreglarte",
+   "zona": "arriba"
+  },
+  {
+   "desde": 21.0,
+   "hasta": 21.0,
+   "texto": "arreglarte las :spyn",
+   "zona": "arriba"
+  },
+  {
+   "desde": 21.5,
+   "hasta": 21.5,
+   "texto": "solo",
+   "zona": "arriba"
+  },
+  {
+   "desde": 22.0,
+   "hasta": 22.0,
+   "texto": "solo ponte bloqueador",
+   "zona": "arriba"
+  },
+  {
+   "desde": 22.5,
+   "hasta": 22.5,
+   "texto": "solo ponte bloqueador / solar en",
+   "zona": "arriba"
+  },
+  {
+   "desde": 23.0,
+   "hasta": 23.0,
+   "texto": "las manos",
+   "zona": "arriba"
+  },
+  {
+   "desde": 23.5,
+   "hasta": 23.5,
+   "texto": "las manos 2o minutos",
+   "zona": "arriba"
+  },
+  {
+   "desde": 24.0,
+   "hasta": 24.0,
+   "texto": "las manos 2o minutos / antes",
+   "zona": "arriba"
+  },
+  {
+   "desde": 24.5,
+   "hasta": 24.5,
+   "texto": "usa",
+   "zona": "arriba"
+  },
+  {
+   "desde": 25.0,
+   "hasta": 25.0,
+   "texto": "usa guantes con",
+   "zona": "arriba"
+  },
+  {
+   "desde": 25.5,
+   "hasta": 26.5,
+   "texto": "dedos descubiertos.",
+   "zona": "arriba"
+  },
+  {
+   "desde": 28.0,
+   "hasta": 28.0,
+   "texto": "Hacerte alisados",
+   "zona": "arriba"
+  },
+  {
+   "desde": 28.5,
+   "hasta": 28.5,
+   "texto": "Hacerte alisados / permanentes",
+   "zona": "arriba"
+  },
+  {
+   "desde": 29.0,
+   "hasta": 29.0,
+   "texto": "Hacerte alisados / permanentes que",
+   "zona": "arriba"
+  },
+  {
+   "desde": 29.5,
+   "hasta": 29.5,
+   "texto": "humo",
+   "zona": "arriba"
+  },
+  {
+   "desde": 30.0,
+   "hasta": 30.0,
+   "texto": "humo picante",
+   "zona": "arriba"
+  },
+  {
+   "desde": 30.5,
+   "hasta": 30.5,
+   "texto": "humo picante al pasar la",
+   "zona": "arriba"
+  },
+  {
+   "desde": 31.0,
+   "hasta": 31.0,
+   "texto": "humo picante al pasar la / plancha.",
+   "zona": "arriba"
+  },
+  {
+   "desde": 31.5,
+   "hasta": 31.5,
+   "texto": "Si te arden",
+   "zona": "arriba"
+  },
+  {
+   "desde": 32.5,
+   "hasta": 32.5,
+   "texto": "ola garganta,",
+   "zona": "arriba"
+  },
+  {
+   "desde": 33.0,
+   "hasta": 33.0,
+   "texto": "ese",
+   "zona": "arriba"
+  },
+  {
+   "desde": 33.5,
+   "hasta": 33.5,
+   "texto": "ese producto suele",
+   "zona": "arriba"
+  },
+  {
+   "desde": 34.0,
+   "hasta": 34.0,
+   "texto": "ese producto suele liberar",
+   "zona": "arriba"
+  },
+  {
+   "desde": 34.5,
+   "hasta": 34.5,
+   "texto": "caliente",
+   "zona": "arriba"
+  },
+  {
+   "desde": 35.0,
+   "hasta": 35.0,
+   "texto": "caliente que",
+   "zona": "arriba"
+  },
+  {
+   "desde": 35.5,
+   "hasta": 35.5,
+   "texto": "caliente que respiras",
+   "zona": "arriba"
+  },
+  {
+   "desde": 36.0,
+   "hasta": 36.0,
+   "texto": "caliente que respiras / absorbes",
+   "zona": "arriba"
+  },
+  {
+   "desde": 36.5,
+   "hasta": 36.5,
+   "texto": "en el cuero",
+   "zona": "arriba"
+  },
+  {
+   "desde": 37.0,
+   "hasta": 37.0,
+   "texto": "en el cuero cabelludo,",
+   "zona": "arriba"
+  },
+  {
+   "desde": 37.5,
+   "hasta": 37.5,
+   "texto": "aumentando",
+   "zona": "arriba"
+  },
+  {
+   "desde": 38.0,
+   "hasta": 38.0,
+   "texto": "aumentando el riesgo",
+   "zona": "arriba"
+  },
+  {
+   "desde": 38.5,
+   "hasta": 38.5,
+   "texto": "aumentando el riesgo de / cancer",
+   "zona": "arriba"
+  },
+  {
+   "desde": 39.0,
+   "hasta": 39.0,
+   "texto": "de utero",
+   "zona": "arriba"
+  },
+  {
+   "desde": 39.5,
+   "hasta": 39.5,
+   "texto": "de utero cuando lo",
+   "zona": "arriba"
+  },
+  {
+   "desde": 40.0,
+   "hasta": 40.0,
+   "texto": "varias",
+   "zona": "arriba"
+  },
+  {
+   "desde": 40.5,
+   "hasta": 40.5,
+   "texto": "varias veces",
+   "zona": "arriba"
+  },
+  {
+   "desde": 41.0,
+   "hasta": 41.5,
+   "texto": "varias veces al ano.",
+   "zona": "arriba"
+  },
+  {
+   "desde": 43.0,
+   "hasta": 43.0,
+   "texto": "Desayunar",
+   "zona": "arriba"
+  },
+  {
+   "desde": 43.5,
+   "hasta": 43.5,
+   "texto": "Desayunar casi diario",
+   "zona": "arriba"
+  },
+  {
+   "desde": 44.0,
+   "hasta": 44.0,
+   "texto": "Desayunar casi diario / jamon",
+   "zona": "arriba"
+  },
+  {
+   "desde": 44.5,
+   "hasta": 44.5,
+   "texto": "Desayunar casi diario / jamon de pavo,",
+   "zona": "arriba"
+  },
+  {
+   "desde": 45.0,
+   "hasta": 45.0,
+   "texto": "tocino",
+   "zona": "arriba"
+  },
+  {
+   "desde": 45.5,
+   "hasta": 45.5,
+   "texto": "tocino o salchichas",
+   "zona": "arriba"
+  },
+  {
+   "desde": 46.0,
+   "hasta": 46.0,
+   "texto": "tocino o salchichas / creyendo",
+   "zona": "arriba"
+  },
+  {
+   "desde": 46.5,
+   "hasta": 46.5,
+   "texto": "es",
+   "zona": "arriba"
+  },
+  {
+   "desde": 47.0,
+   "hasta": 47.0,
+   "texto": "es ligero.",
+   "zona": "arriba"
+  },
+  {
+   "desde": 47.5,
+   "hasta": 47.5,
+   "texto": "Comer / 00",
+   "zona": "centro"
+  },
+  {
+   "desde": 48.0,
+   "hasta": 48.0,
+   "texto": "Comer carnes / procesadas / 00",
+   "zona": "centro"
+  },
+  {
+   "desde": 48.5,
+   "hasta": 48.5,
+   "texto": "Comer carnes / procesadas con / 00",
+   "zona": "centro"
+  },
+  {
+   "desde": 49.0,
+   "hasta": 49.0,
+   "texto": "lastima / 00",
+   "zona": "centro"
+  },
+  {
+   "desde": 49.5,
+   "hasta": 49.5,
+   "texto": "lastima las",
+   "zona": "arriba"
+  },
+  {
+   "desde": 50.0,
+   "hasta": 50.0,
+   "texto": "lastima las paredes del",
+   "zona": "arriba"
+  },
+  {
+   "desde": 51.0,
+   "hasta": 51.0,
+   "texto": "aumenta",
+   "zona": "arriba"
+  },
+  {
+   "desde": 51.5,
+   "hasta": 51.5,
+   "texto": "aumenta elriesgo de",
+   "zona": "arriba"
+  },
+  {
+   "desde": 52.0,
+   "hasta": 52.0,
+   "texto": "cancer de",
+   "zona": "arriba"
+  },
+  {
+   "desde": 52.5,
+   "hasta": 52.5,
+   "texto": "cancer de colony recto.",
+   "zona": "arriba"
+  },
+  {
+   "desde": 53.0,
+   "hasta": 53.0,
+   "texto": "cancer de colon y recto.",
+   "zona": "arriba"
+  },
+  {
+   "desde": 53.5,
+   "hasta": 53.5,
+   "texto": "Alterna",
+   "zona": "arriba"
+  },
+  {
+   "desde": 54.0,
+   "hasta": 54.0,
+   "texto": "Alterna tu desayuno",
+   "zona": "arriba"
+  },
+  {
+   "desde": 54.5,
+   "hasta": 54.5,
+   "texto": "Alterna tu desayuno con / huevo,",
+   "zona": "arriba"
+  },
+  {
+   "desde": 55.0,
+   "hasta": 55.0,
+   "texto": "queso fresco,",
+   "zona": "arriba"
+  },
+  {
+   "desde": 55.5,
+   "hasta": 56.0,
+   "texto": "queso fresco, pollo",
+   "zona": "arriba"
+  },
+  {
+   "desde": 56.5,
+   "hasta": 56.5,
+   "texto": "de",
+   "zona": "arriba"
+  },
+  {
+   "desde": 57.0,
+   "hasta": 57.0,
+   "texto": "de la olla.",
+   "zona": "arriba"
+  },
+  {
+   "desde": 58.5,
+   "hasta": 58.5,
+   "texto": "Tomar",
+   "zona": "arriba"
+  },
+  {
+   "desde": 59.0,
+   "hasta": 59.0,
+   "texto": "Tomar vino,",
+   "zona": "arriba"
+  },
+  {
+   "desde": 59.5,
+   "hasta": 59.5,
+   "texto": "Tomar vino, cerveza",
+   "zona": "arriba"
+  },
+  {
+   "desde": 60.5,
+   "hasta": 60.5,
+   "texto": "seguido para",
+   "zona": "arriba"
+  },
+  {
+   "desde": 61.0,
+   "hasta": 61.5,
+   "texto": "seguido para relajarte.",
+   "zona": "arriba"
+  },
+  {
+   "desde": 62.0,
+   "hasta": 62.0,
+   "texto": "procesarse",
+   "zona": "arriba"
+  },
+  {
+   "desde": 62.5,
+   "hasta": 62.5,
+   "texto": "procesarse en el / cuerpo",
+   "zona": "arriba"
+  },
+  {
+   "desde": 63.5,
+   "hasta": 63.5,
+   "texto": "el alcohol dana",
+   "zona": "arriba"
+  },
+  {
+   "desde": 64.0,
+   "hasta": 64.0,
+   "texto": "el alcohol dana las / celulas",
+   "zona": "arriba"
+  },
+  {
+   "desde": 64.5,
+   "hasta": 64.5,
+   "texto": "y en las",
+   "zona": "arriba"
+  },
+  {
+   "desde": 65.0,
+   "hasta": 65.0,
+   "texto": "y en las mujeres eleva",
+   "zona": "arriba"
+  },
+  {
+   "desde": 65.5,
+   "hasta": 65.5,
+   "texto": "hormonas ligadas",
+   "zona": "arriba"
+  },
+  {
+   "desde": 66.0,
+   "hasta": 66.0,
+   "texto": "hormonas ligadas al / cancer",
+   "zona": "arriba"
+  },
+  {
+   "desde": 66.5,
+   "hasta": 67.0,
+   "texto": "hormonas ligadas al / cancer de mama.",
+   "zona": "arriba"
+  },
+  {
+   "desde": 67.5,
+   "hasta": 67.5,
+   "texto": "Cuanto menas",
+   "zona": "arriba"
+  },
+  {
+   "desde": 68.0,
+   "hasta": 68.0,
+   "texto": "Cuanto menos alcohol / omes",
+   "zona": "arriba"
+  },
+  {
+   "desde": 68.5,
+   "hasta": 68.5,
+   "texto": "Cuanto menos alcohol / tomes,",
+   "zona": "arriba"
+  },
+  {
+   "desde": 69.0,
+   "hasta": 69.0,
+   "texto": "menor es",
+   "zona": "arriba"
+  },
+  {
+   "desde": 69.5,
+   "hasta": 69.5,
+   "texto": "menor es tu riesgo.",
+   "zona": "arriba"
+  },
+  {
+   "desde": 70.0,
+   "hasta": 70.0,
+   "texto": "Familia",
+   "zona": "centro"
+  },
+  {
+   "desde": 70.5,
+   "hasta": 70.5,
+   "texto": "Mandale esta / Familia",
+   "zona": "arriba"
+  },
+  {
+   "desde": 71.0,
+   "hasta": 71.0,
+   "texto": "Mandale esta / informacion / Familia",
+   "zona": "arriba"
+  },
+  {
+   "desde": 71.5,
+   "hasta": 71.5,
+   "texto": "Familia",
+   "zona": "centro"
+  },
+  {
+   "desde": 72.0,
+   "hasta": 72.0,
+   "texto": "a las mujeres",
+   "zona": "arriba"
+  },
+  {
+   "desde": 72.5,
+   "hasta": 72.5,
+   "texto": "familia",
+   "zona": "arriba"
+  },
+  {
+   "desde": 73.0,
+   "hasta": 73.0,
+   "texto": "familia y a tus am nigas",
+   "zona": "arriba"
+  },
+  {
+   "desde": 73.5,
+   "hasta": 73.5,
+   "texto": "familia y a tus amigas",
+   "zona": "arriba"
+  },
+  {
+   "desde": 74.0,
+   "hasta": 76.5,
+   "texto": "UNAPRODUCCIONORIGINAL / DIRIGIDOYANIMADOPOR / OCTAVIOZAMBRANO / ESCRITOPOR / CESARMORALES",
+   "zona": "centro"
+  },
+  {
+   "desde": 77.0,
+   "hasta": 77.0,
+   "texto": "UNA PRODUCCION ORIGINAL / DIRIGIDOYANIMADOPOR / OCTAVIOZAMBRANO / ESCRITOPOR / CESARMORALES",
+   "zona": "centro"
+  },
+  {
+   "desde": 77.5,
+   "hasta": 77.5,
+   "texto": "REVISADOPOREL / DR.JOSERUBIOSOTO,MEDICO GENERAL / PRODUCTOREJECUTIVO / MARCOZUNO",
+   "zona": "abajo"
+  },
+  {
+   "desde": 78.0,
+   "hasta": 79.0,
+   "texto": "REVISADOPOREL / DR.JOSERUBIOSOTO,MEDICOGENERAL / PRODUCTOREJECUTIVO / MARCOZUNO",
+   "zona": "abajo"
+  }
+ ],
+ "primer_texto_s": 0.0,
+ "texto_gancho": "4 habitos que muchas / mujeres hacen y aumentan / el riesgo de cancer | 4 habitos que muchas / mujeres haceny aumentan / el riesgo de cancer | 4habitos que muchas / mujeres hacen y aumentan / elriesgo decancer | 4 habitos que muchas / mujeres hacen y aumentan / el riesgo de cancer | 4habitos que muchas / mujeres hacen y aumentan / el riesgo de cancer",
+ "palabras_texto_gancho": 55,
+ "pct_tiempo_con_texto": 93,
+ "habla": {
+  "hay_voz": true,
+  "primera_palabra_s": 0.0,
+  "palabras": 256,
+  "palabras_por_seg": 3.24,
+  "palabras_por_seg_hablando": 3.8,
+  "palabras_primeros_3s": 11,
+  "frase_primeros_3s": "¿Sabías que hay cuatro hábitos que muchas mujeres hacen y aumentan"
+ },
+ "volumen": {
+  "integrado_lufs": -14.3,
+  "por_segundo": [
+   -44.4,
+   -12.8,
+   -13.9,
+   -13.5,
+   -15.1,
+   -14.0,
+   -16.5,
+   -12.6,
+   -13.8,
+   -13.6,
+   -20.0,
+   -16.1,
+   -12.5,
+   -14.6,
+   -15.9,
+   -13.3,
+   -13.9,
+   -16.1,
+   -14.8,
+   -18.2,
+   -13.2,
+   -16.2,
+   -13.5,
+   -16.4,
+   -14.1,
+   -17.2,
+   -21.3,
+   -15.8,
+   -13.4,
+   -15.1,
+   -15.4,
+   -16.5,
+   -14.4,
+   -13.8,
+   -15.1,
+   -16.2,
+   -14.9,
+   -15.2,
+   -13.2,
+   -15.7,
+   -15.1,
+   -19.2,
+   -16.1,
+   -13.1,
+   -14.2,
+   -13.8,
+   -14.0,
+   -16.3,
+   -15.6,
+   -14.9,
+   -16.6,
+   -13.8,
+   -16.5,
+   -16.1,
+   -14.9,
+   -14.1,
+   -14.3,
+   -18.9,
+   -15.2,
+   -13.4,
+   -14.2,
+   -21.6,
+   -14.5,
+   -13.2,
+   -14.6,
+   -14.1,
+   -17.9,
+   -17.1,
+   -14.3,
+   -23.4,
+   -16.1,
+   -13.5,
+   -15.2,
+   -15.3,
+   -20.3,
+   -19.4,
+   -13.1,
+   -13.8,
+   -19.1,
+   -57.3
+  ],
+  "silencios": [
+   {
+    "desde": 78.7,
+    "hasta": 79.8
+   }
+  ]
+ }
+}

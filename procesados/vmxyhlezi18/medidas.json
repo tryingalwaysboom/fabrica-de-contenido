@@ -1,0 +1,4825 @@
+{
+ "cortes": [
+  2.7,
+  4.1,
+  7.9,
+  13.57,
+  16.0,
+  18.87,
+  20.73,
+  23.93,
+  27.4,
+  28.83,
+  37.9,
+  42.0,
+  45.5,
+  50.67,
+  54.47,
+  58.6,
+  66.5,
+  68.9,
+  73.33,
+  77.17,
+  79.87,
+  84.33,
+  115.53,
+  127.67,
+  137.33,
+  139.6,
+  212.97,
+  216.63,
+  226.5,
+  230.17,
+  234.07,
+  259.53,
+  276.27,
+  278.13,
+  280.2,
+  283.37,
+  293.27,
+  295.33,
+  298.6,
+  300.6,
+  303.3,
+  310.8,
+  314.23,
+  319.83,
+  326.6,
+  328.43,
+  330.37,
+  333.43,
+  336.3,
+  341.07,
+  346.27,
+  352.37,
+  355.77,
+  358.53,
+  361.83,
+  365.73,
+  368.47,
+  373.33,
+  377.47,
+  399.3
+ ],
+ "n_cortes": 60,
+ "primer_corte_s": 2.7,
+ "cortes_por_10s": 1.49,
+ "plano_medio_s": 6.59,
+ "plano_mas_largo_s": 73.37,
+ "texto_pantalla": [
+  {
+   "desde": 0.0,
+   "hasta": 0.0,
+   "texto": "ESTE HOMBRE",
+   "zona": "abajo"
+  },
+  {
+   "desde": 0.5,
+   "hasta": 0.5,
+   "texto": "SOBREVIVIO TRES",
+   "zona": "abajo"
+  },
+  {
+   "desde": 1.0,
+   "hasta": 1.0,
+   "texto": "SOBREVIVI6 TRES",
+   "zona": "abajo"
+  },
+  {
+   "desde": 1.5,
+   "hasta": 1.5,
+   "texto": "DIAS EN EL",
+   "zona": "abajo"
+  },
+  {
+   "desde": 2.0,
+   "hasta": 2.0,
+   "texto": "DEL OCEANO",
+   "zona": "abajo"
+  },
+  {
+   "desde": 2.5,
+   "hasta": 2.5,
+   "texto": "ENCERRADO",
+   "zona": "abajo"
+  },
+  {
+   "desde": 3.0,
+   "hasta": 3.0,
+   "texto": "EN UN BARCO",
+   "zona": "abajo"
+  },
+  {
+   "desde": 3.5,
+   "hasta": 4.0,
+   "texto": "HUNDIDO SIN LUZ",
+   "zona": "abajo"
+  },
+  {
+   "desde": 5.0,
+   "hasta": 5.0,
+   "texto": "SIN COMIDA",
+   "zona": "abajo"
+  },
+  {
+   "desde": 5.5,
+   "hasta": 5.5,
+   "texto": "SIN AGUA",
+   "zona": "abajo"
+  },
+  {
+   "desde": 6.0,
+   "hasta": 6.0,
+   "texto": "PARA BEBER",
+   "zona": "abajo"
+  },
+  {
+   "desde": 6.5,
+   "hasta": 6.5,
+   "texto": "2M / ATREINTAMETROS",
+   "zona": "centro"
+  },
+  {
+   "desde": 7.0,
+   "hasta": 7.0,
+   "texto": "30M / BAJO ELMAR / A TREINTA METROS",
+   "zona": "centro"
+  },
+  {
+   "desde": 7.5,
+   "hasta": 7.5,
+   "texto": "BAJOELMAR",
+   "zona": "abajo"
+  },
+  {
+   "desde": 8.0,
+   "hasta": 8.0,
+   "texto": "RESPIRANDO",
+   "zona": "abajo"
+  },
+  {
+   "desde": 8.5,
+   "hasta": 8.5,
+   "texto": "DE UNA BURBUJA",
+   "zona": "abajo"
+  },
+  {
+   "desde": 9.0,
+   "hasta": 9.0,
+   "texto": "QUE CADA HORA",
+   "zona": "abajo"
+  },
+  {
+   "desde": 9.5,
+   "hasta": 9.5,
+   "texto": "EL AIRE SE / QUE CADA HORA",
+   "zona": "centro"
+  },
+  {
+   "desde": 10.0,
+   "hasta": 10.0,
+   "texto": "ELAIRESEACABA / SE HACiA MaS",
+   "zona": "centro"
+  },
+  {
+   "desde": 10.5,
+   "hasta": 10.5,
+   "texto": "PEQUEnA Y CUANDO",
+   "zona": "abajo"
+  },
+  {
+   "desde": 11.0,
+   "hasta": 11.0,
+   "texto": "POR FIN",
+   "zona": "abajo"
+  },
+  {
+   "desde": 11.5,
+   "hasta": 11.5,
+   "texto": "LLEG6 UN BUZO",
+   "zona": "abajo"
+  },
+  {
+   "desde": 12.0,
+   "hasta": 12.0,
+   "texto": "Y lo vio",
+   "zona": "abajo"
+  },
+  {
+   "desde": 12.5,
+   "hasta": 12.5,
+   "texto": "PENS? QUE ERA",
+   "zona": "abajo"
+  },
+  {
+   "desde": 13.0,
+   "hasta": 13.0,
+   "texto": "UN CADAVER? / UN CADaVER",
+   "zona": "centro"
+  },
+  {
+   "desde": 13.5,
+   "hasta": 13.5,
+   "texto": "NI eL MISMO",
+   "zona": "abajo"
+  },
+  {
+   "desde": 14.0,
+   "hasta": 14.0,
+   "texto": "ENTIENDE",
+   "zona": "abajo"
+  },
+  {
+   "desde": 14.5,
+   "hasta": 14.5,
+   "texto": "AGUA",
+   "zona": "abajo"
+  },
+  {
+   "desde": 15.0,
+   "hasta": 15.0,
+   "texto": "POR QUE NO SE / NUNCA LLEN?",
+   "zona": "centro"
+  },
+  {
+   "desde": 15.5,
+   "hasta": 15.5,
+   "texto": "EPOR QUE NO SE / LLENO? / ESECUARTOY",
+   "zona": "centro"
+  },
+  {
+   "desde": 16.0,
+   "hasta": 16.0,
+   "texto": "Lo Que LE",
+   "zona": "abajo"
+  },
+  {
+   "desde": 16.5,
+   "hasta": 16.5,
+   "texto": "PAS6 CUANDO",
+   "zona": "abajo"
+  },
+  {
+   "desde": 17.0,
+   "hasta": 17.0,
+   "texto": "VOLVI6 A CASA",
+   "zona": "abajo"
+  },
+  {
+   "desde": 17.5,
+   "hasta": 17.5,
+   "texto": "FUE CASI IGUAL",
+   "zona": "abajo"
+  },
+  {
+   "desde": 18.0,
+   "hasta": 18.5,
+   "texto": "DE INCREiBLE",
+   "zona": "abajo"
+  },
+  {
+   "desde": 19.0,
+   "hasta": 19.0,
+   "texto": "HARRISON OKENE",
+   "zona": "abajo"
+  },
+  {
+   "desde": 19.5,
+   "hasta": 19.5,
+   "texto": "HARRISON OKENE / 29 ANOS,COCINERO / HARRISONOKENE",
+   "zona": "centro"
+  },
+  {
+   "desde": 20.0,
+   "hasta": 20.0,
+   "texto": "HARRISON OKENE / 29 ANOS,COCINERO / YESDE",
+   "zona": "centro"
+  },
+  {
+   "desde": 20.5,
+   "hasta": 20.5,
+   "texto": "NIGERIA",
+   "zona": "abajo"
+  },
+  {
+   "desde": 21.0,
+   "hasta": 21.0,
+   "texto": "DURANTE AKOS",
+   "zona": "abajo"
+  },
+  {
+   "desde": 21.5,
+   "hasta": 21.5,
+   "texto": "FUE COCINERO",
+   "zona": "abajo"
+  },
+  {
+   "desde": 22.0,
+   "hasta": 22.0,
+   "texto": "EN UN HOTEL",
+   "zona": "abajo"
+  },
+  {
+   "desde": 22.5,
+   "hasta": 22.5,
+   "texto": "COCINABA",
+   "zona": "abajo"
+  },
+  {
+   "desde": 23.0,
+   "hasta": 23.0,
+   "texto": "CIENTOS DE PLATOS / PARACIENTOS",
+   "zona": "centro"
+  },
+  {
+   "desde": 23.5,
+   "hasta": 23.5,
+   "texto": "CIENTOS DE PLATOS / DEPERSONASPERO",
+   "zona": "centro"
+  },
+  {
+   "desde": 24.0,
+   "hasta": 24.0,
+   "texto": "EN SU TIERRA",
+   "zona": "abajo"
+  },
+  {
+   "desde": 24.5,
+   "hasta": 24.5,
+   "texto": "EL DELTA",
+   "zona": "abajo"
+  },
+  {
+   "desde": 25.0,
+   "hasta": 25.0,
+   "texto": "DEL NiGER",
+   "zona": "abajo"
+  },
+  {
+   "desde": 25.5,
+   "hasta": 25.5,
+   "texto": "EL PETROLEO",
+   "zona": "abajo"
+  },
+  {
+   "desde": 26.0,
+   "hasta": 26.0,
+   "texto": "DELMARPAGABA",
+   "zona": "abajo"
+  },
+  {
+   "desde": 26.5,
+   "hasta": 27.0,
+   "texto": "MUCHO MEJOR",
+   "zona": "abajo"
+  },
+  {
+   "desde": 27.5,
+   "hasta": 27.5,
+   "texto": "ASi QUE SE",
+   "zona": "abajo"
+  },
+  {
+   "desde": 28.0,
+   "hasta": 28.0,
+   "texto": "COCINERO",
+   "zona": "abajo"
+  },
+  {
+   "desde": 28.5,
+   "hasta": 28.5,
+   "texto": "EN UN BARCO",
+   "zona": "abajo"
+  },
+  {
+   "desde": 29.0,
+   "hasta": 29.0,
+   "texto": "NO COCINABA",
+   "zona": "abajo"
+  },
+  {
+   "desde": 29.5,
+   "hasta": 29.5,
+   "texto": "PARA CIENTOS",
+   "zona": "abajo"
+  },
+  {
+   "desde": 30.0,
+   "hasta": 30.0,
+   "texto": "SOLO PARA DOCE",
+   "zona": "abajo"
+  },
+  {
+   "desde": 30.5,
+   "hasta": 30.5,
+   "texto": "MARINEROS / SOLO PARA DOCE",
+   "zona": "centro"
+  },
+  {
+   "desde": 31.0,
+   "hasta": 31.0,
+   "texto": "0000 / MARINEROS",
+   "zona": "centro"
+  },
+  {
+   "desde": 31.5,
+   "hasta": 31.5,
+   "texto": "LOS PRIMEROS",
+   "zona": "abajo"
+  },
+  {
+   "desde": 32.0,
+   "hasta": 32.0,
+   "texto": "DiASSE MAREABA",
+   "zona": "abajo"
+  },
+  {
+   "desde": 32.5,
+   "hasta": 32.5,
+   "texto": "PERO AL TERCERO",
+   "zona": "abajo"
+  },
+  {
+   "desde": 33.0,
+   "hasta": 33.0,
+   "texto": "YA",
+   "zona": "abajo"
+  },
+  {
+   "desde": 33.5,
+   "hasta": 33.5,
+   "texto": "ESTABAPERFECTO",
+   "zona": "abajo"
+  },
+  {
+   "desde": 34.0,
+   "hasta": 34.0,
+   "texto": "HASTAAPRENDIA",
+   "zona": "abajo"
+  },
+  {
+   "desde": 34.5,
+   "hasta": 34.5,
+   "texto": "HASTA APRENDI6 A",
+   "zona": "abajo"
+  },
+  {
+   "desde": 35.0,
+   "hasta": 35.0,
+   "texto": "LAS OLLAS",
+   "zona": "abajo"
+  },
+  {
+   "desde": 35.5,
+   "hasta": 35.5,
+   "texto": "Y LOS SARTENES",
+   "zona": "abajo"
+  },
+  {
+   "desde": 36.0,
+   "hasta": 36.0,
+   "texto": "CON CUERDAS",
+   "zona": "abajo"
+  },
+  {
+   "desde": 36.5,
+   "hasta": 36.5,
+   "texto": "PARA QUE",
+   "zona": "abajo"
+  },
+  {
+   "desde": 37.0,
+   "hasta": 37.0,
+   "texto": "NO SE CAYERAN",
+   "zona": "abajo"
+  },
+  {
+   "desde": 37.5,
+   "hasta": 38.0,
+   "texto": "LE ENCANTABA",
+   "zona": "abajo"
+  },
+  {
+   "desde": 38.5,
+   "hasta": 38.5,
+   "texto": "ESE TRABAJO",
+   "zona": "abajo"
+  },
+  {
+   "desde": 39.0,
+   "hasta": 39.5,
+   "texto": "EL SILENCIO",
+   "zona": "abajo"
+  },
+  {
+   "desde": 40.0,
+   "hasta": 40.5,
+   "texto": "EL MAR TRANQUILO",
+   "zona": "abajo"
+  },
+  {
+   "desde": 41.0,
+   "hasta": 41.0,
+   "texto": "EL BARCO",
+   "zona": "abajo"
+  },
+  {
+   "desde": 41.5,
+   "hasta": 41.5,
+   "texto": "QUE SE MECE",
+   "zona": "abajo"
+  },
+  {
+   "desde": 42.0,
+   "hasta": 42.0,
+   "texto": "SUS COMPAnEROS",
+   "zona": "abajo"
+  },
+  {
+   "desde": 42.5,
+   "hasta": 42.5,
+   "texto": "LO TRATABAN / COMO",
+   "zona": "abajo"
+  },
+  {
+   "desde": 43.0,
+   "hasta": 43.0,
+   "texto": "A UNA MADRE",
+   "zona": "abajo"
+  },
+  {
+   "desde": 43.5,
+   "hasta": 43.5,
+   "texto": "LE CONTABAN",
+   "zona": "abajo"
+  },
+  {
+   "desde": 44.0,
+   "hasta": 44.5,
+   "texto": "SUS IDEAS",
+   "zona": "abajo"
+  },
+  {
+   "desde": 45.0,
+   "hasta": 45.0,
+   "texto": "Y SUS PENAS",
+   "zona": "abajo"
+  },
+  {
+   "desde": 45.5,
+   "hasta": 45.5,
+   "texto": "UNA NOCHE",
+   "zona": "abajo"
+  },
+  {
+   "desde": 46.0,
+   "hasta": 46.0,
+   "texto": "SOn6 QUE",
+   "zona": "abajo"
+  },
+  {
+   "desde": 46.5,
+   "hasta": 46.5,
+   "texto": "SU BARCO",
+   "zona": "abajo"
+  },
+  {
+   "desde": 47.0,
+   "hasta": 47.0,
+   "texto": "SE HUNDIA",
+   "zona": "abajo"
+  },
+  {
+   "desde": 47.5,
+   "hasta": 47.5,
+   "texto": "ALDESPERTAR",
+   "zona": "abajo"
+  },
+  {
+   "desde": 48.0,
+   "hasta": 48.5,
+   "texto": "SE RIO PENSO",
+   "zona": "abajo"
+  },
+  {
+   "desde": 49.0,
+   "hasta": 49.0,
+   "texto": "SOLO ERA",
+   "zona": "abajo"
+  },
+  {
+   "desde": 49.5,
+   "hasta": 49.5,
+   "texto": "UN SUEnO",
+   "zona": "abajo"
+  },
+  {
+   "desde": 50.0,
+   "hasta": 50.0,
+   "texto": "RECUERDA ESE SUENO / ESE SUEnO",
+   "zona": "centro"
+  },
+  {
+   "desde": 50.5,
+   "hasta": 50.5,
+   "texto": "EN MAYO",
+   "zona": "abajo"
+  },
+  {
+   "desde": 51.0,
+   "hasta": 51.0,
+   "texto": "MAYO 9780 / GOLFO DE GUINEA / DE DOS MIL",
+   "zona": "centro"
+  },
+  {
+   "desde": 51.5,
+   "hasta": 51.5,
+   "texto": "MAYO201 / GOLFO DE GUINEA / TRECE",
+   "zona": "centro"
+  },
+  {
+   "desde": 52.0,
+   "hasta": 52.0,
+   "texto": "MAYO2013 / GOLFO DE GUINEA / TRABAJAR EN",
+   "zona": "centro"
+  },
+  {
+   "desde": 52.5,
+   "hasta": 52.5,
+   "texto": "JASCO / UN REMOLCADOR",
+   "zona": "abajo"
+  },
+  {
+   "desde": 53.0,
+   "hasta": 53.0,
+   "texto": "JASCON / LLAMADO",
+   "zona": "abajo"
+  },
+  {
+   "desde": 53.5,
+   "hasta": 54.0,
+   "texto": "JASCON / JASCON CUATRO",
+   "zona": "abajo"
+  },
+  {
+   "desde": 54.5,
+   "hasta": 54.5,
+   "texto": "UN REMOLCADOR",
+   "zona": "abajo"
+  },
+  {
+   "desde": 55.0,
+   "hasta": 55.0,
+   "texto": "ES UN BARCO",
+   "zona": "abajo"
+  },
+  {
+   "desde": 55.5,
+   "hasta": 55.5,
+   "texto": "PEQUEnO",
+   "zona": "abajo"
+  },
+  {
+   "desde": 56.0,
+   "hasta": 56.5,
+   "texto": "Y MUY FUERTE",
+   "zona": "abajo"
+  },
+  {
+   "desde": 57.0,
+   "hasta": 57.0,
+   "texto": "QUEEMPUJA",
+   "zona": "abajo"
+  },
+  {
+   "desde": 57.5,
+   "hasta": 58.0,
+   "texto": "BARCOS GIGANTES",
+   "zona": "abajo"
+  },
+  {
+   "desde": 58.5,
+   "hasta": 59.0,
+   "texto": "ESE DIA",
+   "zona": "abajo"
+  },
+  {
+   "desde": 59.5,
+   "hasta": 59.5,
+   "texto": "ELJASCON CUATRO",
+   "zona": "abajo"
+  },
+  {
+   "desde": 60.0,
+   "hasta": 60.0,
+   "texto": "OTROS DOS",
+   "zona": "abajo"
+  },
+  {
+   "desde": 60.5,
+   "hasta": 61.0,
+   "texto": "REMOLCADORES",
+   "zona": "abajo"
+  },
+  {
+   "desde": 61.5,
+   "hasta": 61.5,
+   "texto": "SUJETABAN UN",
+   "zona": "abajo"
+  },
+  {
+   "desde": 62.0,
+   "hasta": 62.5,
+   "texto": "ENORMEPETROLERO",
+   "zona": "abajo"
+  },
+  {
+   "desde": 63.0,
+   "hasta": 63.0,
+   "texto": "PLATAFORMA",
+   "zona": "abajo"
+  },
+  {
+   "desde": 63.5,
+   "hasta": 63.5,
+   "texto": "DE CHEVRON",
+   "zona": "abajo"
+  },
+  {
+   "desde": 64.0,
+   "hasta": 64.0,
+   "texto": "A UNOS TREINTA",
+   "zona": "abajo"
+  },
+  {
+   "desde": 64.5,
+   "hasta": 64.5,
+   "texto": "3KM / DE LA COSTA / A UNOSTREINTA",
+   "zona": "centro"
+  },
+  {
+   "desde": 65.0,
+   "hasta": 65.0,
+   "texto": "25KM / DELA COSTA / DE LA COSTA",
+   "zona": "centro"
+  },
+  {
+   "desde": 65.5,
+   "hasta": 65.5,
+   "texto": "30KM / DELA COSTA / DE LA COSTA",
+   "zona": "centro"
+  },
+  {
+   "desde": 66.0,
+   "hasta": 66.0,
+   "texto": "30KM / DE LA COSTA / EN MAR ABIERTO",
+   "zona": "centro"
+  },
+  {
+   "desde": 66.5,
+   "hasta": 66.5,
+   "texto": "EL MAR",
+   "zona": "abajo"
+  },
+  {
+   "desde": 67.0,
+   "hasta": 67.0,
+   "texto": "ESTABAAGITADO",
+   "zona": "abajo"
+  },
+  {
+   "desde": 67.5,
+   "hasta": 67.5,
+   "texto": "Y LAS OLAS",
+   "zona": "abajo"
+  },
+  {
+   "desde": 68.0,
+   "hasta": 68.0,
+   "texto": "GOLPEABANFUERTE",
+   "zona": "abajo"
+  },
+  {
+   "desde": 68.5,
+   "hasta": 68.5,
+   "texto": "OJASONaO / GOLPEABANFUERTE",
+   "zona": "abajo"
+  },
+  {
+   "desde": 69.0,
+   "hasta": 69.0,
+   "texto": "77DEMAYO / ANTES DELAMANECER / EL VEINTISeIS",
+   "zona": "centro"
+  },
+  {
+   "desde": 69.5,
+   "hasta": 69.5,
+   "texto": "26DEMAYO / ANTESDELAMANECER / DEMAYOANTES",
+   "zona": "centro"
+  },
+  {
+   "desde": 70.0,
+   "hasta": 70.0,
+   "texto": "26DEMAYO / ANTESDELAMANECER / DE QUE SALIERA",
+   "zona": "centro"
+  },
+  {
+   "desde": 70.5,
+   "hasta": 70.5,
+   "texto": "26DEMAYO / ANTESDELAMANECER / EL SOL JARRISON",
+   "zona": "centro"
+  },
+  {
+   "desde": 71.0,
+   "hasta": 71.0,
+   "texto": "EL SOL JARRISON",
+   "zona": "abajo"
+  },
+  {
+   "desde": 71.5,
+   "hasta": 71.5,
+   "texto": "SE LEVANT6 COMO",
+   "zona": "abajo"
+  },
+  {
+   "desde": 72.0,
+   "hasta": 72.0,
+   "texto": "SIEMPRE",
+   "zona": "abajo"
+  },
+  {
+   "desde": 72.5,
+   "hasta": 72.5,
+   "texto": "A PREPARAR",
+   "zona": "abajo"
+  },
+  {
+   "desde": 73.0,
+   "hasta": 73.0,
+   "texto": "LA COCINA",
+   "zona": "abajo"
+  },
+  {
+   "desde": 73.5,
+   "hasta": 73.5,
+   "texto": "ANTERIOR",
+   "zona": "abajo"
+  },
+  {
+   "desde": 74.0,
+   "hasta": 74.0,
+   "texto": "SU ESPOSA LO",
+   "zona": "abajo"
+  },
+  {
+   "desde": 74.5,
+   "hasta": 74.5,
+   "texto": "HABIA LLAMADO",
+   "zona": "abajo"
+  },
+  {
+   "desde": 75.0,
+   "hasta": 75.0,
+   "texto": "Y LE HABIA",
+   "zona": "abajo"
+  },
+  {
+   "desde": 75.5,
+   "hasta": 75.5,
+   "texto": "MANDADO",
+   "zona": "abajo"
+  },
+  {
+   "desde": 76.0,
+   "hasta": 76.0,
+   "texto": "DE LA BIBLIA",
+   "zona": "abajo"
+  },
+  {
+   "desde": 76.5,
+   "hasta": 77.0,
+   "texto": "PARA LEER A",
+   "zona": "abajo"
+  },
+  {
+   "desde": 77.5,
+   "hasta": 77.5,
+   "texto": "6:8 / DE LA MANANA / CINCO MENOS",
+   "zona": "centro"
+  },
+  {
+   "desde": 78.0,
+   "hasta": 78.0,
+   "texto": "4:50 / DE LA MANANA / LA MArANA",
+   "zona": "centro"
+  },
+  {
+   "desde": 78.5,
+   "hasta": 78.5,
+   "texto": "4:50 / DE LA MANANA / FUE AL BAnO",
+   "zona": "centro"
+  },
+  {
+   "desde": 79.0,
+   "hasta": 79.5,
+   "texto": "CERRO LA PUERTA",
+   "zona": "abajo"
+  },
+  {
+   "desde": 80.0,
+   "hasta": 80.0,
+   "texto": "ENTONCES",
+   "zona": "abajo"
+  },
+  {
+   "desde": 80.5,
+   "hasta": 80.5,
+   "texto": "SINTI QUE",
+   "zona": "abajo"
+  },
+  {
+   "desde": 81.0,
+   "hasta": 81.0,
+   "texto": "EL BARCO",
+   "zona": "abajo"
+  },
+  {
+   "desde": 81.5,
+   "hasta": 81.5,
+   "texto": "SE INCLINABA",
+   "zona": "abajo"
+  },
+  {
+   "desde": 82.0,
+   "hasta": 82.5,
+   "texto": "UNA SACUDIDA",
+   "zona": "abajo"
+  },
+  {
+   "desde": 83.0,
+   "hasta": 83.0,
+   "texto": "Y EL REMOLCADOR",
+   "zona": "abajo"
+  },
+  {
+   "desde": 83.5,
+   "hasta": 83.5,
+   "texto": "EMPEZO A DARSE",
+   "zona": "abajo"
+  },
+  {
+   "desde": 84.0,
+   "hasta": 84.0,
+   "texto": "VUELTA",
+   "zona": "abajo"
+  },
+  {
+   "desde": 84.5,
+   "hasta": 84.5,
+   "texto": "EL INODORO EN",
+   "zona": "abajo"
+  },
+  {
+   "desde": 85.0,
+   "hasta": 85.0,
+   "texto": "SENTADO",
+   "zona": "abajo"
+  },
+  {
+   "desde": 85.5,
+   "hasta": 86.0,
+   "texto": "DE PRONTO ESTABA",
+   "zona": "abajo"
+  },
+  {
+   "desde": 86.5,
+   "hasta": 86.5,
+   "texto": "SOBRE SU CABEZA",
+   "zona": "abajo"
+  },
+  {
+   "desde": 87.0,
+   "hasta": 87.5,
+   "texto": "SE APAGARON",
+   "zona": "abajo"
+  },
+  {
+   "desde": 88.0,
+   "hasta": 88.0,
+   "texto": "LAS LUCES",
+   "zona": "abajo"
+  },
+  {
+   "desde": 88.5,
+   "hasta": 88.5,
+   "texto": "LAS COSAS",
+   "zona": "abajo"
+  },
+  {
+   "desde": 89.0,
+   "hasta": 89.0,
+   "texto": "LE CAiAN ENCIMA",
+   "zona": "abajo"
+  },
+  {
+   "desde": 89.5,
+   "hasta": 89.5,
+   "texto": "Y EL GOLPE",
+   "zona": "abajo"
+  },
+  {
+   "desde": 90.0,
+   "hasta": 90.0,
+   "texto": "LO LANZABA",
+   "zona": "abajo"
+  },
+  {
+   "desde": 90.5,
+   "hasta": 90.5,
+   "texto": "DE UNA PARED",
+   "zona": "abajo"
+  },
+  {
+   "desde": 91.0,
+   "hasta": 91.0,
+   "texto": "A OTRA",
+   "zona": "abajo"
+  },
+  {
+   "desde": 91.5,
+   "hasta": 91.5,
+   "texto": "OY6 A SUS",
+   "zona": "abajo"
+  },
+  {
+   "desde": 92.0,
+   "hasta": 92.0,
+   "texto": "COMPAnEROS",
+   "zona": "abajo"
+  },
+  {
+   "desde": 92.5,
+   "hasta": 92.5,
+   "texto": "GRITAR",
+   "zona": "abajo"
+  },
+  {
+   "desde": 93.0,
+   "hasta": 93.5,
+   "texto": "《;DIOS,AYUDAME!》 / DIOS AYuDAME",
+   "zona": "centro"
+  },
+  {
+   "desde": 94.0,
+   "hasta": 94.5,
+   "texto": "《;DIOS, AYUDAME!》 / DIOS AYuDAME",
+   "zona": "centro"
+  },
+  {
+   "desde": 95.0,
+   "hasta": 95.0,
+   "texto": "EL BARCO",
+   "zona": "abajo"
+  },
+  {
+   "desde": 95.5,
+   "hasta": 95.5,
+   "texto": "SE HUNDiA",
+   "zona": "abajo"
+  },
+  {
+   "desde": 96.0,
+   "hasta": 96.0,
+   "texto": "RAPIDiSIMO",
+   "zona": "abajo"
+  },
+  {
+   "desde": 96.5,
+   "hasta": 96.5,
+   "texto": "MUCHOS",
+   "zona": "abajo"
+  },
+  {
+   "desde": 97.0,
+   "hasta": 97.0,
+   "texto": "TODAVIA DORMiAN",
+   "zona": "abajo"
+  },
+  {
+   "desde": 97.5,
+   "hasta": 97.5,
+   "texto": "EN ESAS",
+   "zona": "abajo"
+  },
+  {
+   "desde": 98.0,
+   "hasta": 98.0,
+   "texto": "AGUAS",
+   "zona": "abajo"
+  },
+  {
+   "desde": 98.5,
+   "hasta": 98.5,
+   "texto": "POR MIEDO",
+   "zona": "abajo"
+  },
+  {
+   "desde": 99.0,
+   "hasta": 99.0,
+   "texto": "A LOS PIRATAS",
+   "zona": "abajo"
+  },
+  {
+   "desde": 99.5,
+   "hasta": 99.5,
+   "texto": "DORMiAN",
+   "zona": "abajo"
+  },
+  {
+   "desde": 100.0,
+   "hasta": 100.0,
+   "texto": "ENCERRADOS EN SUS / CAMA / ENCERRADOS",
+   "zona": "centro"
+  },
+  {
+   "desde": 100.5,
+   "hasta": 100.5,
+   "texto": "ENCERRADOSENSUS / CAMAROTES / EN SUS CAMAROTES",
+   "zona": "centro"
+  },
+  {
+   "desde": 101.0,
+   "hasta": 101.5,
+   "texto": "ESA PRECAUCION",
+   "zona": "abajo"
+  },
+  {
+   "desde": 102.0,
+   "hasta": 102.0,
+   "texto": "LEs",
+   "zona": "abajo"
+  },
+  {
+   "desde": 102.5,
+   "hasta": 102.5,
+   "texto": "LES COSTO LA VIDA / COSTO LA VIDA",
+   "zona": "centro"
+  },
+  {
+   "desde": 103.0,
+   "hasta": 103.0,
+   "texto": "JARRISON",
+   "zona": "abajo"
+  },
+  {
+   "desde": 103.5,
+   "hasta": 103.5,
+   "texto": "EMPUJ6 CON TODAS",
+   "zona": "abajo"
+  },
+  {
+   "desde": 104.0,
+   "hasta": 104.0,
+   "texto": "SUS FUERZAS",
+   "zona": "abajo"
+  },
+  {
+   "desde": 104.5,
+   "hasta": 104.5,
+   "texto": "LA PUERTA",
+   "zona": "abajo"
+  },
+  {
+   "desde": 105.0,
+   "hasta": 105.0,
+   "texto": "DE METAL",
+   "zona": "abajo"
+  },
+  {
+   "desde": 105.5,
+   "hasta": 105.5,
+   "texto": "DEL BAnO",
+   "zona": "abajo"
+  },
+  {
+   "desde": 106.0,
+   "hasta": 106.0,
+   "texto": "Y LOGRO SALIR",
+   "zona": "abajo"
+  },
+  {
+   "desde": 106.5,
+   "hasta": 107.0,
+   "texto": "AFUERA TODO",
+   "zona": "abajo"
+  },
+  {
+   "desde": 107.5,
+   "hasta": 107.5,
+   "texto": "ESTABA NEGRO",
+   "zona": "abajo"
+  },
+  {
+   "desde": 108.0,
+   "hasta": 108.0,
+   "texto": "TRES COMPAnEROS",
+   "zona": "abajo"
+  },
+  {
+   "desde": 108.5,
+   "hasta": 108.5,
+   "texto": "IBAN DELANTE",
+   "zona": "abajo"
+  },
+  {
+   "desde": 109.0,
+   "hasta": 109.5,
+   "texto": "DE éL BUSCANDO",
+   "zona": "abajo"
+  },
+  {
+   "desde": 110.0,
+   "hasta": 110.0,
+   "texto": "LA SALIDA",
+   "zona": "abajo"
+  },
+  {
+   "desde": 110.5,
+   "hasta": 110.5,
+   "texto": "Y DE REPENTE",
+   "zona": "abajo"
+  },
+  {
+   "desde": 111.0,
+   "hasta": 111.0,
+   "texto": "EL AGUA",
+   "zona": "abajo"
+  },
+  {
+   "desde": 111.5,
+   "hasta": 111.5,
+   "texto": "ENTR6 CON TODA",
+   "zona": "abajo"
+  },
+  {
+   "desde": 112.0,
+   "hasta": 112.5,
+   "texto": "SU FUERZA VIO",
+   "zona": "abajo"
+  },
+  {
+   "desde": 113.0,
+   "hasta": 113.0,
+   "texto": "COMO SE LLEVABA",
+   "zona": "abajo"
+  },
+  {
+   "desde": 113.5,
+   "hasta": 113.5,
+   "texto": "AL PRIMERO",
+   "zona": "abajo"
+  },
+  {
+   "desde": 114.0,
+   "hasta": 114.5,
+   "texto": "AL SEGUNDO",
+   "zona": "abajo"
+  },
+  {
+   "desde": 115.0,
+   "hasta": 115.0,
+   "texto": "Y AL TERCERO",
+   "zona": "abajo"
+  },
+  {
+   "desde": 115.5,
+   "hasta": 115.5,
+   "texto": "ESTABAN MU / SUPO QUE",
+   "zona": "centro"
+  },
+  {
+   "desde": 116.0,
+   "hasta": 116.0,
+   "texto": "ESTABAN MUERTOS / ESTABANMUERTOS",
+   "zona": "centro"
+  },
+  {
+   "desde": 116.5,
+   "hasta": 117.0,
+   "texto": "Y EL AGUA",
+   "zona": "abajo"
+  },
+  {
+   "desde": 117.5,
+   "hasta": 117.5,
+   "texto": "ARRASTRO A éL",
+   "zona": "abajo"
+  },
+  {
+   "desde": 118.0,
+   "hasta": 118.0,
+   "texto": "ARRASTR6 A éL",
+   "zona": "abajo"
+  },
+  {
+   "desde": 118.5,
+   "hasta": 118.5,
+   "texto": "DE LA uNICA",
+   "zona": "abajo"
+  },
+  {
+   "desde": 119.0,
+   "hasta": 119.0,
+   "texto": "SALIDA",
+   "zona": "abajo"
+  },
+  {
+   "desde": 119.5,
+   "hasta": 119.5,
+   "texto": "POR UN PASILLO",
+   "zona": "abajo"
+  },
+  {
+   "desde": 120.0,
+   "hasta": 120.0,
+   "texto": "ANGOSTO",
+   "zona": "abajo"
+  },
+  {
+   "desde": 120.5,
+   "hasta": 120.5,
+   "texto": "FICIAL / HASTA OTRO BAKO",
+   "zona": "abajo"
+  },
+  {
+   "desde": 121.0,
+   "hasta": 121.0,
+   "texto": "HASTA OTRO BAKO",
+   "zona": "abajo"
+  },
+  {
+   "desde": 121.5,
+   "hasta": 121.5,
+   "texto": "OFICIAL / AL CAMAROTE",
+   "zona": "abajo"
+  },
+  {
+   "desde": 122.0,
+   "hasta": 122.0,
+   "texto": "DE UN OFICIAL",
+   "zona": "abajo"
+  },
+  {
+   "desde": 122.5,
+   "hasta": 122.5,
+   "texto": "MIENTRASEL",
+   "zona": "abajo"
+  },
+  {
+   "desde": 123.0,
+   "hasta": 123.0,
+   "texto": "MIENTRAS EL",
+   "zona": "abajo"
+  },
+  {
+   "desde": 123.5,
+   "hasta": 123.5,
+   "texto": "YACON CUATRO",
+   "zona": "abajo"
+  },
+  {
+   "desde": 124.0,
+   "hasta": 124.0,
+   "texto": "SEHUNDIA BOCA",
+   "zona": "abajo"
+  },
+  {
+   "desde": 124.5,
+   "hasta": 124.5,
+   "texto": "ABAJO HASTA",
+   "zona": "abajo"
+  },
+  {
+   "desde": 125.0,
+   "hasta": 125.0,
+   "texto": "QUE CHOC6 CONTRA",
+   "zona": "abajo"
+  },
+  {
+   "desde": 125.5,
+   "hasta": 125.5,
+   "texto": "ELFONDO",
+   "zona": "abajo"
+  },
+  {
+   "desde": 126.0,
+   "hasta": 126.0,
+   "texto": "A TREINTA METROS",
+   "zona": "abajo"
+  },
+  {
+   "desde": 126.5,
+   "hasta": 126.5,
+   "texto": "17M / DE PROFUNDIDAD / A TREINTA METROS",
+   "zona": "centro"
+  },
+  {
+   "desde": 127.0,
+   "hasta": 127.0,
+   "texto": "30M / DE PROFUNDIDAD / DEPROFUNDIDAD",
+   "zona": "centro"
+  },
+  {
+   "desde": 127.5,
+   "hasta": 128.0,
+   "texto": "JARRISON",
+   "zona": "abajo"
+  },
+  {
+   "desde": 128.5,
+   "hasta": 128.5,
+   "texto": "PARA SU SORPRESA",
+   "zona": "abajo"
+  },
+  {
+   "desde": 129.0,
+   "hasta": 129.0,
+   "texto": "SEO / PARA SU SORPRESA",
+   "zona": "centro"
+  },
+  {
+   "desde": 129.5,
+   "hasta": 129.5,
+   "texto": "SEGUIA RESPIRANDO / RESPIRANDO",
+   "zona": "centro"
+  },
+  {
+   "desde": 130.0,
+   "hasta": 130.0,
+   "texto": "ESTABA",
+   "zona": "abajo"
+  },
+  {
+   "desde": 130.5,
+   "hasta": 130.5,
+   "texto": "EN UN BAnO",
+   "zona": "abajo"
+  },
+  {
+   "desde": 131.0,
+   "hasta": 131.0,
+   "texto": "DIMINUTO",
+   "zona": "abajo"
+  },
+  {
+   "desde": 131.5,
+   "hasta": 132.0,
+   "texto": "EN CALZONCILLOS",
+   "zona": "abajo"
+  },
+  {
+   "desde": 132.5,
+   "hasta": 132.5,
+   "texto": "EN EL AGUA",
+   "zona": "abajo"
+  },
+  {
+   "desde": 133.0,
+   "hasta": 133.0,
+   "texto": "POR ENCIMA",
+   "zona": "abajo"
+  },
+  {
+   "desde": 133.5,
+   "hasta": 133.5,
+   "texto": "DE LA CINTURA",
+   "zona": "abajo"
+  },
+  {
+   "desde": 134.0,
+   "hasta": 134.0,
+   "texto": "ARRIBA",
+   "zona": "abajo"
+  },
+  {
+   "desde": 134.5,
+   "hasta": 134.5,
+   "texto": "DE SU CABEZA",
+   "zona": "abajo"
+  },
+  {
+   "desde": 135.0,
+   "hasta": 135.0,
+   "texto": "DONDE",
+   "zona": "abajo"
+  },
+  {
+   "desde": 135.5,
+   "hasta": 135.5,
+   "texto": "ANTESESTABA",
+   "zona": "abajo"
+  },
+  {
+   "desde": 136.0,
+   "hasta": 136.0,
+   "texto": "EL PISO QUEDABA",
+   "zona": "abajo"
+  },
+  {
+   "desde": 136.5,
+   "hasta": 136.5,
+   "texto": "1,2M / DE AIRE / UN POCO DE",
+   "zona": "centro"
+  },
+  {
+   "desde": 137.0,
+   "hasta": 137.0,
+   "texto": "AIRE",
+   "zona": "abajo"
+  },
+  {
+   "desde": 137.5,
+   "hasta": 137.5,
+   "texto": "UNA BURBUJA",
+   "zona": "abajo"
+  },
+  {
+   "desde": 138.0,
+   "hasta": 138.0,
+   "texto": "ATRAPADA DENTRO",
+   "zona": "abajo"
+  },
+  {
+   "desde": 138.5,
+   "hasta": 138.5,
+   "texto": "DEL BARCO",
+   "zona": "abajo"
+  },
+  {
+   "desde": 139.0,
+   "hasta": 139.0,
+   "texto": "VOLTEADO SE",
+   "zona": "abajo"
+  },
+  {
+   "desde": 139.5,
+   "hasta": 139.5,
+   "texto": "AGARR6 DEL",
+   "zona": "abajo"
+  },
+  {
+   "desde": 140.0,
+   "hasta": 140.0,
+   "texto": "LAVAMANOS QUE",
+   "zona": "abajo"
+  },
+  {
+   "desde": 140.5,
+   "hasta": 140.5,
+   "texto": "AHORA COLGABA",
+   "zona": "abajo"
+  },
+  {
+   "desde": 141.0,
+   "hasta": 141.0,
+   "texto": "AL REVéS",
+   "zona": "abajo"
+  },
+  {
+   "desde": 141.5,
+   "hasta": 141.5,
+   "texto": "PARA MANTENER",
+   "zona": "abajo"
+  },
+  {
+   "desde": 142.0,
+   "hasta": 142.0,
+   "texto": "LA CABEZA",
+   "zona": "abajo"
+  },
+  {
+   "desde": 142.5,
+   "hasta": 142.5,
+   "texto": "FUERA DEL AGUA",
+   "zona": "abajo"
+  },
+  {
+   "desde": 143.0,
+   "hasta": 143.5,
+   "texto": "Y ASi PAS6",
+   "zona": "abajo"
+  },
+  {
+   "desde": 144.0,
+   "hasta": 144.0,
+   "texto": "CAS / UN DIA ENTERO",
+   "zona": "centro"
+  },
+  {
+   "desde": 144.5,
+   "hasta": 144.5,
+   "texto": "UN DIA ENTERO",
+   "zona": "abajo"
+  },
+  {
+   "desde": 145.0,
+   "hasta": 145.0,
+   "texto": "EN LA OSCURIDAD",
+   "zona": "abajo"
+  },
+  {
+   "desde": 145.5,
+   "hasta": 145.5,
+   "texto": "TOTAL",
+   "zona": "abajo"
+  },
+  {
+   "desde": 146.0,
+   "hasta": 146.0,
+   "texto": "CHALECO",
+   "zona": "abajo"
+  },
+  {
+   "desde": 146.5,
+   "hasta": 146.5,
+   "texto": "SALVAVIDAS CON",
+   "zona": "abajo"
+  },
+  {
+   "desde": 147.0,
+   "hasta": 147.5,
+   "texto": "UNA LINTERNA",
+   "zona": "abajo"
+  },
+  {
+   "desde": 148.0,
+   "hasta": 148.0,
+   "texto": "CON ESA LUCECITA",
+   "zona": "abajo"
+  },
+  {
+   "desde": 148.5,
+   "hasta": 148.5,
+   "texto": "NAD6 BAJO EL",
+   "zona": "abajo"
+  },
+  {
+   "desde": 149.0,
+   "hasta": 149.0,
+   "texto": "AGUA",
+   "zona": "abajo"
+  },
+  {
+   "desde": 149.5,
+   "hasta": 149.5,
+   "texto": "DE UN CUARTO",
+   "zona": "abajo"
+  },
+  {
+   "desde": 150.0,
+   "hasta": 150.0,
+   "texto": "A OTRO BUSCANDO",
+   "zona": "abajo"
+  },
+  {
+   "desde": 150.5,
+   "hasta": 151.0,
+   "texto": "UNA SALIDA PERO",
+   "zona": "abajo"
+  },
+  {
+   "desde": 151.5,
+   "hasta": 151.5,
+   "texto": "NO HABI / NO HABiA NINGUNA",
+   "zona": "centro"
+  },
+  {
+   "desde": 152.0,
+   "hasta": 152.0,
+   "texto": "LUEGO",
+   "zona": "abajo"
+  },
+  {
+   "desde": 152.5,
+   "hasta": 152.5,
+   "texto": "LA LINTERNA SE",
+   "zona": "abajo"
+  },
+  {
+   "desde": 153.0,
+   "hasta": 153.0,
+   "texto": "APAGO EL AGUA",
+   "zona": "abajo"
+  },
+  {
+   "desde": 153.5,
+   "hasta": 153.5,
+   "texto": "APAG? EL AGUA",
+   "zona": "abajo"
+  },
+  {
+   "desde": 154.0,
+   "hasta": 154.5,
+   "texto": "ESTABA HELADA",
+   "zona": "abajo"
+  },
+  {
+   "desde": 155.0,
+   "hasta": 155.0,
+   "texto": "Y EL FRiO",
+   "zona": "abajo"
+  },
+  {
+   "desde": 155.5,
+   "hasta": 155.5,
+   "texto": "SU OTRO ENEMIGO",
+   "zona": "abajo"
+  },
+  {
+   "desde": 156.0,
+   "hasta": 156.0,
+   "texto": "METIDO",
+   "zona": "abajo"
+  },
+  {
+   "desde": 156.5,
+   "hasta": 156.5,
+   "texto": "EN EL AGUA",
+   "zona": "abajo"
+  },
+  {
+   "desde": 157.0,
+   "hasta": 157.0,
+   "texto": "UN CUERPO",
+   "zona": "abajo"
+  },
+  {
+   "desde": 157.5,
+   "hasta": 157.5,
+   "texto": "SE ENFRIA",
+   "zona": "abajo"
+  },
+  {
+   "desde": 158.0,
+   "hasta": 158.0,
+   "texto": "HIPOTERMIA / HASTA MORIR",
+   "zona": "centro"
+  },
+  {
+   "desde": 158.5,
+   "hasta": 158.5,
+   "texto": "HIPOTERMIA / EN POCAS HORAS",
+   "zona": "centro"
+  },
+  {
+   "desde": 159.0,
+   "hasta": 159.0,
+   "texto": "ASI QUE SE",
+   "zona": "abajo"
+  },
+  {
+   "desde": 159.5,
+   "hasta": 159.5,
+   "texto": "ARMODEVALOR",
+   "zona": "abajo"
+  },
+  {
+   "desde": 160.0,
+   "hasta": 160.5,
+   "texto": "ABRIO LA PUERTA",
+   "zona": "abajo"
+  },
+  {
+   "desde": 161.0,
+   "hasta": 161.0,
+   "texto": "NAD? HASTA",
+   "zona": "abajo"
+  },
+  {
+   "desde": 161.5,
+   "hasta": 161.5,
+   "texto": "EL CAMAROTE",
+   "zona": "abajo"
+  },
+  {
+   "desde": 162.0,
+   "hasta": 162.0,
+   "texto": "DEL OFICIAL",
+   "zona": "abajo"
+  },
+  {
+   "desde": 162.5,
+   "hasta": 162.5,
+   "texto": "ARRANCO LOS",
+   "zona": "abajo"
+  },
+  {
+   "desde": 163.0,
+   "hasta": 163.0,
+   "texto": "PANELES",
+   "zona": "abajo"
+  },
+  {
+   "desde": 163.5,
+   "hasta": 163.5,
+   "texto": "DE LASPAREDES",
+   "zona": "abajo"
+  },
+  {
+   "desde": 164.0,
+   "hasta": 164.0,
+   "texto": "Y CON UN",
+   "zona": "abajo"
+  },
+  {
+   "desde": 164.5,
+   "hasta": 164.5,
+   "texto": "SE HIZO",
+   "zona": "abajo"
+  },
+  {
+   "desde": 165.0,
+   "hasta": 165.0,
+   "texto": "UNA PLATAFORMA",
+   "zona": "abajo"
+  },
+  {
+   "desde": 165.5,
+   "hasta": 165.5,
+   "texto": "PARA SACAR EL",
+   "zona": "abajo"
+  },
+  {
+   "desde": 166.0,
+   "hasta": 166.5,
+   "texto": "CUERPO DEL AGUA",
+   "zona": "abajo"
+  },
+  {
+   "desde": 167.0,
+   "hasta": 167.0,
+   "texto": "AHiSE QUEDo",
+   "zona": "abajo"
+  },
+  {
+   "desde": 167.5,
+   "hasta": 168.0,
+   "texto": "FUERA DELAGUA",
+   "zona": "abajo"
+  },
+  {
+   "desde": 168.5,
+   "hasta": 168.5,
+   "texto": "EN UNA BURBUJA",
+   "zona": "abajo"
+  },
+  {
+   "desde": 169.0,
+   "hasta": 169.0,
+   "texto": "DE POCO MaS",
+   "zona": "abajo"
+  },
+  {
+   "desde": 169.5,
+   "hasta": 169.5,
+   "texto": "DE UN METRO",
+   "zona": "abajo"
+  },
+  {
+   "desde": 170.0,
+   "hasta": 170.0,
+   "texto": "DE ALTO PERO",
+   "zona": "abajo"
+  },
+  {
+   "desde": 170.5,
+   "hasta": 170.5,
+   "texto": "ESA BURBUJA",
+   "zona": "abajo"
+  },
+  {
+   "desde": 171.0,
+   "hasta": 171.0,
+   "texto": "UN PROBLEMA",
+   "zona": "abajo"
+  },
+  {
+   "desde": 171.5,
+   "hasta": 171.5,
+   "texto": "CADA VEZ",
+   "zona": "abajo"
+  },
+  {
+   "desde": 172.0,
+   "hasta": 172.0,
+   "texto": "QUE RESPIRABA",
+   "zona": "abajo"
+  },
+  {
+   "desde": 172.5,
+   "hasta": 172.5,
+   "texto": "EL AIRE",
+   "zona": "abajo"
+  },
+  {
+   "desde": 173.0,
+   "hasta": 173.0,
+   "texto": "EL AIRE SE GASTABA / SE GASTABA",
+   "zona": "centro"
+  },
+  {
+   "desde": 173.5,
+   "hasta": 173.5,
+   "texto": "ELAIRESEGASTABA / UN POQUITOM&S",
+   "zona": "centro"
+  },
+  {
+   "desde": 174.0,
+   "hasta": 174.0,
+   "texto": "UN POQUITO M&S",
+   "zona": "abajo"
+  },
+  {
+   "desde": 174.5,
+   "hasta": 174.5,
+   "texto": "YELAGUA",
+   "zona": "abajo"
+  },
+  {
+   "desde": 175.0,
+   "hasta": 175.5,
+   "texto": "MUY DESPACIO",
+   "zona": "abajo"
+  },
+  {
+   "desde": 176.0,
+   "hasta": 176.0,
+   "texto": "PARECIA SUBIR",
+   "zona": "abajo"
+  },
+  {
+   "desde": 176.5,
+   "hasta": 176.5,
+   "texto": "eLPENSABA EN",
+   "zona": "abajo"
+  },
+  {
+   "desde": 177.0,
+   "hasta": 177.0,
+   "texto": "eL PENSABA EN",
+   "zona": "abajo"
+  },
+  {
+   "desde": 177.5,
+   "hasta": 178.0,
+   "texto": "MOMENTO",
+   "zona": "abajo"
+  },
+  {
+   "desde": 178.5,
+   "hasta": 178.5,
+   "texto": "ESTO SE LLENA",
+   "zona": "abajo"
+  },
+  {
+   "desde": 179.0,
+   "hasta": 179.0,
+   "texto": "DE AGUA PERO",
+   "zona": "abajo"
+  },
+  {
+   "desde": 179.5,
+   "hasta": 179.5,
+   "texto": "NO SE LLENABA / SELLENABA",
+   "zona": "centro"
+  },
+  {
+   "desde": 180.0,
+   "hasta": 180.0,
+   "texto": "EPOR QUE? / POR QUé GUARDA",
+   "zona": "centro"
+  },
+  {
+   "desde": 180.5,
+   "hasta": 180.5,
+   "texto": "EPOR QUE? / ESA PREGUNTA",
+   "zona": "centro"
+  },
+  {
+   "desde": 181.0,
+   "hasta": 181.0,
+   "texto": "ESA PREGUNTA",
+   "zona": "abajo"
+  },
+  {
+   "desde": 181.5,
+   "hasta": 181.5,
+   "texto": "TENA HAMBRE",
+   "zona": "abajo"
+  },
+  {
+   "desde": 182.0,
+   "hasta": 182.0,
+   "texto": "PERO SOBRE TODO",
+   "zona": "abajo"
+  },
+  {
+   "desde": 182.5,
+   "hasta": 182.5,
+   "texto": "UNA SED TERRIBLE",
+   "zona": "abajo"
+  },
+  {
+   "desde": 183.0,
+   "hasta": 183.0,
+   "texto": "UNA SEDTERRIBLE",
+   "zona": "abajo"
+  },
+  {
+   "desde": 183.5,
+   "hasta": 183.5,
+   "texto": "YLO",
+   "zona": "abajo"
+  },
+  {
+   "desde": 184.0,
+   "hasta": 184.0,
+   "texto": "uNICO QUE HABIA",
+   "zona": "abajo"
+  },
+  {
+   "desde": 184.5,
+   "hasta": 185.0,
+   "texto": "ERAAGUADELMAR",
+   "zona": "abajo"
+  },
+  {
+   "desde": 185.5,
+   "hasta": 185.5,
+   "texto": "AGUA DE / LA SAL LE",
+   "zona": "centro"
+  },
+  {
+   "desde": 186.0,
+   "hasta": 186.0,
+   "texto": "AGUA DE MAR / ARRANCOLAPIEL",
+   "zona": "centro"
+  },
+  {
+   "desde": 186.5,
+   "hasta": 186.5,
+   "texto": "AGUA DE MAR / DE LA LENGUA",
+   "zona": "centro"
+  },
+  {
+   "desde": 187.0,
+   "hasta": 187.0,
+   "texto": "YLUEGO",
+   "zona": "abajo"
+  },
+  {
+   "desde": 187.5,
+   "hasta": 187.5,
+   "texto": "LUEGO",
+   "zona": "abajo"
+  },
+  {
+   "desde": 188.0,
+   "hasta": 188.0,
+   "texto": "VINO LO PEOr",
+   "zona": "abajo"
+  },
+  {
+   "desde": 188.5,
+   "hasta": 189.0,
+   "texto": "EN LA OSCURIDAD",
+   "zona": "abajo"
+  },
+  {
+   "desde": 189.5,
+   "hasta": 189.5,
+   "texto": "LOS CUERPOS",
+   "zona": "abajo"
+  },
+  {
+   "desde": 190.0,
+   "hasta": 190.0,
+   "texto": "DE SUS",
+   "zona": "abajo"
+  },
+  {
+   "desde": 190.5,
+   "hasta": 190.5,
+   "texto": "COMPAnEROS",
+   "zona": "abajo"
+  },
+  {
+   "desde": 191.0,
+   "hasta": 191.0,
+   "texto": "ESTABAN CERCA",
+   "zona": "abajo"
+  },
+  {
+   "desde": 191.5,
+   "hasta": 192.0,
+   "texto": "PODIA OLERLOS",
+   "zona": "abajo"
+  },
+  {
+   "desde": 192.5,
+   "hasta": 192.5,
+   "texto": "ENTONCES",
+   "zona": "abajo"
+  },
+  {
+   "desde": 193.0,
+   "hasta": 193.0,
+   "texto": "LLEGARON",
+   "zona": "abajo"
+  },
+  {
+   "desde": 193.5,
+   "hasta": 193.5,
+   "texto": "LOS PECES",
+   "zona": "abajo"
+  },
+  {
+   "desde": 194.0,
+   "hasta": 194.0,
+   "texto": "EMPEZARON",
+   "zona": "abajo"
+  },
+  {
+   "desde": 194.5,
+   "hasta": 194.5,
+   "texto": "A COMERSE",
+   "zona": "abajo"
+  },
+  {
+   "desde": 195.0,
+   "hasta": 195.0,
+   "texto": "LOS CUERPOS",
+   "zona": "abajo"
+  },
+  {
+   "desde": 195.5,
+   "hasta": 195.5,
+   "texto": "éL NO Los",
+   "zona": "abajo"
+  },
+  {
+   "desde": 196.0,
+   "hasta": 196.0,
+   "texto": "VEiA",
+   "zona": "abajo"
+  },
+  {
+   "desde": 196.5,
+   "hasta": 196.5,
+   "texto": "PERO PODiA",
+   "zona": "abajo"
+  },
+  {
+   "desde": 197.0,
+   "hasta": 197.0,
+   "texto": "OIRLOS",
+   "zona": "abajo"
+  },
+  {
+   "desde": 197.5,
+   "hasta": 198.0,
+   "texto": "《FUE ELHORROR》 / FUEELHORROR",
+   "zona": "centro"
+  },
+  {
+   "desde": 198.5,
+   "hasta": 198.5,
+   "texto": "《FUEELHORROR》 / CONT6 DESPUeS",
+   "zona": "centro"
+  },
+  {
+   "desde": 199.0,
+   "hasta": 199.0,
+   "texto": "TENiA MIEDO",
+   "zona": "abajo"
+  },
+  {
+   "desde": 199.5,
+   "hasta": 199.5,
+   "texto": "DE QUE VINIERAN",
+   "zona": "abajo"
+  },
+  {
+   "desde": 200.0,
+   "hasta": 200.0,
+   "texto": "LOS TIBURONES",
+   "zona": "abajo"
+  },
+  {
+   "desde": 200.5,
+   "hasta": 200.5,
+   "texto": "PENSABA",
+   "zona": "abajo"
+  },
+  {
+   "desde": 201.0,
+   "hasta": 201.0,
+   "texto": "EN SU ESPOSA",
+   "zona": "abajo"
+  },
+  {
+   "desde": 201.5,
+   "hasta": 202.0,
+   "texto": "EN SU MADRE",
+   "zona": "abajo"
+  },
+  {
+   "desde": 202.5,
+   "hasta": 203.5,
+   "texto": "LLORABA REZABA",
+   "zona": "abajo"
+  },
+  {
+   "desde": 204.0,
+   "hasta": 204.0,
+   "texto": "ALABANZAS",
+   "zona": "abajo"
+  },
+  {
+   "desde": 204.5,
+   "hasta": 204.5,
+   "texto": "ENLA OSCURIDAD",
+   "zona": "abajo"
+  },
+  {
+   "desde": 205.0,
+   "hasta": 205.0,
+   "texto": "EN LA OSCURIDAD",
+   "zona": "abajo"
+  },
+  {
+   "desde": 205.5,
+   "hasta": 205.5,
+   "texto": "REPETiA",
+   "zona": "abajo"
+  },
+  {
+   "desde": 206.0,
+   "hasta": 206.0,
+   "texto": "LOSSALMOSQUE",
+   "zona": "abajo"
+  },
+  {
+   "desde": 206.5,
+   "hasta": 206.5,
+   "texto": "LE HABIA MANDADO",
+   "zona": "abajo"
+  },
+  {
+   "desde": 207.0,
+   "hasta": 207.0,
+   "texto": "LA NOCHE",
+   "zona": "abajo"
+  },
+  {
+   "desde": 207.5,
+   "hasta": 207.5,
+   "texto": "ANTERIOR",
+   "zona": "abajo"
+  },
+  {
+   "desde": 208.0,
+   "hasta": 208.0,
+   "texto": "YLE HIZO",
+   "zona": "abajo"
+  },
+  {
+   "desde": 208.5,
+   "hasta": 209.0,
+   "texto": "A DIOS",
+   "zona": "abajo"
+  },
+  {
+   "desde": 209.5,
+   "hasta": 209.5,
+   "texto": "SI ME SACAS",
+   "zona": "abajo"
+  },
+  {
+   "desde": 210.0,
+   "hasta": 210.0,
+   "texto": "AQUINUNCA",
+   "zona": "abajo"
+  },
+  {
+   "desde": 210.5,
+   "hasta": 211.0,
+   "texto": "《NUNCA VOLVERE AL / MAR / VOLVEReALMAR",
+   "zona": "centro"
+  },
+  {
+   "desde": 211.5,
+   "hasta": 211.5,
+   "texto": "《NUNCA VOLVERE AL / MAR》 / NUNCARECUERDA",
+   "zona": "centro"
+  },
+  {
+   "desde": 212.0,
+   "hasta": 212.0,
+   "texto": "RECUERDA ESA / NUNCA RECUERDA",
+   "zona": "centro"
+  },
+  {
+   "desde": 212.5,
+   "hasta": 212.5,
+   "texto": "RECUERDA ESA / PROMESA / ESA PROMESA",
+   "zona": "centro"
+  },
+  {
+   "desde": 213.0,
+   "hasta": 213.0,
+   "texto": "DiA 1 / PASO UN DIA",
+   "zona": "centro"
+  },
+  {
+   "desde": 213.5,
+   "hasta": 213.5,
+   "texto": "DiA 2 / PAS6 OTRO",
+   "zona": "centro"
+  },
+  {
+   "desde": 214.0,
+   "hasta": 214.0,
+   "texto": "YA NO SABiA",
+   "zona": "abajo"
+  },
+  {
+   "desde": 214.5,
+   "hasta": 214.5,
+   "texto": "SI ERA DE",
+   "zona": "abajo"
+  },
+  {
+   "desde": 215.0,
+   "hasta": 215.0,
+   "texto": "DiA",
+   "zona": "abajo"
+  },
+  {
+   "desde": 215.5,
+   "hasta": 215.5,
+   "texto": "DE NOCHE",
+   "zona": "abajo"
+  },
+  {
+   "desde": 216.0,
+   "hasta": 216.0,
+   "texto": "ARRIBA EN",
+   "zona": "abajo"
+  },
+  {
+   "desde": 216.5,
+   "hasta": 216.5,
+   "texto": "LA SUPERFICIE",
+   "zona": "abajo"
+  },
+  {
+   "desde": 217.0,
+   "hasta": 217.0,
+   "texto": "DA / TODOS LO DABAN",
+   "zona": "centro"
+  },
+  {
+   "desde": 217.5,
+   "hasta": 217.5,
+   "texto": "DADO POR MUERTO / TODOS LODABAN",
+   "zona": "centro"
+  },
+  {
+   "desde": 218.0,
+   "hasta": 218.0,
+   "texto": "POR MUERTO",
+   "zona": "abajo"
+  },
+  {
+   "desde": 218.5,
+   "hasta": 218.5,
+   "texto": "LA EMPRESA DUEnA",
+   "zona": "abajo"
+  },
+  {
+   "desde": 219.0,
+   "hasta": 219.0,
+   "texto": "DELREMOLCADOR",
+   "zona": "abajo"
+  },
+  {
+   "desde": 219.5,
+   "hasta": 219.5,
+   "texto": "CHEVRON",
+   "zona": "abajo"
+  },
+  {
+   "desde": 220.0,
+   "hasta": 220.0,
+   "texto": "CONTRATARON",
+   "zona": "abajo"
+  },
+  {
+   "desde": 220.5,
+   "hasta": 220.5,
+   "texto": "A UN EQUIPO",
+   "zona": "abajo"
+  },
+  {
+   "desde": 221.0,
+   "hasta": 221.0,
+   "texto": "DE BUZOS",
+   "zona": "abajo"
+  },
+  {
+   "desde": 221.5,
+   "hasta": 221.5,
+   "texto": "UNA EMPRESA",
+   "zona": "abajo"
+  },
+  {
+   "desde": 222.0,
+   "hasta": 222.0,
+   "texto": "HOLANDESA",
+   "zona": "abajo"
+  },
+  {
+   "desde": 222.5,
+   "hasta": 222.5,
+   "texto": "CON BUZOS",
+   "zona": "abajo"
+  },
+  {
+   "desde": 223.0,
+   "hasta": 223.0,
+   "texto": "BUZOS DE SU / DE SUDaFRICA",
+   "zona": "centro"
+  },
+  {
+   "desde": 223.5,
+   "hasta": 223.5,
+   "texto": "PERO NO",
+   "zona": "abajo"
+  },
+  {
+   "desde": 224.0,
+   "hasta": 224.0,
+   "texto": "IBANA RESCATAR",
+   "zona": "abajo"
+  },
+  {
+   "desde": 224.5,
+   "hasta": 224.5,
+   "texto": "IBAN PORLOS / CADAVERES / A NADIE",
+   "zona": "centro"
+  },
+  {
+   "desde": 225.0,
+   "hasta": 225.0,
+   "texto": "IBAN POR LOS / CADAVERES / IBAN A SACAR",
+   "zona": "centro"
+  },
+  {
+   "desde": 225.5,
+   "hasta": 226.0,
+   "texto": "IBAN PORLOS / CADAVERES / LOSCADaVERES",
+   "zona": "centro"
+  },
+  {
+   "desde": 226.5,
+   "hasta": 226.5,
+   "texto": "HASTA EL FONDO",
+   "zona": "abajo"
+  },
+  {
+   "desde": 227.0,
+   "hasta": 227.0,
+   "texto": "DENTRO",
+   "zona": "abajo"
+  },
+  {
+   "desde": 227.5,
+   "hasta": 227.5,
+   "texto": "DE UNA CAMPANA",
+   "zona": "abajo"
+  },
+  {
+   "desde": 228.0,
+   "hasta": 228.0,
+   "texto": "UNA CaMARA",
+   "zona": "abajo"
+  },
+  {
+   "desde": 228.5,
+   "hasta": 228.5,
+   "texto": "DE METAL",
+   "zona": "abajo"
+  },
+  {
+   "desde": 229.0,
+   "hasta": 229.0,
+   "texto": "QUELOSLLEVA",
+   "zona": "abajo"
+  },
+  {
+   "desde": 229.5,
+   "hasta": 229.5,
+   "texto": "LA PROFUNDIDAD",
+   "zona": "abajo"
+  },
+  {
+   "desde": 230.0,
+   "hasta": 230.0,
+   "texto": "BUZO4 / BUZO5 / BUZO6 / BUZO BUZO2 BUZO10 / DESDE UN BARCO",
+   "zona": "centro"
+  },
+  {
+   "desde": 230.5,
+   "hasta": 230.5,
+   "texto": "BUZO4 / BUZO5 / BU206 / BUZO BUZO2 BUZO1 / EN LA SUPERFICIE",
+   "zona": "centro"
+  },
+  {
+   "desde": 231.0,
+   "hasta": 231.0,
+   "texto": "BUZO4 / BUZO5 / BUZO6。 / BUZO BUZO2 BUZO1 / EN LA SUPERFICIE",
+   "zona": "centro"
+  },
+  {
+   "desde": 231.5,
+   "hasta": 231.5,
+   "texto": "BUZO4 / BUZO5 / BUZO.6 / BUZO BUZO2 BUZO1 / UN SUPERVISOR",
+   "zona": "centro"
+  },
+  {
+   "desde": 232.0,
+   "hasta": 232.0,
+   "texto": "BUZO4 / BUZO5 / BUZO6 / BUZO BUZO2 BUZO1 / MIRABA TODO",
+   "zona": "centro"
+  },
+  {
+   "desde": 232.5,
+   "hasta": 232.5,
+   "texto": "BUZO4 / BUZO5° / BUZO6 / BUZO2 BUZO1 / BUZO / POR LA CaMARA",
+   "zona": "centro"
+  },
+  {
+   "desde": 233.0,
+   "hasta": 233.0,
+   "texto": "BUZO4 / BUZO5 / BUZO6 / BUZO2 BUZO1 / BUZO / DEL CASCO",
+   "zona": "centro"
+  },
+  {
+   "desde": 233.5,
+   "hasta": 233.5,
+   "texto": "BUZO4 / BUZO5 / BUZO6 / BUZO1 / BUZC BUZO2 / DE CADA BUZO",
+   "zona": "centro"
+  },
+  {
+   "desde": 234.0,
+   "hasta": 234.0,
+   "texto": "YA HABIAN SACADO",
+   "zona": "abajo"
+  },
+  {
+   "desde": 234.5,
+   "hasta": 234.5,
+   "texto": "CUATRO CUERPOS",
+   "zona": "abajo"
+  },
+  {
+   "desde": 235.0,
+   "hasta": 235.0,
+   "texto": "CUERPOS RECUPERADOS / CUATRO CUERPOS",
+   "zona": "centro"
+  },
+  {
+   "desde": 235.5,
+   "hasta": 235.5,
+   "texto": "NADIEESPERABA",
+   "zona": "abajo"
+  },
+  {
+   "desde": 236.0,
+   "hasta": 236.0,
+   "texto": "A NADIEVIVO",
+   "zona": "abajo"
+  },
+  {
+   "desde": 236.5,
+   "hasta": 236.5,
+   "texto": "A NADIE VIVO",
+   "zona": "abajo"
+  },
+  {
+   "desde": 237.0,
+   "hasta": 237.5,
+   "texto": "ENTONCES",
+   "zona": "abajo"
+  },
+  {
+   "desde": 238.0,
+   "hasta": 238.0,
+   "texto": "EN LA OSCURIDAD",
+   "zona": "abajo"
+  },
+  {
+   "desde": 238.5,
+   "hasta": 238.5,
+   "texto": "HARRISON",
+   "zona": "abajo"
+  },
+  {
+   "desde": 239.0,
+   "hasta": 239.0,
+   "texto": "OYO ALGO GOLPES",
+   "zona": "abajo"
+  },
+  {
+   "desde": 239.5,
+   "hasta": 239.5,
+   "texto": "OY6ALGO GOLPES",
+   "zona": "abajo"
+  },
+  {
+   "desde": 240.0,
+   "hasta": 240.0,
+   "texto": "DE MARTILLO",
+   "zona": "abajo"
+  },
+  {
+   "desde": 240.5,
+   "hasta": 240.5,
+   "texto": "CONTRA EL CASCO",
+   "zona": "abajo"
+  },
+  {
+   "desde": 241.0,
+   "hasta": 241.0,
+   "texto": "BUM!BUM!",
+   "zona": "arriba"
+  },
+  {
+   "desde": 241.5,
+   "hasta": 241.5,
+   "texto": "BUM!BUM!BUM!",
+   "zona": "arriba"
+  },
+  {
+   "desde": 242.0,
+   "hasta": 242.0,
+   "texto": "PUM PUM ALGUIEN",
+   "zona": "abajo"
+  },
+  {
+   "desde": 242.5,
+   "hasta": 242.5,
+   "texto": "ESTABAABRIENDO",
+   "zona": "abajo"
+  },
+  {
+   "desde": 243.0,
+   "hasta": 243.0,
+   "texto": "ELBARCOBUCEO",
+   "zona": "abajo"
+  },
+  {
+   "desde": 243.5,
+   "hasta": 243.5,
+   "texto": "EL BARCO BUCEO",
+   "zona": "abajo"
+  },
+  {
+   "desde": 244.0,
+   "hasta": 244.0,
+   "texto": "ENCONTR6 UN",
+   "zona": "abajo"
+  },
+  {
+   "desde": 244.5,
+   "hasta": 245.0,
+   "texto": "DE AGUA LE",
+   "zona": "abajo"
+  },
+  {
+   "desde": 245.5,
+   "hasta": 245.5,
+   "texto": "FILTRO",
+   "zona": "abajo"
+  },
+  {
+   "desde": 246.0,
+   "hasta": 246.5,
+   "texto": "GOLPEO LA PARED",
+   "zona": "abajo"
+  },
+  {
+   "desde": 247.0,
+   "hasta": 247.0,
+   "texto": "CON TODAS",
+   "zona": "abajo"
+  },
+  {
+   "desde": 247.5,
+   "hasta": 247.5,
+   "texto": "SUS FUERZAS",
+   "zona": "abajo"
+  },
+  {
+   "desde": 248.0,
+   "hasta": 248.0,
+   "texto": "QUERiA QUE",
+   "zona": "abajo"
+  },
+  {
+   "desde": 248.5,
+   "hasta": 249.0,
+   "texto": "ALGUIEN LO OYERA",
+   "zona": "abajo"
+  },
+  {
+   "desde": 249.5,
+   "hasta": 249.5,
+   "texto": "DESPUéS",
+   "zona": "abajo"
+  },
+  {
+   "desde": 250.0,
+   "hasta": 250.0,
+   "texto": "VIOUNALUZ",
+   "zona": "abajo"
+  },
+  {
+   "desde": 250.5,
+   "hasta": 250.5,
+   "texto": "ELAGUAEMPEZ?",
+   "zona": "abajo"
+  },
+  {
+   "desde": 251.0,
+   "hasta": 251.0,
+   "texto": "BURBUJEAR",
+   "zona": "abajo"
+  },
+  {
+   "desde": 251.5,
+   "hasta": 251.5,
+   "texto": "ERA UN BUZO",
+   "zona": "abajo"
+  },
+  {
+   "desde": 252.0,
+   "hasta": 252.5,
+   "texto": "PERO EL BUZO",
+   "zona": "abajo"
+  },
+  {
+   "desde": 253.0,
+   "hasta": 253.0,
+   "texto": "PASODEMASIADO",
+   "zona": "abajo"
+  },
+  {
+   "desde": 253.5,
+   "hasta": 253.5,
+   "texto": "RaPIDOYSE",
+   "zona": "abajo"
+  },
+  {
+   "desde": 254.0,
+   "hasta": 254.0,
+   "texto": "FUE",
+   "zona": "abajo"
+  },
+  {
+   "desde": 254.5,
+   "hasta": 254.5,
+   "texto": "INTENTOSEGUIRLO",
+   "zona": "abajo"
+  },
+  {
+   "desde": 255.0,
+   "hasta": 255.0,
+   "texto": "INTENTO SEGUIRLO",
+   "zona": "abajo"
+  },
+  {
+   "desde": 255.5,
+   "hasta": 255.5,
+   "texto": "EN LA OSCURIDAD",
+   "zona": "abajo"
+  },
+  {
+   "desde": 256.0,
+   "hasta": 256.5,
+   "texto": "PERDI6 VOLVI6 A",
+   "zona": "abajo"
+  },
+  {
+   "desde": 257.0,
+   "hasta": 257.0,
+   "texto": "SUPLATAFORMA",
+   "zona": "abajo"
+  },
+  {
+   "desde": 257.5,
+   "hasta": 257.5,
+   "texto": "EY SI YA NO / Y SI YA",
+   "zona": "centro"
+  },
+  {
+   "desde": 258.0,
+   "hasta": 258.0,
+   "texto": ":Y SI YA NO / REGRESABAN? / HASTAQUELALUZ",
+   "zona": "centro"
+  },
+  {
+   "desde": 258.5,
+   "hasta": 258.5,
+   "texto": "HASTA QUE LA LUZ",
+   "zona": "abajo"
+  },
+  {
+   "desde": 259.0,
+   "hasta": 259.0,
+   "texto": "VOLVIOELBUZO",
+   "zona": "abajo"
+  },
+  {
+   "desde": 259.5,
+   "hasta": 259.5,
+   "texto": "SE LLAMABA",
+   "zona": "abajo"
+  },
+  {
+   "desde": 260.0,
+   "hasta": 260.0,
+   "texto": "NICOLAS VAN",
+   "zona": "abajo"
+  },
+  {
+   "desde": 260.5,
+   "hasta": 260.5,
+   "texto": "NICOLAASVAN HEERDEN / BUZO / NICOLAS VAN",
+   "zona": "centro"
+  },
+  {
+   "desde": 261.0,
+   "hasta": 261.0,
+   "texto": "NICOLAAS VAN HEERDEN / BUZO / JARDENAVANZABA",
+   "zona": "centro"
+  },
+  {
+   "desde": 261.5,
+   "hasta": 262.0,
+   "texto": "POR EL PASILLO",
+   "zona": "abajo"
+  },
+  {
+   "desde": 262.5,
+   "hasta": 262.5,
+   "texto": "ENTRE COSAS",
+   "zona": "abajo"
+  },
+  {
+   "desde": 263.0,
+   "hasta": 263.0,
+   "texto": "QUE FLOTABAN",
+   "zona": "abajo"
+  },
+  {
+   "desde": 263.5,
+   "hasta": 263.5,
+   "texto": "ALUMBRANDO",
+   "zona": "abajo"
+  },
+  {
+   "desde": 264.0,
+   "hasta": 264.0,
+   "texto": "CON SU LINTERNA",
+   "zona": "abajo"
+  },
+  {
+   "desde": 264.5,
+   "hasta": 264.5,
+   "texto": "ENTONCES",
+   "zona": "abajo"
+  },
+  {
+   "desde": 265.0,
+   "hasta": 265.5,
+   "texto": "VIO UNA MANO",
+   "zona": "abajo"
+  },
+  {
+   "desde": 266.0,
+   "hasta": 266.0,
+   "texto": "UNA MANO",
+   "zona": "abajo"
+  },
+  {
+   "desde": 266.5,
+   "hasta": 266.5,
+   "texto": "BLANCA DE AGUA",
+   "zona": "abajo"
+  },
+  {
+   "desde": 267.0,
+   "hasta": 267.0,
+   "texto": "QUE SALiA",
+   "zona": "abajo"
+  },
+  {
+   "desde": 267.5,
+   "hasta": 268.0,
+   "texto": "DE LA OSCURIDAD",
+   "zona": "abajo"
+  },
+  {
+   "desde": 268.5,
+   "hasta": 268.5,
+   "texto": "BUZO2 / LLEVABAN DIAS",
+   "zona": "centro"
+  },
+  {
+   "desde": 269.0,
+   "hasta": 269.5,
+   "texto": "BUZO2 / SACANDO MUERTOS",
+   "zona": "centro"
+  },
+  {
+   "desde": 270.0,
+   "hasta": 270.5,
+   "texto": "BUZO2 / POR EL MICROFONO",
+   "zona": "centro"
+  },
+  {
+   "desde": 271.0,
+   "hasta": 271.0,
+   "texto": "《CADAVER.UN / CADA / BUZO2 / CADaVER",
+   "zona": "centro"
+  },
+  {
+   "desde": 271.5,
+   "hasta": 271.5,
+   "texto": "《CADAVER.UN / CADAVER》 / BUZO2 / UN CADaVER",
+   "zona": "arriba"
+  },
+  {
+   "desde": 272.0,
+   "hasta": 272.0,
+   "texto": "ESTIRO LA MANO",
+   "zona": "abajo"
+  },
+  {
+   "desde": 272.5,
+   "hasta": 273.0,
+   "texto": "PARA AGARRARLO",
+   "zona": "abajo"
+  },
+  {
+   "desde": 273.5,
+   "hasta": 273.5,
+   "texto": "Y LA MANO",
+   "zona": "abajo"
+  },
+  {
+   "desde": 274.0,
+   "hasta": 274.0,
+   "texto": "LO AGARR?",
+   "zona": "abajo"
+  },
+  {
+   "desde": 274.5,
+   "hasta": 274.5,
+   "texto": "EL BUZO SE",
+   "zona": "abajo"
+  },
+  {
+   "desde": 275.0,
+   "hasta": 275.0,
+   "texto": "LLEV· EL SUSTO",
+   "zona": "abajo"
+  },
+  {
+   "desde": 275.5,
+   "hasta": 275.5,
+   "texto": "DE SU VIDA",
+   "zona": "abajo"
+  },
+  {
+   "desde": 276.0,
+   "hasta": 276.0,
+   "texto": "QO / 00",
+   "zona": "arriba"
+  },
+  {
+   "desde": 276.5,
+   "hasta": 276.5,
+   "texto": "GRIT6 ESTa VIVO",
+   "zona": "abajo"
+  },
+  {
+   "desde": 277.0,
+   "hasta": 277.0,
+   "texto": "《jESTA VIVO!》 / GRIT6ESTaVIVO",
+   "zona": "centro"
+  },
+  {
+   "desde": 277.5,
+   "hasta": 277.5,
+   "texto": "《ESTA VIVO!》 / ESTa VIVO",
+   "zona": "centro"
+  },
+  {
+   "desde": 278.0,
+   "hasta": 278.0,
+   "texto": "HABIAN PASADO",
+   "zona": "abajo"
+  },
+  {
+   "desde": 278.5,
+   "hasta": 278.5,
+   "texto": "UNASSESENTA",
+   "zona": "abajo"
+  },
+  {
+   "desde": 279.0,
+   "hasta": 279.0,
+   "texto": "32 HORAS / BAJO ELMAR / HORASDESDEEL",
+   "zona": "centro"
+  },
+  {
+   "desde": 279.5,
+   "hasta": 279.5,
+   "texto": "60 HORAS / BAJO ELMAR / NAUFRAGIO",
+   "zona": "centro"
+  },
+  {
+   "desde": 280.0,
+   "hasta": 280.0,
+   "texto": "PERO EL RESCATE",
+   "zona": "abajo"
+  },
+  {
+   "desde": 280.5,
+   "hasta": 280.5,
+   "texto": "PERO ELRESCATE",
+   "zona": "abajo"
+  },
+  {
+   "desde": 281.0,
+   "hasta": 281.5,
+   "texto": "APENAS / COMENZABA",
+   "zona": "abajo"
+  },
+  {
+   "desde": 282.0,
+   "hasta": 282.0,
+   "texto": "NO PODiAN SUA / PORQUE NO PODIAN",
+   "zona": "centro"
+  },
+  {
+   "desde": 282.5,
+   "hasta": 282.5,
+   "texto": "NO PODIAN SUBIRLO / SIMPLEMENTE",
+   "zona": "centro"
+  },
+  {
+   "desde": 283.0,
+   "hasta": 283.0,
+   "texto": "SUBIRLO DESPUeS",
+   "zona": "abajo"
+  },
+  {
+   "desde": 283.5,
+   "hasta": 283.5,
+   "texto": "DE TANTO TIEMPO",
+   "zona": "abajo"
+  },
+  {
+   "desde": 284.0,
+   "hasta": 284.5,
+   "texto": "A TREINTA METROS",
+   "zona": "abajo"
+  },
+  {
+   "desde": 285.0,
+   "hasta": 285.0,
+   "texto": "SU CUERPO",
+   "zona": "abajo"
+  },
+  {
+   "desde": 285.5,
+   "hasta": 285.5,
+   "texto": "ESTABA CARGADO",
+   "zona": "abajo"
+  },
+  {
+   "desde": 286.0,
+   "hasta": 286.0,
+   "texto": "DE GAS A",
+   "zona": "abajo"
+  },
+  {
+   "desde": 286.5,
+   "hasta": 286.5,
+   "texto": "PRESION",
+   "zona": "abajo"
+  },
+  {
+   "desde": 287.0,
+   "hasta": 287.0,
+   "texto": "COMO UNA BOTELLA",
+   "zona": "abajo"
+  },
+  {
+   "desde": 287.5,
+   "hasta": 287.5,
+   "texto": "AGITADA",
+   "zona": "abajo"
+  },
+  {
+   "desde": 288.0,
+   "hasta": 288.0,
+   "texto": "SI LO SUBIAN",
+   "zona": "abajo"
+  },
+  {
+   "desde": 288.5,
+   "hasta": 289.0,
+   "texto": "DE GOLPE ESE",
+   "zona": "abajo"
+  },
+  {
+   "desde": 289.5,
+   "hasta": 289.5,
+   "texto": "SE CONVERTIRIA",
+   "zona": "abajo"
+  },
+  {
+   "desde": 290.0,
+   "hasta": 290.0,
+   "texto": "EN BURBUJAS",
+   "zona": "abajo"
+  },
+  {
+   "desde": 290.5,
+   "hasta": 290.5,
+   "texto": "DE SU SANGRE",
+   "zona": "abajo"
+  },
+  {
+   "desde": 291.0,
+   "hasta": 291.0,
+   "texto": "Y lo Mas",
+   "zona": "abajo"
+  },
+  {
+   "desde": 291.5,
+   "hasta": 291.5,
+   "texto": "PROBABLE ES QUE",
+   "zona": "abajo"
+  },
+  {
+   "desde": 292.0,
+   "hasta": 292.0,
+   "texto": "SE Le PaRarA",
+   "zona": "abajo"
+  },
+  {
+   "desde": 292.5,
+   "hasta": 292.5,
+   "texto": "PARO CARDIACO / EL CORAZON",
+   "zona": "centro"
+  },
+  {
+   "desde": 293.0,
+   "hasta": 293.0,
+   "texto": "ASi QUE",
+   "zona": "abajo"
+  },
+  {
+   "desde": 293.5,
+   "hasta": 293.5,
+   "texto": "UN CASCO DE",
+   "zona": "abajo"
+  },
+  {
+   "desde": 294.0,
+   "hasta": 294.0,
+   "texto": "BUZO",
+   "zona": "abajo"
+  },
+  {
+   "desde": 294.5,
+   "hasta": 295.0,
+   "texto": "Y UN ARNeS",
+   "zona": "abajo"
+  },
+  {
+   "desde": 295.5,
+   "hasta": 295.5,
+   "texto": "POR EL BARCO",
+   "zona": "abajo"
+  },
+  {
+   "desde": 296.0,
+   "hasta": 296.0,
+   "texto": "HUNDIDO",
+   "zona": "abajo"
+  },
+  {
+   "desde": 296.5,
+   "hasta": 296.5,
+   "texto": "ENTRE EL BARRO",
+   "zona": "abajo"
+  },
+  {
+   "desde": 297.0,
+   "hasta": 297.5,
+   "texto": "Y LA OSCURIDAD",
+   "zona": "abajo"
+  },
+  {
+   "desde": 298.0,
+   "hasta": 298.0,
+   "texto": "HASTA LA CAMPANA",
+   "zona": "abajo"
+  },
+  {
+   "desde": 298.5,
+   "hasta": 298.5,
+   "texto": "LA CAMPANA",
+   "zona": "abajo"
+  },
+  {
+   "desde": 299.0,
+   "hasta": 299.0,
+   "texto": "LO SUBI6 SIN",
+   "zona": "abajo"
+  },
+  {
+   "desde": 299.5,
+   "hasta": 299.5,
+   "texto": "LA PRESI6N",
+   "zona": "abajo"
+  },
+  {
+   "desde": 300.0,
+   "hasta": 300.0,
+   "texto": "DEL FONDO",
+   "zona": "abajo"
+  },
+  {
+   "desde": 300.5,
+   "hasta": 300.5,
+   "texto": "LO PASARONA",
+   "zona": "abajo"
+  },
+  {
+   "desde": 301.0,
+   "hasta": 301.0,
+   "texto": "CaMARA DE",
+   "zona": "abajo"
+  },
+  {
+   "desde": 301.5,
+   "hasta": 301.5,
+   "texto": "DESCOMPRESION",
+   "zona": "abajo"
+  },
+  {
+   "desde": 302.0,
+   "hasta": 302.0,
+   "texto": "EN EL BARCO",
+   "zona": "abajo"
+  },
+  {
+   "desde": 302.5,
+   "hasta": 302.5,
+   "texto": "DE RESCATE",
+   "zona": "abajo"
+  },
+  {
+   "desde": 303.0,
+   "hasta": 303.0,
+   "texto": "AHiSE QUED",
+   "zona": "abajo"
+  },
+  {
+   "desde": 303.5,
+   "hasta": 303.5,
+   "texto": "AHi SE QUED6",
+   "zona": "abajo"
+  },
+  {
+   "desde": 304.0,
+   "hasta": 304.0,
+   "texto": "6,0DiAS / EN DESCOMPRESION / DIASYMEDIO",
+   "zona": "centro"
+  },
+  {
+   "desde": 304.5,
+   "hasta": 304.5,
+   "texto": "2,5DiAS / EN DESCOMPRESION / MaS",
+   "zona": "centro"
+  },
+  {
+   "desde": 305.0,
+   "hasta": 305.5,
+   "texto": "2,5DiAS / EN DESCOMPRESION / SUCUERPOVOLViA",
+   "zona": "centro"
+  },
+  {
+   "desde": 306.0,
+   "hasta": 306.0,
+   "texto": "2,5DiAS / EN DESCOMPRESION / POCOAPOCO",
+   "zona": "centro"
+  },
+  {
+   "desde": 306.5,
+   "hasta": 306.5,
+   "texto": "2,5DiAS / EN DESCOMPRESION / ALANORMALIDAD",
+   "zona": "centro"
+  },
+  {
+   "desde": 307.0,
+   "hasta": 307.0,
+   "texto": "Y AHi SE",
+   "zona": "abajo"
+  },
+  {
+   "desde": 307.5,
+   "hasta": 307.5,
+   "texto": "ENTERDE-LOS",
+   "zona": "abajo"
+  },
+  {
+   "desde": 308.0,
+   "hasta": 308.0,
+   "texto": "DOCE-DEL BARCO",
+   "zona": "abajo"
+  },
+  {
+   "desde": 308.5,
+   "hasta": 308.5,
+   "texto": "DOCE DEL BARCO",
+   "zona": "abajo"
+  },
+  {
+   "desde": 309.0,
+   "hasta": 309.0,
+   "texto": "éL ERA EL",
+   "zona": "abajo"
+  },
+  {
+   "desde": 309.5,
+   "hasta": 309.5,
+   "texto": "EL UNIE / uNICO",
+   "zona": "centro"
+  },
+  {
+   "desde": 310.0,
+   "hasta": 310.0,
+   "texto": "EL UNICO VIVO / LlOR6",
+   "zona": "centro"
+  },
+  {
+   "desde": 310.5,
+   "hasta": 310.5,
+   "texto": "DIEZ CUERPOS",
+   "zona": "abajo"
+  },
+  {
+   "desde": 311.0,
+   "hasta": 311.0,
+   "texto": "CUERPOS RECUPERADOS / FUERON",
+   "zona": "centro"
+  },
+  {
+   "desde": 311.5,
+   "hasta": 311.5,
+   "texto": "10 / CUERPOS RECUPERADOS / RECUPERADOSA",
+   "zona": "centro"
+  },
+  {
+   "desde": 312.0,
+   "hasta": 312.0,
+   "texto": "UNO DE",
+   "zona": "abajo"
+  },
+  {
+   "desde": 312.5,
+   "hasta": 312.5,
+   "texto": "SUS COMPAnEROS",
+   "zona": "abajo"
+  },
+  {
+   "desde": 313.0,
+   "hasta": 313.0,
+   "texto": "NUNCA",
+   "zona": "abajo"
+  },
+  {
+   "desde": 313.5,
+   "hasta": 313.5,
+   "texto": "UNO NUNCA / APARECIO / ENCONTRARON",
+   "zona": "centro"
+  },
+  {
+   "desde": 314.0,
+   "hasta": 314.0,
+   "texto": "CUANDO",
+   "zona": "abajo"
+  },
+  {
+   "desde": 314.5,
+   "hasta": 314.5,
+   "texto": "VOLVI6ACASA",
+   "zona": "abajo"
+  },
+  {
+   "desde": 315.0,
+   "hasta": 315.0,
+   "texto": "LO RECIBIERON",
+   "zona": "abajo"
+  },
+  {
+   "desde": 315.5,
+   "hasta": 315.5,
+   "texto": "A UN MILAGRO",
+   "zona": "abajo"
+  },
+  {
+   "desde": 316.0,
+   "hasta": 316.5,
+   "texto": "UN MILAGRO / SUFAMILIA",
+   "zona": "centro"
+  },
+  {
+   "desde": 317.0,
+   "hasta": 317.0,
+   "texto": "UN MILAGRO / DEVECINOS",
+   "zona": "centro"
+  },
+  {
+   "desde": 317.5,
+   "hasta": 317.5,
+   "texto": "UN MILAGRO / ESTABAN",
+   "zona": "centro"
+  },
+  {
+   "desde": 318.0,
+   "hasta": 318.0,
+   "texto": "UN MILAGRO / ESPERANDOPERO",
+   "zona": "centro"
+  },
+  {
+   "desde": 318.5,
+   "hasta": 318.5,
+   "texto": "NO",
+   "zona": "abajo"
+  },
+  {
+   "desde": 319.0,
+   "hasta": 319.0,
+   "texto": "TODOSLOVIERON",
+   "zona": "abajo"
+  },
+  {
+   "desde": 319.5,
+   "hasta": 319.5,
+   "texto": "ASISEIS MESES",
+   "zona": "abajo"
+  },
+  {
+   "desde": 320.0,
+   "hasta": 320.0,
+   "texto": "DESPUeS",
+   "zona": "abajo"
+  },
+  {
+   "desde": 320.5,
+   "hasta": 320.5,
+   "texto": "LOS BUZOS",
+   "zona": "abajo"
+  },
+  {
+   "desde": 321.0,
+   "hasta": 321.0,
+   "texto": "PUBLICARON",
+   "zona": "abajo"
+  },
+  {
+   "desde": 321.5,
+   "hasta": 322.0,
+   "texto": "DELRESCATE",
+   "zona": "abajo"
+  },
+  {
+   "desde": 322.5,
+   "hasta": 322.5,
+   "texto": "LA VUELTA",
+   "zona": "abajo"
+  },
+  {
+   "desde": 323.0,
+   "hasta": 323.0,
+   "texto": "AL MUNDO",
+   "zona": "abajo"
+  },
+  {
+   "desde": 323.5,
+   "hasta": 323.5,
+   "texto": "EMPEZARON",
+   "zona": "abajo"
+  },
+  {
+   "desde": 324.0,
+   "hasta": 324.0,
+   "texto": "LAS PREGUNTAS",
+   "zona": "abajo"
+  },
+  {
+   "desde": 324.5,
+   "hasta": 324.5,
+   "texto": "COMO PODiA SER",
+   "zona": "abajo"
+  },
+  {
+   "desde": 325.0,
+   "hasta": 325.0,
+   "texto": "POR QUE SOLO EL? / QUE SOLO",
+   "zona": "centro"
+  },
+  {
+   "desde": 325.5,
+   "hasta": 325.5,
+   "texto": "POR QUE SOLO EL? / éL SOBREVIVIERA",
+   "zona": "centro"
+  },
+  {
+   "desde": 326.0,
+   "hasta": 326.0,
+   "texto": "POR QUE SOLO EL? / ELSOBREVIVIERA",
+   "zona": "centro"
+  },
+  {
+   "desde": 326.5,
+   "hasta": 326.5,
+   "texto": "HUBO QUIEN DIJO",
+   "zona": "abajo"
+  },
+  {
+   "desde": 327.0,
+   "hasta": 327.0,
+   "texto": "QUE HABIA USADO",
+   "zona": "abajo"
+  },
+  {
+   "desde": 327.5,
+   "hasta": 327.5,
+   "texto": "MAGIA / MAGIA NEGRA",
+   "zona": "centro"
+  },
+  {
+   "desde": 328.0,
+   "hasta": 328.0,
+   "texto": "MAGIA NEGRA? / MAGIA NEGRA",
+   "zona": "centro"
+  },
+  {
+   "desde": 328.5,
+   "hasta": 328.5,
+   "texto": "MAGIA NEGRA? / ELSACERDOTE",
+   "zona": "centro"
+  },
+  {
+   "desde": 329.0,
+   "hasta": 329.0,
+   "texto": "MAGIA NEGRA? / DE SU IGLESIA",
+   "zona": "centro"
+  },
+  {
+   "desde": 329.5,
+   "hasta": 329.5,
+   "texto": "MAGIA NEGRA? / LO PREGUNTONO",
+   "zona": "centro"
+  },
+  {
+   "desde": 330.0,
+   "hasta": 330.0,
+   "texto": "LO PREGUNT6 NO",
+   "zona": "abajo"
+  },
+  {
+   "desde": 330.5,
+   "hasta": 330.5,
+   "texto": "A LOS ENTIERROS",
+   "zona": "abajo"
+  },
+  {
+   "desde": 331.0,
+   "hasta": 331.5,
+   "texto": "SUSCOMPAnEROS",
+   "zona": "abajo"
+  },
+  {
+   "desde": 332.0,
+   "hasta": 332.0,
+   "texto": "A LO QUE",
+   "zona": "abajo"
+  },
+  {
+   "desde": 332.5,
+   "hasta": 332.5,
+   "texto": "LASFAMILIAS",
+   "zona": "abajo"
+  },
+  {
+   "desde": 333.0,
+   "hasta": 333.0,
+   "texto": "LAS FAMILIAS",
+   "zona": "abajo"
+  },
+  {
+   "desde": 333.5,
+   "hasta": 333.5,
+   "texto": "CADA SEMANA",
+   "zona": "abajo"
+  },
+  {
+   "desde": 334.0,
+   "hasta": 334.0,
+   "texto": "LE PREGUNTABA",
+   "zona": "abajo"
+  },
+  {
+   "desde": 334.5,
+   "hasta": 334.5,
+   "texto": "A DIOS",
+   "zona": "abajo"
+  },
+  {
+   "desde": 335.0,
+   "hasta": 335.0,
+   "texto": "《POR QU / POR QUé SOLO",
+   "zona": "centro"
+  },
+  {
+   "desde": 335.5,
+   "hasta": 335.5,
+   "texto": "《POR QUE SOLO / YO?》 / YO",
+   "zona": "centro"
+  },
+  {
+   "desde": 336.0,
+   "hasta": 336.0,
+   "texto": "Y POR LAS",
+   "zona": "abajo"
+  },
+  {
+   "desde": 336.5,
+   "hasta": 336.5,
+   "texto": "NOCHES",
+   "zona": "abajo"
+  },
+  {
+   "desde": 337.0,
+   "hasta": 337.0,
+   "texto": "AQUEL SUEnO",
+   "zona": "abajo"
+  },
+  {
+   "desde": 337.5,
+   "hasta": 337.5,
+   "texto": "VOLVI6 SE",
+   "zona": "abajo"
+  },
+  {
+   "desde": 338.0,
+   "hasta": 338.0,
+   "texto": "DESPERTABA",
+   "zona": "abajo"
+  },
+  {
+   "desde": 338.5,
+   "hasta": 338.5,
+   "texto": "GRITANDO LACAMA",
+   "zona": "abajo"
+  },
+  {
+   "desde": 339.0,
+   "hasta": 339.0,
+   "texto": "《iLA CAMA / GRITANDOLACAMA",
+   "zona": "centro"
+  },
+  {
+   "desde": 339.5,
+   "hasta": 340.0,
+   "texto": "《iLA CAMA SE / HUNDE!》 / SEHUNDEESTAMOS",
+   "zona": "centro"
+  },
+  {
+   "desde": 340.5,
+   "hasta": 340.5,
+   "texto": "《iLA CAMA SE / HUNDE!》> / EN ELMAR",
+   "zona": "centro"
+  },
+  {
+   "desde": 341.0,
+   "hasta": 341.0,
+   "texto": "ASi QUE",
+   "zona": "abajo"
+  },
+  {
+   "desde": 341.5,
+   "hasta": 341.5,
+   "texto": "PROMESA",
+   "zona": "abajo"
+  },
+  {
+   "desde": 342.0,
+   "hasta": 342.5,
+   "texto": "DEJLOSBARCOS",
+   "zona": "abajo"
+  },
+  {
+   "desde": 343.0,
+   "hasta": 343.0,
+   "texto": "YVOLVIA",
+   "zona": "abajo"
+  },
+  {
+   "desde": 343.5,
+   "hasta": 343.5,
+   "texto": "EN TIERRA FIRME",
+   "zona": "abajo"
+  },
+  {
+   "desde": 344.0,
+   "hasta": 344.0,
+   "texto": "EN TIERRA FIRME / ENTIERRAFIRME",
+   "zona": "centro"
+  },
+  {
+   "desde": 344.5,
+   "hasta": 344.5,
+   "texto": "PERO ELAGUA",
+   "zona": "abajo"
+  },
+  {
+   "desde": 345.0,
+   "hasta": 345.0,
+   "texto": "NO HABiA",
+   "zona": "abajo"
+  },
+  {
+   "desde": 345.5,
+   "hasta": 345.5,
+   "texto": "TERMINADO CON EL",
+   "zona": "abajo"
+  },
+  {
+   "desde": 346.0,
+   "hasta": 346.5,
+   "texto": "TIEMPO DESPUeS",
+   "zona": "abajo"
+  },
+  {
+   "desde": 347.0,
+   "hasta": 347.0,
+   "texto": "SU CARRO SE",
+   "zona": "abajo"
+  },
+  {
+   "desde": 347.5,
+   "hasta": 347.5,
+   "texto": "SALI6 DE UN",
+   "zona": "abajo"
+  },
+  {
+   "desde": 348.0,
+   "hasta": 348.0,
+   "texto": "CAY6 A UN",
+   "zona": "abajo"
+  },
+  {
+   "desde": 348.5,
+   "hasta": 348.5,
+   "texto": "LAGO",
+   "zona": "abajo"
+  },
+  {
+   "desde": 349.0,
+   "hasta": 349.0,
+   "texto": "Y OTRA VEZ",
+   "zona": "abajo"
+  },
+  {
+   "desde": 349.5,
+   "hasta": 349.5,
+   "texto": "LOGR6 SALIR",
+   "zona": "abajo"
+  },
+  {
+   "desde": 350.0,
+   "hasta": 350.0,
+   "texto": "DEL AGUA",
+   "zona": "abajo"
+  },
+  {
+   "desde": 350.5,
+   "hasta": 350.5,
+   "texto": "ADEMaS",
+   "zona": "abajo"
+  },
+  {
+   "desde": 351.0,
+   "hasta": 351.0,
+   "texto": "SALVO A SU / AC / SALVo A LA",
+   "zona": "centro"
+  },
+  {
+   "desde": 351.5,
+   "hasta": 351.5,
+   "texto": "SALVO A SU / ACOMPANANTE / QUE IBA CON",
+   "zona": "centro"
+  },
+  {
+   "desde": 352.0,
+   "hasta": 352.0,
+   "texto": "ENTONCES",
+   "zona": "abajo"
+  },
+  {
+   "desde": 352.5,
+   "hasta": 352.5,
+   "texto": "TOM6 UNA",
+   "zona": "abajo"
+  },
+  {
+   "desde": 353.0,
+   "hasta": 353.0,
+   "texto": "DECISIN QUE",
+   "zona": "abajo"
+  },
+  {
+   "desde": 353.5,
+   "hasta": 353.5,
+   "texto": "NADIEESPERABA",
+   "zona": "abajo"
+  },
+  {
+   "desde": 354.0,
+   "hasta": 354.0,
+   "texto": "ROMPI6",
+   "zona": "abajo"
+  },
+  {
+   "desde": 354.5,
+   "hasta": 354.5,
+   "texto": "SUPROMESA",
+   "zona": "abajo"
+  },
+  {
+   "desde": 355.0,
+   "hasta": 355.0,
+   "texto": "SU PROMESA",
+   "zona": "abajo"
+  },
+  {
+   "desde": 355.5,
+   "hasta": 355.5,
+   "texto": "Y SE HIZO",
+   "zona": "abajo"
+  },
+  {
+   "desde": 356.0,
+   "hasta": 356.0,
+   "texto": "SE HIZO BUZO / EN DOS MIL",
+   "zona": "centro"
+  },
+  {
+   "desde": 356.5,
+   "hasta": 356.5,
+   "texto": "5002 / BUZO PROFESIONAL / QUINCE SE",
+   "zona": "centro"
+  },
+  {
+   "desde": 357.0,
+   "hasta": 357.0,
+   "texto": "2015 / BUZOPROFESIONAL / GRADU6COMO / BUZO",
+   "zona": "centro"
+  },
+  {
+   "desde": 357.5,
+   "hasta": 357.5,
+   "texto": "2015 / BUZO PROFESIONAL / GRADU6 COMO / BUZO",
+   "zona": "centro"
+  },
+  {
+   "desde": 358.0,
+   "hasta": 358.0,
+   "texto": "2015 / BUZO PROFESIONAL / PROFESIONAL",
+   "zona": "centro"
+  },
+  {
+   "desde": 358.5,
+   "hasta": 358.5,
+   "texto": "Y EL DIPLOMA",
+   "zona": "abajo"
+  },
+  {
+   "desde": 359.0,
+   "hasta": 359.0,
+   "texto": "LO ENTREGO EL",
+   "zona": "abajo"
+  },
+  {
+   "desde": 359.5,
+   "hasta": 359.5,
+   "texto": "EL / NICOLAAS VAN HEERDEN / EL BUZO QUE LO ENCONTRO / MISMOBUZO",
+   "zona": "centro"
+  },
+  {
+   "desde": 360.0,
+   "hasta": 360.0,
+   "texto": "ELMISMO BUZO QUE / LO ENCONTRO / NICOLAASVANHEERDEN / ELBUZOQUELOENCONTRO / QUELOHABIA",
+   "zona": "centro"
+  },
+  {
+   "desde": 360.5,
+   "hasta": 360.5,
+   "texto": "ELMISMO BUZO QUE / LO ENCONTRO / NICOLAASVANHEERDEN / ELBUZOQUELOENCONTRO / ENCONTRADO",
+   "zona": "centro"
+  },
+  {
+   "desde": 361.0,
+   "hasta": 361.0,
+   "texto": "ELMISMO BUZO QUE / LO ENCONTRO / NICOLAASVANHEERDEN / ELBUZOQUELOENCONTRO / DELMARNUNCA",
+   "zona": "centro"
+  },
+  {
+   "desde": 361.5,
+   "hasta": 361.5,
+   "texto": "DELMARNUNCA",
+   "zona": "abajo"
+  },
+  {
+   "desde": 362.0,
+   "hasta": 362.0,
+   "texto": "VOLVERé AL",
+   "zona": "abajo"
+  },
+  {
+   "desde": 362.5,
+   "hasta": 362.5,
+   "texto": "OCéANO",
+   "zona": "abajo"
+  },
+  {
+   "desde": 363.0,
+   "hasta": 363.5,
+   "texto": "HABiA DICHO HOY",
+   "zona": "abajo"
+  },
+  {
+   "desde": 364.0,
+   "hasta": 364.0,
+   "texto": "EL MAR ES DONDE / QUE EL MAR",
+   "zona": "centro"
+  },
+  {
+   "desde": 364.5,
+   "hasta": 365.0,
+   "texto": "ELMAR ES DONDE / DEBE ESTAR / DONDE DEBE ESTAR",
+   "zona": "centro"
+  },
+  {
+   "desde": 365.5,
+   "hasta": 365.5,
+   "texto": "YAQUELLA",
+   "zona": "abajo"
+  },
+  {
+   "desde": 366.0,
+   "hasta": 366.0,
+   "texto": "PREGUNTA",
+   "zona": "abajo"
+  },
+  {
+   "desde": 366.5,
+   "hasta": 366.5,
+   "texto": "POR QUE NOSI / POR QUé EL",
+   "zona": "centro"
+  },
+  {
+   "desde": 367.0,
+   "hasta": 367.5,
+   "texto": "EPOR QUE NO SE / LLENO? / NUNCALLENESE",
+   "zona": "centro"
+  },
+  {
+   "desde": 368.0,
+   "hasta": 368.0,
+   "texto": "EPOR QUE NO SE / LLENO? / CUARTO",
+   "zona": "centro"
+  },
+  {
+   "desde": 368.5,
+   "hasta": 368.5,
+   "texto": "METEUNVASO",
+   "zona": "abajo"
+  },
+  {
+   "desde": 369.0,
+   "hasta": 369.0,
+   "texto": "EN UNA TINA",
+   "zona": "abajo"
+  },
+  {
+   "desde": 369.5,
+   "hasta": 370.0,
+   "texto": "LLENA DE AGUA",
+   "zona": "abajo"
+  },
+  {
+   "desde": 370.5,
+   "hasta": 370.5,
+   "texto": "ELAGUA NO",
+   "zona": "abajo"
+  },
+  {
+   "desde": 371.0,
+   "hasta": 371.0,
+   "texto": "HASTA ARRIBA",
+   "zona": "abajo"
+  },
+  {
+   "desde": 371.5,
+   "hasta": 371.5,
+   "texto": "EL AIRE SE",
+   "zona": "abajo"
+  },
+  {
+   "desde": 372.0,
+   "hasta": 372.0,
+   "texto": "ELAIRE QUEDA / ATRAPADO / AIRE / QUEDA ATRAPADO",
+   "zona": "centro"
+  },
+  {
+   "desde": 372.5,
+   "hasta": 372.5,
+   "texto": "ELAIRE QUEDA / ATRAPADO / AIRE / ADENTRO",
+   "zona": "centro"
+  },
+  {
+   "desde": 373.0,
+   "hasta": 373.0,
+   "texto": "AIRE / ESO FUE EL",
+   "zona": "abajo"
+  },
+  {
+   "desde": 373.5,
+   "hasta": 374.0,
+   "texto": "YASCON CUATRO",
+   "zona": "abajo"
+  },
+  {
+   "desde": 374.5,
+   "hasta": 374.5,
+   "texto": "UN VASO GIGANTE",
+   "zona": "abajo"
+  },
+  {
+   "desde": 375.0,
+   "hasta": 375.5,
+   "texto": "DEMETALBOCA",
+   "zona": "abajo"
+  },
+  {
+   "desde": 376.0,
+   "hasta": 376.0,
+   "texto": "ABAJO EN EL",
+   "zona": "abajo"
+  },
+  {
+   "desde": 376.5,
+   "hasta": 376.5,
+   "texto": "FONDO DELMAR",
+   "zona": "abajo"
+  },
+  {
+   "desde": 377.0,
+   "hasta": 377.0,
+   "texto": "FONDODELMAR",
+   "zona": "abajo"
+  },
+  {
+   "desde": 377.5,
+   "hasta": 377.5,
+   "texto": "APRETOESEAIRE",
+   "zona": "abajo"
+  },
+  {
+   "desde": 378.0,
+   "hasta": 378.0,
+   "texto": "APRETOESE AIRE",
+   "zona": "abajo"
+  },
+  {
+   "desde": 378.5,
+   "hasta": 378.5,
+   "texto": "HASTA HACERLO",
+   "zona": "abajo"
+  },
+  {
+   "desde": 379.0,
+   "hasta": 379.0,
+   "texto": "4VECES / CUATRO VECES",
+   "zona": "centro"
+  },
+  {
+   "desde": 379.5,
+   "hasta": 379.5,
+   "texto": "4VECESMAS / PEQUENO / MaS PEQUEnO PERO",
+   "zona": "centro"
+  },
+  {
+   "desde": 380.0,
+   "hasta": 380.0,
+   "texto": "4VECESMAS / PEQUENO / MaSPEQUErO PERO",
+   "zona": "centro"
+  },
+  {
+   "desde": 380.5,
+   "hasta": 380.5,
+   "texto": "4VECES MAS / PEQUENO / NO PUDO SACARLO",
+   "zona": "centro"
+  },
+  {
+   "desde": 381.0,
+   "hasta": 381.0,
+   "texto": "4VECES MAS / PEQUENO / Y AHi QUEDABA",
+   "zona": "centro"
+  },
+  {
+   "desde": 381.5,
+   "hasta": 381.5,
+   "texto": "Y AHi QUEDABA",
+   "zona": "abajo"
+  },
+  {
+   "desde": 382.0,
+   "hasta": 382.0,
+   "texto": "JUSTO ELAIRE",
+   "zona": "abajo"
+  },
+  {
+   "desde": 382.5,
+   "hasta": 382.5,
+   "texto": "UNAS SESENTA",
+   "zona": "abajo"
+  },
+  {
+   "desde": 383.0,
+   "hasta": 383.0,
+   "texto": "26 HORAS / DE AIRE / UNAS SESENTA",
+   "zona": "centro"
+  },
+  {
+   "desde": 383.5,
+   "hasta": 383.5,
+   "texto": "60 HORAS / DE AIRE / HORAS ADEMaS",
+   "zona": "centro"
+  },
+  {
+   "desde": 384.0,
+   "hasta": 384.5,
+   "texto": "AL MOVERSE",
+   "zona": "abajo"
+  },
+  {
+   "desde": 385.0,
+   "hasta": 385.0,
+   "texto": "CHAPOTEAR",
+   "zona": "abajo"
+  },
+  {
+   "desde": 385.5,
+   "hasta": 385.5,
+   "texto": "EL AGUA",
+   "zona": "abajo"
+  },
+  {
+   "desde": 386.0,
+   "hasta": 386.0,
+   "texto": "SE IBA TRAGANDO",
+   "zona": "abajo"
+  },
+  {
+   "desde": 386.5,
+   "hasta": 386.5,
+   "texto": "PARTE DEL GAS",
+   "zona": "abajo"
+  },
+  {
+   "desde": 387.0,
+   "hasta": 387.0,
+   "texto": "VENENOSO",
+   "zona": "abajo"
+  },
+  {
+   "desde": 387.5,
+   "hasta": 387.5,
+   "texto": "QUE éL SOLTABA",
+   "zona": "abajo"
+  },
+  {
+   "desde": 388.0,
+   "hasta": 388.5,
+   "texto": "AL RESPIRAR PERO",
+   "zona": "abajo"
+  },
+  {
+   "desde": 389.0,
+   "hasta": 389.5,
+   "texto": "24 48 5660 / TENIA UN LIMITE",
+   "zona": "abajo"
+  },
+  {
+   "desde": 390.0,
+   "hasta": 390.0,
+   "texto": "24 48 5660 / SEGUN UN EXPERTO",
+   "zona": "abajo"
+  },
+  {
+   "desde": 390.5,
+   "hasta": 390.5,
+   "texto": "24 48 5660 / EN MEDICINA",
+   "zona": "abajo"
+  },
+  {
+   "desde": 391.0,
+   "hasta": 391.0,
+   "texto": "24 48 5660 / DEL BUCEO",
+   "zona": "abajo"
+  },
+  {
+   "desde": 391.5,
+   "hasta": 391.5,
+   "texto": "24 48 5660 / HACIA LAS",
+   "zona": "abajo"
+  },
+  {
+   "desde": 392.0,
+   "hasta": 392.0,
+   "texto": "1HORAS / 24 48 5660 / CINCUENTA",
+   "zona": "centro"
+  },
+  {
+   "desde": 392.5,
+   "hasta": 392.5,
+   "texto": "38HORAS / ELGASEMPIEZAAENVENENARLO / 24 48 5660 / YSEISHORAS",
+   "zona": "centro"
+  },
+  {
+   "desde": 393.0,
+   "hasta": 393.0,
+   "texto": "56HORAS / ELGASEMPIEZAAENVENENARLO / 24 48 5660 / ESE GAS YA",
+   "zona": "centro"
+  },
+  {
+   "desde": 393.5,
+   "hasta": 393.5,
+   "texto": "56HORAS / ELGASEMPIEZAAENVENENARLO / 24 48 5660 / EMPEZABA",
+   "zona": "centro"
+  },
+  {
+   "desde": 394.0,
+   "hasta": 394.0,
+   "texto": "56HORAS / ELGASEMPIEZAAENVENENARLO / 24 48 5660 / AENVENENARLO",
+   "zona": "centro"
+  },
+  {
+   "desde": 394.5,
+   "hasta": 394.5,
+   "texto": "24 48 5660 / Y LO ENCONTRARON",
+   "zona": "abajo"
+  },
+  {
+   "desde": 395.0,
+   "hasta": 395.0,
+   "texto": "24 48 5660 / A LAS SESENTA",
+   "zona": "abajo"
+  },
+  {
+   "desde": 395.5,
+   "hasta": 395.5,
+   "texto": "60 HORAS / LO ENCONTRARON / 24 48 5660 / ALAS SESENTA",
+   "zona": "centro"
+  },
+  {
+   "desde": 396.0,
+   "hasta": 396.0,
+   "texto": "UN DiA MéS",
+   "zona": "abajo"
+  },
+  {
+   "desde": 396.5,
+   "hasta": 396.5,
+   "texto": "AHi ABAJO",
+   "zona": "abajo"
+  },
+  {
+   "desde": 397.0,
+   "hasta": 397.0,
+   "texto": "EL BUZO",
+   "zona": "abajo"
+  },
+  {
+   "desde": 397.5,
+   "hasta": 397.5,
+   "texto": "Si HABRiA",
+   "zona": "abajo"
+  },
+  {
+   "desde": 398.0,
+   "hasta": 398.0,
+   "texto": "ENCONTRADO",
+   "zona": "abajo"
+  },
+  {
+   "desde": 398.5,
+   "hasta": 398.5,
+   "texto": "UN CADaVER",
+   "zona": "abajo"
+  },
+  {
+   "desde": 399.0,
+   "hasta": 399.0,
+   "texto": "EL MISMO BARCO",
+   "zona": "abajo"
+  },
+  {
+   "desde": 399.5,
+   "hasta": 399.5,
+   "texto": "ELMISMO BARCO",
+   "zona": "abajo"
+  },
+  {
+   "desde": 400.5,
+   "hasta": 400.5,
+   "texto": "COMPAnEROS",
+   "zona": "abajo"
+  },
+  {
+   "desde": 401.0,
+   "hasta": 401.0,
+   "texto": "COMPAEROS",
+   "zona": "abajo"
+  },
+  {
+   "desde": 401.5,
+   "hasta": 401.5,
+   "texto": "LO",
+   "zona": "abajo"
+  },
+  {
+   "desde": 402.0,
+   "hasta": 402.0,
+   "texto": "EL BARCO LO / MANTUVO / MANTUVOVIVO",
+   "zona": "centro"
+  }
+ ],
+ "primer_texto_s": 0.0,
+ "texto_gancho": "ESTE HOMBRE | SOBREVIVIO TRES | SOBREVIVI6 TRES | DIAS EN EL | DEL OCEANO | ENCERRADO",
+ "palabras_texto_gancho": 12,
+ "pct_tiempo_con_texto": 100,
+ "habla": {
+  "hay_voz": true,
+  "primera_palabra_s": 0.0,
+  "palabras": 1674,
+  "palabras_por_seg": 4.16,
+  "palabras_por_seg_hablando": 4.87,
+  "palabras_primeros_3s": 11,
+  "frase_primeros_3s": "Este hombre sobrevivió tres días en el fondo del océano, encerrado"
+ },
+ "volumen": {
+  "integrado_lufs": -7.9,
+  "por_segundo": [
+   -40.5,
+   -7.0,
+   -8.9,
+   -6.8,
+   -8.7,
+   -6.7,
+   -9.1,
+   -9.6,
+   -6.8,
+   -7.6,
+   -8.7,
+   -6.8,
+   -7.6,
+   -7.7,
+   -6.3,
+   -7.1,
+   -9.6,
+   -10.9,
+   -9.2,
+   -8.2,
+   -9.0,
+   -6.7,
+   -9.2,
+   -10.4,
+   -8.7,
+   -8.4,
+   -6.7,
+   -10.5,
+   -8.5,
+   -9.9,
+   -8.8,
+   -9.2,
+   -9.5,
+   -9.9,
+   -10.7,
+   -8.3,
+   -10.3,
+   -9.8,
+   -8.1,
+   -8.8,
+   -7.8,
+   -8.2,
+   -8.3,
+   -8.4,
+   -8.5,
+   -10.3,
+   -8.0,
+   -10.2,
+   -10.5,
+   -8.6,
+   -8.8,
+   -7.3,
+   -7.8,
+   -7.7,
+   -10.0,
+   -7.9,
+   -7.1,
+   -8.0,
+   -10.7,
+   -8.1,
+   -7.7,
+   -7.4,
+   -6.3,
+   -8.0,
+   -9.1,
+   -9.7,
+   -9.4,
+   -9.7,
+   -9.7,
+   -7.6,
+   -8.4,
+   -7.4,
+   -8.0,
+   -10.3,
+   -8.1,
+   -6.2,
+   -7.1,
+   -8.7,
+   -8.1,
+   -10.6,
+   -8.2,
+   -8.7,
+   -7.8,
+   -7.5,
+   -9.1,
+   -8.2,
+   -8.9,
+   -9.7,
+   -9.7,
+   -7.3,
+   -6.6,
+   -9.4,
+   -8.0,
+   -7.8,
+   -7.1,
+   -7.5,
+   -8.4,
+   -7.4,
+   -9.0,
+   -8.6,
+   -8.2,
+   -10.6,
+   -9.6,
+   -7.5,
+   -8.1,
+   -7.7,
+   -9.8,
+   -9.3,
+   -7.3,
+   -7.7,
+   -8.4,
+   -7.3,
+   -8.8,
+   -6.9,
+   -7.9,
+   -9.6,
+   -8.9,
+   -7.1,
+   -7.6,
+   -7.4,
+   -8.9,
+   -8.2,
+   -8.3,
+   -8.9,
+   -8.8,
+   -9.8,
+   -9.2,
+   -8.7,
+   -8.4,
+   -7.7,
+   -7.0,
+   -6.7,
+   -8.3,
+   -7.3,
+   -8.9,
+   -8.1,
+   -8.9,
+   -8.5,
+   -8.4,
+   -9.3,
+   -8.8,
+   -8.7,
+   -7.4,
+   -9.5,
+   -7.7,
+   -9.9,
+   -7.2,
+   -9.3,
+   -7.8,
+   -6.8,
+   -7.8,
+   -6.7,
+   -8.1,
+   -9.5,
+   -8.0,
+   -7.1,
+   -8.0,
+   -8.1,
+   -9.1,
+   -9.5,
+   -10.3,
+   -7.4,
+   -9.3,
+   -8.5,
+   -7.9,
+   -8.8,
+   -9.6,
+   -8.1,
+   -8.2,
+   -7.8,
+   -8.2,
+   -9.0,
+   -8.1,
+   -7.8,
+   -8.7,
+   -7.4,
+   -8.4,
+   -7.0,
+   -7.8,
+   -7.9,
+   -9.9,
+   -9.3,
+   -7.7,
+   -8.3,
+   -7.0,
+   -8.1,
+   -7.1,
+   -8.3,
+   -8.6,
+   -8.1,
+   -7.6,
+   -8.7,
+   -9.3,
+   -9.7,
+   -8.2,
+   -10.9,
+   -7.7,
+   -9.0,
+   -10.8,
+   -6.3,
+   -9.5,
+   -8.4,
+   -8.3,
+   -9.1,
+   -7.1,
+   -8.3,
+   -7.3,
+   -8.3,
+   -7.4,
+   -9.0,
+   -6.9,
+   -7.8,
+   -11.1,
+   -8.4,
+   -8.1,
+   -8.2,
+   -8.9,
+   -9.1,
+   -9.0,
+   -8.1,
+   -8.7,
+   -9.1,
+   -8.1,
+   -10.2,
+   -8.0,
+   -9.0,
+   -10.6,
+   -7.4,
+   -9.1,
+   -8.4,
+   -7.7,
+   -7.2,
+   -8.2,
+   -9.6,
+   -9.0,
+   -9.8,
+   -8.2,
+   -8.4,
+   -8.2,
+   -8.1,
+   -9.4,
+   -9.4,
+   -7.5,
+   -8.1,
+   -7.5,
+   -8.8,
+   -7.9,
+   -8.5,
+   -6.6,
+   -8.6,
+   -8.6,
+   -8.4,
+   -7.2,
+   -8.7,
+   -8.2,
+   -7.2,
+   -8.1,
+   -9.4,
+   -8.1,
+   -7.7,
+   -6.5,
+   -8.9,
+   -10.5,
+   -7.6,
+   -9.1,
+   -8.1,
+   -6.5,
+   -8.6,
+   -8.3,
+   -10.1,
+   -9.7,
+   -9.0,
+   -7.8,
+   -7.0,
+   -8.4,
+   -6.5,
+   -9.7,
+   -6.6,
+   -6.8,
+   -7.3,
+   -10.7,
+   -10.2,
+   -6.8,
+   -8.7,
+   -8.7,
+   -8.5,
+   -9.4,
+   -8.3,
+   -8.3,
+   -8.5,
+   -7.0,
+   -8.4,
+   -8.9,
+   -8.3,
+   -7.1,
+   -8.0,
+   -8.2,
+   -8.1,
+   -10.4,
+   -6.8,
+   -9.2,
+   -7.6,
+   -9.2,
+   -8.3,
+   -8.0,
+   -7.2,
+   -8.6,
+   -8.4,
+   -8.3,
+   -7.2,
+   -9.8,
+   -9.7,
+   -9.4,
+   -8.5,
+   -8.9,
+   -6.2,
+   -7.5,
+   -6.6,
+   -9.5,
+   -7.4,
+   -8.2,
+   -6.8,
+   -7.8,
+   -8.3,
+   -9.2,
+   -6.6,
+   -7.5,
+   -7.2,
+   -9.5,
+   -7.9,
+   -8.3,
+   -9.4,
+   -7.3,
+   -9.0,
+   -7.1,
+   -8.2,
+   -9.1,
+   -9.5,
+   -8.2,
+   -7.8,
+   -7.7,
+   -7.6,
+   -8.6,
+   -7.0,
+   -9.6,
+   -7.0,
+   -9.2,
+   -6.9,
+   -7.8,
+   -6.9,
+   -8.9,
+   -7.9,
+   -7.9,
+   -7.2,
+   -9.5,
+   -8.2,
+   -8.1,
+   -6.6,
+   -9.0,
+   -5.4,
+   -6.6,
+   -7.4,
+   -8.0,
+   -9.6,
+   -7.0,
+   -9.5,
+   -6.9,
+   -5.3,
+   -8.2,
+   -6.8,
+   -8.9,
+   -8.0,
+   -8.8,
+   -8.9,
+   -8.5,
+   -7.0,
+   -7.3,
+   -8.9,
+   -6.6,
+   -7.6,
+   -8.2,
+   -9.1,
+   -6.2,
+   -9.3,
+   -7.5,
+   -8.1,
+   -7.2,
+   -6.9,
+   -9.5,
+   -6.6,
+   -6.8,
+   -8.0,
+   -6.7,
+   -7.2,
+   -8.7,
+   -8.2,
+   -5.7,
+   -6.9,
+   -8.8,
+   -6.9,
+   -7.1,
+   -8.8,
+   -13.2
+  ],
+  "silencios": []
+ }
+}

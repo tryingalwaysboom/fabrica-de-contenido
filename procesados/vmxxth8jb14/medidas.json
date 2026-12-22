@@ -1,0 +1,1471 @@
+{
+ "cortes": [
+  1.93,
+  3.03,
+  3.67,
+  4.7,
+  6.83,
+  7.83,
+  9.0,
+  11.03,
+  12.3,
+  13.53,
+  14.43,
+  15.5,
+  17.33,
+  18.37,
+  19.27,
+  20.93,
+  22.0,
+  23.0,
+  23.93,
+  25.3,
+  26.3,
+  27.3,
+  28.5,
+  30.17,
+  31.63,
+  33.6,
+  34.43,
+  35.67,
+  37.63,
+  38.67,
+  39.67,
+  40.63,
+  42.0,
+  43.13,
+  44.0,
+  45.53,
+  46.83,
+  49.2,
+  50.3,
+  51.3,
+  52.7,
+  54.13,
+  55.53,
+  56.9,
+  57.87,
+  59.67,
+  60.43,
+  61.43,
+  62.3,
+  63.17,
+  64.83,
+  66.43,
+  67.7,
+  69.43,
+  70.13,
+  72.17,
+  73.37,
+  74.23,
+  75.7,
+  76.57,
+  77.4,
+  78.53,
+  79.53,
+  80.37,
+  81.3,
+  82.0,
+  83.13,
+  84.13,
+  85.1,
+  88.07,
+  89.1,
+  89.93,
+  90.93,
+  91.93,
+  93.07,
+  94.43,
+  95.77,
+  97.1,
+  98.33,
+  99.33,
+  100.33,
+  101.8,
+  102.57,
+  103.73,
+  104.47,
+  105.47,
+  106.07,
+  107.3,
+  108.6,
+  109.87,
+  110.87,
+  111.63
+ ],
+ "n_cortes": 92,
+ "primer_corte_s": 1.93,
+ "cortes_por_10s": 8.14,
+ "plano_medio_s": 1.22,
+ "plano_mas_largo_s": 2.97,
+ "texto_pantalla": [
+  {
+   "desde": 0.0,
+   "hasta": 0.0,
+   "texto": "En este pueblo",
+   "zona": "abajo"
+  },
+  {
+   "desde": 0.5,
+   "hasta": 0.5,
+   "texto": "0.0 / si perdonas",
+   "zona": "centro"
+  },
+  {
+   "desde": 1.0,
+   "hasta": 1.0,
+   "texto": "a alguien",
+   "zona": "abajo"
+  },
+  {
+   "desde": 2.0,
+   "hasta": 2.0,
+   "texto": "HELADO / teolvidas",
+   "zona": "centro"
+  },
+  {
+   "desde": 2.5,
+   "hasta": 2.5,
+   "texto": "HELADO / que tehizo",
+   "zona": "centro"
+  },
+  {
+   "desde": 3.0,
+   "hasta": 3.0,
+   "texto": "HE / Para siempre",
+   "zona": "abajo"
+  },
+  {
+   "desde": 3.5,
+   "hasta": 3.5,
+   "texto": "El que pidi6",
+   "zona": "abajo"
+  },
+  {
+   "desde": 4.0,
+   "hasta": 4.0,
+   "texto": "perdon... sigue",
+   "zona": "abajo"
+  },
+  {
+   "desde": 4.5,
+   "hasta": 4.5,
+   "texto": "HELA / perd6n... sigue",
+   "zona": "centro"
+  },
+  {
+   "desde": 5.0,
+   "hasta": 5.0,
+   "texto": "HELA / acordandose",
+   "zona": "centro"
+  },
+  {
+   "desde": 5.5,
+   "hasta": 5.5,
+   "texto": "HELADOS / Por eso",
+   "zona": "centro"
+  },
+  {
+   "desde": 6.0,
+   "hasta": 6.5,
+   "texto": "HELADOS / heladeria",
+   "zona": "centro"
+  },
+  {
+   "desde": 7.0,
+   "hasta": 7.0,
+   "texto": "alguien",
+   "zona": "abajo"
+  },
+  {
+   "desde": 7.5,
+   "hasta": 7.5,
+   "texto": "que pregunta",
+   "zona": "abajo"
+  },
+  {
+   "desde": 8.0,
+   "hasta": 8.0,
+   "texto": "icomo se me",
+   "zona": "abajo"
+  },
+  {
+   "desde": 8.5,
+   "hasta": 8.5,
+   "texto": "helado?",
+   "zona": "abajo"
+  },
+  {
+   "desde": 9.0,
+   "hasta": 9.0,
+   "texto": "Y el alcalde",
+   "zona": "abajo"
+  },
+  {
+   "desde": 9.5,
+   "hasta": 9.5,
+   "texto": "pide perdon",
+   "zona": "abajo"
+  },
+  {
+   "desde": 10.0,
+   "hasta": 10.0,
+   "texto": "sopot",
+   "zona": "abajo"
+  },
+  {
+   "desde": 10.5,
+   "hasta": 10.5,
+   "texto": "los lunes",
+   "zona": "abajo"
+  },
+  {
+   "desde": 11.0,
+   "hasta": 11.0,
+   "texto": "Por el mismo",
+   "zona": "abajo"
+  },
+  {
+   "desde": 11.5,
+   "hasta": 11.5,
+   "texto": "pozo de",
+   "zona": "abajo"
+  },
+  {
+   "desde": 12.0,
+   "hasta": 12.0,
+   "texto": "la calle",
+   "zona": "abajo"
+  },
+  {
+   "desde": 12.5,
+   "hasta": 12.5,
+   "texto": "ALCA / iPerdon",
+   "zona": "centro"
+  },
+  {
+   "desde": 13.0,
+   "hasta": 13.0,
+   "texto": "ALCA / pueblo querido!",
+   "zona": "centro"
+  },
+  {
+   "desde": 13.5,
+   "hasta": 13.5,
+   "texto": "sopo",
+   "zona": "abajo"
+  },
+  {
+   "desde": 14.0,
+   "hasta": 14.0,
+   "texto": "lo perdonan...",
+   "zona": "abajo"
+  },
+  {
+   "desde": 14.5,
+   "hasta": 14.5,
+   "texto": "y el pozo",
+   "zona": "abajo"
+  },
+  {
+   "desde": 15.0,
+   "hasta": 15.0,
+   "texto": "sigue ahi",
+   "zona": "abajo"
+  },
+  {
+   "desde": 15.5,
+   "hasta": 15.5,
+   "texto": "LUNES / sowepnw son",
+   "zona": "centro"
+  },
+  {
+   "desde": 16.0,
+   "hasta": 16.0,
+   "texto": "LUNES / un tunes...",
+   "zona": "centro"
+  },
+  {
+   "desde": 16.5,
+   "hasta": 16.5,
+   "texto": "LUNES / y nadie nos",
+   "zona": "centro"
+  },
+  {
+   "desde": 17.0,
+   "hasta": 17.0,
+   "texto": "LUNES / avis?",
+   "zona": "centro"
+  },
+  {
+   "desde": 17.5,
+   "hasta": 17.5,
+   "texto": "El primer dia",
+   "zona": "abajo"
+  },
+  {
+   "desde": 18.0,
+   "hasta": 18.0,
+   "texto": "conoci a Bruno",
+   "zona": "abajo"
+  },
+  {
+   "desde": 18.5,
+   "hasta": 19.0,
+   "texto": "Vivia al lado",
+   "zona": "abajo"
+  },
+  {
+   "desde": 19.5,
+   "hasta": 19.5,
+   "texto": "Desde ese dia",
+   "zona": "abajo"
+  },
+  {
+   "desde": 20.0,
+   "hasta": 20.0,
+   "texto": "FE / hicimos todo",
+   "zona": "centro"
+  },
+  {
+   "desde": 20.5,
+   "hasta": 20.5,
+   "texto": "juntos",
+   "zona": "abajo"
+  },
+  {
+   "desde": 21.0,
+   "hasta": 21.0,
+   "texto": "Y empezamos",
+   "zona": "abajo"
+  },
+  {
+   "desde": 21.5,
+   "hasta": 21.5,
+   "texto": "un invento",
+   "zona": "abajo"
+  },
+  {
+   "desde": 22.0,
+   "hasta": 22.0,
+   "texto": "FERIA DEINVENTOS / para la feria",
+   "zona": "centro"
+  },
+  {
+   "desde": 22.5,
+   "hasta": 22.5,
+   "texto": "FERIA DEINVENTOS / del pueblo",
+   "zona": "centro"
+  },
+  {
+   "desde": 23.0,
+   "hasta": 23.0,
+   "texto": "BICI VOLADORA / 1,60m / una bici",
+   "zona": "centro"
+  },
+  {
+   "desde": 23.5,
+   "hasta": 23.5,
+   "texto": "BICI VOLADORA / 1,60m / que vuela",
+   "zona": "centro"
+  },
+  {
+   "desde": 24.0,
+   "hasta": 24.0,
+   "texto": "FERIA DEINVENTO / la ganaba",
+   "zona": "centro"
+  },
+  {
+   "desde": 24.5,
+   "hasta": 25.0,
+   "texto": "FERIA DEINVENTC / siempre Toto",
+   "zona": "centro"
+  },
+  {
+   "desde": 25.5,
+   "hasta": 25.5,
+   "texto": "FERIA DE INVENTO / delalcalde",
+   "zona": "centro"
+  },
+  {
+   "desde": 26.0,
+   "hasta": 26.0,
+   "texto": "FERIA DEINVENTC / ALCALDE / delalcalde",
+   "zona": "centro"
+  },
+  {
+   "desde": 26.5,
+   "hasta": 26.5,
+   "texto": "A DEINVEN / Tenia siete",
+   "zona": "centro"
+  },
+  {
+   "desde": 27.0,
+   "hasta": 27.0,
+   "texto": "DE INVENT / trofeos",
+   "zona": "centro"
+  },
+  {
+   "desde": 27.5,
+   "hasta": 28.0,
+   "texto": "ALCALDE / que llegaste",
+   "zona": "abajo"
+  },
+  {
+   "desde": 28.5,
+   "hasta": 28.5,
+   "texto": "ALCALDE / mi sobrino",
+   "zona": "abajo"
+  },
+  {
+   "desde": 29.0,
+   "hasta": 29.5,
+   "texto": "ALCALDE / no duerme!",
+   "zona": "abajo"
+  },
+  {
+   "desde": 30.0,
+   "hasta": 30.0,
+   "texto": "iDice que tu",
+   "zona": "abajo"
+  },
+  {
+   "desde": 30.5,
+   "hasta": 30.5,
+   "texto": "bici le va",
+   "zona": "abajo"
+  },
+  {
+   "desde": 31.0,
+   "hasta": 31.0,
+   "texto": "a ganar!",
+   "zona": "abajo"
+  },
+  {
+   "desde": 31.5,
+   "hasta": 32.0,
+   "texto": "BICI VOLADORA / Trabajamos tres",
+   "zona": "centro"
+  },
+  {
+   "desde": 32.5,
+   "hasta": 32.5,
+   "texto": "BICI VOLADORA / meses",
+   "zona": "centro"
+  },
+  {
+   "desde": 33.0,
+   "hasta": 33.0,
+   "texto": "BICI VOLADORA / En mi garaje",
+   "zona": "centro"
+  },
+  {
+   "desde": 33.5,
+   "hasta": 33.5,
+   "texto": "BICI VOLADOR / 1,60m / Todas",
+   "zona": "centro"
+  },
+  {
+   "desde": 34.0,
+   "hasta": 34.0,
+   "texto": "BICI VOLADOR / 1,60m / las tardes",
+   "zona": "centro"
+  },
+  {
+   "desde": 34.5,
+   "hasta": 34.5,
+   "texto": "FERIA DEINVENTOS / Faltabantres",
+   "zona": "centro"
+  },
+  {
+   "desde": 35.0,
+   "hasta": 35.0,
+   "texto": "FERIA DE INVENTOS / dias para",
+   "zona": "centro"
+  },
+  {
+   "desde": 35.5,
+   "hasta": 35.5,
+   "texto": "la feria cuando",
+   "zona": "abajo"
+  },
+  {
+   "desde": 36.0,
+   "hasta": 36.0,
+   "texto": "Bruno llego",
+   "zona": "abajo"
+  },
+  {
+   "desde": 36.5,
+   "hasta": 36.5,
+   "texto": "y me pidi6",
+   "zona": "abajo"
+  },
+  {
+   "desde": 37.0,
+   "hasta": 37.0,
+   "texto": "que mesentara",
+   "zona": "abajo"
+  },
+  {
+   "desde": 37.5,
+   "hasta": 37.5,
+   "texto": "Me dijo",
+   "zona": "abajo"
+  },
+  {
+   "desde": 38.0,
+   "hasta": 38.0,
+   "texto": "que le habia",
+   "zona": "abajo"
+  },
+  {
+   "desde": 38.5,
+   "hasta": 38.5,
+   "texto": "BICIVOL / 1,60m / nuestros planos",
+   "zona": "centro"
+  },
+  {
+   "desde": 39.0,
+   "hasta": 39.0,
+   "texto": "BICIVOLADO / 1,60m / nuestros planos",
+   "zona": "centro"
+  },
+  {
+   "desde": 39.5,
+   "hasta": 39.5,
+   "texto": "a alguien",
+   "zona": "abajo"
+  },
+  {
+   "desde": 40.0,
+   "hasta": 40.0,
+   "texto": "a quién",
+   "zona": "abajo"
+  },
+  {
+   "desde": 40.5,
+   "hasta": 40.5,
+   "texto": "Me juro",
+   "zona": "abajo"
+  },
+  {
+   "desde": 41.0,
+   "hasta": 41.0,
+   "texto": "que estaba",
+   "zona": "abajo"
+  },
+  {
+   "desde": 41.5,
+   "hasta": 41.5,
+   "texto": "arrepentido",
+   "zona": "abajo"
+  },
+  {
+   "desde": 42.0,
+   "hasta": 42.0,
+   "texto": "Que no queria",
+   "zona": "abajo"
+  },
+  {
+   "desde": 42.5,
+   "hasta": 42.5,
+   "texto": "el invento",
+   "zona": "abajo"
+  },
+  {
+   "desde": 43.0,
+   "hasta": 43.0,
+   "texto": "escondiendome",
+   "zona": "abajo"
+  },
+  {
+   "desde": 43.5,
+   "hasta": 43.5,
+   "texto": "nada",
+   "zona": "abajo"
+  },
+  {
+   "desde": 44.0,
+   "hasta": 44.0,
+   "texto": "3:00 / Lloraba",
+   "zona": "centro"
+  },
+  {
+   "desde": 44.5,
+   "hasta": 44.5,
+   "texto": "3:00 / Me agarraba",
+   "zona": "centro"
+  },
+  {
+   "desde": 45.0,
+   "hasta": 45.0,
+   "texto": "3:00 / las manos",
+   "zona": "centro"
+  },
+  {
+   "desde": 45.5,
+   "hasta": 45.5,
+   "texto": "Yo pensé",
+   "zona": "abajo"
+  },
+  {
+   "desde": 46.0,
+   "hasta": 46.0,
+   "texto": "en los tres",
+   "zona": "abajo"
+  },
+  {
+   "desde": 46.5,
+   "hasta": 46.5,
+   "texto": "meses",
+   "zona": "abajo"
+  },
+  {
+   "desde": 47.0,
+   "hasta": 47.0,
+   "texto": "Enlastardes",
+   "zona": "abajo"
+  },
+  {
+   "desde": 47.5,
+   "hasta": 47.5,
+   "texto": "en el garaje",
+   "zona": "abajo"
+  },
+  {
+   "desde": 48.0,
+   "hasta": 48.0,
+   "texto": "En la bici",
+   "zona": "abajo"
+  },
+  {
+   "desde": 48.5,
+   "hasta": 48.5,
+   "texto": "casi terminada",
+   "zona": "abajo"
+  },
+  {
+   "desde": 49.0,
+   "hasta": 49.0,
+   "texto": "ELIZCUN / GELO / Y le dije",
+   "zona": "arriba"
+  },
+  {
+   "desde": 49.5,
+   "hasta": 49.5,
+   "texto": "GELO / que lo",
+   "zona": "centro"
+  },
+  {
+   "desde": 50.0,
+   "hasta": 50.0,
+   "texto": "perdonaba",
+   "zona": "abajo"
+  },
+  {
+   "desde": 50.5,
+   "hasta": 51.0,
+   "texto": "olvidarme",
+   "zona": "abajo"
+  },
+  {
+   "desde": 51.5,
+   "hasta": 51.5,
+   "texto": "Bruno se seco",
+   "zona": "abajo"
+  },
+  {
+   "desde": 52.0,
+   "hasta": 52.0,
+   "texto": "la cara",
+   "zona": "abajo"
+  },
+  {
+   "desde": 52.5,
+   "hasta": 52.5,
+   "texto": "me pregunt6",
+   "zona": "abajo"
+  },
+  {
+   "desde": 53.0,
+   "hasta": 53.0,
+   "texto": "qué ibamos",
+   "zona": "abajo"
+  },
+  {
+   "desde": 53.5,
+   "hasta": 53.5,
+   "texto": "a comer",
+   "zona": "abajo"
+  },
+  {
+   "desde": 54.0,
+   "hasta": 54.0,
+   "texto": "Yo me acordaba",
+   "zona": "abajo"
+  },
+  {
+   "desde": 54.5,
+   "hasta": 54.5,
+   "texto": "de cada",
+   "zona": "abajo"
+  },
+  {
+   "desde": 55.0,
+   "hasta": 55.0,
+   "texto": "palabra",
+   "zona": "abajo"
+  },
+  {
+   "desde": 55.5,
+   "hasta": 55.5,
+   "texto": "Pense que",
+   "zona": "abajo"
+  },
+  {
+   "desde": 56.0,
+   "hasta": 56.0,
+   "texto": "tardaba",
+   "zona": "abajo"
+  },
+  {
+   "desde": 56.5,
+   "hasta": 56.5,
+   "texto": "un poco",
+   "zona": "abajo"
+  },
+  {
+   "desde": 57.0,
+   "hasta": 57.0,
+   "texto": "Bruno fue",
+   "zona": "abajo"
+  },
+  {
+   "desde": 57.5,
+   "hasta": 57.5,
+   "texto": "al bano",
+   "zona": "abajo"
+  },
+  {
+   "desde": 58.0,
+   "hasta": 58.5,
+   "texto": "su walkie-talkie",
+   "zona": "abajo"
+  },
+  {
+   "desde": 59.0,
+   "hasta": 59.5,
+   "texto": "de la mesa",
+   "zona": "abajo"
+  },
+  {
+   "desde": 60.0,
+   "hasta": 60.0,
+   "texto": "Hizo crrr",
+   "zona": "abajo"
+  },
+  {
+   "desde": 60.5,
+   "hasta": 60.5,
+   "texto": "Y se escuch6",
+   "zona": "abajo"
+  },
+  {
+   "desde": 61.0,
+   "hasta": 61.0,
+   "texto": "una voz",
+   "zona": "abajo"
+  },
+  {
+   "desde": 61.5,
+   "hasta": 61.5,
+   "texto": "La deToto",
+   "zona": "abajo"
+  },
+  {
+   "desde": 62.5,
+   "hasta": 62.5,
+   "texto": ":Funciono!",
+   "zona": "abajo"
+  },
+  {
+   "desde": 63.0,
+   "hasta": 63.0,
+   "texto": "antes",
+   "zona": "abajo"
+  },
+  {
+   "desde": 63.5,
+   "hasta": 64.0,
+   "texto": "se apagara",
+   "zona": "abajo"
+  },
+  {
+   "desde": 64.5,
+   "hasta": 64.5,
+   "texto": "otra vez",
+   "zona": "abajo"
+  },
+  {
+   "desde": 65.0,
+   "hasta": 65.0,
+   "texto": "Esta vez",
+   "zona": "abajo"
+  },
+  {
+   "desde": 65.5,
+   "hasta": 65.5,
+   "texto": "espera unos",
+   "zona": "abajo"
+  },
+  {
+   "desde": 66.0,
+   "hasta": 66.5,
+   "texto": "dias antes",
+   "zona": "abajo"
+  },
+  {
+   "desde": 67.0,
+   "hasta": 67.0,
+   "texto": "de buscarme",
+   "zona": "abajo"
+  },
+  {
+   "desde": 67.5,
+   "hasta": 67.5,
+   "texto": "FERIADEU / Casi lo",
+   "zona": "centro"
+  },
+  {
+   "desde": 68.0,
+   "hasta": 68.0,
+   "texto": "FERIADEU / arruinas",
+   "zona": "centro"
+  },
+  {
+   "desde": 68.5,
+   "hasta": 68.5,
+   "texto": "FERIADU / ensu cumpleanos",
+   "zona": "centro"
+  },
+  {
+   "desde": 69.0,
+   "hasta": 69.0,
+   "texto": "FERIAL / en su cumpleanos",
+   "zona": "centro"
+  },
+  {
+   "desde": 69.5,
+   "hasta": 69.5,
+   "texto": "Esta vez",
+   "zona": "abajo"
+  },
+  {
+   "desde": 70.0,
+   "hasta": 70.0,
+   "texto": "Lo escuche",
+   "zona": "abajo"
+  },
+  {
+   "desde": 70.5,
+   "hasta": 70.5,
+   "texto": "en mi cabeza",
+   "zona": "abajo"
+  },
+  {
+   "desde": 71.0,
+   "hasta": 71.0,
+   "texto": "una",
+   "zona": "abajo"
+  },
+  {
+   "desde": 71.5,
+   "hasta": 71.5,
+   "texto": "y otra vez",
+   "zona": "abajo"
+  },
+  {
+   "desde": 72.0,
+   "hasta": 72.0,
+   "texto": "En el",
+   "zona": "abajo"
+  },
+  {
+   "desde": 72.5,
+   "hasta": 72.5,
+   "texto": "refrigerador",
+   "zona": "abajo"
+  },
+  {
+   "desde": 73.0,
+   "hasta": 73.0,
+   "texto": "habia una foto",
+   "zona": "abajo"
+  },
+  {
+   "desde": 73.5,
+   "hasta": 73.5,
+   "texto": "3:00 / FELIZCUMPLE / GELO / cumpleanos",
+   "zona": "centro"
+  },
+  {
+   "desde": 74.0,
+   "hasta": 74.0,
+   "texto": "3:00 / FELIZ CUMPLE / GELO / cumpleanos",
+   "zona": "centro"
+  },
+  {
+   "desde": 74.5,
+   "hasta": 74.5,
+   "texto": "3:00 / FELIZCUMPLE / GELO / en el medio",
+   "zona": "centro"
+  },
+  {
+   "desde": 75.0,
+   "hasta": 75.0,
+   "texto": "3:00 / FELIZCUMPLE / GELO / con la torta",
+   "zona": "centro"
+  },
+  {
+   "desde": 75.5,
+   "hasta": 75.5,
+   "texto": "con la tortaFELlz",
+   "zona": "abajo"
+  },
+  {
+   "desde": 76.0,
+   "hasta": 76.0,
+   "texto": "opel un ap",
+   "zona": "abajo"
+  },
+  {
+   "desde": 76.5,
+   "hasta": 76.5,
+   "texto": "3:00 / Y Toto / ΛPLE-",
+   "zona": "centro"
+  },
+  {
+   "desde": 77.0,
+   "hasta": 77.0,
+   "texto": "3:00 / del otro",
+   "zona": "centro"
+  },
+  {
+   "desde": 77.5,
+   "hasta": 77.5,
+   "texto": "3:00 / con la mano / CUMPLE",
+   "zona": "centro"
+  },
+  {
+   "desde": 78.0,
+   "hasta": 78.0,
+   "texto": "3:00 / en mi hombro / UMPLE",
+   "zona": "centro"
+  },
+  {
+   "desde": 78.5,
+   "hasta": 78.5,
+   "texto": "3:00 / FELIZCUMPLE / GELO / Me acordaba",
+   "zona": "centro"
+  },
+  {
+   "desde": 79.0,
+   "hasta": 79.0,
+   "texto": "3:00 / FELIZCUMPLE / GELO / de la fiesta",
+   "zona": "centro"
+  },
+  {
+   "desde": 79.5,
+   "hasta": 80.0,
+   "texto": "De los regalos",
+   "zona": "abajo"
+  },
+  {
+   "desde": 80.5,
+   "hasta": 81.0,
+   "texto": "del chocolate",
+   "zona": "abajo"
+  },
+  {
+   "desde": 81.5,
+   "hasta": 81.5,
+   "texto": "3:00 / acordaba",
+   "zona": "centro"
+  },
+  {
+   "desde": 82.0,
+   "hasta": 82.0,
+   "texto": "que habia",
+   "zona": "abajo"
+  },
+  {
+   "desde": 82.5,
+   "hasta": 82.5,
+   "texto": "pasado antes",
+   "zona": "abajo"
+  },
+  {
+   "desde": 83.0,
+   "hasta": 83.0,
+   "texto": "Entonces",
+   "zona": "abajo"
+  },
+  {
+   "desde": 83.5,
+   "hasta": 83.5,
+   "texto": "entendi",
+   "zona": "abajo"
+  },
+  {
+   "desde": 84.0,
+   "hasta": 84.0,
+   "texto": "3:00 / No era / CUMPLE",
+   "zona": "abajo"
+  },
+  {
+   "desde": 84.5,
+   "hasta": 84.5,
+   "texto": "la primera vez",
+   "zona": "abajo"
+  },
+  {
+   "desde": 85.0,
+   "hasta": 85.0,
+   "texto": "Yo ya",
+   "zona": "abajo"
+  },
+  {
+   "desde": 85.5,
+   "hasta": 85.5,
+   "texto": "perdonado",
+   "zona": "abajo"
+  },
+  {
+   "desde": 86.0,
+   "hasta": 86.0,
+   "texto": "7 me habia",
+   "zona": "abajo"
+  },
+  {
+   "desde": 86.5,
+   "hasta": 86.5,
+   "texto": "olvidado",
+   "zona": "abajo"
+  },
+  {
+   "desde": 87.0,
+   "hasta": 87.0,
+   "texto": "Brunonome",
+   "zona": "abajo"
+  },
+  {
+   "desde": 87.5,
+   "hasta": 87.5,
+   "texto": "pedia perd6n",
+   "zona": "abajo"
+  },
+  {
+   "desde": 88.0,
+   "hasta": 88.0,
+   "texto": "porque estaba",
+   "zona": "abajo"
+  },
+  {
+   "desde": 88.5,
+   "hasta": 88.5,
+   "texto": "arrepentido",
+   "zona": "abajo"
+  },
+  {
+   "desde": 89.0,
+   "hasta": 89.0,
+   "texto": "Me pedia",
+   "zona": "abajo"
+  },
+  {
+   "desde": 89.5,
+   "hasta": 89.5,
+   "texto": "perdon...",
+   "zona": "abajo"
+  },
+  {
+   "desde": 90.0,
+   "hasta": 90.0,
+   "texto": "3:00 / para que me",
+   "zona": "centro"
+  },
+  {
+   "desde": 90.5,
+   "hasta": 90.5,
+   "texto": "GELO / olvidara",
+   "zona": "centro"
+  },
+  {
+   "desde": 91.0,
+   "hasta": 91.0,
+   "texto": "Bruno salio",
+   "zona": "abajo"
+  },
+  {
+   "desde": 91.5,
+   "hasta": 91.5,
+   "texto": "del bano",
+   "zona": "abajo"
+  },
+  {
+   "desde": 92.0,
+   "hasta": 92.0,
+   "texto": "Me vio con",
+   "zona": "abajo"
+  },
+  {
+   "desde": 92.5,
+   "hasta": 92.5,
+   "texto": "enlamano",
+   "zona": "abajo"
+  },
+  {
+   "desde": 93.0,
+   "hasta": 93.0,
+   "texto": "Y se qued6",
+   "zona": "abajo"
+  },
+  {
+   "desde": 93.5,
+   "hasta": 93.5,
+   "texto": "quieto",
+   "zona": "abajo"
+  },
+  {
+   "desde": 94.0,
+   "hasta": 94.0,
+   "texto": "en la puerta",
+   "zona": "abajo"
+  },
+  {
+   "desde": 94.5,
+   "hasta": 94.5,
+   "texto": "&No me",
+   "zona": "abajo"
+  },
+  {
+   "desde": 95.0,
+   "hasta": 95.5,
+   "texto": "perdonaste?",
+   "zona": "abajo"
+  },
+  {
+   "desde": 96.0,
+   "hasta": 96.0,
+   "texto": "Fue la primera",
+   "zona": "abajo"
+  },
+  {
+   "desde": 96.5,
+   "hasta": 96.5,
+   "texto": "en toda",
+   "zona": "abajo"
+  },
+  {
+   "desde": 97.0,
+   "hasta": 97.0,
+   "texto": "que parecia",
+   "zona": "abajo"
+  },
+  {
+   "desde": 97.5,
+   "hasta": 97.5,
+   "texto": "10 / asustado",
+   "zona": "centro"
+  },
+  {
+   "desde": 98.0,
+   "hasta": 98.0,
+   "texto": "asustado",
+   "zona": "abajo"
+  },
+  {
+   "desde": 98.5,
+   "hasta": 98.5,
+   "texto": "Dejé el walkie",
+   "zona": "abajo"
+  },
+  {
+   "desde": 99.0,
+   "hasta": 99.0,
+   "texto": "00 / en la mesa",
+   "zona": "centro"
+  },
+  {
+   "desde": 99.5,
+   "hasta": 99.5,
+   "texto": "Justo donde",
+   "zona": "abajo"
+  },
+  {
+   "desde": 100.0,
+   "hasta": 100.0,
+   "texto": "estaba",
+   "zona": "abajo"
+  },
+  {
+   "desde": 100.5,
+   "hasta": 100.5,
+   "texto": "3:00 / con toda",
+   "zona": "centro"
+  },
+  {
+   "desde": 101.0,
+   "hasta": 101.0,
+   "texto": "00 3:00 / la calma",
+   "zona": "centro"
+  },
+  {
+   "desde": 101.5,
+   "hasta": 101.5,
+   "texto": "3:0 / apnd anb",
+   "zona": "centro"
+  },
+  {
+   "desde": 102.0,
+   "hasta": 102.0,
+   "texto": "Perdonar que?",
+   "zona": "abajo"
+  },
+  {
+   "desde": 102.5,
+   "hasta": 102.5,
+   "texto": "Bruno me miro",
+   "zona": "abajo"
+  },
+  {
+   "desde": 103.0,
+   "hasta": 103.5,
+   "texto": "un rato largo",
+   "zona": "abajo"
+  },
+  {
+   "desde": 104.0,
+   "hasta": 104.0,
+   "texto": "Despues sonri6",
+   "zona": "abajo"
+  },
+  {
+   "desde": 104.5,
+   "hasta": 105.0,
+   "texto": "3:00 / Y me abrazo",
+   "zona": "centro"
+  },
+  {
+   "desde": 105.5,
+   "hasta": 105.5,
+   "texto": "su corazon",
+   "zona": "abajo"
+  },
+  {
+   "desde": 106.0,
+   "hasta": 106.0,
+   "texto": "Latia",
+   "zona": "abajo"
+  },
+  {
+   "desde": 106.5,
+   "hasta": 107.0,
+   "texto": "rapidisimo",
+   "zona": "abajo"
+  },
+  {
+   "desde": 107.5,
+   "hasta": 107.5,
+   "texto": "3:00 / el que fingia",
+   "zona": "centro"
+  },
+  {
+   "desde": 108.0,
+   "hasta": 108.0,
+   "texto": "3:00 / era yo",
+   "zona": "centro"
+  },
+  {
+   "desde": 108.5,
+   "hasta": 108.5,
+   "texto": "FERIA DE INVENTOS / Faltantres",
+   "zona": "centro"
+  },
+  {
+   "desde": 109.0,
+   "hasta": 109.0,
+   "texto": "FERIA DE INVENTOS / dias para",
+   "zona": "centro"
+  },
+  {
+   "desde": 109.5,
+   "hasta": 109.5,
+   "texto": "FERIA DE INVENTOS / la feria",
+   "zona": "centro"
+  },
+  {
+   "desde": 110.0,
+   "hasta": 110.0,
+   "texto": "a estar",
+   "zona": "abajo"
+  },
+  {
+   "desde": 111.0,
+   "hasta": 111.0,
+   "texto": "FERIA DE INVENTOS / escenario",
+   "zona": "centro"
+  },
+  {
+   "desde": 111.5,
+   "hasta": 111.5,
+   "texto": "CI VOLADORA / Y los dos",
+   "zona": "centro"
+  },
+  {
+   "desde": 112.0,
+   "hasta": 112.0,
+   "texto": "CI VOLADORA / creen que me",
+   "zona": "centro"
+  },
+  {
+   "desde": 112.5,
+   "hasta": 112.5,
+   "texto": "IVOLADORA / olvide",
+   "zona": "centro"
+  }
+ ],
+ "primer_texto_s": 0.0,
+ "texto_gancho": "En este pueblo | 0.0 / si perdonas | a alguien | HELADO / teolvidas | HELADO / que tehizo",
+ "palabras_texto_gancho": 13,
+ "pct_tiempo_con_texto": 99,
+ "habla": {
+  "hay_voz": true,
+  "primera_palabra_s": 0.0,
+  "palabras": 468,
+  "palabras_por_seg": 4.14,
+  "palabras_por_seg_hablando": 5.0,
+  "palabras_primeros_3s": 17,
+  "frase_primeros_3s": "En este pueblo, si perdonas a alguien de verdad, te olvidas de lo que te hizo para"
+ },
+ "volumen": {
+  "integrado_lufs": -15.1,
+  "por_segundo": [
+   -45.9,
+   -13.8,
+   -14.7,
+   -14.6,
+   -14.2,
+   -14.4,
+   -13.9,
+   -14.6,
+   -15.2,
+   -16.9,
+   -15.7,
+   -16.1,
+   -16.6,
+   -15.4,
+   -15.1,
+   -15.5,
+   -13.6,
+   -15.2,
+   -15.1,
+   -14.7,
+   -15.3,
+   -14.4,
+   -16.0,
+   -15.4,
+   -14.6,
+   -15.7,
+   -15.6,
+   -14.8,
+   -14.8,
+   -16.3,
+   -15.6,
+   -15.5,
+   -14.5,
+   -14.7,
+   -15.5,
+   -15.2,
+   -14.9,
+   -15.8,
+   -14.3,
+   -15.4,
+   -16.0,
+   -16.2,
+   -15.2,
+   -15.5,
+   -14.9,
+   -15.0,
+   -14.7,
+   -15.2,
+   -14.3,
+   -16.0,
+   -15.1,
+   -14.4,
+   -14.7,
+   -15.3,
+   -15.7,
+   -16.0,
+   -15.9,
+   -14.5,
+   -16.3,
+   -16.0,
+   -14.5,
+   -16.4,
+   -16.9,
+   -14.8,
+   -15.1,
+   -15.5,
+   -14.4,
+   -15.7,
+   -16.2,
+   -15.4,
+   -14.1,
+   -14.0,
+   -16.0,
+   -15.0,
+   -15.3,
+   -15.4,
+   -14.6,
+   -15.2,
+   -15.7,
+   -16.6,
+   -15.7,
+   -15.5,
+   -15.0,
+   -15.6,
+   -15.2,
+   -14.4,
+   -14.8,
+   -15.1,
+   -16.0,
+   -16.8,
+   -16.4,
+   -14.8,
+   -14.8,
+   -15.4,
+   -15.9,
+   -16.1,
+   -14.9,
+   -15.9,
+   -15.3,
+   -14.7,
+   -15.7,
+   -16.2,
+   -16.2,
+   -15.7,
+   -14.8,
+   -15.4,
+   -15.5,
+   -15.4,
+   -15.8,
+   -16.1,
+   -14.5,
+   -14.6,
+   -14.2
+  ],
+  "silencios": []
+ }
+}

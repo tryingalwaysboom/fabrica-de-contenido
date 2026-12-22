@@ -8,6 +8,12 @@ Cuento rural animado en 3D (estilo muñecos de madera) en el que Josefina prepar
 - Duración: 240 s
 - Enlace: https://vm.tiktok.com/YGWntKWAw/
 
+## Medido (exacto)
+- Cortes: 1 (0.04 cada 10 s), primero a los 211.67 s, plano medio 120 s
+- Texto en pantalla: primero a los 0 s, 99% del vídeo; gancho: «Josefina | Josefina paso | Josefina paso todo | Josefina paso todo el / dia | preparando / 00 | preparando la casa.»
+- Habla: primera palabra a los 0 s, 3.12 palabras/s; 3 primeros s: «Josefina pasó todo el día preparando la casa,»
+- Volumen: -13.9 LUFS, 0 silencios
+
 ## Gancho 0-9.3s · 6/10
 - Técnica: in medias res con preparativo ominoso
 - Se ve: Plano aéreo en travelling sobre un rancho desértico al atardecer (casa de teja roja, tejado de chapa azul, cercas), la cámara se acerca hasta Josefina bajo el tejado; corte a los peones marchándose mientras ella los despide con la mano y el cielo se vuelve morado-naranja

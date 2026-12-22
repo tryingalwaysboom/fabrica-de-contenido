@@ -8,6 +8,12 @@ Relato de 5 min 14 s, en animación 3D low-poly, de cómo Bukele preguntó en X 
 - Duración: 314 s
 - Enlace: https://vm.tiktok.com/YGWaDda9t/
 
+## Medido (exacto)
+- Cortes: 45 (1.43 cada 10 s), primero a los 7.63 s, plano medio 6.83 s
+- Texto en pantalla: primero a los 0 s, 100% del vídeo; gancho: «Bukele | Bukele pregunto | Bukele pregunto por / Nayib Bukele / @nayibbukele / Kote kay sa a ye? / Ban nou adres egzak la, / n ap detwi I. / Donde esta esa casa? Dennos la / direccion exacta,y la vamos a destruir. | Bukele pregunto por / donde / Nayib Bukele / @nayibbukele / Kote kay sa a ye? / Ban nou adres egzak la, / n ap detwi I. / Donde esta esa casa? Dennos la / direccion exacta,y la vamos a destruir. | quedaba la casa / Nayib Bukele / @nayibbukele / Kote kay sa a ye? / Ban nou adres egzak la, / n ap detwi I. / Donde esta esa casa? Dennos la / direccion exacta,y la vamos a destruir. | quedaba la casa del / jefe / Nayib Bukele / @nayibbukele / Kote kay sa a ye? / Ban nou adres egzak la, / n ap detwi I. / Donde esta esa casa? Dennos la / direccion exacta,y la vamos a destruir.»
+- Habla: primera palabra a los 0 s, 4.03 palabras/s; 3 primeros s: «Bukele preguntó por equis donde quedaba la casa del jefe de»
+- Volumen: -8.3 LUFS, 0 silencios
+
 ## Gancho 0-13.3s · 8/10
 - Técnica: desenlace primero (tráiler) + giro de lugar + rebobinado
 - Se ve: 0-4.2s: casa 3D de colores en un descampado al atardecer, con la tarjeta del tuit de Nayib Bukele a los 0.9-2.7s y un pin rojo que cae sobre la casa a los 2.1s. 4.2s: se hace de noche. 4.8-7.2s: drones y explosión que borra la casa. 7.5-9.3s: globo terráqueo con pin en El Salvador que se tacha con una X roja y salta con una línea punteada a Haití. 12.0-13.2s: calendario que rebobina de 8 de noviembre a 18 de octubre ('unas semanas antes')

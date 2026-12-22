@@ -8,6 +8,12 @@ Explicador de geografía sobre un país misterioso que 'no tiene cárceles, aero
 - Duración: 77 s
 - Enlace: https://vm.tiktok.com/YGWntKcmF/
 
+## Medido (exacto)
+- Cortes: 10 (1.3 cada 10 s), primero a los 8.53 s, plano medio 7 s
+- Texto en pantalla: primero a los 0.5 s, 85% del vídeo; gancho: «pais | carceles | no | aeropuerto»
+- Habla: primera palabra a los 0 s, 3.11 palabras/s; 3 primeros s: «Este país no tiene cárceles, no tiene aeropuerto,»
+- Volumen: -27.4 LUFS, 4 silencios
+
 ## Gancho 0-6.8s · 7/10
 - Técnica: Lista de ausencias imposibles + país sin nombre
 - Se ve: Mapa satelital de Europa con un territorio pequeño resaltado en azul entre España y Francia; zoom continuo hacia él mientras aparecen, uno por palabra, pines rojos tachados con iconos de cárcel (0.9s), aeropuerto (2.4s), soldado (3.9s) y policía (5.7s).

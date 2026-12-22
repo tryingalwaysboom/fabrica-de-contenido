@@ -8,6 +8,12 @@ Biografía animada de Ferruccio Lamborghini en 287 s: de hijo de campesinos y fa
 - Duración: 287 s
 - Enlace: https://vm.tiktok.com/YGWntKv9K/
 
+## Medido (exacto)
+- Cortes: 34 (1.18 cada 10 s), primero a los 7.27 s, plano medio 8.2 s
+- Texto en pantalla: primero a los 0 s, 100% del vídeo; gancho: «Lamborghini | Lamborghini existe | Lamborghini existe / porque | Lamborghini existe / porque Enzo / Enzo Ferrari / Maranello,Italia | Ferrari le / Enzo Ferrari / Maranello,Italia | Ferrari le dijo a un / hombre / Enzo Ferrari / Maranello,Italia»
+- Habla: primera palabra a los 0 s, 4.1 palabras/s; 3 primeros s: «La hamburguina existe porque Enzo Ferrari le dijo a un hombre que»
+- Volumen: -8.2 LUFS, 0 silencios
+
 ## Gancho 0-12.9s · 8/10
 - Técnica: origen de marca famosa contado por el insulto + venganza ya resuelta + misterio físico (la pieza escondida)
 - Se ve: Despacho nocturno con ventanal de fábrica iluminada: Ferruccio de pie con cara de enfado a la izquierda y Enzo Ferrari tras su mesa señalándolo; rótulo 'Enzo Ferrari / Maranello, Italia' a 1.5s; a 3.9-4.2s aparece un tractor naranja enorme en la ventana. A 6.0s rótulo 'Ferruccio Lamborghini / fabricante de tractores'. Corte a 7.2s: un deportivo naranja cruza una calle nocturna con soportales. Corte a 9.6s: garaje con foco, un Ferrari rojo se vuelve transparente (rayos X) y una línea roja discontinua une su embrague con un tractor: rótulo 'El embrague / la pieza escondida'. 12.9s: primer plano del disco de embrague.

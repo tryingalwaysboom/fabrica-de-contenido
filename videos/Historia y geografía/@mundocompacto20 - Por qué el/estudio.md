@@ -8,6 +8,12 @@ Explicador de geografía e historia en mapas animados que responde por qué Gibr
 - Duración: 104 s
 - Enlace: https://vm.tiktok.com/YGWaDdfwm/
 
+## Medido (exacto)
+- Cortes: 7 (0.67 cada 10 s), primero a los 8.15 s, plano medio 13 s
+- Texto en pantalla: primero a los 0.5 s, 79% del vídeo; gancho: «Espana | sabias | una»
+- Habla: primera palabra a los 0 s, 3.03 palabras/s; 3 primeros s: «Este es España, pero ¿sabías que una pequeña parte»
+- Volumen: -27.2 LUFS, 8 silencios
+
 ## Gancho 0-6.4s · 7/10
 - Técnica: Pregunta '¿sabías que…?' + zoom de mapa a la anomalía + bandera ajena
 - Se ve: Mapa satelital de Europa y el norte de África; en 0,0-0,3 s una bandera española pequeña ondea sobre la península, crece y la silueta de España se rellena con la bandera (0,6-1,5 s); zoom rápido al sur (1,8 s) hasta el Peñón, resaltado en cian con borde amarillo neón frente a España en rojo (2,1-4,2 s); en 4,5 s aparece la Union Jack clavada sobre Gibraltar.

@@ -8,6 +8,12 @@ Explicador histórico de 78 s con mapas animados que defiende la tesis de que M�
 - Duración: 78 s
 - Enlace: https://vm.tiktok.com/YGWaDdaNu/
 
+## Medido (exacto)
+- Cortes: 2 (0.26 cada 10 s), primero a los 6.57 s, plano medio 26 s
+- Texto en pantalla: primero a los 0.5 s, 77% del vídeo; gancho: «es | pais | America Latina»
+- Habla: primera palabra a los 0 s, 2.6 palabras/s; 3 primeros s: «México es el único país de América Latina que ha»
+- Volumen: -27.4 LUFS, 4 silencios
+
 ## Gancho 0-6.5s · 7/10
 - Técnica: Tesis superlativa identitaria + cerco de banderas
 - Se ve: Mapa satelital de Norteamérica; México se rellena con su bandera y se ilumina en verde (0.6-2.4s); desde 2.7s aparecen en pop las banderas de España, Francia, EE. UU. y Japón en un círculo de trazos verde alrededor de México y a 5.1-6.3s lanzan trazos amarillos que chocan con México con una explosión blanca.

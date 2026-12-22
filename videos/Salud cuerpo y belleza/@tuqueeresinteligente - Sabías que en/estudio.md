@@ -8,6 +8,12 @@ Explicador en animación 3D de estilo ilustrado que recorre el ciclo menstrual p
 - Duración: 123 s
 - Enlace: https://vm.tiktok.com/YGWntK32L/
 
+## Medido (exacto)
+- Cortes: 0 (0 cada 10 s), primero a los None s, plano medio 123 s
+- Texto en pantalla: primero a los 0 s, 97% del vídeo; gancho: «MES | CUERPO | MUJER | PREPARA | HABITACION»
+- Habla: primera palabra a los 0 s, 3.46 palabras/s; 3 primeros s: «Cada mes, el cuerpo de una mujer prepara una habitación»
+- Volumen: -14.1 LUFS, 7 silencios
+
 ## Gancho 0-12s · 8/10
 - Técnica: Metáfora emocional + proceso interior en 3D
 - Se ve: Útero 3D en corte frontal con cerebro y ovarios; el endometrio se engrosa en vivo (0,0-3,3s), aparece un feto blanco con un '?' (3,6-4,5s) y a los 7,2s el colchón se rompe en trozos rojos que caen por el cuello del útero

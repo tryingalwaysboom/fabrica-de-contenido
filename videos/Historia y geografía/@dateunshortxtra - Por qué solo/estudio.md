@@ -8,6 +8,12 @@ Explicador animado con muñecos de madera que cuenta por qué de cinco especies 
 - Duración: 107 s
 - Enlace: https://vm.tiktok.com/YGWaDda4p/
 
+## Medido (exacto)
+- Cortes: 13 (1.21 cada 10 s), primero a los 10.95 s, plano medio 7.64 s
+- Texto en pantalla: primero a los 0 s, 100% del vídeo; gancho: «ERAMOS | ERAMOS CINCO / ESPECIES | ERAMOS CINCO / ESPECIES DE | HUMANOS, | HUMANOS, Y | HUMANOS,YHOY»
+- Habla: primera palabra a los 0 s, 3.65 palabras/s; 3 primeros s: «Éramos cinco especies de humanos y hoy solo»
+- Volumen: -21.2 LUFS, 0 silencios
+
 ## Gancho 0-10.8s · 8/10
 - Técnica: Desaparición visual + pregunta '¿por qué ganamos?'
 - Se ve: Cinco muñecos prehistóricos de distinto tamaño y color sobre fondo negro, numerados 1-5; cuatro se desintegran en partículas de colores y queda solo el de túnica roja con cara de sorpresa. Luego el sapiens flaco con una piedrecita frente al neandertal que levanta una roca enorme, y un tercero con lanza y un reloj circular; corte a fondo azul con un '?' gigante verde.

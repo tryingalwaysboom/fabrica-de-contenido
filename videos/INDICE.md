@@ -1,6 +1,6 @@
 # Vídeos estudiados
 
-180 vídeos completos en 12 categorías.
+190 vídeos completos en 12 categorías.
 
 ## Salud cuerpo y belleza (48)
 
@@ -55,7 +55,7 @@
 | [@tuqueeresinteligente - Por qué te (2)](Salud%20cuerpo%20y%20belleza/@tuqueeresinteligente%20-%20Por%20qué%20te%20%282%29/estudio.md) | 3400000 | 0.46 | 5.95 | 9.26 | 6 |
 | [@tuqueeresinteligente - Por qué te](Salud%20cuerpo%20y%20belleza/@tuqueeresinteligente%20-%20Por%20qué%20te/estudio.md) | 2500000 | 0.69 | 11.66 | 17.4 | 8 |
 
-## Datos curiosos (33)
+## Datos curiosos (35)
 
 | Vídeo | Vistas | Com/1K | Guard/1K | Compart/1K | Gancho |
 |---|---|---|---|---|---|
@@ -65,6 +65,7 @@
 | [@homosapienstv - Como sería tu](Datos%20curiosos/@homosapienstv%20-%20Como%20sería%20tu/estudio.md) | 30900000 | 0.16 | 4.29 | 4.6 | 8 |
 | [@homosapienstv - Qué pasa cuando](Datos%20curiosos/@homosapienstv%20-%20Qué%20pasa%20cuando/estudio.md) | 25100000 | 0.24 | 8.37 | 4.73 | 8 |
 | [@historias.trascendentes - Lo que los](Datos%20curiosos/@historias.trascendentes%20-%20Lo%20que%20los/estudio.md) | 15400000 | 1.42 | 14.19 | 34.92 | 9 |
+| [@desarmadoyoutube - Si te traga](Datos%20curiosos/@desarmadoyoutube%20-%20Si%20te%20traga/estudio.md) | 13700000 | 0.08 | 1.62 | 1.53 | 8 |
 | [@soyundato - Animación 3D de](Datos%20curiosos/@soyundato%20-%20Animación%203D%20de/estudio.md) | 10800000 | 1.25 | 20.79 | 12.06 | 9 |
 | [@dateunshortxtra - Por qué no](Datos%20curiosos/@dateunshortxtra%20-%20Por%20qué%20no/estudio.md) | 10200000 | 0.13 | 3.04 | 1.64 | 7 |
 | [@tuqueeresinteligente - Cómo un árbol](Datos%20curiosos/@tuqueeresinteligente%20-%20Cómo%20un%20árbol/estudio.md) | 7800000 | 2.22 | 10.71 | 34.42 | 9 |
@@ -76,6 +77,7 @@
 | [@desarmadoyoutube - La nutria marina](Datos%20curiosos/@desarmadoyoutube%20-%20La%20nutria%20marina/estudio.md) | 5700000 | 0.21 | 5.75 | 7.12 | 7 |
 | [@dateunshortxtra - Por qué los](Datos%20curiosos/@dateunshortxtra%20-%20Por%20qué%20los/estudio.md) | 4900000 | 0.18 | 7.12 | 3.69 | 7 |
 | [@soyundato - Esto le ocurre](Datos%20curiosos/@soyundato%20-%20Esto%20le%20ocurre/estudio.md) | 4700000 | 0.41 | 9.16 | 26.32 | 9 |
+| [@desarmadoyoutube - Ese escalón NO](Datos%20curiosos/@desarmadoyoutube%20-%20Ese%20escalón%20NO/estudio.md) | 4300000 | 0.16 | 5.44 | 1.55 | 7 |
 | [@dateunshortxtra - Por qué envejecemos](Datos%20curiosos/@dateunshortxtra%20-%20Por%20qué%20envejecemos/estudio.md) | 4200000 | 0.61 | 8.98 | 3.45 | 8 |
 | [@dateunshortxtra - Por qué una](Datos%20curiosos/@dateunshortxtra%20-%20Por%20qué%20una/estudio.md) | 3900000 | 0.87 | 6.49 | 3.23 | 8 |
 | [@soyundato - Por esto te](Datos%20curiosos/@soyundato%20-%20Por%20esto%20te/estudio.md) | 3900000 | 0.37 | 6.92 | 28.74 | 9 |
@@ -125,6 +127,32 @@
 | [@thelastwork - PARAGUAY](Historia%20y%20geografía/@thelastwork%20-%20PARAGUAY/estudio.md) | 2400000 | 0.83 | 3.54 | 1.88 | 6 |
 | [@dateunshortxtra - Por qué solo](Historia%20y%20geografía/@dateunshortxtra%20-%20Por%20qué%20solo/estudio.md) | 1400000 | 1.47 | 13.85 | 5.73 | 8 |
 
+## Tutorial práctico (21)
+
+| Vídeo | Vistas | Com/1K | Guard/1K | Compart/1K | Gancho |
+|---|---|---|---|---|---|
+| [@desarmadoyoutube - Si te persiguen](Tutorial%20práctico/@desarmadoyoutube%20-%20Si%20te%20persiguen/estudio.md) | 10000000 | 0.14 | 1.84 | 1.47 | 7 |
+| [@desarmadoyoutube - Cuando tu hámster](Tutorial%20práctico/@desarmadoyoutube%20-%20Cuando%20tu%20hámster/estudio.md) | 7800000 | 0.27 | 8.82 | 6.38 | 7 |
+| [@arqviscg - El tornillo de](Tutorial%20práctico/@arqviscg%20-%20El%20tornillo%20de/estudio.md) | 6800000 | 0.24 | 5.37 | 2.9 | 7 |
+| [@importacrew - Ese último chorrito](Tutorial%20práctico/@importacrew%20-%20Ese%20último%20chorrito/estudio.md) | 6500000 | 0.19 | 6.93 | 26.26 | 9 |
+| [@arqviscg - Cuántas varillas lleva](Tutorial%20práctico/@arqviscg%20-%20Cuántas%20varillas%20lleva/estudio.md) | 6300000 | 0.15 | 28.93 | 6.19 | 7 |
+| [@aloondra_tejeda - La próxima vez](Tutorial%20práctico/@aloondra_tejeda%20-%20La%20próxima%20vez/estudio.md) | 5700000 | 0.27 | 61.31 | 11.21 | 7 |
+| [@desarmadoyoutube - Si un coche](Tutorial%20práctico/@desarmadoyoutube%20-%20Si%20un%20coche/estudio.md) | 5600000 | 0.13 | 7.69 | 6.96 | 8 |
+| [@somos.clave0 - Qué significan las](Tutorial%20práctico/@somos.clave0%20-%20Qué%20significan%20las/estudio.md) | 4900000 | 0.16 | 35.28 | 14.96 | 8 |
+| [@desarmadoyoutube - El escondite de](Tutorial%20práctico/@desarmadoyoutube%20-%20El%20escondite%20de/estudio.md) | 4900000 | 0.31 | 8.98 | 2.94 | 7 |
+| [@desarmadoyoutube - El agua de](Tutorial%20práctico/@desarmadoyoutube%20-%20El%20agua%20de/estudio.md) | 4500000 | 0.4 | 10.44 | 16.2 | 8 |
+| [@desarmadoyoutube - Esa barra en](Tutorial%20práctico/@desarmadoyoutube%20-%20Esa%20barra%20en/estudio.md) | 4500000 | 0.26 | 9.37 | 4.24 | 6 |
+| [@desarmadoyoutube - Si un cable](Tutorial%20práctico/@desarmadoyoutube%20-%20Si%20un%20cable/estudio.md) | 3700000 | 0.17 | 8.73 | 12.68 | 8 |
+| [@desarmadoyoutube - Si te jala](Tutorial%20práctico/@desarmadoyoutube%20-%20Si%20te%20jala/estudio.md) | 3500000 | 0.34 | 11.3 | 25.71 | 8 |
+| [@importacrew - Bajar las ventanillas](Tutorial%20práctico/@importacrew%20-%20Bajar%20las%20ventanillas/estudio.md) | 2900000 | 0.13 | 5.56 | 6.93 | 7 |
+| [@importacrew - Si cambias solo](Tutorial%20práctico/@importacrew%20-%20Si%20cambias%20solo/estudio.md) | 2800000 | 0.31 | 4.14 | 4.82 | 7 |
+| [@nelito1mxn - Cuánto material lleva](Tutorial%20práctico/@nelito1mxn%20-%20Cuánto%20material%20lleva/estudio.md) | 2600000 | 0.11 | 12.92 | 5.35 | 7 |
+| [@importacrew - Bajar en punto](Tutorial%20práctico/@importacrew%20-%20Bajar%20en%20punto/estudio.md) | 2600000 | 0.36 | 7.69 | 11.62 | 8 |
+| [@aloondra_tejeda - Así es como](Tutorial%20práctico/@aloondra_tejeda%20-%20Así%20es%20como/estudio.md) | 2400000 | 0.39 | 73.8 | 10.54 | 7 |
+| [@nelito1mxn - Cómo distribuir un](Tutorial%20práctico/@nelito1mxn%20-%20Cómo%20distribuir%20un/estudio.md) | 2100000 | 0.24 | 14.51 | 8.05 | 6 |
+| [@importacrew - Tu coche se](Tutorial%20práctico/@importacrew%20-%20Tu%20coche%20se/estudio.md) | 2100000 | 0.27 | 11.44 | 16.38 | 8 |
+| [@tuqueeresinteligente - Sabías que la](Tutorial%20práctico/@tuqueeresinteligente%20-%20Sabías%20que%20la/estudio.md) | 1800000 | 0.17 | 12.29 | 5.67 | 6 |
+
 ## Storytime animado (20)
 
 | Vídeo | Vistas | Com/1K | Guard/1K | Compart/1K | Gancho |
@@ -172,25 +200,6 @@
 | [@paralisisalldormir - A las 3](Terror%20y%20misterio/@paralisisalldormir%20-%20A%20las%203/estudio.md) | 2000000 | 1.1 | 5.58 | 2.84 | 8 |
 | [@paralisisalldormir - Coges el último](Terror%20y%20misterio/@paralisisalldormir%20-%20Coges%20el%20último/estudio.md) | 1800000 | 0.63 | 9.78 | 5.27 | 8 |
 
-## Tutorial práctico (14)
-
-| Vídeo | Vistas | Com/1K | Guard/1K | Compart/1K | Gancho |
-|---|---|---|---|---|---|
-| [@desarmadoyoutube - Cuando tu hámster](Tutorial%20práctico/@desarmadoyoutube%20-%20Cuando%20tu%20hámster/estudio.md) | 7800000 | 0.27 | 8.82 | 6.38 | 7 |
-| [@arqviscg - El tornillo de](Tutorial%20práctico/@arqviscg%20-%20El%20tornillo%20de/estudio.md) | 6800000 | 0.24 | 5.37 | 2.9 | 7 |
-| [@importacrew - Ese último chorrito](Tutorial%20práctico/@importacrew%20-%20Ese%20último%20chorrito/estudio.md) | 6500000 | 0.19 | 6.93 | 26.26 | 9 |
-| [@arqviscg - Cuántas varillas lleva](Tutorial%20práctico/@arqviscg%20-%20Cuántas%20varillas%20lleva/estudio.md) | 6300000 | 0.15 | 28.93 | 6.19 | 7 |
-| [@aloondra_tejeda - La próxima vez](Tutorial%20práctico/@aloondra_tejeda%20-%20La%20próxima%20vez/estudio.md) | 5700000 | 0.27 | 61.31 | 11.21 | 7 |
-| [@somos.clave0 - Qué significan las](Tutorial%20práctico/@somos.clave0%20-%20Qué%20significan%20las/estudio.md) | 4900000 | 0.16 | 35.28 | 14.96 | 8 |
-| [@importacrew - Bajar las ventanillas](Tutorial%20práctico/@importacrew%20-%20Bajar%20las%20ventanillas/estudio.md) | 2900000 | 0.13 | 5.56 | 6.93 | 7 |
-| [@importacrew - Si cambias solo](Tutorial%20práctico/@importacrew%20-%20Si%20cambias%20solo/estudio.md) | 2800000 | 0.31 | 4.14 | 4.82 | 7 |
-| [@nelito1mxn - Cuánto material lleva](Tutorial%20práctico/@nelito1mxn%20-%20Cuánto%20material%20lleva/estudio.md) | 2600000 | 0.11 | 12.92 | 5.35 | 7 |
-| [@importacrew - Bajar en punto](Tutorial%20práctico/@importacrew%20-%20Bajar%20en%20punto/estudio.md) | 2600000 | 0.36 | 7.69 | 11.62 | 8 |
-| [@aloondra_tejeda - Así es como](Tutorial%20práctico/@aloondra_tejeda%20-%20Así%20es%20como/estudio.md) | 2400000 | 0.39 | 73.8 | 10.54 | 7 |
-| [@nelito1mxn - Cómo distribuir un](Tutorial%20práctico/@nelito1mxn%20-%20Cómo%20distribuir%20un/estudio.md) | 2100000 | 0.24 | 14.51 | 8.05 | 6 |
-| [@importacrew - Tu coche se](Tutorial%20práctico/@importacrew%20-%20Tu%20coche%20se/estudio.md) | 2100000 | 0.27 | 11.44 | 16.38 | 8 |
-| [@tuqueeresinteligente - Sabías que la](Tutorial%20práctico/@tuqueeresinteligente%20-%20Sabías%20que%20la/estudio.md) | 1800000 | 0.17 | 12.29 | 5.67 | 6 |
-
 ## Relaciones y social (10)
 
 | Vídeo | Vistas | Com/1K | Guard/1K | Compart/1K | Gancho |
@@ -223,18 +232,19 @@
 | [@homosapienstv - Si rompes la](Retos%20y%20recopilaciones/@homosapienstv%20-%20Si%20rompes%20la/estudio.md) | 28600000 | 0.16 | 6.65 | 0.14 | 8 |
 | [@soyundato - Busca del 1](Retos%20y%20recopilaciones/@soyundato%20-%20Busca%20del%201/estudio.md) | 3100000 | 3.48 | 4.38 | 1.6 | 8 |
 
+## Tecnología e IA (2)
+
+| Vídeo | Vistas | Com/1K | Guard/1K | Compart/1K | Gancho |
+|---|---|---|---|---|---|
+| [@desarmadoyoutube - Ese techo del](Tecnología%20e%20IA/@desarmadoyoutube%20-%20Ese%20techo%20del/estudio.md) | 3400000 | 0.08 | 2.68 | 0.83 | 7 |
+| [@importacrew - Estos faros de](Tecnología%20e%20IA/@importacrew%20-%20Estos%20faros%20de/estudio.md) | 2200000 | 0.09 | 4.39 | 1.82 | 6 |
+
 ## Motivación y reflexión (2)
 
 | Vídeo | Vistas | Com/1K | Guard/1K | Compart/1K | Gancho |
 |---|---|---|---|---|---|
 | [@fabuloso01 - El rosa como](Motivación%20y%20reflexión/@fabuloso01%20-%20El%20rosa%20como/estudio.md) | 16100000 | 0.44 | 10.15 | 4.01 | 7 |
 | [@fabuloso01 - No es casualidad](Motivación%20y%20reflexión/@fabuloso01%20-%20No%20es%20casualidad/estudio.md) | 11900000 | 0.58 | 10.05 | 4.42 | 7 |
-
-## Tecnología e IA (1)
-
-| Vídeo | Vistas | Com/1K | Guard/1K | Compart/1K | Gancho |
-|---|---|---|---|---|---|
-| [@importacrew - Estos faros de](Tecnología%20e%20IA/@importacrew%20-%20Estos%20faros%20de/estudio.md) | 2200000 | 0.09 | 4.39 | 1.82 | 6 |
 
 ## Recetas y comida (1)
 

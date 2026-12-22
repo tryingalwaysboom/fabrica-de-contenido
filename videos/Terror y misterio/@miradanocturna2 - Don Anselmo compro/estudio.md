@@ -8,6 +8,12 @@ Cuento de terror animado de 4 min 15 s: Don Anselmo compra una hacienda en Oaxac
 - Duración: 255 s
 - Enlace: https://vm.tiktok.com/YGWaDd5XQ/
 
+## Medido (exacto)
+- Cortes: 1 (0.04 cada 10 s), primero a los 29.37 s, plano medio 127.5 s
+- Texto en pantalla: primero a los 0 s, 98% del vídeo; gancho: «Don | Don Anselmo | Don Anselmo creyo / haber | encontrado | encontrado el / negocio»
+- Habla: primera palabra a los 0 s, 2.74 palabras/s; 3 primeros s: «Don Anselmo creyó haber encontrado el negocio de su vida»
+- Volumen: -10.7 LUFS, 0 silencios
+
 ## Gancho 0-29s · 6/10
 - Técnica: ganga sospechosa + regla prohibida
 - Se ve: Vuelo de cámara 3D en penumbra naranja sobre un desierto con cactus y nopales que avanza hasta una hacienda de tejas rojas y un patio con pozo (0-9.3s); corte al vendedor con sombrero negro que recibe un sobre de dinero delante de una puerta en llamas (9.6s) y entrega las llaves (16.2s); en 25.2s corredor oscuro en 3D que termina en una puerta tapiada con tablas en X y regueros oscuros (27.0-29.1s).

@@ -8,6 +8,12 @@ Explicador animado en 2D de 2:25 min que plantea qué animal asusta a la orca y 
 - Duración: 145 s
 - Enlace: https://vm.tiktok.com/YGWntKvFy/
 
+## Medido (exacto)
+- Cortes: 8 (0.55 cada 10 s), primero a los 42.9 s, plano medio 16.11 s
+- Texto en pantalla: primero a los 0 s, 97% del vídeo; gancho: «Sabias | :Sabias que las orcas | tienen miedo / le tienen miedo | tienenl miedo la un / solo / le tienen miedo | tienenr miedo a un / solo animal? / le tienen miedo»
+- Habla: primera palabra a los 0 s, 3.67 palabras/s; 3 primeros s: «¿Sabías que las orcas le tienen miedo a un solo animal?»
+- Volumen: -21.1 LUFS, 1 silencios
+
 ## Gancho 0-9.4s · 7/10
 - Técnica: Pregunta-paradoja + descarte del candidato obvio
 - Se ve: Orca animada saltando sobre el mar con sol al fondo; a los 3.6s aparece un tiburón blanco, a los 6.0s un círculo rojo lo rodea y a los 6.3s lo tacha; a los 8.4s un '?' amarillo junto a la orca

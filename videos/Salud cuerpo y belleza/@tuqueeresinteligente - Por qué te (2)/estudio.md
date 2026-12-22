@@ -8,6 +8,12 @@ Explicación animada en 3D de por qué duelen los senos antes de la regla: estr�
 - Duración: 144 s
 - Enlace: https://vm.tiktok.com/YGWntKvyD/
 
+## Medido (exacto)
+- Cortes: 0 (0 cada 10 s), primero a los None s, plano medio 144 s
+- Texto en pantalla: primero a los 0 s, 97% del vídeo; gancho: «QUE | DOLORDESENOS / LOS | DOLORDE SENOS / SENOS | DOLORDESENOS / DE | DOLORDESENOS / REGLA»
+- Habla: primera palabra a los 0 s, 3.68 palabras/s; 3 primeros s: «¿Por qué te duelen los senos antes de la regla? Si»
+- Volumen: -14.1 LUFS, 5 silencios
+
 ## Gancho 0-12s · 6/10
 - Técnica: Pregunta de síntoma propio + validación ('no estás exagerando')
 - Se ve: Mujer 3D en su dormitorio con los brazos cruzados sobre el pecho y rayitas rojas de dolor; a los 2,7 s barrido a perfil con calendario y '1 semana antes'; a los 4,8 s se roza el pecho con icono de rayo, a los 6,0 s icono de sostén, a los 7,2 s check verde

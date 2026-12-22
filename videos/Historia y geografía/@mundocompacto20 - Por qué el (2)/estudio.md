@@ -8,6 +8,12 @@ Explicador de geografía con mapa animado que responde por qué el 90% de la pob
 - Duración: 93 s
 - Enlace: https://vm.tiktok.com/YGWntKnfp/
 
+## Medido (exacto)
+- Cortes: 21 (2.26 cada 10 s), primero a los 26.57 s, plano medio 4.23 s
+- Texto en pantalla: primero a los 0.5 s, 83% del vídeo; gancho: «06 | 74% | 90% / la | 90% / poblacion | 90% / Argentina / Argentina»
+- Habla: primera palabra a los 0 s, 3.01 palabras/s; 3 primeros s: «¿Por qué el 90 % de la población de Argentina se»
+- Volumen: -27.6 LUFS, 4 silencios
+
 ## Gancho 0-10.2s · 6/10
 - Técnica: pregunta '¿por qué…?' con cifra extrema y contraste visual lleno/vacío en el mapa
 - Se ve: Mapa satélite de América que hace zoom sobre Argentina; el país se pinta en degradado magenta-amarillo mientras un contador sube '7%' → '46%' → '84%' → '90%' (1.2-1.5 s); aparecen iconos de personas blancas y un pin 'Argentina'; a los 3.9-4.5 s la provincia de Buenos Aires se pinta verde fosforito con todas las personas dentro; a los 6.0-6.9 s el resto se tiñe de azul y a los 8.4-9.3 s caen tres calaveras amarillas sobre la zona 'deshabitada'.

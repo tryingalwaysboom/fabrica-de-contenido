@@ -8,6 +8,12 @@ Reconstrucción animada en 3D low-poly, de 5 min 42 s, del 'robo del siglo' al B
 - Duración: 342 s
 - Enlace: https://vm.tiktok.com/YGWntKWb9/
 
+## Medido (exacto)
+- Cortes: 48 (1.4 cada 10 s), primero a los 10.47 s, plano medio 6.98 s
+- Texto en pantalla: primero a los 0 s, 100% del vídeo; gancho: «SABiAS QUE | EN ARGENTINA | UNOS LADRONES | BANCORIO / 234 / UNOS LADRONES | BANCORIO / 214 / 214 / 214 / ROBARON UN BANCO | BANCO RIO / 114 / RODEADO»
+- Habla: primera palabra a los 0 s, 4.09 palabras/s; 3 primeros s: «Sabías que en Argentina unos ladrones robaron un banco rodeado por»
+- Volumen: -8 LUFS, 0 silencios
+
 ## Gancho 0-21.3s · 9/10
 - Técnica: Imposible con cifra + triple bucle abierto (cómo salieron, quién los traicionó)
 - Se ve: Plano aéreo cenital del Banco Río rodeado de decenas de patrulleros; zoom hacia la fachada con un contador dorado que sube '20 → 132 → 199 → 200 POLICÍAS' (3.3-4.2s); corte al interior vacío con papeles cayendo (4.5s); rectángulos rojos sobre ventanas y puertas intactas y contador 'DISPAROS' que baja 7 → 4 → 0 (9.6-10.2s); la mesa de la bóveda con armas de juguete y el cartel (10.5-14.1s); título 'EL ROBO DEL SIGLO' con 'SIGLO' en rojo (14.7s); vuelta al aéreo con círculo rojo punteado alrededor del banco en 'cómo salieron' (18.0s); silueta de una mujer a contraluz en una ventana oscura que se tiñe de rojo en 'los traicionó la persona que menos se imaginaban' (18.3-21.0s).

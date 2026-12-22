@@ -8,6 +8,12 @@ Continuación de una leyenda de pacto con el diablo en animación 3D de muñecos
 - Duración: 245 s
 - Enlace: https://vm.tiktok.com/YGWaDdPCp/
 
+## Medido (exacto)
+- Cortes: 12 (0.49 cada 10 s), primero a los 11.4 s, plano medio 18.85 s
+- Texto en pantalla: primero a los 0 s, 98% del vídeo; gancho: «La fortuna | fortuna llego | fortuna llego tal | visitante | visitante lo habia»
+- Habla: primera palabra a los 0 s, 3.16 palabras/s; 3 primeros s: «La fortuna llegó tal como el visitante lo había prometido.»
+- Volumen: -10.9 LUFS, 0 silencios
+
 ## Gancho 0-3.6s · 6/10
 - Técnica: Promesa cumplida in medias res con imagen de abundancia
 - Se ve: Plano aéreo del rancho al atardecer rojo: de una saca en el patio sale un géiser de monedas de oro que llueven sobre Eusebio (brazos abiertos) y Josefina; a los 3.9s corte a Eusebio solo en un campo seco

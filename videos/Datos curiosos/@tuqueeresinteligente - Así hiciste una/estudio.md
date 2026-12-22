@@ -8,6 +8,12 @@ Animación 3D tipo videojuego que 'construye' paso a paso una planta de biogás 
 - Duración: 96 s
 - Enlace: https://vm.tiktok.com/YGWntK7pN/
 
+## Medido (exacto)
+- Cortes: 7 (0.73 cada 10 s), primero a los 10.87 s, plano medio 12 s
+- Texto en pantalla: primero a los 0 s, 97% del vídeo; gancho: «VACA | UNOS | 50 kg al dia / CINCUENTA | 50 kg al dia / DE | 50 kg al dia / MIERDA | 50 kg al dia / DIA»
+- Habla: primera palabra a los 0 s, 3.94 palabras/s; 3 primeros s: «Una vaca caga unos 50 kilos de mierda por día.»
+- Volumen: -14.1 LUFS, 7 silencios
+
 ## Gancho 0-11.0s · 8/10
 - Técnica: Cifra escatológica que escala + problema imposible
 - Se ve: Fotograma 0: plano aéreo de un establo low-poly con decenas de vacas y un trabajador con casco amarillo; la cámara baja hasta el pasillo donde cae una boñiga; burbujas '50 kg al día', '300 vacas', '15 toneladas' mientras el pasillo se llena de mierda; a los 9.9s una 'X' roja sobre el trabajador.

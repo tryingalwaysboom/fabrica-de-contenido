@@ -8,6 +8,12 @@ Explicador animado de @detrasdeloobvio1 sobre por qué a veces duermes 8 horas y
 - Duración: 59 s
 - Enlace: https://vm.tiktok.com/YGWntKnKU/
 
+## Medido (exacto)
+- Cortes: 5 (0.85 cada 10 s), primero a los 11.2 s, plano medio 9.83 s
+- Texto en pantalla: primero a los 0 s, 100% del vídeo; gancho: «Por que / 12 / de loab | Por que a veces / duermes / Detras de lo abvio | Por que a veces / duermes ocho / horas / Detras de lo obvio | horas / horas / 12 / Detras de lo obvio | horas y despiertas / horas / 12 / Detras de lo obvio | horas y despiertas / destruido, / horas / 12 / Detras de lo obvio»
+- Habla: primera palabra a los 0 s, 3.43 palabras/s; 3 primeros s: «¿Por qué a veces duermes ocho horas y despiertas destruido»
+- Volumen: -21.1 LUFS, 14 silencios
+
 ## Gancho 0-10.8s · 9/10
 - Técnica: Comparación contraintuitiva 8 h vs 6 h + 'No es X, es Y'
 - Se ve: Primer plano de un despertador dorado que suena (0.0s) y zoom out a un dormitorio nocturno: silueta en la cama con etiqueta '8 horas' en morado; se incorpora con una niebla morada en la cabeza ('destruido'); luego la etiqueta cambia a '6 horas' en dorado y la silueta se levanta estirando los brazos con destellos ('como nuevo'); a los 7.8s zoom al despertador que suena a las 7:00.

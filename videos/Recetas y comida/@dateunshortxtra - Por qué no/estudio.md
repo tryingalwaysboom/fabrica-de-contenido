@@ -8,6 +8,12 @@ Explicador animado de 1:34 min que responde por qué no comemos huevos de pato s
 - Duración: 94 s
 - Enlace: https://vm.tiktok.com/YGWntKcq2/
 
+## Medido (exacto)
+- Cortes: 11 (1.17 cada 10 s), primero a los 10.97 s, plano medio 7.83 s
+- Texto en pantalla: primero a los 0 s, 100% del vídeo; gancho: «POR QUE NO / Short | :POR QUE NO / COMEMOS / Date'" / Short | POR QUE NO / COMEMOS / HUEVOS DE / Date | PATO, / OuS Date' | PATO, SI UN PATO / ous Dates | PATO, SI UN PATO / PONE TANTOS / ous Dates»
+- Habla: primera palabra a los 0 s, 3.71 palabras/s; 3 primeros s: «¿Por qué no comemos huevos de pato si un pato pone tantos»
+- Volumen: -21.2 LUFS, 0 silencios
+
 ## Gancho 0-14s · 7/10
 - Técnica: Pregunta sobre una ausencia cotidiana + prueba de que no tiene sentido
 - Se ve: Lluvia de huevos blancos que caen sobre un pato hasta formar una montaña bajo él; a los 3.3s entra una gallina; contadores '300/año' y '300+/año' frente a '300/año'; a los 11.1s estantería de súper llena de cartones 'GALLINA' con el hueco 'PATO' vacío y contador '00'

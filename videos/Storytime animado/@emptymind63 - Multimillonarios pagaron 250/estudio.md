@@ -8,6 +8,12 @@ Docu-animación 3D low-poly de 4:53 min que reconstruye la implosión del sumerg
 - Duración: 293 s
 - Enlace: https://vm.tiktok.com/YGWntK3re/
 
+## Medido (exacto)
+- Cortes: 37 (1.26 cada 10 s), primero a los 3.8 s, plano medio 7.71 s
+- Texto en pantalla: primero a los 0 s, 99% del vídeo; gancho: «Durante / OXIGENO / 92:38:19 | Durante cuatro dias, / OXiGENO / 84:34:17 | Durante cuatro dias, / el / TITAN / OXIGENO / 76:30:15 | entero / TITAN / OXiGENO / 68:26:13 | entero conto las / TITAN / OXIGENO / 60:22:11 | oxigeno / TITAN / OXIGENO / 52:18:09»
+- Habla: primera palabra a los 0 s, 4.3 palabras/s; 3 primeros s: «Durante cuatro días, el mundo entero contó las horas de oxígeno»
+- Volumen: -8.3 LUFS, 0 silencios
+
 ## Gancho 0-10.2s · 9/10
 - Técnica: paradoja-tráiler con contador que se agota + desenlace revelado + bucle abierto ('alguien lo sabía')
 - Se ve: Plano nocturno del barco nodriza rojo con el Titán en su plataforma y un contador rojo 'OXÍGENO' que cae a toda velocidad (94:12:26 → 41:05:52 en 3,3 s); flash blanco a 3,6 s y descenso bajo el agua con el contador siguiendo (31:14:17 → 02:19:49) y la profundidad subiendo (554 m → 3,558 m); a 6,0 s el Titanic hundido con los restos del Titán desparramados; a 8,7 s anillos de sonar dorados sobre los restos

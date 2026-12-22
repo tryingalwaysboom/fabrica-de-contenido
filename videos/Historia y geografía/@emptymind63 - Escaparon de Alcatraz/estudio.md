@@ -8,6 +8,12 @@ Caso real de la fuga de Alcatraz de 1962 contado en 3D low-poly con voz en off: 
 - Duración: 294 s
 - Enlace: https://vm.tiktok.com/YGWntKtv3/
 
+## Medido (exacto)
+- Cortes: 30 (1.02 cada 10 s), primero a los 5.5 s, plano medio 9.48 s
+- Texto en pantalla: primero a los 0 s, 99% del vídeo; gancho: «En 1962, / 1962 / SAN FRANCISCO | En 1962, tres / 1962 / SAN FRANCISCO | En 1962,tres presos / escaparon / 1962 / SAN FRANCISCO | de Alcatraz,»
+- Habla: primera palabra a los 0 s, 3.99 palabras/s; 3 primeros s: «En 1962, tres presos escaparon de Alcatraz,»
+- Volumen: -8.8 LUFS, 0 silencios
+
 ## Gancho 0-13s · 8/10
 - Técnica: Tráiler con desenlace imposible + objeto-prueba + promesa fechada
 - Se ve: Plano nocturno de la isla con reflectores barriendo el agua y rótulo dorado '1962 SAN FRANCISCO' (0-2.4s); a 2.7s el plano se acerca a la cárcel; a 5.4s corte a la celda entre barrotes y zoom a una cabeza falsa sobre la almohada hasta primer plano del pelo (7.8-8.1s); a 8.4s un tablón flotando en el mar al atardecer; a 10.5s una carta cae sobre una mesa con matasellos 'SAN FRANCISCO 2013' y a 12.6s se marca con contorno rojo.

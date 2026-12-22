@@ -78,4 +78,4 @@ Explicador animado de 90 s sobre qué significan 8 testigos del tablero del coch
 
 _Frente al cerebro:_ Contradice la idea de que solo la serialización dispara el guardado: aquí el guardado es 5 veces mayor que en la serie de Nacho, gracias al valor de referencia y al CTA de guardado explícito. Confirma la técnica de subtítulo palabra a palabra con palabra clave resaltada. Añade una fórmula nueva (tutorial de lista con CTA de guardado) y un antipatrón posible: el contenido cerrado y útil casi no genera comentarios.
 
-Fotogramas: en la app (19 hojas) → https://claude.ai/artifact/2ogxA8bHF4QXEhpqE6YQrd
+Fotogramas: en la app (0 hojas) → https://claude.ai/artifact/2ogxA8bHF4QXEhpqE6YQrd

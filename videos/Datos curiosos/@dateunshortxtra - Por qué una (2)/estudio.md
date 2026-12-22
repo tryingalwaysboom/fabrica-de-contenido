@@ -8,6 +8,12 @@ Explicación animada de cómo una bacteria descubierta en una recicladora de Sak
 - Duración: 113 s
 - Enlace: https://vm.tiktok.com/YGWntKnCG/
 
+## Medido (exacto)
+- Cortes: 19 (1.68 cada 10 s), primero a los 8.77 s, plano medio 5.65 s
+- Texto en pantalla: primero a los 0 s, 100% del vídeo; gancho: «POR QUE / Date / Short | POR QUE UNA / BACTERIA / Date / Short | APRENDIO / Date / Short | APRENDIOA / COMERSE / Date / Short | BOTELLAS / Date' / Short | BOTELLAS DE / PLASTICO, / Short Date'»
+- Habla: primera palabra a los 0 s, 3.45 palabras/s; 3 primeros s: «Porque una bacteria ya aprendió a comerse las botellas de plástico»
+- Volumen: -20.9 LUFS, 0 silencios
+
 ## Gancho 0-12.6s · 8/10
 - Técnica: Buena noticia con giro amenazante
 - Se ve: Fotograma 0: botella de plástico azul ya agujereada por decenas de bacterias rojas con ojos y dientes que se la comen; a los 5.4s la botella estalla en pedazos; a los 8.7s corte a un hospital de noche al que entran las bacterias y a los 11.7s 'HOSPITAL.' en rojo con brillo rojo sobre la cruz.

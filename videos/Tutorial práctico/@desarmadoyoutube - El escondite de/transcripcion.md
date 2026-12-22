@@ -1,0 +1,68 @@
+# Audio
+Música: sonido original – Desarmado
+
+Descripción: El escondite de tu serpiente NO va de un solo lado 🐍 Una serpiente no fabrica su calor: se calienta en el lado tibio y se enfría en el fresco. Con un solo escondite, tiene que elegir entre sentirse segura y tener la temperatura que necesita. Por eso van dos, uno en cada lado (RSPCA; PetMD). 🛠️ Construimos la casa de una serpiente del maíz desde cero, problema por problema: la tapa con seguro → (la piedra térmica no) → la placa térmica con termostato → el gradiente → el escondite → el bebedero grande → el sustrato → la presa descongelada → la caja húmeda para mudar → el segundo escondite. 🌡️ Lado tibio de 28 a 30 °C y lado fresco de 20 a 24 °C, con termostato en toda fuente de calor (RSPCA). Las piedras térmicas queman: mejor evitarlas (Manual Veterinario Merck; VCA). 🐭 La presa, muerta o descongelada: un ratón vivo puede morderla y causarle infecciones graves (PetMD, Dra. Maria Zayas). En muchos países, darla viva está prohibido (Merck). 🧦 Con buena humedad, la piel sale entera, como un calcetín (PetMD). ⚠️ Si tu serpiente pasa todo el día escondida en el lado frío, revisa que tenga otro escondite en el lado tibio. ¿Tu serpiente tiene dos escondites o uno? 👇 📚 Fuentes • RSPCA, Corn snake care. • PetMD, Corn Snake Care Sheet (Maria Zayas, DVM) y Dysecdysis in Reptiles (revisado por Lauren Jones, VMD). • Manual Veterinario Merck, Management and Husbandry of Reptiles. • VCA Animal Hospitals, Snakes: Housing (Rich y Axelson, DVM). #serpiente #serpientedelmaiz #reptiles #mascotas #terrario #construccion
+
+- **0.0s** Si metes a tu serpiente del maíz en una caja de vidrio con tapa, ya tiene casa, pero esa
+- **5.2s** misma noche empuja la tapa con la nariz, se escurre por la rendija y se va a pasear por
+- **10.2s** tu casa.
+- **11.2s** Las serpientes del maíz son expertas en escaparse, así que la tapa lleva un seguro,
+- **16.0s** y ya no hay rendija.
+- **17.4s** Ese es el seguro, pero ahora casi no se mueve, está tieza en una esquina, porque
+- **22.6s** el vidrio está frío.
+- **24.2s** Una serpiente no fabrica su calor, lo toma de afuera, en el campo se calienta
+- **29.0s** al sol y se enfría en la sombra.
+- **30.8s** Así que le pones una piedra térmica y ella se enrosca encima, feliz.
+- **35.2s** Pero esa piedra no tiene control, se calienta de más y le puede quemar la panza.
+- **40.0s** Lo que va es una placa térmica debajo del vidrio, solo de un lado, conectada a un
+- **44.4s** termostato que la apaga a 30 grados.
+- **47.0s** Ese es el termostato.
+- **48.8s** Ahora un lado está tibio y el otro fresco, y ella va de uno al otro, como tú entre
+- **53.6s** el sol y la sombra.
+- **54.9s** Ese es el gradiente.
+- **56.2s** Pero en la caja no tiene donde meterse, y una serpiente que no se puede esconder, nunca
+- **61.3s** se siente segura.
+- **62.6s** Le pones un escondite donde quepa enroscada, apretadita, y lo dejas en el lado fresco, lejos
+- **67.8s** del calor.
+- **68.8s** Ese es el escondite.
+- **70.5s** Pero tiene sed.
+- **71.6s** Le pones un platito de agua y bebe, solo que también le gusta remojarse, y ahí solo
+- **76.4s** cabe su cabeza.
+- **77.7s** El plato va grande, donde quepa toda enroscada y en el lado fresco.
+- **81.8s** Ese es el bebedero.
+- **83.4s** Pero el piso es puro vidrio.
+- **85.0s** El agua que se alpica y la popó se quedan ahí, y ella se resbala.
+- **89.2s** Le echas una capa de viruta de álamo, que chupa lo mojado.
+- **92.6s** Pero nunca de pino ni de cedro, sus aceites le irritan la piel.
+- **96.4s** Ese es el sustrato.
+- **98.2s** Luego le da hambre.
+- **99.6s** En la tienda venden ratones vivos, así que le sueltas uno.
+- **102.7s** Pero un ratón vivo se defiende.
+- **104.6s** La muerde, y esa mordida se le puede infectar.
+- **107.4s** La presa va muerta y descongelada, y se la das con unas pinzas.
+- **111.2s** En muchos países, dársela viva hasta está prohibido.
+- **113.9s** Esa es la presa.
+- **116.0s** Ahora sí, tiene todo.
+- **117.9s** Hasta que le toca mudar de piel.
+- **119.9s** Se le ponen los ojos turbios, como lentes sucios.
+- **122.8s** Los colores se le apagan y se esconde.
+- **125.2s** Pero el aire de la caja está seco, y la piel vieja sale a pedazos.
+- **129.0s** Y se le quedan parches pegados.
+- **131.0s** Lo que le falta es humedad.
+- **132.8s** Le pones una caja con musgo mojado, donde se mete a mudar.
+- **136.3s** Esa es la caja húmeda.
+- **138.2s** Esta vez se frota contra una piedra, y la piel sale entera.
+- **141.7s** Al revés, como un calcetín.
+- **143.1s** Pero fíjate dónde pasa el día.
+- **145.5s** Metida en su escondite, en el lado fresco.
+- **148.1s** Para calentarse, tiene que salir a la vista.
+- **150.6s** Para sentirse segura, tiene que pasar frío.
+- **153.4s** Siempre tiene que elegir.
+- **155.2s** Por eso el escondite de tu serpiente no va de un solo lado.
+- **158.5s** Van dos.
+- **159.4s** Uno en el lado tibio, y otro en el fresco.
+- **162.1s** Así escoge su temperatura sin dejar de estar escondida.
+- **165.3s** Si tu serpiente pasa el día escondida en el lado frío, revisa.
+- **168.9s** Quizá le falta un escondite en el lado tibio.
+- **171.2s** Y así, falla por falla,
+- **172.7s** tu serpiente ya tiene casa.

@@ -8,6 +8,12 @@ Explicador animado en 3D estilo muñecos de juguete que responde '¿Por qué te 
 - Duración: 143 s
 - Enlace: https://vm.tiktok.com/YGWntKcRC/
 
+## Medido (exacto)
+- Cortes: 0 (0 cada 10 s), primero a los None s, plano medio 143 s
+- Texto en pantalla: primero a los 0 s, 97% del vídeo; gancho: «0:13 / QUE | 0:42 / VIENES | LTAN RAPIDO? / 0:48 / RAPIDO | &TAN RAPIDO? / 0:48 / RAPIDO | ANTES DE QUE TE SIENTAS MAL / ANTES | ANTES DE QUE TE SIENTAS MAL / SIENTAS»
+- Habla: primera palabra a los 0 s, 3.17 palabras/s; 3 primeros s: «¿Por qué te vienes tan rápido? Antes de que te sientas»
+- Volumen: -14.2 LUFS, 3 silencios
+
 ## Gancho 0-7.5s · 8/10
 - Técnica: Pregunta tabú en segunda persona + consuelo inmediato
 - Se ve: Pareja de muñecos sentada al borde de la cama; un cronómetro sobre ella corre de 0:07 a 0:48 y se pone rojo, aparece la etiqueta '¿TAN RÁPIDO?' y el chico amarillo hunde la cabeza; ella le pone la mano en el hombro y él levanta la vista con un '?'.

@@ -8,6 +8,12 @@ Vídeo de misterio de 71 s sobre la roca Al Naslaa (Arabia Saudita), contado com
 - Duración: 71 s
 - Enlace: https://vm.tiktok.com/YGWaDdfY3/
 
+## Medido (exacto)
+- Cortes: 2 (0.28 cada 10 s), primero a los 26.43 s, plano medio 23.67 s
+- Texto en pantalla: primero a los 0 s, 86% del vídeo; gancho: «QUIEN | CARAJOS | CORTO | ROCA | MIL | TONELADAS»
+- Habla: primera palabra a los 0 s, 3.04 palabras/s; 3 primeros s: «¿Quién carajos cortó esta roca de 4 .000 toneladas de»
+- Volumen: -18.8 LUFS, 0 silencios
+
 ## Gancho 0-4.5s · 8/10
 - Técnica: Pregunta coloquial con taco + respuesta visual absurda (figura divina con láser)
 - Se ve: La roca partida en el desierto; desde el cielo baja una figura con túnica blanca y brazos abiertos (0.3-0.9s) que dispara un rayo de luz vertical (1.2-2.4s) y la parte en dos con chispas y fragmentos volando (2.4-3.0s).

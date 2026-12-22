@@ -8,6 +8,12 @@ Tutorial animado en 3D que muestra con unas manos de maniquí y un modelo de den
 - Duración: 91 s
 - Enlace: https://vm.tiktok.com/YGWntKcs7/
 
+## Medido (exacto)
+- Cortes: 0 (0 cada 10 s), primero a los None s, plano medio 91 s
+- Texto en pantalla: primero a los 0 s, 96% del vídeo; gancho: «CUAL | FORMA | CORRECTA | EL | DENTAL»
+- Habla: primera palabra a los 0 s, 3.76 palabras/s; 3 primeros s: «¿Cuál es la forma correcta de usar el hilo dental? La»
+- Volumen: -14.1 LUFS, 2 silencios
+
 ## Gancho 0-15s · 6/10
 - Técnica: Pregunta '¿cuál es la forma correcta?' + error típico en segunda persona
 - Se ve: Manos de maniquí 3D pasan hilo verde entre los dientes de un modelo de dentadura con un '?' amarillo (0,3-2,4s); el hilo entra con chispa roja y rótulo rojo 'DE GOLPE' (4,5s); comparación con una tarjeta en un datáfono (7,2-9,0s); corte transversal del diente con 'NO LIMPIA' y una X roja (10,2-11,1s) y una gota de sangre con 'SANGRA' (14,4s)

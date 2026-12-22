@@ -8,6 +8,12 @@ Vídeo de misterio sobre 'El Ojo', una isla circular de unos 120 m que gira en u
 - Duración: 61 s
 - Enlace: https://vm.tiktok.com/YGWaDdymV/
 
+## Medido (exacto)
+- Cortes: 5 (0.82 cada 10 s), primero a los 34.5 s, plano medio 10.17 s
+- Texto en pantalla: primero a los 0 s, 93% del vídeo; gancho: «COMO | CARAJOS | EXISTE | CIRCULO | PERFECTO | PANTANO»
+- Habla: primera palabra a los 0 s, 3.12 palabras/s; 3 primeros s: «¿Cómo carajos existe un círculo perfecto en un pantano»
+- Volumen: -18.6 LUFS, 0 silencios
+
 ## Gancho 0-5.7s · 7/10
 - Técnica: Imagen imposible + pregunta con palabrota
 - Se ve: Fotograma 0: toma de dron en picado de un círculo perfecto de vegetación rodeado por un anillo de agua azul en medio de un pantano verde; a los 3.0s un barrido con zoom borroso y a partir de 3.3s una sucesión de capturas satelitales de distintas fechas que parpadean y muestran el anillo de agua cambiando de lado (la isla 'girando').

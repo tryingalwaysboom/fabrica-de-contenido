@@ -78,4 +78,4 @@ Storytime animado en formato serie: Nacho, 29 años y 11 días sin ducharse, rec
 
 _Frente al cerebro:_ Es el mismo vídeo que dio origen al cerebro v1 (vmxxmvwwh, mismas métricas y cuenta), vuelto a añadir con otro id; ahora con transcripción completa. Confirma todos los patrones de v1 y añade que el narrador repite por voz exactamente el texto de pantalla y que Vera tiene voz propia en el giro.
 
-Fotogramas: en la app (7 hojas) → https://claude.ai/artifact/2ogxA8bHF4QXEhpqE6YQrd
+Fotogramas: en la app (0 hojas) → https://claude.ai/artifact/2ogxA8bHF4QXEhpqE6YQrd

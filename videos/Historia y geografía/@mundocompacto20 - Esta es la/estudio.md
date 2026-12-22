@@ -8,6 +8,12 @@ Explicador de geografía con mapa satelital animado sobre el Tapón del Darién,
 - Duración: 62 s
 - Enlace: https://vm.tiktok.com/YGWntKvnT/
 
+## Medido (exacto)
+- Cortes: 4 (0.65 cada 10 s), primero a los 23.05 s, plano medio 12.4 s
+- Texto en pantalla: primero a los 0.5 s, 83% del vídeo; gancho: «zona | peligrosa | del | esta»
+- Habla: primera palabra a los 0 s, 3.2 palabras/s; 3 primeros s: «Esta es la zona más peligrosa del mundo. Esta es la»
+- Volumen: -27.6 LUFS, 2 silencios
+
 ## Gancho 0-2.3s · 6/10
 - Técnica: Superlativo de peligro + zoom a un lugar con icono de calavera
 - Se ve: Mapa satelital de las Américas que hace zoom rápido (0.6s) a la zona Panamá-Colombia; la zona se pinta de azul y aparece en pop una calavera amarilla con tibias dentro de una señal roja de prohibido (1.2-2.4s)

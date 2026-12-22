@@ -8,6 +8,12 @@ Explicador en mapa satelital animado del viaje a pie de Karl Bushby, que lleva 2
 - Duración: 108 s
 - Enlace: https://vm.tiktok.com/YGWntK75P/
 
+## Medido (exacto)
+- Cortes: 6 (0.56 cada 10 s), primero a los 94.8 s, plano medio 15.43 s
+- Texto en pantalla: primero a los 0.5 s, 83% del vídeo; gancho: «hombre | caminado | durante | 27 | anos»
+- Habla: primera palabra a los 0 s, 2.91 palabras/s; 3 primeros s: «Este hombre ha caminado durante 27 años para»
+- Volumen: -27.7 LUFS, 8 silencios
+
 ## Gancho 0-9.7s · 6/10
 - Técnica: Cifra de hazaña + récord único + ruta completa dibujada en 9 s
 - Se ve: Fotograma 0: Turquía vista desde satélite con un pin diminuto; a los 0,3 s salta un círculo grande con la cara de Bushby (gafas de sol) y desde 0,9 s una línea amarilla brillante se dibuja a toda velocidad hacia el este por Asia, Siberia, Bering, Alaska y toda América hasta Chile (2,1-7,8 s) mientras la cámara se aleja; a 8,4-10,2 s aparecen iconos de barco y avión tachados en rojo.

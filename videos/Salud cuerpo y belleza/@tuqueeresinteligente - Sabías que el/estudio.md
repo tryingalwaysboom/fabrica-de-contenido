@@ -8,6 +8,12 @@ Explicador animado en 3D de @tuqueeresinteligente sobre el 'rayo anal': por qué
 - Duración: 85 s
 - Enlace: https://vm.tiktok.com/YGWaDd596/
 
+## Medido (exacto)
+- Cortes: 0 (0 cada 10 s), primero a los None s, plano medio 85 s
+- Texto en pantalla: primero a los 0 s, 98% del vídeo; gancho: «QUE | PINCHAZOS | CUANDO | TIENES | MENSTRUACION»
+- Habla: primera palabra a los 0 s, 3.51 palabras/s; 3 primeros s: «¿Por qué sientes pinchazos en el ano cuando tienes la menstruación?»
+- Volumen: -14.1 LUFS, 2 silencios
+
 ## Gancho 0-10.5s · 9/10
 - Técnica: Pregunta tabú en segunda persona + 'no estás loca' + apodo memorable
 - Se ve: Mujer 3D de perfil con jersey rosa y pantalón lila; a los 0.6s se encorva de golpe con un rayo amarillo junto al trasero; '?' amarillo a los 2.4s; check verde en 'loca'; luego aparece una fila de mujeres de colores y varias tienen el mismo rayo; a los 9.3s etiqueta grande amarilla 'RAYO ANAL'.

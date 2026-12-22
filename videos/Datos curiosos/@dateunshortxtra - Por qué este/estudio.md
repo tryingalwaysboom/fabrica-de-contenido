@@ -8,6 +8,12 @@ Explicador animado en 2D del ciclo del gusano parásito Leucochloridium: entra e
 - Duración: 111 s
 - Enlace: https://vm.tiktok.com/YGWntKtwH/
 
+## Medido (exacto)
+- Cortes: 11 (0.99 cada 10 s), primero a los 14.97 s, plano medio 9.25 s
+- Texto en pantalla: primero a los 0 s, 100% del vídeo; gancho: «POR QUE / Date | POR QUE ESTE / CARACOL / Short Date | POR QUE ESTE / CARACOL SE SUBE / Date / Short | A LO MAS / Date | A LO MAS ALTO / Date- / Short | UN / Short»
+- Habla: primera palabra a los 0 s, 3.58 palabras/s; 3 primeros s: «¿Por qué este caracol se sube a lo más alto para que un pájaro»
+- Volumen: -20.6 LUFS, 0 silencios
+
 ## Gancho 0-10.3s · 7/10
 - Técnica: Pregunta '¿por qué…?' sobre un comportamiento suicida + imagen rara
 - Se ve: Caracol naranja trepando por un tallo de noche con los tentáculos hinchados a rayas verdes; sube a una hoja iluminada, pasa la sombra de un pájaro y un visor lima encuadra los ojos (4.2s); a los 9s se superpone una oruga morada sobre cada tentáculo.

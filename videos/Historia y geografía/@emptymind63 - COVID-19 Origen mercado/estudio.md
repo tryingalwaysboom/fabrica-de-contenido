@@ -8,6 +8,12 @@ Documental animado en 3D low-poly de 5 min 17 s que cuenta la pandemia de COVID-
 - Duración: 317 s
 - Enlace: https://vm.tiktok.com/YGWntKnYG/
 
+## Medido (exacto)
+- Cortes: 81 (2.56 cada 10 s), primero a los 2.53 s, plano medio 3.87 s
+- Texto en pantalla: primero a los 0 s, 99% del vídeo; gancho: «Algo / iACHO! | Algo veces | Algo mil veces mas pequeno | elvirus | un grano arena / elvirus / 1,000 veces / MAS PEQUENO QUE UN GRANO DE ARENA | un grano de arena apago»
+- Habla: primera palabra a los 0 s, 4.07 palabras/s; 3 primeros s: «Algo mil veces más pequeño que un grano de arena apagó el mundo»
+- Volumen: -8.1 LUFS, 0 silencios
+
 ## Gancho 0-13.7s · 9/10
 - Técnica: paradoja de escala + pregunta abierta sin resolver
 - Se ve: 0.0-0.6s un hombre estornuda en un vagón de metro ('¡ACHÚ!' en globo) y salen gotitas; 0.9s corte al virus rojo low-poly sobre fondo azul con la etiqueta 'el virus' y el rótulo dorado '1,000 veces MÁS PEQUEÑO QUE UN GRANO DE ARENA'; 2.4-3.6s la Tierra de noche con las luces de las ciudades que se van apagando hasta quedar un punto rojo en Wuhan; 3.9-7.8s montaje rápido de consecuencias (escuela con cartel CERRADO, aviones parados, casa con dos caras en las ventanas); 8.1-10.5s el virus sobre fondo oscuro con un gran '?' rosa; 11.4s rótulo 'COVID-19 LA HISTORIA'.

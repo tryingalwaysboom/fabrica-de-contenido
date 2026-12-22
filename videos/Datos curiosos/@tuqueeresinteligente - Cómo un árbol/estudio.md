@@ -8,6 +8,12 @@ Animación 3D low-poly que explica cómo se fabrica el papel higiénico 'invent�
 - Duración: 108 s
 - Enlace: https://vm.tiktok.com/YGWaDda3b/
 
+## Medido (exacto)
+- Cortes: 0 (0 cada 10 s), primero a los None s, plano medio 108 s
+- Texto en pantalla: primero a los 0 s, 97% del vídeo; gancho: «TE | CON | HOJA | ARBOL | TIENES | PAPELHIGIENICO / PAPEL»
+- Habla: primera palabra a los 0 s, 3.64 palabras/s; 3 primeros s: «Si te limpias con una hoja de árbol, ya tienes papel higiénico.»
+- Volumen: -14.1 LUFS, 1 silencios
+
 ## Gancho 0-10s · 9/10
 - Técnica: Premisa absurda en segunda persona + humor escatológico
 - Se ve: Un portarrollos de madera en un bosque low-poly; el rollo blanco sale volando (0,9s) y lo sustituye una hoja de árbol verde (2,7s) que se rompe con rótulo rojo 'SE ROMPE' (4,5s); después una hoja dentada con 'TE PICA' (8,1s)

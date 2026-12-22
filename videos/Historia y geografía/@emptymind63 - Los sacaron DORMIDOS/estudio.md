@@ -8,6 +8,12 @@ Relato animado en 3D low-poly de 5 minutos sobre el rescate de los 12 niños y s
 - Duración: 301 s
 - Enlace: https://vm.tiktok.com/YGWntKnv1/
 
+## Medido (exacto)
+- Cortes: 23 (0.76 cada 10 s), primero a los 2.37 s, plano medio 12.54 s
+- Texto en pantalla: primero a los 0 s, 99% del vídeo; gancho: «Doce | Doce ninos y su | Doce ninos y su / entrenador | quedaron | quedaron atrapados | quedaron atrapados / kilometros»
+- Habla: primera palabra a los 0 s, 3.98 palabras/s; 3 primeros s: «Doce niños y su entrenador quedaron atrapados kilómetros adentro»
+- Volumen: -8.7 LUFS, 0 silencios
+
 ## Gancho 0-14.4s · 8/10
 - Técnica: Tráiler del caso con contador de días y promesa de lo nunca intentado
 - Se ve: Fotograma 0: 13 figuras sobre una roca en la oscuridad, iluminadas por linternas, con gotas cayendo. A los 2.4 s corta a un mapa de la cueva: un túnel negro que avanza hasta un punto brillante; a los 3.6 s se abre a la montaña entera y el túnel se llena de azul (inundado). De 4.8 a 7.2 s un rótulo dorado cuenta 'Día 1 SIN NOTICIAS' → 'Día 9 SIN NOTICIAS' cada 0,3 s. De 10.5 a 14.1 s la línea de salida pasa de azul a discontinua roja y aparece el rótulo 'Nunca antes INTENTADO'.

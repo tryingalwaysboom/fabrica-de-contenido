@@ -8,6 +8,12 @@ Caso real animado en 3D low-poly de 5 minutos: cómo Al Capone, al que nunca con
 - Duración: 303 s
 - Enlace: https://vm.tiktok.com/YGWaDdPHR/
 
+## Medido (exacto)
+- Cortes: 113 (3.73 cada 10 s), primero a los 1.37 s, plano medio 2.66 s
+- Texto en pantalla: primero a los 0 s, 100% del vídeo; gancho: «AL CAPONE | FUE EL GaNSTER | M&S TEMIDO | DE ESTADOS | UNIDOS Y NUNCA»
+- Habla: primera palabra a los 0 s, 4.42 palabras/s; 3 primeros s: «Al Capone fue el gangster más temido de Estados Unidos y nunca»
+- Volumen: -7.7 LUFS, 0 silencios
+
 ## Gancho 0-20.6s · 8/10
 - Técnica: Tráiler con paradoja + descarte de lo obvio + promesa explícita
 - Se ve: Primer plano de Capone con puro y cicatriz bajo la lluvia en una calle nocturna que parpadea en rojo (0.3-0.9s); corte a su banda en la calle (1.5s) y al Criminal Court con contador '0 CONDENAS POR' (4.5-4.8s); formulario 'Form 1040 · 1929 · Alphonse Capone' con sello 'NO PAGADO' que cae (12.6s); una placa de policía y un mazo de juez aparecen y se descartan (14.7-15.9s); un mafioso brillando en rojo junto a la mesa de la banda (16.2s) que se desenfoca como silueta anónima (19.8-20.7s)

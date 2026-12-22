@@ -1,5 +1,5 @@
 # Por qué comentan
-_Cerebro v21 · 180 vídeos · 2026-12-22T11:51:47Z_
+_Cerebro v22 · 190 vídeos · 2026-12-22T15:45:00Z_
 
 - **Reto o broma participativa: el espectador es el inventor, el maldito, el señalado o el que tiene un resultado que contar** (fuerza 9/10): Se comenta para contar que la 'maldición' funciona, para etiquetar al amigo del apodo, para presumir de haber 'inventado' la máquina o para decir hasta dónde llegó: 12,7x (planta de estiércol), 11,2x (encontrar del 1 al 16 en 30 s con '¿Llegaste al 16?' dicho y en pantalla), 7,5x (respiración manual), 7,2x (papel higiénico), 4,0x (empujar la pared), 1,3x (el dedo que no se levanta). Nuevo, en una cuarta cuenta: 'Escribe la frase: cuando me muera iré a… y deja que el autocorrector complete', metida como punto 4 de 6 a los 30,9 s de una lista de 'señales psicológicas' de @fabuloso01, sin pedir comentar ni preguntar el resultado: 9,43x, frente a 1,41x y 1,86x de los otros dos vídeos de la cuenta sin prueba. 7 de 7 sobre la mediana (1,26-12,72x) en cuatro cuentas; sube cuanto más concreto es el resultado que se puede contar (un número, un sí/no).
   - Visto en: @tuqueeresinteligente, @datoscuriososx2027, @tuqueeresinteligente, @soyundato, @soyundato, @soyundato, @fabuloso01

@@ -8,6 +8,12 @@ Explicador animado en 3D de estilo muñeco sobre por qué a los hombres les atra
 - Duración: 152 s
 - Enlace: https://vm.tiktok.com/YGWntKn87/
 
+## Medido (exacto)
+- Cortes: 15 (0.99 cada 10 s), primero a los 9.97 s, plano medio 9.5 s
+- Texto en pantalla: primero a los 0 s, 100% del vídeo; gancho: «que | hombres | atraen | nalgas? | Voltean»
+- Habla: primera palabra a los 0 s, 3.62 palabras/s; 3 primeros s: «¿Por qué a los hombres les atraen tanto las nalgas? Voltean»
+- Volumen: -21 LUFS, 1 silencios
+
 ## Gancho 0-11.8s · 9/10
 - Técnica: Pregunta tabú + situación reconocible repetida + falsa explicación tachada
 - Se ve: Un hombre de camisa verde en un pasillo gris; una mujer de vaqueros pasa por delante y él gira la cabeza para mirarle el trasero; aparece un '?' amarillo. Luego la misma escena en tres escenarios con etiqueta: 'En la calle', 'En la playa' (fondo de mar y sol) y 'En el gimnasio' (pesas). A los 7.5s etiqueta roja '¿Falta de educación?' que se tacha con una X roja a los 8.4s, y a los 9.9s corte a fondo oscuro con focos y etiqueta amarilla 'Hace millones de años'.

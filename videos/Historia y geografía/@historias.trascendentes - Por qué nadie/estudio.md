@@ -8,6 +8,12 @@ Explicador animado de 5:24 min que responde '¿Por qué no podemos explorar las 
 - Duración: 324 s
 - Enlace: https://vm.tiktok.com/YGWaDdPK4/
 
+## Medido (exacto)
+- Cortes: 38 (1.17 cada 10 s), primero a los 3.1 s, plano medio 8.31 s
+- Texto en pantalla: primero a los 0 s, 98% del vídeo; gancho: «Por que | Por que no podemos | las profundidades | Amazonas?»
+- Habla: primera palabra a los 0 s, 3.85 palabras/s; 3 primeros s: «¿Por qué no podemos explorar las profundidades de la Amazonas?»
+- Volumen: -21 LUFS, 1 silencios
+
 ## Gancho 0-15.6s · 8/10
 - Técnica: Pregunta-misterio + tres imágenes imposibles + adelanto de la recompensa final
 - Se ve: Zoom desde el globo terráqueo (0.0s) hasta la selva vista desde arriba (1.2s); corte a una mano que se hunde en agua color café y desaparece (3.0-6.3s); bosque a las 12:00 que se oscurece hasta la noche (6.6-10.5s); copa de árboles que un barrido láser verde abre para revelar una red de ciudades doradas (11.4-15.3s).

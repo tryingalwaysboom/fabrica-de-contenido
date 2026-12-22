@@ -8,6 +8,12 @@ Una línea cian de neón traza sobre un mapa satelital la ruta de un crucero de 
 - Duración: 118 s
 - Enlace: https://vm.tiktok.com/YGWaDdffx/
 
+## Medido (exacto)
+- Cortes: 5 (0.42 cada 10 s), primero a los 5.63 s, plano medio 19.67 s
+- Texto en pantalla: primero a los 0.5 s, 97% del vídeo; gancho: «que | crucero | 38-dias / de | 99-dias | 129-dias / 129»
+- Habla: primera palabra a los 0 s, 2.83 palabras/s; 3 primeros s: «¿Sabías que existe un crucero de 129 días»
+- Volumen: -29.4 LUFS, 4 silencios
+
 ## Gancho 0-6.6s · 8/10
 - Técnica: pregunta '¿Sabías que…?' + doble contador (días y precio) + vuelta al mundo acelerada
 - Se ve: Mapa satelital de Europa/África; una línea cian brillante sale de Barcelona y da la vuelta al mundo a toda velocidad (Atlántico, Sudamérica, Pacífico, Australia, Asia, India) en 4,5 s, mientras un contador grande sube; a los 5,4 s estalla una lluvia de billetes de 100 dólares que tapa el mapa.

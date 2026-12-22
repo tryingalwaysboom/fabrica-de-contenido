@@ -8,6 +8,12 @@ Leyenda ranchera animada en 2D (3 min 54 s): un toro negro comprado 'por un dól
 - Duración: 234 s
 - Enlace: https://vm.tiktok.com/YGWntKnqb/
 
+## Medido (exacto)
+- Cortes: 3 (0.13 cada 10 s), primero a los 8.4 s, plano medio 58.5 s
+- Texto en pantalla: primero a los 0 s, 99% del vídeo; gancho: «El toro | El toro negro / RANCHOSAN | El toro negro que / Diego | El toro negro que / Diego compro | por un dolar | por un dolar mto»
+- Habla: primera palabra a los 0 s, 3.26 palabras/s; 3 primeros s: «El toro negro que Diego compró por un dólar mató»
+- Volumen: -10.9 LUFS, 0 silencios
+
 ## Gancho 0-8.1s · 8/10
 - Técnica: Premisa de maldición con precio ridículo y escalada
 - Se ve: Atardecer naranja sobre el 'RANCHO SAN ANSELMO' (portón con bandera de EE. UU.); la silueta de un toro negro de ojos rojos que echa vaho, con vacas secas tendidas en el suelo junto a la cerca. Zoom lento hacia el toro (de plano general a medio a los 1.8s) y luego un plano general con el toro de ojos brillantes a los 6.6s

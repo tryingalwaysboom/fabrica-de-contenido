@@ -8,6 +8,12 @@ Historia de terror animada en un vuelo nocturno: Diego viaja junto a un señor m
 - Duración: 193 s
 - Enlace: https://vm.tiktok.com/YGWntKcdc/
 
+## Medido (exacto)
+- Cortes: 1 (0.05 cada 10 s), primero a los 142.9 s, plano medio 96.5 s
+- Texto en pantalla: primero a los 0 s, 98% del vídeo; gancho: «Si en / 00000 | Si en un vuelo | madrugada / CC | la tripulaci6n | la tripulacion tapa / con»
+- Habla: primera palabra a los 0 s, 3.11 palabras/s; 3 primeros s: «Si en un vuelo de madrugada la tripulación tapa con una»
+- Volumen: -11.2 LUFS, 0 silencios
+
 ## Gancho 0-9.9s · 8/10
 - Técnica: Regla prohibida condicional en segunda persona + flashforward de la imagen más inquietante
 - Se ve: 0.0-1.2s: avión de noche bajo la luna sobre nubes; empuje de cámara hasta atravesar una ventanilla y entrar a la cabina (1.5s). 1.8-2.7s: señor de canas dormido junto a Diego con ojos muy abiertos; azafata de rojo se acerca. 3.0-3.3s: la manta azul cae sobre el señor y lo cubre entero, con el cinturón por encima. 4.8-9.6s: plano fijo de la manta-bulto junto a Diego, con viñeta roja que pulsa; la manta se mueve levemente (7.5-8.1s).

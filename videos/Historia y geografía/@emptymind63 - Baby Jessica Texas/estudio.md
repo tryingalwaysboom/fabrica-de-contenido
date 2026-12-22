@@ -8,6 +8,12 @@ Reconstrucción animada en 2D (5 min 23 s) del rescate de Baby Jessica en Midlan
 - Duración: 323 s
 - Enlace: https://vm.tiktok.com/YGWntKvpr/
 
+## Medido (exacto)
+- Cortes: 32 (0.99 cada 10 s), primero a los 3.27 s, plano medio 9.79 s
+- Texto en pantalla: primero a los 0 s, 99% del vídeo; gancho: «Esta | Esta nina de un ano | medio | medio dayo a un | medio dayo a un / pozo del | ancho de un»
+- Habla: primera palabra a los 0 s, 4 palabras/s; 3 primeros s: «Esta niña de un año y medio cayó a un pozo del ancho de un plato.»
+- Volumen: -8.2 LUFS, 0 silencios
+
 ## Gancho 0-13.3s · 8/10
 - Técnica: Resumen de lo que está en juego en tres cifras con comparación cotidiana (plato, tele, centímetro a centímetro) antes del título
 - Se ve: 0.0s: corte transversal de la tierra con un tubo negro estrecho; la cámara baja y a los 0.9s aparece la niña (vestido rosa) iluminada y atorada en el tubo. 2.4-3.0s: un plato blanco al lado y una cota '20 cm' sobre el tubo. 3.3s: corte a una tele antigua 'EN VIVO · MIDLAND, TEXAS' que se multiplica en un muro de teles con el rótulo '58 horas EN VIVO' y siluetas de espectadores de espaldas (3.9-6.9s). 7.2s: una broca baja hacia la niña con '+1 cm' parpadeando. 12.3s: rótulo 'Baby Jessica · MIDLAND, TEXAS · 1987' sobre el rescate nocturno.

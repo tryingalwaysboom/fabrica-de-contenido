@@ -8,6 +8,12 @@ Leyenda rural animada en 3D: Eusebio, un campesino pobre y envidioso de su vecin
 - Duración: 195 s
 - Enlace: https://vm.tiktok.com/YGWntK7gy/
 
+## Medido (exacto)
+- Cortes: 11 (0.56 cada 10 s), primero a los 16.53 s, plano medio 16.25 s
+- Texto en pantalla: primero a los 0 s, 99% del vídeo; gancho: «Dicen | Dicen que al diablo | Dicen que al diablo se / le | puede comprar | puede comprar una | puede comprar una / fortuna,»
+- Habla: primera palabra a los 0 s, 3.11 palabras/s; 3 primeros s: «Dicen que al diablo se le puede comprar una fortuna,»
+- Volumen: -10.8 LUFS, 0 silencios
+
 ## Gancho 0-6.6s · 8/10
 - Técnica: Regla-sentencia de leyenda + revelación del villano en el fotograma 0
 - Se ve: Plano aéreo que avanza sobre un maizal seco al atardecer rojo, con cruces y un árbol muerto, hasta un hombre de traje negro y sombrero sentado sobre una piedra en el cruce; saluda con la mano, hay monedas doradas junto a él, a los 4.2s la piedra se agrieta con lava y a los 4.5-6.3s sus ojos se vuelven rojos brillantes con sonrisa de dientes afilados

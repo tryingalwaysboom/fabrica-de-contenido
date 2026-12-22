@@ -8,6 +8,12 @@ Explicación animada de por qué la orca, que mata tiburones blancos y ballenas 
 - Duración: 110 s
 - Enlace: https://vm.tiktok.com/YGWntKWk1/
 
+## Medido (exacto)
+- Cortes: 15 (1.36 cada 10 s), primero a los 4.8 s, plano medio 6.88 s
+- Texto en pantalla: primero a los 0 s, 100% del vídeo; gancho: «POR QUE / Date / Short | POR QUE LA / ORCA, / Date / Short | POR QUE LA / ORCA, EL MAYOR / Date / Short | DEPREDADOR / HASTA 9,8 M / 10 TONELADAS / Date / Short | DEPREDADORDEL / HASTA 9,8 M / 10 TONELADAS / Short Date' | DEPREDADORDEL / OCEANO, / HASTA 9,8 M / 10 TONELADAS / Short Date»
+- Habla: primera palabra a los 0 s, 3.56 palabras/s; 3 primeros s: «¿Por qué la orca, el mayor depredador del océano,»
+- Volumen: -20.8 LUFS, 0 silencios
+
 ## Gancho 0-17.1s · 8/10
 - Técnica: Pregunta-paradoja con el espectador como presa
 - Se ve: Fotograma 0: una mujer con camiseta roja flotando en la superficie, asustada, y debajo una orca subiendo en vertical con la boca abierta llena de dientes; etiqueta 'HASTA 9,8 M / 10 TONELADAS'; a los 3.3s la orca se da la vuelta y se aleja. Luego orca arrancándole el hígado a un tiburón blanco (4.8s), manada atacando a una ballena azul 'HASTA 33 M' (8.7s) y la mujer otra vez nadando entre orcas con un marco de objetivo verde (13.8s).

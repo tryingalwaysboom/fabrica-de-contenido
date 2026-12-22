@@ -8,6 +8,12 @@ Animación 2D que responde por qué envejecemos si el cuerpo sabe repararse: la 
 - Duración: 85 s
 - Enlace: https://vm.tiktok.com/YGWaDdaNn/
 
+## Medido (exacto)
+- Cortes: 9 (1.06 cada 10 s), primero a los 6.53 s, plano medio 8.5 s
+- Texto en pantalla: primero a los 0 s, 99% del vídeo; gancho: «POR QUE / Date / Short | POR QUE / ENVEJECES / Date / Short | PORQUE / ENVEJECESY / MUERES, / Date / Short | SI / Short Date | SITU CUERPO / Short Date | SI TU CUERPO / SABE REPARARSE / Date»
+- Habla: primera palabra a los 0 s, 3.67 palabras/s; 3 primeros s: «¿Por qué envejeces y mueres si tu cuerpo sabe repararse»
+- Volumen: -21.4 LUFS, 0 silencios
+
 ## Gancho 0-12.7s · 8/10
 - Técnica: Pregunta existencial en segunda persona + paradoja demostrada
 - Se ve: Chico de sudadera verde dentro de un reloj-dial: en 1 s envejece (canas, arrugas, sudor) y a los 1,5 s se desintegra en partículas; a los 3 s se recompone. Luego un dedo con un corte que se cierra y un hueso que se rompe con explosión y 'se suelda'; el mismo corte con contador de edad 21→53→80 años ya no cierra

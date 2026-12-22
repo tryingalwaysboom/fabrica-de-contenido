@@ -8,6 +8,12 @@ Animación 3D low-poly de 4:16 que cuenta el robo real del Museo Nacional de Ant
 - Duración: 256 s
 - Enlace: https://vm.tiktok.com/YGWaDdP25/
 
+## Medido (exacto)
+- Cortes: 31 (1.21 cada 10 s), primero a los 13.97 s, plano medio 8 s
+- Texto en pantalla: primero a los 0 s, 99% del vídeo; gancho: «Sabias | :Sabias que dos | Sabias que dos / estudiantes | robaron el | robaron el museo / mas | importante»
+- Habla: primera palabra a los 0 s, 4.04 palabras/s; 3 primeros s: «¿Sabías que dos estudiantes robaron el museo más importante de»
+- Volumen: -8.3 LUFS, 0 silencios
+
 ## Gancho 0-16.4s · 8/10
 - Técnica: '¿Sabías que…?' + paradoja (ladrones aficionados, botín enorme, escondite ridículo) + spoiler del escondite como tráiler
 - Se ve: Fotograma 0: sala oscura del museo, la máscara de jade de Pakal brillando en verde dentro de una vitrina mientras una linterna la ilumina; a los 4.8 s vitrinas que se vacían (una máscara de piedra y una vasija desaparecen), a los 9.6 s la máscara cae en una caja que se cierra en la oscuridad y a los 12.3 s se abre un clóset con la máscara entre la ropa; a los 14.1 s el exterior del 'MUSEO NACIONAL DE ANTROPOLOGÍA'.

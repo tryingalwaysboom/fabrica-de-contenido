@@ -8,6 +8,12 @@ Animación 3D tipo cartoon que responde por qué el olor a caca se queda días e
 - Duración: 93 s
 - Enlace: https://vm.tiktok.com/YGWaDd5DT/
 
+## Medido (exacto)
+- Cortes: 0 (0 cada 10 s), primero a los None s, plano medio 93 s
+- Texto en pantalla: primero a los 0 s, 97% del vídeo; gancho: «ano | SE | FACIL | DEL | ANO»
+- Habla: primera palabra a los 0 s, 3.73 palabras/s; 3 primeros s: «¿Por qué el olor a mierda se quita fácil del ano, pero si»
+- Volumen: -14.1 LUFS, 2 silencios
+
 ## Gancho 0-5.8s · 9/10
 - Técnica: Pregunta tabú escatológica con comparación absurda
 - Se ve: Brazo en primera persona en un baño con el dedo índice levantado y una caca encima con líneas de olor verdes; corte rápido al váter con check verde junto al papel; vuelve al dedo con un calendario que pasa de 1 a 4 SEMANAS.

@@ -1,0 +1,93 @@
+# Audio
+Música: sonido original – Desarmado
+
+Descripción: Ese escalón NO es un escalón: es la puerta de un cuarto secreto 🤫 Una puerta en la pared siempre se nota por su rendija. Por eso la mejor puerta de un cuarto bajo la escalera es la escalera misma: una bisagra arriba, un pistón con motor abajo, y la escalera entera se levanta. Las rendijas se pierden entre los escalones. 🛠️ Construimos un cuarto secreto bajo la escalera desde cero, problema por problema: la puerta invisible → el cierre de presión → el interruptor de puerta → las rejillas de ventilación → la cerradura eléctrica → el seguro manual → la escalera secreta. 🚪 Las escaleras que se levantan existen: Creative Home Engineering, una empresa de Gilbert (Arizona, Estados Unidos), hace puertas secretas motorizadas, entre ellas escaleras que se levantan con un control para dejar ver un cuarto escondido. Según la empresa, si se va la luz con alguien adentro, se sale con un seguro mecánico manual. 🔒 Una cerradura eléctrica de las que se quedan cerradas sin corriente (fail-secure) no se abre con el botón en un apagón: por eso por dentro lleva una palanca mecánica. ⚠️ Si haces un cuarto así, que la electricidad la instale un electricista, que la escalera siga siendo una escalera segura y que alguien de tu casa sepa que existe y cómo se abre. ¿Qué guardarías tú en un cuarto secreto? 👇 📚 Fuentes • Creative Home Engineering (hiddenpassageway.com), "The Fascinating World of Hidden Door Automation" y "Want a staircase hidden door?". • Journal of Light Construction (JLC), "Keeping Up With the Munsters": una escalera con bisagra que se abre para que nadie quede atrapado. • Blum, TIP-ON: el cierre de presión de los muebles sin manijas. • Allegion y Axis, "Fail safe vs. fail secure": qué hace una cerradura eléctrica cuando se va la luz.  #escalera #puertasecreta #construccion #comofunciona #escondite
+
+- **0.0s** Si cuelgas una cortina debajo de tu escalera,
+- **2.4s** ya tienes un cuarto secreto.
+- **4.2s** Pero tu perro ve tus piezas somados debajo de la cortina,
+- **7.4s** se mete y en dos segundos ya se está comiendo tus galletas.
+- **11.2s** Y una cortina le avisa a cualquiera que pasa
+- **13.4s** que ahí hay algo escondido.
+- **15.3s** Así que tapas el hueco con una pared
+- **17.1s** y en ella pones una puerta sin marco,
+- **19.5s** pintada igual que la pared y al ras,
+- **22.0s** con las bisagras escondidas por dentro.
+- **24.1s** Esa es la puerta invisible.
+- **26.2s** Lo malo es que una puerta invisible tampoco tiene manija.
+- **29.1s** Ni tú la puedes abrir.
+- **31.0s** Te quedas afuera rascando la rendija con las uñas,
+- **33.6s** igual que tu perro.
+- **34.7s** Entonces le pones por dentro un cierre de presión,
+- **37.5s** como el de los muebles de cocinas sin manijas.
+- **39.6s** La empujas, hace clic y se abre sola un poquito.
+- **43.2s** Ese es el cierre de presión.
+- **45.3s** Adentro está oscuro como dentro de un zapato.
+- **48.0s** Te agachas a buscar tus galletas,
+- **49.8s** tenderezas y te peas en la cabeza
+- **51.7s** con la parte de abajo de la escalera.
+- **53.6s** Para eso pones una lámpara que se prende sola
+- **55.9s** cuando abres la puerta,
+- **57.1s** igual que la luz del refrigerador.
+- **58.6s** Ese es el interruptor de puerta.
+- **61.1s** Luego viene el calor.
+- **62.7s** El cuarto es chiquito y está cerrado.
+- **64.6s** Y al rato el aire ya se siente pesado
+- **66.7s** y está sudando como en un elevador lleno.
+- **68.9s** Así que abres unas rejillas en el frente de los escalones.
+- **71.9s** Por las de abajo entra el aire fresco de la casa
+- **74.1s** y por las de arriba se escapa el caliente.
+- **76.7s** Desde afuera parecen parte de la escalera.
+- **79.0s** Esas son las rejillas de ventilación.
+- **81.2s** Pero un día tu perro separa de manos
+- **83.1s** en la pared para olerte,
+- **84.5s** empuja justo la puerta,
+- **86.3s** clic.
+- **86.5s** Se abre sola y adiós escondite.
+- **89.3s** ¿La solución?
+- **90.4s** Le pones una cerradura eléctrica
+- **91.8s** que solo abre con un botón escondido.
+- **94.1s** Ya no importa cuánto le empuje tu perro.
+- **96.3s** Esa es la cerradura eléctrica.
+- **98.3s** Ahora sí, nadie entra.
+- **100.3s** Hasta que se va la luz.
+- **101.7s** Se apaga la lámpara,
+- **102.8s** el botón ya no hace nada
+- **104.0s** y te quedas encerrado a oscuras,
+- **106.2s** oyendo a tu perro ladrar del otro lado.
+- **108.4s** Lo arreglas con una palanca por dentro
+- **110.1s** que abre la cerradura con la mano,
+- **111.8s** sin nada de electricidad.
+- **113.3s** Ese es el seguro manual.
+- **114.7s** Lo malo es que la puerta igual se nota.
+- **117.7s** Con la luz de la tarde,
+- **118.8s** la rendija dibuja un rectángulo perfecto en la pared
+- **121.4s** y tu perro se sienta en frente
+- **123.0s** todo el día a esperarte.
+- **124.8s** Entonces, la puerta ya no va en la pared.
+- **127.3s** La puerta es la escalera.
+- **129.2s** La separas del piso.
+- **130.4s** Le pones una bisagra arriba
+- **131.6s** y un pistón con motor abajo.
+- **133.6s** Aprietas el botón escondido
+- **135.0s** y la escalera entera se levanta
+- **136.8s** como el capó de un coche.
+- **138.3s** Despacio y con poca fuerza,
+- **140.0s** para no aplastar a nadie.
+- **141.3s** Las rendijas se pierden
+- **142.5s** entre los escalones.
+- **143.4s** Esa es la escalera secreta.
+- **146.0s** Por eso ese escalón no es solo un escalón.
+- **148.6s** Es la puerta de un cuarto secreto.
+- **151.0s** Hay escaleras así de verdad
+- **152.3s** y las que hace una empresa de Arizona
+- **154.1s** en Estados Unidos
+- **155.1s** llevan por dentro un seguro manual
+- **157.0s** para cuando se va la luz.
+- **158.5s** Si haces uno,
+- **159.5s** que la luz y el motor los conecte un electricista
+- **161.7s** y que alguien de tu casa
+- **163.1s** sepa que existe y cómo se abre.
+- **165.5s** Tu perro ya lo sabe.
+- **166.9s** Y así, falla por falla,
+- **168.7s** ya tienes un cuarto secreto.

@@ -8,6 +8,12 @@ True crime animado en 3D low-poly de 7 minutos sobre Luka Magnotta: los detectiv
 - Duración: 424 s
 - Enlace: https://vm.tiktok.com/YGWntK3Rp/
 
+## Medido (exacto)
+- Cortes: 105 (2.48 cada 10 s), primero a los 1.87 s, plano medio 4 s
+- Texto en pantalla: primero a los 0 s, 100% del vídeo; gancho: «SABiAS | NO TE METAS CON LOS / QUE UN HOMBRE | NO TE METAS CON LOS / GATOS / SUBIAINTERNET | SUBI6 A INTERNET | MATANDOGATITOS | 0:28/1:10 / MATANDOGATITOS»
+- Habla: primera palabra a los 0 s, 4.84 palabras/s; 3 primeros s: «¿Sabías que un hombre subió a internet un video matando gatitos y»
+- Volumen: -7.8 LUFS, 0 silencios
+
 ## Gancho 0-18s · 9/10
 - Técnica: '¿Sabías que…?' + misterio invertido con promesa diferida
 - Se ve: Dron nocturno que vuela por una calle 3D de edificios iluminados y se mete por una ventana hasta un portátil con dos gatitos en pantalla y un encapuchado sin cara (0-3s); fachadas llenas de ventanas con gente ante el portátil (3,3-5,1s); contador '1→7→16→18 MESES' sobre un tablón de corcho con fotos e hilos rojos (6-8,7s); el encapuchado a oscuras mirando la pantalla (9-12,3s); proyector con póster de 'CASABLANCA' (12,6-14,4s); cibercafé vacío (14,7-18s).

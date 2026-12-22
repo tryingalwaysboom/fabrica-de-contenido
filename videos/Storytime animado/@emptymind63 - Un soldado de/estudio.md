@@ -8,6 +8,12 @@ Caso real de Oh Chong-song, el soldado norcoreano que en noviembre de 2017 cruz�
 - Duración: 381 s
 - Enlace: https://vm.tiktok.com/YGWntKcM2/
 
+## Medido (exacto)
+- Cortes: 109 (2.86 cada 10 s), primero a los 2.47 s, plano medio 3.46 s
+- Texto en pantalla: primero a los 0 s, 99% del vídeo; gancho: «SABiAS QUE | UN SOLDADO | DEL NORTE | CRUZO CORRIENDO | LA FRONTERA / LA FRONTERA»
+- Habla: primera palabra a los 0 s, 4.43 palabras/s; 3 primeros s: «¿Sabías que un soldado de Corea del Norte cruzó corriendo la frontera más»
+- Volumen: -8 LUFS, 0 silencios
+
 ## Gancho 0-23.7s · 8/10
 - Técnica: Tráiler '¿Sabías que…?' con desenlace en contador + dos preguntas abiertas en rótulo + 'Esta es la historia real de…'
 - Se ve: Plano frontal de un jeep militar verde con matrícula '2-17' por una carretera de árboles otoñales al atardecer (0.0s), giro de cámara a la rueda (1.8s), corte a los barracones azules de Panmunjom (2.4s), el soldado corriendo junto al jeep (4.2s), contador '40 BALAS' con trazas de disparo (7.2-7.8s), contador '5 LE DIERON' con manchas de sangre en el pecho (8.4-9.0s), el soldado caído tras el muro en picado (10.5-12.9s), garita con el soldado de pie (13.2s), quirófano con cirujanos (16.2s), destello blanco (20.1s) y el soldado presentado entre barracones (21.3s)

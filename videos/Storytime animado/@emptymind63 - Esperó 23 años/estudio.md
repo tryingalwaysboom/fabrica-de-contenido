@@ -8,6 +8,12 @@ Caso real de Félix, el electricista islandés que perdió los dos brazos en 199
 - Duración: 330 s
 - Enlace: https://vm.tiktok.com/YGWntKnuU/
 
+## Medido (exacto)
+- Cortes: 73 (2.21 cada 10 s), primero a los 3.63 s, plano medio 4.46 s
+- Texto en pantalla: primero a los 0 s, 98% del vídeo; gancho: «A este | A este hombre le / pusieron | A este hombre le / pusieron los | dosl brazos | dos brazos de otra / persona, | desde»
+- Habla: primera palabra a los 0 s, 4.12 palabras/s; 3 primeros s: «A este hombre le pusieron los dos brazos de otra persona, desde los»
+- Volumen: -8.3 LUFS, 0 silencios
+
 ## Gancho 0-12s · 8/10
 - Técnica: Tráiler del caso real: desenlace imposible + récord + cifra en contador + coincidencia de fechas + bucle abierto ('lo que le pasa ahora')
 - Se ve: 0,0s: hombre animado SIN brazos (muñones) bajo un foco de quirófano; a 1,2s aparecen los dos brazos y a 1,5s brillan las costuras doradas en los hombros. 3,6s: Tierra girando con la placa 'El primero EN EL MUNDO'. 5,7s: contador de años en amarillo gigante 1998→2002→2009→2016→2021 con placa '23 años DE ESPERA'. 7,2s: móvil 'LLAMADA ENTRANTE HOSPITAL'. 8,4s: dos calendarios 'ENERO 12 1998' y 'ENERO 12 2021' idénticos. 9,6-11,7s: vuelve al hombre, sus brazos se ponen ROJOS con venas y aparece un '?' rojo que crece.

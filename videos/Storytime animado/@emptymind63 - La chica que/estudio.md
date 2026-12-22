@@ -8,6 +8,12 @@ Historia real animada en 3D low-poly de Juliane Koepcke, la chica de 17 años qu
 - Duración: 227 s
 - Enlace: https://vm.tiktok.com/YGWntKcym/
 
+## Medido (exacto)
+- Cortes: 71 (3.13 cada 10 s), primero a los 1.43 s, plano medio 3.15 s
+- Texto en pantalla: primero a los 0 s, 100% del vídeo; gancho: «SABIAS QUE | EN MIL | NOVECIENTOS | SETENTA Y UNO | UNA CHICA | DE DIECISIETE»
+- Habla: primera palabra a los 0 s, 4.43 palabras/s; 3 primeros s: «¿Sabías que en 1971 una chica de 17 años»
+- Volumen: -7.8 LUFS, 0 silencios
+
 ## Gancho 0-10.7s · 9/10
 - Técnica: '¿Sabías que…?' con hazaña imposible + cifra contada en pantalla + desastre visible en el fotograma 0
 - Se ve: Avión de hélice en plena tormenta de noche (0.0s); un rayo cae sobre el ala a 1.5s, el motor se incendia (1.8-2.7s) y el avión se parte a 3.0s; destello blanco (3.3s) y aparece la chica con vestido de flores atada a una fila de tres asientos azules cayendo entre nubes con un contador dorado '944 → 2.913 → 3.000 METROS DE CAÍDA' (4.2-4.8s); la fila cae sobre la selva y entra en las copas (5.1-7.2s), transición de hojas (7.5s) y vista aérea de la selva con el río y el contador '0 → 27 → 87 → 92 PERSONAS A BORDO' (8.7-9.6s), y luego 'SOLO ELLA' con un círculo rojo sobre la selva (10.2-11.7s)

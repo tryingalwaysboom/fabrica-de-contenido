@@ -8,6 +8,12 @@ Leyenda ranchera animada en 2D de 3:48: dos nietos compran por un dólar a un fo
 - Duración: 228 s
 - Enlace: https://vm.tiktok.com/YGWntKcsL/
 
+## Medido (exacto)
+- Cortes: 3 (0.13 cada 10 s), primero a los 10.9 s, plano medio 57 s
+- Texto en pantalla: primero a los 0 s, 99% del vídeo; gancho: «Nunca / LIVESTOCKAUCTION / 00 / 00 / 00 | Nunca compres / LIVESTOCKAUCTION / 00 | Nunca compres el / animal / LIVESTOCK AUCTION | forastero / LIVESTOCK AUCTION | forastero / LIVESTOCK AUCTION / 400 | forastero vende / demasiado / TOCK AUCTION»
+- Habla: primera palabra a los 0 s, 3.24 palabras/s; 3 primeros s: «Nunca compres el animal que un porastero vende demasiado»
+- Volumen: -11.1 LUFS, 0 silencios
+
 ## Gancho 0-10.5s · 7/10
 - Técnica: regla prohibida en imperativo + amenaza diferida
 - Se ve: Plano general del galerón de subasta en penumbra con público de sombreros y el cartel 'LIVESTOCK AUCTION'; a los 2.1s la cámara se acerca al forastero de traje negro, cara blanca y sonrisa fija; a los 3.3s levanta un billete de dólar; a los 8.7s se encienden en rojo los ojos del toro negro que tiene detrás y le sale vapor del hocico.

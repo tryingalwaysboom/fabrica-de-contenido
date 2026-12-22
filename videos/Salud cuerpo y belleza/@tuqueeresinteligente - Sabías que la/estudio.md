@@ -8,6 +8,12 @@ Explicador animado 3D que repasa las posturas para dormir (boca abajo, boca arri
 - Duración: 90 s
 - Enlace: https://vm.tiktok.com/YGWaDdyVE/
 
+## Medido (exacto)
+- Cortes: 0 (0 cada 10 s), primero a los None s, plano medio 90 s
+- Texto en pantalla: primero a los 0 s, 94% del vídeo; gancho: «CUAL | POSICION | CORRECTA | DORMIR»
+- Habla: primera palabra a los 0 s, 3.66 palabras/s; 3 primeros s: «¿Cuál es la posición correcta para dormir? Mucha»
+- Volumen: -14.1 LUFS, 3 silencios
+
 ## Gancho 0-3.3s · 8/10
 - Técnica: Pregunta universal + carrusel de posturas
 - Se ve: Plano cenital de un muñeco en pijama azul que cambia de postura en la cama cada medio segundo (boca arriba, de lado, encogido en bolita, de lado opuesto) con un '?' amarillo que salta alrededor.

@@ -8,6 +8,12 @@ Explicador animado en low-poly 3D de 4 min 16 s que cuenta la historia real del 
 - Duración: 256 s
 - Enlace: https://vm.tiktok.com/YGWntKcTf/
 
+## Medido (exacto)
+- Cortes: 36 (1.41 cada 10 s), primero a los 13.4 s, plano medio 6.92 s
+- Texto en pantalla: primero a los 0 s, 100% del vídeo; gancho: «Sabias | Sabias que durante | Sabias que durante / casi | anos, | anos, Estados | anos, Estados Unidos»
+- Habla: primera palabra a los 0 s, 3.91 palabras/s; 3 primeros s: «¿Sabías que durante casi 60 años, Estados Unidos negó»
+- Volumen: -8.1 LUFS, 0 silencios
+
 ## Gancho 0-13.3s · 8/10
 - Técnica: '¿Sabías que…?' + negación oficial con cifra + mito descartado ('La verdad es todavía más interesante')
 - Se ve: Plano aéreo nocturno de una pista en el desierto con focos de vigilancia barriendo (0-4.5s); la cámara avanza hasta una garita con barrera, camioneta y guardias (4.8-6.9s); zoom a un cartel 'WARNING / RESTRICTED AREA / USE OF DEADLY FORCE AUTHORIZED' que crece hasta llenar la pantalla (7.2-10.2s); vuelta a la carretera con una luz azul cruzando el cielo (10.5-13.2s).

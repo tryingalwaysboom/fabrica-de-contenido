@@ -8,6 +8,12 @@ Caso real de supervivencia narrado en animación 3D low-poly: Harrison Okene, co
 - Duración: 402 s
 - Enlace: https://vm.tiktok.com/YGWntK7Dt/
 
+## Medido (exacto)
+- Cortes: 60 (1.49 cada 10 s), primero a los 2.7 s, plano medio 6.59 s
+- Texto en pantalla: primero a los 0 s, 100% del vídeo; gancho: «ESTE HOMBRE | SOBREVIVIO TRES | SOBREVIVI6 TRES | DIAS EN EL | DEL OCEANO | ENCERRADO»
+- Habla: primera palabra a los 0 s, 4.87 palabras/s; 3 primeros s: «Este hombre sobrevivió tres días en el fondo del océano, encerrado»
+- Volumen: -7.9 LUFS, 0 silencios
+
 ## Gancho 0-18.9s · 9/10
 - Técnica: Resumen-tráiler del caso con tres preguntas abiertas
 - Se ve: Fotograma 0: casco del barco volcado hundiéndose en agua verde con burbujas; 2.7s corte al hombre con el agua al cuello bajo un inodoro invertido en el techo; 6.6-7.5s contador dorado '2 M → 22 M → 30 M BAJO EL MAR' con regla vertical; 9.6s el agua sube hasta la barbilla; 10.8s pasillo oscuro con la mano blanca saliendo de una puerta; 13.5s barco en el fondo con un cuarto iluminado; 15.9s hombre en la cama (anticipa la vuelta a casa)

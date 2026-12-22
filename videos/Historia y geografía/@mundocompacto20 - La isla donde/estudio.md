@@ -8,6 +8,12 @@ Explicador geográfico de 75 s sobre la isla Sable (Nueva Escocia, Canadá): una
 - Duración: 75 s
 - Enlace: https://vm.tiktok.com/YGWaDdmao/
 
+## Medido (exacto)
+- Cortes: 7 (0.93 cada 10 s), primero a los 12.82 s, plano medio 9.38 s
+- Texto en pantalla: primero a los 0.5 s, 84% del vídeo; gancho: «que | isla | medio | oceano Atlantico»
+- Habla: primera palabra a los 0 s, 3.02 palabras/s; 3 primeros s: «¿Sabías que hay una isla en medio del Océano Atlántico,»
+- Volumen: -27.4 LUFS, 4 silencios
+
 ## Gancho 0-5.7s · 6/10
 - Técnica: '¿Sabías que…?' + zoom de mapa a un punto con una imagen imposible (caballos galopando sobre una línea de arena en mitad del mar)
 - Se ve: Zoom desde el mapa satelital del Atlántico Norte (Groenlandia y Canadá arriba, 0.0s) que se hunde hacia el océano hasta una isla fina en forma de arco sobre la que galopan tres caballos 3D (1.2-6.0s)

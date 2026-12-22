@@ -8,6 +8,12 @@ Biografía animada en 3D low-poly de Kevin Mitnick, el hacker más buscado de EE
 - Duración: 284 s
 - Enlace: https://vm.tiktok.com/YGWaDdf77/
 
+## Medido (exacto)
+- Cortes: 55 (1.94 cada 10 s), primero a los 3.37 s, plano medio 5.07 s
+- Texto en pantalla: primero a los 0 s, 100% del vídeo; gancho: «SABiAS | EL HACKER MAS / BUSCADO / QUE ELHACKER | EL HACKER MAS / BUSCADO / MaS BUSCADO | EL HACKER MAS / BUSCADO / DE ESTADOS | UNIDOS CASI | NUNCA»
+- Habla: primera palabra a los 0 s, 4.43 palabras/s; 3 primeros s: «¿Sabías que el hacker más buscado de Estados Unidos casi nunca necesitó»
+- Volumen: -8.2 LUFS, 0 silencios
+
 ## Gancho 0-27.6s · 8/10
 - Técnica: Tráiler con desenlace adelantado + dos bucles abiertos (el error de Navidad y la guerra nuclear silbando)
 - Se ve: Dron nocturno sobre una ciudad que baja hasta una ventana verde iluminada en un edificio de ladrillo (0-3.0 s); corte al cuarto: chico con gafas sentado ante un teléfono y un teclado (3.3 s); descuelga el auricular y el teléfono se vuelve rojo (6.6-6.9 s); arcos de luz que salen de su ventana hacia el rascacielos MOTOROLA y decenas de redes (7.8-11.4 s); persecución de coches patrulla con contador '+2 AÑOS ESCAPANDO DEL FBI' (12.0-12.9 s); mapa de EE. UU. con carnés de conducir que cambian (Kevin D. Mitnick → Eric Weiss → Brian Merrill → '?') (13.2-15.9 s); casa con luces de Navidad y pantalla que pasa de verde a roja: 'la computadora equivocada' (16.2-19.5 s); un hombre de espaldas en una sala roja que se gira (19.8-21.9 s); rótulo 'KEVIN MITNICK / EL HACKER MÁS BUSCADO' (23.1 s); cabina telefónica bajo la lluvia con el horizonte que se tiñe de rojo y luces que suben como misiles (24.3-27.3 s).

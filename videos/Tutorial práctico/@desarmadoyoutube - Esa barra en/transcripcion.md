@@ -1,0 +1,55 @@
+# Audio
+Música: sonido original – Desarmado
+
+Descripción: Esa barra en la caja de los cachorros NO es para sentarse 🐶 Es la barra de protección: cuando la mamá se recarga contra la pared, se recarga en la barra, y abajo queda un hueco donde un cachorro recién nacido no queda aplastado. 🛠️ Armamos la casa de una perrita y sus cachorros desde cero, problema por problema, del primer día a las ocho semanas: la paridera → la lámpara de calor en una esquina → la cama lavable → el agua afuera → la báscula → la barra de protección → el corral → el baño → la papilla → su mundo. 🌡️ Un recién nacido no regula su temperatura: la primera semana necesita unos 30 °C alrededor (Manual Veterinario Merck), y no puede tiritar (GWIC). ⚖️ Se pesan todos los días: en unas dos semanas deben pesar el doble (Royal Canin). 🐾 Las primeras tres semanas su mamá los lame para que hagan pipí (Royal Canin). 🧠 Entre las 3 y las 12 semanas, lo que conocen se vuelve normal (Purdue University). ⚠️ No se separan de su mamá antes de las ocho semanas: en Inglaterra lo prohíbe la ley (Animal Welfare Regulations 2018). Vacunas y desparasitación, siempre con tu veterinario. ¿Tú has tenido cachorros en casa? 👇 📚 Fuentes • Merck Veterinary Manual, Management of the Neonate in Dogs and Cats. • GWIC (Nueva Gales del Sur), Being a Greyhound Breeder: Whelper Handbook. • Purina Pro Club, Whelping box (barra de 3 a 4 pulgadas del piso). • Royal Canin Academy, Intensive care of newborn puppies y Maternal behavior in bitches. • VCA Animal Hospitals, Caring for Newborn Puppies. • Purdue University, Canine Welfare Science: Developmental Stages. • The Animal Welfare (Licensing of Activities Involving Animals) (England) Regulations 2018, Schedule 6. #perros #cachorros #mascotas #bienestaranimal #construccion
+
+- **0.0s** Si la perrita tiene a sus cachorros en una caja de cartón, ya tiene en casa, pero el
+- **4.5s** primer día un cachorro se arrastra lejos de los demás y se sale de la caja, al piso
+- **9.8s** frío.
+- **10.7s** Un recién nacido no puede tiritar, su calor se lo dan su mamá y sus hermanos, así que
+- **15.8s** haces una caja de madera, con paredes que ellos no pueden pasar y que ella brinca
+- **20.0s** sin problema.
+- **21.0s** Esa es la paridera, pero aún juntitos se amontonan y lloran.
+- **25.2s** La primera semana necesitan unos 30 grados.
+- **28.3s** Lo arreglas con una lámpara de calor, alta, sobre una sola esquina.
+- **32.2s** Así cada cachorro se acerca o se aleja y la mamá no se sofoca.
+- **36.3s** Esa es la lámpara, pero la madera es dura, le pones una cobija y un cachorro se mete
+- **41.5s** debajo y ya no encuentra la salida, ahí se puedas fixar.
+- **45.2s** Lo que va es una cama de tela gruesa, bien estirada, que se lava seguido.
+- **49.5s** Esa es la cama lavable, pero la mamá toma mucha agua mientras da leche y si su
+- **54.2s** plato está en la caja, un cachorro se cae adentro y se puede ahogar.
+- **58.0s** Su agua y su comida van afuera, pero ¿cómo sabes si todos comen?
+- **62.3s** A veces el más chiquito se queda sin lugar, así que los pesas cada día en una
+- **66.4s** báscula de cocina.
+- **67.7s** Si uno no subió, lo pones primero a mamar.
+- **70.4s** En unas dos semanas pesan el doble, esa es la báscula.
+- **74.2s** Y la pipí, las primeras tres semanas no pueden solos.
+- **77.5s** Su mamá los lame para que hagan.
+- **79.4s** Ahora sí, tienen todo.
+- **80.9s** Hasta que la mamá se echa junto a la pared y un cachorro queda atrás,
+- **85.2s** entre su espalda y la madera.
+- **86.9s** Por eso, por dentro de la caja, va una barra a unos 10 centímetros del piso.
+- **91.3s** Ella se recarga en la barra y abajo queda un hueco donde el cachorro está a salvo.
+- **95.7s** Esa barra no es para sentarse, es la barra de protección.
+- **99.4s** A los 10 días empiezan a abrir los ojos y los oídos.
+- **102.5s** Y a las tres semanas ya caminan y se salen por encima de la pared.
+- **106.4s** Así que alrededor de la paridera armas un corral para explorar.
+- **109.7s** Ese es el corral.
+- **111.5s** Pero ahora ya hacen pipí solos, donde sea, hasta en su cama.
+- **115.2s** Así que en el corral pones otro piso, de papel, lejos de donde duermen.
+- **119.5s** Solitos aprenden que la cama es para dormir y el papel es su baño.
+- **123.3s** Ese es el baño.
+- **124.8s** Pero a las cuatro semanas la leche ya no les alcanza
+- **127.5s** y su mamá los regaña cuando la muerdan con sus dientitos.
+- **130.6s** Entonces llega su primera comida.
+- **132.9s** Croquetas de cachorro remojadas en un plato plano.
+- **135.7s** Esa es la papilla.
+- **136.9s** Pero entre las tres y las doce semanas lo que conocen se vuelve normal.
+- **141.4s** Si solo conocen este cuarto, de grandes lo nuevo les puede dar miedo.
+- **145.5s** Así que les das juguetes, los cargas, oye en la lavadora y conocen gente.
+- **150.3s** Y el veterinario los desparasita y los vacuna.
+- **152.9s** A las ocho semanas ya comen solos, aguantan el frío y juegan lejos de su mamá.
+- **157.8s** Ya se cuidan solos, antes no se separan de ella.
+- **161.2s** En muchos lugares hasta la ley lo prohíbe.
+- **163.3s** Si vas a tener cachorros, revisa que su caja tenga la barra.
+- **167.2s** Y así, falla por falla, la perrita y sus cachorros ya tienen casa.

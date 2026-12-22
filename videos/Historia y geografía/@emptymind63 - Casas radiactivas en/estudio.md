@@ -8,6 +8,12 @@ Caso real del accidente de cobalto-60 de Ciudad Juárez (1983-84) contado en ani
 - Duración: 257 s
 - Enlace: https://vm.tiktok.com/YGWaDdyWo/
 
+## Medido (exacto)
+- Cortes: 40 (1.56 cada 10 s), primero a los 5.07 s, plano medio 6.27 s
+- Texto en pantalla: primero a los 0 s, 98% del vídeo; gancho: «Sabias | Sabias que en / Mexico | Sabias que en / Mexicg hubo | casas con / 117 | casas con las paredes | radiactivas...»
+- Habla: primera palabra a los 0 s, 3.99 palabras/s; 3 primeros s: «¿Sabías que en México hubo casas con las paredes radiactivas»
+- Volumen: -9.2 LUFS, 0 silencios
+
 ## Gancho 0-13.4s · 9/10
 - Técnica: '¿Sabías que…?' + tráiler con tres bucles abiertos (casas radiactivas, 10 dólares, camión equivocado)
 - Se ve: Cámara a ras de calle en un barrio de casas de colores de Juárez (0.0-1.2s), avanza hasta una casa turquesa (1.5-1.8s), la pared se vuelve transparente (2.1s) y aparece una rejilla verde fosforescente en paredes y techo mientras dentro una familia come en la mesa (2.4-4.8s). Corte a la máquina de radioterapia en una bodega oscura con un foco (5.1-8.1s) y un billete de 10 dólares aparece sobre su cabezal (8.4-9.0s). Corte a un camión rojo de noche en carretera de montaña (9.3-12.6s) que pasa junto a una torre-detector (12.0s).

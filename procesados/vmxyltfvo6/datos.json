@@ -1,0 +1,578 @@
+{
+ "id": "vmxyltfvo6",
+ "url": "https://vm.tiktok.com/YGWaDu4eu/",
+ "tiktok_id": "7719945051111017741",
+ "titulo": "",
+ "cuenta": "@soyundato",
+ "duracion": 37.0,
+ "ancho": 1080,
+ "alto": 1920,
+ "frames": 124,
+ "paso": 0.3,
+ "hojas": [
+  {
+   "file": "hoja-01.jpg",
+   "desde": 0.0,
+   "hasta": 4.5
+  },
+  {
+   "file": "hoja-02.jpg",
+   "desde": 4.8,
+   "hasta": 9.3
+  },
+  {
+   "file": "hoja-03.jpg",
+   "desde": 9.6,
+   "hasta": 14.1
+  },
+  {
+   "file": "hoja-04.jpg",
+   "desde": 14.4,
+   "hasta": 18.9
+  },
+  {
+   "file": "hoja-05.jpg",
+   "desde": 19.2,
+   "hasta": 23.7
+  },
+  {
+   "file": "hoja-06.jpg",
+   "desde": 24.0,
+   "hasta": 28.5
+  },
+  {
+   "file": "hoja-07.jpg",
+   "desde": 28.8,
+   "hasta": 33.3
+  },
+  {
+   "file": "hoja-08.jpg",
+   "desde": 33.6,
+   "hasta": 36.9
+  }
+ ],
+ "portada": "portada.jpg",
+ "medidas": {
+  "cortes": [],
+  "n_cortes": 0,
+  "primer_corte_s": null,
+  "cortes_por_10s": 0.0,
+  "plano_medio_s": 37.0,
+  "plano_mas_largo_s": 37.0,
+  "texto_pantalla": [
+   {
+    "desde": 0.0,
+    "hasta": 0.0,
+    "texto": "Hay un",
+    "zona": "arriba"
+   },
+   {
+    "desde": 0.5,
+    "hasta": 0.5,
+    "texto": "Hay un[ dedo / de",
+    "zona": "arriba"
+   },
+   {
+    "desde": 1.5,
+    "hasta": 1.5,
+    "texto": "que no",
+    "zona": "arriba"
+   },
+   {
+    "desde": 2.0,
+    "hasta": 2.5,
+    "texto": "que no puedes / levantar,",
+    "zona": "arriba"
+   },
+   {
+    "desde": 3.0,
+    "hasta": 3.0,
+    "texto": "y te lo",
+    "zona": "arriba"
+   },
+   {
+    "desde": 3.5,
+    "hasta": 3.5,
+    "texto": "y te lo voy / demostrar.",
+    "zona": "arriba"
+   },
+   {
+    "desde": 4.0,
+    "hasta": 4.0,
+    "texto": "yte lovoy / demostrar.",
+    "zona": "arriba"
+   },
+   {
+    "desde": 4.5,
+    "hasta": 4.5,
+    "texto": "Pon la",
+    "zona": "arriba"
+   },
+   {
+    "desde": 5.0,
+    "hasta": 5.0,
+    "texto": "sobre",
+    "zona": "arriba"
+   },
+   {
+    "desde": 5.5,
+    "hasta": 5.5,
+    "texto": "sobre la mesa.",
+    "zona": "arriba"
+   },
+   {
+    "desde": 6.0,
+    "hasta": 6.0,
+    "texto": "Dobla",
+    "zona": "arriba"
+   },
+   {
+    "desde": 6.5,
+    "hasta": 6.5,
+    "texto": "Dobla el / dedo",
+    "zona": "arriba"
+   },
+   {
+    "desde": 7.0,
+    "hasta": 7.0,
+    "texto": "Dobla el / dedol medio",
+    "zona": "arriba"
+   },
+   {
+    "desde": 7.5,
+    "hasta": 7.5,
+    "texto": "y metelo",
+    "zona": "arriba"
+   },
+   {
+    "desde": 8.0,
+    "hasta": 8.0,
+    "texto": "y metelo / debajo,",
+    "zona": "arriba"
+   },
+   {
+    "desde": 8.5,
+    "hasta": 9.0,
+    "texto": "y metelo / debajo, asi.",
+    "zona": "arriba"
+   },
+   {
+    "desde": 10.0,
+    "hasta": 10.0,
+    "texto": "Levanta",
+    "zona": "arriba"
+   },
+   {
+    "desde": 10.5,
+    "hasta": 11.0,
+    "texto": "Levanta el / pulgar...",
+    "zona": "arriba"
+   },
+   {
+    "desde": 11.5,
+    "hasta": 11.5,
+    "texto": "Levanta el / pulgar... facil.",
+    "zona": "arriba"
+   },
+   {
+    "desde": 12.0,
+    "hasta": 12.0,
+    "texto": "EI",
+    "zona": "arriba"
+   },
+   {
+    "desde": 12.5,
+    "hasta": 12.5,
+    "texto": "Ell indice...",
+    "zona": "arriba"
+   },
+   {
+    "desde": 13.0,
+    "hasta": 13.0,
+    "texto": "El indice... / sin",
+    "zona": "arriba"
+   },
+   {
+    "desde": 13.5,
+    "hasta": 13.5,
+    "texto": "Ell indice... / sin problema.",
+    "zona": "arriba"
+   },
+   {
+    "desde": 14.5,
+    "hasta": 15.0,
+    "texto": "EI menique...",
+    "zona": "arriba"
+   },
+   {
+    "desde": 15.5,
+    "hasta": 15.5,
+    "texto": "E1 menique... / tambien.",
+    "zona": "arriba"
+   },
+   {
+    "desde": 16.0,
+    "hasta": 16.0,
+    "texto": "Ahora",
+    "zona": "arriba"
+   },
+   {
+    "desde": 16.5,
+    "hasta": 17.0,
+    "texto": "Ahora el / anular...",
+    "zona": "arriba"
+   },
+   {
+    "desde": 19.0,
+    "hasta": 19.0,
+    "texto": "Qué pasa?",
+    "zona": "arriba"
+   },
+   {
+    "desde": 19.5,
+    "hasta": 19.5,
+    "texto": "Qué pasa? / eNo",
+    "zona": "arriba"
+   },
+   {
+    "desde": 20.0,
+    "hasta": 20.0,
+    "texto": "Que pasa? / iNo sube?",
+    "zona": "arriba"
+   },
+   {
+    "desde": 20.5,
+    "hasta": 20.5,
+    "texto": "Tu",
+    "zona": "arriba"
+   },
+   {
+    "desde": 21.0,
+    "hasta": 21.0,
+    "texto": "Tu anular",
+    "zona": "arriba"
+   },
+   {
+    "desde": 22.0,
+    "hasta": 22.0,
+    "texto": "un tendon / PRONIO",
+    "zona": "centro"
+   },
+   {
+    "desde": 22.5,
+    "hasta": 22.5,
+    "texto": "para / PROPIO PROPIO",
+    "zona": "centro"
+   },
+   {
+    "desde": 23.0,
+    "hasta": 23.0,
+    "texto": "para estirarse: / PROPIO PROPIO",
+    "zona": "centro"
+   },
+   {
+    "desde": 23.5,
+    "hasta": 23.5,
+    "texto": "PROPIO PROPIO",
+    "zona": "abajo"
+   },
+   {
+    "desde": 24.0,
+    "hasta": 24.0,
+    "texto": "va unido / UNIDOS",
+    "zona": "centro"
+   },
+   {
+    "desde": 24.5,
+    "hasta": 24.5,
+    "texto": "del dedo / UNIDOS",
+    "zona": "centro"
+   },
+   {
+    "desde": 25.0,
+    "hasta": 25.0,
+    "texto": "del dedomedio. / UNIDOS",
+    "zona": "centro"
+   },
+   {
+    "desde": 25.5,
+    "hasta": 25.5,
+    "texto": "UNIDOS",
+    "zona": "abajo"
+   },
+   {
+    "desde": 26.0,
+    "hasta": 26.0,
+    "texto": "Si el dedo / UNIDOS",
+    "zona": "centro"
+   },
+   {
+    "desde": 26.5,
+    "hasta": 26.5,
+    "texto": "Si el dedomedio / esta / UNIDOS",
+    "zona": "centro"
+   },
+   {
+    "desde": 27.0,
+    "hasta": 27.0,
+    "texto": "Si el dedomedio / esta doblado,",
+    "zona": "arriba"
+   },
+   {
+    "desde": 27.5,
+    "hasta": 27.5,
+    "texto": "el tendon",
+    "zona": "arriba"
+   },
+   {
+    "desde": 28.0,
+    "hasta": 28.0,
+    "texto": "el tendon / se bloquea",
+    "zona": "arriba"
+   },
+   {
+    "desde": 28.5,
+    "hasta": 28.5,
+    "texto": "Itendon / se bloquea",
+    "zona": "arriba"
+   },
+   {
+    "desde": 29.0,
+    "hasta": 29.0,
+    "texto": "y el anular",
+    "zona": "arriba"
+   },
+   {
+    "desde": 29.5,
+    "hasta": 29.5,
+    "texto": "y el anular / no",
+    "zona": "arriba"
+   },
+   {
+    "desde": 30.0,
+    "hasta": 30.0,
+    "texto": "y el anular / no puede subir.",
+    "zona": "arriba"
+   },
+   {
+    "desde": 31.0,
+    "hasta": 31.0,
+    "texto": "Tu cuerpo",
+    "zona": "arriba"
+   },
+   {
+    "desde": 31.5,
+    "hasta": 31.5,
+    "texto": "Tu cuerpo / viene asi",
+    "zona": "arriba"
+   },
+   {
+    "desde": 32.0,
+    "hasta": 32.5,
+    "texto": "de fabrica. / DE FABRICA",
+    "zona": "centro"
+   },
+   {
+    "desde": 33.0,
+    "hasta": 33.0,
+    "texto": "que / DE FABRICA",
+    "zona": "centro"
+   },
+   {
+    "desde": 33.5,
+    "hasta": 33.5,
+    "texto": "Y que lo intente / un / DE FABRICA",
+    "zona": "centro"
+   },
+   {
+    "desde": 34.0,
+    "hasta": 34.0,
+    "texto": "que lo intente / un amigo. / DE FABRICA",
+    "zona": "centro"
+   },
+   {
+    "desde": 34.5,
+    "hasta": 34.5,
+    "texto": "Sigueme / DE FABRICA / UN Un Dato Seguir / DATO",
+    "zona": "centro"
+   },
+   {
+    "desde": 35.0,
+    "hasta": 35.0,
+    "texto": "Sigueme para / DE FABRICA / UN Un Dato / DATO",
+    "zona": "centro"
+   },
+   {
+    "desde": 35.5,
+    "hasta": 35.5,
+    "texto": "Sigueme para / mas datos / DE FABRICA / UN Un Dato Siguiendo / DATO",
+    "zona": "centro"
+   },
+   {
+    "desde": 36.0,
+    "hasta": 36.5,
+    "texto": "Sigueme para / mas datos asi. / DE FABRICA / UN Un Dato Siguiendo / DATO",
+    "zona": "centro"
+   }
+  ],
+  "primer_texto_s": 0.0,
+  "texto_gancho": "Hay un | Hay un[ dedo / de | que no | que no puedes / levantar,",
+  "palabras_texto_gancho": 12,
+  "pct_tiempo_con_texto": 89,
+  "habla": {
+   "hay_voz": true,
+   "primera_palabra_s": 0.0,
+   "palabras": 95,
+   "palabras_por_seg": 2.57,
+   "palabras_por_seg_hablando": 3.7,
+   "palabras_primeros_3s": 10,
+   "frase_primeros_3s": "Hay un dedo de tu mano que no puedes levantar."
+  },
+  "volumen": {
+   "integrado_lufs": -16.8,
+   "por_segundo": [
+    -46.2,
+    -16.4,
+    -20.1,
+    -16.6,
+    -21.4,
+    -17.4,
+    -21.6,
+    -15.6,
+    -19.7,
+    -29.9,
+    -17.4,
+    -21.3,
+    -21.8,
+    -20.2,
+    -21.2,
+    -18.6,
+    -18.8,
+    -18.2,
+    -24.0,
+    -19.8,
+    -17.9,
+    -14.7,
+    -16.6,
+    -18.6,
+    -15.8,
+    -21.6,
+    -16.1,
+    -16.3,
+    -16.2,
+    -15.9,
+    -20.1,
+    -17.0,
+    -19.4,
+    -17.0,
+    -16.4,
+    -16.6,
+    -25.3,
+    -34.0
+   ],
+   "silencios": []
+  }
+ },
+ "m": {
+  "vistas": 7000000,
+  "likes": 190200,
+  "coment": 2736,
+  "compart": 47000,
+  "guard": 38419
+ },
+ "audio": {
+  "url": "https://vm.tiktok.com/YGWaDu4eu/",
+  "idioma": "es",
+  "modelo": "small",
+  "texto": "Hay un dedo de tu mano que no puedes levantar. Y te lo voy a demostrar. Pon la mano sobre la mesa. Dobla el dedo medio y mételo debajo. Levante el pulgar, fácil. El índice, sin problema. El meñique, también. Ahora el anular. ¿Qué pasa? ¿No sube? Tu anular no tiene un tendón propio para estirarse. Va unido al del dedo medio. Si el dedo medio está doblado, el tendón se bloquea y el anular no puede subir. Tu cuerpo viene así de fábrica. Y que lo intente un amigo. Sígueme para más datos así.",
+  "segmentos": [
+   {
+    "inicio": 0.0,
+    "fin": 2.8,
+    "texto": "Hay un dedo de tu mano que no puedes levantar."
+   },
+   {
+    "inicio": 3.0,
+    "fin": 4.1,
+    "texto": "Y te lo voy a demostrar."
+   },
+   {
+    "inicio": 4.5,
+    "fin": 5.8,
+    "texto": "Pon la mano sobre la mesa."
+   },
+   {
+    "inicio": 6.3,
+    "fin": 8.4,
+    "texto": "Dobla el dedo medio y mételo debajo."
+   },
+   {
+    "inicio": 9.9,
+    "fin": 11.7,
+    "texto": "Levante el pulgar, fácil."
+   },
+   {
+    "inicio": 12.3,
+    "fin": 13.8,
+    "texto": "El índice, sin problema."
+   },
+   {
+    "inicio": 14.4,
+    "fin": 15.6,
+    "texto": "El meñique, también."
+   },
+   {
+    "inicio": 16.3,
+    "fin": 17.1,
+    "texto": "Ahora el anular."
+   },
+   {
+    "inicio": 18.8,
+    "fin": 19.3,
+    "texto": "¿Qué pasa?"
+   },
+   {
+    "inicio": 19.7,
+    "fin": 20.2,
+    "texto": "¿No sube?"
+   },
+   {
+    "inicio": 20.6,
+    "fin": 23.4,
+    "texto": "Tu anular no tiene un tendón propio para estirarse."
+   },
+   {
+    "inicio": 23.7,
+    "fin": 25.3,
+    "texto": "Va unido al del dedo medio."
+   },
+   {
+    "inicio": 25.8,
+    "fin": 29.1,
+    "texto": "Si el dedo medio está doblado, el tendón se bloquea y el"
+   },
+   {
+    "inicio": 29.1,
+    "fin": 30.4,
+    "texto": "anular no puede subir."
+   },
+   {
+    "inicio": 30.8,
+    "fin": 32.7,
+    "texto": "Tu cuerpo viene así de fábrica."
+   },
+   {
+    "inicio": 33.0,
+    "fin": 34.1,
+    "texto": "Y que lo intente un amigo."
+   },
+   {
+    "inicio": 34.6,
+    "fin": 36.1,
+    "texto": "Sígueme para más datos así."
+   }
+  ],
+  "descripcion": "",
+  "musica": "sonido original - Un Dato – Un Dato"
+ }
+}

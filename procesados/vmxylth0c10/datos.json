@@ -1,0 +1,909 @@
+{
+ "id": "vmxylth0c10",
+ "url": "https://vm.tiktok.com/YGWaDugBx/",
+ "tiktok_id": "7711012880782609696",
+ "titulo": "Con todo el mundo tienes paciencia, pero tus padres abren la boca y algo se te enciende por dentro. No es que seas un mal hijo. Muchas veces es una re",
+ "cuenta": "@psicologo_nicolassalcedo",
+ "duracion": 61.0,
+ "ancho": 1080,
+ "alto": 1920,
+ "frames": 205,
+ "paso": 0.3,
+ "hojas": [
+  {
+   "file": "hoja-01.jpg",
+   "desde": 0.0,
+   "hasta": 4.5
+  },
+  {
+   "file": "hoja-02.jpg",
+   "desde": 4.8,
+   "hasta": 9.3
+  },
+  {
+   "file": "hoja-03.jpg",
+   "desde": 9.6,
+   "hasta": 14.1
+  },
+  {
+   "file": "hoja-04.jpg",
+   "desde": 14.4,
+   "hasta": 18.9
+  },
+  {
+   "file": "hoja-05.jpg",
+   "desde": 19.2,
+   "hasta": 23.7
+  },
+  {
+   "file": "hoja-06.jpg",
+   "desde": 24.0,
+   "hasta": 28.5
+  },
+  {
+   "file": "hoja-07.jpg",
+   "desde": 28.8,
+   "hasta": 33.3
+  },
+  {
+   "file": "hoja-08.jpg",
+   "desde": 33.6,
+   "hasta": 38.1
+  },
+  {
+   "file": "hoja-09.jpg",
+   "desde": 38.4,
+   "hasta": 42.9
+  },
+  {
+   "file": "hoja-10.jpg",
+   "desde": 43.2,
+   "hasta": 47.7
+  },
+  {
+   "file": "hoja-11.jpg",
+   "desde": 48.0,
+   "hasta": 52.5
+  },
+  {
+   "file": "hoja-12.jpg",
+   "desde": 52.8,
+   "hasta": 57.3
+  },
+  {
+   "file": "hoja-13.jpg",
+   "desde": 57.6,
+   "hasta": 61.2
+  }
+ ],
+ "portada": "portada.jpg",
+ "medidas": {
+  "cortes": [],
+  "n_cortes": 0,
+  "primer_corte_s": null,
+  "cortes_por_10s": 0.0,
+  "plano_medio_s": 61.0,
+  "plano_mas_largo_s": 61.0,
+  "texto_pantalla": [
+   {
+    "desde": 0.0,
+    "hasta": 0.0,
+    "texto": "&Te has dado",
+    "zona": "arriba"
+   },
+   {
+    "desde": 0.5,
+    "hasta": 0.5,
+    "texto": "&Te has dado cuenta / de",
+    "zona": "arriba"
+   },
+   {
+    "desde": 1.0,
+    "hasta": 1.0,
+    "texto": "tienes",
+    "zona": "arriba"
+   },
+   {
+    "desde": 1.5,
+    "hasta": 1.5,
+    "texto": "tienes paciencia",
+    "zona": "arriba"
+   },
+   {
+    "desde": 2.0,
+    "hasta": 2.0,
+    "texto": "tienes paciencia con / casi",
+    "zona": "arriba"
+   },
+   {
+    "desde": 2.5,
+    "hasta": 2.5,
+    "texto": "tienes paciencia con / casi todo",
+    "zona": "arriba"
+   },
+   {
+    "desde": 3.0,
+    "hasta": 3.0,
+    "texto": "el mundo,",
+    "zona": "arriba"
+   },
+   {
+    "desde": 3.5,
+    "hasta": 3.5,
+    "texto": "pero en",
+    "zona": "arriba"
+   },
+   {
+    "desde": 4.0,
+    "hasta": 4.0,
+    "texto": "pero en cuanto hablan",
+    "zona": "arriba"
+   },
+   {
+    "desde": 4.5,
+    "hasta": 4.5,
+    "texto": "padres,",
+    "zona": "arriba"
+   },
+   {
+    "desde": 5.0,
+    "hasta": 5.0,
+    "texto": "padres, / EOtra vez con eso?",
+    "zona": "arriba"
+   },
+   {
+    "desde": 5.5,
+    "hasta": 5.5,
+    "texto": "padres, la irritaci6n / EOtra vez con eso?",
+    "zona": "arriba"
+   },
+   {
+    "desde": 6.0,
+    "hasta": 6.0,
+    "texto": "padres, la irritacion te / sube / EOtravezcon eso?",
+    "zona": "arriba"
+   },
+   {
+    "desde": 6.5,
+    "hasta": 6.5,
+    "texto": "de la nada? / EOtra vez con eso?",
+    "zona": "arriba"
+   },
+   {
+    "desde": 7.0,
+    "hasta": 7.0,
+    "texto": "Eso / LOtra vez con eso?",
+    "zona": "arriba"
+   },
+   {
+    "desde": 7.5,
+    "hasta": 7.5,
+    "texto": "Eso no te convierte",
+    "zona": "arriba"
+   },
+   {
+    "desde": 8.0,
+    "hasta": 8.0,
+    "texto": "Eso no te convierte en / un",
+    "zona": "arriba"
+   },
+   {
+    "desde": 8.5,
+    "hasta": 9.0,
+    "texto": "desagradecido / Desagradecido",
+    "zona": "arriba"
+   },
+   {
+    "desde": 9.5,
+    "hasta": 9.5,
+    "texto": "desagradecido ni en un / mal / raaeciao / Mal hijo",
+    "zona": "arriba"
+   },
+   {
+    "desde": 10.0,
+    "hasta": 10.0,
+    "texto": "Lo / graueciau",
+    "zona": "arriba"
+   },
+   {
+    "desde": 10.5,
+    "hasta": 10.5,
+    "texto": "Lo que te pasa",
+    "zona": "arriba"
+   },
+   {
+    "desde": 11.0,
+    "hasta": 11.0,
+    "texto": "Lo que te pasa es",
+    "zona": "arriba"
+   },
+   {
+    "desde": 11.5,
+    "hasta": 11.5,
+    "texto": "respuesta / raaeciao",
+    "zona": "arriba"
+   },
+   {
+    "desde": 12.0,
+    "hasta": 12.0,
+    "texto": "respuesta de estres. / Hombros arriba",
+    "zona": "centro"
+   },
+   {
+    "desde": 12.5,
+    "hasta": 12.5,
+    "texto": "respuesta de estres. / Hombros arriba / Respiracion corta",
+    "zona": "centro"
+   },
+   {
+    "desde": 13.0,
+    "hasta": 13.0,
+    "texto": "En muchas",
+    "zona": "arriba"
+   },
+   {
+    "desde": 13.5,
+    "hasta": 13.5,
+    "texto": "En muchas personas",
+    "zona": "arriba"
+   },
+   {
+    "desde": 14.5,
+    "hasta": 14.5,
+    "texto": "haber crecido",
+    "zona": "arriba"
+   },
+   {
+    "desde": 15.0,
+    "hasta": 15.0,
+    "texto": "haber crecido anos",
+    "zona": "arriba"
+   },
+   {
+    "desde": 15.5,
+    "hasta": 15.5,
+    "texto": "familia",
+    "zona": "arriba"
+   },
+   {
+    "desde": 16.0,
+    "hasta": 16.0,
+    "texto": "familia donde",
+    "zona": "arriba"
+   },
+   {
+    "desde": 16.5,
+    "hasta": 17.0,
+    "texto": "familia donde lo que / sentias / No es para tanto.",
+    "zona": "arriba"
+   },
+   {
+    "desde": 17.5,
+    "hasta": 17.5,
+    "texto": "no contaba. / No es para tanto.",
+    "zona": "arriba"
+   },
+   {
+    "desde": 18.0,
+    "hasta": 18.0,
+    "texto": "Cuando / para tanto.",
+    "zona": "arriba"
+   },
+   {
+    "desde": 18.5,
+    "hasta": 18.5,
+    "texto": "Cuando tu sistema",
+    "zona": "arriba"
+   },
+   {
+    "desde": 19.0,
+    "hasta": 19.0,
+    "texto": "Cuando tu sistema / nervioso",
+    "zona": "arriba"
+   },
+   {
+    "desde": 19.5,
+    "hasta": 19.5,
+    "texto": "aprendido",
+    "zona": "arriba"
+   },
+   {
+    "desde": 20.0,
+    "hasta": 20.0,
+    "texto": "aprendido a esperar",
+    "zona": "arriba"
+   },
+   {
+    "desde": 20.5,
+    "hasta": 20.5,
+    "texto": "aprendido a esperar / criticas / Siempre igual.",
+    "zona": "arriba"
+   },
+   {
+    "desde": 21.0,
+    "hasta": 21.5,
+    "texto": "conflicto, / Siempre igual. / EOtra vez?",
+    "zona": "arriba"
+   },
+   {
+    "desde": 22.0,
+    "hasta": 22.0,
+    "texto": "conflicto, hasta / Siempre igual. / EOtra vez?",
+    "zona": "arriba"
+   },
+   {
+    "desde": 22.5,
+    "hasta": 22.5,
+    "texto": "conversacion / Siempre igual. / Otra vez?",
+    "zona": "arriba"
+   },
+   {
+    "desde": 23.0,
+    "hasta": 23.0,
+    "texto": "conversacion normal / EHas comido?",
+    "zona": "arriba"
+   },
+   {
+    "desde": 23.5,
+    "hasta": 23.5,
+    "texto": "conversacion normal te / EHascomido?",
+    "zona": "arriba"
+   },
+   {
+    "desde": 24.0,
+    "hasta": 24.5,
+    "texto": "tension. / EHas comido?",
+    "zona": "arriba"
+   },
+   {
+    "desde": 25.0,
+    "hasta": 25.0,
+    "texto": "No son / EHas comido?",
+    "zona": "arriba"
+   },
+   {
+    "desde": 25.5,
+    "hasta": 25.5,
+    "texto": "No son las palabras / EHas comido?",
+    "zona": "centro"
+   },
+   {
+    "desde": 26.0,
+    "hasta": 26.5,
+    "texto": "dicen. / EHas comido?",
+    "zona": "centro"
+   },
+   {
+    "desde": 27.0,
+    "hasta": 27.0,
+    "texto": "Es la historia / EHas comido?",
+    "zona": "centro"
+   },
+   {
+    "desde": 27.5,
+    "hasta": 27.5,
+    "texto": "Es la historia que / EHas comido?",
+    "zona": "arriba"
+   },
+   {
+    "desde": 28.0,
+    "hasta": 28.0,
+    "texto": "Es la historia que hay / detras. / EHas comido?",
+    "zona": "arriba"
+   },
+   {
+    "desde": 28.5,
+    "hasta": 28.5,
+    "texto": "A mis",
+    "zona": "arriba"
+   },
+   {
+    "desde": 29.0,
+    "hasta": 29.0,
+    "texto": "A mis pacientes",
+    "zona": "arriba"
+   },
+   {
+    "desde": 29.5,
+    "hasta": 29.5,
+    "texto": "A mis pacientes / muchas veces",
+    "zona": "arriba"
+   },
+   {
+    "desde": 30.0,
+    "hasta": 30.0,
+    "texto": "les digo",
+    "zona": "arriba"
+   },
+   {
+    "desde": 30.5,
+    "hasta": 30.5,
+    "texto": "les digo que,",
+    "zona": "arriba"
+   },
+   {
+    "desde": 31.0,
+    "hasta": 31.0,
+    "texto": "les digo que, cuando / hablas",
+    "zona": "arriba"
+   },
+   {
+    "desde": 31.5,
+    "hasta": 32.0,
+    "texto": "con tus padres,",
+    "zona": "arriba"
+   },
+   {
+    "desde": 32.5,
+    "hasta": 33.0,
+    "texto": "habitacion",
+    "zona": "arriba"
+   },
+   {
+    "desde": 33.5,
+    "hasta": 33.5,
+    "texto": "habitacion hay mas",
+    "zona": "arriba"
+   },
+   {
+    "desde": 34.0,
+    "hasta": 34.0,
+    "texto": "version",
+    "zona": "arriba"
+   },
+   {
+    "desde": 34.5,
+    "hasta": 35.0,
+    "texto": "version de ti.",
+    "zona": "arriba"
+   },
+   {
+    "desde": 35.5,
+    "hasta": 35.5,
+    "texto": "Esta el adulto / Hoy",
+    "zona": "arriba"
+   },
+   {
+    "desde": 36.0,
+    "hasta": 36.0,
+    "texto": "Esta el adulto que eres / Hoy",
+    "zona": "arriba"
+   },
+   {
+    "desde": 36.5,
+    "hasta": 36.5,
+    "texto": "Esta el adulto que eres / hoy, / Hoy",
+    "zona": "arriba"
+   },
+   {
+    "desde": 37.0,
+    "hasta": 37.0,
+    "texto": "sentado ahi, / Hoy",
+    "zona": "arriba"
+   },
+   {
+    "desde": 37.5,
+    "hasta": 37.5,
+    "texto": "sentado ahi, / Hoy / Li",
+    "zona": "centro"
+   },
+   {
+    "desde": 38.0,
+    "hasta": 38.0,
+    "texto": "sentado ahi, y una / parte / Hoy",
+    "zona": "arriba"
+   },
+   {
+    "desde": 38.5,
+    "hasta": 38.5,
+    "texto": "pequena / De nino / 11",
+    "zona": "centro"
+   },
+   {
+    "desde": 39.0,
+    "hasta": 39.0,
+    "texto": "pequena de / De nino",
+    "zona": "arriba"
+   },
+   {
+    "desde": 39.5,
+    "hasta": 40.0,
+    "texto": "pequena de ti que / recuerda / De nino",
+    "zona": "arriba"
+   },
+   {
+    "desde": 40.5,
+    "hasta": 40.5,
+    "texto": "como se / De nino",
+    "zona": "arriba"
+   },
+   {
+    "desde": 41.0,
+    "hasta": 41.0,
+    "texto": "como se sentian esas / No es para tanto. / De nino",
+    "zona": "arriba"
+   },
+   {
+    "desde": 41.5,
+    "hasta": 42.0,
+    "texto": "conversaciones. / No es para tanto. / De nino",
+    "zona": "arriba"
+   },
+   {
+    "desde": 42.5,
+    "hasta": 42.5,
+    "texto": "a veces / Y el trabajo, que?",
+    "zona": "arriba"
+   },
+   {
+    "desde": 43.0,
+    "hasta": 43.0,
+    "texto": "a veces esa / Y el trabajo, que?",
+    "zona": "arriba"
+   },
+   {
+    "desde": 43.5,
+    "hasta": 43.5,
+    "texto": "a veces esa parte / reacciona / Y el trabajo, que?",
+    "zona": "arriba"
+   },
+   {
+    "desde": 44.0,
+    "hasta": 44.0,
+    "texto": "antes / Y el trabajo, que?",
+    "zona": "arriba"
+   },
+   {
+    "desde": 44.5,
+    "hasta": 44.5,
+    "texto": "antes de / Y el trabajo, qué?",
+    "zona": "arriba"
+   },
+   {
+    "desde": 45.0,
+    "hasta": 45.0,
+    "texto": "antes de que te de / tiempo / Y el trabajo, que?",
+    "zona": "arriba"
+   },
+   {
+    "desde": 45.5,
+    "hasta": 45.5,
+    "texto": "a pensar. / Y el trabajo, que?",
+    "zona": "arriba"
+   },
+   {
+    "desde": 46.0,
+    "hasta": 46.0,
+    "texto": "Asi",
+    "zona": "arriba"
+   },
+   {
+    "desde": 46.5,
+    "hasta": 46.5,
+    "texto": "Asi que,",
+    "zona": "arriba"
+   },
+   {
+    "desde": 47.0,
+    "hasta": 47.0,
+    "texto": "Asi que, cuando notes",
+    "zona": "arriba"
+   },
+   {
+    "desde": 47.5,
+    "hasta": 48.0,
+    "texto": "irritas,",
+    "zona": "arriba"
+   },
+   {
+    "desde": 48.5,
+    "hasta": 48.5,
+    "texto": "irritas, ten curiosidad",
+    "zona": "arriba"
+   },
+   {
+    "desde": 49.0,
+    "hasta": 49.0,
+    "texto": "irritas, ten curiosidad / por",
+    "zona": "arriba"
+   },
+   {
+    "desde": 49.5,
+    "hasta": 49.5,
+    "texto": "que estas",
+    "zona": "arriba"
+   },
+   {
+    "desde": 50.0,
+    "hasta": 50.0,
+    "texto": "que estas protegiendo.",
+    "zona": "arriba"
+   },
+   {
+    "desde": 50.5,
+    "hasta": 50.5,
+    "texto": "Quiza",
+    "zona": "arriba"
+   },
+   {
+    "desde": 51.0,
+    "hasta": 51.5,
+    "texto": "Quiza tu dignidad, / Tu dignidad",
+    "zona": "arriba"
+   },
+   {
+    "desde": 52.0,
+    "hasta": 52.0,
+    "texto": "Quiza tu dignidad, tus / Tu dignidad / Tus limites",
+    "zona": "arriba"
+   },
+   {
+    "desde": 52.5,
+    "hasta": 52.5,
+    "texto": "limites, / Tu dignidad / Tus limites",
+    "zona": "arriba"
+   },
+   {
+    "desde": 53.0,
+    "hasta": 53.0,
+    "texto": "limites, 0 / Tu dignidad / Tus limites",
+    "zona": "arriba"
+   },
+   {
+    "desde": 53.5,
+    "hasta": 53.5,
+    "texto": "limites, o la necesidad / Tu dignidad / Tus limites",
+    "zona": "arriba"
+   },
+   {
+    "desde": 54.0,
+    "hasta": 54.0,
+    "texto": "sentirte / Tu dignidad / Tus limites",
+    "zona": "arriba"
+   },
+   {
+    "desde": 54.5,
+    "hasta": 54.5,
+    "texto": "sentirte por / Tu dignidad / Tus limites",
+    "zona": "arriba"
+   },
+   {
+    "desde": 55.0,
+    "hasta": 55.5,
+    "texto": "sentirte por fin / escuchado. / Tu dignidad / Tus limites / Ser escuchado",
+    "zona": "arriba"
+   },
+   {
+    "desde": 56.0,
+    "hasta": 56.5,
+    "texto": "Cuando lo entiendes,",
+    "zona": "arriba"
+   },
+   {
+    "desde": 57.0,
+    "hasta": 57.0,
+    "texto": "Cuando lo entiendes, / tienes",
+    "zona": "arriba"
+   },
+   {
+    "desde": 57.5,
+    "hasta": 57.5,
+    "texto": "mas espacio",
+    "zona": "arriba"
+   },
+   {
+    "desde": 58.0,
+    "hasta": 58.0,
+    "texto": "mas espacio para / elegir",
+    "zona": "arriba"
+   },
+   {
+    "desde": 58.5,
+    "hasta": 58.5,
+    "texto": "mas espacio para / elegir como / Si,mama. Gracias.",
+    "zona": "arriba"
+   },
+   {
+    "desde": 59.0,
+    "hasta": 59.0,
+    "texto": "responder. / Si, mama. Gracias.",
+    "zona": "arriba"
+   },
+   {
+    "desde": 59.5,
+    "hasta": 59.5,
+    "texto": "Espero / Si, mama. Gracias.",
+    "zona": "arriba"
+   },
+   {
+    "desde": 60.0,
+    "hasta": 61.0,
+    "texto": "Espero que te ayude. / Si, mama. Gracias.",
+    "zona": "arriba"
+   }
+  ],
+  "primer_texto_s": 0.0,
+  "texto_gancho": "&Te has dado | &Te has dado cuenta / de | tienes | tienes paciencia | tienes paciencia con / casi | tienes paciencia con / casi todo",
+  "palabras_texto_gancho": 20,
+  "pct_tiempo_con_texto": 100,
+  "habla": {
+   "hay_voz": true,
+   "primera_palabra_s": 0.0,
+   "palabras": 197,
+   "palabras_por_seg": 3.23,
+   "palabras_por_seg_hablando": 3.7,
+   "palabras_primeros_3s": 13,
+   "frase_primeros_3s": "Te has dado cuenta de que tienes paciencia con casi todo el mundo,"
+  },
+  "volumen": {
+   "integrado_lufs": -20.4,
+   "por_segundo": [
+    -48.9,
+    -20.0,
+    -21.0,
+    -21.3,
+    -19.3,
+    -22.3,
+    -19.1,
+    -21.2,
+    -18.6,
+    -18.2,
+    -22.3,
+    -22.2,
+    -29.6,
+    -19.2,
+    -19.2,
+    -19.5,
+    -21.1,
+    -24.2,
+    -22.2,
+    -18.5,
+    -21.2,
+    -23.8,
+    -21.8,
+    -19.7,
+    -31.3,
+    -19.5,
+    -29.5,
+    -22.1,
+    -25.4,
+    -18.7,
+    -21.0,
+    -20.2,
+    -22.6,
+    -20.1,
+    -29.6,
+    -28.3,
+    -22.8,
+    -23.6,
+    -21.0,
+    -22.3,
+    -21.6,
+    -24.7,
+    -24.6,
+    -20.5,
+    -20.6,
+    -25.8,
+    -20.6,
+    -19.7,
+    -22.0,
+    -22.7,
+    -28.8,
+    -20.4,
+    -24.1,
+    -21.5,
+    -22.8,
+    -25.2,
+    -20.2,
+    -19.9,
+    -21.6,
+    -29.3,
+    -34.0,
+    -104.2
+   ],
+   "silencios": [
+    {
+     "desde": 12.4,
+     "hasta": 12.9
+    },
+    {
+     "desde": 24.5,
+     "hasta": 25.0
+    },
+    {
+     "desde": 26.4,
+     "hasta": 26.8
+    },
+    {
+     "desde": 34.6,
+     "hasta": 35.2
+    },
+    {
+     "desde": 37.2,
+     "hasta": 37.6
+    },
+    {
+     "desde": 60.4,
+     "hasta": 61.6
+    }
+   ]
+  }
+ },
+ "m": {
+  "vistas": 10900000,
+  "likes": 2100000,
+  "coment": 5840,
+  "compart": 158200,
+  "guard": 321636
+ },
+ "audio": {
+  "url": "https://vm.tiktok.com/YGWaDugBx/",
+  "idioma": "es",
+  "modelo": "small",
+  "texto": "Te has dado cuenta de que tienes paciencia con casi todo el mundo, pero en cuanto hablan tus padres, la irritación te sube de la nada? Eso no te convierte en un desagradecido ni en un mal hijo. Lo que te pasa es una respuesta de estrés. En muchas personas viene de haber crecido años en una familia donde lo que sentías no contaba. Cuando tu sistema nervioso ha aprendido a esperar críticas o conflicto, hasta una conversación normal te pone en tensión. No son las palabras que te dicen, es la historia que hay detrás. A mis pacientes muchas veces les digo que cuando hablas con tus padres, en esa habitación hay más de una versión de ti. Está el adulto que eres hoy, sentado ahí. Y una parte más pequeña de ti que recuerda cómo se sentía en esas conversaciones. Y a veces esa parte reacciona antes de que te dé tiempo a pensar. Así que cuando notes que te irritas, ten curiosidad por lo que estás protegiendo. Quizá tu dignidad, tus límites o la necesidad de sentirte por fin escuchado. Cuando lo entiendes, tienes más espacio para elegir cómo responder. Espero que te ayude.",
+  "segmentos": [
+   {
+    "inicio": 0.0,
+    "fin": 4.4,
+    "texto": "Te has dado cuenta de que tienes paciencia con casi todo el mundo, pero en cuanto hablan"
+   },
+   {
+    "inicio": 4.4,
+    "fin": 9.4,
+    "texto": "tus padres, la irritación te sube de la nada? Eso no te convierte en un desagradecido ni"
+   },
+   {
+    "inicio": 9.4,
+    "fin": 14.3,
+    "texto": "en un mal hijo. Lo que te pasa es una respuesta de estrés. En muchas personas viene de haber"
+   },
+   {
+    "inicio": 14.3,
+    "fin": 19.6,
+    "texto": "crecido años en una familia donde lo que sentías no contaba. Cuando tu sistema nervioso ha"
+   },
+   {
+    "inicio": 19.6,
+    "fin": 24.1,
+    "texto": "aprendido a esperar críticas o conflicto, hasta una conversación normal te pone en"
+   },
+   {
+    "inicio": 24.1,
+    "fin": 29.1,
+    "texto": "tensión. No son las palabras que te dicen, es la historia que hay detrás. A mis pacientes"
+   },
+   {
+    "inicio": 29.1,
+    "fin": 34.2,
+    "texto": "muchas veces les digo que cuando hablas con tus padres, en esa habitación hay más de una versión"
+   },
+   {
+    "inicio": 34.2,
+    "fin": 40.0,
+    "texto": "de ti. Está el adulto que eres hoy, sentado ahí. Y una parte más pequeña de ti que recuerda"
+   },
+   {
+    "inicio": 40.0,
+    "fin": 45.0,
+    "texto": "cómo se sentía en esas conversaciones. Y a veces esa parte reacciona antes de que te dé"
+   },
+   {
+    "inicio": 45.0,
+    "fin": 50.3,
+    "texto": "tiempo a pensar. Así que cuando notes que te irritas, ten curiosidad por lo que estás protegiendo."
+   },
+   {
+    "inicio": 50.6,
+    "fin": 56.2,
+    "texto": "Quizá tu dignidad, tus límites o la necesidad de sentirte por fin escuchado. Cuando lo"
+   },
+   {
+    "inicio": 56.2,
+    "fin": 60.5,
+    "texto": "entiendes, tienes más espacio para elegir cómo responder. Espero que te ayude."
+   }
+  ],
+  "descripcion": "Con todo el mundo tienes paciencia, pero tus padres abren la boca y algo se te enciende por dentro. No es que seas un mal hijo. Muchas veces es una respuesta de estrés aprendida durante años: en esa conversación no está solo el adulto que eres hoy, también la parte de ti que recuerda cómo se sentían antes esas charlas. La próxima vez que lo notes, pregúntate qué estás protegiendo: tu dignidad, tus límites o la necesidad de sentirte escuchado.",
+  "musica": "original sound – Psicólogo Nicolás Salcedo 🧠"
+ }
+}

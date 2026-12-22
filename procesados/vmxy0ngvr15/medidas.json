@@ -1,0 +1,1179 @@
+{
+ "cortes": [
+  10.97,
+  14.08,
+  25.37,
+  36.88,
+  40.08,
+  49.28,
+  58.77,
+  64.13,
+  69.33,
+  83.28,
+  90.17
+ ],
+ "n_cortes": 11,
+ "primer_corte_s": 10.97,
+ "cortes_por_10s": 1.17,
+ "plano_medio_s": 7.83,
+ "plano_mas_largo_s": 13.95,
+ "texto_pantalla": [
+  {
+   "desde": 0.0,
+   "hasta": 0.0,
+   "texto": "POR QUE NO / Short",
+   "zona": "centro"
+  },
+  {
+   "desde": 0.5,
+   "hasta": 0.5,
+   "texto": ":POR QUE NO / COMEMOS / Date'\" / Short",
+   "zona": "centro"
+  },
+  {
+   "desde": 1.0,
+   "hasta": 1.0,
+   "texto": "POR QUE NO / COMEMOS / HUEVOS DE / Date",
+   "zona": "arriba"
+  },
+  {
+   "desde": 1.5,
+   "hasta": 1.5,
+   "texto": "PATO, / OuS Date'",
+   "zona": "centro"
+  },
+  {
+   "desde": 2.0,
+   "hasta": 2.0,
+   "texto": "PATO, SI UN PATO / ous Dates",
+   "zona": "centro"
+  },
+  {
+   "desde": 2.5,
+   "hasta": 2.5,
+   "texto": "PATO, SI UN PATO / PONE TANTOS / ous Dates",
+   "zona": "centro"
+  },
+  {
+   "desde": 3.0,
+   "hasta": 3.0,
+   "texto": "COMO / Dates",
+   "zona": "centro"
+  },
+  {
+   "desde": 3.5,
+   "hasta": 3.5,
+   "texto": "COMO UNA / GALLINA? / Dates",
+   "zona": "centro"
+  },
+  {
+   "desde": 4.0,
+   "hasta": 4.0,
+   "texto": "COMO UNA / GALLINA? / OuS Dates",
+   "zona": "centro"
+  },
+  {
+   "desde": 4.5,
+   "hasta": 4.5,
+   "texto": "UN PATO / Dates",
+   "zona": "centro"
+  },
+  {
+   "desde": 5.0,
+   "hasta": 5.0,
+   "texto": "UN PATO / PONEDOR",
+   "zona": "arriba"
+  },
+  {
+   "desde": 5.5,
+   "hasta": 5.5,
+   "texto": "UN PATO / PONEDORPASA DE",
+   "zona": "arriba"
+  },
+  {
+   "desde": 6.0,
+   "hasta": 6.0,
+   "texto": "TRESCIENTOS / 204 /ANO",
+   "zona": "arriba"
+  },
+  {
+   "desde": 6.5,
+   "hasta": 6.5,
+   "texto": "TRESCIENTOS / HUEVOS / 300 /ANO",
+   "zona": "arriba"
+  },
+  {
+   "desde": 7.0,
+   "hasta": 7.5,
+   "texto": "TRESCIENTOS / HUEVOS AL ANO. / 300 /ANO",
+   "zona": "arriba"
+  },
+  {
+   "desde": 8.0,
+   "hasta": 8.0,
+   "texto": "IGUAL / 300 /ANO 133 /ANO",
+   "zona": "arriba"
+  },
+  {
+   "desde": 8.5,
+   "hasta": 8.5,
+   "texto": "IGUAL O MAS / 300+ /ANO 280 / /ANO",
+   "zona": "centro"
+  },
+  {
+   "desde": 9.0,
+   "hasta": 9.5,
+   "texto": "IGUAL O MAS QUE / UNA GALLINA. / 300+ /ANO 300 /ANO",
+   "zona": "arriba"
+  },
+  {
+   "desde": 10.0,
+   "hasta": 10.0,
+   "texto": "Y AUN / 300+ /ANO 300 /ANO",
+   "zona": "arriba"
+  },
+  {
+   "desde": 10.5,
+   "hasta": 10.5,
+   "texto": "Y AUN ASi, / 300+ /ANO 300 /ANO",
+   "zona": "arriba"
+  },
+  {
+   "desde": 11.0,
+   "hasta": 11.0,
+   "texto": "Y aUN ASi, En TU / SUPER / GALLINA GALLINA GALLINA / GALLINA PATO GALLINA / GALLINA GALLINA GALLINA / GALLINA GALLINA GALLINA",
+   "zona": "centro"
+  },
+  {
+   "desde": 11.5,
+   "hasta": 11.5,
+   "texto": "NO HAY / GALLINA GALLINA GALLINA / GALLINA PATO GALLINA / GALLINA GALLINA GALLINA / GALLINA GALLINA GALLINA",
+   "zona": "centro"
+  },
+  {
+   "desde": 12.0,
+   "hasta": 12.0,
+   "texto": "NO HAY NI / GALLINA GALLINA GALLINA / GALLINA PATO GALLINA / GALLINA GALLINA GALLINA / GALLINA GALLINA GALLINA",
+   "zona": "centro"
+  },
+  {
+   "desde": 12.5,
+   "hasta": 12.5,
+   "texto": "NOHAYNI UNO. / GALLINA GALLINA GALLINA / 00 / GALLINA PATO GALLINA / GALLINA GALLINA GALLINA / GALLINA GALLINA GALLINA",
+   "zona": "centro"
+  },
+  {
+   "desde": 13.0,
+   "hasta": 13.0,
+   "texto": "NO HAY NI UNO. / QUE PASO? / GALLINA GALLINA GALLINA / 00 / GALLINA PATO GALLINA / Date / Short / GALLINA GALLINA GALLINA / GALLINA GALLINA GALLINA",
+   "zona": "centro"
+  },
+  {
+   "desde": 13.5,
+   "hasta": 13.5,
+   "texto": "NO HAYNI UNO. / QUE PASO? / LINA GALLINA GALL / 00 / LINA PATO GALL / LINA GALLINA GALL",
+   "zona": "centro"
+  },
+  {
+   "desde": 14.0,
+   "hasta": 14.0,
+   "texto": "Y ESO / Short Date",
+   "zona": "centro"
+  },
+  {
+   "desde": 14.5,
+   "hasta": 14.5,
+   "texto": "ESO QUE SU / HUEVO / Short Date'",
+   "zona": "centro"
+  },
+  {
+   "desde": 15.0,
+   "hasta": 15.5,
+   "texto": "MAS GRANDE: / Short Date'",
+   "zona": "centro"
+  },
+  {
+   "desde": 16.0,
+   "hasta": 16.0,
+   "texto": "MAS GRANDE: / PESA UNOS / Short Date",
+   "zona": "centro"
+  },
+  {
+   "desde": 16.5,
+   "hasta": 16.5,
+   "texto": "MAS GRANDE: / PESA UNOS / SETENTA / 70 / Short Date",
+   "zona": "centro"
+  },
+  {
+   "desde": 17.0,
+   "hasta": 17.0,
+   "texto": "GRAMOS, / 70 / Short Date",
+   "zona": "centro"
+  },
+  {
+   "desde": 17.5,
+   "hasta": 17.5,
+   "texto": "GRAMOS,CONTRA / CINCUENTA / 70g 50 / Short Dateé",
+   "zona": "centro"
+  },
+  {
+   "desde": 18.0,
+   "hasta": 18.0,
+   "texto": "GRAMOS,CONTRA / CINCUENTA / 70g 50g / Short Dateé",
+   "zona": "centro"
+  },
+  {
+   "desde": 18.5,
+   "hasta": 19.0,
+   "texto": "DE GALLINA, / 70 50 / Short Date",
+   "zona": "centro"
+  },
+  {
+   "desde": 19.5,
+   "hasta": 19.5,
+   "texto": "DE GALLINA, CON / MAS YEMA / 70 50g / Short Date",
+   "zona": "centro"
+  },
+  {
+   "desde": 20.0,
+   "hasta": 20.0,
+   "texto": "UN / 70 50 / Short Date",
+   "zona": "centro"
+  },
+  {
+   "desde": 20.5,
+   "hasta": 20.5,
+   "texto": "UN CASCARON / 70 50g / CASCARON FINO / CASCARON GRUESO / Date / Short",
+   "zona": "centro"
+  },
+  {
+   "desde": 21.0,
+   "hasta": 21.0,
+   "texto": "UN CASCARON / MAS dUro. / 70. 50 / CASCARON FINO / CASCARON GRUESO / Date / Short",
+   "zona": "centro"
+  },
+  {
+   "desde": 21.5,
+   "hasta": 21.5,
+   "texto": "UN CASCARON / MAS dUro. / 70. 50g / CASCARON FINO / CASCARON GRUESO / Short Date",
+   "zona": "centro"
+  },
+  {
+   "desde": 22.0,
+   "hasta": 22.0,
+   "texto": "ELPROBLEMA / 70 / 50. / CASCARON FINO",
+   "zona": "centro"
+  },
+  {
+   "desde": 22.5,
+   "hasta": 22.5,
+   "texto": "EL PROBLEMA / Short Date",
+   "zona": "centro"
+  },
+  {
+   "desde": 23.0,
+   "hasta": 23.0,
+   "texto": "EL PROBLEMA NO / ES EL / Short Date",
+   "zona": "centro"
+  },
+  {
+   "desde": 23.5,
+   "hasta": 23.5,
+   "texto": "EL PROBLEMA NO / ES EL HUEVO. / Short Date",
+   "zona": "centro"
+  },
+  {
+   "desde": 24.0,
+   "hasta": 24.0,
+   "texto": "ES EL",
+   "zona": "arriba"
+  },
+  {
+   "desde": 24.5,
+   "hasta": 24.5,
+   "texto": "ESELPATO. / Short",
+   "zona": "centro"
+  },
+  {
+   "desde": 25.0,
+   "hasta": 25.0,
+   "texto": "ESELPATO. / Short Date",
+   "zona": "centro"
+  },
+  {
+   "desde": 25.5,
+   "hasta": 25.5,
+   "texto": "PRIMERO, / COME MAS / Date / Short",
+   "zona": "centro"
+  },
+  {
+   "desde": 26.0,
+   "hasta": 26.0,
+   "texto": "PRIMERO,COME / MAS: / COMEMAS / Date / Short",
+   "zona": "centro"
+  },
+  {
+   "desde": 26.5,
+   "hasta": 26.5,
+   "texto": "PRIMERO,COME / MAS: / COME MAS / Date / Short",
+   "zona": "centro"
+  },
+  {
+   "desde": 27.0,
+   "hasta": 27.0,
+   "texto": "PRIMERO,COME / MAS: PARA DARTE / COMEMAS / Date / Short",
+   "zona": "centro"
+  },
+  {
+   "desde": 27.5,
+   "hasta": 27.5,
+   "texto": "LA MISMA / COME MAS / Date / Short",
+   "zona": "centro"
+  },
+  {
+   "desde": 28.0,
+   "hasta": 28.0,
+   "texto": "LA MISMA / DOCENA, / COME MAS / Date / Short",
+   "zona": "centro"
+  },
+  {
+   "desde": 28.5,
+   "hasta": 28.5,
+   "texto": "LA MISMA / DOCENA, / NECESITA / COME MAS / ALIMENTO ALIMENTO / Short",
+   "zona": "centro"
+  },
+  {
+   "desde": 29.0,
+   "hasta": 29.0,
+   "texto": "ENTREVEINTE / COME MAS / ALIMENTO ALIMENTO / Short +20-30",
+   "zona": "centro"
+  },
+  {
+   "desde": 29.5,
+   "hasta": 29.5,
+   "texto": "ENTREVEINTEY / COMEMAS / ALIMENTO ALIMENTO / Short +20-30",
+   "zona": "centro"
+  },
+  {
+   "desde": 30.0,
+   "hasta": 30.0,
+   "texto": "ENTREVEINTE / TREINTAPOR / COME MAS / ALIMENTO ALIMENTO / Short +20-30",
+   "zona": "centro"
+  },
+  {
+   "desde": 30.5,
+   "hasta": 30.5,
+   "texto": "CIENTO MAS / COME MAS / ALIMENTO ALIMENTO / Short +20-30",
+   "zona": "centro"
+  },
+  {
+   "desde": 31.0,
+   "hasta": 31.5,
+   "texto": "CIENTO MAS / ALIMENTO. / COME MAS / ALIMENTO ALIMENTO / Short +20-30",
+   "zona": "centro"
+  },
+  {
+   "desde": 32.0,
+   "hasta": 32.0,
+   "texto": "SEGUNDO,",
+   "zona": "arriba"
+  },
+  {
+   "desde": 32.5,
+   "hasta": 32.5,
+   "texto": "SEGUND / NO CABE EN LA FABRICA",
+   "zona": "arriba"
+  },
+  {
+   "desde": 33.0,
+   "hasta": 33.0,
+   "texto": "SEGUNDO, NO / CABE / NO CABE EN LA FABRICA",
+   "zona": "arriba"
+  },
+  {
+   "desde": 33.5,
+   "hasta": 33.5,
+   "texto": "FABRICA. / NO CABE EN LA FABRICA",
+   "zona": "arriba"
+  },
+  {
+   "desde": 34.0,
+   "hasta": 34.0,
+   "texto": "FABRIC / NO CABE EN LA FABRICA",
+   "zona": "arriba"
+  },
+  {
+   "desde": 34.5,
+   "hasta": 34.5,
+   "texto": "FABRICA.UNA / GALLINA / NO CABE EN LA FABRICA",
+   "zona": "arriba"
+  },
+  {
+   "desde": 35.0,
+   "hasta": 35.0,
+   "texto": "FABRICA.UNA / GALLINA / AGUANTA / NO CABE EN LA FABRICA / Date / Sha",
+   "zona": "centro"
+  },
+  {
+   "desde": 35.5,
+   "hasta": 35.5,
+   "texto": "LAJAUL / NO CABE EN LA FABRICA / Date",
+   "zona": "centro"
+  },
+  {
+   "desde": 36.0,
+   "hasta": 36.0,
+   "texto": "LA JAULADE / ALAMBRE: / NO CABE EN LA FABRICA / Date / PISU DE AL MBRE",
+   "zona": "centro"
+  },
+  {
+   "desde": 36.5,
+   "hasta": 36.5,
+   "texto": "LA JAULADE / ALAMBRE: / NO CABE EN LA FABRICA / Date / PISO DE ALAMBRE",
+   "zona": "centro"
+  },
+  {
+   "desde": 37.0,
+   "hasta": 37.0,
+   "texto": "LA JAULADE / ALAMBRE:LAS / PATAS / NO CABE EN LA FABRICA",
+   "zona": "arriba"
+  },
+  {
+   "desde": 37.5,
+   "hasta": 37.5,
+   "texto": "DEUNPATO, / NO CABE EN LA FABRICA",
+   "zona": "arriba"
+  },
+  {
+   "desde": 38.0,
+   "hasta": 38.0,
+   "texto": "DE UN PATO, / HECHAS / NO CABE EN LA FABRICA",
+   "zona": "arriba"
+  },
+  {
+   "desde": 38.5,
+   "hasta": 38.5,
+   "texto": "DEUN PATO, / HECHASPARA / NADAR, / NO CABE EN LA FABRICA",
+   "zona": "arriba"
+  },
+  {
+   "desde": 39.0,
+   "hasta": 39.5,
+   "texto": "NO. / NO CABE EN LA FABRICA",
+   "zona": "arriba"
+  },
+  {
+   "desde": 40.0,
+   "hasta": 40.0,
+   "texto": "TERCERO, / LO MOJA TODO / Shor",
+   "zona": "centro"
+  },
+  {
+   "desde": 40.5,
+   "hasta": 40.5,
+   "texto": "TERCERO, / LO MOJA TODO / Date / Short",
+   "zona": "centro"
+  },
+  {
+   "desde": 41.0,
+   "hasta": 41.0,
+   "texto": "TERCERO,LO / MOJA / LO MOJA TODO / Date / Short",
+   "zona": "centro"
+  },
+  {
+   "desde": 41.5,
+   "hasta": 41.5,
+   "texto": "TERCERO,LO / MOJA TODO: / LO MOJA TODO / Date / Short",
+   "zona": "centro"
+  },
+  {
+   "desde": 42.0,
+   "hasta": 42.0,
+   "texto": "TERCERO,LO / MOJATODO:METE / LOMOJATODO / Date / Short",
+   "zona": "centro"
+  },
+  {
+   "desde": 42.5,
+   "hasta": 42.5,
+   "texto": "PICO / LO MOJA TODO / Date / Short",
+   "zona": "centro"
+  },
+  {
+   "desde": 43.0,
+   "hasta": 43.0,
+   "texto": "PICO EN EL AGUA, / LOMOJATODO / Date / Short",
+   "zona": "centro"
+  },
+  {
+   "desde": 43.5,
+   "hasta": 43.5,
+   "texto": "PICO EN EL AGUA, / SALPICA, / LO MOJATODO / Date / Short",
+   "zona": "centro"
+  },
+  {
+   "desde": 44.0,
+   "hasta": 44.0,
+   "texto": "PICO EN EL AGUA, / SALPICA, / LOMOJATODO / Dateé / Short",
+   "zona": "centro"
+  },
+  {
+   "desde": 44.5,
+   "hasta": 44.5,
+   "texto": "DEJA EL PISO / LO MOJA TODO / Date / Short",
+   "zona": "centro"
+  },
+  {
+   "desde": 45.0,
+   "hasta": 45.0,
+   "texto": "DEJA EL PISO / HECHO / LO MOJA TODO / Date / Short",
+   "zona": "centro"
+  },
+  {
+   "desde": 45.5,
+   "hasta": 46.0,
+   "texto": "DEJA EL PISO / HECHO LODO. / LO MOJA TODO / Date / Short",
+   "zona": "centro"
+  },
+  {
+   "desde": 46.5,
+   "hasta": 46.5,
+   "texto": "Y CUARTO: / DONDE PONE / IWIWI / Date' / Short",
+   "zona": "centro"
+  },
+  {
+   "desde": 47.0,
+   "hasta": 47.0,
+   "texto": "Y CUARTO: / DONDE PONE / IWII / Short Date",
+   "zona": "centro"
+  },
+  {
+   "desde": 47.5,
+   "hasta": 47.5,
+   "texto": "Y CUARTO:LA / GALLINA / DONDE PONE / Date / Short",
+   "zona": "centro"
+  },
+  {
+   "desde": 48.0,
+   "hasta": 48.0,
+   "texto": "Y CUARTO:LA / GALLINA PONE EN / DONDEPONE / Short Date",
+   "zona": "centro"
+  },
+  {
+   "desde": 48.5,
+   "hasta": 48.5,
+   "texto": "SU NIDO. / DONDE PONE / EN SU NIDO",
+   "zona": "centro"
+  },
+  {
+   "desde": 49.0,
+   "hasta": 49.0,
+   "texto": "SU NIDO. EL / DONDE PONE / EN SU NIDO",
+   "zona": "centro"
+  },
+  {
+   "desde": 49.5,
+   "hasta": 49.5,
+   "texto": "SU NIDO.EL PATO / DONDE PONE / Short",
+   "zona": "centro"
+  },
+  {
+   "desde": 50.0,
+   "hasta": 50.0,
+   "texto": "HUEVO / DONDE PONE / Date\"",
+   "zona": "centro"
+  },
+  {
+   "desde": 50.5,
+   "hasta": 50.5,
+   "texto": "HUEVO DONDE / DONDE PONE / Daté",
+   "zona": "centro"
+  },
+  {
+   "desde": 51.0,
+   "hasta": 51.0,
+   "texto": "HUEVO DONDELE / AGARRE, / DONDE PONE / Daté",
+   "zona": "centro"
+  },
+  {
+   "desde": 51.5,
+   "hasta": 51.5,
+   "texto": "SIEMPRE / DONDE PONE / Date",
+   "zona": "centro"
+  },
+  {
+   "desde": 52.0,
+   "hasta": 52.5,
+   "texto": "SIEMPRE DE / MADRUGADA, / DONDE PONE / 4:00 A.M. / Date'",
+   "zona": "centro"
+  },
+  {
+   "desde": 53.0,
+   "hasta": 53.5,
+   "texto": "SUELO. / DONDE PONE / 4:00 A. M. / Date",
+   "zona": "centro"
+  },
+  {
+   "desde": 54.0,
+   "hasta": 54.0,
+   "texto": "ASi QUE / DONDE PONE / Date",
+   "zona": "centro"
+  },
+  {
+   "desde": 54.5,
+   "hasta": 54.5,
+   "texto": "ASi QUE ALGUIEN / DONDE PONE 00 / RECOGIDOS",
+   "zona": "arriba"
+  },
+  {
+   "desde": 55.0,
+   "hasta": 55.0,
+   "texto": "SALIR / DONDE PONE 01 / RECOGIDOS",
+   "zona": "arriba"
+  },
+  {
+   "desde": 55.5,
+   "hasta": 55.5,
+   "texto": "SALIR A / BUSCARLOS, / DONDE PONE 01 / RECOGIDOS / Sh",
+   "zona": "centro"
+  },
+  {
+   "desde": 56.0,
+   "hasta": 56.0,
+   "texto": "SALIR A / BUSCARLOS, / DONDE PONE 02 / RECOGIDOS / Date / Short",
+   "zona": "centro"
+  },
+  {
+   "desde": 56.5,
+   "hasta": 56.5,
+   "texto": "SALIR A / BUSCARLOS,UNO / POR / DONDE PONE 02 / RECOGIDOS / Date / Short",
+   "zona": "centro"
+  },
+  {
+   "desde": 57.0,
+   "hasta": 57.0,
+   "texto": "UNO, / DONDE PONE 03 / RECOGIDOS / Short Date",
+   "zona": "centro"
+  },
+  {
+   "desde": 57.5,
+   "hasta": 57.5,
+   "texto": "UNO, ENTRE EL / LODO. / DONDE PONE 03 / RECOGIDOS / Date",
+   "zona": "centro"
+  },
+  {
+   "desde": 58.0,
+   "hasta": 58.0,
+   "texto": "UNO, ENTRE EL / LODO. / DONDE PONE 04 / RECOGIDOS / Date",
+   "zona": "centro"
+  },
+  {
+   "desde": 58.5,
+   "hasta": 58.5,
+   "texto": "AUN / DONDE PONE 04 / RECOGIDOS / Date",
+   "zona": "centro"
+  },
+  {
+   "desde": 59.0,
+   "hasta": 59.0,
+   "texto": "AUN ASi,",
+   "zona": "arriba"
+  },
+  {
+   "desde": 59.5,
+   "hasta": 59.5,
+   "texto": "AUN ASi, HACE / CIEN / Hace 100 anos",
+   "zona": "arriba"
+  },
+  {
+   "desde": 60.0,
+   "hasta": 60.0,
+   "texto": "AUN ASi, HACE / CIEN ANOS / Hace 100 anos / Reino Unido / decadade192",
+   "zona": "arriba"
+  },
+  {
+   "desde": 60.5,
+   "hasta": 61.0,
+   "texto": "SE COMiAN. / Hace 100 anos / Reino Unido / decadade1920",
+   "zona": "arriba"
+  },
+  {
+   "desde": 61.5,
+   "hasta": 61.5,
+   "texto": "SE COMIAN. EN / INGLATERRA / Hace 100 anos / Reino Unido / decadade1920",
+   "zona": "arriba"
+  },
+  {
+   "desde": 62.0,
+   "hasta": 62.0,
+   "texto": "SE COMIAN. EN / INGLATERRA / ERAN / Hace 100 anos / Reino Unido / decadade1920",
+   "zona": "arriba"
+  },
+  {
+   "desde": 62.5,
+   "hasta": 62.5,
+   "texto": "COSA DE / Hace 100 anos / Reino Unido / decadade1920",
+   "zona": "arriba"
+  },
+  {
+   "desde": 63.0,
+   "hasta": 63.0,
+   "texto": "COSA DE TODOS / LOS / Hace 100 anos / Reino Unido / decadade1920",
+   "zona": "arriba"
+  },
+  {
+   "desde": 63.5,
+   "hasta": 63.5,
+   "texto": "COSA DE TODOS / LOS DiAS. / Hace 100 anos / ReinoUnido / decadade1920",
+   "zona": "arriba"
+  },
+  {
+   "desde": 64.0,
+   "hasta": 64.0,
+   "texto": "HASTA / Short Date",
+   "zona": "centro"
+  },
+  {
+   "desde": 64.5,
+   "hasta": 64.5,
+   "texto": "HASTA QUE / VARIOS BROTES / Short Date",
+   "zona": "centro"
+  },
+  {
+   "desde": 65.0,
+   "hasta": 65.0,
+   "texto": "SALMONELA / Date",
+   "zona": "centro"
+  },
+  {
+   "desde": 65.5,
+   "hasta": 65.5,
+   "texto": "SALMONELA / Date / Short",
+   "zona": "centro"
+  },
+  {
+   "desde": 66.0,
+   "hasta": 66.0,
+   "texto": "SALMONELA SE / LIGARON / Brotes de salmonela / Reino / elultim / Short Date",
+   "zona": "centro"
+  },
+  {
+   "desde": 66.5,
+   "hasta": 66.5,
+   "texto": "DE / Brotes de salmonela / Reino Unido / el ultimo conocido，en 1949 / Date",
+   "zona": "centro"
+  },
+  {
+   "desde": 67.0,
+   "hasta": 67.0,
+   "texto": "DEPATO, / Brotes de salmonela / Reino Unido / el ultimo conocido，en 1949 / Date / Short",
+   "zona": "centro"
+  },
+  {
+   "desde": 67.5,
+   "hasta": 67.5,
+   "texto": "DE PATO, Y LA / GENTE / Brotes de salmonela / ReinoUnido / el ultimo conocido，en 1949",
+   "zona": "arriba"
+  },
+  {
+   "desde": 68.0,
+   "hasta": 68.0,
+   "texto": "AGARRO / Brotes de salmonela / ReinoUnido / el ultimo conocido，en 1949",
+   "zona": "arriba"
+  },
+  {
+   "desde": 68.5,
+   "hasta": 69.0,
+   "texto": "AGARRO MIEDO. / Brotes de salmonela / ReinoUnido / el ultimo conocido，en 1949",
+   "zona": "arriba"
+  },
+  {
+   "desde": 69.5,
+   "hasta": 69.5,
+   "texto": "JUSTO ENTONCES / Date / dous",
+   "zona": "centro"
+  },
+  {
+   "desde": 70.0,
+   "hasta": 70.0,
+   "texto": "JUSTOENTONCES / LLEGARON / Date'",
+   "zona": "centro"
+  },
+  {
+   "desde": 70.5,
+   "hasta": 70.5,
+   "texto": "GRANJAS / Date\" / Short",
+   "zona": "centro"
+  },
+  {
+   "desde": 71.0,
+   "hasta": 71.0,
+   "texto": "GRANJAS / GIGANTES / or",
+   "zona": "centro"
+  },
+  {
+   "desde": 71.5,
+   "hasta": 71.5,
+   "texto": "GRANJAS / GIGANTES DE / GALLINAS,",
+   "zona": "arriba"
+  },
+  {
+   "desde": 72.0,
+   "hasta": 72.0,
+   "texto": "GRANJAS / GIGANTESDE / GALLINAS,",
+   "zona": "arriba"
+  },
+  {
+   "desde": 72.5,
+   "hasta": 72.5,
+   "texto": "CON HUEVOS",
+   "zona": "arriba"
+  },
+  {
+   "desde": 73.0,
+   "hasta": 73.0,
+   "texto": "CON HUEVOS / BARATOS",
+   "zona": "arriba"
+  },
+  {
+   "desde": 73.5,
+   "hasta": 73.5,
+   "texto": "MILLONES. / 288.467 / HUEVOS DE GALLINA",
+   "zona": "arriba"
+  },
+  {
+   "desde": 74.0,
+   "hasta": 74.0,
+   "texto": "MILLONES. / 903.946 / HUEVOS DE GALLINA",
+   "zona": "arriba"
+  },
+  {
+   "desde": 74.5,
+   "hasta": 74.5,
+   "texto": "MILLONES.Y / 999.988 / HUEVOS DE GALLINA",
+   "zona": "arriba"
+  },
+  {
+   "desde": 75.0,
+   "hasta": 75.0,
+   "texto": "MILLONES.YEL / PATO / 1.000.000 / HUEVOS DE GALLINA",
+   "zona": "arriba"
+  },
+  {
+   "desde": 75.5,
+   "hasta": 76.0,
+   "texto": "MILLONES. Y EL / PATO PERDIO. / 1.000.000 / HUEVOS DE GALLINA",
+   "zona": "arriba"
+  },
+  {
+   "desde": 76.5,
+   "hasta": 76.5,
+   "texto": "PERO NO EN / Short Date",
+   "zona": "centro"
+  },
+  {
+   "desde": 77.0,
+   "hasta": 77.0,
+   "texto": "PERO NO EN TODO / EL MUNDO. / Short Daté",
+   "zona": "centro"
+  },
+  {
+   "desde": 77.5,
+   "hasta": 77.5,
+   "texto": "PERO NOEN TODO / EL MUNDO. / Short Date",
+   "zona": "centro"
+  },
+  {
+   "desde": 78.0,
+   "hasta": 78.0,
+   "texto": "ENASIA / Short Date",
+   "zona": "centro"
+  },
+  {
+   "desde": 78.5,
+   "hasta": 78.5,
+   "texto": "ENASIANUNCA / Short Date",
+   "zona": "centro"
+  },
+  {
+   "desde": 79.0,
+   "hasta": 79.0,
+   "texto": "ENASIANUNCA / DEJARON DE / Short Date",
+   "zona": "centro"
+  },
+  {
+   "desde": 79.5,
+   "hasta": 79.5,
+   "texto": "COMERLOS: / Short Date",
+   "zona": "centro"
+  },
+  {
+   "desde": 80.0,
+   "hasta": 80.0,
+   "texto": "COMERLOS:SOLO / Short Date",
+   "zona": "centro"
+  },
+  {
+   "desde": 80.5,
+   "hasta": 80.5,
+   "texto": "COMERLOS:SOLO / CHINA PRODUCE / CHINA / Date / Short",
+   "zona": "centro"
+  },
+  {
+   "desde": 81.0,
+   "hasta": 81.0,
+   "texto": "MILLONES / MILLONES / CHINA / Short Date",
+   "zona": "centro"
+  },
+  {
+   "desde": 81.5,
+   "hasta": 81.5,
+   "texto": "MILLONES / MILLONESDETONELADAS / CHINA / Short Date",
+   "zona": "centro"
+  },
+  {
+   "desde": 82.0,
+   "hasta": 82.0,
+   "texto": "MILLONES DE / TONELADAS / MILLONESDETONELADAS / DE HUEVO,CADA ANO / CHINA / Date",
+   "zona": "centro"
+  },
+  {
+   "desde": 82.5,
+   "hasta": 82.5,
+   "texto": "MILLONESDE / TONELADASAL / ANO. / MILLONESDETONELADAS / DE HUEVO,CADA ANO / CHINA / Date",
+   "zona": "centro"
+  },
+  {
+   "desde": 83.0,
+   "hasta": 83.0,
+   "texto": "ASi / MILLONESDETONELADAS / DEHUEVO,CADA ANO / CHINA / Short Date",
+   "zona": "centro"
+  },
+  {
+   "desde": 83.5,
+   "hasta": 83.5,
+   "texto": "ASi QUE / Date'",
+   "zona": "centro"
+  },
+  {
+   "desde": 84.0,
+   "hasta": 84.0,
+   "texto": "HUEVO / Short Date'",
+   "zona": "centro"
+  },
+  {
+   "desde": 84.5,
+   "hasta": 84.5,
+   "texto": "HUEVODEPATO / Date",
+   "zona": "centro"
+  },
+  {
+   "desde": 85.0,
+   "hasta": 85.5,
+   "texto": "HUEVO DEPATO / SEAPEOR. / PEOR / Short Date",
+   "zona": "centro"
+  },
+  {
+   "desde": 86.0,
+   "hasta": 86.0,
+   "texto": "QUELAGALLINA / Date' / Short",
+   "zona": "centro"
+  },
+  {
+   "desde": 86.5,
+   "hasta": 86.5,
+   "texto": "QUE LA GALLINA / SE / Date' / Short",
+   "zona": "centro"
+  },
+  {
+   "desde": 87.0,
+   "hasta": 87.0,
+   "texto": "QUELAGALLINA / SE DEJO METER / Date' / Short",
+   "zona": "centro"
+  },
+  {
+   "desde": 87.5,
+   "hasta": 87.5,
+   "texto": "EN UNA FABRICA, / Date' / Short",
+   "zona": "centro"
+  },
+  {
+   "desde": 88.0,
+   "hasta": 88.0,
+   "texto": "EN UNA FABRICA, / FABRICA / Date' / Short",
+   "zona": "centro"
+  },
+  {
+   "desde": 88.5,
+   "hasta": 88.5,
+   "texto": "EN UNA FABRICA, / YELPATO / FABRICA",
+   "zona": "arriba"
+  },
+  {
+   "desde": 89.0,
+   "hasta": 89.0,
+   "texto": "EN UNA FABRICA, / YELPATO / FABRICA / Short",
+   "zona": "centro"
+  },
+  {
+   "desde": 89.5,
+   "hasta": 89.5,
+   "texto": "'ON / FABRICA / Short Date'",
+   "zona": "centro"
+  },
+  {
+   "desde": 90.0,
+   "hasta": 90.0,
+   "texto": "LA",
+   "zona": "arriba"
+  },
+  {
+   "desde": 90.5,
+   "hasta": 90.5,
+   "texto": "LA PROXIMA VEZ / Date\" / Short un",
+   "zona": "arriba"
+  },
+  {
+   "desde": 91.0,
+   "hasta": 91.0,
+   "texto": "LA PROXIMA VEZ / QUE ROMPAS / Date'- / Short un",
+   "zona": "arriba"
+  },
+  {
+   "desde": 91.5,
+   "hasta": 91.5,
+   "texto": "HUEVO EN EL / Date\" / Short un",
+   "zona": "arriba"
+  },
+  {
+   "desde": 92.0,
+   "hasta": 92.0,
+   "texto": "HUEVOENEL / SARTEN, / Date' / Short un",
+   "zona": "arriba"
+  },
+  {
+   "desde": 92.5,
+   "hasta": 93.0,
+   "texto": "PREGUNTATE: / Date'- / Short un",
+   "zona": "arriba"
+  },
+  {
+   "desde": 93.5,
+   "hasta": 93.5,
+   "texto": "PREGUNTATE: / Date / Short",
+   "zona": "centro"
+  }
+ ],
+ "primer_texto_s": 0.0,
+ "texto_gancho": "POR QUE NO / Short | :POR QUE NO / COMEMOS / Date'\" / Short | POR QUE NO / COMEMOS / HUEVOS DE / Date | PATO, / OuS Date' | PATO, SI UN PATO / ous Dates | PATO, SI UN PATO / PONE TANTOS / ous Dates",
+ "palabras_texto_gancho": 34,
+ "pct_tiempo_con_texto": 100,
+ "habla": {
+  "hay_voz": true,
+  "primera_palabra_s": 0.0,
+  "palabras": 276,
+  "palabras_por_seg": 2.94,
+  "palabras_por_seg_hablando": 3.71,
+  "palabras_primeros_3s": 12,
+  "frase_primeros_3s": "¿Por qué no comemos huevos de pato si un pato pone tantos"
+ },
+ "volumen": {
+  "integrado_lufs": -21.2,
+  "por_segundo": [
+   -49.1,
+   -21.6,
+   -19.7,
+   -20.0,
+   -25.7,
+   -19.4,
+   -20.6,
+   -24.8,
+   -19.7,
+   -23.2,
+   -23.2,
+   -21.2,
+   -23.0,
+   -25.8,
+   -20.0,
+   -22.6,
+   -20.3,
+   -22.6,
+   -20.7,
+   -22.1,
+   -21.1,
+   -26.4,
+   -20.3,
+   -23.1,
+   -24.8,
+   -24.7,
+   -23.6,
+   -19.2,
+   -21.3,
+   -21.8,
+   -21.4,
+   -26.4,
+   -21.6,
+   -19.8,
+   -23.6,
+   -19.4,
+   -24.8,
+   -21.2,
+   -22.8,
+   -26.8,
+   -21.5,
+   -22.2,
+   -22.5,
+   -20.8,
+   -21.5,
+   -23.0,
+   -24.6,
+   -21.7,
+   -21.0,
+   -23.6,
+   -19.5,
+   -23.5,
+   -20.3,
+   -25.0,
+   -20.7,
+   -20.9,
+   -22.0,
+   -23.2,
+   -25.4,
+   -20.9,
+   -20.1,
+   -22.5,
+   -20.0,
+   -23.1,
+   -21.3,
+   -19.6,
+   -19.3,
+   -22.6,
+   -24.9,
+   -23.0,
+   -20.3,
+   -20.9,
+   -22.8,
+   -21.5,
+   -26.9,
+   -23.7,
+   -22.1,
+   -21.4,
+   -18.8,
+   -22.3,
+   -20.9,
+   -20.0,
+   -23.2,
+   -22.6,
+   -19.5,
+   -23.2,
+   -20.1,
+   -20.6,
+   -25.4,
+   -26.7,
+   -21.9,
+   -19.2,
+   -22.4,
+   -29.1
+  ],
+  "silencios": []
+ }
+}

@@ -1,0 +1,1400 @@
+{
+ "cortes": [
+  9.8,
+  99.08,
+  115.4
+ ],
+ "n_cortes": 3,
+ "primer_corte_s": 9.8,
+ "cortes_por_10s": 0.26,
+ "plano_medio_s": 29.25,
+ "plano_mas_largo_s": 89.28,
+ "texto_pantalla": [
+  {
+   "desde": 0.0,
+   "hasta": 0.0,
+   "texto": "Gano / Subes a / tu casa / Te quedas / en el taxi / @PARALISISALDORMIR",
+   "zona": "centro"
+  },
+  {
+   "desde": 0.5,
+   "hasta": 0.5,
+   "texto": "Gano la B: / Subes a / tu casa / Te quedas / en el taxi / OPARALISISALDORMIR",
+   "zona": "centro"
+  },
+  {
+   "desde": 1.0,
+   "hasta": 1.0,
+   "texto": "Gano la B:te quedas / OPARALISISALDORMIR",
+   "zona": "centro"
+  },
+  {
+   "desde": 1.5,
+   "hasta": 1.5,
+   "texto": "el taxi. / OPARALISISALDORMIR",
+   "zona": "centro"
+  },
+  {
+   "desde": 2.0,
+   "hasta": 2.0,
+   "texto": "taxi. / OPARALISISALDORMIR",
+   "zona": "centro"
+  },
+  {
+   "desde": 2.5,
+   "hasta": 2.5,
+   "texto": "en / OPARALISISALDORMIR",
+   "zona": "centro"
+  },
+  {
+   "desde": 3.0,
+   "hasta": 3.0,
+   "texto": "en tu balcon, / OPARALISISALDORMIR",
+   "zona": "centro"
+  },
+  {
+   "desde": 3.5,
+   "hasta": 3.5,
+   "texto": "en tu balcon, eso / QPARALISISALDORMIR",
+   "zona": "centro"
+  },
+  {
+   "desde": 4.0,
+   "hasta": 4.0,
+   "texto": "en tu balcon, eso / salta / @PARALSISALDORMR",
+   "zona": "centro"
+  },
+  {
+   "desde": 4.5,
+   "hasta": 4.5,
+   "texto": "barandilla... / @PARALISISALOORN",
+   "zona": "centro"
+  },
+  {
+   "desde": 5.0,
+   "hasta": 5.0,
+   "texto": "barandilla... / @PARALISISALDORMIR",
+   "zona": "centro"
+  },
+  {
+   "desde": 5.5,
+   "hasta": 5.5,
+   "texto": "barandi.a. cae / @PARALISISALDORMIR",
+   "zona": "centro"
+  },
+  {
+   "desde": 6.0,
+   "hasta": 6.0,
+   "texto": "cuatro / @PARALISISALDORMIR",
+   "zona": "centro"
+  },
+  {
+   "desde": 6.5,
+   "hasta": 6.5,
+   "texto": "patas en / @PARALISISALDORMIR",
+   "zona": "centro"
+  },
+  {
+   "desde": 7.0,
+   "hasta": 7.5,
+   "texto": "patas en la acera. / @PARALISISALDORMIR",
+   "zona": "centro"
+  },
+  {
+   "desde": 8.0,
+   "hasta": 8.0,
+   "texto": "El taxista / @PARALISISALDORMIR",
+   "zona": "centro"
+  },
+  {
+   "desde": 8.5,
+   "hasta": 8.5,
+   "texto": "El taxista arranca / @PARALISISALDORMIR",
+   "zona": "centro"
+  },
+  {
+   "desde": 9.0,
+   "hasta": 9.0,
+   "texto": "El taxista arranca / fondo. / @PARALISISALDORMIR",
+   "zona": "centro"
+  },
+  {
+   "desde": 9.5,
+   "hasta": 9.5,
+   "texto": "Te / @PARALISISALDORMIR",
+   "zona": "centro"
+  },
+  {
+   "desde": 10.0,
+   "hasta": 10.0,
+   "texto": "Te giras. / @PARALISISALDORMIR",
+   "zona": "centro"
+  },
+  {
+   "desde": 10.5,
+   "hasta": 10.5,
+   "texto": "Te giras. Por / @PARALISISALDORMIR",
+   "zona": "centro"
+  },
+  {
+   "desde": 11.0,
+   "hasta": 11.0,
+   "texto": "Te giras. Por la / luneta, / @PARALISISALDORMIR",
+   "zona": "centro"
+  },
+  {
+   "desde": 11.5,
+   "hasta": 11.5,
+   "texto": "Te giras. Por la / luneta, eso / @PARALISISALDORMIR",
+   "zona": "centro"
+  },
+  {
+   "desde": 12.0,
+   "hasta": 12.0,
+   "texto": "corre / @PARALISISALDORMIR",
+   "zona": "centro"
+  },
+  {
+   "desde": 12.5,
+   "hasta": 12.5,
+   "texto": "corre detras del / @PARALISISALDORMIR",
+   "zona": "centro"
+  },
+  {
+   "desde": 13.0,
+   "hasta": 13.0,
+   "texto": "corre detras del taxi, / @PARALISISALDORMIR",
+   "zona": "centro"
+  },
+  {
+   "desde": 13.5,
+   "hasta": 13.5,
+   "texto": "corre detras del taxi, / con tu / @PARALISISALDORMIR",
+   "zona": "centro"
+  },
+  {
+   "desde": 14.0,
+   "hasta": 14.0,
+   "texto": "cara. / @PARALISISALDORMIR",
+   "zona": "centro"
+  },
+  {
+   "desde": 14.5,
+   "hasta": 14.5,
+   "texto": "@PARALISISALDORMIR",
+   "zona": "abajo"
+  },
+  {
+   "desde": 15.0,
+   "hasta": 15.0,
+   "texto": "el taximetro / @PARALISISALDORMIR",
+   "zona": "centro"
+  },
+  {
+   "desde": 15.5,
+   "hasta": 15.5,
+   "texto": "el taximetro baja / 00:43 / TARIFA2 / @PARALISISALDORMIR",
+   "zona": "centro"
+  },
+  {
+   "desde": 16.0,
+   "hasta": 16.0,
+   "texto": "00:34 / TARIFA2 / @PARALISISALDORMIR",
+   "zona": "centro"
+  },
+  {
+   "desde": 16.5,
+   "hasta": 17.0,
+   "texto": "treinta segundos. / 00:30 / TARIFA2 / @PARALISISALDORMIR",
+   "zona": "centro"
+  },
+  {
+   "desde": 17.5,
+   "hasta": 17.5,
+   "texto": "《iNo lo / 00:30 / TARIFA2 / @PARALISISALDORMIR",
+   "zona": "centro"
+  },
+  {
+   "desde": 18.0,
+   "hasta": 18.0,
+   "texto": "《iNo lo mires!》, / 00:30 / TARIFA2 / @PARALISISALDORMIR",
+   "zona": "centro"
+  },
+  {
+   "desde": 18.5,
+   "hasta": 18.5,
+   "texto": "《iNo lo mires!》, grita / 00:30 / TARIFA2 / @PARALISISALDORMIR",
+   "zona": "centro"
+  },
+  {
+   "desde": 19.0,
+   "hasta": 19.0,
+   "texto": "taxista. / 00:30 / TARIFA2 / @PARALISISALDORMIR",
+   "zona": "centro"
+  },
+  {
+   "desde": 19.5,
+   "hasta": 19.5,
+   "texto": "taxista. / 00:30 / TARIFA2 / @PARALISISALDORMIR / 07",
+   "zona": "centro"
+  },
+  {
+   "desde": 20.0,
+   "hasta": 20.0,
+   "texto": "taxista. 《Cada vez / que / 00:30 / TARIFA2 / @PARALISISALDORMIR / 07:",
+   "zona": "centro"
+  },
+  {
+   "desde": 20.5,
+   "hasta": 20.5,
+   "texto": "miras, / 00:30 / TARIFA2 / @PARALISISALDORMIR / 07:5",
+   "zona": "centro"
+  },
+  {
+   "desde": 21.0,
+   "hasta": 21.0,
+   "texto": "miras, se queda con / 00:29 / TARIFA2 / @PARALISISALDORMIR / 07:5.",
+   "zona": "centro"
+  },
+  {
+   "desde": 21.5,
+   "hasta": 21.5,
+   "texto": "miras, se queda con / un trozo / 00:29 / TARIFA2 / @PARALISISALDORMIR / 07:51",
+   "zona": "centro"
+  },
+  {
+   "desde": 22.0,
+   "hasta": 22.5,
+   "texto": "de ti>》. / 00:29 / TARIFA2 / @PARALISISALDORMIR / 07:51",
+   "zona": "centro"
+  },
+  {
+   "desde": 23.0,
+   "hasta": 23.0,
+   "texto": "Gira el espejo / 00:29 / TARIFA2 / @PARALISISALDORMIR / 07:5",
+   "zona": "centro"
+  },
+  {
+   "desde": 23.5,
+   "hasta": 23.5,
+   "texto": "Gira el espejo hacia / la / 00:29 / TARIFA2 / @PARALISISALDORMIR / 07",
+   "zona": "centro"
+  },
+  {
+   "desde": 24.0,
+   "hasta": 24.0,
+   "texto": "luneta: / 00:29 / TARIFA2 / @PARALISISALDORMIR",
+   "zona": "centro"
+  },
+  {
+   "desde": 24.5,
+   "hasta": 24.5,
+   "texto": "luneta: 《Miralo / 00:29 / TARIFA2 / @PARALISISALDORMIR",
+   "zona": "centro"
+  },
+  {
+   "desde": 25.0,
+   "hasta": 25.0,
+   "texto": "luneta: 《Miralo solo / 00:29 / TARIFA2 / @PARALISISALDORMIR",
+   "zona": "centro"
+  },
+  {
+   "desde": 25.5,
+   "hasta": 26.0,
+   "texto": "aqui>. / 00:29 / TARIFA2 / @PARALISISALDORMIR",
+   "zona": "centro"
+  },
+  {
+   "desde": 26.5,
+   "hasta": 26.5,
+   "texto": "En el espejo, / 00:29 / TARIFA2 / @PARALISISALDORMIR",
+   "zona": "centro"
+  },
+  {
+   "desde": 27.0,
+   "hasta": 27.0,
+   "texto": "En el espejo, / TARIFA2 / @PARALISISALDORMIR",
+   "zona": "centro"
+  },
+  {
+   "desde": 27.5,
+   "hasta": 27.5,
+   "texto": "En el espejo, eso no / TARIFA2 / @PARALISISALDORMIR",
+   "zona": "centro"
+  },
+  {
+   "desde": 28.0,
+   "hasta": 28.5,
+   "texto": "tu cara: / TARIFA2 / @PARALISISALDORMIR",
+   "zona": "centro"
+  },
+  {
+   "desde": 29.0,
+   "hasta": 29.0,
+   "texto": "tu cara: es una cosa / TARIFA / @PARALISISALDORMIR",
+   "zona": "centro"
+  },
+  {
+   "desde": 29.5,
+   "hasta": 29.5,
+   "texto": "tu caraes una cosa / blanca / TARIFA / @PARALISISALDORMIR",
+   "zona": "centro"
+  },
+  {
+   "desde": 30.0,
+   "hasta": 30.0,
+   "texto": "TARIF / @PARALISISALDORMIR",
+   "zona": "centro"
+  },
+  {
+   "desde": 30.5,
+   "hasta": 30.5,
+   "texto": "flaca, / TARIF / @PARALISISALDORMIR",
+   "zona": "centro"
+  },
+  {
+   "desde": 31.0,
+   "hasta": 31.0,
+   "texto": "y flaca, con los dedos / TAR / @PARALISISALDORMIR",
+   "zona": "centro"
+  },
+  {
+   "desde": 31.5,
+   "hasta": 31.5,
+   "texto": "larguisimos. / TA / @PARALISISALDORMIR",
+   "zona": "centro"
+  },
+  {
+   "desde": 32.0,
+   "hasta": 32.5,
+   "texto": "larguisimos. / @PARALISISALDORMIR",
+   "zona": "centro"
+  },
+  {
+   "desde": 33.0,
+   "hasta": 33.0,
+   "texto": "Salis a l / @PARALISISALDORMIR",
+   "zona": "centro"
+  },
+  {
+   "desde": 33.5,
+   "hasta": 33.5,
+   "texto": "Salis a la autovia / @PARALISISALDORMIR",
+   "zona": "centro"
+  },
+  {
+   "desde": 34.0,
+   "hasta": 34.0,
+   "texto": "Salis a la autovia.y / pisa / @PARALISISALDORMIR",
+   "zona": "centro"
+  },
+  {
+   "desde": 34.5,
+   "hasta": 34.5,
+   "texto": "a fondo. / @PARALISISALDORMIR",
+   "zona": "centro"
+  },
+  {
+   "desde": 35.0,
+   "hasta": 35.0,
+   "texto": "Eso / @PARALISISALDORMIR",
+   "zona": "centro"
+  },
+  {
+   "desde": 35.5,
+   "hasta": 35.5,
+   "texto": "Eso se / @PARALISISALDORMIR",
+   "zona": "centro"
+  },
+  {
+   "desde": 36.0,
+   "hasta": 36.5,
+   "texto": "Eso se va quedando / atras... / @PARALISISALDORMIR",
+   "zona": "centro"
+  },
+  {
+   "desde": 37.0,
+   "hasta": 37.0,
+   "texto": "el I taximetro / 00:27 / TARIFA2 / @PARALISISALDORMIR",
+   "zona": "centro"
+  },
+  {
+   "desde": 37.5,
+   "hasta": 37.5,
+   "texto": "el taximetro / 00:27 / TARIFA2 / @PARALISISALDORMIR",
+   "zona": "centro"
+  },
+  {
+   "desde": 38.0,
+   "hasta": 38.5,
+   "texto": "el taximetro se para. / 00:27 / TARIFA2 / @PARALISISALDORMIR",
+   "zona": "centro"
+  },
+  {
+   "desde": 39.0,
+   "hasta": 39.0,
+   "texto": "《Solo baja / 00:27 / TARIFA2 / @PARALISISALDORMIR",
+   "zona": "centro"
+  },
+  {
+   "desde": 39.5,
+   "hasta": 39.5,
+   "texto": "《Solo baja si lo tienes / 00:2 / TARIFA2 / @PARALISISALDORMIR",
+   "zona": "centro"
+  },
+  {
+   "desde": 40.0,
+   "hasta": 40.0,
+   "texto": "《Solo baja si lo tienes / cerca, / 2:00 / TARIFA2 / @PARALISISALDORMIR",
+   "zona": "centro"
+  },
+  {
+   "desde": 40.5,
+   "hasta": 40.5,
+   "texto": "O si / 00:2 / TARIFA2 / @PARALISISALDORMIR",
+   "zona": "centro"
+  },
+  {
+   "desde": 41.0,
+   "hasta": 41.0,
+   "texto": "O si lo miras. / 00:2 / TARIFA2 / @PARALISISALDORMIR",
+   "zona": "centro"
+  },
+  {
+   "desde": 41.5,
+   "hasta": 41.5,
+   "texto": "o si lo miras. Asi / 00:27 / TARIFA2 / @PARALISISALDORMIR",
+   "zona": "centro"
+  },
+  {
+   "desde": 42.0,
+   "hasta": 42.0,
+   "texto": "no paramos / 00:27 / 07:51 / @PARALISISALDORMIR",
+   "zona": "centro"
+  },
+  {
+   "desde": 42.5,
+   "hasta": 42.5,
+   "texto": "no paramos hasta / .00:27 / 07:51 / @PARALISISALDORMIR",
+   "zona": "centro"
+  },
+  {
+   "desde": 43.0,
+   "hasta": 43.0,
+   "texto": "no paramos hasta / que salga el / 00:27 / 07:51 / @PARALISISALDORMIR",
+   "zona": "centro"
+  },
+  {
+   "desde": 43.5,
+   "hasta": 43.5,
+   "texto": "sol>>. / 00:27 / 07:51 / @PARALISISALDORMIR",
+   "zona": "centro"
+  },
+  {
+   "desde": 44.0,
+   "hasta": 44.0,
+   "texto": "00:27 / 07:5 / @PARALISISALDORMIR",
+   "zona": "centro"
+  },
+  {
+   "desde": 44.5,
+   "hasta": 44.5,
+   "texto": "Dais vueltas / @PARALISISALDORMIR",
+   "zona": "centro"
+  },
+  {
+   "desde": 45.0,
+   "hasta": 45.0,
+   "texto": "Dais vueltas toda / @PARALISISALDORMIR",
+   "zona": "centro"
+  },
+  {
+   "desde": 45.5,
+   "hasta": 46.0,
+   "texto": "Dais vueltas toda la / noche. / @PARALISISALDORMIR",
+   "zona": "centro"
+  },
+  {
+   "desde": 46.5,
+   "hasta": 46.5,
+   "texto": "Cada vez / ABIERTO / 24H / @PARALISISALDORMIR",
+   "zona": "centro"
+  },
+  {
+   "desde": 47.0,
+   "hasta": 47.0,
+   "texto": "Cada vez que pasais / por / ABIERTO / @PARALISISALDORMIR",
+   "zona": "centro"
+  },
+  {
+   "desde": 47.5,
+   "hasta": 47.5,
+   "texto": "gasolinera, / ABIERTO / 24H / @PARALISISALDORMIR",
+   "zona": "centro"
+  },
+  {
+   "desde": 48.0,
+   "hasta": 48.0,
+   "texto": "gasolinera,el / ABIERTO / 24H / @PARALISISALDORMIR",
+   "zona": "centro"
+  },
+  {
+   "desde": 48.5,
+   "hasta": 48.5,
+   "texto": "gasolinera,el / empleado / ABIERTO / 24H / @PARALISISALDORMIR",
+   "zona": "centro"
+  },
+  {
+   "desde": 49.0,
+   "hasta": 49.5,
+   "texto": "levanta su carton / @PARALISISALDORMIR",
+   "zona": "centro"
+  },
+  {
+   "desde": 50.0,
+   "hasta": 50.5,
+   "texto": "levanta su carton: / 《AGUANTA》 / @PARALISISALDORMIR",
+   "zona": "centro"
+  },
+  {
+   "desde": 51.0,
+   "hasta": 51.0,
+   "texto": "Le preguntas / 00:27 / 07:51 / @PARALISISALDORMIR",
+   "zona": "centro"
+  },
+  {
+   "desde": 51.5,
+   "hasta": 51.5,
+   "texto": "Le preguntas por / 00:27 / @PARALISISALDORMIR",
+   "zona": "centro"
+  },
+  {
+   "desde": 52.0,
+   "hasta": 52.0,
+   "texto": "camaras / 00:27 / 07:5 / @PARALISISALDORMIR",
+   "zona": "centro"
+  },
+  {
+   "desde": 52.5,
+   "hasta": 52.5,
+   "texto": "camaras de la / 00:27 / 07:51 / @PARALISISALDORMIR",
+   "zona": "centro"
+  },
+  {
+   "desde": 53.0,
+   "hasta": 53.0,
+   "texto": "camaras de la / gasolinera: / 00:27 / 07:51 / @PARALISISALDORMIR",
+   "zona": "centro"
+  },
+  {
+   "desde": 53.5,
+   "hasta": 53.5,
+   "texto": "camaras de la / gasolinera: / 00:27 / 07:5 / @PARALISISALDORMIR",
+   "zona": "centro"
+  },
+  {
+   "desde": 54.0,
+   "hasta": 54.0,
+   "texto": "bajaron. / 00:2 / @PARALISISALDORMIR",
+   "zona": "centro"
+  },
+  {
+   "desde": 54.5,
+   "hasta": 54.5,
+   "texto": "bajaron. Ninguno / 00 / @PARALISISALDORMIR",
+   "zona": "centro"
+  },
+  {
+   "desde": 55.0,
+   "hasta": 55.0,
+   "texto": "bajaron. Ninguno vio / @PARALISISALDORMIR",
+   "zona": "centro"
+  },
+  {
+   "desde": 55.5,
+   "hasta": 56.0,
+   "texto": "amanecer>. / 07:51 / @PARALISISALDORMIR",
+   "zona": "centro"
+  },
+  {
+   "desde": 56.5,
+   "hasta": 56.5,
+   "texto": "《Hace veinte / 07:51 / @PARALISISALDORMIR",
+   "zona": "centro"
+  },
+  {
+   "desde": 57.0,
+   "hasta": 57.0,
+   "texto": "《Hace veinte anos, / 07:51 / @PARALISISALDORMIR",
+   "zona": "centro"
+  },
+  {
+   "desde": 57.5,
+   "hasta": 57.5,
+   "texto": "《Hace veinte anos, el / ultimo / 07:51 / @PARALISISALDORMIR",
+   "zona": "centro"
+  },
+  {
+   "desde": 58.0,
+   "hasta": 58.0,
+   "texto": "pasajero / 07:51 / @PARALISISALDORMIR",
+   "zona": "centro"
+  },
+  {
+   "desde": 58.5,
+   "hasta": 58.5,
+   "texto": "pasajero era yo. / 07:51 / @PARALISISALDORMIR",
+   "zona": "centro"
+  },
+  {
+   "desde": 59.0,
+   "hasta": 59.0,
+   "texto": "pasajero era yo. / Aguanté / 07:51 / @PARALISISALDORMIR",
+   "zona": "centro"
+  },
+  {
+   "desde": 59.5,
+   "hasta": 59.5,
+   "texto": "pasajero era yo. / Aguanté / @PARALISISALDORMIR 07:51",
+   "zona": "centro"
+  },
+  {
+   "desde": 60.0,
+   "hasta": 60.0,
+   "texto": "la noche / TARIFA2 / @PARALISISALDORMIR",
+   "zona": "centro"
+  },
+  {
+   "desde": 60.5,
+   "hasta": 60.5,
+   "texto": "la noche mirandolo / TARIFA2 / @PARALISISALDORMIR",
+   "zona": "centro"
+  },
+  {
+   "desde": 61.0,
+   "hasta": 61.0,
+   "texto": "espejo》. / 2.00 / TARIFA2 / @PARALISISALDORMIR",
+   "zona": "centro"
+  },
+  {
+   "desde": 61.5,
+   "hasta": 61.5,
+   "texto": "espejo》. / TARIFA2 / @PARALISISALDORMIR",
+   "zona": "centro"
+  },
+  {
+   "desde": 62.0,
+   "hasta": 62.0,
+   "texto": "《Pero / 00:2 / TARIFA2 / @PARALISISALDORMIR",
+   "zona": "centro"
+  },
+  {
+   "desde": 62.5,
+   "hasta": 62.5,
+   "texto": "《Pero justo / @PARALISISALDORMIR 07:51",
+   "zona": "centro"
+  },
+  {
+   "desde": 63.0,
+   "hasta": 63.0,
+   "texto": "saliera / @PARALISISALDORMIR 07:51",
+   "zona": "centro"
+  },
+  {
+   "desde": 63.5,
+   "hasta": 63.5,
+   "texto": "saliera el / @PARALISISALDORMIR 07:51",
+   "zona": "centro"
+  },
+  {
+   "desde": 64.0,
+   "hasta": 64.0,
+   "texto": "saliera el sol... / @PARALISISALDORMIR 07:51",
+   "zona": "centro"
+  },
+  {
+   "desde": 64.5,
+   "hasta": 64.5,
+   "texto": "saliera el sol...me / giré》. / @PARALISISALDORMIR 07:51",
+   "zona": "centro"
+  },
+  {
+   "desde": 65.0,
+   "hasta": 65.0,
+   "texto": "saliera el sol... me / giré》. / @PARALISISALDORMIR 07:51",
+   "zona": "centro"
+  },
+  {
+   "desde": 65.5,
+   "hasta": 65.5,
+   "texto": "《AI / @PARALISISALDORMIR 07:51",
+   "zona": "centro"
+  },
+  {
+   "desde": 66.0,
+   "hasta": 66.0,
+   "texto": "《Al amanecer, / 00:27 / TARIFA2 / @PARALISISALDORMIR",
+   "zona": "centro"
+  },
+  {
+   "desde": 66.5,
+   "hasta": 66.5,
+   "texto": "《Al amanecer, lo que / 00:2 / TARIFA2 / @PARALISISALDORMIR",
+   "zona": "centro"
+  },
+  {
+   "desde": 67.0,
+   "hasta": 67.0,
+   "texto": "el espejo / 00:2 / TARIFA2 / @PARALISISALDORMIR",
+   "zona": "centro"
+  },
+  {
+   "desde": 67.5,
+   "hasta": 67.5,
+   "texto": "el espejo se / 00:2 / TARIFA2 / @PARALISISALDORMIR",
+   "zona": "centro"
+  },
+  {
+   "desde": 68.0,
+   "hasta": 68.0,
+   "texto": "el espejo se queda en / el / 2.00 / TARIFA2 / @PARALISISALDORMIR",
+   "zona": "centro"
+  },
+  {
+   "desde": 68.5,
+   "hasta": 68.5,
+   "texto": "espejo>》. / 2:00 / TARIFA2 / @PARALISISALDORMIR",
+   "zona": "centro"
+  },
+  {
+   "desde": 69.0,
+   "hasta": 69.0,
+   "texto": "espejo>. / TARIFA2 / @PARALISISALDORMIR",
+   "zona": "centro"
+  },
+  {
+   "desde": 69.5,
+   "hasta": 69.5,
+   "texto": "《Yo lo miré 00:27 / TARIFA2 / 07:51 / @PARALISISALDORMIR",
+   "zona": "centro"
+  },
+  {
+   "desde": 70.0,
+   "hasta": 70.0,
+   "texto": "00:27 / TARIFA2 / 《Yo lo mire a la cara: / 07:51 / @PARALISISALDORMIR",
+   "zona": "centro"
+  },
+  {
+   "desde": 70.5,
+   "hasta": 70.5,
+   "texto": "00:27 / TARIFA2 / por eso / 07:51 / @PARALISISALDORMIR",
+   "zona": "arriba"
+  },
+  {
+   "desde": 71.0,
+   "hasta": 71.5,
+   "texto": "00:27 / TARIFA2 / por eso sigue suelto, / 07:51 / @PARALISISALDORMIR",
+   "zona": "arriba"
+  },
+  {
+   "desde": 72.0,
+   "hasta": 72.0,
+   "texto": "TARIFA2 / se me borran / 07:51 / @PARALISISALDORMIR",
+   "zona": "centro"
+  },
+  {
+   "desde": 72.5,
+   "hasta": 73.0,
+   "texto": "TARIFA2 / se me borran las / marcas》 / 07:51 / @PARALISISALDORMIR",
+   "zona": "arriba"
+  },
+  {
+   "desde": 73.5,
+   "hasta": 73.5,
+   "texto": "TARIFA2 / se me borran las / marcas》 / @PARALISISALDORMIR",
+   "zona": "arriba"
+  },
+  {
+   "desde": 74.0,
+   "hasta": 74.0,
+   "texto": "Casi a las / TARIFA2 / 07:51 / @PARALISISALDORMIR",
+   "zona": "centro"
+  },
+  {
+   "desde": 74.5,
+   "hasta": 74.5,
+   "texto": "Casi a las ocho, / 07:51 / @PARALISISALDORMIR",
+   "zona": "centro"
+  },
+  {
+   "desde": 75.0,
+   "hasta": 75.0,
+   "texto": "Casi a las ocho,se / enciende / 07:51 / @PARALISISALDORMIR",
+   "zona": "centro"
+  },
+  {
+   "desde": 75.5,
+   "hasta": 76.0,
+   "texto": "la luz de la gasolina. / 07:51 / @PARALISISALDORMIR",
+   "zona": "centro"
+  },
+  {
+   "desde": 76.5,
+   "hasta": 76.5,
+   "texto": "EI / 07:51 / @PARALISISALDORMIR",
+   "zona": "centro"
+  },
+  {
+   "desde": 77.0,
+   "hasta": 77.0,
+   "texto": "El taxi va / 07:51 / @PARALISISALDORMIR",
+   "zona": "centro"
+  },
+  {
+   "desde": 77.5,
+   "hasta": 77.5,
+   "texto": "El taxi va cada / 07:51 / @PARALISISALDORMIR",
+   "zona": "centro"
+  },
+  {
+   "desde": 78.0,
+   "hasta": 78.0,
+   "texto": "despacio. / 07:51 / @PARALISISALDORMIR",
+   "zona": "centro"
+  },
+  {
+   "desde": 78.5,
+   "hasta": 78.5,
+   "texto": "despacio. / 07:5 / @PARALISISALDORMIR",
+   "zona": "centro"
+  },
+  {
+   "desde": 79.0,
+   "hasta": 79.0,
+   "texto": "despacio. Y / 00:27 / TARIFA2 / @PARALISISALDORMIR",
+   "zona": "centro"
+  },
+  {
+   "desde": 79.5,
+   "hasta": 79.5,
+   "texto": "despacio. Y los / segundos / 00:27 / TARIFA2 / @PARALISISALDORMIR",
+   "zona": "centro"
+  },
+  {
+   "desde": 80.0,
+   "hasta": 80.0,
+   "texto": "vuelven / 00:26 / TARIFA2 / @PARALISISALDORMIR",
+   "zona": "centro"
+  },
+  {
+   "desde": 80.5,
+   "hasta": 81.0,
+   "texto": "vuelven a bajar. / TARIFA2 / @PARALISISALDORMIR",
+   "zona": "centro"
+  },
+  {
+   "desde": 81.5,
+   "hasta": 81.5,
+   "texto": "Algo cae / 00:25 / @PARALISISALDORMIR",
+   "zona": "centro"
+  },
+  {
+   "desde": 82.0,
+   "hasta": 82.0,
+   "texto": "Algo cae sobre / 00:25 / @PARALISISALDORMIR",
+   "zona": "centro"
+  },
+  {
+   "desde": 82.5,
+   "hasta": 82.5,
+   "texto": "Algo cae sobre el / techo. / h2:00 / @PARALISISALDORMIR",
+   "zona": "centro"
+  },
+  {
+   "desde": 83.0,
+   "hasta": 83.0,
+   "texto": "por / 00:24 / @PARALISISALDORMIR",
+   "zona": "centro"
+  },
+  {
+   "desde": 83.5,
+   "hasta": 83.5,
+   "texto": "Y por tu ventanilla / @PARALISISALDORMIR",
+   "zona": "centro"
+  },
+  {
+   "desde": 84.0,
+   "hasta": 84.0,
+   "texto": "Y por tu ventanilla / baja / @PARALISISALDORMIR",
+   "zona": "centro"
+  },
+  {
+   "desde": 84.5,
+   "hasta": 84.5,
+   "texto": "cara, / @PARALISISALDORMIR",
+   "zona": "centro"
+  },
+  {
+   "desde": 85.0,
+   "hasta": 85.0,
+   "texto": "cara,del / @PARALISISALDORMIR",
+   "zona": "centro"
+  },
+  {
+   "desde": 85.5,
+   "hasta": 85.5,
+   "texto": "cara, del reves, / @PARALISISALDORMIR",
+   "zona": "centro"
+  },
+  {
+   "desde": 86.0,
+   "hasta": 86.0,
+   "texto": "cara, del reves, / pegada / @PARALISISALDORMIR",
+   "zona": "centro"
+  },
+  {
+   "desde": 86.5,
+   "hasta": 87.0,
+   "texto": "cristal. / @PARALISISALDORMIR",
+   "zona": "centro"
+  },
+  {
+   "desde": 87.5,
+   "hasta": 87.5,
+   "texto": "La miras / @PARALISISALDORMIR",
+   "zona": "centro"
+  },
+  {
+   "desde": 88.0,
+   "hasta": 88.5,
+   "texto": "La miras un segundo. / @PARALISISALDORMIR",
+   "zona": "centro"
+  },
+  {
+   "desde": 89.0,
+   "hasta": 89.0,
+   "texto": "taximetro / @PARALISISALDORMIR",
+   "zona": "centro"
+  },
+  {
+   "desde": 89.5,
+   "hasta": 89.5,
+   "texto": "taximetro / 00: 19 / TARIFA2 / @PARALISISALDORMIR",
+   "zona": "centro"
+  },
+  {
+   "desde": 90.0,
+   "hasta": 90.0,
+   "texto": "taximetro caea / 00: 12 / TARIFA2 / @PARALISISALDORMIR",
+   "zona": "centro"
+  },
+  {
+   "desde": 90.5,
+   "hasta": 90.5,
+   "texto": "taximetro cae a diez. / TARIFA2 / @PARALISISALDORMIR",
+   "zona": "centro"
+  },
+  {
+   "desde": 91.0,
+   "hasta": 91.0,
+   "texto": "EI / @PARALISISALDORMIR",
+   "zona": "centro"
+  },
+  {
+   "desde": 91.5,
+   "hasta": 92.0,
+   "texto": "El taxi tose... / @PARALISISALDORMIR",
+   "zona": "centro"
+  },
+  {
+   "desde": 92.5,
+   "hasta": 92.5,
+   "texto": "El taxi tose... y se / para / @PARALISISALDORMIR",
+   "zona": "centro"
+  },
+  {
+   "desde": 93.0,
+   "hasta": 93.5,
+   "texto": "en el arcen. / @PARALISISALDORMIR",
+   "zona": "centro"
+  },
+  {
+   "desde": 94.0,
+   "hasta": 94.0,
+   "texto": "El cielo / @PARALISISALDORMIR",
+   "zona": "centro"
+  },
+  {
+   "desde": 94.5,
+   "hasta": 94.5,
+   "texto": "El cielo empieza a / @PARALISISALDORMIR",
+   "zona": "centro"
+  },
+  {
+   "desde": 95.0,
+   "hasta": 95.5,
+   "texto": "El cielo empieza a / clarear. / @PARALISISALDORMIR",
+   "zona": "centro"
+  },
+  {
+   "desde": 96.0,
+   "hasta": 96.0,
+   "texto": "《Faltan / @PARALISISALDORMIR",
+   "zona": "centro"
+  },
+  {
+   "desde": 96.5,
+   "hasta": 97.0,
+   "texto": "《Faltan dos / minutos》, / @PARALISISALDORMIR",
+   "zona": "centro"
+  },
+  {
+   "desde": 97.5,
+   "hasta": 97.5,
+   "texto": "《Faltan dos / minutos》,susurra / @PARALISISALDORMIR",
+   "zona": "centro"
+  },
+  {
+   "desde": 98.0,
+   "hasta": 98.0,
+   "texto": "el taxista. / @PARALISISALDORMIR",
+   "zona": "centro"
+  },
+  {
+   "desde": 98.5,
+   "hasta": 98.5,
+   "texto": "taxista. / @PARALISISALDORMIR",
+   "zona": "centro"
+  },
+  {
+   "desde": 99.0,
+   "hasta": 99.0,
+   "texto": "Se abre / 00:09 / @PARALISISALDORMIR",
+   "zona": "centro"
+  },
+  {
+   "desde": 99.5,
+   "hasta": 99.5,
+   "texto": "Se abre la puerta / 00:09 / @PARALISISALDORMIR",
+   "zona": "centro"
+  },
+  {
+   "desde": 100.0,
+   "hasta": 100.0,
+   "texto": "izquierda... / 00:09 / @PARALISISALDORMIR",
+   "zona": "centro"
+  },
+  {
+   "desde": 100.5,
+   "hasta": 100.5,
+   "texto": "izquierda... / 00:09 / TARIFA2 / @PARALISISALDORMIR / 07",
+   "zona": "centro"
+  },
+  {
+   "desde": 101.0,
+   "hasta": 101.0,
+   "texto": "izquierda...y el / asiento / TARIFA2 / @PARALISISALDORMIR",
+   "zona": "centro"
+  },
+  {
+   "desde": 101.5,
+   "hasta": 101.5,
+   "texto": "lado / TARIFA2 / @PARALISISALDORMIR",
+   "zona": "centro"
+  },
+  {
+   "desde": 102.0,
+   "hasta": 102.5,
+   "texto": "lado se hunde. / TARIFA2 / @PARALISISALDORMIR",
+   "zona": "centro"
+  },
+  {
+   "desde": 103.0,
+   "hasta": 103.5,
+   "texto": "En el taximetro / TARIFA2 / @PARALISISALDORMIR",
+   "zona": "centro"
+  },
+  {
+   "desde": 104.0,
+   "hasta": 104.0,
+   "texto": "En el taximetro / quedan / TARIFA2 / @PARALISISALDORMIR",
+   "zona": "centro"
+  },
+  {
+   "desde": 104.5,
+   "hasta": 105.5,
+   "texto": "segundos. / TARIFA2 / @PARALISISALDORMIR",
+   "zona": "centro"
+  },
+  {
+   "desde": 106.0,
+   "hasta": 106.0,
+   "texto": "Que haces? / 00:05 Giras el espejo / hacia eso / TARIFA2 / @PARALISISALDORMIR",
+   "zona": "centro"
+  },
+  {
+   "desde": 106.5,
+   "hasta": 106.5,
+   "texto": "Que haces? / 00:05 Giras el espejo / hacia eso / Cierras los / ojos y aguantas / @PARALISISALDORMIR",
+   "zona": "centro"
+  },
+  {
+   "desde": 107.0,
+   "hasta": 107.0,
+   "texto": "La / 00:05 Giras el espejo / hacia eso / Cierras los / ojos y aguantas / @PARALISISALDORMIR",
+   "zona": "centro"
+  },
+  {
+   "desde": 107.5,
+   "hasta": 107.5,
+   "texto": "La A: / 00:05 Giras el espejo / hacia eso / Cierras los / ojos y aguantas / @PARALISISALDORMIR",
+   "zona": "centro"
+  },
+  {
+   "desde": 108.0,
+   "hasta": 108.0,
+   "texto": "La A: coges / 50:00 Giras el espejo / hacia eso / Cierras los / ojos y aguantas / @PARALISISALDORMIR",
+   "zona": "centro"
+  },
+  {
+   "desde": 108.5,
+   "hasta": 108.5,
+   "texto": "La A: coges el espejo / 00:05 Giras el espejo / hacia eso / Cierras los / ojos y aguantas / @PARALISISALDORMIR",
+   "zona": "centro"
+  },
+  {
+   "desde": 109.0,
+   "hasta": 109.0,
+   "texto": "lo giras / 00:05 Giras el espejo / hacia eso / Cierras los / ojos y aguantas / @PARALISISALDORMIR",
+   "zona": "centro"
+  },
+  {
+   "desde": 109.5,
+   "hasta": 110.0,
+   "texto": "lo giras hacia eso. / 00:05 Giras el espejo / hacia eso / Cierras los / ojos y aguantas / @PARALISISALDORMIR",
+   "zona": "centro"
+  },
+  {
+   "desde": 110.5,
+   "hasta": 110.5,
+   "texto": "O la / 00:05 Giras el espejo / hacia eso / Cierras los / ojos y aguantas / @PARALISISALDORMIR",
+   "zona": "centro"
+  },
+  {
+   "desde": 111.0,
+   "hasta": 111.0,
+   "texto": "O la B: / 00:05 Giras el espejo / hacia eso / Cierras los / ojos y aguantas / @PARALISISALDORMIR",
+   "zona": "centro"
+  },
+  {
+   "desde": 111.5,
+   "hasta": 111.5,
+   "texto": "O la B: cierras / 00:05 Giras el espejo / hacia eso / Cierras los / ojos y aguantas / @PARALISISALDORMIR",
+   "zona": "centro"
+  },
+  {
+   "desde": 112.0,
+   "hasta": 112.0,
+   "texto": "O la B:cierras los / ojos. / 00:05 Giras el espejo / hacia eso / Cierras los / ojos y aguantas / @PARALISISALDORMIR",
+   "zona": "centro"
+  },
+  {
+   "desde": 112.5,
+   "hasta": 112.5,
+   "texto": "y aguantas / 00:05 Giras el espejo / hacia eso / Cierras los / ojos y aguantas / @PARALISISALDORMIR",
+   "zona": "centro"
+  },
+  {
+   "desde": 113.0,
+   "hasta": 113.0,
+   "texto": "y aguantas sin mirr / 00:05 Giras el espejo / hacia eso / Cierras los / ojos y aguantas / @PARALISISALDORMIR",
+   "zona": "centro"
+  },
+  {
+   "desde": 113.5,
+   "hasta": 113.5,
+   "texto": "y aguantas sin mirar / hasta / 00:05 Giras el espejo / hacia eso / Cierras los / ojos y aguantas / @PARALISISALDORMIR",
+   "zona": "centro"
+  },
+  {
+   "desde": 114.0,
+   "hasta": 114.0,
+   "texto": "salga / 00:05 Giras el espejo / hacia eso / Cierras los / ojos y aguantas / @PARALISISALDORMIR",
+   "zona": "centro"
+  },
+  {
+   "desde": 114.5,
+   "hasta": 115.0,
+   "texto": "salga el sol. / 00:05 Giras el espejo / hacia eso / Cierras los / ojos y aguantas / @PARALISISALDORMIR",
+   "zona": "centro"
+  },
+  {
+   "desde": 115.5,
+   "hasta": 115.5,
+   "texto": "Sigueme para / TARIFA2 / @PARALISISALDORMIR",
+   "zona": "centro"
+  },
+  {
+   "desde": 116.0,
+   "hasta": 116.0,
+   "texto": "Sigueme para ver / como / TARIFA2 / @PARALISISALDORMIR",
+   "zona": "centro"
+  },
+  {
+   "desde": 116.5,
+   "hasta": 117.0,
+   "texto": "Sigueme para ver / como sigue. / TARIFA2 / @PARALISISALDORMIR",
+   "zona": "centro"
+  }
+ ],
+ "primer_texto_s": 0.0,
+ "texto_gancho": "Gano / Subes a / tu casa / Te quedas / en el taxi / @PARALISISALDORMIR | Gano la B: / Subes a / tu casa / Te quedas / en el taxi / OPARALISISALDORMIR | Gano la B:te quedas / OPARALISISALDORMIR | el taxi. / OPARALISISALDORMIR | taxi. / OPARALISISALDORMIR | en / OPARALISISALDORMIR",
+ "palabras_texto_gancho": 36,
+ "pct_tiempo_con_texto": 100,
+ "habla": {
+  "hay_voz": true,
+  "primera_palabra_s": 0.0,
+  "palabras": 347,
+  "palabras_por_seg": 2.97,
+  "palabras_por_seg_hablando": 3.89,
+  "palabras_primeros_3s": 11,
+  "frase_primeros_3s": "Ganó la B, te quedas en el taxi y en tu"
+ },
+ "volumen": {
+  "integrado_lufs": -21.1,
+  "por_segundo": [
+   -50.5,
+   -21.6,
+   -30.9,
+   -19.6,
+   -18.9,
+   -25.4,
+   -21.3,
+   -39.0,
+   -18.8,
+   -27.1,
+   -29.7,
+   -21.1,
+   -20.1,
+   -24.9,
+   -29.2,
+   -19.6,
+   -20.8,
+   -25.7,
+   -22.6,
+   -30.4,
+   -16.6,
+   -19.1,
+   -28.0,
+   -21.6,
+   -26.6,
+   -19.1,
+   -27.8,
+   -23.4,
+   -25.0,
+   -22.7,
+   -25.1,
+   -23.1,
+   -30.5,
+   -19.1,
+   -25.0,
+   -28.7,
+   -24.9,
+   -25.6,
+   -34.7,
+   -17.7,
+   -26.3,
+   -26.1,
+   -18.3,
+   -26.3,
+   -28.7,
+   -23.6,
+   -28.2,
+   -22.0,
+   -21.0,
+   -27.5,
+   -23.7,
+   -23.5,
+   -19.8,
+   -28.4,
+   -22.3,
+   -22.8,
+   -30.7,
+   -20.5,
+   -22.6,
+   -26.2,
+   -19.4,
+   -30.6,
+   -27.6,
+   -22.3,
+   -32.1,
+   -32.8,
+   -22.1,
+   -21.7,
+   -24.9,
+   -25.3,
+   -24.6,
+   -25.6,
+   -23.0,
+   -37.4,
+   -22.9,
+   -21.1,
+   -32.9,
+   -22.5,
+   -28.2,
+   -27.2,
+   -24.7,
+   -28.1,
+   -27.4,
+   -26.0,
+   -24.4,
+   -27.8,
+   -25.7,
+   -31.8,
+   -28.9,
+   -26.3,
+   -30.0,
+   -26.1,
+   -26.4,
+   -31.3,
+   -22.7,
+   -35.0,
+   -28.1,
+   -31.6,
+   -33.2,
+   -20.9,
+   -25.5,
+   -22.8,
+   -32.2,
+   -22.9,
+   -24.2,
+   -36.7,
+   -28.6,
+   -26.7,
+   -21.7,
+   -21.2,
+   -29.8,
+   -23.8,
+   -23.0,
+   -22.6,
+   -25.9,
+   -27.0,
+   -28.7,
+   -41.0
+  ],
+  "silencios": [
+   {
+    "desde": 7.2,
+    "hasta": 7.9
+   },
+   {
+    "desde": 116.6,
+    "hasta": 117.2
+   },
+   {
+    "desde": 117.2,
+    "hasta": 117.7
+   }
+  ]
+ }
+}

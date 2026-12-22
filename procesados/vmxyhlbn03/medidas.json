@@ -1,0 +1,1081 @@
+{
+ "cortes": [
+  8.15,
+  10.62,
+  12.9,
+  72.15,
+  97.32,
+  100.23,
+  101.87
+ ],
+ "n_cortes": 7,
+ "primer_corte_s": 8.15,
+ "cortes_por_10s": 0.67,
+ "plano_medio_s": 13.0,
+ "plano_mas_largo_s": 59.25,
+ "texto_pantalla": [
+  {
+   "desde": 0.5,
+   "hasta": 0.5,
+   "texto": "Espana",
+   "zona": "abajo"
+  },
+  {
+   "desde": 2.0,
+   "hasta": 2.0,
+   "texto": "sabias",
+   "zona": "abajo"
+  },
+  {
+   "desde": 2.5,
+   "hasta": 2.5,
+   "texto": "una",
+   "zona": "abajo"
+  },
+  {
+   "desde": 3.0,
+   "hasta": 3.0,
+   "texto": "parte",
+   "zona": "abajo"
+  },
+  {
+   "desde": 3.5,
+   "hasta": 3.5,
+   "texto": "este",
+   "zona": "abajo"
+  },
+  {
+   "desde": 4.5,
+   "hasta": 4.5,
+   "texto": "pertenece",
+   "zona": "abajo"
+  },
+  {
+   "desde": 5.0,
+   "hasta": 5.5,
+   "texto": "Reino Unido",
+   "zona": "abajo"
+  },
+  {
+   "desde": 6.5,
+   "hasta": 6.5,
+   "texto": "llama",
+   "zona": "abajo"
+  },
+  {
+   "desde": 7.0,
+   "hasta": 7.0,
+   "texto": "Gibr / Gibraltar",
+   "zona": "centro"
+  },
+  {
+   "desde": 7.5,
+   "hasta": 7.5,
+   "texto": "Gibraltar / Gibraltar",
+   "zona": "centro"
+  },
+  {
+   "desde": 8.5,
+   "hasta": 8.5,
+   "texto": "territorio",
+   "zona": "abajo"
+  },
+  {
+   "desde": 9.0,
+   "hasta": 9.0,
+   "texto": "britanico:",
+   "zona": "abajo"
+  },
+  {
+   "desde": 9.5,
+   "hasta": 10.0,
+   "texto": "ultramar",
+   "zona": "abajo"
+  },
+  {
+   "desde": 11.0,
+   "hasta": 11.0,
+   "texto": "casi",
+   "zona": "abajo"
+  },
+  {
+   "desde": 11.5,
+   "hasta": 11.5,
+   "texto": "mitad",
+   "zona": "abajo"
+  },
+  {
+   "desde": 12.0,
+   "hasta": 12.0,
+   "texto": "su",
+   "zona": "abajo"
+  },
+  {
+   "desde": 12.5,
+   "hasta": 12.5,
+   "texto": "superficie",
+   "zona": "abajo"
+  },
+  {
+   "desde": 13.0,
+   "hasta": 13.0,
+   "texto": "esta / 33777839390",
+   "zona": "abajo"
+  },
+  {
+   "desde": 13.5,
+   "hasta": 13.5,
+   "texto": "ocupada",
+   "zona": "abajo"
+  },
+  {
+   "desde": 14.0,
+   "hasta": 14.0,
+   "texto": "AAA / una",
+   "zona": "abajo"
+  },
+  {
+   "desde": 14.5,
+   "hasta": 14.5,
+   "texto": "RAA / AAA / roca",
+   "zona": "abajo"
+  },
+  {
+   "desde": 15.0,
+   "hasta": 15.0,
+   "texto": "AAA / AAA",
+   "zona": "abajo"
+  },
+  {
+   "desde": 16.0,
+   "hasta": 16.0,
+   "texto": "Espana",
+   "zona": "abajo"
+  },
+  {
+   "desde": 16.5,
+   "hasta": 16.5,
+   "texto": "siempre",
+   "zona": "abajo"
+  },
+  {
+   "desde": 17.0,
+   "hasta": 17.0,
+   "texto": "intentado",
+   "zona": "abajo"
+  },
+  {
+   "desde": 17.5,
+   "hasta": 17.5,
+   "texto": "recuperar",
+   "zona": "abajo"
+  },
+  {
+   "desde": 18.0,
+   "hasta": 18.0,
+   "texto": "lugar",
+   "zona": "abajo"
+  },
+  {
+   "desde": 19.5,
+   "hasta": 19.5,
+   "texto": "qué",
+   "zona": "abajo"
+  },
+  {
+   "desde": 20.0,
+   "hasta": 20.0,
+   "texto": "pertenece",
+   "zona": "abajo"
+  },
+  {
+   "desde": 20.5,
+   "hasta": 20.5,
+   "texto": "al",
+   "zona": "abajo"
+  },
+  {
+   "desde": 21.0,
+   "hasta": 21.0,
+   "texto": "Reino Unido",
+   "zona": "abajo"
+  },
+  {
+   "desde": 22.0,
+   "hasta": 22.5,
+   "texto": "antiguamente",
+   "zona": "abajo"
+  },
+  {
+   "desde": 23.0,
+   "hasta": 23.0,
+   "texto": "Espana",
+   "zona": "abajo"
+  },
+  {
+   "desde": 23.5,
+   "hasta": 23.5,
+   "texto": "era",
+   "zona": "abajo"
+  },
+  {
+   "desde": 24.0,
+   "hasta": 24.0,
+   "texto": "diferente",
+   "zona": "abajo"
+  },
+  {
+   "desde": 24.5,
+   "hasta": 24.5,
+   "texto": "como",
+   "zona": "abajo"
+  },
+  {
+   "desde": 25.0,
+   "hasta": 25.0,
+   "texto": "hoy",
+   "zona": "abajo"
+  },
+  {
+   "desde": 26.0,
+   "hasta": 26.0,
+   "texto": "tenia",
+   "zona": "abajo"
+  },
+  {
+   "desde": 26.5,
+   "hasta": 26.5,
+   "texto": "colonias",
+   "zona": "abajo"
+  },
+  {
+   "desde": 27.0,
+   "hasta": 27.0,
+   "texto": "anb",
+   "zona": "abajo"
+  },
+  {
+   "desde": 27.5,
+   "hasta": 27.5,
+   "texto": "extendian",
+   "zona": "abajo"
+  },
+  {
+   "desde": 28.0,
+   "hasta": 28.0,
+   "texto": "desde",
+   "zona": "abajo"
+  },
+  {
+   "desde": 28.5,
+   "hasta": 28.5,
+   "texto": "America",
+   "zona": "abajo"
+  },
+  {
+   "desde": 29.0,
+   "hasta": 29.5,
+   "texto": "Filipinas",
+   "zona": "abajo"
+  },
+  {
+   "desde": 30.0,
+   "hasta": 30.0,
+   "texto": "Asia",
+   "zona": "abajo"
+  },
+  {
+   "desde": 31.0,
+   "hasta": 31.0,
+   "texto": "era",
+   "zona": "abajo"
+  },
+  {
+   "desde": 31.5,
+   "hasta": 31.5,
+   "texto": "legado",
+   "zona": "abajo"
+  },
+  {
+   "desde": 32.0,
+   "hasta": 32.0,
+   "texto": "Rey",
+   "zona": "abajo"
+  },
+  {
+   "desde": 32.5,
+   "hasta": 32.5,
+   "texto": "Carlos",
+   "zona": "abajo"
+  },
+  {
+   "desde": 33.5,
+   "hasta": 33.5,
+   "texto": "pero",
+   "zona": "abajo"
+  },
+  {
+   "desde": 34.0,
+   "hasta": 34.0,
+   "texto": "tenia",
+   "zona": "abajo"
+  },
+  {
+   "desde": 34.5,
+   "hasta": 34.5,
+   "texto": "sol!y",
+   "zona": "abajo"
+  },
+  {
+   "desde": 35.0,
+   "hasta": 35.0,
+   "texto": "varones",
+   "zona": "abajo"
+  },
+  {
+   "desde": 36.0,
+   "hasta": 36.0,
+   "texto": "rey",
+   "zona": "abajo"
+  },
+  {
+   "desde": 36.5,
+   "hasta": 36.5,
+   "texto": "Carlos",
+   "zona": "abajo"
+  },
+  {
+   "desde": 38.0,
+   "hasta": 38.0,
+   "texto": "eligio",
+   "zona": "abajo"
+  },
+  {
+   "desde": 38.5,
+   "hasta": 38.5,
+   "texto": "Felipe",
+   "zona": "abajo"
+  },
+  {
+   "desde": 39.0,
+   "hasta": 39.0,
+   "texto": "como",
+   "zona": "abajo"
+  },
+  {
+   "desde": 39.5,
+   "hasta": 39.5,
+   "texto": "heredero",
+   "zona": "abajo"
+  },
+  {
+   "desde": 40.5,
+   "hasta": 40.5,
+   "texto": "era",
+   "zona": "abajo"
+  },
+  {
+   "desde": 41.0,
+   "hasta": 41.0,
+   "texto": "Nieto",
+   "zona": "abajo"
+  },
+  {
+   "desde": 41.5,
+   "hasta": 41.5,
+   "texto": "de",
+   "zona": "abajo"
+  },
+  {
+   "desde": 43.0,
+   "hasta": 43.0,
+   "texto": "preocupo",
+   "zona": "abajo"
+  },
+  {
+   "desde": 44.0,
+   "hasta": 44.0,
+   "texto": "enormemente",
+   "zona": "abajo"
+  },
+  {
+   "desde": 44.5,
+   "hasta": 45.0,
+   "texto": "Reino Unido",
+   "zona": "abajo"
+  },
+  {
+   "desde": 45.5,
+   "hasta": 45.5,
+   "texto": "resto",
+   "zona": "abajo"
+  },
+  {
+   "desde": 46.0,
+   "hasta": 46.0,
+   "texto": "Europa",
+   "zona": "abajo"
+  },
+  {
+   "desde": 47.0,
+   "hasta": 47.0,
+   "texto": "porque",
+   "zona": "abajo"
+  },
+  {
+   "desde": 47.5,
+   "hasta": 47.5,
+   "texto": "surgir",
+   "zona": "abajo"
+  },
+  {
+   "desde": 48.0,
+   "hasta": 48.0,
+   "texto": "una",
+   "zona": "abajo"
+  },
+  {
+   "desde": 48.5,
+   "hasta": 48.5,
+   "texto": "alianza",
+   "zona": "abajo"
+  },
+  {
+   "desde": 49.0,
+   "hasta": 49.0,
+   "texto": "entre",
+   "zona": "abajo"
+  },
+  {
+   "desde": 50.5,
+   "hasta": 50.5,
+   "texto": "lo",
+   "zona": "abajo"
+  },
+  {
+   "desde": 51.0,
+   "hasta": 51.5,
+   "texto": "cambiaria",
+   "zona": "abajo"
+  },
+  {
+   "desde": 52.0,
+   "hasta": 52.0,
+   "texto": "equilibrio",
+   "zona": "abajo"
+  },
+  {
+   "desde": 52.5,
+   "hasta": 52.5,
+   "texto": "poder",
+   "zona": "abajo"
+  },
+  {
+   "desde": 53.0,
+   "hasta": 53.0,
+   "texto": "Europa",
+   "zona": "abajo"
+  },
+  {
+   "desde": 54.0,
+   "hasta": 54.0,
+   "texto": "para",
+   "zona": "abajo"
+  },
+  {
+   "desde": 54.5,
+   "hasta": 54.5,
+   "texto": "impedirlo",
+   "zona": "abajo"
+  },
+  {
+   "desde": 55.0,
+   "hasta": 55.0,
+   "texto": "Europa",
+   "zona": "abajo"
+  },
+  {
+   "desde": 55.5,
+   "hasta": 55.5,
+   "texto": "inici6",
+   "zona": "abajo"
+  },
+  {
+   "desde": 56.0,
+   "hasta": 56.0,
+   "texto": "guerra",
+   "zona": "abajo"
+  },
+  {
+   "desde": 56.5,
+   "hasta": 56.5,
+   "texto": "gran",
+   "zona": "abajo"
+  },
+  {
+   "desde": 57.0,
+   "hasta": 57.0,
+   "texto": "escala",
+   "zona": "abajo"
+  },
+  {
+   "desde": 58.0,
+   "hasta": 58.0,
+   "texto": "conocida",
+   "zona": "abajo"
+  },
+  {
+   "desde": 58.5,
+   "hasta": 58.5,
+   "texto": "la",
+   "zona": "abajo"
+  },
+  {
+   "desde": 59.0,
+   "hasta": 59.0,
+   "texto": "de",
+   "zona": "abajo"
+  },
+  {
+   "desde": 59.5,
+   "hasta": 59.5,
+   "texto": "sucesion",
+   "zona": "abajo"
+  },
+  {
+   "desde": 60.0,
+   "hasta": 60.0,
+   "texto": "espanola",
+   "zona": "abajo"
+  },
+  {
+   "desde": 61.5,
+   "hasta": 61.5,
+   "texto": "guerra",
+   "zona": "abajo"
+  },
+  {
+   "desde": 62.0,
+   "hasta": 62.0,
+   "texto": "la",
+   "zona": "abajo"
+  },
+  {
+   "desde": 62.5,
+   "hasta": 62.5,
+   "texto": "flota",
+   "zona": "abajo"
+  },
+  {
+   "desde": 63.0,
+   "hasta": 63.0,
+   "texto": "britanica",
+   "zona": "abajo"
+  },
+  {
+   "desde": 63.5,
+   "hasta": 63.5,
+   "texto": "capturo",
+   "zona": "abajo"
+  },
+  {
+   "desde": 64.0,
+   "hasta": 64.0,
+   "texto": "Gibraltar",
+   "zona": "abajo"
+  },
+  {
+   "desde": 65.0,
+   "hasta": 65.0,
+   "texto": "este",
+   "zona": "abajo"
+  },
+  {
+   "desde": 65.5,
+   "hasta": 65.5,
+   "texto": "lugar",
+   "zona": "abajo"
+  },
+  {
+   "desde": 66.0,
+   "hasta": 66.0,
+   "texto": "por",
+   "zona": "abajo"
+  },
+  {
+   "desde": 66.5,
+   "hasta": 66.5,
+   "texto": "todos",
+   "zona": "abajo"
+  },
+  {
+   "desde": 67.0,
+   "hasta": 67.0,
+   "texto": "barcos",
+   "zona": "abajo"
+  },
+  {
+   "desde": 67.5,
+   "hasta": 67.5,
+   "texto": "viajan",
+   "zona": "abajo"
+  },
+  {
+   "desde": 68.0,
+   "hasta": 68.0,
+   "texto": "entre",
+   "zona": "abajo"
+  },
+  {
+   "desde": 68.5,
+   "hasta": 69.0,
+   "texto": "mar Mediterraneo",
+   "zona": "abajo"
+  },
+  {
+   "desde": 69.5,
+   "hasta": 69.5,
+   "texto": "el",
+   "zona": "abajo"
+  },
+  {
+   "desde": 70.0,
+   "hasta": 70.5,
+   "texto": "oceano Atlantico",
+   "zona": "abajo"
+  },
+  {
+   "desde": 71.0,
+   "hasta": 71.0,
+   "texto": "deben",
+   "zona": "abajo"
+  },
+  {
+   "desde": 71.5,
+   "hasta": 71.5,
+   "texto": "pasar",
+   "zona": "abajo"
+  },
+  {
+   "desde": 72.5,
+   "hasta": 72.5,
+   "texto": "Espana",
+   "zona": "abajo"
+  },
+  {
+   "desde": 73.0,
+   "hasta": 73.0,
+   "texto": "intentado",
+   "zona": "abajo"
+  },
+  {
+   "desde": 73.5,
+   "hasta": 73.5,
+   "texto": "recuperar",
+   "zona": "abajo"
+  },
+  {
+   "desde": 74.0,
+   "hasta": 74.5,
+   "texto": "Gibraltar",
+   "zona": "abajo"
+  },
+  {
+   "desde": 75.5,
+   "hasta": 75.5,
+   "texto": "mediante",
+   "zona": "abajo"
+  },
+  {
+   "desde": 76.0,
+   "hasta": 76.5,
+   "texto": "diplomacia",
+   "zona": "abajo"
+  },
+  {
+   "desde": 77.5,
+   "hasta": 77.5,
+   "texto": "CONTRACT / de",
+   "zona": "centro"
+  },
+  {
+   "desde": 78.0,
+   "hasta": 78.0,
+   "texto": "CONTRACT / om / tratados",
+   "zona": "centro"
+  },
+  {
+   "desde": 78.5,
+   "hasta": 78.5,
+   "texto": "CONTRACT / fign",
+   "zona": "centro"
+  },
+  {
+   "desde": 79.0,
+   "hasta": 79.5,
+   "texto": "guerra",
+   "zona": "abajo"
+  },
+  {
+   "desde": 80.0,
+   "hasta": 80.0,
+   "texto": "cierre",
+   "zona": "abajo"
+  },
+  {
+   "desde": 80.5,
+   "hasta": 80.5,
+   "texto": "frontera",
+   "zona": "abajo"
+  },
+  {
+   "desde": 81.5,
+   "hasta": 81.5,
+   "texto": "incluso",
+   "zona": "abajo"
+  },
+  {
+   "desde": 82.0,
+   "hasta": 82.0,
+   "texto": "tratando",
+   "zona": "abajo"
+  },
+  {
+   "desde": 82.5,
+   "hasta": 82.5,
+   "texto": "convencer",
+   "zona": "abajo"
+  },
+  {
+   "desde": 83.0,
+   "hasta": 83.0,
+   "texto": "la",
+   "zona": "abajo"
+  },
+  {
+   "desde": 83.5,
+   "hasta": 83.5,
+   "texto": "poblaci6n",
+   "zona": "abajo"
+  },
+  {
+   "desde": 84.5,
+   "hasta": 84.5,
+   "texto": "pero",
+   "zona": "abajo"
+  },
+  {
+   "desde": 85.0,
+   "hasta": 85.0,
+   "texto": "ningun",
+   "zona": "abajo"
+  },
+  {
+   "desde": 85.5,
+   "hasta": 85.5,
+   "texto": "metodo",
+   "zona": "abajo"
+  },
+  {
+   "desde": 86.0,
+   "hasta": 86.0,
+   "texto": "tenido",
+   "zona": "abajo"
+  },
+  {
+   "desde": 86.5,
+   "hasta": 86.5,
+   "texto": "éxito",
+   "zona": "abajo"
+  },
+  {
+   "desde": 87.5,
+   "hasta": 87.5,
+   "texto": "EI",
+   "zona": "abajo"
+  },
+  {
+   "desde": 89.0,
+   "hasta": 89.0,
+   "texto": "habitantes",
+   "zona": "abajo"
+  },
+  {
+   "desde": 90.0,
+   "hasta": 90.0,
+   "texto": "Gibraltar",
+   "zona": "abajo"
+  },
+  {
+   "desde": 91.0,
+   "hasta": 91.0,
+   "texto": "sigue",
+   "zona": "abajo"
+  },
+  {
+   "desde": 91.5,
+   "hasta": 91.5,
+   "texto": "queriendo",
+   "zona": "abajo"
+  },
+  {
+   "desde": 92.0,
+   "hasta": 92.0,
+   "texto": "pertenecer",
+   "zona": "abajo"
+  },
+  {
+   "desde": 92.5,
+   "hasta": 93.0,
+   "texto": "Reino Unido",
+   "zona": "abajo"
+  },
+  {
+   "desde": 93.5,
+   "hasta": 93.5,
+   "texto": "VOTE / una",
+   "zona": "centro"
+  },
+  {
+   "desde": 94.0,
+   "hasta": 94.0,
+   "texto": "VOTE / votaci6n",
+   "zona": "centro"
+  },
+  {
+   "desde": 95.0,
+   "hasta": 95.0,
+   "texto": "despues",
+   "zona": "abajo"
+  },
+  {
+   "desde": 95.5,
+   "hasta": 95.5,
+   "texto": "mas",
+   "zona": "abajo"
+  },
+  {
+   "desde": 96.0,
+   "hasta": 96.0,
+   "texto": "300",
+   "zona": "abajo"
+  },
+  {
+   "desde": 96.5,
+   "hasta": 96.5,
+   "texto": "111111",
+   "zona": "centro"
+  },
+  {
+   "desde": 97.5,
+   "hasta": 98.0,
+   "texto": "Gibraltar",
+   "zona": "abajo"
+  },
+  {
+   "desde": 98.5,
+   "hasta": 98.5,
+   "texto": "desarrollado",
+   "zona": "abajo"
+  },
+  {
+   "desde": 99.0,
+   "hasta": 99.0,
+   "texto": "propia",
+   "zona": "abajo"
+  },
+  {
+   "desde": 99.5,
+   "hasta": 99.5,
+   "texto": "identidad",
+   "zona": "abajo"
+  },
+  {
+   "desde": 100.5,
+   "hasta": 100.5,
+   "texto": "propia",
+   "zona": "abajo"
+  },
+  {
+   "desde": 101.0,
+   "hasta": 101.0,
+   "texto": "cultura",
+   "zona": "abajo"
+  },
+  {
+   "desde": 102.0,
+   "hasta": 102.0,
+   "texto": "incluso'",
+   "zona": "abajo"
+  },
+  {
+   "desde": 102.5,
+   "hasta": 102.5,
+   "texto": "propio",
+   "zona": "abajo"
+  },
+  {
+   "desde": 103.0,
+   "hasta": 103.0,
+   "texto": "dialecto",
+   "zona": "abajo"
+  }
+ ],
+ "primer_texto_s": 0.5,
+ "texto_gancho": "Espana | sabias | una",
+ "palabras_texto_gancho": 3,
+ "pct_tiempo_con_texto": 79,
+ "habla": {
+  "hay_voz": true,
+  "primera_palabra_s": 0.0,
+  "palabras": 252,
+  "palabras_por_seg": 2.42,
+  "palabras_por_seg_hablando": 3.03,
+  "palabras_primeros_3s": 9,
+  "frase_primeros_3s": "Este es España, pero ¿sabías que una pequeña parte"
+ },
+ "volumen": {
+  "integrado_lufs": -27.2,
+  "por_segundo": [
+   -53.9,
+   -32.3,
+   -26.0,
+   -28.8,
+   -28.5,
+   -28.3,
+   -34.2,
+   -28.7,
+   -28.0,
+   -27.2,
+   -33.8,
+   -26.2,
+   -28.9,
+   -28.0,
+   -28.9,
+   -31.6,
+   -25.8,
+   -28.7,
+   -35.4,
+   -31.9,
+   -27.7,
+   -33.0,
+   -26.0,
+   -27.2,
+   -27.7,
+   -36.6,
+   -24.6,
+   -28.0,
+   -28.1,
+   -28.4,
+   -36.5,
+   -25.8,
+   -28.1,
+   -34.9,
+   -27.1,
+   -32.2,
+   -25.9,
+   -29.8,
+   -27.5,
+   -31.6,
+   -33.9,
+   -27.6,
+   -35.4,
+   -26.3,
+   -26.3,
+   -29.7,
+   -31.4,
+   -27.0,
+   -27.2,
+   -29.6,
+   -34.0,
+   -26.4,
+   -28.6,
+   -34.4,
+   -25.9,
+   -26.5,
+   -26.2,
+   -31.1,
+   -27.5,
+   -29.5,
+   -37.1,
+   -28.4,
+   -29.0,
+   -28.9,
+   -33.1,
+   -25.7,
+   -27.6,
+   -28.3,
+   -29.0,
+   -29.6,
+   -29.7,
+   -31.1,
+   -26.9,
+   -27.4,
+   -27.2,
+   -29.5,
+   -28.6,
+   -29.9,
+   -32.7,
+   -26.2,
+   -25.3,
+   -26.3,
+   -25.7,
+   -28.0,
+   -36.7,
+   -23.9,
+   -31.2,
+   -29.6,
+   -25.5,
+   -27.2,
+   -32.1,
+   -26.1,
+   -27.4,
+   -26.3,
+   -29.9,
+   -26.0,
+   -28.0,
+   -32.4,
+   -27.2,
+   -28.6,
+   -31.4,
+   -29.1,
+   -27.3,
+   -33.5,
+   -41.2
+  ],
+  "silencios": [
+   {
+    "desde": 6.0,
+    "hasta": 6.4
+   },
+   {
+    "desde": 18.5,
+    "hasta": 19.2
+   },
+   {
+    "desde": 25.3,
+    "hasta": 25.9
+   },
+   {
+    "desde": 33.1,
+    "hasta": 33.7
+   },
+   {
+    "desde": 39.7,
+    "hasta": 40.3
+   },
+   {
+    "desde": 60.4,
+    "hasta": 60.8
+   },
+   {
+    "desde": 64.6,
+    "hasta": 65.1
+   },
+   {
+    "desde": 86.7,
+    "hasta": 87.2
+   }
+  ]
+ }
+}

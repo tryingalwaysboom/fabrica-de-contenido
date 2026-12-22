@@ -1,0 +1,1004 @@
+{
+ "id": "vmxylteg00",
+ "url": "https://vm.tiktok.com/YGWntK3j5/",
+ "tiktok_id": "7719945121386581261",
+ "titulo": "",
+ "cuenta": "@soyundato",
+ "duracion": 66.0,
+ "ancho": 1080,
+ "alto": 1920,
+ "frames": 222,
+ "paso": 0.3,
+ "hojas": [
+  {
+   "file": "hoja-01.jpg",
+   "desde": 0.0,
+   "hasta": 4.5
+  },
+  {
+   "file": "hoja-02.jpg",
+   "desde": 4.8,
+   "hasta": 9.3
+  },
+  {
+   "file": "hoja-03.jpg",
+   "desde": 9.6,
+   "hasta": 14.1
+  },
+  {
+   "file": "hoja-04.jpg",
+   "desde": 14.4,
+   "hasta": 18.9
+  },
+  {
+   "file": "hoja-05.jpg",
+   "desde": 19.2,
+   "hasta": 23.7
+  },
+  {
+   "file": "hoja-06.jpg",
+   "desde": 24.0,
+   "hasta": 28.5
+  },
+  {
+   "file": "hoja-07.jpg",
+   "desde": 28.8,
+   "hasta": 33.3
+  },
+  {
+   "file": "hoja-08.jpg",
+   "desde": 33.6,
+   "hasta": 38.1
+  },
+  {
+   "file": "hoja-09.jpg",
+   "desde": 38.4,
+   "hasta": 42.9
+  },
+  {
+   "file": "hoja-10.jpg",
+   "desde": 43.2,
+   "hasta": 47.7
+  },
+  {
+   "file": "hoja-11.jpg",
+   "desde": 48.0,
+   "hasta": 52.5
+  },
+  {
+   "file": "hoja-12.jpg",
+   "desde": 52.8,
+   "hasta": 57.3
+  },
+  {
+   "file": "hoja-13.jpg",
+   "desde": 57.6,
+   "hasta": 62.1
+  },
+  {
+   "file": "hoja-14.jpg",
+   "desde": 62.4,
+   "hasta": 66.3
+  }
+ ],
+ "portada": "portada.jpg",
+ "medidas": {
+  "cortes": [],
+  "n_cortes": 0,
+  "primer_corte_s": null,
+  "cortes_por_10s": 0.0,
+  "plano_medio_s": 66.0,
+  "plano_mas_largo_s": 66.0,
+  "texto_pantalla": [
+   {
+    "desde": 0.0,
+    "hasta": 0.0,
+    "texto": "Si empujas",
+    "zona": "arriba"
+   },
+   {
+    "desde": 0.5,
+    "hasta": 0.5,
+    "texto": "Si empujas / una",
+    "zona": "arriba"
+   },
+   {
+    "desde": 1.5,
+    "hasta": 1.5,
+    "texto": "treinta segundos, / 20",
+    "zona": "arriba"
+   },
+   {
+    "desde": 2.0,
+    "hasta": 2.0,
+    "texto": "treinta segundos, / 29",
+    "zona": "arriba"
+   },
+   {
+    "desde": 2.5,
+    "hasta": 2.5,
+    "texto": "tu brazo / 30",
+    "zona": "arriba"
+   },
+   {
+    "desde": 3.0,
+    "hasta": 3.0,
+    "texto": "tu brazo va / 300",
+    "zona": "arriba"
+   },
+   {
+    "desde": 3.5,
+    "hasta": 3.5,
+    "texto": "subir / 50° 30",
+    "zona": "arriba"
+   },
+   {
+    "desde": 4.0,
+    "hasta": 4.0,
+    "texto": "subir solo. / 63 30",
+    "zona": "arriba"
+   },
+   {
+    "desde": 4.5,
+    "hasta": 4.5,
+    "texto": "Pruebalo",
+    "zona": "arriba"
+   },
+   {
+    "desde": 5.0,
+    "hasta": 5.5,
+    "texto": "Pruebalo conmigo.",
+    "zona": "arriba"
+   },
+   {
+    "desde": 6.0,
+    "hasta": 6.0,
+    "texto": "Ponte de",
+    "zona": "arriba"
+   },
+   {
+    "desde": 6.5,
+    "hasta": 6.5,
+    "texto": "junto",
+    "zona": "arriba"
+   },
+   {
+    "desde": 7.0,
+    "hasta": 7.0,
+    "texto": "junto a una pared,",
+    "zona": "arriba"
+   },
+   {
+    "desde": 8.0,
+    "hasta": 8.0,
+    "texto": "con el brazo",
+    "zona": "arriba"
+   },
+   {
+    "desde": 8.5,
+    "hasta": 8.5,
+    "texto": "estirado",
+    "zona": "arriba"
+   },
+   {
+    "desde": 9.0,
+    "hasta": 9.0,
+    "texto": "estirado hacia abajo.",
+    "zona": "arriba"
+   },
+   {
+    "desde": 10.0,
+    "hasta": 10.0,
+    "texto": "Pega el",
+    "zona": "arriba"
+   },
+   {
+    "desde": 10.5,
+    "hasta": 10.5,
+    "texto": "de",
+    "zona": "arriba"
+   },
+   {
+    "desde": 11.0,
+    "hasta": 11.0,
+    "texto": "ala",
+    "zona": "arriba"
+   },
+   {
+    "desde": 11.5,
+    "hasta": 11.5,
+    "texto": "a la pared.",
+    "zona": "arriba"
+   },
+   {
+    "desde": 12.5,
+    "hasta": 12.5,
+    "texto": "empuja",
+    "zona": "arriba"
+   },
+   {
+    "desde": 13.0,
+    "hasta": 13.0,
+    "texto": "empuja fuerte / 29",
+    "zona": "arriba"
+   },
+   {
+    "desde": 13.5,
+    "hasta": 13.5,
+    "texto": "hacia afuera. / 29",
+    "zona": "arriba"
+   },
+   {
+    "desde": 14.0,
+    "hasta": 14.0,
+    "texto": "28",
+    "zona": "centro"
+   },
+   {
+    "desde": 14.5,
+    "hasta": 14.5,
+    "texto": "Treinta segundos, / 28",
+    "zona": "arriba"
+   },
+   {
+    "desde": 15.0,
+    "hasta": 15.0,
+    "texto": "Treinta segundos, / 27",
+    "zona": "arriba"
+   },
+   {
+    "desde": 15.5,
+    "hasta": 15.5,
+    "texto": "sin parar. / 27",
+    "zona": "arriba"
+   },
+   {
+    "desde": 16.0,
+    "hasta": 16.0,
+    "texto": "sin parar. / 26",
+    "zona": "arriba"
+   },
+   {
+    "desde": 16.5,
+    "hasta": 16.5,
+    "texto": "26",
+    "zona": "centro"
+   },
+   {
+    "desde": 17.0,
+    "hasta": 17.0,
+    "texto": "Mientras / 25",
+    "zona": "arriba"
+   },
+   {
+    "desde": 17.5,
+    "hasta": 17.5,
+    "texto": "Mientras empujas, / 25",
+    "zona": "arriba"
+   },
+   {
+    "desde": 18.0,
+    "hasta": 18.0,
+    "texto": "24",
+    "zona": "centro"
+   },
+   {
+    "desde": 18.5,
+    "hasta": 18.5,
+    "texto": "tu cerebro / 24",
+    "zona": "arriba"
+   },
+   {
+    "desde": 19.0,
+    "hasta": 19.0,
+    "texto": "manda / 23",
+    "zona": "arriba"
+   },
+   {
+    "desde": 19.5,
+    "hasta": 19.5,
+    "texto": "23",
+    "zona": "centro"
+   },
+   {
+    "desde": 20.0,
+    "hasta": 20.0,
+    "texto": "la misma / 22",
+    "zona": "arriba"
+   },
+   {
+    "desde": 20.5,
+    "hasta": 20.5,
+    "texto": "la misma orden, / 22",
+    "zona": "arriba"
+   },
+   {
+    "desde": 21.0,
+    "hasta": 21.0,
+    "texto": "una / 21",
+    "zona": "arriba"
+   },
+   {
+    "desde": 21.5,
+    "hasta": 21.5,
+    "texto": "una y otra / 21",
+    "zona": "arriba"
+   },
+   {
+    "desde": 22.0,
+    "hasta": 22.0,
+    "texto": "una y otra vez: / 20",
+    "zona": "arriba"
+   },
+   {
+    "desde": 22.5,
+    "hasta": 22.5,
+    "texto": "arriba. / 20 / ↑iARRIBA!",
+    "zona": "centro"
+   },
+   {
+    "desde": 23.0,
+    "hasta": 23.0,
+    "texto": "arriba. / 19 / ↑iARRIBA!",
+    "zona": "centro"
+   },
+   {
+    "desde": 23.5,
+    "hasta": 23.5,
+    "texto": "Pero la / 19 / ↑ARRIBA!",
+    "zona": "centro"
+   },
+   {
+    "desde": 24.0,
+    "hasta": 24.0,
+    "texto": "Pero la pared / 18",
+    "zona": "arriba"
+   },
+   {
+    "desde": 24.5,
+    "hasta": 24.5,
+    "texto": "lo deja / 18",
+    "zona": "arriba"
+   },
+   {
+    "desde": 25.0,
+    "hasta": 25.0,
+    "texto": "lo deja subir,",
+    "zona": "arriba"
+   },
+   {
+    "desde": 25.5,
+    "hasta": 25.5,
+    "texto": "y cuanto / 17",
+    "zona": "centro"
+   },
+   {
+    "desde": 26.0,
+    "hasta": 26.0,
+    "texto": "y cuanto mas",
+    "zona": "arriba"
+   },
+   {
+    "desde": 26.5,
+    "hasta": 26.5,
+    "texto": "la",
+    "zona": "arriba"
+   },
+   {
+    "desde": 27.0,
+    "hasta": 27.0,
+    "texto": "la manda,",
+    "zona": "arriba"
+   },
+   {
+    "desde": 27.5,
+    "hasta": 27.5,
+    "texto": "mas se",
+    "zona": "arriba"
+   },
+   {
+    "desde": 28.0,
+    "hasta": 28.0,
+    "texto": "mas se acostumbra",
+    "zona": "arriba"
+   },
+   {
+    "desde": 28.5,
+    "hasta": 29.0,
+    "texto": "a mandarla.",
+    "zona": "arriba"
+   },
+   {
+    "desde": 29.5,
+    "hasta": 29.5,
+    "texto": "Como cuando",
+    "zona": "arriba"
+   },
+   {
+    "desde": 30.0,
+    "hasta": 30.0,
+    "texto": "un",
+    "zona": "arriba"
+   },
+   {
+    "desde": 30.5,
+    "hasta": 30.5,
+    "texto": "un foco",
+    "zona": "arriba"
+   },
+   {
+    "desde": 31.0,
+    "hasta": 31.0,
+    "texto": "y al apagarlo",
+    "zona": "arriba"
+   },
+   {
+    "desde": 31.5,
+    "hasta": 31.5,
+    "texto": "lo",
+    "zona": "arriba"
+   },
+   {
+    "desde": 32.0,
+    "hasta": 32.5,
+    "texto": "lo sigues viendo.",
+    "zona": "arriba"
+   },
+   {
+    "desde": 33.0,
+    "hasta": 33.5,
+    "texto": "No sueltes,",
+    "zona": "arriba"
+   },
+   {
+    "desde": 34.0,
+    "hasta": 34.0,
+    "texto": "aprieta",
+    "zona": "arriba"
+   },
+   {
+    "desde": 34.5,
+    "hasta": 34.5,
+    "texto": "aprieta fuerte,",
+    "zona": "arriba"
+   },
+   {
+    "desde": 35.0,
+    "hasta": 35.0,
+    "texto": "como si",
+    "zona": "arriba"
+   },
+   {
+    "desde": 35.5,
+    "hasta": 35.5,
+    "texto": "como si quisieras",
+    "zona": "arriba"
+   },
+   {
+    "desde": 36.0,
+    "hasta": 36.0,
+    "texto": "tirar",
+    "zona": "arriba"
+   },
+   {
+    "desde": 36.5,
+    "hasta": 36.5,
+    "texto": "tirar la pared.",
+    "zona": "arriba"
+   },
+   {
+    "desde": 37.5,
+    "hasta": 38.0,
+    "texto": "Cinco.",
+    "zona": "arriba"
+   },
+   {
+    "desde": 38.5,
+    "hasta": 38.5,
+    "texto": "Cinco... cuatro...",
+    "zona": "arriba"
+   },
+   {
+    "desde": 39.5,
+    "hasta": 40.0,
+    "texto": "tres...",
+    "zona": "arriba"
+   },
+   {
+    "desde": 40.5,
+    "hasta": 41.0,
+    "texto": "tres... dos...",
+    "zona": "arriba"
+   },
+   {
+    "desde": 41.5,
+    "hasta": 41.5,
+    "texto": "tres... dos... uno...",
+    "zona": "arriba"
+   },
+   {
+    "desde": 42.5,
+    "hasta": 42.5,
+    "texto": "iYa!",
+    "zona": "arriba"
+   },
+   {
+    "desde": 43.0,
+    "hasta": 43.0,
+    "texto": "Separate",
+    "zona": "arriba"
+   },
+   {
+    "desde": 43.5,
+    "hasta": 43.5,
+    "texto": "Separate de la",
+    "zona": "arriba"
+   },
+   {
+    "desde": 44.0,
+    "hasta": 44.0,
+    "texto": "Separatede la pared",
+    "zona": "arriba"
+   },
+   {
+    "desde": 44.5,
+    "hasta": 44.5,
+    "texto": "y deja el",
+    "zona": "arriba"
+   },
+   {
+    "desde": 45.0,
+    "hasta": 45.5,
+    "texto": "brazo flojo.",
+    "zona": "arriba"
+   },
+   {
+    "desde": 46.0,
+    "hasta": 46.5,
+    "texto": "Espera...",
+    "zona": "arriba"
+   },
+   {
+    "desde": 47.0,
+    "hasta": 47.0,
+    "texto": "eLo",
+    "zona": "arriba"
+   },
+   {
+    "desde": 47.5,
+    "hasta": 47.5,
+    "texto": "iLo notas?",
+    "zona": "arriba"
+   },
+   {
+    "desde": 48.5,
+    "hasta": 48.5,
+    "texto": "Esta subiendo / 22°",
+    "zona": "arriba"
+   },
+   {
+    "desde": 49.0,
+    "hasta": 49.0,
+    "texto": "Esta subiendo olo. / 30°",
+    "zona": "arriba"
+   },
+   {
+    "desde": 49.5,
+    "hasta": 49.5,
+    "texto": "Esta subiendo solo. / 39°",
+    "zona": "arriba"
+   },
+   {
+    "desde": 50.0,
+    "hasta": 50.0,
+    "texto": "Tu cerebro",
+    "zona": "arriba"
+   },
+   {
+    "desde": 50.5,
+    "hasta": 50.5,
+    "texto": "Tu cerebro sigue",
+    "zona": "arriba"
+   },
+   {
+    "desde": 51.0,
+    "hasta": 51.0,
+    "texto": "mandando",
+    "zona": "arriba"
+   },
+   {
+    "desde": 51.5,
+    "hasta": 51.5,
+    "texto": "mandando la orden",
+    "zona": "arriba"
+   },
+   {
+    "desde": 52.0,
+    "hasta": 52.0,
+    "texto": "de arriba, / jARRIBA!",
+    "zona": "centro"
+   },
+   {
+    "desde": 52.5,
+    "hasta": 52.5,
+    "texto": "pero",
+    "zona": "arriba"
+   },
+   {
+    "desde": 53.0,
+    "hasta": 53.0,
+    "texto": "pero esta vez",
+    "zona": "arriba"
+   },
+   {
+    "desde": 53.5,
+    "hasta": 53.5,
+    "texto": "pero esta vez no la",
+    "zona": "arriba"
+   },
+   {
+    "desde": 54.0,
+    "hasta": 54.0,
+    "texto": "decidiste",
+    "zona": "arriba"
+   },
+   {
+    "desde": 54.5,
+    "hasta": 54.5,
+    "texto": "decidiste tu.",
+    "zona": "arriba"
+   },
+   {
+    "desde": 55.0,
+    "hasta": 55.0,
+    "texto": "Por eso 10",
+    "zona": "arriba"
+   },
+   {
+    "desde": 56.0,
+    "hasta": 56.0,
+    "texto": "tan ligero,",
+    "zona": "arriba"
+   },
+   {
+    "desde": 56.5,
+    "hasta": 56.5,
+    "texto": "como",
+    "zona": "arriba"
+   },
+   {
+    "desde": 57.0,
+    "hasta": 57.5,
+    "texto": "levantara",
+    "zona": "arriba"
+   },
+   {
+    "desde": 58.0,
+    "hasta": 58.5,
+    "texto": "levantara / otra persona",
+    "zona": "arriba"
+   },
+   {
+    "desde": 59.0,
+    "hasta": 59.0,
+    "texto": "Asi que",
+    "zona": "arriba"
+   },
+   {
+    "desde": 59.5,
+    "hasta": 59.5,
+    "texto": "es",
+    "zona": "arriba"
+   },
+   {
+    "desde": 60.0,
+    "hasta": 60.0,
+    "texto": "es magia:",
+    "zona": "arriba"
+   },
+   {
+    "desde": 60.5,
+    "hasta": 60.5,
+    "texto": "tu brazo",
+    "zona": "arriba"
+   },
+   {
+    "desde": 61.0,
+    "hasta": 61.0,
+    "texto": "tu brazo sigue",
+    "zona": "arriba"
+   },
+   {
+    "desde": 61.5,
+    "hasta": 61.5,
+    "texto": "empujando",
+    "zona": "arriba"
+   },
+   {
+    "desde": 62.0,
+    "hasta": 62.0,
+    "texto": "empujando / una",
+    "zona": "arriba"
+   },
+   {
+    "desde": 63.0,
+    "hasta": 63.0,
+    "texto": "que ya no",
+    "zona": "arriba"
+   },
+   {
+    "desde": 63.5,
+    "hasta": 63.5,
+    "texto": "que ya no esta.",
+    "zona": "arriba"
+   },
+   {
+    "desde": 64.0,
+    "hasta": 64.0,
+    "texto": "Sigueme",
+    "zona": "arriba"
+   },
+   {
+    "desde": 64.5,
+    "hasta": 64.5,
+    "texto": "para / NN Un Dato Segu / DATO",
+    "zona": "centro"
+   },
+   {
+    "desde": 65.0,
+    "hasta": 65.0,
+    "texto": "para mas datos / NN Un Dato Sigu / DATO",
+    "zona": "centro"
+   },
+   {
+    "desde": 65.5,
+    "hasta": 65.5,
+    "texto": "para mas datos asi. / NN Un Dato Siguiendo / DATO",
+    "zona": "centro"
+   },
+   {
+    "desde": 66.0,
+    "hasta": 66.0,
+    "texto": "para mas datos asi. / UN Un Dato Siguiendo / DATO",
+    "zona": "centro"
+   }
+  ],
+  "primer_texto_s": 0.0,
+  "texto_gancho": "Si empujas | Si empujas / una | treinta segundos, / 20 | treinta segundos, / 29 | tu brazo / 30",
+  "palabras_texto_gancho": 14,
+  "pct_tiempo_con_texto": 93,
+  "habla": {
+   "hay_voz": true,
+   "primera_palabra_s": 0.0,
+   "palabras": 171,
+   "palabras_por_seg": 2.59,
+   "palabras_por_seg_hablando": 3.33,
+   "palabras_primeros_3s": 8,
+   "frase_primeros_3s": "Si empujas una pared 30 segundos, tu brazo"
+  },
+  "volumen": {
+   "integrado_lufs": -17.3,
+   "por_segundo": [
+    -48.2,
+    -17.0,
+    -19.5,
+    -17.7,
+    -20.1,
+    -22.4,
+    -16.5,
+    -20.9,
+    -16.7,
+    -22.7,
+    -16.5,
+    -18.5,
+    -25.6,
+    -16.2,
+    -18.7,
+    -17.8,
+    -42.1,
+    -31.4,
+    -17.7,
+    -16.3,
+    -18.4,
+    -17.8,
+    -18.7,
+    -20.4,
+    -15.9,
+    -19.5,
+    -17.7,
+    -17.1,
+    -18.0,
+    -22.0,
+    -17.8,
+    -17.0,
+    -21.1,
+    -18.7,
+    -17.6,
+    -18.1,
+    -16.0,
+    -23.4,
+    -27.0,
+    -29.3,
+    -24.0,
+    -21.5,
+    -19.6,
+    -19.3,
+    -16.3,
+    -24.7,
+    -27.1,
+    -26.5,
+    -22.7,
+    -16.6,
+    -17.8,
+    -16.4,
+    -17.8,
+    -16.4,
+    -21.5,
+    -18.2,
+    -19.2,
+    -16.3,
+    -21.1,
+    -17.9,
+    -20.5,
+    -17.1,
+    -18.2,
+    -20.2,
+    -17.9,
+    -18.6,
+    -42.1
+   ],
+   "silencios": [
+    {
+     "desde": 5.6,
+     "hasta": 6.0
+    },
+    {
+     "desde": 11.7,
+     "hasta": 12.2
+    },
+    {
+     "desde": 16.4,
+     "hasta": 17.2
+    },
+    {
+     "desde": 37.9,
+     "hasta": 38.4
+    },
+    {
+     "desde": 38.9,
+     "hasta": 39.4
+    },
+    {
+     "desde": 45.6,
+     "hasta": 46.0
+    },
+    {
+     "desde": 66.1,
+     "hasta": 66.7
+    }
+   ]
+  }
+ },
+ "m": {
+  "vistas": 10800000,
+  "likes": 704600,
+  "coment": 13500,
+  "compart": 130300,
+  "guard": 224495
+ },
+ "audio": {
+  "url": "https://vm.tiktok.com/YGWntK3j5/",
+  "idioma": "es",
+  "modelo": "small",
+  "texto": "Si empujas una pared 30 segundos, tu brazo va a subir solo. Prueba lo conmigo. Ponte de lado junto a una pared, con el brazo estirado hacia abajo. Pega el dorso de la mano a la pared y empuja fuerte hacia fuera. 30 segundos, sin parar. Mientras empujas, tu cerebro le manda al hombro la misma orden. Una y otra vez, arriba. Pero la pared no lo deja subir. Y cuanto más rato la manda, más se acostumbra a mandarla. Como cuando miras un foco y al apagarlo, lo sigues viendo. No sueltes, aprieta fuerte, como si quisieras tirar la pared. 5, 4, 3, 2, 1, ya. Sepárate de la pared y deja el brazo flojo. ¿Espera? ¿Lo notas? ¿Estás subiendo solo? Tu cerebro sigue mandando la orden de arriba, pero esta vez no la decidiste tú. Por eso lo notas tan ligero, como si te lo levantara otra persona. Así que no es magia. Tu brazo sigue empujando a una pared que ya no está. Sígueme para más datos así.",
+  "segmentos": [
+   {
+    "inicio": 0.0,
+    "fin": 4.3,
+    "texto": "Si empujas una pared 30 segundos, tu brazo va a subir solo."
+   },
+   {
+    "inicio": 4.7,
+    "fin": 5.5,
+    "texto": "Prueba lo conmigo."
+   },
+   {
+    "inicio": 6.0,
+    "fin": 9.3,
+    "texto": "Ponte de lado junto a una pared, con el brazo estirado hacia abajo."
+   },
+   {
+    "inicio": 9.9,
+    "fin": 13.9,
+    "texto": "Pega el dorso de la mano a la pared y empuja fuerte hacia fuera."
+   },
+   {
+    "inicio": 14.4,
+    "fin": 16.0,
+    "texto": "30 segundos, sin parar."
+   },
+   {
+    "inicio": 17.1,
+    "fin": 20.8,
+    "texto": "Mientras empujas, tu cerebro le manda al hombro la misma orden."
+   },
+   {
+    "inicio": 21.0,
+    "fin": 23.0,
+    "texto": "Una y otra vez, arriba."
+   },
+   {
+    "inicio": 23.6,
+    "fin": 25.1,
+    "texto": "Pero la pared no lo deja subir."
+   },
+   {
+    "inicio": 25.4,
+    "fin": 29.0,
+    "texto": "Y cuanto más rato la manda, más se acostumbra a mandarla."
+   },
+   {
+    "inicio": 29.0,
+    "fin": 32.5,
+    "texto": "Como cuando miras un foco y al apagarlo, lo sigues viendo."
+   },
+   {
+    "inicio": 33.1,
+    "fin": 36.8,
+    "texto": "No sueltes, aprieta fuerte, como si quisieras tirar la pared."
+   },
+   {
+    "inicio": 37.3,
+    "fin": 42.6,
+    "texto": "5, 4, 3, 2, 1, ya."
+   },
+   {
+    "inicio": 43.1,
+    "fin": 45.6,
+    "texto": "Sepárate de la pared y deja el brazo flojo."
+   },
+   {
+    "inicio": 46.1,
+    "fin": 47.8,
+    "texto": "¿Espera? ¿Lo notas?"
+   },
+   {
+    "inicio": 48.3,
+    "fin": 49.5,
+    "texto": "¿Estás subiendo solo?"
+   },
+   {
+    "inicio": 50.1,
+    "fin": 52.4,
+    "texto": "Tu cerebro sigue mandando la orden de arriba,"
+   },
+   {
+    "inicio": 52.6,
+    "fin": 54.7,
+    "texto": "pero esta vez no la decidiste tú."
+   },
+   {
+    "inicio": 55.0,
+    "fin": 58.6,
+    "texto": "Por eso lo notas tan ligero, como si te lo levantara otra persona."
+   },
+   {
+    "inicio": 58.6,
+    "fin": 60.4,
+    "texto": "Así que no es magia."
+   },
+   {
+    "inicio": 60.7,
+    "fin": 63.6,
+    "texto": "Tu brazo sigue empujando a una pared que ya no está."
+   },
+   {
+    "inicio": 64.0,
+    "fin": 65.6,
+    "texto": "Sígueme para más datos así."
+   }
+  ],
+  "descripcion": "",
+  "musica": "sonido original - Un Dato – Un Dato"
+ }
+}

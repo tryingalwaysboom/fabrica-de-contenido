@@ -1,0 +1,942 @@
+{
+ "id": "vmxyv4l3m31",
+ "url": "https://vm.tiktok.com/YGWaDu4wo/",
+ "tiktok_id": "7700743113165245718",
+ "titulo": "¿Por qué siempre te pican a ti los mosquitos? 🦟  Etiqueta a esa persona que es la víctima de todas las picaduras 🩸",
+ "cuenta": "@nuncateloexplicaron",
+ "duracion": 60.0,
+ "ancho": 1080,
+ "alto": 1920,
+ "frames": 202,
+ "paso": 0.3,
+ "hojas": [
+  {
+   "file": "hoja-01.jpg",
+   "desde": 0.0,
+   "hasta": 4.5
+  },
+  {
+   "file": "hoja-02.jpg",
+   "desde": 4.8,
+   "hasta": 9.3
+  },
+  {
+   "file": "hoja-03.jpg",
+   "desde": 9.6,
+   "hasta": 14.1
+  },
+  {
+   "file": "hoja-04.jpg",
+   "desde": 14.4,
+   "hasta": 18.9
+  },
+  {
+   "file": "hoja-05.jpg",
+   "desde": 19.2,
+   "hasta": 23.7
+  },
+  {
+   "file": "hoja-06.jpg",
+   "desde": 24.0,
+   "hasta": 28.5
+  },
+  {
+   "file": "hoja-07.jpg",
+   "desde": 28.8,
+   "hasta": 33.3
+  },
+  {
+   "file": "hoja-08.jpg",
+   "desde": 33.6,
+   "hasta": 38.1
+  },
+  {
+   "file": "hoja-09.jpg",
+   "desde": 38.4,
+   "hasta": 42.9
+  },
+  {
+   "file": "hoja-10.jpg",
+   "desde": 43.2,
+   "hasta": 47.7
+  },
+  {
+   "file": "hoja-11.jpg",
+   "desde": 48.0,
+   "hasta": 52.5
+  },
+  {
+   "file": "hoja-12.jpg",
+   "desde": 52.8,
+   "hasta": 57.3
+  },
+  {
+   "file": "hoja-13.jpg",
+   "desde": 57.6,
+   "hasta": 60.3
+  }
+ ],
+ "portada": "portada.jpg",
+ "medidas": {
+  "cortes": [
+   30.57,
+   36.25
+  ],
+  "n_cortes": 2,
+  "primer_corte_s": 30.57,
+  "cortes_por_10s": 0.33,
+  "plano_medio_s": 20.0,
+  "plano_mas_largo_s": 30.57,
+  "texto_pantalla": [
+   {
+    "desde": 0.0,
+    "hasta": 0.0,
+    "texto": "Por que",
+    "zona": "arriba"
+   },
+   {
+    "desde": 0.5,
+    "hasta": 0.5,
+    "texto": "iPor que los / mosquitos",
+    "zona": "arriba"
+   },
+   {
+    "desde": 1.0,
+    "hasta": 1.0,
+    "texto": "acribillan",
+    "zona": "arriba"
+   },
+   {
+    "desde": 1.5,
+    "hasta": 1.5,
+    "texto": "acribillan aiti,.",
+    "zona": "arriba"
+   },
+   {
+    "desde": 2.0,
+    "hasta": 2.0,
+    "texto": "acribillan aitil,.y a / OBJETIVO",
+    "zona": "centro"
+   },
+   {
+    "desde": 2.5,
+    "hasta": 2.5,
+    "texto": "persona que",
+    "zona": "arriba"
+   },
+   {
+    "desde": 3.0,
+    "hasta": 3.0,
+    "texto": "persona que tienes / al",
+    "zona": "arriba"
+   },
+   {
+    "desde": 3.5,
+    "hasta": 3.5,
+    "texto": "persona que tienes / al lado ni",
+    "zona": "arriba"
+   },
+   {
+    "desde": 4.0,
+    "hasta": 4.5,
+    "texto": "la tocan? / OPICADURAS",
+    "zona": "centro"
+   },
+   {
+    "desde": 5.0,
+    "hasta": 5.0,
+    "texto": "No es mala / OPICADURAS",
+    "zona": "centro"
+   },
+   {
+    "desde": 5.5,
+    "hasta": 6.0,
+    "texto": "No es mala suerte:",
+    "zona": "arriba"
+   },
+   {
+    "desde": 6.5,
+    "hasta": 6.5,
+    "texto": "mosquito,",
+    "zona": "arriba"
+   },
+   {
+    "desde": 7.0,
+    "hasta": 7.0,
+    "texto": "mosquito,tu",
+    "zona": "arriba"
+   },
+   {
+    "desde": 7.5,
+    "hasta": 7.5,
+    "texto": "mosquito,tu / hueles",
+    "zona": "arriba"
+   },
+   {
+    "desde": 8.0,
+    "hasta": 8.5,
+    "texto": "mosquito,tu / hueles diferente.",
+    "zona": "arriba"
+   },
+   {
+    "desde": 9.0,
+    "hasta": 9.5,
+    "texto": "Y ojo:",
+    "zona": "arriba"
+   },
+   {
+    "desde": 10.0,
+    "hasta": 10.0,
+    "texto": "Y ojo: la que te pica",
+    "zona": "arriba"
+   },
+   {
+    "desde": 10.5,
+    "hasta": 10.5,
+    "texto": "es",
+    "zona": "arriba"
+   },
+   {
+    "desde": 11.0,
+    "hasta": 11.0,
+    "texto": "es siempre",
+    "zona": "arriba"
+   },
+   {
+    "desde": 11.5,
+    "hasta": 12.0,
+    "texto": "es siempre una / hembra. / HEMBRA",
+    "zona": "arriba"
+   },
+   {
+    "desde": 12.5,
+    "hasta": 12.5,
+    "texto": "Los machos / MACHO",
+    "zona": "centro"
+   },
+   {
+    "desde": 13.0,
+    "hasta": 13.0,
+    "texto": "Losmachos solo / beben / MACHO",
+    "zona": "arriba"
+   },
+   {
+    "desde": 13.5,
+    "hasta": 13.5,
+    "texto": "Los machos solo / bebennectar / MACHO",
+    "zona": "arriba"
+   },
+   {
+    "desde": 14.0,
+    "hasta": 14.5,
+    "texto": "de las flores. / MACHO",
+    "zona": "centro"
+   },
+   {
+    "desde": 15.0,
+    "hasta": 15.0,
+    "texto": "Ella / MACHO",
+    "zona": "centro"
+   },
+   {
+    "desde": 15.5,
+    "hasta": 15.5,
+    "texto": "Ella necesita",
+    "zona": "arriba"
+   },
+   {
+    "desde": 16.0,
+    "hasta": 16.0,
+    "texto": "Ella necesita tu / sangre",
+    "zona": "arriba"
+   },
+   {
+    "desde": 16.5,
+    "hasta": 16.5,
+    "texto": "fabricar",
+    "zona": "arriba"
+   },
+   {
+    "desde": 17.0,
+    "hasta": 17.0,
+    "texto": "fabricar sus",
+    "zona": "arriba"
+   },
+   {
+    "desde": 17.5,
+    "hasta": 17.5,
+    "texto": "fabricar sus / huevos:",
+    "zona": "arriba"
+   },
+   {
+    "desde": 18.0,
+    "hasta": 18.0,
+    "texto": "fabricar sus / huevos:hasta",
+    "zona": "arriba"
+   },
+   {
+    "desde": 18.5,
+    "hasta": 18.5,
+    "texto": "cientos,",
+    "zona": "arriba"
+   },
+   {
+    "desde": 19.0,
+    "hasta": 19.0,
+    "texto": "cientos, de",
+    "zona": "arriba"
+   },
+   {
+    "desde": 19.5,
+    "hasta": 19.5,
+    "texto": "cientos, de una / sola",
+    "zona": "arriba"
+   },
+   {
+    "desde": 20.0,
+    "hasta": 20.5,
+    "texto": "cientos, de una / sola picadura.",
+    "zona": "arriba"
+   },
+   {
+    "desde": 21.0,
+    "hasta": 21.5,
+    "texto": "Para encontrarte,",
+    "zona": "arriba"
+   },
+   {
+    "desde": 22.0,
+    "hasta": 22.0,
+    "texto": "Para encontrarte, / sigue el",
+    "zona": "arriba"
+   },
+   {
+    "desde": 22.5,
+    "hasta": 22.5,
+    "texto": "Para encontrarte, / sigue el co2 / 12m",
+    "zona": "arriba"
+   },
+   {
+    "desde": 23.0,
+    "hasta": 23.0,
+    "texto": "de tu aliento / 11 m",
+    "zona": "arriba"
+   },
+   {
+    "desde": 23.5,
+    "hasta": 23.5,
+    "texto": "de tu alientodesde / 10 m",
+    "zona": "arriba"
+   },
+   {
+    "desde": 24.0,
+    "hasta": 24.0,
+    "texto": "de tu alientoldesde / mas de / 9m",
+    "zona": "arriba"
+   },
+   {
+    "desde": 24.5,
+    "hasta": 24.5,
+    "texto": "diez metros, / 7 m",
+    "zona": "arriba"
+   },
+   {
+    "desde": 25.0,
+    "hasta": 25.0,
+    "texto": "diez metros, / 4m",
+    "zona": "arriba"
+   },
+   {
+    "desde": 25.5,
+    "hasta": 25.5,
+    "texto": "diez metros,y de / cerca, / 3m",
+    "zona": "arriba"
+   },
+   {
+    "desde": 26.0,
+    "hasta": 26.0,
+    "texto": "diez metros, y de / cerca,tu / 2m",
+    "zona": "arriba"
+   },
+   {
+    "desde": 26.5,
+    "hasta": 26.5,
+    "texto": "calor.",
+    "zona": "arriba"
+   },
+   {
+    "desde": 27.0,
+    "hasta": 27.0,
+    "texto": "Pero",
+    "zona": "arriba"
+   },
+   {
+    "desde": 27.5,
+    "hasta": 27.5,
+    "texto": "Pero alientoy",
+    "zona": "arriba"
+   },
+   {
+    "desde": 28.0,
+    "hasta": 28.0,
+    "texto": "Pero aliento y calor / teneis",
+    "zona": "arriba"
+   },
+   {
+    "desde": 28.5,
+    "hasta": 28.5,
+    "texto": "los dos.",
+    "zona": "arriba"
+   },
+   {
+    "desde": 29.0,
+    "hasta": 29.0,
+    "texto": "los dos.Lo",
+    "zona": "arriba"
+   },
+   {
+    "desde": 29.5,
+    "hasta": 29.5,
+    "texto": "los dos. Lo gue te / delata",
+    "zona": "arriba"
+   },
+   {
+    "desde": 30.0,
+    "hasta": 30.0,
+    "texto": "es",
+    "zona": "arriba"
+   },
+   {
+    "desde": 30.5,
+    "hasta": 31.0,
+    "texto": "es tu piel.",
+    "zona": "arriba"
+   },
+   {
+    "desde": 31.5,
+    "hasta": 31.5,
+    "texto": "Tu piel",
+    "zona": "arriba"
+   },
+   {
+    "desde": 32.0,
+    "hasta": 32.0,
+    "texto": "Tu piel suelta unos",
+    "zona": "arriba"
+   },
+   {
+    "desde": 32.5,
+    "hasta": 32.5,
+    "texto": "Tu piel suelta unos / acidos / ACIDOS DE LA PIEL",
+    "zona": "arriba"
+   },
+   {
+    "desde": 33.0,
+    "hasta": 33.0,
+    "texto": "olor, / ACIDOS DE LA PIEL",
+    "zona": "arriba"
+   },
+   {
+    "desde": 33.5,
+    "hasta": 33.5,
+    "texto": "olor,y hay. / ACIDOS DELA PIEL",
+    "zona": "arriba"
+   },
+   {
+    "desde": 34.0,
+    "hasta": 34.0,
+    "texto": "olor, y hay gente / que",
+    "zona": "arriba"
+   },
+   {
+    "desde": 34.5,
+    "hasta": 34.5,
+    "texto": "muchfsim",
+    "zona": "arriba"
+   },
+   {
+    "desde": 35.0,
+    "hasta": 35.0,
+    "texto": "muchisimos",
+    "zona": "arriba"
+   },
+   {
+    "desde": 35.5,
+    "hasta": 35.5,
+    "texto": "muchisimos mas.",
+    "zona": "arriba"
+   },
+   {
+    "desde": 36.0,
+    "hasta": 36.0,
+    "texto": "En",
+    "zona": "arriba"
+   },
+   {
+    "desde": 36.5,
+    "hasta": 36.5,
+    "texto": "En un / experimento",
+    "zona": "arriba"
+   },
+   {
+    "desde": 37.0,
+    "hasta": 37.0,
+    "texto": "En un / experimentol",
+    "zona": "arriba"
+   },
+   {
+    "desde": 37.5,
+    "hasta": 37.5,
+    "texto": "En un / experimentoa / persona",
+    "zona": "arriba"
+   },
+   {
+    "desde": 38.0,
+    "hasta": 38.0,
+    "texto": "favorita / LAFAVORITA",
+    "zona": "arriba"
+   },
+   {
+    "desde": 38.5,
+    "hasta": 38.5,
+    "texto": "favorita de los / mosquitos / LA FAVORITA",
+    "zona": "arriba"
+   },
+   {
+    "desde": 39.0,
+    "hasta": 39.0,
+    "texto": "favorita de los / mosguitos los / LA FAVORITA",
+    "zona": "arriba"
+   },
+   {
+    "desde": 39.5,
+    "hasta": 39.5,
+    "texto": "atraia / LA FAVORITA",
+    "zona": "arriba"
+   },
+   {
+    "desde": 40.0,
+    "hasta": 40.0,
+    "texto": "atraia cien veces / x100 / LA FAVORITA",
+    "zona": "arriba"
+   },
+   {
+    "desde": 40.5,
+    "hasta": 40.5,
+    "texto": "atraia cien veces / mas / ×100 / LA FAVORITA",
+    "zona": "arriba"
+   },
+   {
+    "desde": 41.0,
+    "hasta": 41.0,
+    "texto": "que menos. / ×100 / LA FAVORITA LAQUE MENOS",
+    "zona": "arriba"
+   },
+   {
+    "desde": 41.5,
+    "hasta": 41.5,
+    "texto": "que menos. / x100 / LA FAVORITA LA QUE MENOS",
+    "zona": "arriba"
+   },
+   {
+    "desde": 42.0,
+    "hasta": 42.0,
+    "texto": "tres anos / ANO1",
+    "zona": "centro"
+   },
+   {
+    "desde": 42.5,
+    "hasta": 42.5,
+    "texto": "tres anos / despues, / ANO 3",
+    "zona": "centro"
+   },
+   {
+    "desde": 43.0,
+    "hasta": 43.0,
+    "texto": "tres anos / despues, seguia / ANO 3",
+    "zona": "centro"
+   },
+   {
+    "desde": 43.5,
+    "hasta": 43.5,
+    "texto": "siendo la",
+    "zona": "arriba"
+   },
+   {
+    "desde": 44.0,
+    "hasta": 44.5,
+    "texto": "siendo la favorita. / LAFAVORITA",
+    "zona": "arriba"
+   },
+   {
+    "desde": 45.0,
+    "hasta": 45.0,
+    "texto": "Hasta viene",
+    "zona": "arriba"
+   },
+   {
+    "desde": 45.5,
+    "hasta": 46.0,
+    "texto": "Hasta viene de / familia:",
+    "zona": "arriba"
+   },
+   {
+    "desde": 46.5,
+    "hasta": 46.5,
+    "texto": "gemelos",
+    "zona": "arriba"
+   },
+   {
+    "desde": 47.0,
+    "hasta": 47.0,
+    "texto": "gemelosidenticos / GEMELO GEMELO",
+    "zona": "centro"
+   },
+   {
+    "desde": 47.5,
+    "hasta": 47.5,
+    "texto": "gemeloslidenticos / atraen / GEMELO GEMELO",
+    "zona": "centro"
+   },
+   {
+    "desde": 48.0,
+    "hasta": 48.0,
+    "texto": "mosquitos / GEMELO GEMELO",
+    "zona": "centro"
+   },
+   {
+    "desde": 48.5,
+    "hasta": 48.5,
+    "texto": "mosquitos casi / GEMELO GEMELO",
+    "zona": "centro"
+   },
+   {
+    "desde": 49.0,
+    "hasta": 49.5,
+    "texto": "mosquitos casi por / igual. / GEMELO GEMELO",
+    "zona": "centro"
+   },
+   {
+    "desde": 50.0,
+    "hasta": 50.0,
+    "texto": "Asi",
+    "zona": "arriba"
+   },
+   {
+    "desde": 50.5,
+    "hasta": 50.5,
+    "texto": "Asi que no",
+    "zona": "arriba"
+   },
+   {
+    "desde": 51.0,
+    "hasta": 51.0,
+    "texto": "Asi que no es que / tengas",
+    "zona": "arriba"
+   },
+   {
+    "desde": 51.5,
+    "hasta": 51.5,
+    "texto": "la sangre / SANGRE DULCE",
+    "zona": "centro"
+   },
+   {
+    "desde": 52.0,
+    "hasta": 52.0,
+    "texto": "la sangre dulce: / SANGRE dULCE",
+    "zona": "centro"
+   },
+   {
+    "desde": 52.5,
+    "hasta": 52.5,
+    "texto": "la sangre dulce:es / que",
+    "zona": "arriba"
+   },
+   {
+    "desde": 53.0,
+    "hasta": 53.0,
+    "texto": "piel",
+    "zona": "arriba"
+   },
+   {
+    "desde": 53.5,
+    "hasta": 53.5,
+    "texto": "piel huele / CCKCCS",
+    "zona": "centro"
+   },
+   {
+    "desde": 54.0,
+    "hasta": 54.5,
+    "texto": "piel huele a cena.",
+    "zona": "arriba"
+   },
+   {
+    "desde": 55.0,
+    "hasta": 55.0,
+    "texto": "Enviaselo",
+    "zona": "arriba"
+   },
+   {
+    "desde": 55.5,
+    "hasta": 55.5,
+    "texto": "Enviaselo a esa / persona",
+    "zona": "arriba"
+   },
+   {
+    "desde": 56.0,
+    "hasta": 56.0,
+    "texto": "duerme",
+    "zona": "arriba"
+   },
+   {
+    "desde": 56.5,
+    "hasta": 56.5,
+    "texto": "duerme a tu lado",
+    "zona": "arriba"
+   },
+   {
+    "desde": 57.0,
+    "hasta": 57.0,
+    "texto": "duerme a tu lado / tantranquila",
+    "zona": "arriba"
+   },
+   {
+    "desde": 57.5,
+    "hasta": 57.5,
+    "texto": "mientras",
+    "zona": "arriba"
+   },
+   {
+    "desde": 58.0,
+    "hasta": 58.0,
+    "texto": "mientras a",
+    "zona": "arriba"
+   },
+   {
+    "desde": 58.5,
+    "hasta": 58.5,
+    "texto": "mientras a ti te",
+    "zona": "arriba"
+   },
+   {
+    "desde": 59.0,
+    "hasta": 60.0,
+    "texto": "mientras a ti te / comen vivo.",
+    "zona": "arriba"
+   }
+  ],
+  "primer_texto_s": 0.0,
+  "texto_gancho": "Por que | iPor que los / mosquitos | acribillan | acribillan aiti,. | acribillan aitil,.y a / OBJETIVO | persona que",
+  "palabras_texto_gancho": 15,
+  "pct_tiempo_con_texto": 100,
+  "habla": {
+   "hay_voz": true,
+   "primera_palabra_s": 0.0,
+   "palabras": 182,
+   "palabras_por_seg": 3.03,
+   "palabras_por_seg_hablando": 3.68,
+   "palabras_primeros_3s": 14,
+   "frase_primeros_3s": "¿Por qué los mosquitos te acribillan a ti y a la persona que tienes"
+  },
+  "volumen": {
+   "integrado_lufs": -21.1,
+   "por_segundo": [
+    -50.4,
+    -19.4,
+    -22.1,
+    -20.4,
+    -39.2,
+    -21.6,
+    -25.7,
+    -22.6,
+    -36.5,
+    -27.2,
+    -21.3,
+    -22.1,
+    -29.3,
+    -19.8,
+    -31.1,
+    -24.2,
+    -21.5,
+    -27.6,
+    -26.0,
+    -22.3,
+    -39.9,
+    -20.1,
+    -19.8,
+    -20.9,
+    -22.6,
+    -30.1,
+    -30.5,
+    -27.6,
+    -20.7,
+    -25.9,
+    -26.7,
+    -31.9,
+    -20.1,
+    -26.0,
+    -21.0,
+    -26.1,
+    -27.0,
+    -21.9,
+    -21.7,
+    -23.9,
+    -21.3,
+    -31.0,
+    -20.9,
+    -21.6,
+    -34.3,
+    -19.8,
+    -26.5,
+    -21.4,
+    -23.7,
+    -30.5,
+    -24.4,
+    -20.2,
+    -27.0,
+    -21.9,
+    -38.0,
+    -18.2,
+    -20.3,
+    -24.0,
+    -25.4,
+    -38.6,
+    -84.6
+   ],
+   "silencios": [
+    {
+     "desde": 4.4,
+     "hasta": 4.9
+    },
+    {
+     "desde": 5.8,
+     "hasta": 6.3
+    },
+    {
+     "desde": 8.5,
+     "hasta": 9.0
+    },
+    {
+     "desde": 9.3,
+     "hasta": 9.8
+    },
+    {
+     "desde": 11.9,
+     "hasta": 12.4
+    },
+    {
+     "desde": 14.5,
+     "hasta": 15.0
+    },
+    {
+     "desde": 20.3,
+     "hasta": 21.0
+    },
+    {
+     "desde": 26.6,
+     "hasta": 27.3
+    },
+    {
+     "desde": 35.7,
+     "hasta": 36.3
+    },
+    {
+     "desde": 41.5,
+     "hasta": 42.0
+    },
+    {
+     "desde": 44.3,
+     "hasta": 44.9
+    },
+    {
+     "desde": 45.9,
+     "hasta": 46.3
+    },
+    {
+     "desde": 49.5,
+     "hasta": 50.1
+    },
+    {
+     "desde": 54.2,
+     "hasta": 54.9
+    },
+    {
+     "desde": 59.6,
+     "hasta": 60.5
+    }
+   ]
+  }
+ },
+ "m": {
+  "vistas": 46400000,
+  "likes": 1700000,
+  "coment": 13000,
+  "compart": 595800,
+  "guard": 205283
+ },
+ "audio": {
+  "url": "https://vm.tiktok.com/YGWaDu4wo/",
+  "idioma": "es",
+  "modelo": "small",
+  "texto": "¿Por qué los mosquitos te acribillan a ti y a la persona que tienes al lado ni la tocan? No es mala suerte. Para un mosquito, tú hueles diferente. Y ojo, la que te pica es siempre una hembra. Los machos solo beben néctar de las flores. Ella necesita tu sangre para fabricar sus huevos. Hasta cientos de una sola picadura. Para encontrarte sigue el C o 2 de tu aliento desde más de 10 metros y de cerca tu calor. Pero aliento y calor tenéis los dos. Lo que te delata es tu piel. Tu piel suelta unos ácidos con olor. Y hay gente que fabrica muchísimos más. En un experimento, la persona favorita de los mosquitos los atraía 100 veces más que la que menos. Y tres años después seguía siendo la favorita. Hasta viene de familia. Los gemelos idénticos atraen a los mosquitos casi por igual. Así que no es que tengas la sangre dulce. Es que tu piel huele a cena. Enviáselo a esa persona que duerme a tu lado tan tranquila mientras a ti te comen vivo.",
+  "segmentos": [
+   {
+    "inicio": 0.0,
+    "fin": 4.3,
+    "texto": "¿Por qué los mosquitos te acribillan a ti y a la persona que tienes al lado ni la tocan?"
+   },
+   {
+    "inicio": 4.8,
+    "fin": 8.2,
+    "texto": "No es mala suerte. Para un mosquito, tú hueles diferente."
+   },
+   {
+    "inicio": 9.0,
+    "fin": 14.4,
+    "texto": "Y ojo, la que te pica es siempre una hembra. Los machos solo beben néctar de las flores."
+   },
+   {
+    "inicio": 15.1,
+    "fin": 21.1,
+    "texto": "Ella necesita tu sangre para fabricar sus huevos. Hasta cientos de una sola picadura. Para"
+   },
+   {
+    "inicio": 21.1,
+    "fin": 26.6,
+    "texto": "encontrarte sigue el C o 2 de tu aliento desde más de 10 metros y de cerca tu calor."
+   },
+   {
+    "inicio": 26.6,
+    "fin": 33.0,
+    "texto": "Pero aliento y calor tenéis los dos. Lo que te delata es tu piel. Tu piel suelta unos ácidos con"
+   },
+   {
+    "inicio": 33.0,
+    "fin": 39.0,
+    "texto": "olor. Y hay gente que fabrica muchísimos más. En un experimento, la persona favorita de los mosquitos"
+   },
+   {
+    "inicio": 39.0,
+    "fin": 44.3,
+    "texto": "los atraía 100 veces más que la que menos. Y tres años después seguía siendo la favorita."
+   },
+   {
+    "inicio": 44.8,
+    "fin": 49.4,
+    "texto": "Hasta viene de familia. Los gemelos idénticos atraen a los mosquitos casi por igual."
+   },
+   {
+    "inicio": 50.0,
+    "fin": 54.2,
+    "texto": "Así que no es que tengas la sangre dulce. Es que tu piel huele a cena."
+   },
+   {
+    "inicio": 54.9,
+    "fin": 59.3,
+    "texto": "Enviáselo a esa persona que duerme a tu lado tan tranquila mientras a ti te comen vivo."
+   }
+  ],
+  "descripcion": "¿Por qué siempre te pican a ti los mosquitos? 🦟  Etiqueta a esa persona que es la víctima de todas las picaduras 🩸",
+  "musica": "sonido original – Nunca te lo explicaron"
+ }
+}

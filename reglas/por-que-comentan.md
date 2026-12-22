@@ -1,19 +1,19 @@
 # Por qué comentan
-_Cerebro v7 · 90 vídeos · 2026-12-22T00:40:00Z_
+_Cerebro v8 · 121 vídeos · 2026-12-22T02:32:59Z_
 
-- **El comentario es un voto con consecuencia** (fuerza 8/10): Se comenta para decidir el siguiente capítulo (A/B, DUCHA o HABITACIÓN): 2,3-8,2x en seis vídeos de dos cuentas, más cuanto menos segura es cada opción. Si el voto no decide nada ('Coméntanos quién crees que ganará' sobre un concurso de 2012) se queda en 0,6x.
+- **Reto o broma participativa: el espectador es el inventor, el maldito o el señalado** (fuerza 8/10): Se comenta para contar que la 'maldición' funciona, para etiquetar al amigo del apodo o para presumir de haber 'inventado' la máquina: 12,7x (planta de estiércol), 7,5x (respiración manual), 7,2x (papel higiénico).
+  - Visto en: @tuqueeresinteligente, @datoscuriososx2027, @tuqueeresinteligente
+- **Tabú sexual o corporal contado como algo que te pasa a ti** (fuerza 8/10): 'Tú ganaste' entre 300 millones (4,8x), las nalgas con remate de pareja (4,6x), el ciclo con el dato que contradice lo que cada mujer cree (4,1x), cuánto duran 'tus amigos' (2,8x), el olor del dedo (2,5x), 'te vienes rápido' (2,2x), él quiere y ella no (2,1x). La gente cuenta su caso, bromea o discute la generalización sin que se le pregunte.
+  - Visto en: @primerosauxiliosoff, @historias.trascendentes, @tuqueeresinteligente, @primerosauxiliosoff, @tuqueeresinteligente, @tuqueeresinteligente, @primerosauxiliosoff, @tuqueeresinteligente
+- **El comentario es un voto con consecuencia** (fuerza 8/10): Se comenta para decidir el siguiente capítulo (A/B, DUCHA o HABITACIÓN): 2,0-7,1x en seis vídeos de dos cuentas, más cuanto menos segura es cada opción. Si el voto no decide nada ('Coméntanos quién crees que ganará' sobre un concurso de 2012) se queda en 0,5x.
   - Visto en: @paralisisalldormir, @nacho.glowup, @paralisisalldormir, @paralisisalldormir, @paralisisalldormir, @paralisisalldormir, @homosapienstv
-- **Tabú sexual o de pareja contado como algo que te pasa a ti** (fuerza 7/10): 'Tú ganaste' entre 300 millones (5,5x), cuánto duran 'tus amigos' (3,3x), él quiere y ella no (2,4x), los 4 días de la regla con 'mientras algunos se ríen' (2,2x). La gente cuenta su caso, bromea o discute la generalización, sin que se le pregunte. Si el tabú es solo higiene íntima y no hay 'tú' ni choque, se queda en 0,6-1,4x.
-  - Visto en: @primerosauxiliosoff, @primerosauxiliosoff, @primerosauxiliosoff, @primerosauxiliosoff, @primerosauxiliosoff, @primerosauxiliosoff
-- **Tema emocional, identitario o de duda abierta que da permiso para contar o defender** (fuerza 6/10): Dormir a tu perro (4,9x), las Malvinas con '¿aún piensas…?' (4,5x), un fármaco para regenerar dientes que llega 'hacia 2030' (3,2x), Paraguay nombrado en la primera palabra (3,1x), la madre que 'se pone al final' (2,3x). La gente cuenta su caso, pregunta o defiende su país.
-  - Visto en: @datoscuriososx2027, @thelastwork, @primerosauxiliosoff, @thelastwork, @primerosauxiliosoff, @thelastwork
-- **Identificación con hábitos propios y giro que interpela al espectador** (fuerza 6/10): Cuando la historia retrata al espectador la gente deja su anécdota: 3,1-6,6x; 'ahora son ellos los que te observan a ti' da 5,2x sin CTA.
+- **Paradoja con el espectador dentro o un 'nosotros' que no vale para todos: testimonio y corrección** (fuerza 7/10): 'Éramos cinco especies… ¿por qué ganamos?' (4,7x), '¿por qué no comemos huevos de pato?' trae a los que sí los comen (3,0x), la orca que te deja una foca (2,8x), la orca que no nos mata con las que hunden barcos (2,5x), la bacteria que come plástico 'donde nadie quería' (2,1x), '¿por qué envejeces?' (2,0x). Sin 'tú' ni 'nosotros' la misma cuenta queda en 0,4-1,0x.
+  - Visto en: @dateunshortxtra, @dateunshortxtra, @dateunshortxtra, @dateunshortxtra, @dateunshortxtra, @dateunshortxtra
+- **Identificación con hábitos propios y giro que interpela al espectador** (fuerza 6/10): Cuando la historia retrata al espectador la gente deja su anécdota: 2,7-5,8x; 'ahora son ellos los que te observan a ti' da 4,5x sin CTA.
   - Visto en: @shirusekaii, @thevanroblox, @cerdosperdidos, @cerdosperdidos
-- **Tesis polémica o límite moral en pareja y familia** (fuerza 6/10): 'Eso ya no es inseguridad. Es control.', suegros, quién liga más: 1,6-4,4x sin preguntar.
+- **Tema emocional, identitario o de duda abierta que da permiso para contar o defender** (fuerza 6/10): Dormir a tu perro (4,3x), las Malvinas con '¿aún piensas…?' (3,9x), un fármaco para regenerar dientes que llega 'hacia 2030' (2,8x), Paraguay nombrado en la primera palabra (2,7x). La gente cuenta su caso, pregunta o defiende su país.
+  - Visto en: @datoscuriososx2027, @thelastwork, @primerosauxiliosoff, @thelastwork, @primerosauxiliosoff, @thelastwork
+- **Tesis polémica o límite moral en pareja y familia** (fuerza 6/10): 'Eso ya no es inseguridad. Es control.', suegros, quién liga más: 1,4-3,8x sin preguntar.
   - Visto en: @amorxia1.0, @amorxia1.0, @ampliatum, @amorxia1.0
-- **Efecto participativo que se comenta** (fuerza 5/10): La 'maldición' de respirar manual (8,6x): la gente comenta que la está sufriendo.
-  - Visto en: @datoscuriososx2027
-- **CTA dicho con remate o consigna** (fuerza 4/10): Un CTA que pica al espectador o le da una frase para repetir lleva la ficción a 1,7-3,0x en una cuenta donde el resto queda en 0,4-0,6x.
+- **CTA dicho con remate o consigna** (fuerza 4/10): Un CTA que pica al espectador o le da una frase para repetir lleva la ficción a 1,3-2,6x en una cuenta donde el resto queda en 0,3-0,5x.
   - Visto en: @gelo2mc1, @gelo2mc1
-- **Petición personal y concreta en un explicador** (fuerza 3/10): 'Cuéntame a qué te olió el tuyo', 'qué otra duda de chicas te da pena preguntar': 1,2-1,8x, por encima de los explicadores cerrados (0,15-0,9x).
-  - Visto en: @ayy_bebaa, @ayy_bebaa, @ayy_bebaa

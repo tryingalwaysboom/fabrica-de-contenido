@@ -1,0 +1,133 @@
+# Audio
+Música: sonido original - Historias Trascendentales – Historias Trascendentales
+
+Descripción: ¿Por qué nadie ha podido explorar el fondo del Amazonas? 🌿 Y lo que encontraron debajo de los árboles #curiosidades #datoscuriosos #amazonas #selva #exploracion
+
+- **0s** ¿Por qué no podemos explorar las profundidades del Amazonas?
+- **3.2s** Un río tan turbio que metes la mano bajo el agua y desaparece.
+- **6.8s** Una selva tan cerrada que a mediodía en el suelo parece de noche.
+- **10.8s** Y debajo de esos árboles, todavía aparecen ciudades enteras
+- **13.9s** que nadie sabía que existía.
+- **15.6s** Para entender por qué, primero hay que ver lo grande que es.
+- **18.9s** La selva amazónica ocupa unos 6 millones de kilómetros
+- **21.8s** cuadrados, repartidos entre 9 países.
+- **24.6s** Allá adentro cabría México 3 veces.
+- **27s** Y por el medio la atraviesa el río más caudaloso del planeta.
+- **30.2s** Cada segundo el Amazonas echa al mar el agua de más de 80
+- **33.9s** piscinas olímpicas.
+- **35.3s** De cada 5 gotas de río que llegan al mar en todo el mundo,
+- **38.4s** una sale de aquí.
+- **39.7s** Y en algunos tramos, su fondo está a más de 100 metros.
+- **43s** Podrías hundir ahí un edificio de 30 pisos y todavía le
+- **46.3s** pasarían barcos por encima.
+- **48s** Pero el problema no es lo hondo, es lo que no se ve.
+- **50.9s** El agua baja de los andes cargada de barro,
+- **53.2s** tanto que parece café con leche.
+- **55.1s** Un buzo ahí abajo deja de ver su propia mano a unos centímetros
+- **58.3s** de la cara.
+- **59.1s** Y unos metros más abajo ya no llega la luz.
+- **61.6s** Todo es negro, aunque arriba brille el sol.
+- **64.1s** Por eso una cámara sirve de poco.
+- **65.9s** El fondo del río se mapea a ciegas con sonar como lo haría
+- **68.9s** un murciélago.
+- **69.8s** Y el río no se queda quieto.
+- **71.4s** La corriente arrastra troncos enteros por debajo del agua
+- **74.5s** que no ves venir.
+- **75.6s** Hay días en que el mar se mete río arriba con una ola de
+- **78.1s** hasta 4 metros que la gente de allá llama Pororoca.
+- **81.3s** Avanza por el río durante kilómetros y arranca árboles
+- **84.2s** a su paso.
+- **85s** Y el Manaos pasa algo todavía más raro.
+- **87.6s** El río negro, oscuro como el té, se junta con el agua color
+- **90.9s** café y no se mezclan.
+- **92.6s** Corren lado a lado durante kilómetros como si hubiera una
+- **95.4s** pared invisible en el medio.
+- **97s** Uno es más caliente y lento.
+- **98.8s** El otro más frío, más pesado y más rápido.
+- **102s** La prueba de lo poco que sabemos llegó en 2016,
+- **105.5s** justo donde la Amazonas entra al mar,
+- **107.5s** debajo de esa mancha de barro, encontraron una recife de
+- **110.4s** coral gigante.
+- **111.6s** Mide unos 9,500 kilómetros cuadrados.
+- **114.6s** Es más grande que Puerto Rico.
+- **116.2s** Llevaba ahí miles de años y nadie lo había visto porque el
+- **119.6s** barro del río lo tapaba todo.
+- **121.6s** El agua dulce del río flota encima del agua del mar,
+- **124.3s** como el aceite sobre la sopa y lo deja a la sombra.
+- **127.1s** Y esa vez, los científicos solo alcanzaron a recorrer una
+- **130.4s** décima parte.
+- **131.5s** Además, en esa agua turbia nunca estás solo.
+- **134.3s** Ahí vive la anguila eléctrica más potente del
+- **136.4s** mundo con descargas de hasta 860 voltios.
+- **139.8s** Eso es más de cuatro veces lo que sale del enchufe de tu
+- **142.6s** casa.
+- **143.2s** Hay caimanes negros de más de 4 metros que esperan con sólo
+- **146.6s** los ojos afuera.
+- **147.8s** Y el pirarucú, uno de los peces de río más grandes del
+- **150.6s** mundo, llega a medir hasta 3 metros y hasta tiburones.
+- **154.4s** Se han visto tiburones toro en Perú a casi 4,000 kilómetros del
+- **157.9s** mar.
+- **158.4s** Suben desde el océano nadando contra la corriente porque
+- **161.4s** aguantan el agua dulce.
+- **162.7s** Todo eso en un agua donde no ves más allá de tonales.
+- **166s** Y si el río es difícil, la selva lo es todavía más.
+- **169.2s** Los árboles forman un techo tan cerrado que al
+- **171.6s** suelo llega apenas un 2% de la luz del sol.
+- **174.7s** Desde un avión o un satélite solo se ve un mar verde.
+- **178s** Lo que pasa abajo queda escondido.
+- **179.9s** Ahí casi no hay carreteras y sobre el río Amazonas no hay
+- **182.8s** ni un solo puente.
+- **184s** Para ir de una orilla a la otra, se cruza en lancha.
+- **186.7s** Para moverte te queda el río o abrirte paso a machetazos
+- **190.1s** metro a metro.
+- **191.2s** Lleve casi todos los días y la humedad pudre la ropa,
+- **194.4s** la comida y los aparatos.
+- **196.3s** Los mosquitos traen malaria y fiebre amarilla.
+- **198.6s** Con tanta humedad, una simple herida en el pie se
+- **201.2s** infecta en pocos días.
+- **202.6s** Y perderse es facilísimo.
+- **204.2s** Todos los árboles se parecen y no ves el sol para orientarte.
+- **207.7s** Cada año, además, la selva entera se inunda.
+- **210.5s** En temporada de lluvias, el río sube más de 10 metros
+- **213.6s** y se mete entre los árboles.
+- **215.2s** Donde antes caminabas, ahora pasas en canoa entre las ramas.
+- **218.9s** Y los caminos que abriste ese año desaparecen bajo el agua.
+- **222.1s** En 1925, el explorador Percy Fawcett se metió en la
+- **225.8s** selva buscando una ciudad perdida con dos compañeros.
+- **229s** La llamaba la ciudad Zeta y en su última carta
+- **231.8s** le escribió a su esposa que no temiera ningún fracaso.
+- **234.6s** Nunca volvieron a salir y nadie sabe qué les pasó.
+- **237.5s** Decenas de personas fueron a buscarlos después y tampoco los
+- **240.6s** encontraron.
+- **241.3s** Pero lo más impresionante es lo que la selva todavía esconde.
+- **244.4s** En 2024, unos científicos sobrevolaron Ecuador con un
+- **247.8s** láser que atraviesa las hojas.
+- **249.6s** Y debajo de los árboles apareció una red de ciudades
+- **252.2s** de más de 2,000 años con más de 6,000 plataformas de
+- **255.5s** tierra y caminos rectos.
+- **257.1s** Durante siglos, las raíces y las hojas las cubrieron.
+- **260.1s** Y desde arriba aparecían cerros llenos de árboles.
+- **263s** El láser quitó los árboles en la computadora,
+- **265.3s** como quien le quita la sábana a un mueble viejo.
+- **267.9s** Estuvieron ahí todo el tiempo y nadie las había visto.
+- **271s** Cada dos días, más o menos, los científicos describen una
+- **274.2s** especie nueva del Amazonas.
+- **276s** Y en lo más profundo viven pueblos que nunca han tenido
+- **278.5s** contacto con el resto del mundo.
+- **280.2s** Solo en Brasil hay registros de más de 100 grupos así.
+- **283.5s** A veces, lo único que se sabe de ellos es una foto
+- **286.2s** tomada desde un avión, gente que le apunta con arcos y flechas.
+- **289.9s** Y la regla allá es clara.
+- **291.4s** No se les busca, porque un simple resfriado nuestro podría acabar
+- **295s** con un pueblo entero.
+- **296.2s** Así que no es que no podamos llegar.
+- **298.1s** Es que el Amazonas se defiende, con agua que no deja ver,
+- **301.1s** árboles que no dejan pasar la luz,
+- **302.9s** y una selva que se traga los caminos.
+- **305s** Y a veces explorarlo menos es la mejor forma de protegerlo.
+- **308.6s** Tenemos mapas de todo Marte, pero del fondo de este río solo
+- **311.9s** conocemos pedazos.
+- **313.2s** La próxima vez que veas el Amazonas en un mapa,
+- **315.8s** todo pintado de verde, acuérdate.
+- **318.1s** Debajo de ese verde hay ciudades que todavía nadie ha visto.
+- **321.4s** Mándaselo a quien siempre soñó con ser explorador.

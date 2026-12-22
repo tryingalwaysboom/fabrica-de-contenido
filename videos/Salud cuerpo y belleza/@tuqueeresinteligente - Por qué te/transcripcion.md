@@ -1,0 +1,56 @@
+# Audio
+Música: sonido original – Tú que eres inteligente
+
+Descripción: ¿Por qué te vienes tan rápido? Fuentes: Waldinger M. D. y colaboradores, "A Multinational Population Survey of Intravaginal Ejaculation Latency Time", The Journal of Sexual Medicine, 2005 Sociedad Internacional de Medicina Sexual (ISSM), definición de eyaculación precoz, McMahon y colaboradores, BJU International, 2008 Pastore A. L. y colaboradores, "Pelvic floor muscle rehabilitation for patients with lifelong premature ejaculation: a novel therapeutic approach", Therapeutic Advances in Urology, 2014, Universidad Sapienza de Roma Asociación Europea de Urología, comunicado sobre ejercicios de suelo pélvico y eyaculación precoz, 2014 #saludmasculina #saludsexual #sexualidad #urologia
+
+- **0s** ¿Por qué te vienes tan rápido?
+- **2.1s** Antes de que te sientas mal, hay una pregunta más importante.
+- **5.8s** ¿Qué es rápido?
+- **7.5s** Porque muchos hombres creen que lo normal es durar media hora,
+- **11s** como en las películas o en los videos para adultos.
+- **13.8s** Y no.
+- **14.8s** En un estudio, unos científicos les dieron un cronómetro a 500
+- **18.7s** parejas de 5 países distintos y midieron cuánto duraba el
+- **22.6s** hombre desde la penetración.
+- **24.6s** El tiempo más común fue de unos 5 minutos y medio.
+- **28.2s** Hubo hombres que duraron menos de un minuto y otros más de 40.
+- **32.2s** Pero la mitad estaba por debajo de 5 minutos y medio.
+- **36s** Y los más jóvenes duraban un poco más que los mayores.
+- **39.2s** O sea, que si duras unos minutos, estás completamente dentro
+- **43.1s** de lo normal.
+- **44.2s** Entonces, ¿cuándo sí es un problema?
+- **47.1s** Los médicos hablan de eyaculación precoz cuando
+- **49.8s** casi siempre pasa en un minuto o menos,
+- **52.7s** cuando no lo puedes aguantar aunque quieras.
+- **55.1s** Y cuando eso te genera frustración o te hace
+- **57.7s** evitar estar con tu pareja.
+- **59.7s** ¿Y si es tu caso, por qué pasa?
+- **62.1s** Primero, por los nervios.
+- **64s** La primera vez, una pareja nueva o el miedo a terminar rápido.
+- **68.2s** Y aquí viene lo peor.
+- **69.8s** Mientras más miedo tienes, más rápido terminas.
+- **73s** Y la siguiente vez llegas con más miedo.
+- **75.9s** Segundo, por costumbre.
+- **78s** Una teoría muy común dice que si desde joven te acostumbraste
+- **81.5s** a terminar rápido, a escondidas y con prisa,
+- **84.3s** tu cuerpo aprendió a hacerlo así.
+- **86.8s** Y tercero, por biología.
+- **88.8s** Algunos hombres nacen con un reflejo más rápido.
+- **91.7s** Y se cree que tiene que ver con una sustancia del cerebro
+- **94.6s** llamada serotonina.
+- **96.3s** Pero aquí está lo que casi nadie sabe.
+- **99.2s** Eyacular es un reflejo controlado por unos músculos
+- **102.3s** que tienes en la parte baja de la pelvis,
+- **104.6s** los mismos que usas para cortar el chorro de orina.
+- **107.8s** Y esos músculos se pueden entrenar.
+- **110.4s** En un estudio en Roma, 40 hombres que duraban en promedio
+- **113.7s** 30 segundos hicieron ejercicios con esos músculos
+- **116.9s** tres veces por semana durante 12 semanas.
+- **119.9s** Al final, 33 de los 40 lograron controlarlo.
+- **123.6s** Y en promedio pasaron de 30 segundos a casi 2 minutos y medio.
+- **128.3s** Así que no es falta de hombría.
+- **130.3s** Es un reflejo y los reflejos se entrenan.
+- **133.7s** Y si te pasa casi siempre, un urólogo te puede ayudar.
+- **137.1s** Porque tiene tratamiento.
+- **138.9s** Guárdalo y compártelo con quien lo necesite.
+- **141.6s** Sin burlas.

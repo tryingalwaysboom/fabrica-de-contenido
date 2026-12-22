@@ -1,0 +1,880 @@
+{
+ "id": "vmxyltfnn5",
+ "url": "https://vm.tiktok.com/YGWntKcVj/",
+ "tiktok_id": "7719388109451939085",
+ "titulo": "Busca del 1 al 16, en orden, en 30 segundos. ¿Hasta dónde has llegado? Dímelo en comentarios.",
+ "cuenta": "@soyundato",
+ "duracion": 61.0,
+ "ancho": 1080,
+ "alto": 1920,
+ "frames": 204,
+ "paso": 0.3,
+ "hojas": [
+  {
+   "file": "hoja-01.jpg",
+   "desde": 0.0,
+   "hasta": 4.5
+  },
+  {
+   "file": "hoja-02.jpg",
+   "desde": 4.8,
+   "hasta": 9.3
+  },
+  {
+   "file": "hoja-03.jpg",
+   "desde": 9.6,
+   "hasta": 14.1
+  },
+  {
+   "file": "hoja-04.jpg",
+   "desde": 14.4,
+   "hasta": 18.9
+  },
+  {
+   "file": "hoja-05.jpg",
+   "desde": 19.2,
+   "hasta": 23.7
+  },
+  {
+   "file": "hoja-06.jpg",
+   "desde": 24.0,
+   "hasta": 28.5
+  },
+  {
+   "file": "hoja-07.jpg",
+   "desde": 28.8,
+   "hasta": 33.3
+  },
+  {
+   "file": "hoja-08.jpg",
+   "desde": 33.6,
+   "hasta": 38.1
+  },
+  {
+   "file": "hoja-09.jpg",
+   "desde": 38.4,
+   "hasta": 42.9
+  },
+  {
+   "file": "hoja-10.jpg",
+   "desde": 43.2,
+   "hasta": 47.7
+  },
+  {
+   "file": "hoja-11.jpg",
+   "desde": 48.0,
+   "hasta": 52.5
+  },
+  {
+   "file": "hoja-12.jpg",
+   "desde": 52.8,
+   "hasta": 57.3
+  },
+  {
+   "file": "hoja-13.jpg",
+   "desde": 57.6,
+   "hasta": 60.9
+  }
+ ],
+ "portada": "portada.jpg",
+ "medidas": {
+  "cortes": [],
+  "n_cortes": 0,
+  "primer_corte_s": null,
+  "cortes_por_10s": 0.0,
+  "plano_medio_s": 61.0,
+  "plano_mas_largo_s": 61.0,
+  "texto_pantalla": [
+   {
+    "desde": 0.0,
+    "hasta": 0.0,
+    "texto": "Qué tan",
+    "zona": "arriba"
+   },
+   {
+    "desde": 0.5,
+    "hasta": 0.5,
+    "texto": "Que tan rapidos / 10",
+    "zona": "centro"
+   },
+   {
+    "desde": 1.0,
+    "hasta": 1.0,
+    "texto": "son tus / 15 12",
+    "zona": "centro"
+   },
+   {
+    "desde": 1.5,
+    "hasta": 1.5,
+    "texto": "son tus ojos?",
+    "zona": "arriba"
+   },
+   {
+    "desde": 2.0,
+    "hasta": 2.0,
+    "texto": "Prueba / NIVEL",
+    "zona": "arriba"
+   },
+   {
+    "desde": 2.5,
+    "hasta": 2.5,
+    "texto": "Prueba de nivel / NIVEL",
+    "zona": "arriba"
+   },
+   {
+    "desde": 3.0,
+    "hasta": 3.5,
+    "texto": "intermedio. / NIVEL / INTERMEDIO",
+    "zona": "arriba"
+   },
+   {
+    "desde": 4.0,
+    "hasta": 4.0,
+    "texto": "Busca del",
+    "zona": "arriba"
+   },
+   {
+    "desde": 4.5,
+    "hasta": 4.5,
+    "texto": "Busca del1",
+    "zona": "arriba"
+   },
+   {
+    "desde": 5.0,
+    "hasta": 5.0,
+    "texto": "Busca del 1 / al16 / 1→16",
+    "zona": "arriba"
+   },
+   {
+    "desde": 5.5,
+    "hasta": 5.5,
+    "texto": "en / 1→16",
+    "zona": "arriba"
+   },
+   {
+    "desde": 6.0,
+    "hasta": 6.0,
+    "texto": "en orden. / 1→16",
+    "zona": "arriba"
+   },
+   {
+    "desde": 6.5,
+    "hasta": 6.5,
+    "texto": "Tienes / 1→16",
+    "zona": "arriba"
+   },
+   {
+    "desde": 7.0,
+    "hasta": 7.5,
+    "texto": "Tienes 30 segundos. / 1→16 30",
+    "zona": "arriba"
+   },
+   {
+    "desde": 8.0,
+    "hasta": 8.0,
+    "texto": "Tres,. / 1→16 30",
+    "zona": "arriba"
+   },
+   {
+    "desde": 8.5,
+    "hasta": 8.5,
+    "texto": "'sop / 1→16 30",
+    "zona": "arriba"
+   },
+   {
+    "desde": 9.0,
+    "hasta": 9.0,
+    "texto": "uno, / 1→16 30",
+    "zona": "arriba"
+   },
+   {
+    "desde": 9.5,
+    "hasta": 9.5,
+    "texto": "iya! / 1→16 30",
+    "zona": "arriba"
+   },
+   {
+    "desde": 10.0,
+    "hasta": 10.0,
+    "texto": "iya! / 1→16 30 / 14 11 / 16 / 13 10 15 / 12",
+    "zona": "centro"
+   },
+   {
+    "desde": 10.5,
+    "hasta": 11.0,
+    "texto": "1→16 30 / 14 11 / 16 / 13 10 15 / 12",
+    "zona": "centro"
+   },
+   {
+    "desde": 11.5,
+    "hasta": 12.0,
+    "texto": "1→16 29 / 14 11 / 16 / 13 10 15 / 12",
+    "zona": "centro"
+   },
+   {
+    "desde": 12.5,
+    "hasta": 13.0,
+    "texto": "1→16 28 / 14 11 / 16 / 13 10 15 / 12",
+    "zona": "centro"
+   },
+   {
+    "desde": 13.5,
+    "hasta": 14.0,
+    "texto": "1→16 27 / 14 11 / 16 / 13 10 15 / 12",
+    "zona": "centro"
+   },
+   {
+    "desde": 14.5,
+    "hasta": 15.0,
+    "texto": "1→16 26 / 14 11 / 16 / 13 10 15 / 12",
+    "zona": "centro"
+   },
+   {
+    "desde": 15.5,
+    "hasta": 16.0,
+    "texto": "1→16 25 / 14 11 / 16 / 13 10 15 / 12",
+    "zona": "centro"
+   },
+   {
+    "desde": 16.5,
+    "hasta": 17.0,
+    "texto": "1→16 24 / 14 11 / 16 / 13 10 15 / 12",
+    "zona": "centro"
+   },
+   {
+    "desde": 17.5,
+    "hasta": 18.0,
+    "texto": "1→16 23 / 14 11 / 16 / 13 10 15 / 12",
+    "zona": "centro"
+   },
+   {
+    "desde": 18.5,
+    "hasta": 19.0,
+    "texto": "1→16 22 / 14 11 / 16 / 13 10 15 / 12",
+    "zona": "centro"
+   },
+   {
+    "desde": 19.5,
+    "hasta": 20.0,
+    "texto": "1→16 21 / 14 11 / 16 / 13 10 15 / 12",
+    "zona": "centro"
+   },
+   {
+    "desde": 20.5,
+    "hasta": 21.0,
+    "texto": "1→16 20 / 14 11 / 16 / 13 10 15 / 12",
+    "zona": "centro"
+   },
+   {
+    "desde": 21.5,
+    "hasta": 22.0,
+    "texto": "1→16 19 / 14 11 / 16 / 13 10 15 / 12",
+    "zona": "centro"
+   },
+   {
+    "desde": 22.5,
+    "hasta": 23.0,
+    "texto": "1→16 18 / 14 11 / 16 / 13 10 15 / 12",
+    "zona": "centro"
+   },
+   {
+    "desde": 23.5,
+    "hasta": 24.0,
+    "texto": "1→16 17 / 14 11 / 16 / 13 10 15 / 12",
+    "zona": "centro"
+   },
+   {
+    "desde": 24.5,
+    "hasta": 25.0,
+    "texto": "1→16 16 / 14 11 / 16 / 13 10 15 / 12",
+    "zona": "centro"
+   },
+   {
+    "desde": 25.5,
+    "hasta": 26.0,
+    "texto": "1→16 15 / 14 11 / 16 / 13 10 15 / 12",
+    "zona": "centro"
+   },
+   {
+    "desde": 26.5,
+    "hasta": 27.0,
+    "texto": "1→16 14 / 14 11 / 16 / 13 10 15 / 12",
+    "zona": "centro"
+   },
+   {
+    "desde": 27.5,
+    "hasta": 28.0,
+    "texto": "1→16 13 / 14 11 / 16 / 13 10 15 / 12",
+    "zona": "centro"
+   },
+   {
+    "desde": 28.5,
+    "hasta": 29.0,
+    "texto": "1→16 12 / 14 11 / 16 / 13 10 15 / 12",
+    "zona": "centro"
+   },
+   {
+    "desde": 29.5,
+    "hasta": 30.0,
+    "texto": "1→16 11 / 14 11 / 16 / 13 10 15 / 12",
+    "zona": "centro"
+   },
+   {
+    "desde": 30.5,
+    "hasta": 31.0,
+    "texto": "1→16 10 / 14 11 / 16 / 13 10 15 / 12",
+    "zona": "centro"
+   },
+   {
+    "desde": 31.5,
+    "hasta": 40.0,
+    "texto": "1→16 / 14 11 / 16 / 13 10 15 / 12",
+    "zona": "centro"
+   },
+   {
+    "desde": 40.5,
+    "hasta": 40.5,
+    "texto": ";Tiempo! / 1→16 / 14 11 / TIEMPO! / 15 / 12",
+    "zona": "centro"
+   },
+   {
+    "desde": 41.0,
+    "hasta": 41.0,
+    "texto": "iLlegaste / 1→16 / 14 11 / 16 / 13 10 15 / 12",
+    "zona": "centro"
+   },
+   {
+    "desde": 41.5,
+    "hasta": 41.5,
+    "texto": "iLlegaste / ie 16? / 1→16 / 14 11 / 16 / 13 10 15 / 12",
+    "zona": "centro"
+   },
+   {
+    "desde": 42.0,
+    "hasta": 42.0,
+    "texto": "iLlegaste / ie 16? / 1→16 / 14 11 / 16X / 13 15",
+    "zona": "centro"
+   },
+   {
+    "desde": 42.5,
+    "hasta": 42.5,
+    "texto": "Si no, / 1→16 / 14 11 / 16） / 13 15",
+    "zona": "centro"
+   },
+   {
+    "desde": 43.0,
+    "hasta": 43.0,
+    "texto": "Si no,es normal / 1→16 / 14 11 / 16 / 13 15",
+    "zona": "centro"
+   },
+   {
+    "desde": 43.5,
+    "hasta": 43.5,
+    "texto": "Si no,es normal. / 1→16 / 14 11 / 16 / 13 10 15 / 12",
+    "zona": "centro"
+   },
+   {
+    "desde": 44.0,
+    "hasta": 44.0,
+    "texto": "Tu ojo / 14 11 / 16 / 13 10 15 / 12",
+    "zona": "centro"
+   },
+   {
+    "desde": 44.5,
+    "hasta": 44.5,
+    "texto": "Tu ojo solove / 14 11 / 16 / 13 10 15 / 12",
+    "zona": "centro"
+   },
+   {
+    "desde": 45.0,
+    "hasta": 45.0,
+    "texto": "Tu ojo solo ve / nitido / 11 / 16 / 10 15 / 12",
+    "zona": "centro"
+   },
+   {
+    "desde": 45.5,
+    "hasta": 45.5,
+    "texto": "un numero / 14 / 16 / 10 15 / 12",
+    "zona": "centro"
+   },
+   {
+    "desde": 46.0,
+    "hasta": 46.0,
+    "texto": "un numero / cada / 11 / 16 / 10 15 / 12",
+    "zona": "centro"
+   },
+   {
+    "desde": 46.5,
+    "hasta": 46.5,
+    "texto": "un numero / cada vez. / 16 / 10 15 / 12",
+    "zona": "centro"
+   },
+   {
+    "desde": 47.0,
+    "hasta": 47.0,
+    "texto": "Lo demas / 14 11 / 16 / 10 15 / 12",
+    "zona": "centro"
+   },
+   {
+    "desde": 47.5,
+    "hasta": 47.5,
+    "texto": "Lo demas lo / Ve borroso, / 16 / 10 15 / 12",
+    "zona": "centro"
+   },
+   {
+    "desde": 48.0,
+    "hasta": 48.0,
+    "texto": "Lo.demas lo / ve borroso,",
+    "zona": "arriba"
+   },
+   {
+    "desde": 48.5,
+    "hasta": 48.5,
+    "texto": "asi que",
+    "zona": "arriba"
+   },
+   {
+    "desde": 49.0,
+    "hasta": 49.0,
+    "texto": "asi que va saltando, / 13",
+    "zona": "centro"
+   },
+   {
+    "desde": 49.5,
+    "hasta": 49.5,
+    "texto": "1SEGUNDO",
+    "zona": "arriba"
+   },
+   {
+    "desde": 50.0,
+    "hasta": 50.0,
+    "texto": "dos O tres / 1SEGUNDO",
+    "zona": "arriba"
+   },
+   {
+    "desde": 50.5,
+    "hasta": 50.5,
+    "texto": "dosol tres veces / 1SEGUNDO",
+    "zona": "arriba"
+   },
+   {
+    "desde": 51.0,
+    "hasta": 51.0,
+    "texto": "doso tres veces / por segundo. / 1SEGUNDO",
+    "zona": "arriba"
+   },
+   {
+    "desde": 51.5,
+    "hasta": 51.5,
+    "texto": "Por / 1SEGUNDO / 14",
+    "zona": "arriba"
+   },
+   {
+    "desde": 52.0,
+    "hasta": 52.0,
+    "texto": "Por eso / 1SEGUNDO",
+    "zona": "arriba"
+   },
+   {
+    "desde": 52.5,
+    "hasta": 52.5,
+    "texto": "Por eso esta tabla,",
+    "zona": "arriba"
+   },
+   {
+    "desde": 53.0,
+    "hasta": 53.0,
+    "texto": "lade / 14 11 / 16 / 10 15",
+    "zona": "centro"
+   },
+   {
+    "desde": 53.5,
+    "hasta": 53.5,
+    "texto": "la de Schulte, / TABLADESCHULTE / 16 / 10",
+    "zona": "centro"
+   },
+   {
+    "desde": 54.0,
+    "hasta": 54.0,
+    "texto": "se entrena / TABLADESCHULTE / 14 / 13 10 / 12",
+    "zona": "centro"
+   },
+   {
+    "desde": 54.5,
+    "hasta": 54.5,
+    "texto": "se entrena / al / TABLADESCHULTE / 14 / 16 / 10 15 / 12",
+    "zona": "centro"
+   },
+   {
+    "desde": 55.0,
+    "hasta": 55.0,
+    "texto": "se entrena / al reves: / TABLADESCHULTE / 14 / 15 / 12",
+    "zona": "centro"
+   },
+   {
+    "desde": 55.5,
+    "hasta": 55.5,
+    "texto": "mirando / TABLADESCHULTE / 14 / 15 / 12",
+    "zona": "centro"
+   },
+   {
+    "desde": 56.0,
+    "hasta": 56.0,
+    "texto": "mirando solo / TABLADESCHULTE / 14 / 15 / 12",
+    "zona": "centro"
+   },
+   {
+    "desde": 56.5,
+    "hasta": 56.5,
+    "texto": "mirando solo / al centro, / TABLADESCHULTE / 16 / 10 15 / 12",
+    "zona": "centro"
+   },
+   {
+    "desde": 57.0,
+    "hasta": 57.0,
+    "texto": "sin / TABLADESCHULTE / 14 11 / 16 / 13 10 15 / 12",
+    "zona": "centro"
+   },
+   {
+    "desde": 57.5,
+    "hasta": 57.5,
+    "texto": "sin mover / los / TABLADESCHULTE / 14 11 / 13 15 / 12",
+    "zona": "centro"
+   },
+   {
+    "desde": 58.0,
+    "hasta": 58.0,
+    "texto": "sin mover / los Lojos. / TABLADESCHULTE / 14 11 / 13 15 / 12",
+    "zona": "centro"
+   },
+   {
+    "desde": 58.5,
+    "hasta": 58.5,
+    "texto": "Sigueme / UN Un Dato Seguir / DATO / 14 11 / 13 15 / 12",
+    "zona": "centro"
+   },
+   {
+    "desde": 59.0,
+    "hasta": 59.0,
+    "texto": "para / UN Un Dato Seguir / DATO / 14 11 / 13 15 / 12",
+    "zona": "centro"
+   },
+   {
+    "desde": 59.5,
+    "hasta": 59.5,
+    "texto": "para mas retos / UN Un Dato Siguiendo / DATO / 14 11 / 13 15 / 12",
+    "zona": "centro"
+   },
+   {
+    "desde": 60.0,
+    "hasta": 60.0,
+    "texto": "para mas retos asi. / UN Un Dato Siguiendo / DATO / 14 11 / 13 15 / 12",
+    "zona": "centro"
+   },
+   {
+    "desde": 60.5,
+    "hasta": 60.5,
+    "texto": "para mas retos asi. / 12",
+    "zona": "centro"
+   }
+  ],
+  "primer_texto_s": 0.0,
+  "texto_gancho": "Qué tan | Que tan rapidos / 10 | son tus / 15 12 | son tus ojos? | Prueba / NIVEL | Prueba de nivel / NIVEL",
+  "palabras_texto_gancho": 19,
+  "pct_tiempo_con_texto": 100,
+  "habla": {
+   "hay_voz": true,
+   "primera_palabra_s": 0.0,
+   "palabras": 80,
+   "palabras_por_seg": 1.31,
+   "palabras_por_seg_hablando": 3.27,
+   "palabras_primeros_3s": 10,
+   "frase_primeros_3s": "¿Qué tan rápido son tus ojos? Prueba de nivel intermedio."
+  },
+  "volumen": {
+   "integrado_lufs": -17.1,
+   "por_segundo": [
+    -47.4,
+    -18.3,
+    -16.4,
+    -20.8,
+    -16.2,
+    -16.9,
+    -19.5,
+    -18.8,
+    -18.8,
+    -15.1,
+    -28.3,
+    -70.7,
+    -75.6,
+    -75.6,
+    -75.5,
+    -75.3,
+    -75.4,
+    -75.1,
+    -75.7,
+    -75.4,
+    -75.9,
+    -75.3,
+    -75.9,
+    -75.5,
+    -75.9,
+    -75.6,
+    -75.5,
+    -75.7,
+    -75.3,
+    -75.7,
+    -75.2,
+    -75.1,
+    -75.1,
+    -75.7,
+    -75.1,
+    -72.9,
+    -72.2,
+    -72.8,
+    -72.2,
+    -73.2,
+    -52.6,
+    -17.1,
+    -20.6,
+    -18.1,
+    -17.3,
+    -17.5,
+    -18.6,
+    -17.0,
+    -17.6,
+    -18.5,
+    -17.7,
+    -23.5,
+    -16.9,
+    -17.6,
+    -17.9,
+    -17.5,
+    -16.6,
+    -17.4,
+    -20.8,
+    -15.7,
+    -25.5,
+    -46.5
+   ],
+   "silencios": [
+    {
+     "desde": 10.6,
+     "hasta": 11.5
+    },
+    {
+     "desde": 11.5,
+     "hasta": 12.5
+    },
+    {
+     "desde": 12.5,
+     "hasta": 13.5
+    },
+    {
+     "desde": 13.5,
+     "hasta": 14.5
+    },
+    {
+     "desde": 14.5,
+     "hasta": 15.5
+    },
+    {
+     "desde": 15.5,
+     "hasta": 16.5
+    },
+    {
+     "desde": 16.5,
+     "hasta": 17.5
+    },
+    {
+     "desde": 17.5,
+     "hasta": 18.5
+    },
+    {
+     "desde": 18.5,
+     "hasta": 19.5
+    },
+    {
+     "desde": 19.5,
+     "hasta": 20.5
+    },
+    {
+     "desde": 20.5,
+     "hasta": 21.5
+    },
+    {
+     "desde": 21.5,
+     "hasta": 22.5
+    },
+    {
+     "desde": 22.5,
+     "hasta": 23.5
+    },
+    {
+     "desde": 23.5,
+     "hasta": 24.5
+    },
+    {
+     "desde": 24.5,
+     "hasta": 25.5
+    },
+    {
+     "desde": 25.5,
+     "hasta": 26.5
+    },
+    {
+     "desde": 26.5,
+     "hasta": 27.5
+    },
+    {
+     "desde": 27.5,
+     "hasta": 28.5
+    },
+    {
+     "desde": 28.5,
+     "hasta": 29.5
+    },
+    {
+     "desde": 29.5,
+     "hasta": 30.5
+    },
+    {
+     "desde": 30.5,
+     "hasta": 31.5
+    },
+    {
+     "desde": 31.5,
+     "hasta": 32.5
+    },
+    {
+     "desde": 32.5,
+     "hasta": 33.5
+    },
+    {
+     "desde": 33.5,
+     "hasta": 34.5
+    },
+    {
+     "desde": 34.5,
+     "hasta": 35.4
+    },
+    {
+     "desde": 35.5,
+     "hasta": 36.4
+    },
+    {
+     "desde": 36.5,
+     "hasta": 37.4
+    },
+    {
+     "desde": 37.5,
+     "hasta": 38.4
+    },
+    {
+     "desde": 38.5,
+     "hasta": 39.4
+    },
+    {
+     "desde": 39.5,
+     "hasta": 40.4
+    },
+    {
+     "desde": 60.6,
+     "hasta": 61.2
+    }
+   ]
+  }
+ },
+ "m": {
+  "vistas": 3100000,
+  "likes": 219700,
+  "coment": 10800,
+  "compart": 4947,
+  "guard": 13567
+ },
+ "audio": {
+  "url": "https://vm.tiktok.com/YGWntKcVj/",
+  "idioma": "es",
+  "modelo": "small",
+  "texto": "¿Qué tan rápido son tus ojos? Prueba de nivel intermedio. Busca del 1 al 16 en orden. Tienes 30 segundos. 3, 2, 1, ya. Tiempo. ¿Llegaste al 16? Si no, es normal. Tu ojo solo ve nítido un número cada vez. Lo demás lo bebo roso, así que vas saltando 2 o 3 veces por segundo. Por eso esta tabla, la de Schulte, se entrena al revés, mirando solo al centro sin mover los ojos. Sígueme para más retos así.",
+  "segmentos": [
+   {
+    "inicio": 0.0,
+    "fin": 1.6,
+    "texto": "¿Qué tan rápido son tus ojos?"
+   },
+   {
+    "inicio": 2.0,
+    "fin": 3.6,
+    "texto": "Prueba de nivel intermedio."
+   },
+   {
+    "inicio": 3.9,
+    "fin": 6.1,
+    "texto": "Busca del 1 al 16 en orden."
+   },
+   {
+    "inicio": 6.4,
+    "fin": 7.7,
+    "texto": "Tienes 30 segundos."
+   },
+   {
+    "inicio": 8.2,
+    "fin": 10.0,
+    "texto": "3, 2, 1, ya."
+   },
+   {
+    "inicio": 40.4,
+    "fin": 40.8,
+    "texto": "Tiempo."
+   },
+   {
+    "inicio": 41.1,
+    "fin": 41.9,
+    "texto": "¿Llegaste al 16?"
+   },
+   {
+    "inicio": 42.6,
+    "fin": 43.6,
+    "texto": "Si no, es normal."
+   },
+   {
+    "inicio": 44.0,
+    "fin": 46.6,
+    "texto": "Tu ojo solo ve nítido un número cada vez."
+   },
+   {
+    "inicio": 47.0,
+    "fin": 50.8,
+    "texto": "Lo demás lo bebo roso, así que vas saltando 2 o 3 veces"
+   },
+   {
+    "inicio": 50.8,
+    "fin": 51.4,
+    "texto": "por segundo."
+   },
+   {
+    "inicio": 51.7,
+    "fin": 53.9,
+    "texto": "Por eso esta tabla, la de Schulte,"
+   },
+   {
+    "inicio": 54.0,
+    "fin": 56.9,
+    "texto": "se entrena al revés, mirando solo al centro"
+   },
+   {
+    "inicio": 56.9,
+    "fin": 58.2,
+    "texto": "sin mover los ojos."
+   },
+   {
+    "inicio": 58.2,
+    "fin": 60.2,
+    "texto": "Sígueme para más retos así."
+   }
+  ],
+  "descripcion": "Busca del 1 al 16, en orden, en 30 segundos. ¿Hasta dónde has llegado? Dímelo en comentarios.",
+  "musica": "original sound - Un Dato – Un Dato"
+ }
+}

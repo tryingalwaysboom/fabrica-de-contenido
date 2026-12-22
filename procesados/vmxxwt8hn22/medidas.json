@@ -1,0 +1,719 @@
+{
+ "cortes": [
+  0.43,
+  0.97,
+  5.72,
+  7.09,
+  15.43,
+  16.55,
+  26.81,
+  28.95,
+  30.05,
+  32.27,
+  33.98,
+  39.34,
+  41.01,
+  42.36,
+  43.86,
+  45.93,
+  48.18,
+  49.55,
+  51.92,
+  53.44,
+  57.42
+ ],
+ "n_cortes": 21,
+ "primer_corte_s": 0.43,
+ "cortes_por_10s": 3.44,
+ "plano_medio_s": 2.77,
+ "plano_mas_largo_s": 10.26,
+ "texto_pantalla": [
+  {
+   "desde": 0.0,
+   "hasta": 0.0,
+   "texto": "Dia 1",
+   "zona": "arriba"
+  },
+  {
+   "desde": 0.5,
+   "hasta": 0.5,
+   "texto": "Dia 7",
+   "zona": "arriba"
+  },
+  {
+   "desde": 1.5,
+   "hasta": 2.0,
+   "texto": "Dia 99",
+   "zona": "arriba"
+  },
+  {
+   "desde": 2.5,
+   "hasta": 3.0,
+   "texto": "Dia 1",
+   "zona": "abajo"
+  },
+  {
+   "desde": 3.5,
+   "hasta": 4.0,
+   "texto": "extrano",
+   "zona": "abajo"
+  },
+  {
+   "desde": 4.5,
+   "hasta": 4.5,
+   "texto": "laboca",
+   "zona": "abajo"
+  },
+  {
+   "desde": 5.0,
+   "hasta": 5.0,
+   "texto": "SAPIENS / de metal",
+   "zona": "centro"
+  },
+  {
+   "desde": 5.5,
+   "hasta": 5.5,
+   "texto": "SAPIENS / ynodejas",
+   "zona": "centro"
+  },
+  {
+   "desde": 6.0,
+   "hasta": 6.0,
+   "texto": "SAPIENS / esedp",
+   "zona": "centro"
+  },
+  {
+   "desde": 6.5,
+   "hasta": 6.5,
+   "texto": "SAPIENS / lalengua",
+   "zona": "centro"
+  },
+  {
+   "desde": 7.0,
+   "hasta": 7.0,
+   "texto": "intentas",
+   "zona": "abajo"
+  },
+  {
+   "desde": 7.5,
+   "hasta": 7.5,
+   "texto": "morder",
+   "zona": "abajo"
+  },
+  {
+   "desde": 8.0,
+   "hasta": 8.0,
+   "texto": "euezueweun",
+   "zona": "abajo"
+  },
+  {
+   "desde": 8.5,
+   "hasta": 9.0,
+   "texto": "errorfatal",
+   "zona": "abajo"
+  },
+  {
+   "desde": 9.5,
+   "hasta": 9.5,
+   "texto": "eldolor",
+   "zona": "abajo"
+  },
+  {
+   "desde": 10.0,
+   "hasta": 10.0,
+   "texto": "SAPIENS / eselectrico",
+   "zona": "centro"
+  },
+  {
+   "desde": 10.5,
+   "hasta": 10.5,
+   "texto": "SAPIENS / te miras",
+   "zona": "centro"
+  },
+  {
+   "desde": 11.0,
+   "hasta": 11.0,
+   "texto": "alespejo",
+   "zona": "abajo"
+  },
+  {
+   "desde": 11.5,
+   "hasta": 11.5,
+   "texto": "ypiensas",
+   "zona": "abajo"
+  },
+  {
+   "desde": 12.0,
+   "hasta": 12.0,
+   "texto": "enque",
+   "zona": "abajo"
+  },
+  {
+   "desde": 12.5,
+   "hasta": 12.5,
+   "texto": "memeti",
+   "zona": "abajo"
+  },
+  {
+   "desde": 13.0,
+   "hasta": 13.5,
+   "texto": "Dia 7",
+   "zona": "abajo"
+  },
+  {
+   "desde": 14.0,
+   "hasta": 14.0,
+   "texto": "lacomida",
+   "zona": "abajo"
+  },
+  {
+   "desde": 14.5,
+   "hasta": 15.0,
+   "texto": "eselenemigo",
+   "zona": "abajo"
+  },
+  {
+   "desde": 15.5,
+   "hasta": 15.5,
+   "texto": "SAPIENS",
+   "zona": "arriba"
+  },
+  {
+   "desde": 16.0,
+   "hasta": 16.0,
+   "texto": "SAPIENS / seatora",
+   "zona": "centro"
+  },
+  {
+   "desde": 16.5,
+   "hasta": 16.5,
+   "texto": "tardas",
+   "zona": "abajo"
+  },
+  {
+   "desde": 17.0,
+   "hasta": 17.0,
+   "texto": "minutos",
+   "zona": "abajo"
+  },
+  {
+   "desde": 17.5,
+   "hasta": 17.5,
+   "texto": "cepillandote",
+   "zona": "abajo"
+  },
+  {
+   "desde": 18.0,
+   "hasta": 18.0,
+   "texto": "despues",
+   "zona": "abajo"
+  },
+  {
+   "desde": 18.5,
+   "hasta": 18.5,
+   "texto": "de cada",
+   "zona": "abajo"
+  },
+  {
+   "desde": 19.0,
+   "hasta": 19.0,
+   "texto": "snack",
+   "zona": "abajo"
+  },
+  {
+   "desde": 19.5,
+   "hasta": 19.5,
+   "texto": "elhambre",
+   "zona": "abajo"
+  },
+  {
+   "desde": 20.0,
+   "hasta": 20.0,
+   "texto": "esreal",
+   "zona": "abajo"
+  },
+  {
+   "desde": 20.5,
+   "hasta": 20.5,
+   "texto": "vives",
+   "zona": "abajo"
+  },
+  {
+   "desde": 21.0,
+   "hasta": 21.0,
+   "texto": "a base",
+   "zona": "abajo"
+  },
+  {
+   "desde": 21.5,
+   "hasta": 22.0,
+   "texto": "de sopas",
+   "zona": "abajo"
+  },
+  {
+   "desde": 22.5,
+   "hasta": 22.5,
+   "texto": "ylicuados",
+   "zona": "abajo"
+  },
+  {
+   "desde": 23.0,
+   "hasta": 23.0,
+   "texto": "SAPIENS / mientras ves",
+   "zona": "centro"
+  },
+  {
+   "desde": 23.5,
+   "hasta": 23.5,
+   "texto": "SAPIENS / atusamigos",
+   "zona": "centro"
+  },
+  {
+   "desde": 24.0,
+   "hasta": 24.0,
+   "texto": "SAPIENS / a tusamigos",
+   "zona": "centro"
+  },
+  {
+   "desde": 24.5,
+   "hasta": 24.5,
+   "texto": "SAPIENS / devorar",
+   "zona": "centro"
+  },
+  {
+   "desde": 25.0,
+   "hasta": 25.0,
+   "texto": "SAPIENS / pizza",
+   "zona": "centro"
+  },
+  {
+   "desde": 25.5,
+   "hasta": 25.5,
+   "texto": "SAPIENS / ypalomitas",
+   "zona": "centro"
+  },
+  {
+   "desde": 26.0,
+   "hasta": 26.5,
+   "texto": "SAPIENS / frenteati",
+   "zona": "centro"
+  },
+  {
+   "desde": 27.0,
+   "hasta": 27.5,
+   "texto": "Dia 30",
+   "zona": "abajo"
+  },
+  {
+   "desde": 28.0,
+   "hasta": 28.0,
+   "texto": "empieza",
+   "zona": "abajo"
+  },
+  {
+   "desde": 28.5,
+   "hasta": 28.5,
+   "texto": "la magia",
+   "zona": "abajo"
+  },
+  {
+   "desde": 29.0,
+   "hasta": 29.0,
+   "texto": "SAPIENS / loshuecos",
+   "zona": "centro"
+  },
+  {
+   "desde": 29.5,
+   "hasta": 29.5,
+   "texto": "SAPIENS / se cierran",
+   "zona": "centro"
+  },
+  {
+   "desde": 30.0,
+   "hasta": 30.5,
+   "texto": "SAPIENS / tushuesos",
+   "zona": "centro"
+  },
+  {
+   "desde": 31.0,
+   "hasta": 31.5,
+   "texto": "SAPIENS / a transformarse",
+   "zona": "centro"
+  },
+  {
+   "desde": 32.0,
+   "hasta": 32.0,
+   "texto": "SAPIENS / ypoco",
+   "zona": "centro"
+  },
+  {
+   "desde": 32.5,
+   "hasta": 32.5,
+   "texto": "SAPIENS / sevan",
+   "zona": "centro"
+  },
+  {
+   "desde": 33.0,
+   "hasta": 33.0,
+   "texto": "SAPIENS / moviendo",
+   "zona": "centro"
+  },
+  {
+   "desde": 33.5,
+   "hasta": 33.5,
+   "texto": "SAPIENS / de lugar",
+   "zona": "centro"
+  },
+  {
+   "desde": 34.0,
+   "hasta": 34.5,
+   "texto": "Dia 180",
+   "zona": "abajo"
+  },
+  {
+   "desde": 35.0,
+   "hasta": 35.0,
+   "texto": "tucara",
+   "zona": "abajo"
+  },
+  {
+   "desde": 35.5,
+   "hasta": 35.5,
+   "texto": "Sm / cambia",
+   "zona": "abajo"
+  },
+  {
+   "desde": 36.0,
+   "hasta": 36.5,
+   "texto": "tu mandibula",
+   "zona": "abajo"
+  },
+  {
+   "desde": 37.0,
+   "hasta": 37.0,
+   "texto": "sedefine",
+   "zona": "abajo"
+  },
+  {
+   "desde": 37.5,
+   "hasta": 37.5,
+   "texto": "ytusonrisa",
+   "zona": "abajo"
+  },
+  {
+   "desde": 38.0,
+   "hasta": 38.0,
+   "texto": "ytu sonrisa",
+   "zona": "abajo"
+  },
+  {
+   "desde": 38.5,
+   "hasta": 39.0,
+   "texto": "seensancha",
+   "zona": "abajo"
+  },
+  {
+   "desde": 39.5,
+   "hasta": 39.5,
+   "texto": "tuconfanza",
+   "zona": "abajo"
+  },
+  {
+   "desde": 40.0,
+   "hasta": 40.0,
+   "texto": "se dispara",
+   "zona": "abajo"
+  },
+  {
+   "desde": 40.5,
+   "hasta": 40.5,
+   "texto": "alcielo",
+   "zona": "abajo"
+  },
+  {
+   "desde": 41.0,
+   "hasta": 41.0,
+   "texto": "yano",
+   "zona": "abajo"
+  },
+  {
+   "desde": 41.5,
+   "hasta": 41.5,
+   "texto": "pena",
+   "zona": "abajo"
+  },
+  {
+   "desde": 42.0,
+   "hasta": 42.0,
+   "texto": "sonrefr",
+   "zona": "abajo"
+  },
+  {
+   "desde": 42.5,
+   "hasta": 42.5,
+   "texto": "aunquesea",
+   "zona": "abajo"
+  },
+  {
+   "desde": 43.0,
+   "hasta": 43.5,
+   "texto": "con brackets",
+   "zona": "abajo"
+  },
+  {
+   "desde": 44.0,
+   "hasta": 45.0,
+   "texto": "Dia 360",
+   "zona": "abajo"
+  },
+  {
+   "desde": 45.5,
+   "hasta": 45.5,
+   "texto": "fuera",
+   "zona": "abajo"
+  },
+  {
+   "desde": 46.0,
+   "hasta": 46.0,
+   "texto": "SAPIENS / alquitarlos",
+   "zona": "centro"
+  },
+  {
+   "desde": 46.5,
+   "hasta": 46.5,
+   "texto": "SAPIENS / tus dientes",
+   "zona": "centro"
+  },
+  {
+   "desde": 47.0,
+   "hasta": 47.0,
+   "texto": "SAPIENS / se sienten",
+   "zona": "centro"
+  },
+  {
+   "desde": 47.5,
+   "hasta": 47.5,
+   "texto": "SAPIENS / superlizos",
+   "zona": "centro"
+  },
+  {
+   "desde": 48.0,
+   "hasta": 48.0,
+   "texto": "superlizos",
+   "zona": "abajo"
+  },
+  {
+   "desde": 48.5,
+   "hasta": 48.5,
+   "texto": "yresbalosos",
+   "zona": "abajo"
+  },
+  {
+   "desde": 49.0,
+   "hasta": 49.0,
+   "texto": "pero",
+   "zona": "abajo"
+  },
+  {
+   "desde": 49.5,
+   "hasta": 49.5,
+   "texto": "wow",
+   "zona": "abajo"
+  },
+  {
+   "desde": 50.0,
+   "hasta": 50.0,
+   "texto": "tienes",
+   "zona": "abajo"
+  },
+  {
+   "desde": 50.5,
+   "hasta": 50.5,
+   "texto": "una sonrisa",
+   "zona": "abajo"
+  },
+  {
+   "desde": 52.0,
+   "hasta": 52.0,
+   "texto": "SAPIENS / nosolo",
+   "zona": "centro"
+  },
+  {
+   "desde": 52.5,
+   "hasta": 52.5,
+   "texto": "SAPIENS / arreglaste",
+   "zona": "centro"
+  },
+  {
+   "desde": 53.0,
+   "hasta": 53.0,
+   "texto": "SAPIENS / tusdientes",
+   "zona": "centro"
+  },
+  {
+   "desde": 53.5,
+   "hasta": 53.5,
+   "texto": "lehiciste",
+   "zona": "abajo"
+  },
+  {
+   "desde": 54.0,
+   "hasta": 54.0,
+   "texto": "unupgrade",
+   "zona": "abajo"
+  },
+  {
+   "desde": 54.5,
+   "hasta": 54.5,
+   "texto": "un upgrade",
+   "zona": "abajo"
+  },
+  {
+   "desde": 55.0,
+   "hasta": 55.0,
+   "texto": "atoda",
+   "zona": "abajo"
+  },
+  {
+   "desde": 55.5,
+   "hasta": 55.5,
+   "texto": "SAPIENS / tu cara",
+   "zona": "centro"
+  },
+  {
+   "desde": 56.0,
+   "hasta": 56.0,
+   "texto": "SAPIENS / valio",
+   "zona": "centro"
+  },
+  {
+   "desde": 56.5,
+   "hasta": 57.0,
+   "texto": "SAPIENS / segundo",
+   "zona": "centro"
+  },
+  {
+   "desde": 57.5,
+   "hasta": 57.5,
+   "texto": "SAPIENS / 950K / 950K / 1,000 / 150K / Homosapiens Que animal esmas fuerte del #awesome / reinoanimal?",
+   "zona": "abajo"
+  },
+  {
+   "desde": 58.0,
+   "hasta": 58.0,
+   "texto": "SAPIENS / 950K / 950K / 1,000 / 150K / Homosapiel ...tedel #awesome / Que animal er reino animal?",
+   "zona": "centro"
+  },
+  {
+   "desde": 58.5,
+   "hasta": 58.5,
+   "texto": "SAPIENS / 950K / 950K / 1,000 / 150K / Homosapiens Que animal es mas fuerte ome / reino animal?",
+   "zona": "centro"
+  },
+  {
+   "desde": 59.0,
+   "hasta": 59.0,
+   "texto": "SAPIENS / 950K / 950K / 200 / 150K / Homosapiens Que animal esmas fuerte del #awesome / reinoanimal?",
+   "zona": "centro"
+  },
+  {
+   "desde": 59.5,
+   "hasta": 59.5,
+   "texto": "SAPIENS / 95 / 950K / 1,000 / 150K / Homosapiens Que animal esmas fuerte del #awesome / reinoanimal?",
+   "zona": "centro"
+  },
+  {
+   "desde": 60.0,
+   "hasta": 60.0,
+   "texto": "SAPIENS / 950K / 1,000 / 150K / Homosapiens Que animal es mas fuerte del #awesome / reinoanimal?",
+   "zona": "centro"
+  },
+  {
+   "desde": 60.5,
+   "hasta": 60.5,
+   "texto": "SAPIENS / 950K / 950K / 1,000 / 150K / Homosapiens Que animal es mas fuerte del #awesome / reinoanimal?",
+   "zona": "centro"
+  }
+ ],
+ "primer_texto_s": 0.0,
+ "texto_gancho": "Dia 1 | Dia 7 | Dia 99 | Dia 1",
+ "palabras_texto_gancho": 8,
+ "pct_tiempo_con_texto": 98,
+ "habla": {
+  "hay_voz": true,
+  "primera_palabra_s": 0.0,
+  "palabras": 183,
+  "palabras_por_seg": 3.0,
+  "palabras_por_seg_hablando": 3.52,
+  "palabras_primeros_3s": 8,
+  "frase_primeros_3s": "¿Qué pasa realmente cuando te ponen brackets? 1."
+ },
+ "volumen": {
+  "integrado_lufs": -12.5,
+  "por_segundo": [
+   -45.2,
+   -12.8,
+   -12.7,
+   -11.6,
+   -12.2,
+   -12.5,
+   -12.7,
+   -11.8,
+   -12.0,
+   -12.0,
+   -13.0,
+   -13.2,
+   -12.5,
+   -12.0,
+   -12.4,
+   -12.3,
+   -12.3,
+   -12.4,
+   -13.1,
+   -12.3,
+   -12.0,
+   -11.3,
+   -12.0,
+   -12.4,
+   -12.4,
+   -13.2,
+   -13.3,
+   -12.8,
+   -12.3,
+   -12.0,
+   -12.0,
+   -12.3,
+   -13.4,
+   -12.4,
+   -12.1,
+   -13.0,
+   -12.5,
+   -14.2,
+   -12.5,
+   -13.3,
+   -12.1,
+   -13.0,
+   -13.5,
+   -13.7,
+   -13.0,
+   -12.8,
+   -13.2,
+   -13.1,
+   -12.6,
+   -13.3,
+   -12.4,
+   -11.8,
+   -12.1,
+   -12.3,
+   -12.9,
+   -13.1,
+   -12.4,
+   -12.1,
+   -12.9,
+   -12.6,
+   -13.0,
+   -14.0
+  ],
+  "silencios": []
+ }
+}

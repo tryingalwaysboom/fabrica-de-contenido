@@ -5,13 +5,13 @@ Explicador animado en 3D (@desarmadoyoutube, 89 s) sobre qué hacer si un cable 
 - Formato: Explicador animado 3D de seguridad / tutorial de emergencia en un solo plano continuo con voz en off y subtítulos palabra a palabra
 - Emoción: Alarma protectora que se convierte en alivio ('lo más valiente es quedarte sentado')
 - Disparadores: miedo protector, instinto contradicho (lo peor es bajarte), mito desmontado (las llantas de hule), curiosidad por el mecanismo ('¿por qué adentro estás a salvo?'), utilidad de vida o muerte, envío protector implícito, frase citable en antítesis (lo más valiente es quedarte sentado)
-- Duración: 89.0 s
+- Duración: 89 s
 - Enlace: https://vm.tiktok.com/YGWnnfdHD/
 
 ## Medido (exacto)
-- Cortes: 0 (0.0 cada 10 s), primero a los None s, plano medio 89.0 s
-- Texto en pantalla: primero a los 0.0 s, 90% del vídeo; gancho: «si un cable de | si un cable de luz | si un cable de luz / cae sobre tu coche | lo peor:»
-- Habla: primera palabra a los 0.0 s, 4.06 palabras/s; 3 primeros s: «Si un cable de luz cae sobre tu coche, lo peor que puedes»
+- Cortes: 0 (0 cada 10 s), primero a los None s, plano medio 89 s
+- Texto en pantalla: primero a los 0 s, 90% del vídeo; gancho: «si un cable de | si un cable de luz | si un cable de luz / cae sobre tu coche | lo peor:»
+- Habla: primera palabra a los 0 s, 4.06 palabras/s; 3 primeros s: «Si un cable de luz cae sobre tu coche, lo peor que puedes»
 - Volumen: -13.2 LUFS, 0 silencios
 
 ## Gancho 0-4.1s · 8/10

@@ -75,4 +75,4 @@ Animación 3D estilizada de dos coches en carretera al atardecer que responde qu
 
 _Frente al cerebro:_ Confirma la fórmula de 'referencia útil antes de actuar' en su versión mínima: error típico (bajar las ventanillas en autopista) → regla → acción, pero como la regla es tan corta, se comparte (1,3x) más que se guarda (0,8x), al revés que el tríptico o los testigos del coche. Añade el formato 'dilema A vs B con veredicto que depende' como disparador de compartidos sin CTA (para zanjar discusiones). Confirma que sin pregunta ni voto los comentarios caen (0,5x).
 
-Fotogramas: en la app (13 hojas) → https://claude.ai/artifact/2ogxA8bHF4QXEhpqE6YQrd
+Fotogramas: en la app (0 hojas) → https://claude.ai/artifact/2ogxA8bHF4QXEhpqE6YQrd

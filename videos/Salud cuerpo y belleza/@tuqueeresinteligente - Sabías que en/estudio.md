@@ -77,4 +77,4 @@ Explicador en animación 3D de estilo ilustrado que recorre el ciclo menstrual p
 
 _Frente al cerebro:_ Confirma que el interior del cuerpo en 3D en el fotograma 0 da alcance y que el envío pide receptor y razón: aquí 'alguien que todavía no entiende qué pasa en esos días' (compartidos 4,32x) encaja con el envío como mensaje indirecto. Contradice que la salud cueste likes: sin susto ni aviso grave, con tono tierno y asombro, tiene likes 1,84x. Añade que los datos que desmienten mitos al final generan comentarios-testimonio (4,65x) sin hacer ninguna pregunta. El CTA va al final (119 s), no antes del 25 s, y aun así rinde: aquí el destinatario implícito (la pareja) pesa más que el momento.
 
-Fotogramas: en la app (26 hojas) → https://claude.ai/artifact/2ogxA8bHF4QXEhpqE6YQrd
+Fotogramas: en la app (0 hojas) → https://claude.ai/artifact/2ogxA8bHF4QXEhpqE6YQrd

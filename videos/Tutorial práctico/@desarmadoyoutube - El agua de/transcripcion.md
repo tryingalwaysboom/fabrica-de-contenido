@@ -3,20 +3,20 @@ Música: sonido original – Desarmado
 
 Descripción: El agua de tu gato NO va junto a su comida 🐱💧 Muchos gatos no toman agua junto a donde comen: la huelen y se van. Por eso los ves tomando de la llave, de la regadera o de tu vaso. Su agua va en otro lugar, lejos de su plato y de su caja. 🛠️ Construimos la casa de un gato desde cero, problema por problema: la caja de arena → la caja aparte → el rascador → la hora de cazar → las alturas → la malla → el bebedero aparte. 🏜️ Viene de animales del desierto que sacaban casi toda su agua de lo que cazaban, así que casi no siente sed y concentra mucho la orina; a los gatos con problemas urinarios les ayuda tomar más (Cornell University, CatWatch). 🧭 Cada cosa en su lugar y separada de las demás: la comida lejos de la caja (AAFP e ISFM, guías de necesidades del gato, 2013); el agua, lejos de la comida (International Cat Care; Cats Protection). 🪵 Rasca para marcar con el olor de sus patas, y sobre todo al despertar: el rascador va junto a donde duerme (International Cat Care). 🪟 Muchos gatos se caen de ventanas y balcones persiguiendo un pájaro (Whitney y Mehlhaff, JAVMA, 1987: 132 gatos en cinco meses). ⚠️ Cada gato es distinto: mueve su agua y mira si toma más. Y si orina poco o con esfuerzo, llévalo al veterinario. ¿Tu gato toma de la llave o de tu vaso? 👇 📚 Fuentes • AAFP & ISFM Feline Environmental Needs Guidelines (2013). • International Cat Care: el agua del gato y el rascado. • Cats Protection: el agua lejos de la comida. • Cornell University, CatWatch (Brian Collins, DVM): gatos del desierto, orina concentrada y vías urinarias. • Whitney y Mehlhaff (1987), High-rise syndrome in cats, JAVMA. #gatos #gato #mascotas #comofunciona #construccion #consejosparagatos
 
-- **0.0s** Si le pones a tu gato un plato de comida y otro de agua,
+- **0s** Si le pones a tu gato un plato de comida y otro de agua,
 - **3.2s** juntitos, como los venden, ya tiene casa.
-- **6.0s** Pero a la mañana siguiente encuentras una mancha detrás del sillón,
+- **6s** Pero a la mañana siguiente encuentras una mancha detrás del sillón,
 - **9.3s** y el olor llega hasta la cocina.
 - **11.5s** Así que le consigues una caja con arena.
 - **13.7s** Escarva, hace lo suyo y lo tapa,
-- **16.0s** porque en la naturaleza entierra su olor.
+- **16s** porque en la naturaleza entierra su olor.
 - **18.6s** Esa es la caja de arena.
 - **20.3s** Pero la pusiste junto a su plato y no la usa.
 - **23.4s** Nadie quiere comer junto al baño y él tampoco.
 - **26.2s** Entonces la llevas a otro cuarto, a un rincón tranquilo,
 - **29.3s** lejos de su comida.
-- **31.0s** Esa es la caja aparte.
-- **33.0s** Pero ahora se afila las uñas en tu sillón y lo deja en tiras.
+- **31s** Esa es la caja aparte.
+- **33s** Pero ahora se afila las uñas en tu sillón y lo deja en tiras.
 - **36.5s** Y no solo se las afila, en las patas tiene olor,
 - **39.7s** y con cada arañazo firma su territorio.
 - **42.3s** Lo arreglas con un poste alto y firme, forrado de cuerda,
@@ -26,9 +26,9 @@ Descripción: El agua de tu gato NO va junto a su comida 🐱💧 Muchos gatos n
 - **50.8s** Pero de noche se aburre y te caza los pies debajo de la manta.
 - **54.3s** Es un cazador sin nada que cazar.
 - **56.3s** Así que, antes de su comida,
-- **58.0s** juegas con él con una caña con plumas.
+- **58s** juegas con él con una caña con plumas.
 - **60.4s** La persigue, la atrapa y luego come.
-- **63.0s** Como si la hubiera casado.
+- **63s** Como si la hubiera casado.
 - **64.5s** Esa es la hora de cazar.
 - **66.4s** Ahora sí, tu gato está tranquilo, hasta que llega a visita.
 - **70.3s** Suena el timbre, entra gente que habla fuerte

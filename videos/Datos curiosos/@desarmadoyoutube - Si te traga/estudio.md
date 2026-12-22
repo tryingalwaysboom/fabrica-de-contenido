@@ -5,13 +5,13 @@ Explicador animado en 2D de @desarmadoyoutube que corrige el mito de 'tragado po
 - Formato: explicador animado en segunda persona (manual de supervivencia hipotético + desmentido de mito con casos reales)
 - Emoción: susto convertido en alivio (curiosidad morbosa → 'así que tranquilo')
 - Disparadores: curiosidad, miedo / morbo, desmentido de mito, alivio, prueba social con casos reales, humor final
-- Duración: 88.0 s
+- Duración: 88 s
 - Enlace: https://vm.tiktok.com/YGWaDuXCK/
 
 ## Medido (exacto)
 - Cortes: 2 (0.23 cada 10 s), primero a los 28.5 s, plano medio 29.33 s
-- Texto en pantalla: primero a los 0.0 s, 94% del vídeo; gancho: «si te traga una | si te traga una ballena | si te traga una ballena / aguanta | si te traga una ballena / aguanta la respiracion | no»
-- Habla: primera palabra a los 0.0 s, 3.91 palabras/s; 3 primeros s: «Si te traga una ballena, aguanta la respiración.»
+- Texto en pantalla: primero a los 0 s, 94% del vídeo; gancho: «si te traga una | si te traga una ballena | si te traga una ballena / aguanta | si te traga una ballena / aguanta la respiracion | no»
+- Habla: primera palabra a los 0 s, 3.91 palabras/s; 3 primeros s: «Si te traga una ballena, aguanta la respiración.»
 - Volumen: -13.2 LUFS, 0 silencios
 
 ## Gancho 0-5.4s · 8/10

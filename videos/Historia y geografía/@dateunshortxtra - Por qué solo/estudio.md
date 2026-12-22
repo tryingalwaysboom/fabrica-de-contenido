@@ -85,4 +85,4 @@ Explicador animado con muñecos de madera que cuenta por qué de cinco especies 
 
 _Frente al cerebro:_ Confirma que comentar sube cuando hay un voto con elección ('¿Con cuál de las cinco especies te habría gustado cruzarte?'): 5,4x, aunque aquí la pregunta está solo en la descripción. Confirma la hipótesis de 'la hazaña del espectador' ('Todos… menos uno. Tú ganaste', vmxxwt4dx2): 'hoy solo quedamos nosotros' y 'te ves al espejo' dan likes 1,8x y guardados 2,1x; pero sin CTA de envío en el vídeo los compartidos se quedan en 1,1x, lo que vuelve a apoyar que el compartido necesita destinatario dicho en pantalla (la frase 'envíaselo a ese amigo que jura que no necesita a nadie' solo está en la descripción). Añade el cierre en bucle con frase cortada como técnica de historia y un alcance bajo (1,4M) para historia profunda de 107 s.
 
-Fotogramas: en la app (23 hojas) → https://claude.ai/artifact/2ogxA8bHF4QXEhpqE6YQrd
+Fotogramas: en la app (0 hojas) → https://claude.ai/artifact/2ogxA8bHF4QXEhpqE6YQrd

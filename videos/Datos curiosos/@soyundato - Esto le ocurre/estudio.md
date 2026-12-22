@@ -74,4 +74,4 @@ Animación 3D de @soyundato que reinterpreta la mirada del perro mientras comes:
 
 _Frente al cerebro:_ Confirma 'Tachar o descartar en pantalla la explicación obvia' (X roja sobre la comida y sobre el plato) y 'Validar y quitar la culpa' en versión halago ('quiere ser de los tuyos'). Contradice el antipatrón 'Alcance, dato curioso sin receptor': aquí el receptor es evidente (cualquier dueño de perro) y comparte 5,3x. Confirma el antipatrón de 'CTA o pregunta escondidos al final': la pregunta final solo da 1,3x en comentarios.
 
-Fotogramas: en la app (13 hojas) → https://claude.ai/artifact/2ogxA8bHF4QXEhpqE6YQrd
+Fotogramas: en la app (0 hojas) → https://claude.ai/artifact/2ogxA8bHF4QXEhpqE6YQrd

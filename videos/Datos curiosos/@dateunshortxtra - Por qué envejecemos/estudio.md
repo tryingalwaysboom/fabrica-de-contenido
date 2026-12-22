@@ -80,4 +80,4 @@ Animación 2D que responde por qué envejecemos si el cuerpo sabe repararse: la 
 
 _Frente al cerebro:_ Confirma que una pregunta en segunda persona sobre el cuerpo ('¿por qué envejeces y mueres…?') da comentarios altos (2,3x), en línea con 'la hazaña o el destino del espectador sí se comparte/comenta'. Confirma que sin destinatario en el vídeo los compartidos se quedan bajos (0,65x) aunque la descripción pida enviarlo a 'ese amigo que ya se queja de la edad': refuerza que el CTA de envío debe decirse y verse. Añade el patrón 'mito desmentido + prueba animal medida' para Datos curiosos y el loop visual al fotograma 0.
 
-Fotogramas: en la app (18 hojas) → https://claude.ai/artifact/2ogxA8bHF4QXEhpqE6YQrd
+Fotogramas: en la app (0 hojas) → https://claude.ai/artifact/2ogxA8bHF4QXEhpqE6YQrd

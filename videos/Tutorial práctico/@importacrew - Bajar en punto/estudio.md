@@ -76,4 +76,4 @@ Animación 2D estilo ilustración que desmonta el mito de bajar cuestas en punto
 
 _Frente al cerebro:_ Confirma que un riesgo grave sobre un hábito cotidiano empuja compartidos (2,19x) incluso sin CTA de envío, aunque lejos del 2,6-10,3x de la fórmula con CTA protector en los primeros 25 s: aquí el CTA es seguir la cuenta y llega en el segundo 58. Añade al cerebro un nicho nuevo (motor) y el recurso del contador en vivo en rayos X, que da 2,6M de vistas. Confirma el coste en likes de los avisos de seguridad (0,74x).
 
-Fotogramas: en la app (14 hojas) → https://claude.ai/artifact/2ogxA8bHF4QXEhpqE6YQrd
+Fotogramas: en la app (0 hojas) → https://claude.ai/artifact/2ogxA8bHF4QXEhpqE6YQrd

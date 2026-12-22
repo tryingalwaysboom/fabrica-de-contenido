@@ -80,4 +80,4 @@ Explicador animado de 5:24 min que responde '¿Por qué no podemos explorar las 
 
 _Frente al cerebro:_ Confirma que el envío con destinatario y razón empuja compartidos (1,5x), pero añade un caso fuera de salud: un CTA solo al final y con destinatario identitario ('quien soñó con ser explorador') en un vídeo de 5:24 min. Contradice que los vídeos largos sin receptor se queden en compartidos bajos y que el alcance dependa de un susto en el fotograma 0: aquí el gancho es una pregunta-misterio con tres imágenes y el clímax adelantado, y la métrica más fuerte son los likes (1,7x), lo opuesto de los avisos graves de salud (likes 0,3-0,9x). Añade la palanca 'mostrar el clímax en el gancho y repetirlo en el cierre' como hipótesis nueva para retención en vídeos largos.
 
-Fotogramas: en la app (68 hojas) → https://claude.ai/artifact/2ogxA8bHF4QXEhpqE6YQrd
+Fotogramas: en la app (0 hojas) → https://claude.ai/artifact/2ogxA8bHF4QXEhpqE6YQrd

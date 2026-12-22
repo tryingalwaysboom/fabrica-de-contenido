@@ -5,13 +5,13 @@ Explicador animado en 3D isométrico de @desarmadoyoutube que construye un estad
 - Formato: Explicador animado 'cómo funciona' de ingeniería, construido problema → solución en un único plano continuo con voz en off
 - Emoción: Curiosidad y satisfacción de entender ('ahora lo veo')
 - Disparadores: curiosidad por el mecanismo oculto, satisfacción de entender, escalada problema → solución, metáfora cotidiana (repisa, rueda de bicicleta), tensión visual (derrumbe del voladizo), loop visual y verbal
-- Duración: 93.0 s
+- Duración: 93 s
 - Enlace: https://vm.tiktok.com/YGWnnfRc7/
 
 ## Medido (exacto)
-- Cortes: 0 (0.0 cada 10 s), primero a los None s, plano medio 93.0 s
-- Texto en pantalla: primero a los 0.0 s, 73% del vídeo; gancho: «pintas una cancha | cancha»
-- Habla: primera palabra a los 0.0 s, 3.88 palabras/s; 3 primeros s: «Si pintas una cancha en un terreno y la gente separa alrededor,»
+- Cortes: 0 (0 cada 10 s), primero a los None s, plano medio 93 s
+- Texto en pantalla: primero a los 0 s, 73% del vídeo; gancho: «pintas una cancha | cancha»
+- Habla: primera palabra a los 0 s, 3.88 palabras/s; 3 primeros s: «Si pintas una cancha en un terreno y la gente separa alrededor,»
 - Volumen: -13.1 LUFS, 0 silencios
 
 ## Gancho 0-4.7s · 7/10

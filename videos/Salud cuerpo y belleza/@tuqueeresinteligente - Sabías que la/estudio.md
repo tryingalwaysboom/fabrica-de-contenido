@@ -83,4 +83,4 @@ Explicador animado 3D que repasa las posturas para dormir (boca abajo, boca arri
 
 _Frente al cerebro:_ Confirma 'referencia útil para usar antes de actuar' (error típico → regla → pasos para copiar): guardados 1,5x, menos que el 2-11x de la fórmula, quizá por ser un tema muy repetido. Añade que, sin CTA de envío, los compartidos llegan a 2,0x cuando cada error tiene un destinatario implícito (el que ronca, la embarazada, el de la acidez), en línea con 'darle receptor y razón'. Confirma que un CTA con pregunta personal fácil sube comentarios (2,2x) aunque no sea un voto con consecuencia. Likes 0,67x: la utilidad de salud se guarda y se comparte más de lo que se aplaude, como los avisos de salud del cerebro.
 
-Fotogramas: en la app (19 hojas) → https://claude.ai/artifact/2ogxA8bHF4QXEhpqE6YQrd
+Fotogramas: en la app (0 hojas) → https://claude.ai/artifact/2ogxA8bHF4QXEhpqE6YQrd

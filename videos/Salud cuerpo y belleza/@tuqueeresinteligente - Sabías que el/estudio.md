@@ -81,4 +81,4 @@ Explicador animado en 3D de @tuqueeresinteligente sobre el 'rayo anal': por qué
 
 _Frente al cerebro:_ Confirma dos fórmulas del cerebro a la vez: el tabú contado como algo que te pasa a ti da comentarios (1,98x) y el aviso de salud para un público nombrado ('muchísimas mujeres') con CTA de compartir 'con alguien que lo necesite' da compartidos muy altos (10,7x, en lo más alto del rango 1,5-10,3x de los avisos de salud). Matiza la hipótesis de que el CTA de envío debe ir antes del segundo 25: aquí va solo al final (80.7s) y aun así llega a 10,7x, quizá porque el receptor está implícito desde el segundo 5 ('a muchísimas mujeres les pasa'). Contradice que los avisos graves de salud casi no reciban likes: aquí los likes son 1,66x, probablemente porque el tono es de alivio y humor ('rayo anal') y no de miedo.
 
-Fotogramas: en la app (18 hojas) → https://claude.ai/artifact/2ogxA8bHF4QXEhpqE6YQrd
+Fotogramas: en la app (0 hojas) → https://claude.ai/artifact/2ogxA8bHF4QXEhpqE6YQrd

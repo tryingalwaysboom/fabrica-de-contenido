@@ -1,0 +1,135 @@
+# Audio
+Música: sonido original - Amor de animales – Amor de animales
+
+Descripción: ¿Cómo murió de verdad Laika? La URSS lo ocultó 45 años. Envíaselo a ese amigo que ama a su perro 🐕 #Laika #Sputnik #historia #carreraespacial #misterios
+
+- **0s** ¿Cómo murió de verdad Laika, la perrita que mandaron al espacio?
+- **4.3s** Las subieron a un cohete sabiendo que nunca iba a volver
+- **7s** y durante 45 años nos contaron una historia de cómo había muerto.
+- **12s** Era mentira.
+- **13.2s** Para entender lo que le pasó, hay que empezar en las calles de Moscú.
+- **17s** Laika era una perrita callejera, mestiza de unos tres años.
+- **21.3s** Pesaba unos 5 kilos, como un gato grande.
+- **24.2s** Era blanca, con manchas oscuras en la cabeza
+- **26.7s** y al principio la llamaban Kudriavka.
+- **29.9s** Rizadita.
+- **30.8s** Los científicos soviéticos buscaban perras así a propósito.
+- **34.9s** Pensaban que una perra de la calle ya sabía aguantar el frío y el hambre.
+- **39.2s** Lo que no sabía Laika era lo que le esperaba allá arriba.
+- **42.7s** En octubre de 1957, la Unión Soviética había asombrado al mundo con el primer satélite,
+- **49.5s** el Sputnik.
+- **50.6s** Una bola de metal que daba vueltas a la tierra y hacía...
+- **53.8s** ¡Pip!
+- **54.5s** Estados Unidos todavía no había logrado lanzar ni uno.
+- **57.5s** El líder soviético Nikita Yuriushchov quería otra hazaña y la quería ya.
+- **63.2s** El 7 de noviembre se cumplían 40 años de la revolución y quería celebrarlo desde el espacio.
+- **69.1s** El jefe de los cohetes, Sergei Koroleov, propuso algo que nadie había hecho,
+- **74.1s** mandar a un ser vivo a dar vueltas a la tierra.
+- **77.2s** Tenían menos de cuatro semanas para construir la nave.
+- **80.2s** Una nave así lleva meses de trabajo.
+- **82.5s** Esta se armó casi a partir de bocetos, a toda prisa.
+- **85.4s** Y había un detalle que todos conocían desde el primer día.
+- **89s** Todavía nadie sabía cómo traer una nave de vuelta a la tierra.
+- **92.3s** Así que el boleto de Laika era solo de ida.
+- **95.1s** 10 perras terminaron el curso para volar y de ellas eligieron a 3.
+- **99.7s** Mushka se quedaría en tierra para probar los aparatos.
+- **103.7s** Albina, que ya había subido dos veces en cohetes, iba a hacerla suplente.
+- **108.8s** Albina acababa de tener cachorros y al médico que elegía le pareció cruel separarla de ellos.
+- **114.6s** Así que la elegida fue Laika, por lo tranquila que era.
+- **118.8s** El entrenamiento fue duro.
+- **120.4s** Para que se acostumbraran a la cabina, las metían en jaulas cada vez más pequeñas, hasta 20 días seguidos.
+- **126.9s** Tanto en cierro las ponían nerviosas y algunas dejaban de hacer sus necesidades.
+- **131.9s** Las subían a una centrifuga que giraba como un cohete al despegar y les ponían el ruido del motor.
+- **137.6s** Con eso, su corazón latía el doble de rápido.
+- **140.1s** También aprendieron a comer una gelatina especial, pan, carne en polvo y grasa.
+- **145.8s** Era lo único que iba a comer en el espacio.
+- **148.3s** Antes del viaje, con una operación, le pusieron cables bajo la piel.
+- **152.8s** Así, desde la tierra, podrían seguir su corazón, su respiración y su presión.
+- **158.6s** Y entonces pasó algo que muestra lo que sentían por ella.
+- **162.5s** Unos días antes del despegue, Vladimir Yazdowski, el médico que la eligió, se la llevó a su casa.
+- **168.6s** Para que jugara con sus hijos.
+- **170.9s** Años después lo escribió así.
+- **173.1s** Laika era tranquila y encantadora. Quería hacer algo bonito por ella.
+- **177.4s** Le quedaba tan poco tiempo de vida.
+- **179.5s** Él sabía que se estaba despidiendo de ella.
+- **182s** Luego la llevaron en avión hasta la base de Baikonur, en medio de la estepa de Kazajistán.
+- **187.2s** Su cabina era tan estrecha que podía pararse, sentarse o echarse, pero no darse la vuelta.
+- **192.8s** La sujetaban un arnés y unas cadenas.
+- **194.8s** Tenía comida para siete días.
+- **197.1s** Un aparato que le daba oxígeno y un ventilador por si hacía calor.
+- **201.3s** Hasta llevaba una cámara para verla desde la tierra.
+- **204.3s** El 31 de octubre la metieron en la cápsula.
+- **207.1s** Tres días antes del despegue.
+- **209s** Afuera hacía tanto frío que le pasaban aire caliente con una manguera.
+- **212.9s** Dos ayudantes la cuidaban día y noche.
+- **215.6s** El 3 de noviembre, de madrugada, le limpiaron el pelo con alcohol y le pintaron yodo donde iban los sensores.
+- **221.9s** Uno de los técnicos contó lo que hicieron justo antes de cerrar la escotilla.
+- **226.8s** Le besamos la nariz y le deseamos buen viaje, sabiendo que no iba a sobrevivir.
+- **231.7s** Y el cohete despegó.
+- **233.3s** Abajo, en las pantallas, seguían su corazón.
+- **236.8s** Antes del despegue, latía 103 veces por minuto.
+- **240.4s** Con el empujón del cohete subió a 240.
+- **244.4s** Respiraba tres o cuatro veces más rápido de lo normal, pero llegó a la órbita viva.
+- **249.4s** A cientos de kilómetros de altura, flotando, sin peso, atada a su armaz.
+- **255.3s** Laica se convirtió en el primer ser vivo en dar vueltas alrededor de la tierra.
+- **259.9s** Cada vuelta le tomaba una hora y cuarenta y cuatro minutos.
+- **263.5s** El mundo se volvió loco.
+- **265.2s** En Estados Unidos la llamaron Matt Nick, Sputnik con Matt,
+- **269.7s** que en inglés quiere decir perro callejero.
+- **272.8s** Pero mucha gente sintió otra cosa, miedo por ella.
+- **275.9s** En Inglaterra pidieron un minuto de silencio por cada día que siguiera allá arriba.
+- **281.5s** Hubo protestas frente a las embajadas soviéticas y frente a la ONU en Nueva York.
+- **286.7s** Y en todo el mundo se discutía si estaba bien hacerle eso a un animal.
+- **290.7s** Y todos se hacían la misma pregunta.
+- **293s** ¿Cómo está Laica?
+- **294.4s** Moscú daba noticias del satélite todos los días.
+- **297.7s** Y esas noticias dejaron que el mundo creyera que Laica seguía viva hasta el 7 de noviembre, el día del aniversario.
+- **304.1s** Y el 8 de noviembre dejaron de nombrarla.
+- **307.4s** Así, sin más, ni una palabra de cómo ni de cuándo.
+- **311.2s** Después llegaron las explicaciones que había vivido una semana mientras duraron las baterías,
+- **316.6s** que se le acabó el oxígeno al sexto día,
+- **319s** que antes de eso le dieron una última comida con veneno para que se durmiera sin sufrir.
+- **324.5s** Y lo que le quedó a casi todo el mundo fue lo mismo.
+- **327.4s** Laica murió en paz, días después.
+- **329.8s** Su nave siguió dando vueltas cinco meses más, con Laica adentro.
+- **335.2s** 2.570 vueltas, hasta que en abril de 1958 cayó y se deshizo en la atmósfera.
+- **342.6s** Y al caer, se quemó también la única prueba de lo que había pasado ahí.
+- **347s** Pasaron los años, cayó la Unión Soviética.
+- **350s** Y en 1998, uno de los hombres que la entrenó, Oleg Gassenko,
+- **355.5s** dijo algo que nadie esperaba.
+- **357.1s** Cuanto más tiempo pasa, más lo siento, no debimos hacerlo.
+- **361.9s** No aprendimos lo suficiente como para justificar la muerte de la perra.
+- **366.3s** ¿Por qué un científico iba a arrepentirse así, 40 años después?
+- **370.5s** Si Laica había muerto en paz, como decían, ¿qué era lo que tanto sentía?
+- **375.2s** En 1960, otras dos perras, Belka y Estrelka, sí volvieron vivas de la órbita.
+- **382s** Pero lo que le pasó a Laica seguía guardado, hasta octubre de 2002,
+- **386.1s** en un congreso del espacio en Houston, en Estados Unidos, habló un científico ruso, Dmitry Malashenkov.
+- **393.4s** Había trabajado en la misión de Laica y traía los datos de su vuelo, 45 años después del despegue.
+- **400.1s** Y lo que contó cambió toda la historia.
+- **403s** Al llegar a la órbita, la nave tenía que soltarse del cohete que la subió.
+- **407.2s** No se soltó.
+- **408.5s** Ese pedazo de cohete pegado le arruinó el sistema que controlaba la temperatura.
+- **412.7s** Además, parte del aislamiento se rompió, y al principio la nave pasaba casi todo el tiempo al sol.
+- **419.7s** Adentro, la cabina empezó a calentarse, como un auto cerrado al mediodía.
+- **425s** Pasó de 40 grados.
+- **426.9s** Laica estaba agitada, pero comía.
+- **429.9s** En la tercera vuelta, los sensores todavía registraban que se movía.
+- **434.2s** Su corazón tardó tres veces más que en las pruebas en calmarse.
+- **437.3s** Un perro casi no suda.
+- **439.5s** Para enfriarse, tiene que jadear.
+- **441.9s** Con más calor jadea más rápido, y cada vez le sirve menos.
+- **445.9s** Y ahí adentro, el aire que respiraba estaba cada vez más caliente.
+- **450s** Hacia la cuarta vuelta, entre 5 y 7 horas después del despegue, ya no hubo más señales de vida.
+- **456.5s** Así murió Laica de verdad, de calor sola a las pocas horas.
+- **461s** No vivió una semana.
+- **462.3s** No se durmió con una última comida.
+- **464s** Mientras el mundo la imaginaba tranquila allá arriba, ella ya llevaba días muerta.
+- **469.1s** Y en 2011 se publicó una carta secreta que Corolioff y otros jefes firmaron una semana después del despegue.
+- **476.6s** Ya decía que en la tercera vuelta, la cabina había llegado a 43 grados.
+- **481.2s** Malashenkov lo explicó así.
+- **483.1s** Con tan poco tiempo, era casi imposible hacer un control de temperatura que funcionara.
+- **488s** Laica no murió por un misterio del espacio, murió por la prisa de llegar a una fecha.
+- **492.6s** Hoy, en Moscú, tiene un monumento, una perrita de pie sobre un cohete mirando al cielo.
+- **499.8s** Envíaselo a ese amigo que haría cualquier cosa por su perro.
+- **503.4s** ¿No lo sabías? ¿Qué misterio quieres que investiguemos ahora?
+- **506.9s** Déjalo en los comentarios y síguenos para no perdértelo.

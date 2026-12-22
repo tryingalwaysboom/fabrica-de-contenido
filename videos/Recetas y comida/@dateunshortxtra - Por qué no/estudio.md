@@ -79,4 +79,4 @@ Explicador animado de 1:34 min que responde por qué no comemos huevos de pato s
 
 _Frente al cerebro:_ Confirma que sin receptor ni petición de envío los compartidos quedan bajos (0,54x). Añade una vía de comentarios que el cerebro no tenía: no es un voto ni un tabú, sino una premisa general ('¿por qué no comemos...?') que parte del público contradice con su experiencia (3,5x). Encaja con 'comentan cuando el tema toca algo que te pasa a ti', pero aquí desde la identidad regional. Comparado con el mamut de la misma cuenta y el mismo formato (vmxy0nevz7), un tema más pequeño baja los likes (0,61x frente a 1,41x) y sube los comentarios (3,5x frente a 1,1x).
 
-Fotogramas: en la app (20 hojas) → https://claude.ai/artifact/2ogxA8bHF4QXEhpqE6YQrd
+Fotogramas: en la app (0 hojas) → https://claude.ai/artifact/2ogxA8bHF4QXEhpqE6YQrd

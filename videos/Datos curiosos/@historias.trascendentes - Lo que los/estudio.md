@@ -83,4 +83,4 @@ Explicador animado en 3D de estilo muñeco sobre por qué a los hombres les atra
 
 _Frente al cerebro:_ Confirma que lo que dispara compartidos es darle al vídeo un receptor y una razón: aquí no hay CTA, pero el remate 'Si te pillan mirando ya tienes excusa' lo convierte en envío como broma o mensaje indirecto a la pareja (el cerebro ya veía esto hasta 17,9x); da 6,6x de compartidos. Confirma también la hipótesis del tabú de sexo/pareja que da comentarios (5,3x, dentro del rango 2,4-5,5x de 'pregunta tabú de pareja'), aunque aquí la pregunta va en tercera persona ('los hombres') y el 'tú' aparece solo al final; matiza el patrón: el tú final basta. Añade que un explicador evolutivo con estudios fechados y metáforas visuales (batería, candado, 'programa.exe') sostiene 2:32 con 15,4M de vistas y likes 1,55x, mejor que los avisos graves de salud en likes.
 
-Fotogramas: en la app (32 hojas) → https://claude.ai/artifact/2ogxA8bHF4QXEhpqE6YQrd
+Fotogramas: en la app (0 hojas) → https://claude.ai/artifact/2ogxA8bHF4QXEhpqE6YQrd

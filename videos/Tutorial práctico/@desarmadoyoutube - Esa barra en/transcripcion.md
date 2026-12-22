@@ -3,13 +3,13 @@ Música: sonido original – Desarmado
 
 Descripción: Esa barra en la caja de los cachorros NO es para sentarse 🐶 Es la barra de protección: cuando la mamá se recarga contra la pared, se recarga en la barra, y abajo queda un hueco donde un cachorro recién nacido no queda aplastado. 🛠️ Armamos la casa de una perrita y sus cachorros desde cero, problema por problema, del primer día a las ocho semanas: la paridera → la lámpara de calor en una esquina → la cama lavable → el agua afuera → la báscula → la barra de protección → el corral → el baño → la papilla → su mundo. 🌡️ Un recién nacido no regula su temperatura: la primera semana necesita unos 30 °C alrededor (Manual Veterinario Merck), y no puede tiritar (GWIC). ⚖️ Se pesan todos los días: en unas dos semanas deben pesar el doble (Royal Canin). 🐾 Las primeras tres semanas su mamá los lame para que hagan pipí (Royal Canin). 🧠 Entre las 3 y las 12 semanas, lo que conocen se vuelve normal (Purdue University). ⚠️ No se separan de su mamá antes de las ocho semanas: en Inglaterra lo prohíbe la ley (Animal Welfare Regulations 2018). Vacunas y desparasitación, siempre con tu veterinario. ¿Tú has tenido cachorros en casa? 👇 📚 Fuentes • Merck Veterinary Manual, Management of the Neonate in Dogs and Cats. • GWIC (Nueva Gales del Sur), Being a Greyhound Breeder: Whelper Handbook. • Purina Pro Club, Whelping box (barra de 3 a 4 pulgadas del piso). • Royal Canin Academy, Intensive care of newborn puppies y Maternal behavior in bitches. • VCA Animal Hospitals, Caring for Newborn Puppies. • Purdue University, Canine Welfare Science: Developmental Stages. • The Animal Welfare (Licensing of Activities Involving Animals) (England) Regulations 2018, Schedule 6. #perros #cachorros #mascotas #bienestaranimal #construccion
 
-- **0.0s** Si la perrita tiene a sus cachorros en una caja de cartón, ya tiene en casa, pero el
+- **0s** Si la perrita tiene a sus cachorros en una caja de cartón, ya tiene en casa, pero el
 - **4.5s** primer día un cachorro se arrastra lejos de los demás y se sale de la caja, al piso
 - **9.8s** frío.
 - **10.7s** Un recién nacido no puede tiritar, su calor se lo dan su mamá y sus hermanos, así que
 - **15.8s** haces una caja de madera, con paredes que ellos no pueden pasar y que ella brinca
-- **20.0s** sin problema.
-- **21.0s** Esa es la paridera, pero aún juntitos se amontonan y lloran.
+- **20s** sin problema.
+- **21s** Esa es la paridera, pero aún juntitos se amontonan y lloran.
 - **25.2s** La primera semana necesitan unos 30 grados.
 - **28.3s** Lo arreglas con una lámpara de calor, alta, sobre una sola esquina.
 - **32.2s** Así cada cachorro se acerca o se aleja y la mamá no se sofoca.
@@ -18,7 +18,7 @@ Descripción: Esa barra en la caja de los cachorros NO es para sentarse 🐶 Es 
 - **45.2s** Lo que va es una cama de tela gruesa, bien estirada, que se lava seguido.
 - **49.5s** Esa es la cama lavable, pero la mamá toma mucha agua mientras da leche y si su
 - **54.2s** plato está en la caja, un cachorro se cae adentro y se puede ahogar.
-- **58.0s** Su agua y su comida van afuera, pero ¿cómo sabes si todos comen?
+- **58s** Su agua y su comida van afuera, pero ¿cómo sabes si todos comen?
 - **62.3s** A veces el más chiquito se queda sin lugar, así que los pesas cada día en una
 - **66.4s** báscula de cocina.
 - **67.7s** Si uno no subió, lo pones primero a mamar.

@@ -5,13 +5,13 @@ Explicador animado en 3D isométrico de @desarmadoyoutube que 'construye la casa
 - Formato: explicador animado problema → solución en bucle ('Pero…' → arreglo → 'Ese es/Esa es el X'), voz en off en segunda persona y casa en corte con cámara virtual continua
 - Emoción: curiosidad con alivio y reconocimiento ('mi gato hace eso')
 - Disparadores: curiosidad (¿dónde falla la casa?), identificación ('mi gato hace eso'), reinterpretación en positivo de una conducta, corrección de un hábito con coste de salud, alivio de culpa, satisfacción de completar (la casa terminada)
-- Duración: 146.0 s
+- Duración: 146 s
 - Enlace: https://vm.tiktok.com/YGWaDubqD/
 
 ## Medido (exacto)
 - Cortes: 3 (0.21 cada 10 s), primero a los 11.37 s, plano medio 36.5 s
-- Texto en pantalla: primero a los 1.0 s, 65% del vídeo; gancho: «un plato de comida | y otro de | de agua»
-- Habla: primera palabra a los 0.0 s, 4.08 palabras/s; 3 primeros s: «Si le pones a tu gato un plato de comida y otro de agua,»
+- Texto en pantalla: primero a los 1 s, 65% del vídeo; gancho: «un plato de comida | y otro de | de agua»
+- Habla: primera palabra a los 0 s, 4.08 palabras/s; 3 primeros s: «Si le pones a tu gato un plato de comida y otro de agua,»
 - Volumen: -13.3 LUFS, 0 silencios
 
 ## Gancho 0-5.5s · 8/10

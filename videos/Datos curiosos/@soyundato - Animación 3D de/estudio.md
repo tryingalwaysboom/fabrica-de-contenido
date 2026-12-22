@@ -76,4 +76,4 @@ Animación 3D de @soyundato que convierte un truco del cuerpo (el efecto Kohnsta
 
 _Frente al cerebro:_ Confirma y refuerza el gancho 'Orden que se cumple sola en el cuerpo del espectador' (ahora 3 de 3) y la regla del bucle contable con contador en pantalla. Añade que funciona sin ningún corte (0 cortes en 66 s). Contradice en parte 'explicador 3D sin receptor no comparte': aquí sí comparte (2,4x) porque el vídeo es un reto que se manda para que otro lo pruebe. El CTA de seguir, como dice el cerebro, no aporta.
 
-Fotogramas: en la app (14 hojas) → https://claude.ai/artifact/2ogxA8bHF4QXEhpqE6YQrd
+Fotogramas: en la app (0 hojas) → https://claude.ai/artifact/2ogxA8bHF4QXEhpqE6YQrd

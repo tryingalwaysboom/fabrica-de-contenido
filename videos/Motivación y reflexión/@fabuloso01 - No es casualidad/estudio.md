@@ -82,4 +82,4 @@ Vídeo de 63 s de @fabuloso01 que, 'según la psicología', describe la personal
 
 _Frente al cerebro:_ Confirma que lo que se dirige al espectador en segunda persona ('tu nombre') con identificación genera conversación aunque no haya CTA: comentarios 1,87x. Añade un disparador de comentarios que el cerebro no tiene: segmentar por una categoría que excluye a la mayoría (una letra), que provoca '¿y la mía?' y etiquetas. Confirma el antipatrón de 'receptor sin CTA': hay un receptor obvio (tu amigo cuyo nombre empieza por J) pero sin envío pedido los compartidos se quedan en 0,89x. Matiza el antipatrón 'datos sin fuente': 'Según la psicología' sin fuente no hunde los likes aquí (0,86x, guardados 1,41x) porque es autoafirmación, no un dato que se pueda contrastar; aun así es pseudociencia tipo horóscopo y no conviene presentarla como hecho.
 
-Fotogramas: en la app (14 hojas) → https://claude.ai/artifact/2ogxA8bHF4QXEhpqE6YQrd
+Fotogramas: en la app (0 hojas) → https://claude.ai/artifact/2ogxA8bHF4QXEhpqE6YQrd

@@ -83,4 +83,4 @@ Animación 3D tipo cartoon que responde por qué el olor a caca se queda días e
 
 _Frente al cerebro:_ Confirma el núcleo del cerebro: lo que dispara compartidos es darle al vídeo un receptor y una razón; aquí el envío como broma a alguien concreto da 4,4x (en la línea del 'envío como broma o mensaje indirecto' de hasta 17,9x). Confirma también 'pregunta tabú en segunda persona con pique' (comentarios 2,9x, en el rango 2,4-5,5x) y que el contenido que se comparte en privado tiene likes bajos (0,5x, como los avisos graves de salud 0,3-0,9x). Matiza la fórmula de referencia útil: aunque son 3 pasos y pide guardar, los guardados quedan en 0,53x porque los pasos son obvios y no hay cifras o plazos difíciles de retener; el CTA de envío va al final (89 s), no antes del segundo 25, y aun así funciona porque es la remate del chiste.
 
-Fotogramas: en la app (20 hojas) → https://claude.ai/artifact/2ogxA8bHF4QXEhpqE6YQrd
+Fotogramas: en la app (0 hojas) → https://claude.ai/artifact/2ogxA8bHF4QXEhpqE6YQrd

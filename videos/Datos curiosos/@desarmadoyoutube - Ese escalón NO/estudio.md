@@ -5,13 +5,13 @@ Explicador animado en 3D (casa en corte) que construye un cuarto secreto bajo la
 - Formato: Explicador animado 3D de problema → solución en bucle ('Pero… → Ese es el X'), voz en off, en un único plano casi continuo
 - Emoción: Curiosidad satisfecha (ver cómo se resuelve cada problema) con humor ligero por el perro
 - Disparadores: curiosidad, fantasía infantil del cuarto secreto, satisfacción problema → solución, humor (el perro que lo arruina todo), sorpresa ('la puerta es la escalera'), prueba de realidad ('hay escaleras así de verdad')
-- Duración: 170.0 s
+- Duración: 170 s
 - Enlace: https://vm.tiktok.com/YGWaDuVoh/
 
 ## Medido (exacto)
-- Cortes: 1 (0.06 cada 10 s), primero a los 107.93 s, plano medio 85.0 s
-- Texto en pantalla: primero a los 0.0 s, 94% del vídeo; gancho: «DesarmadoYoutube | loYoutube / una cortina | Des# innadGYoutule / debajo de | sarmadbYoutube / debajo de tu escalera | aucstrmndoyutu / escalera | @DesarmadoYoutube / ya tienes un cuarto secreto»
-- Habla: primera palabra a los 0.0 s, 3.88 palabras/s; 3 primeros s: «Si cuelgas una cortina debajo de tu escalera, ya tienes un»
+- Cortes: 1 (0.06 cada 10 s), primero a los 107.93 s, plano medio 85 s
+- Texto en pantalla: primero a los 0 s, 94% del vídeo; gancho: «DesarmadoYoutube | loYoutube / una cortina | Des# innadGYoutule / debajo de | sarmadbYoutube / debajo de tu escalera | aucstrmndoyutu / escalera | @DesarmadoYoutube / ya tienes un cuarto secreto»
+- Habla: primera palabra a los 0 s, 3.88 palabras/s; 3 primeros s: «Si cuelgas una cortina debajo de tu escalera, ya tienes un»
 - Volumen: -13.3 LUFS, 0 silencios
 
 ## Gancho 0-3.9s · 7/10

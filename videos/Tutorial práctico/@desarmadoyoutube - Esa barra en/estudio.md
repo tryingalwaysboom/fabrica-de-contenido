@@ -5,13 +5,13 @@ Animación 3D isométrica de @desarmadoyoutube que monta, problema por problema,
 - Formato: Explicador animado 3D de cuidado de mascotas en bucle problema → solución, plano único sin cortes con voz en off
 - Emoción: ternura con alarma: miedo a que un cachorro recién nacido se enfríe, se ahogue o quede aplastado, y alivio al ver el arreglo
 - Disparadores: ternura, miedo protector (frío, asfixia, ahogo, aplastamiento), curiosidad por la siguiente falla, utilidad práctica con cifras, satisfacción de construcción paso a paso, dato que corrige ('no es para sentarse')
-- Duración: 171.0 s
+- Duración: 171 s
 - Enlace: https://vm.tiktok.com/YGWaDu4Xn/
 
 ## Medido (exacto)
-- Cortes: 0 (0.0 cada 10 s), primero a los None s, plano medio 171.0 s
-- Texto en pantalla: primero a los 1.0 s, 92% del vídeo; gancho: «@Desarmad | una caja de / aDesarma | una caja de carton / aDesarima | carton / @Desarmad»
-- Habla: primera palabra a los 0.0 s, 3.85 palabras/s; 3 primeros s: «Si la perrita tiene a sus cachorros en una caja de cartón, ya»
+- Cortes: 0 (0 cada 10 s), primero a los None s, plano medio 171 s
+- Texto en pantalla: primero a los 1 s, 92% del vídeo; gancho: «@Desarmad | una caja de / aDesarma | una caja de carton / aDesarima | carton / @Desarmad»
+- Habla: primera palabra a los 0 s, 3.85 palabras/s; 3 primeros s: «Si la perrita tiene a sus cachorros en una caja de cartón, ya»
 - Volumen: -13.2 LUFS, 0 silencios
 
 ## Gancho 0-4.5s · 6/10

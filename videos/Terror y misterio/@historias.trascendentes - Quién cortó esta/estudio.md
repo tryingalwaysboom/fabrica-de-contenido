@@ -76,4 +76,4 @@ Vídeo de misterio de 71 s sobre la roca Al Naslaa (Arabia Saudita), contado com
 
 _Frente al cerebro:_ Confirma que el alcance y la interacción van por palancas distintas: 9,5M de vistas con un gancho visual extremo, pero sin receptor los compartidos se quedan en 0,3x, como dice el resumen del cerebro. Confirma la hipótesis de que tomar partido en un tema discutible da comentarios (1,5x) con likes, compartidos y guardados bajos (0,3-0,4x), igual que el caso de las Malvinas. Añade un caso de misterio/conspiración con recreaciones de IA a esa hipótesis, de la misma cuenta que el vídeo del Amazonas (vmxy0nhhq18), que con datos verificables y CTA de envío logró likes 1,7x y compartidos 1,5x: dentro de la cuenta, el explicador con datos rinde más que la conspiración.
 
-Fotogramas: en la app (15 hojas) → https://claude.ai/artifact/2ogxA8bHF4QXEhpqE6YQrd
+Fotogramas: en la app (0 hojas) → https://claude.ai/artifact/2ogxA8bHF4QXEhpqE6YQrd

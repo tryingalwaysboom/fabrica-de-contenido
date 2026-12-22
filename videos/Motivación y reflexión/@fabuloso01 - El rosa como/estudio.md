@@ -81,4 +81,4 @@ Retrato psicológico de 60 s de quienes tienen el rosa como color favorito: voz 
 
 _Frente al cerebro:_ Confirma el antipatrón 'CTA escondido o inexistente' y el de 'sin receptor no hay compartidos': sin CTA y en tercera persona, compartidos 0,81x. Confirma parcialmente 'contenido cerrado no genera conversación' al revés: aunque no hay pregunta ni bandos, los comentarios suben a 1,41x porque el tema es identitario (encaja en la hipótesis 'tema identitario multiplica comentarios', fuerza 5, aquí sin pregunta final). Añade un patrón nuevo para el cerebro: retrato de personalidad por elección cotidiana ('según la psicología, si prefieres X…') con halago + vulnerabilidad da guardados 1,43x y comentarios 1,41x con 16,1M de vistas, sin receptor; y que un collage de ~20 escenas con transiciones suaves sustituye a los cortes duros para la retención. Contradice la idea de que el halago genera likes: aquí los likes quedan en 0,92x.
 
-Fotogramas: en la app (13 hojas) → https://claude.ai/artifact/2ogxA8bHF4QXEhpqE6YQrd
+Fotogramas: en la app (0 hojas) → https://claude.ai/artifact/2ogxA8bHF4QXEhpqE6YQrd

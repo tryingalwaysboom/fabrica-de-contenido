@@ -5,13 +5,13 @@ Explicador animado 3D de @desarmadoyoutube (93 s, un solo plano de cámara virtu
 - Formato: Explicador animado de supervivencia por errores ('lo peor… / y lo segundo…' → rebobinar → lo correcto), con voz en off y subtítulo palabra a palabra
 - Emoción: Sorpresa y tensión (amenaza física) que se resuelve en alivio práctico
 - Disparadores: curiosidad (dato raro: la alarma huele a plátano), contraintuición (lo que harías es lo peor), miedo o amenaza física, utilidad de supervivencia, autoridad (THE LANCET 1996), corrección de mito
-- Duración: 93.0 s
+- Duración: 93 s
 - Enlace: https://vm.tiktok.com/YGWaDuXKx/
 
 ## Medido (exacto)
-- Cortes: 0 (0.0 cada 10 s), primero a los None s, plano medio 93.0 s
-- Texto en pantalla: primero a los 0.0 s, 88% del vídeo; gancho: «si te persiguen | si te persiguen / las abejas... | lo peor:»
-- Habla: primera palabra a los 0.0 s, 3.92 palabras/s; 3 primeros s: «Si te persiguen las abejas, lo peor que puedes hacer es»
+- Cortes: 0 (0 cada 10 s), primero a los None s, plano medio 93 s
+- Texto en pantalla: primero a los 0 s, 88% del vídeo; gancho: «si te persiguen | si te persiguen / las abejas... | lo peor:»
+- Habla: primera palabra a los 0 s, 3.92 palabras/s; 3 primeros s: «Si te persiguen las abejas, lo peor que puedes hacer es»
 - Volumen: -13.2 LUFS, 0 silencios
 
 ## Gancho 0-3.9s · 7/10

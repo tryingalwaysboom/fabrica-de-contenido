@@ -86,4 +86,4 @@ Explicación animada en 2D de los 34 casos documentados en 20 años en que una o
 
 _Frente al cerebro:_ Confirma la hipótesis 'un giro final que interpela al espectador da comentarios sin pregunta' ('Y ahora son ellos los que te observan a ti' 5,2x): aquí 'el experimento éramos nosotros' + 'SUJETO: HUMANO' da comentarios 3,2x sin CTA. Confirma también que alcance e interacción tienen palancas distintas: curiosidad sin receptor ni razón para enviar se queda en compartidos 0,6x, como dice el resumen del cerebro. Añade: la pregunta '¿por qué [animal] haría [acto amable] contigo?' en segunda persona como variante del gancho '¿qué pasa si…?', y el loop con frase final cortada; con 3,9M de vistas no alcanza el rango de 25-88M de los ganchos de imagen extrema.
 
-Fotogramas: en la app (25 hojas) → https://claude.ai/artifact/2ogxA8bHF4QXEhpqE6YQrd
+Fotogramas: en la app (0 hojas) → https://claude.ai/artifact/2ogxA8bHF4QXEhpqE6YQrd

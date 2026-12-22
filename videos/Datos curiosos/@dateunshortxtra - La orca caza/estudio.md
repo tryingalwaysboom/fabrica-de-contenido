@@ -83,4 +83,4 @@ Explicación animada de por qué la orca, que mata tiburones blancos y ballenas 
 
 _Frente al cerebro:_ Confirma la regla del cerebro: sin destinatario ni razón para enviarlo, los compartidos caen (0,4x) aunque la retención sea buena. Apoya la hipótesis de que un giro final que interpela da comentarios sin pregunta (2,8x): aquí el 'seguimos preguntándonos' tras las orcas que hunden barcos en España actúa como pregunta abierta. Añade un patrón de gancho: 'el peligro máximo que no te toca' (paradoja + 'y tú serías su presa más fácil'), que da conversación pero no alcance alto (3,4M) en esta cuenta.
 
-Fotogramas: en la app (24 hojas) → https://claude.ai/artifact/2ogxA8bHF4QXEhpqE6YQrd
+Fotogramas: en la app (0 hojas) → https://claude.ai/artifact/2ogxA8bHF4QXEhpqE6YQrd

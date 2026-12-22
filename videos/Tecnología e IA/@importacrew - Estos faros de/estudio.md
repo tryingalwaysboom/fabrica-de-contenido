@@ -74,4 +74,4 @@ Animación 3D de 49 s que muestra cómo los faros de algunos Mercedes proyectan 
 
 _Frente al cerebro:_ Confirma la regla del cerebro: imagen asombrosa en el fotograma 0 da alcance (2,2M) pero, sin destinatario ni pregunta, compartidos 0,34x y comentarios 0,32x. A diferencia de las fórmulas de guardado del cerebro (referencia útil para usar antes de actuar), esto es tecnología que el espectador no puede usar, y por eso guarda poco (0,66x). Añade un ejemplo de CTA de comunidad ('únete a la comunidad de ImportaCrew') que no genera interacción.
 
-Fotogramas: en la app (11 hojas) → https://claude.ai/artifact/2ogxA8bHF4QXEhpqE6YQrd
+Fotogramas: en la app (0 hojas) → https://claude.ai/artifact/2ogxA8bHF4QXEhpqE6YQrd

@@ -83,4 +83,4 @@ Animación 3D tipo videojuego que 'construye' paso a paso una planta de biogás 
 
 _Frente al cerebro:_ Confirma la regla central del cerebro: el envío con destinatario y razón dispara compartidos (6,0x), aquí con un CTA de pique/broma en vez de protector. Confirma la fórmula de referencia útil (problema → truco → nombre de cada paso) con guardados 1,9x. Añade algo nuevo: el formato 'Tú que eres inteligente' (el espectador como inventor en una cadena de problema-solución, con '¡Felicidades, construiste…!') logra 14,6x de comentarios sin pregunta, el máximo visto, probablemente por el tema de oficio (ganadería) y la palabrota; merece entrar como fórmula o hipótesis con más casos de esta cuenta.
 
-Fotogramas: en la app (21 hojas) → https://claude.ai/artifact/2ogxA8bHF4QXEhpqE6YQrd
+Fotogramas: en la app (0 hojas) → https://claude.ai/artifact/2ogxA8bHF4QXEhpqE6YQrd

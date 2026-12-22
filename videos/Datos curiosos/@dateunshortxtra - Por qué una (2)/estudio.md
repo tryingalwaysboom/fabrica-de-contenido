@@ -88,4 +88,4 @@ Explicación animada de cómo una bacteria descubierta en una recicladora de Sak
 
 _Frente al cerebro:_ Confirma que la imagen insólita en el fotograma 0 y el '¿qué pasa si…?' dan retención, y que sin destinatario los compartidos se quedan en la mediana (0,9x) aunque el tema roce la salud: falta el 'envíalo a…' de la fórmula de compartidos. Añade que un giro sanitario amenazante anunciado al principio y pagado al final da comentarios (2,5x) sin pregunta, en línea con la hipótesis del giro final que interpela, aunque aquí no interpela al espectador sino a todos. También confirma lo de 'Noticia de avance científico' (con fuente en pantalla) como palanca de comentarios, pero con 1,9M de vistas: la imagen de bacterias animadas no tiene la fuerza de alcance del viaje 3D al cuerpo.
 
-Fotogramas: en la app (24 hojas) → https://claude.ai/artifact/2ogxA8bHF4QXEhpqE6YQrd
+Fotogramas: en la app (0 hojas) → https://claude.ai/artifact/2ogxA8bHF4QXEhpqE6YQrd

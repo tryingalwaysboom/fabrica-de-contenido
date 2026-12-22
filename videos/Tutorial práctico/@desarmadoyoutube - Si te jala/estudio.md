@@ -5,13 +5,13 @@ Explicador animado en 2D, en vista cenital y en segunda persona, sobre qué hace
 - Formato: Explicador animado de supervivencia en segunda persona (tutorial con caso hipotético), voz en off y subtítulos palabra a palabra
 - Emoción: Alarma que se convierte en control: miedo a ahogarse resuelto con una regla contraintuitiva y fácil de recordar
 - Disparadores: miedo a morir ahogado, instinto contradicho (lo que harías es lo que te mata), protección de la familia, mito desmontado, utilidad inmediata (protocolo de dos pasos), autoridad de las cifras con fuente, curiosidad por el mecanismo, comparación sorprendente (más que tiburones, incendios e inundaciones juntos)
-- Duración: 166.0 s
+- Duración: 166 s
 - Enlace: https://vm.tiktok.com/YGWnnf865/
 
 ## Medido (exacto)
-- Cortes: 0 (0.0 cada 10 s), primero a los None s, plano medio 166.0 s
-- Texto en pantalla: primero a los 0.0 s, 88% del vídeo; gancho: «si te jala | mar | lo peor gue | lo peor que | lo peor que / puedes hacer:»
-- Habla: primera palabra a los 0.0 s, 3.84 palabras/s; 3 primeros s: «Si te jala una corriente en el mar, lo peor que puedes hacer»
+- Cortes: 0 (0 cada 10 s), primero a los None s, plano medio 166 s
+- Texto en pantalla: primero a los 0 s, 88% del vídeo; gancho: «si te jala | mar | lo peor gue | lo peor que | lo peor que / puedes hacer:»
+- Habla: primera palabra a los 0 s, 3.84 palabras/s; 3 primeros s: «Si te jala una corriente en el mar, lo peor que puedes hacer»
 - Volumen: -13.2 LUFS, 0 silencios
 
 ## Gancho 0-4.5s · 8/10

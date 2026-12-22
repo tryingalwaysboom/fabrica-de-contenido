@@ -82,4 +82,4 @@ Animación 2D/3D que explica por qué no hay que seguir echando gasolina cuando 
 
 _Frente al cerebro:_ Confirma la palanca de compartidos del cerebro (receptor + razón): aquí el receptor está implícito en el '¿Sigues…?' (el conductor que llena hasta arriba) y la razón es dinero y avería, y logra 4,9x sin CTA de envío, igual que los avisos de salud que se comparten pero no se 'likean' (likes 0,55x). Añade un dominio nuevo (coche/dinero) a la fórmula 'aviso protector', y sugiere que el coste económico concreto funciona como el riesgo de salud. Matiza 'referencia útil para usar antes de actuar': los guardados quedan en 1,04x porque la regla cabe en una frase, a diferencia de los vídeos con cifras y pasos difíciles de retener (2-11x). Hipótesis: con un CTA de envío explícito antes del segundo 25 ('mándaselo a quien siempre lo llena hasta arriba') podría subir más.
 
-Fotogramas: en la app (14 hojas) → https://claude.ai/artifact/2ogxA8bHF4QXEhpqE6YQrd
+Fotogramas: en la app (0 hojas) → https://claude.ai/artifact/2ogxA8bHF4QXEhpqE6YQrd

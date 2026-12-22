@@ -5,13 +5,13 @@ Animación 3D low-poly de una ciudad de noche que enseña qué hacer si un coche
 - Formato: tutorial animado de seguridad en segunda persona (error típico → regla → pasos), narrado en off sobre un único plano 3D con cámara en movimiento
 - Emoción: miedo/alerta convertido en sensación de control
 - Disparadores: miedo y autoprotección, corrección de un instinto (acelerar, ir a casa), utilidad práctica, peligro que llega a casa, sensación de control, curiosidad por el siguiente paso
-- Duración: 88.0 s
+- Duración: 88 s
 - Enlace: https://vm.tiktok.com/YGWnnfdvo/
 
 ## Medido (exacto)
-- Cortes: 0 (0.0 cada 10 s), primero a los None s, plano medio 88.0 s
-- Texto en pantalla: primero a los 0.0 s, 93% del vídeo; gancho: «si un coche te | si un coche te sigue | coche te sigue | lo peor: | Io peor: | lo peor: / 26 / km/h·ilustrativo»
-- Habla: primera palabra a los 0.0 s, 4.19 palabras/s; 3 primeros s: «Si un coche te sigue de noche, lo peor que puedes hacer es»
+- Cortes: 0 (0 cada 10 s), primero a los None s, plano medio 88 s
+- Texto en pantalla: primero a los 0 s, 93% del vídeo; gancho: «si un coche te | si un coche te sigue | coche te sigue | lo peor: | Io peor: | lo peor: / 26 / km/h·ilustrativo»
+- Habla: primera palabra a los 0 s, 4.19 palabras/s; 3 primeros s: «Si un coche te sigue de noche, lo peor que puedes hacer es»
 - Volumen: -13.1 LUFS, 0 silencios
 
 ## Gancho 0-9s · 8/10

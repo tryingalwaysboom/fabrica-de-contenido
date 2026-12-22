@@ -76,4 +76,4 @@ Vídeo de misterio sobre 'El Ojo', una isla circular de unos 120 m que gira en u
 
 _Frente al cerebro:_ Confirma que el fotograma 0 insólito da alcance (8,6M) pero sin destinatario ni utilidad las interacciones caen por debajo de la mediana en todo (0,5-0,7x), en la línea del cerebro de que alcance e interacción son palancas distintas. Contradice la idea de que el misterio por sí solo da comentarios: aquí la conclusión cerrada ('es una base subterránea') no deja nada que votar, a diferencia del 'misterio de deducción' de la hipótesis 'Uno de nosotros no es humano'. Añade un antipatrón: presentar imágenes de IA como prueba de una teoría sin fuente baja los likes a 0,5x.
 
-Fotogramas: en la app (13 hojas) → https://claude.ai/artifact/2ogxA8bHF4QXEhpqE6YQrd
+Fotogramas: en la app (0 hojas) → https://claude.ai/artifact/2ogxA8bHF4QXEhpqE6YQrd

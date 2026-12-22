@@ -73,4 +73,4 @@ Animación 2D que explica dónde poner los neumáticos nuevos si solo cambias do
 
 _Frente al cerebro:_ Encaja con la fórmula de 'referencia útil' (error típico en segunda persona → regla) y con el gancho 'error típico con riesgo', pero rinde por debajo (guardados 0,6x) porque la regla es una sola frase fácil de recordar: confirma que se guarda lo que no se retiene en un visionado. También confirma que un aviso de seguridad sin CTA de envío con destinatario se queda en compartidos de mediana (0,9x), frente a los 2,6-10x de la fórmula de salud con 'envíalo a…'. Añade que el CTA de comunidad no aporta interacción.
 
-Fotogramas: en la app (9 hojas) → https://claude.ai/artifact/2ogxA8bHF4QXEhpqE6YQrd
+Fotogramas: en la app (0 hojas) → https://claude.ai/artifact/2ogxA8bHF4QXEhpqE6YQrd

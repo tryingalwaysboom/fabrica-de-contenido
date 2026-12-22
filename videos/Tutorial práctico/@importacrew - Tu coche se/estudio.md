@@ -80,4 +80,4 @@ Explicador animado en 2D de un coche rojo que contradice la creencia de que un c
 
 _Frente al cerebro:_ Confirma 'referencia útil para usar antes de actuar' (guardados 1,7x, como los testigos del coche, vmxxoi0hp1) y añade que un aviso práctico de dinero con destinatario obvio se comparte 3,1x sin CTA de envío, en un nicho (coches) distinto del de salud. Contradice en parte que los compartidos necesiten pedir el envío: aquí basta con que el espectador piense en alguien con el coche parado. Sin pregunta, comentarios en la mediana, en línea con que comentan cuando el comentario es un voto. El CTA de comunidad al final no parece aportar a las métricas.
 
-Fotogramas: en la app (12 hojas) → https://claude.ai/artifact/2ogxA8bHF4QXEhpqE6YQrd
+Fotogramas: en la app (0 hojas) → https://claude.ai/artifact/2ogxA8bHF4QXEhpqE6YQrd

@@ -76,4 +76,4 @@ Animación 2D plana que baja por el océano con un contador de profundidad y pre
 
 _Frente al cerebro:_ Confirma que alcance e interacción tienen palancas distintas: un '¿por qué…?' de escala extrema con imagen potente da likes 1,5x pero sin destinatario se queda en 0,7x de compartidos, como los vídeos de imagen interior o '¿qué pasa si…?' del cerebro. Confirma que comentan poco cuando no hay voto ni tabú (0,7x). Añade el recurso del contador de profundidad como hilo de retención y el loop visual limpio, que el cerebro aún no recoge como patrón.
 
-Fotogramas: en la app (23 hojas) → https://claude.ai/artifact/2ogxA8bHF4QXEhpqE6YQrd
+Fotogramas: en la app (0 hojas) → https://claude.ai/artifact/2ogxA8bHF4QXEhpqE6YQrd

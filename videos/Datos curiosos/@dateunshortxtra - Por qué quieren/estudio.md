@@ -74,4 +74,4 @@ Explicador animado de 1:45 min que responde por qué la ciencia quiere revivir a
 
 _Frente al cerebro:_ Confirma la regla del cerebro de que el alcance (6,7M) y la interacción tienen palancas distintas: sin destinatario ni petición de envío, los compartidos se quedan en 0,48x. Añade un dato que el cerebro no tenía: el loop perfecto de frase colgada ('pregúntate:' → '¿Por qué los científicos...?') acompaña a likes de 1,4x en un explicador de 105 s. Sugiere un patrón nuevo de gancho para 'Datos curiosos': '¿Por qué A sí y B (casi igual) no?' con B tachado en pantalla.
 
-Fotogramas: en la app (22 hojas) → https://claude.ai/artifact/2ogxA8bHF4QXEhpqE6YQrd
+Fotogramas: en la app (0 hojas) → https://claude.ai/artifact/2ogxA8bHF4QXEhpqE6YQrd

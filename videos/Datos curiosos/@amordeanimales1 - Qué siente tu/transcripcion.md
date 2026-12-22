@@ -1,0 +1,87 @@
+# Audio
+Música: sonido original - Amor de animales – Amor de animales
+
+Descripción: ¿Qué siente tu perro en la ? Lo que pasa en su cerebro, paso a paso, y lo que nadie te explicó 🤍 #animal #perros #duelo #veterinaria #mascotas
+
+- **0s** Si tuviste que dormir a tu perro, ¿qué sintió de verdad? ¿Le dolió? ¿Tuvo miedo? ¿Supo
+- **6.4s** lo que estaba pasando? Mucha gente carga con esas preguntas durante años y casi nadie se
+- **11.9s** las contesta. Hoy vamos a ver paso a paso lo que pasa dentro de su cuerpo y de su cerebro
+- **17.5s** y lo que pasa al final te va a cambiar como recuerdas ese día.
+- **22.2s** La palabra eutanasia viene del griego y quiere decir buena muerte. La idea es una
+- **27.9s** sola, que el final llegue sin dolor, sin miedo y lo más tranquilo posible. No es un veneno
+- **34.5s** ni algo que lo ahogue, es una anestesia, como la de una cirugía, pero en una dosis tan
+- **39.8s** alta que el cuerpo ya no despierta.
+- **42.5s** La medicina que más se usa en el mundo se llama pentobarbital. Es de una familia de
+- **47.4s** medicinas que, en dosis pequeñas, sirve para dormir a un animal antes de operarlo.
+- **52.5s** Por eso decimos dormirlo. No es solo una forma bonita de decirlo, es literalmente lo primero
+- **58.8s** que pasa. Pero antes de todo eso viene la parte más difícil, decidir cuándo. Y aquí
+- **65.9s** hay algo que casi nadie sabe. Los perros suelen esconder el dolor. Muchos siguen moviendo
+- **71.9s** la cola aunque por dentro estén muy mal. Por eso muchos veterinarios usan una escala
+- **77.1s** de calidad de vida con preguntas muy simples. Le duele, come, toma agua, se puede mantener
+- **84s** limpio, se puede mover, todavía disfruta algo. Y una pregunta más. ¿Tiene más días
+- **90.7s** buenos que malos? Algunos dueños lo apuntan en un calendario. Una cara feliz para los
+- **96.3s** días buenos, una triste para los malos. Cuando las tristes empiezan a ganar, el
+- **101.4s** calendario te dice lo que a ti te cuesta ver.
+- **104.4s** Entre veterinarios hay un dicho. Mejor una semana antes que un día tarde. Porque ese
+- **110.2s** día tarde es un día de sufrimiento para él. Y otra cosa que mucha gente no sabe. No
+- **116s** siempre tiene que ser en la clínica. Muchos veterinarios van a la casa. Para un perro
+- **120.9s** que tiembla en cuanto huele la clínica, eso cambia todo. Puede estar en su cama,
+- **126s** en su jardín, con sus olores, con su gente alrededor. No es obligatorio y en la clínica
+- **131.7s** también se puede hacer con calma, pero es bueno saber que existe. En la mayoría de
+- **136.6s** las clínicas, antes de nada, el veterinario le pone un sedante. Suele ser un
+- **141s** pinchazo pequeño, en el músculo o bajo la piel. Puede molestarle un segundo, como
+- **145.8s** una vacuna. Algunos perros se quejan o lloran un poquito en ese momento y eso
+- **150.7s** a muchos dueños les rompe el corazón. Pero ese quejido es por el pinchazo,
+- **155.3s** igual que con cualquier vacuna. No es la eutanasia. En unos minutos los músculos
+- **160.1s** se aflojan, la respiración se vuelve lenta y el corazón se calma. Es como cuando te
+- **165.8s** quedas dormido en el sillón viendo la tele. No decides dormirte, simplemente te vas.
+- **171.7s** Muchos perros se acuestan solos, apoyan la cabeza y cierran los ojos. Así, lo que sí
+- **178.1s** podría asustarlo, que le afeiten un poco la pata o le pongan una vía en la vena,
+- **182.7s** pasa cuando ya está tranquilo. Aquí hay algo importante. Con el sedante,
+- **188s** tu perro todavía puede oler y oír y el olfato es su sentido más fuerte. Tiene
+- **194.4s** cientos de millones de receptores de olor. Tú tienes unos pocos millones. En un estudio,
+- **200.4s** en Estados Unidos, vieron que en su cerebro se enciende la zona de la recompensa con
+- **205.1s** el olor de su humano, más que con el de cualquier otro perro o persona. Otro estudio,
+- **210.7s** en Hungría, encontró que su cerebro tiene zonas que reaccionan a las voces,
+- **214.7s** como el nuestro, y que distinguen si una voz suena cariñosa o no. O sea, tu olor y tu voz no son un
+- **222.4s** detalle. Para él son lo más conocido y lo más seguro del mundo. Cuando ya está dormido o muy
+- **229.3s** relajado, el veterinario pone la inyección en la vena. Desde ahí, la medicina viaja con la
+- **234.8s** sangre y llega al cerebro en segundos y apaga el cerebro por partes, como cuando en una casa
+- **240.7s** vas bajando los interruptores uno por uno. Primero se apaga la parte que lo hace estar despierto y
+- **246.3s** darse cuenta de las cosas, la conciencia. Ese es el momento clave. A partir de ahí,
+- **252.7s** tu perro ya no siente dolor, ni miedo, ni se da cuenta de nada. Es la misma razón por la que
+- **258.3s** en una cirugía no sienten el bisturí. ¿Y cómo se sabe que ya no siente nada? El veterinario
+- **264.7s** puede tocar suavemente la esquina de su ojo. Un perro despierto, o solo se dado,
+- **269.5s** parpadea. Un perro inconsciente, ya no. Es la misma prueba que se usa en el quirófano antes
+- **275.8s** de empezar una operación. Y pasa casi de inmediato, muchas veces antes de que el veterinario termine
+- **281.8s** de empujar la jeringa. Después se apaga la parte más profunda del cerebro, la que lleva
+- **287.5s** la respiración sin que tengas que pensar en ella. La respiración se hace más lenta y se
+- **293s** detiene. Luego el corazón separa. Todo esto suele tardar entre unos segundos y un par de
+- **299.5s** minutos. El veterinario escucha el pecho con el estetoscopio y te dice que ya se fue. Pero tu perro
+- **306.1s** ya se había ido antes de eso. Se fue en el momento en que se apagó la conciencia. Ahora viene la parte
+- **312.6s** que muchos dueños no esperan y que se les queda grabada. Primero, los ojos se quedan abiertos. Para
+- **319.8s** cerrar los párpados hace falta un músculo que trabaje y ese músculo ya está relajado.
+- **325.6s** Segundo, a veces las patas tiemblan o se mueven, incluso un rato después. Tercero,
+- **332s** puede dar un último suspiro, una abocanada de aire. Parece que respira, pero no. Y cuarto,
+- **338.7s** a veces se le escapa la orina, porque todos los músculos se aflojan. Todo esto asusta y es
+- **344.9s** normal que asuste, pero tiene una explicación. Los nervios y los músculos guardan un poco
+- **350.3s** de energía y cuando el cerebro se apaga, las sueltan solos, sin que nadie les dé la orden. Es como
+- **356.1s** un foco que, después de apagarlo, todavía brilla un segundo. Los veterinarios lo llaman reflejos.
+- **362.8s** No es dolor, no es que despierte, no es que esté luchando. Él ya no está ahí para sentirlo.
+- **369.4s** Mucha gente se pregunta si su perro entendió que iba a morir. La verdad, no hay pruebas de
+- **374.6s** que los perros se entiendan la muerte como la entendemos nosotros. Lo que sí notan muy
+- **379s** bien es a ti. Tu tono, tu olor, si estás tenso o tranquilo. Por eso muchos veterinarios recomiendan
+- **386.2s** quedarse con él, si puedes. Y muchos cuentan que los perros que se quedan solos buscan con
+- **391.4s** la mirada a su humano. Si no pudiste estar, no te castigues. No estabas preparado y eso también
+- **398.1s** es humano. Y después viene lo que nadie te explica. Los días siguientes. Lo buscas
+- **404.3s** en la puerta cuando llegas. Te parece oír sus uñas en el piso. Su plato sigue ahí y no sabes
+- **410.3s** qué hacer con él. Para mucha gente, perder a un perro duele tanto como perder a un familiar.
+- **415.9s** Porque lo era. Y casi siempre llega la culpa. ¿Fue muy pronto? ¿Fue muy tarde? ¿Debí darme
+- **422.1s** cuenta antes? Esa culpa es tan común que los veterinarios la ven todos los días.
+- **427.7s** No significa que hiciste algo mal. Significa que lo querías. Hablar de él ayuda.
+- **433.5s** Guardar su collar ayuda. Llorar también. Y si pasan las semanas y la tristeza no te deja vivir,
+- **441s** hablar con alguien no es exagerar. Es cuidarte. Así que si estabas con él,
+- **447s** lo último que sintió no fue la aguja. Fue tu mano en su cabeza, tu olor y tu voz.
+- **453.2s** Y tomar esa decisión no fue abandonarlo. Fue cargar tu con el dolor para que él ya
+- **458.6s** no tuviera que cargarlo. Le ahorraste un sufrimiento que él no podía entender.
+- **463.4s** Envíaselo a alguien que todavía carga con esa culpa.

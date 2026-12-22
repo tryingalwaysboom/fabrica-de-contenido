@@ -86,4 +86,4 @@ Explicador animado en 2D del ciclo del gusano parásito Leucochloridium: entra e
 
 _Frente al cerebro:_ Confirma la regla del cerebro de que alcance/curiosidad e interacción tienen palancas distintas: curiosidad sin destinatario queda en compartidos 0,46x y guardados 0,52x. Contradice en parte la hipótesis del giro final sin pregunta: aquí el giro 'lo más cruel le toca al caracol' interpela al caracol, no al espectador, y los comentarios quedan en 0,88x (igual que el caso 'Nuko… por fin has llegado' 0,5x); comparado con el vídeo de las orcas de la misma cuenta y plantilla ('el experimento éramos nosotros', comentarios 3,2x) sugiere que lo que da comentarios es que el giro te señale a ti. Añade: el CTA de envío con destinatario ('a ese amigo que dice que los caracoles son aburridos') escrito solo en la descripción no funciona; el cerebro lo pide dicho y mostrado dentro del vídeo antes del segundo 25.
 
-Fotogramas: en la app (24 hojas) → https://claude.ai/artifact/2ogxA8bHF4QXEhpqE6YQrd
+Fotogramas: en la app (0 hojas) → https://claude.ai/artifact/2ogxA8bHF4QXEhpqE6YQrd

@@ -3,7 +3,7 @@ Música: sonido original – Desarmado
 
 Descripción: Si te jala una corriente en el mar, lo peor que puedes hacer es nadar hacia la playa 🌊 Una corriente de resaca puede ir a 2.4 m/s, más rápido que un nadador olímpico (NOAA). Peleando contra ella te cansas; flotando y nadando de lado, sales. 🌊 No te jala hacia abajo: es una corriente de superficie que solo te aleja de la orilla (NOAA; California Sea Grant). 🏊 Lo que sí: flota para calmarte, nada paralelo a la playa y regresa en diagonal por donde rompen las olas. Si no puedes, flota y levanta un brazo. ⏱️ Con GPS, en corrientes reales: nadando de lado salieron en 2.2 min de promedio; flotando, en 3.8 (McCarroll y otros, Natural Hazards, 2014). 🛟 Más del 80 % de los rescates de los salvavidas en playas con olas son por estas corrientes (NOAA, USLA). 👀 Se ven como la parte más tranquila: una franja sin olas, de agua más oscura. En Nueva Zelanda, solo el 34 % la encontró en la playa (Pitman y otros, NHESS, 2021). ⚠️ Si ves a alguien atrapado, no te metas: avisa al salvavidas, llama al 911, al 112 o al número de emergencias de tu país, y lánzale algo que flote. En Australia, poco más del 15 % de las muertes en corrientes de resaca fueron de rescatistas improvisados (Kelly y otros, Injury Prevention, 2025). ¿Sabías que no te jala hacia abajo? 👇 📚 Fuentes • NOAA, Rip currents (oceanservice.noaa.gov y noaa.gov). • McCarroll y otros (2014). Evaluation of swimmer-based rip current escape strategies. Natural Hazards 71: 1821-1846. • Brander y otros (2013). Natural Hazards and Earth System Sciences: 21 muertes al año por corrientes de resaca en Australia, contra 1 por tiburones. • Pitman y otros (2021). Natural Hazards and Earth System Sciences 21: 115. • Kelly y otros (2025), Injury Prevention (UNSW). #mar #playa #seguridad #corrientederesaca #quehacersi #comofunciona
 
-- **0.0s** Si te jala una corriente en el mar, lo peor que puedes hacer es nadar hacia la playa.
+- **0s** Si te jala una corriente en el mar, lo peor que puedes hacer es nadar hacia la playa.
 - **4.7s** Estás nadando tranquilo, volteas y la orilla está lejísimos.
 - **9.3s** Nadas hacia ella con todas tus fuerzas y no avanzas.
 - **13.1s** Al contrario, cada vez está más lejos.
@@ -14,11 +14,11 @@ Descripción: Si te jala una corriente en el mar, lo peor que puedes hacer es na
 - **28.2s** y ahí es donde se pone peligroso.
 - **30.9s** Y lo segundo, si ves a alguien atrapado, lo peor es meterte a sacarlo.
 - **35.9s** En Australia más de uno de cada siete que mueren en estas corrientes iba a rescatar a otro.
-- **41.0s** Casi siempre a alguien de su familia.
+- **41s** Casi siempre a alguien de su familia.
 - **43.3s** ¿Y de dónde sale?
 - **44.4s** Las olas meten agua a la playa sin parar y esa agua tiene que regresar al mar.
 - **49.1s** Regresa por el camino más fácil.
-- **51.0s** Un canal más hondo entre los bancos de arena.
+- **51s** Un canal más hondo entre los bancos de arena.
 - **53.5s** Ahí se junta toda y sale como un río hacia adentro.
 - **56.5s** Y aquí viene el mito.
 - **58.3s** No te jala hacia abajo.
@@ -27,9 +27,9 @@ Descripción: Si te jala una corriente en el mar, lo peor que puedes hacer es na
 - **64.2s** Lo que te hunde es el cansancio de pelear contra ella.
 - **67.3s** Así que, primero, no pelees.
 - **69.9s** Respira, flota boca arriba y deja que te lleve.
-- **73.0s** Mientras flotes tienes tiempo.
-- **75.0s** Y lo mejor, la corriente no va a hasta mar adentro.
-- **78.0s** Pasando la sola se abre y se queda sin fuerza.
+- **73s** Mientras flotes tienes tiempo.
+- **75s** Y lo mejor, la corriente no va a hasta mar adentro.
+- **78s** Pasando la sola se abre y se queda sin fuerza.
 - **80.7s** Se cansa antes que tú.
 - **82.4s** Segundo, nada de lado, paralelo a la playa.
 - **85.4s** El canal casi siempre es angosto.
@@ -39,7 +39,7 @@ Descripción: Si te jala una corriente en el mar, lo peor que puedes hacer es na
 - **95.2s** Y si no puedes, flota y levanta un brazo para pedir ayuda.
 - **98.8s** A veces la misma corriente da la vuelta y te deja cerca de la arena.
 - **102.5s** Unos científicos en Australia se metieron a propósito a estas corrientes, con un GPS.
-- **107.0s** Nadando de lado, salieron en unos dos minutos.
+- **107s** Nadando de lado, salieron en unos dos minutos.
 - **109.7s** Flotando en casi cuatro.
 - **111.3s** Por eso se combinan.
 - **112.9s** Flotas para calmarte y luego nada de lado.

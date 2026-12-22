@@ -79,4 +79,4 @@ Explicador animado de @detrasdeloobvio1 sobre por qué a veces duermes 8 horas y
 
 _Frente al cerebro:_ Confirma la fórmula de 'referencia útil para usar antes de actuar' (error típico en segunda persona → regla → aplicación): guardados 2,1x, en el rango 2,0-11,1x del cerebro, aunque aquí falta un CTA de guardar con razón futura que podría subirlo. Añade que una creencia rota sobre algo cotidiano en segunda persona ('No es cuánto duermes') consigue compartidos 3,6x sin CTA ni receptor nombrado, por encima de lo que el cerebro espera de vídeos sin destinatario (0,03-1,3x): el receptor implícito es 'quien siempre se levanta cansado'. El CTA de seguir no parece restar.
 
-Fotogramas: en la app (13 hojas) → https://claude.ai/artifact/2ogxA8bHF4QXEhpqE6YQrd
+Fotogramas: en la app (0 hojas) → https://claude.ai/artifact/2ogxA8bHF4QXEhpqE6YQrd

@@ -1,0 +1,164 @@
+# Audio
+Música: sonido original - Amor de animales – Amor de animales
+
+Descripción: La gorila Koko pidió un gatito y, cuando un carro lo atropelló, hizo la seña de «llorar». ¿Entendía lo que decía? 🐾 #Koko #gorila #gatos #historiasreales #curiosidades
+
+- **0s** ¿Sabías que una gorila que hablaba con ceñas pidió un gatito de regalo?
+- **4.4s** Y cuando un carro lo mató, sus cuidadores la vieron hacer la ceña de llorar.
+- **9.4s** Esta es la historia de Coco y de Allball, el gatito sin cola que fue su bebé.
+- **14.6s** Coco nació un 4 de julio en el Zoológico de San Francisco,
+- **18.4s** y por eso le pusieron Hanabiko, niña de los Fuegos Artificiales.
+- **23.1s** Era una gorila de verdad, de las que en la selva viven en grupo y se golpean el pecho.
+- **27.4s** De bebé, se enfermó tanto que la tuvieron que separar de su grupo,
+- **31s** y la cuidaron unos voluntarios en la guardería del Zoológico.
+- **34.2s** Ahí la conoció una joven psicóloga, Penny Patterson,
+- **37.5s** que quería saber si un gorila podía aprender lenguaje de ceñas.
+- **41.2s** Penny pidió permiso para cuidarla unos 4 o 5 años,
+- **44.7s** y se quedó con ella toda la vida.
+- **46.7s** Le enseñó ceñas con las manos, como las de las personas sordas,
+- **50.1s** pero adaptadas a esos dedos gruesos de gorila.
+- **52.9s** Con los años, su cuidadora decía que Coco usaba más de 1000 ceñas,
+- **56.6s** y entendía más de 2000 palabras en inglés.
+- **59.6s** Guarda esa cifra, porque al final,
+- **61.9s** vamos a ver por qué muchos científicos no se la creen.
+- **65s** A Coco le encantaba que le leyeran cuentos,
+- **67.4s** y dos de sus favoritos eran el gato con botas y los tres gatitos.
+- **71.7s** Cuando en el cuento la mamá gata regañaba a los gatitos,
+- **74.7s** Coco hacía la ceña de enojada.
+- **77.2s** Así que tres días antes de su cumpleaños,
+- **79.5s** cuando Penny le preguntó qué quería de regalo,
+- **82s** Coco levantó las manos y dijo,
+- **83.6s** gato, y después, por si no había quedado claro, gato, gato, gato.
+- **90.3s** Penny no quería darle un peluche,
+- **92.6s** porque sabía que Coco lo iba a destrozar en un rato.
+- **95.6s** Así que buscó uno a prueba de gorilas,
+- **98.1s** un gato de cemento forrado de terciopelo negro que parecía de verdad.
+- **102.4s** No llegó a tiempo para el cumpleaños y lo guardó para Navidad.
+- **106.1s** En diciembre le enseñó a Coco un librito con dibujos de regalos,
+- **109.9s** y Coco señaló tres, una muñeca, unas nueces y un gato.
+- **115.2s** La mañana de Navidad, Coco tiró las nueces a un lado,
+- **118.4s** abrió la muñeca y dijo, eso apesta.
+- **121.3s** Luego abrió el gato de terciopelo y movió las manos.
+- **124.6s** Eso rojo, que para ella significaba que estaba furiosa.
+- **128.2s** Empezó a correr de lado a lado, golpeando las paredes,
+- **131.7s** como hacen los gorilas cuando algo los asusta o los enoja.
+- **135.3s** Cuando una amiga le pidió ver el gato,
+- **137s** Coco se tapó la cabeza con una manta.
+- **139.8s** Lo escondió debajo de un trapo y le dio un dinosaurio de juguete.
+- **143.9s** Ahí Penny lo entendió.
+- **145.5s** Coco no quería un muñeco con forma de gato, quería un gato de verdad.
+- **149.8s** Casi seis meses después, una ayudante llegó con tres gatitos
+- **153.5s** que su mamá había abandonado.
+- **155.7s** Los había criado un perro y ahora necesitaban casa.
+- **159.3s** Coco los miró y dijo, amo eso, y les hizo su prueba de siempre.
+- **163.3s** Les sopló en la cara, como hacía con cada amigo nuevo.
+- **167.2s** El primero era gris con blanco, el segundo a tigrado y sin cola,
+- **171.6s** el tercero café y ni se inmuto con el soplido.
+- **175.2s** Cualquieres, le preguntaron.
+- **177.2s** Y Coco señaló al a tigrado gris que no tenía cola, ese.
+- **181s** Nadie sabe por qué lo eligió, pero su cuidadora tenía una idea.
+- **185s** Los gorilas tampoco tienen cola.
+- **187.2s** Dos días después, cuando le preguntaron cómo lo iba a llamar,
+- **190.5s** Coco hizo dos señas, olbol.
+- **193.5s** En inglés quiere decir toda pelota y tenía sentido, sin cola,
+- **198s** el gatito era redondito como una pelota.
+- **200.8s** Desde el primer día, Coco lo trató como a su hijo,
+- **204.1s** lo puso en su muslo, que es donde las gorilas llevan a sus bebés recién nacidos.
+- **208.9s** Y también se lo subía a la espalda,
+- **211s** como las mamás gorila cargan a sus crías más grandes.
+- **214.6s** Lo peinaba, lo acariciaba y le revisaba los ojos, las orejas
+- **218.9s** y la boca para ver si estaba sano.
+- **221.3s** Y fue Coco, no un veterinario,
+- **223.9s** la que se dio cuenta de que olbol tenía ácaros en las orejas.
+- **227.7s** Las primeras semanas, todas las tardes a las seis,
+- **230.7s** Penny llegaba con el gatito escondido en el bolsillo.
+- **233.9s** Y cuando le preguntaban a Coco qué pasaba en la noche,
+- **236.8s** ella respondía con su nombre, olbol.
+- **239.5s** Pero olbol no era un gato fácil,
+- **242.3s** quizá porque su mamá lo abandonó al nacer,
+- **244.8s** mordía a todo el mundo sin razón,
+- **246.4s** mordía a la gente y también a Coco,
+- **249.7s** una gorila que podía aplastarlo con una mano.
+- **252.2s** Ella se quejaba con señas, gato muerde, molesto,
+- **256.3s** pero nunca jamás le devolvió el golpe.
+- **258.4s** Le preguntaron qué contara algo de su gatito y Coco respondió.
+- **262.4s** Coco ama a bol, un día le dieron pinturas para que lo dibujara.
+- **266.7s** Eligió negro para el gato, naranja para la toalla, verde para su juguete.
+- **271.6s** Y quería jugar con él a lo que juegan los gorilas,
+- **273.9s** a perseguirse, a soplarse en la cara y a las cosquillas.
+- **278.1s** Al gatito no le hacía ninguna gracia, pero Coco le daba lo que sí le gustaba,
+- **282.7s** calor, cariño y atención.
+- **285.1s** Hasta que una mañana de diciembre, con niebla, olbol se escapó a la calle
+- **289.3s** y lo atropelló un carro, murió al instante.
+- **292.9s** Penny fue enseguida a contárselo a Coco,
+- **295.1s** que a bol lo había atropellado un carro y que ya no lo iba a volver a ver.
+- **299.1s** Coco no respondió nada y Penny pensó que no había entendido, así que salió.
+- **303.3s** 10 minutos después, la oyó desde afuera.
+- **306.2s** Era la llamada de angustia de los gorilas, una serie larga de gritos agudos, muy fuertes.
+- **311.8s** Y Penny también se puso a llorar.
+- **313.8s** Tres días después, le preguntaron si quería hablar de su gatito
+- **317s** y según sus cuidadores, Coco hizo la señal, llorar.
+- **321.3s** Le preguntaron qué había pasado y respondió, dormir gato.
+- **325.7s** Unas semanas más tarde, vio la foto de un gato gris muy parecido a olbol,
+- **329.6s** la señaló e hizo llorar triste, cara triste.
+- **334.7s** La noticia corrió por todo Estados Unidos
+- **336.6s** y a la fundación llegaron miles de cartas, dibujos de niños y tarjetas.
+- **341.8s** Y todas pedían lo mismo, que a Coco le consiguieran otro gatito.
+- **345.9s** En Navidad le volvieron a preguntar qué quería
+- **348.2s** y Coco dijo gato, gato, gato, tigre.
+- **351.9s** En enero le enseñaron tres fotos de gatitos,
+- **354.6s** uno con cola larga, uno con cola corta y uno sin cola
+- **358.2s** y Coco señaló otra vez al que no tenía.
+- **361.4s** Pero no encontraban ninguno,
+- **363.2s** los refugios no tenían gatitos en esa época del año
+- **365.8s** y menos de una raza sin cola.
+- **368.2s** Y Penny contaba que cuando alguien le preguntaba a Coco
+- **370.8s** dónde está tu gato, ella miraba a su alrededor,
+- **374.5s** como buscándolo.
+- **375.7s** Ahora, ojo, porque aquí la historia tiene otra cara.
+- **379.2s** Muchos científicos dudan de cuánto entendía Coco de verdad.
+- **382.6s** En 1979, un investigador que había intentado lo mismo con un chimpancé
+- **387.6s** dijo que estos simios podían estar copiando
+- **390.4s** lo que hacían sus cuidadores sin querer,
+- **392.4s** como el famoso caballo que sabía sumar
+- **395.8s** y en realidad leía la cara de su dueño para saber cuando parar.
+- **399.8s** Otros dicen que Coco hacía señas para ganarse un premio,
+- **403.1s** como un perro que da la pata por una galleta.
+- **405.7s** Y hay un problema más,
+- **407.2s** quien traducía sus señas era su propia cuidadora,
+- **410.1s** que la quería como a una hija.
+- **412.3s** Cuando Coco hacía la señas de triste,
+- **414.7s** nadie podía saber del todo que quería decir.
+- **417.1s** Penny lo defendía, decía que le hicieron pruebas a ciegas
+- **420.8s** y que Coco hacía señas sola, incluso a desconocidos,
+- **424.9s** y hasta sus críticos aceptan algo.
+- **427.4s** Coco sí aprendió señas y las usaba para pedir lo que quería.
+- **431.5s** Lo que discuten es si eso era un idioma, como el nuestro,
+- **434.8s** o algo más simple.
+- **436.1s** Pero hay una parte de esta historia
+- **437.5s** que no pasó por las manos de nadie.
+- **440s** Ese grito de angustia, 10 minutos después de la noticia,
+- **443.5s** no necesitaba traducción.
+- **445.4s** Un creador de gato sin cola leyó la historia
+- **447.7s** y escribió para ayudar y llamó a otros creadores
+- **450.6s** hasta encontrar una camada.
+- **452.5s** Le dijeron a Coco que le iba a llegar un gatito rojo,
+- **455.5s** su color favorito, y se puso feliz.
+- **458.2s** Pero el día antes el creador llamó,
+- **460.5s** el gatito no iba a llegar todavía,
+- **462.8s** y Coco hizo la seña de problema.
+- **465.7s** Por fin el 24 de marzo,
+- **467.8s** llegó un gatito naranja, atigrado y sin cola.
+- **471.6s** Coco ronroneó de gusto,
+- **473s** se lo puso en el pecho y no se lo quiso prestar a nadie.
+- **476.5s** Lo besó, lo mesió y movió las manos.
+- **480.1s** Bebé.
+- **480.9s** Después de ese, tuvo muchos gatitos más
+- **483.4s** y vivió hasta los 46 años.
+- **486.3s** Nunca sabremos qué entendía exactamente Coco
+- **488.9s** cuando hacía esas señas, pero sí sabemos qué hizo.
+- **492.8s** Eligió a un gatito sin cola, lo cargó como a un hijo,
+- **496.5s** aguantó sus mordidas y lloró cuando no volvió.
+- **499.8s** ¿No lo sabías?
+- **500.3s** ¿Qué misterio quieres que investiguemos ahora?
+- **503.3s** Déjalo en los comentarios y síguenos para no perdértelo.

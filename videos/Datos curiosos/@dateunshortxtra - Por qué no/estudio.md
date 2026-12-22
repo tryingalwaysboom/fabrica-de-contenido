@@ -82,4 +82,4 @@ Explicador animado en 2D de @dateunshortxtra que responde por qué no comemos kr
 
 _Frente al cerebro:_ Confirma la regla central del cerebro: la pregunta '¿qué pasa si…?/¿por qué no…?' con imagen potente da alcance (10,2M) pero sin destinatario se queda bajo en compartidos (0,31x, dentro del rango 0,03-1,3x que el cerebro asigna a los vídeos de alcance sin receptor). También confirma que el CTA de envío en la descripción no basta: aquí existe ('Envíaselo a ese amigo que se come cualquier cosa del mar') pero no aparece en el vídeo. Añade que el bucle perfecto y la animación limpia sostienen likes ligeramente por encima de la mediana (1,14x) aunque comentarios y guardados caigan a la mitad.
 
-Fotogramas: en la app (22 hojas) → https://claude.ai/artifact/2ogxA8bHF4QXEhpqE6YQrd
+Fotogramas: en la app (0 hojas) → https://claude.ai/artifact/2ogxA8bHF4QXEhpqE6YQrd

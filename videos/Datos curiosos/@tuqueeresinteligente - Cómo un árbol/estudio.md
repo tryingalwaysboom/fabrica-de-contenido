@@ -83,4 +83,4 @@ Animación 3D low-poly que explica cómo se fabrica el papel higiénico 'invent�
 
 _Frente al cerebro:_ Confirma con fuerza que el envío como broma a alguien concreto dispara compartidos (6,5x, la misma palanca que el 17,9x del cerebro) y añade que también sube comentarios (8,2x) porque la gente etiqueta al 'amigo' en vez de mandarlo en privado. Añade un formato nuevo para el cerebro: el 'inventa tú la fábrica' por ensayo y error con muletilla fija y rótulos rojo/amarillo, que da 7,8M de vistas sin interior del cuerpo ni susto. El CTA va al final (106 s), no en los primeros 25 s, y aun así es de los mejores compartidos: cuando el vídeo entero es una broma, el momento del CTA pesa menos.
 
-Fotogramas: en la app (23 hojas) → https://claude.ai/artifact/2ogxA8bHF4QXEhpqE6YQrd
+Fotogramas: en la app (0 hojas) → https://claude.ai/artifact/2ogxA8bHF4QXEhpqE6YQrd

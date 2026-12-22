@@ -1,0 +1,156 @@
+# Audio
+Música: sonido original - Amor de animales – Amor de animales
+
+Descripción: ¿Qué siente tu gato en la ? Lo que pasa en su cerebro y las 5 señales de dolor en su cara 🤍 #gatos #eutanasiaanimal #duelo #veterinaria #mascotas
+
+- **0s** Si tuviste que dormir a tu gato, ¿qué sintió de verdad? ¿Le dolió? ¿Tuvo miedo? ¿Se dio cuenta?
+- **7.6s** Con los gatos esa duda pesa todavía más, porque son expertos en no dejar ver nada.
+- **13.8s** Hoy vamos a ver paso a paso lo que pasa dentro de su cuerpo y de su cerebro,
+- **18.7s** y al final vas a entender por qué no tienes que cargar con esa culpa.
+- **23s** La palabra eutanasia viene del griego y quiere decir buena muerte, no es un veneno,
+- **28.8s** es una anestesia como la de una cirugía, pero tan fuerte que el cuerpo ya no despierta.
+- **35.4s** Por eso decimos dormirlo, es literalmente lo primero que pasa.
+- **40.5s** Pero antes viene lo más difícil, saber cuándo, y con un gato eso es especialmente difícil.
+- **48.3s** En la naturaleza un gato escazador, pero también puede ser presa,
+- **52.7s** y un animal que se ve débil es un blanco fácil. Por eso los gatos esconden el dolor casi a
+- **58.5s** la perfección. Muchas veces la única pista es que se esconde más,
+- **63.4s** debajo de la cama, dentro del closet, lejos de todos, o que deja de subir a los lugares altos
+- **69.4s** que antes eran suyos, o que ya no se acicala y su pelo se ve opaco y desordenado.
+- **75.1s** Y hay algo que confunde a mucha gente, los gatos no solo ronronean cuando están felices,
+- **80.6s** también ronronean cuando están mal o nerviosos, como si se calmaran a sí mismos.
+- **86s** Entonces, ¿cómo se ve el dolor en un gato? En su cara.
+- **90.8s** En Canadá unos veterinarios crearon una escala que lee el dolor en cinco partes de su cara.
+- **96.7s** Las orejas se separan y se van hacia los lados, los ojos se entrecierran,
+- **101.8s** el hocico se pone tenso, los bigotes se estiran rectos,
+- **106s** y la cabeza queda baja, por debajo de los hombros.
+- **109.5s** Y lo mejor, los dueños también pueden aprender a leerla.
+- **113s** A eso se suma lo de siempre.
+- **115.9s** Come, toma agua, usa su arenero, todavía busca el sol o tu regazo.
+- **121.3s** Algunos dueños lo apuntan en un calendario, días buenos y días malos.
+- **126.2s** Cuando los malos empiezan a ganar, el calendario te dice lo que a ti te cuesta ver.
+- **131.1s** Otra cosa importante para un gato, el viaje.
+- **134.8s** La transportadora, el auto, los olores y los perros de la sala de espera.
+- **139.7s** Para muchos gatos, eso es lo que más miedo les da.
+- **143.2s** Por eso, muchos veterinarios van a la casa.
+- **146.1s** Así puede estar en su manta, en su ventana, en su lugar de siempre.
+- **150.6s** Y si es en la clínica, se puede pedir un cuarto tranquilo y llevar su manta, con su olor.
+- **155.9s** Hay clínicas preparadas especialmente para gatos, con salas de espera separadas de los perros.
+- **161.6s** Preguntar por eso no es exagerar, es pensar en cómo lo vive él.
+- **166.6s** En la mayoría de los casos, primero el veterinario le pone un sedante.
+- **170.4s** Es un pinchazo pequeño, como el de una vacuna.
+- **173.7s** Algunos gatos bufan o se quejan en ese momento.
+- **177.1s** Y eso duele verlo.
+- **178.7s** Pero ese bufido es por el pinchazo y por los nervios.
+- **182.2s** No es la utanasia.
+- **184s** En unos minutos, los músculos se aflojan, la respiración se hace lenta y se queda dormido.
+- **189.5s** Como cuando se queda dormido al sol y ya no abre los ojos aunque lo llames.
+- **193.4s** Y así, lo que podría asustarlo, que le afeiten un poquito la pata o le pongan una vía,
+- **198.4s** pasa cuando ya está tranquilo.
+- **201.2s** Aquí hay algo importante.
+- **203.1s** Con el sedante, tu gato todavía puede oler y oír.
+- **207s** Su olfato es mucho mejor que el nuestro.
+- **209.5s** Para un gato, el mundo se reconoce por el olor.
+- **212.7s** Por eso se frota contra ti, te marca con su olor.
+- **216.1s** Para él, tú hueles a casa.
+- **218.4s** Y en un estudio en Japón, vieron que los gatos reconocen la voz de su dueño.
+- **222.6s** Cuando oyen a un desconocido, casi no reacciona.
+- **225.2s** Cuando oyen a su humano, mueven las orejas y giran la cabeza hacia él.
+- **229.9s** Aunque no siempre vayan, te reconoce.
+- **232.6s** Así que tu olor y tu voz para él son lo más seguro del mundo.
+- **237.5s** Cuando ya está dormido, el veterinario pone la inyección.
+- **241.3s** Y si el gato está muy débil y su vena es difícil de encontrar,
+- **244.8s** primero lo deja profundamente anestesiado.
+- **247.6s** Así, nada de lo que pase después lo puede sentir.
+- **251.1s** La medicina viaja con la sangre y llega al cerebro en segundos.
+- **254.4s** Y apaga el cerebro por partes.
+- **257s** Como cuando en una casa vas bajando los interruptores uno por uno.
+- **260.9s** Primero se apaga la conciencia.
+- **263s** La parte que lo hace estar despierto y darse cuenta de las cosas.
+- **267s** A partir de ahí, tu gato ya no siente dolor, ni miedo,
+- **270.5s** ni se da cuenta de nada.
+- **272.2s** El veterinario puede comprobarlo tocando suavemente la esquina de su ojo.
+- **276.5s** Despierto, parpadea.
+- **278.6s** Inconsciente, ya no.
+- **280.5s** Es la misma prueba que se usa en el quirófano
+- **282.7s** antes de empezar una operación.
+- **284.6s** Y todo esto pasa casi de inmediato,
+- **287.1s** muchas veces antes de que termine la inyección.
+- **290.2s** Después se apaga la parte más profunda del cerebro,
+- **293.7s** la que lleva la respiración.
+- **295.5s** La respiración se hace lenta y se detiene.
+- **298.7s** Luego el corazón se para.
+- **301s** El veterinario escucha su pecho con el estetoscopio
+- **303.5s** y te dice que ya se fue.
+- **305.5s** Pero tu gato se había ido antes,
+- **307.6s** en el momento en que se apagó la conciencia.
+- **310.3s** Ahora lo que muchos dueños no esperan.
+- **313.5s** Sus ojos se quedan abiertos,
+- **315.3s** porque el músculo que cierra los párpados ya está relajado.
+- **319s** A veces las patas tiemblan,
+- **320.6s** o la cola se mueve un poco,
+- **322.1s** incluso un rato después.
+- **323.8s** Puede dar una bocanada de aire.
+- **325.8s** Parece que respira, pero no.
+- **328.2s** Y a veces se le escapa la orina,
+- **330.1s** porque todos los músculos se aflojan.
+- **332.4s** Los nervios guardan un poco de energía
+- **334.2s** y cuando el cerebro se apaga,
+- **336.5s** la sueltan solos.
+- **337.4s** Es como un foco que, después de apagarlo,
+- **340.4s** todavía brilla un segundo.
+- **342.2s** Se llaman reflejos.
+- **344s** No es dolor, no es que despierte.
+- **346.6s** Él ya no está ahí para sentirlo.
+- **349.2s** Mucha gente se pregunta si su gato
+- **350.9s** entendió lo que iba a pasar.
+- **353s** No hay pruebas de que los gatos
+- **354.2s** entiendan la muerte como nosotros.
+- **356.4s** Lo que sí notan es a ti,
+- **358.5s** tu olor, tu voz,
+- **360.4s** si estás tenso o tranquilo.
+- **362.5s** Por eso, si puedes,
+- **364.2s** quédate con él.
+- **364.8s** Y si no pudiste, no te castigues.
+- **367.7s** No estabas preparado.
+- **369.3s** Y eso también es humano.
+- **371.8s** Después vienen los días siguientes.
+- **374.5s** Su lugar en la ventana,
+- **376s** vacío.
+- **377s** Te parece oírlo saltar de la cama.
+- **379.2s** Y si tienes otro gato,
+- **380.6s** algunos dueños cuentan que lo busca por la casa
+- **382.7s** durante días.
+- **384.6s** Para mucha gente, perder a un gato
+- **386.4s** duele tanto como perder a un familiar.
+- **388.9s** Porque lo era.
+- **390.2s** Y llega la culpa.
+- **391.1s** ¿Fue muy pronto?
+- **393s** ¿Fue muy tarde?
+- **394.2s** ¿Debi darme cuenta antes?
+- **396.3s** Con un animal que esconde tan bien el dolor,
+- **398.8s** darse cuenta tarde no es descuido.
+- **401.3s** Esa culpa no significa
+- **402.7s** que hiciste algo mal.
+- **404.2s** Significa que lo querías.
+- **406.5s** Hablar de él ayuda.
+- **408.5s** Guardar su collar ayuda.
+- **410.5s** Llorar también.
+- **412.2s** Muchas clínicas ofrecen guardar un mechón
+- **414.1s** de su pelo o la huella de su patita en arcilla.
+- **417.2s** Parece poco, pero
+- **418.3s** tener algo que tocar ayuda a despedirse.
+- **421.3s** Y si pasan las semanas
+- **422.6s** y la tristeza no te deja vivir,
+- **425s** hablar con alguien no es exagerar.
+- **427.3s** Es cuidarte.
+- **428.8s** Así que, si estabas con él,
+- **430.9s** lo último que sintió no fue la aguja.
+- **433.5s** Fue tu mano,
+- **434.6s** tu olor y tu voz.
+- **436.5s** Y tomar esa decisión no fue abandonarlo.
+- **439.2s** Fue cargar tú con el dolor
+- **440.7s** para que él ya no tuviera que cargarlo.
+- **443.6s** Le ahorraste un sufrimiento
+- **444.8s** que él nunca te iba a mostrar.
+- **447.1s** Envíaselo a alguien
+- **448s** que todavía carga con esa culpa.

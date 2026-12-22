@@ -75,4 +75,4 @@ Animación 3D de @soyundato que explica por qué tu perro duerme contigo: te eli
 
 _Frente al cerebro:_ Confirma la hipótesis nueva de reinterpretar en positivo un gesto de la mascota (ya son 2 de 2 en la misma cuenta, ambos con 5,3-5,8x en compartidos sin CTA) y 'tachar la explicación obvia'. Confirma la 'promesa concreta pagada tarde' con dos bisagras dichas en voz alta. Contradice otra vez el antipatrón de 'dato curioso sin receptor': el receptor es el propio dueño y quien duerme con él.
 
-Fotogramas: en la app (12 hojas) → https://claude.ai/artifact/2ogxA8bHF4QXEhpqE6YQrd
+Fotogramas: en la app (0 hojas) → https://claude.ai/artifact/2ogxA8bHF4QXEhpqE6YQrd

@@ -5,13 +5,13 @@ Explicador animado de @desarmadoyoutube que monta el terrario de una serpiente d
 - Formato: Explicador animado de 'construir fallo a fallo' (problema en rojo → rebobinado ⏪ → solución → nombre en mayúsculas), con voz en off en segunda persona y loop perfecto
 - Emoción: Curiosidad con satisfacción de ver cómo se completa la casa, más un punto de culpa o alarma del dueño ('¿la mía está así?')
 - Disparadores: curiosidad, identificación del dueño ('¿la mía está así?'), miedo a hacerlo mal, satisfacción de completar, sorpresa por la falsa solución, utilidad práctica
-- Duración: 174.0 s
+- Duración: 174 s
 - Enlace: https://vm.tiktok.com/YGWnnfJQB/
 
 ## Medido (exacto)
 - Cortes: 42 (2.41 cada 10 s), primero a los 2.97 s, plano medio 4.05 s
-- Texto en pantalla: primero a los 2.0 s, 76% del vídeo; gancho: «una caja de vidrio»
-- Habla: primera palabra a los 0.0 s, 4.04 palabras/s; 3 primeros s: «Si metes a tu serpiente del maíz en una caja de vidrio con tapa,»
+- Texto en pantalla: primero a los 2 s, 76% del vídeo; gancho: «una caja de vidrio»
+- Habla: primera palabra a los 0 s, 4.04 palabras/s; 3 primeros s: «Si metes a tu serpiente del maíz en una caja de vidrio con tapa,»
 - Volumen: -13.4 LUFS, 0 silencios
 
 ## Gancho 0-10.6s · 7/10

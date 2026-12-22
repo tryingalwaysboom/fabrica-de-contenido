@@ -78,4 +78,4 @@ Explicador animado en 2D de 2:25 min que plantea qué animal asusta a la orca y 
 
 _Frente al cerebro:_ Confirma que la paradoja o '¿qué pasa si...?' extremo en el fotograma 0 da alcance (3,5M) pero sin destinatario fuerte se queda en compartidos bajos (0,33x), como dice el resumen. Matiza la regla de CTA de envío: aquí hay receptor ('ese amigo que cree que lo sabe todo') pero llega en el segundo 142 de 145 y sin razón protectora, y no funciona; apoya la hipótesis de que pedir el envío antes del segundo 25 rinde más. Añade al cerebro un patrón de gancho de datos curiosos: 'X le tiene miedo a un solo animal, y no es el que piensas' con el obvio tachado.
 
-Fotogramas: en la app (31 hojas) → https://claude.ai/artifact/2ogxA8bHF4QXEhpqE6YQrd
+Fotogramas: en la app (0 hojas) → https://claude.ai/artifact/2ogxA8bHF4QXEhpqE6YQrd

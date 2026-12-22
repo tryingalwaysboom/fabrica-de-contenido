@@ -1,0 +1,1168 @@
+{
+ "id": "vmxylth7e11",
+ "url": "https://vm.tiktok.com/YGWaDuCEY/",
+ "tiktok_id": "7720042723268496679",
+ "titulo": "Si pasas horas imaginando escenas con música antes de dormir, esto tiene nombre. En psicología le llamamos ensoñación desadaptativa: una forma de usar",
+ "cuenta": "@psicologo_nicolassalcedo",
+ "duracion": 73.0,
+ "ancho": 1080,
+ "alto": 1920,
+ "frames": 245,
+ "paso": 0.3,
+ "hojas": [
+  {
+   "file": "hoja-01.jpg",
+   "desde": 0.0,
+   "hasta": 4.5
+  },
+  {
+   "file": "hoja-02.jpg",
+   "desde": 4.8,
+   "hasta": 9.3
+  },
+  {
+   "file": "hoja-03.jpg",
+   "desde": 9.6,
+   "hasta": 14.1
+  },
+  {
+   "file": "hoja-04.jpg",
+   "desde": 14.4,
+   "hasta": 18.9
+  },
+  {
+   "file": "hoja-05.jpg",
+   "desde": 19.2,
+   "hasta": 23.7
+  },
+  {
+   "file": "hoja-06.jpg",
+   "desde": 24.0,
+   "hasta": 28.5
+  },
+  {
+   "file": "hoja-07.jpg",
+   "desde": 28.8,
+   "hasta": 33.3
+  },
+  {
+   "file": "hoja-08.jpg",
+   "desde": 33.6,
+   "hasta": 38.1
+  },
+  {
+   "file": "hoja-09.jpg",
+   "desde": 38.4,
+   "hasta": 42.9
+  },
+  {
+   "file": "hoja-10.jpg",
+   "desde": 43.2,
+   "hasta": 47.7
+  },
+  {
+   "file": "hoja-11.jpg",
+   "desde": 48.0,
+   "hasta": 52.5
+  },
+  {
+   "file": "hoja-12.jpg",
+   "desde": 52.8,
+   "hasta": 57.3
+  },
+  {
+   "file": "hoja-13.jpg",
+   "desde": 57.6,
+   "hasta": 62.1
+  },
+  {
+   "file": "hoja-14.jpg",
+   "desde": 62.4,
+   "hasta": 66.9
+  },
+  {
+   "file": "hoja-15.jpg",
+   "desde": 67.2,
+   "hasta": 71.7
+  },
+  {
+   "file": "hoja-16.jpg",
+   "desde": 72.0,
+   "hasta": 73.2
+  }
+ ],
+ "portada": "portada.jpg",
+ "medidas": {
+  "cortes": [
+   11.42,
+   20.62,
+   35.38,
+   58.42,
+   67.88
+  ],
+  "n_cortes": 5,
+  "primer_corte_s": 11.42,
+  "cortes_por_10s": 0.68,
+  "plano_medio_s": 12.17,
+  "plano_mas_largo_s": 23.04,
+  "texto_pantalla": [
+   {
+    "desde": 0.0,
+    "hasta": 0.0,
+    "texto": "Las personas que",
+    "zona": "arriba"
+   },
+   {
+    "desde": 0.5,
+    "hasta": 0.5,
+    "texto": "Las personas que / pasan horas",
+    "zona": "arriba"
+   },
+   {
+    "desde": 1.0,
+    "hasta": 1.0,
+    "texto": "Laspersonas que / pasan horas",
+    "zona": "arriba"
+   },
+   {
+    "desde": 1.5,
+    "hasta": 1.5,
+    "texto": "construyendo",
+    "zona": "arriba"
+   },
+   {
+    "desde": 2.0,
+    "hasta": 2.0,
+    "texto": "construyendo / escenarios",
+    "zona": "arriba"
+   },
+   {
+    "desde": 2.5,
+    "hasta": 2.5,
+    "texto": "construyendo / escenarios falsos / 11",
+    "zona": "arriba"
+   },
+   {
+    "desde": 3.0,
+    "hasta": 3.0,
+    "texto": "mientras",
+    "zona": "arriba"
+   },
+   {
+    "desde": 3.5,
+    "hasta": 3.5,
+    "texto": "mientras escuchan / musica",
+    "zona": "arriba"
+   },
+   {
+    "desde": 4.0,
+    "hasta": 4.0,
+    "texto": "mientras escuchan / musica o",
+    "zona": "arriba"
+   },
+   {
+    "desde": 4.5,
+    "hasta": 4.5,
+    "texto": "antes",
+    "zona": "arriba"
+   },
+   {
+    "desde": 5.0,
+    "hasta": 5.5,
+    "texto": "antes de dormirse",
+    "zona": "arriba"
+   },
+   {
+    "desde": 6.0,
+    "hasta": 6.0,
+    "texto": "antes de dormirse / podrian",
+    "zona": "arriba"
+   },
+   {
+    "desde": 6.5,
+    "hasta": 6.5,
+    "texto": "estar viviendo",
+    "zona": "arriba"
+   },
+   {
+    "desde": 7.0,
+    "hasta": 7.0,
+    "texto": "estar viviendo un",
+    "zona": "arriba"
+   },
+   {
+    "desde": 7.5,
+    "hasta": 8.0,
+    "texto": "psicologico",
+    "zona": "arriba"
+   },
+   {
+    "desde": 8.5,
+    "hasta": 8.5,
+    "texto": "psicologico que / llamamos",
+    "zona": "arriba"
+   },
+   {
+    "desde": 9.0,
+    "hasta": 9.5,
+    "texto": "ensonacion",
+    "zona": "arriba"
+   },
+   {
+    "desde": 10.0,
+    "hasta": 11.0,
+    "texto": "ensonacion / desadaptativa.",
+    "zona": "arriba"
+   },
+   {
+    "desde": 11.5,
+    "hasta": 11.5,
+    "texto": "No es lo",
+    "zona": "arriba"
+   },
+   {
+    "desde": 12.0,
+    "hasta": 12.0,
+    "texto": "No es lo mismo que / sona / Que ganas de playa...",
+    "zona": "arriba"
+   },
+   {
+    "desde": 12.5,
+    "hasta": 12.5,
+    "texto": "despierto / Que ganas de playa...",
+    "zona": "arriba"
+   },
+   {
+    "desde": 13.0,
+    "hasta": 13.0,
+    "texto": "despierto de vez / Que ganas de playa...",
+    "zona": "arriba"
+   },
+   {
+    "desde": 13.5,
+    "hasta": 13.5,
+    "texto": "despierto devez en / cuando.",
+    "zona": "arriba"
+   },
+   {
+    "desde": 14.0,
+    "hasta": 14.0,
+    "texto": "Es",
+    "zona": "arriba"
+   },
+   {
+    "desde": 14.5,
+    "hasta": 14.5,
+    "texto": "Es un mecanismo",
+    "zona": "arriba"
+   },
+   {
+    "desde": 15.0,
+    "hasta": 15.5,
+    "texto": "afrontamiento",
+    "zona": "arriba"
+   },
+   {
+    "desde": 16.0,
+    "hasta": 16.0,
+    "texto": "afrontamiento que usa / la",
+    "zona": "arriba"
+   },
+   {
+    "desde": 16.5,
+    "hasta": 16.5,
+    "texto": "imaginacion",
+    "zona": "arriba"
+   },
+   {
+    "desde": 17.0,
+    "hasta": 17.0,
+    "texto": "imaginacion para",
+    "zona": "arriba"
+   },
+   {
+    "desde": 17.5,
+    "hasta": 17.5,
+    "texto": "imaginacion para crear / un",
+    "zona": "arriba"
+   },
+   {
+    "desde": 18.0,
+    "hasta": 18.0,
+    "texto": "lugar donde",
+    "zona": "arriba"
+   },
+   {
+    "desde": 18.5,
+    "hasta": 18.5,
+    "texto": "lugar donde el corazon",
+    "zona": "arriba"
+   },
+   {
+    "desde": 19.0,
+    "hasta": 19.0,
+    "texto": "siente",
+    "zona": "arriba"
+   },
+   {
+    "desde": 19.5,
+    "hasta": 19.5,
+    "texto": "siente mas",
+    "zona": "arriba"
+   },
+   {
+    "desde": 20.0,
+    "hasta": 20.0,
+    "texto": "siente mas feliz.",
+    "zona": "arriba"
+   },
+   {
+    "desde": 20.5,
+    "hasta": 20.5,
+    "texto": "Una / Trabajo / Manana entrasalas7",
+    "zona": "centro"
+   },
+   {
+    "desde": 21.0,
+    "hasta": 21.0,
+    "texto": "Una forma de escapar / Trabajo / Mananaentrasalas7 / Casero / Estemessubeelalquiler",
+    "zona": "centro"
+   },
+   {
+    "desde": 21.5,
+    "hasta": 21.5,
+    "texto": "Una forma de escapar / de / Trabajo / Mananaentrasalas7 / Casero / Estemessubeelalquiler",
+    "zona": "centro"
+   },
+   {
+    "desde": 22.0,
+    "hasta": 22.0,
+    "texto": "realidad / Trabajo / Mananaentrasalas7 / Casero / Estemessubeel alquiler / Mama / Llamame cuandopuedas",
+    "zona": "abajo"
+   },
+   {
+    "desde": 22.5,
+    "hasta": 22.5,
+    "texto": "realidad impredecible / Trabajo / Manana entrasalas7 / Casero / Estemessubeel alquiler / Mama / Llamame cuandopuedas",
+    "zona": "abajo"
+   },
+   {
+    "desde": 23.0,
+    "hasta": 23.0,
+    "texto": "realidad impredecible / Trabajo / Casero / Este mes sube el alquiler / Mama / Llamame cuando puedas",
+    "zona": "abajo"
+   },
+   {
+    "desde": 23.5,
+    "hasta": 23.5,
+    "texto": "realidad impredecible 0 / que",
+    "zona": "arriba"
+   },
+   {
+    "desde": 24.0,
+    "hasta": 24.5,
+    "texto": "les llena.",
+    "zona": "arriba"
+   },
+   {
+    "desde": 25.0,
+    "hasta": 25.0,
+    "texto": "Pueden pasar",
+    "zona": "arriba"
+   },
+   {
+    "desde": 25.5,
+    "hasta": 25.5,
+    "texto": "Pueden pasar un viaje",
+    "zona": "arriba"
+   },
+   {
+    "desde": 26.0,
+    "hasta": 26.0,
+    "texto": "Pueden pasar un viaje / entero",
+    "zona": "arriba"
+   },
+   {
+    "desde": 26.5,
+    "hasta": 26.5,
+    "texto": "mirando por",
+    "zona": "arriba"
+   },
+   {
+    "desde": 27.0,
+    "hasta": 27.5,
+    "texto": "mirando por la / ventana,",
+    "zona": "arriba"
+   },
+   {
+    "desde": 28.0,
+    "hasta": 28.0,
+    "texto": "imaginandose",
+    "zona": "arriba"
+   },
+   {
+    "desde": 28.5,
+    "hasta": 28.5,
+    "texto": "imaginandose una vida",
+    "zona": "arriba"
+   },
+   {
+    "desde": 29.0,
+    "hasta": 29.0,
+    "texto": "se",
+    "zona": "arriba"
+   },
+   {
+    "desde": 29.5,
+    "hasta": 29.5,
+    "texto": "se parece",
+    "zona": "arriba"
+   },
+   {
+    "desde": 30.0,
+    "hasta": 30.0,
+    "texto": "se parece en nada a",
+    "zona": "arriba"
+   },
+   {
+    "desde": 30.5,
+    "hasta": 30.5,
+    "texto": "suya.",
+    "zona": "arriba"
+   },
+   {
+    "desde": 31.0,
+    "hasta": 31.0,
+    "texto": "Algunos / 23:10",
+    "zona": "centro"
+   },
+   {
+    "desde": 31.5,
+    "hasta": 31.5,
+    "texto": "Algunos / 23:15",
+    "zona": "centro"
+   },
+   {
+    "desde": 32.0,
+    "hasta": 32.0,
+    "texto": "Algunos incluso / 23:41",
+    "zona": "centro"
+   },
+   {
+    "desde": 32.5,
+    "hasta": 32.5,
+    "texto": "Algunos incluso / caminan / 00:21",
+    "zona": "arriba"
+   },
+   {
+    "desde": 33.0,
+    "hasta": 33.0,
+    "texto": "lado / 01:10",
+    "zona": "centro"
+   },
+   {
+    "desde": 33.5,
+    "hasta": 33.5,
+    "texto": "lado a otro de / 02:00",
+    "zona": "centro"
+   },
+   {
+    "desde": 34.0,
+    "hasta": 34.0,
+    "texto": "lado a otro de su / cuarto / 02:46",
+    "zona": "arriba"
+   },
+   {
+    "desde": 34.5,
+    "hasta": 34.5,
+    "texto": "durante / 03:21",
+    "zona": "centro"
+   },
+   {
+    "desde": 35.0,
+    "hasta": 35.0,
+    "texto": "durante horas. / 03:39",
+    "zona": "centro"
+   },
+   {
+    "desde": 35.5,
+    "hasta": 35.5,
+    "texto": "Pueden repetir / Nuestra cancion / Enbucle",
+    "zona": "centro"
+   },
+   {
+    "desde": 36.0,
+    "hasta": 36.0,
+    "texto": "Pueden repetir la / Nuestra cancion / Enbucle",
+    "zona": "centro"
+   },
+   {
+    "desde": 36.5,
+    "hasta": 36.5,
+    "texto": "cancion / Nuestra cancion / Enbucle",
+    "zona": "centro"
+   },
+   {
+    "desde": 37.0,
+    "hasta": 37.0,
+    "texto": "cancion una / Nuestra cancion / Enbucle",
+    "zona": "centro"
+   },
+   {
+    "desde": 37.5,
+    "hasta": 37.5,
+    "texto": "cancion una y otra / Nuestra cancion / Enbucle",
+    "zona": "centro"
+   },
+   {
+    "desde": 38.0,
+    "hasta": 38.0,
+    "texto": "cancion una y otra vez, / Nuestra cancion / Enbucle",
+    "zona": "centro"
+   },
+   {
+    "desde": 38.5,
+    "hasta": 38.5,
+    "texto": "vez / Nuestra cancion / Enbucle",
+    "zona": "centro"
+   },
+   {
+    "desde": 39.0,
+    "hasta": 39.0,
+    "texto": "vez que quieren / cambiar / Nuestra cancion / Enbucle",
+    "zona": "centro"
+   },
+   {
+    "desde": 39.5,
+    "hasta": 39.5,
+    "texto": "vez que quieren / cambiar como / Nuestra cancion / Enbucle",
+    "zona": "centro"
+   },
+   {
+    "desde": 40.0,
+    "hasta": 40.0,
+    "texto": "sigue la / Nuestra cancion / Enbucle",
+    "zona": "centro"
+   },
+   {
+    "desde": 40.5,
+    "hasta": 40.5,
+    "texto": "sigue la escena en su / Nuestra cancion / Enbucle",
+    "zona": "centro"
+   },
+   {
+    "desde": 41.0,
+    "hasta": 41.0,
+    "texto": "sigue la escena en su / cabeza. / Nuestra cancion / Enbucle",
+    "zona": "centro"
+   },
+   {
+    "desde": 41.5,
+    "hasta": 41.5,
+    "texto": "Para / Dani / Estasbien? / Hablamos? / Solo quiero entender quepaso",
+    "zona": "centro"
+   },
+   {
+    "desde": 42.0,
+    "hasta": 42.0,
+    "texto": "Para algunos, / Dani / Estasbien? / Hablamos? / Solo quiero entenderquepaso",
+    "zona": "centro"
+   },
+   {
+    "desde": 42.5,
+    "hasta": 42.5,
+    "texto": "Para algunos, es una / Dani / Estas bien? / Hablamos? / Solo quiero entender que paso",
+    "zona": "centro"
+   },
+   {
+    "desde": 43.0,
+    "hasta": 43.0,
+    "texto": "Para algunos, es una / forma de / Dani / Estasbien? / Hablamos? / Solo quiero entender que paso / Lo siento",
+    "zona": "centro"
+   },
+   {
+    "desde": 43.5,
+    "hasta": 43.5,
+    "texto": "vivir el cierre / Dani / Estasbien? / Hablamos? / Solo quiero entender quepaso / Lo siento",
+    "zona": "centro"
+   },
+   {
+    "desde": 44.0,
+    "hasta": 44.0,
+    "texto": "vivir el cierre que / Dani / Estasbien? / Hablamos? / Solo quiero entender quepaso / Lo siento",
+    "zona": "centro"
+   },
+   {
+    "desde": 44.5,
+    "hasta": 44.5,
+    "texto": "recibieron. / Dani / Estasbien? / Hablamos? / Solo quiero entender que paso",
+    "zona": "centro"
+   },
+   {
+    "desde": 45.0,
+    "hasta": 45.0,
+    "texto": "recibieron. / Dani / Estasbien? / Hablamos? / Solo quiero entender quepaso",
+    "zona": "centro"
+   },
+   {
+    "desde": 45.5,
+    "hasta": 45.5,
+    "texto": "recibieron. / Dani / stasbien? / Hablamos? / Solo quiero entender que paso",
+    "zona": "centro"
+   },
+   {
+    "desde": 46.0,
+    "hasta": 46.0,
+    "texto": "Para otros,",
+    "zona": "arriba"
+   },
+   {
+    "desde": 46.5,
+    "hasta": 46.5,
+    "texto": "Para otros, es",
+    "zona": "arriba"
+   },
+   {
+    "desde": 47.0,
+    "hasta": 47.0,
+    "texto": "Para otros, es un / sustituto",
+    "zona": "arriba"
+   },
+   {
+    "desde": 47.5,
+    "hasta": 47.5,
+    "texto": "del carino",
+    "zona": "arriba"
+   },
+   {
+    "desde": 48.0,
+    "hasta": 48.0,
+    "texto": "del carino y la",
+    "zona": "arriba"
+   },
+   {
+    "desde": 48.5,
+    "hasta": 48.5,
+    "texto": "del carino y la / intimidad",
+    "zona": "arriba"
+   },
+   {
+    "desde": 49.0,
+    "hasta": 49.0,
+    "texto": "les han",
+    "zona": "arriba"
+   },
+   {
+    "desde": 49.5,
+    "hasta": 49.5,
+    "texto": "les han faltado en",
+    "zona": "arriba"
+   },
+   {
+    "desde": 50.0,
+    "hasta": 50.0,
+    "texto": "real.",
+    "zona": "arriba"
+   },
+   {
+    "desde": 50.5,
+    "hasta": 50.5,
+    "texto": "Con",
+    "zona": "arriba"
+   },
+   {
+    "desde": 51.0,
+    "hasta": 51.0,
+    "texto": "Con el tiempo,",
+    "zona": "arriba"
+   },
+   {
+    "desde": 51.5,
+    "hasta": 51.5,
+    "texto": "Con el tiempo, pueden",
+    "zona": "arriba"
+   },
+   {
+    "desde": 52.0,
+    "hasta": 52.0,
+    "texto": "estar",
+    "zona": "arriba"
+   },
+   {
+    "desde": 52.5,
+    "hasta": 52.5,
+    "texto": "estar tan metidos",
+    "zona": "arriba"
+   },
+   {
+    "desde": 53.0,
+    "hasta": 53.0,
+    "texto": "estar tan metidos en / sns",
+    "zona": "arriba"
+   },
+   {
+    "desde": 53.5,
+    "hasta": 53.5,
+    "texto": "estar tan metidos en / sus vidas",
+    "zona": "arriba"
+   },
+   {
+    "desde": 54.0,
+    "hasta": 54.0,
+    "texto": "imaginarias",
+    "zona": "arriba"
+   },
+   {
+    "desde": 54.5,
+    "hasta": 54.5,
+    "texto": "imaginarias que pasan",
+    "zona": "arriba"
+   },
+   {
+    "desde": 55.0,
+    "hasta": 55.0,
+    "texto": "imaginarias que pasan / deprisa",
+    "zona": "arriba"
+   },
+   {
+    "desde": 55.5,
+    "hasta": 55.5,
+    "texto": "por sus",
+    "zona": "arriba"
+   },
+   {
+    "desde": 56.0,
+    "hasta": 56.0,
+    "texto": "por sus experiencias",
+    "zona": "arriba"
+   },
+   {
+    "desde": 56.5,
+    "hasta": 56.5,
+    "texto": "por sus experiencias / reales",
+    "zona": "arriba"
+   },
+   {
+    "desde": 57.0,
+    "hasta": 57.0,
+    "texto": "solo",
+    "zona": "arriba"
+   },
+   {
+    "desde": 57.5,
+    "hasta": 57.5,
+    "texto": "solo para volver",
+    "zona": "arriba"
+   },
+   {
+    "desde": 58.0,
+    "hasta": 58.0,
+    "texto": "solo para volver a ellas.",
+    "zona": "arriba"
+   },
+   {
+    "desde": 58.5,
+    "hasta": 58.5,
+    "texto": "cuando",
+    "zona": "arriba"
+   },
+   {
+    "desde": 59.0,
+    "hasta": 59.0,
+    "texto": "cuando se quitan los",
+    "zona": "arriba"
+   },
+   {
+    "desde": 59.5,
+    "hasta": 60.0,
+    "texto": "audifonos,",
+    "zona": "arriba"
+   },
+   {
+    "desde": 60.5,
+    "hasta": 60.5,
+    "texto": "audifonos,recuerdan",
+    "zona": "arriba"
+   },
+   {
+    "desde": 61.0,
+    "hasta": 61.0,
+    "texto": "audifonos,recuerdan / que esos",
+    "zona": "arriba"
+   },
+   {
+    "desde": 61.5,
+    "hasta": 61.5,
+    "texto": "momentos que",
+    "zona": "arriba"
+   },
+   {
+    "desde": 62.0,
+    "hasta": 62.0,
+    "texto": "momentos que / pasaron",
+    "zona": "arriba"
+   },
+   {
+    "desde": 62.5,
+    "hasta": 63.0,
+    "texto": "imaginando",
+    "zona": "arriba"
+   },
+   {
+    "desde": 63.5,
+    "hasta": 63.5,
+    "texto": "imaginando nunca",
+    "zona": "arriba"
+   },
+   {
+    "desde": 64.0,
+    "hasta": 64.5,
+    "texto": "imaginando nunca / ocurrieron.",
+    "zona": "arriba"
+   },
+   {
+    "desde": 65.0,
+    "hasta": 65.0,
+    "texto": "Pero no",
+    "zona": "arriba"
+   },
+   {
+    "desde": 65.5,
+    "hasta": 65.5,
+    "texto": "Pero no esel mundo",
+    "zona": "arriba"
+   },
+   {
+    "desde": 66.0,
+    "hasta": 66.0,
+    "texto": "Pero noesel mundo / imaginario",
+    "zona": "arriba"
+   },
+   {
+    "desde": 66.5,
+    "hasta": 66.5,
+    "texto": "lo que mas",
+    "zona": "arriba"
+   },
+   {
+    "desde": 67.0,
+    "hasta": 67.5,
+    "texto": "lo que mas extranan.",
+    "zona": "arriba"
+   },
+   {
+    "desde": 68.0,
+    "hasta": 68.0,
+    "texto": "Es la persona",
+    "zona": "arriba"
+   },
+   {
+    "desde": 68.5,
+    "hasta": 68.5,
+    "texto": "Es la persona que",
+    "zona": "arriba"
+   },
+   {
+    "desde": 69.0,
+    "hasta": 69.0,
+    "texto": "Es la persona que por / fin",
+    "zona": "arriba"
+   },
+   {
+    "desde": 69.5,
+    "hasta": 69.5,
+    "texto": "pueden",
+    "zona": "arriba"
+   },
+   {
+    "desde": 70.0,
+    "hasta": 70.0,
+    "texto": "pueden ser cuando",
+    "zona": "arriba"
+   },
+   {
+    "desde": 70.5,
+    "hasta": 71.0,
+    "texto": "pueden ser cuando / estan en él.",
+    "zona": "arriba"
+   },
+   {
+    "desde": 71.5,
+    "hasta": 71.5,
+    "texto": "Espero",
+    "zona": "arriba"
+   },
+   {
+    "desde": 72.0,
+    "hasta": 73.0,
+    "texto": "Espero que te ayude.",
+    "zona": "arriba"
+   }
+  ],
+  "primer_texto_s": 0.0,
+  "texto_gancho": "Las personas que | Las personas que / pasan horas | Laspersonas que / pasan horas | construyendo | construyendo / escenarios | construyendo / escenarios falsos / 11",
+  "palabras_texto_gancho": 19,
+  "pct_tiempo_con_texto": 100,
+  "habla": {
+   "hay_voz": true,
+   "primera_palabra_s": 0.0,
+   "palabras": 222,
+   "palabras_por_seg": 3.04,
+   "palabras_por_seg_hablando": 3.35,
+   "palabras_primeros_3s": 8,
+   "frase_primeros_3s": "Las personas que pasan horas construyendo escenarios falsos"
+  },
+  "volumen": {
+   "integrado_lufs": -20.3,
+   "por_segundo": [
+    -50.2,
+    -19.2,
+    -19.3,
+    -23.6,
+    -21.0,
+    -19.4,
+    -22.1,
+    -19.2,
+    -20.8,
+    -20.4,
+    -23.3,
+    -30.4,
+    -18.8,
+    -21.1,
+    -32.9,
+    -19.0,
+    -20.1,
+    -19.7,
+    -20.3,
+    -22.2,
+    -31.6,
+    -18.6,
+    -19.3,
+    -21.4,
+    -29.8,
+    -18.9,
+    -18.5,
+    -21.7,
+    -19.1,
+    -21.4,
+    -23.8,
+    -31.8,
+    -19.0,
+    -18.4,
+    -22.1,
+    -23.9,
+    -19.1,
+    -19.2,
+    -22.3,
+    -20.0,
+    -20.9,
+    -39.7,
+    -20.5,
+    -18.5,
+    -20.6,
+    -35.0,
+    -23.0,
+    -20.6,
+    -19.8,
+    -21.9,
+    -25.6,
+    -19.4,
+    -19.9,
+    -19.7,
+    -22.0,
+    -20.9,
+    -20.8,
+    -21.2,
+    -25.1,
+    -20.4,
+    -24.2,
+    -20.9,
+    -21.0,
+    -21.5,
+    -32.8,
+    -22.1,
+    -19.9,
+    -36.4,
+    -21.0,
+    -21.8,
+    -26.1,
+    -44.2,
+    -42.3,
+    -84.5
+   ],
+   "silencios": [
+    {
+     "desde": 11.0,
+     "hasta": 11.4
+    },
+    {
+     "desde": 13.7,
+     "hasta": 14.3
+    },
+    {
+     "desde": 20.3,
+     "hasta": 20.8
+    },
+    {
+     "desde": 24.4,
+     "hasta": 25.0
+    },
+    {
+     "desde": 30.8,
+     "hasta": 31.4
+    },
+    {
+     "desde": 41.2,
+     "hasta": 41.8
+    },
+    {
+     "desde": 45.3,
+     "hasta": 45.9
+    },
+    {
+     "desde": 64.5,
+     "hasta": 65.1
+    },
+    {
+     "desde": 67.3,
+     "hasta": 67.9
+    },
+    {
+     "desde": 70.7,
+     "hasta": 71.5
+    },
+    {
+     "desde": 72.3,
+     "hasta": 73.4
+    }
+   ]
+  }
+ },
+ "m": {
+  "vistas": 11400000,
+  "likes": 1900000,
+  "coment": 21000,
+  "compart": 98100,
+  "guard": 282308
+ },
+ "audio": {
+  "url": "https://vm.tiktok.com/YGWaDuCEY/",
+  "idioma": "es",
+  "modelo": "small",
+  "texto": "Las personas que pasan horas construyendo escenarios falsos mientras escuchan música o antes de dormirse podrían estar viviendo un fenómeno psicológico que llamamos ensoñación desadaptativa. No es lo mismo que soñar despierto de vez en cuando. Es un mecanismo de afrontamiento que usa la imaginación para crear un lugar donde el corazón se siente más feliz. Una forma de escapar de una realidad impredecible o que no les llena. Pueden pasar un viaje entero mirando por la ventana, imaginándose una vida que no se parece en nada a la suya. Algunos incluso caminan de un lado a otro de su cuarto durante horas. Pueden repetir la misma canción una y otra vez, cada vez que quieren cambiar cómo sigue la escena en su cabeza. Para algunos es una forma de vivir el cierre que nunca recibieron. Para otros es un sustituto del cariño y la intimidad que les han faltado en la vida real. Con el tiempo pueden llegar a estar tan metidos en sus vidas imaginarias que pasan de prisa por sus experiencias reales solo para volver a ellas. Y cuando se quitan los audífonos recuerdan que esos momentos que pasaron horas imaginando nunca ocurrieron. Pero no es el mundo imaginario lo que más extraña, es la persona que por fin pueden ser cuando están en él. Espero que te ayude.",
+  "segmentos": [
+   {
+    "inicio": 0.0,
+    "fin": 4.8,
+    "texto": "Las personas que pasan horas construyendo escenarios falsos mientras escuchan música o"
+   },
+   {
+    "inicio": 4.8,
+    "fin": 10.0,
+    "texto": "antes de dormirse podrían estar viviendo un fenómeno psicológico que llamamos ensoñación"
+   },
+   {
+    "inicio": 10.0,
+    "fin": 10.9,
+    "texto": "desadaptativa."
+   },
+   {
+    "inicio": 11.4,
+    "fin": 13.7,
+    "texto": "No es lo mismo que soñar despierto de vez en cuando."
+   },
+   {
+    "inicio": 14.2,
+    "fin": 18.3,
+    "texto": "Es un mecanismo de afrontamiento que usa la imaginación para crear un lugar donde"
+   },
+   {
+    "inicio": 18.3,
+    "fin": 20.1,
+    "texto": "el corazón se siente más feliz."
+   },
+   {
+    "inicio": 20.7,
+    "fin": 24.4,
+    "texto": "Una forma de escapar de una realidad impredecible o que no les llena."
+   },
+   {
+    "inicio": 24.9,
+    "fin": 28.8,
+    "texto": "Pueden pasar un viaje entero mirando por la ventana, imaginándose una vida"
+   },
+   {
+    "inicio": 28.8,
+    "fin": 30.8,
+    "texto": "que no se parece en nada a la suya."
+   },
+   {
+    "inicio": 31.4,
+    "fin": 35.1,
+    "texto": "Algunos incluso caminan de un lado a otro de su cuarto durante horas."
+   },
+   {
+    "inicio": 35.5,
+    "fin": 40.2,
+    "texto": "Pueden repetir la misma canción una y otra vez, cada vez que quieren cambiar cómo sigue"
+   },
+   {
+    "inicio": 40.2,
+    "fin": 41.1,
+    "texto": "la escena en su cabeza."
+   },
+   {
+    "inicio": 41.7,
+    "fin": 45.3,
+    "texto": "Para algunos es una forma de vivir el cierre que nunca recibieron."
+   },
+   {
+    "inicio": 45.8,
+    "fin": 50.0,
+    "texto": "Para otros es un sustituto del cariño y la intimidad que les han faltado en la"
+   },
+   {
+    "inicio": 50.0,
+    "fin": 50.4,
+    "texto": "vida real."
+   },
+   {
+    "inicio": 50.7,
+    "fin": 55.5,
+    "texto": "Con el tiempo pueden llegar a estar tan metidos en sus vidas imaginarias que pasan de prisa"
+   },
+   {
+    "inicio": 55.5,
+    "fin": 58.3,
+    "texto": "por sus experiencias reales solo para volver a ellas."
+   },
+   {
+    "inicio": 58.3,
+    "fin": 63.4,
+    "texto": "Y cuando se quitan los audífonos recuerdan que esos momentos que pasaron horas imaginando"
+   },
+   {
+    "inicio": 63.4,
+    "fin": 64.9,
+    "texto": "nunca ocurrieron."
+   },
+   {
+    "inicio": 64.9,
+    "fin": 69.6,
+    "texto": "Pero no es el mundo imaginario lo que más extraña, es la persona que por fin pueden"
+   },
+   {
+    "inicio": 69.6,
+    "fin": 70.8,
+    "texto": "ser cuando están en él."
+   },
+   {
+    "inicio": 71.5,
+    "fin": 72.3,
+    "texto": "Espero que te ayude."
+   }
+  ],
+  "descripcion": "Si pasas horas imaginando escenas con música antes de dormir, esto tiene nombre. En psicología le llamamos ensoñación desadaptativa: una forma de usar la imaginación para escapar de una realidad que duele o que no llena, y que con el tiempo puede alejarte de tu vida real. Lo que más se extraña no es el mundo imaginario, sino la persona que uno puede ser dentro de él.",
+  "musica": "original sound – Psicólogo Nicolás Salcedo 🧠"
+ }
+}

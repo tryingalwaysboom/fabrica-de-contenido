@@ -1,0 +1,4691 @@
+{
+ "cortes": [
+  2.47,
+  4.23,
+  8.13,
+  8.83,
+  10.53,
+  13.17,
+  16.1,
+  21.3,
+  23.73,
+  27.73,
+  35.2,
+  40.33,
+  45.77,
+  50.07,
+  51.53,
+  54.6,
+  57.57,
+  60.03,
+  62.53,
+  65.0,
+  69.33,
+  72.9,
+  76.9,
+  78.7,
+  80.67,
+  83.97,
+  87.2,
+  91.8,
+  95.27,
+  106.3,
+  116.83,
+  118.63,
+  120.6,
+  121.8,
+  126.3,
+  138.33,
+  141.63,
+  145.8,
+  147.53,
+  148.77,
+  151.1,
+  153.1,
+  157.2,
+  160.4,
+  165.37,
+  167.83,
+  168.63,
+  173.73,
+  180.97,
+  183.53,
+  190.23,
+  196.07,
+  198.17,
+  202.57,
+  206.83,
+  209.63,
+  213.87,
+  215.93,
+  218.0,
+  219.27,
+  221.67,
+  227.6,
+  233.73,
+  239.23,
+  242.67,
+  246.2,
+  250.53,
+  252.7,
+  256.0,
+  259.9,
+  262.03,
+  263.97,
+  267.3,
+  276.67,
+  277.87,
+  278.87,
+  280.13,
+  281.13,
+  288.1,
+  293.73,
+  298.93,
+  301.17,
+  304.17,
+  307.57,
+  311.3,
+  313.17,
+  317.13,
+  320.4,
+  322.2,
+  324.07,
+  326.53,
+  327.5,
+  328.2,
+  329.23,
+  331.53,
+  336.43,
+  338.67,
+  341.4,
+  343.93,
+  350.47,
+  355.07,
+  356.9,
+  361.3,
+  363.17,
+  365.7,
+  370.97,
+  376.17,
+  377.07,
+  378.93
+ ],
+ "n_cortes": 109,
+ "primer_corte_s": 2.47,
+ "cortes_por_10s": 2.86,
+ "plano_medio_s": 3.46,
+ "plano_mas_largo_s": 12.03,
+ "texto_pantalla": [
+  {
+   "desde": 0.0,
+   "hasta": 0.0,
+   "texto": "SABiAS QUE",
+   "zona": "abajo"
+  },
+  {
+   "desde": 0.5,
+   "hasta": 0.5,
+   "texto": "UN SOLDADO",
+   "zona": "abajo"
+  },
+  {
+   "desde": 1.0,
+   "hasta": 1.5,
+   "texto": "DEL NORTE",
+   "zona": "abajo"
+  },
+  {
+   "desde": 2.0,
+   "hasta": 2.0,
+   "texto": "CRUZO CORRIENDO",
+   "zona": "abajo"
+  },
+  {
+   "desde": 2.5,
+   "hasta": 2.5,
+   "texto": "LA FRONTERA / LA FRONTERA",
+   "zona": "centro"
+  },
+  {
+   "desde": 3.0,
+   "hasta": 3.0,
+   "texto": "LA FRONTERA MAS / VIGILADA DEL MUND / M&SVIGILADA",
+   "zona": "centro"
+  },
+  {
+   "desde": 3.5,
+   "hasta": 3.5,
+   "texto": "LA FRONTERA MAS / VIGILADADELMUNDO / DELMUNDO",
+   "zona": "centro"
+  },
+  {
+   "desde": 4.0,
+   "hasta": 4.0,
+   "texto": "MIENTRAS",
+   "zona": "abajo"
+  },
+  {
+   "desde": 4.5,
+   "hasta": 4.5,
+   "texto": "SUS PROPIOS",
+   "zona": "abajo"
+  },
+  {
+   "desde": 5.0,
+   "hasta": 5.0,
+   "texto": "COMPAnEROS",
+   "zona": "abajo"
+  },
+  {
+   "desde": 5.5,
+   "hasta": 5.5,
+   "texto": "LE DISPARABAN",
+   "zona": "abajo"
+  },
+  {
+   "desde": 6.0,
+   "hasta": 6.0,
+   "texto": "PORLA ESPALDA",
+   "zona": "abajo"
+  },
+  {
+   "desde": 6.5,
+   "hasta": 6.5,
+   "texto": "LE DISPARARON",
+   "zona": "abajo"
+  },
+  {
+   "desde": 7.0,
+   "hasta": 7.0,
+   "texto": "CUARENTABALAS",
+   "zona": "abajo"
+  },
+  {
+   "desde": 7.5,
+   "hasta": 7.5,
+   "texto": "40 / CUARENTABALAS",
+   "zona": "centro"
+  },
+  {
+   "desde": 8.0,
+   "hasta": 8.0,
+   "texto": "CINCO LE DIERON",
+   "zona": "abajo"
+  },
+  {
+   "desde": 8.5,
+   "hasta": 8.5,
+   "texto": "LE DIERON / CINCO LE DIERON",
+   "zona": "centro"
+  },
+  {
+   "desde": 9.0,
+   "hasta": 9.0,
+   "texto": "E DIERO / Y AuN ASi",
+   "zona": "centro"
+  },
+  {
+   "desde": 9.5,
+   "hasta": 9.5,
+   "texto": "SIGUI6",
+   "zona": "abajo"
+  },
+  {
+   "desde": 10.0,
+   "hasta": 10.0,
+   "texto": "CORRIENDO",
+   "zona": "abajo"
+  },
+  {
+   "desde": 10.5,
+   "hasta": 10.5,
+   "texto": "PERO LO MS",
+   "zona": "abajo"
+  },
+  {
+   "desde": 11.0,
+   "hasta": 11.0,
+   "texto": "RARO",
+   "zona": "abajo"
+  },
+  {
+   "desde": 11.5,
+   "hasta": 11.5,
+   "texto": "DE ESTA HISTORIA",
+   "zona": "abajo"
+  },
+  {
+   "desde": 12.0,
+   "hasta": 12.0,
+   "texto": "NO ES CoMO",
+   "zona": "abajo"
+  },
+  {
+   "desde": 12.5,
+   "hasta": 12.5,
+   "texto": "LOGRO CRUZAR",
+   "zona": "abajo"
+  },
+  {
+   "desde": 13.0,
+   "hasta": 13.0,
+   "texto": "LOGR6 CRUZAR",
+   "zona": "abajo"
+  },
+  {
+   "desde": 13.5,
+   "hasta": 13.5,
+   "texto": "ES QUE ESA",
+   "zona": "abajo"
+  },
+  {
+   "desde": 14.0,
+   "hasta": 14.0,
+   "texto": "MArANA éL",
+   "zona": "abajo"
+  },
+  {
+   "desde": 14.5,
+   "hasta": 14.5,
+   "texto": "NO TENA NINGUN",
+   "zona": "abajo"
+  },
+  {
+   "desde": 15.0,
+   "hasta": 15.0,
+   "texto": "NO TENIA NINGIN",
+   "zona": "abajo"
+  },
+  {
+   "desde": 15.5,
+   "hasta": 15.5,
+   "texto": "POR QUE CORRIO? / DEESCAPARSE",
+   "zona": "centro"
+  },
+  {
+   "desde": 16.0,
+   "hasta": 16.0,
+   "texto": "HR128 / CUANDO LOS",
+   "zona": "centro"
+  },
+  {
+   "desde": 16.5,
+   "hasta": 16.5,
+   "texto": "HR128 / MeDICOS DELSUR",
+   "zona": "centro"
+  },
+  {
+   "desde": 17.0,
+   "hasta": 17.0,
+   "texto": "LO ABRIERON",
+   "zona": "abajo"
+  },
+  {
+   "desde": 17.5,
+   "hasta": 17.5,
+   "texto": "ENELQUIROFANO",
+   "zona": "abajo"
+  },
+  {
+   "desde": 18.0,
+   "hasta": 18.0,
+   "texto": "LO",
+   "zona": "abajo"
+  },
+  {
+   "desde": 18.5,
+   "hasta": 18.5,
+   "texto": "QUEENCONTRARON",
+   "zona": "abajo"
+  },
+  {
+   "desde": 19.0,
+   "hasta": 19.5,
+   "texto": "QUE HABiA DENTRO? / DE SU CUERPO",
+   "zona": "centro"
+  },
+  {
+   "desde": 20.0,
+   "hasta": 20.0,
+   "texto": "QUE HABiA DENTRO? / DEJ6EN SHOCK",
+   "zona": "centro"
+  },
+  {
+   "desde": 20.5,
+   "hasta": 20.5,
+   "texto": "QUE HABiA DENTRO? / A TODO UN",
+   "zona": "centro"
+  },
+  {
+   "desde": 21.0,
+   "hasta": 21.0,
+   "texto": "PAiS",
+   "zona": "abajo"
+  },
+  {
+   "desde": 21.5,
+   "hasta": 21.5,
+   "texto": "ESTA ES",
+   "zona": "abajo"
+  },
+  {
+   "desde": 22.0,
+   "hasta": 22.0,
+   "texto": "LA HISTORIA REAL",
+   "zona": "abajo"
+  },
+  {
+   "desde": 22.5,
+   "hasta": 22.5,
+   "texto": "DE OH CHUNG",
+   "zona": "abajo"
+  },
+  {
+   "desde": 23.0,
+   "hasta": 23.0,
+   "texto": "OH CHONG / SONG / DE OH CHUNG",
+   "zona": "centro"
+  },
+  {
+   "desde": 23.5,
+   "hasta": 23.5,
+   "texto": "SONG",
+   "zona": "abajo"
+  },
+  {
+   "desde": 24.0,
+   "hasta": 24.0,
+   "texto": "COREA DELNORTE / COREA DEL SUR / COREA",
+   "zona": "centro"
+  },
+  {
+   "desde": 24.5,
+   "hasta": 24.5,
+   "texto": "COREA DELNORTE / Pionyang / eu / COREA DEL SUR / ESTa PARTIDA",
+   "zona": "centro"
+  },
+  {
+   "desde": 25.0,
+   "hasta": 25.5,
+   "texto": "COREA DELNORTE / Pionyang / Seul / COREA DEL SUR / DESDE UNA GUERRA",
+   "zona": "centro"
+  },
+  {
+   "desde": 26.0,
+   "hasta": 26.0,
+   "texto": "COREA DELNORTE / Pionyang / Seul / COREA DEL SUR / QUEOFICIALMENTE",
+   "zona": "centro"
+  },
+  {
+   "desde": 26.5,
+   "hasta": 26.5,
+   "texto": "COREA DEL NORTE / Pionyang / Seul / COREA DELSUR / QUEOFICIALMENTE",
+   "zona": "centro"
+  },
+  {
+   "desde": 27.0,
+   "hasta": 27.0,
+   "texto": "LA GUERRA NUNCA / COREA DELNORTE / Pionyang / Seul / COREA DEL SUR / NUNCATERMIN",
+   "zona": "centro"
+  },
+  {
+   "desde": 27.5,
+   "hasta": 27.5,
+   "texto": "ENTREELNORTE",
+   "zona": "abajo"
+  },
+  {
+   "desde": 28.0,
+   "hasta": 28.5,
+   "texto": "Y EL SUR",
+   "zona": "abajo"
+  },
+  {
+   "desde": 29.0,
+   "hasta": 29.0,
+   "texto": "HAY UNA FRANJA",
+   "zona": "abajo"
+  },
+  {
+   "desde": 29.5,
+   "hasta": 29.5,
+   "texto": "DE CUATRO",
+   "zona": "abajo"
+  },
+  {
+   "desde": 30.0,
+   "hasta": 30.0,
+   "texto": "2KM / DEANCHO / KILOMETROS",
+   "zona": "centro"
+  },
+  {
+   "desde": 30.5,
+   "hasta": 30.5,
+   "texto": "4KM / DE ANCHO / DE ANCHO LLENA",
+   "zona": "centro"
+  },
+  {
+   "desde": 31.0,
+   "hasta": 31.5,
+   "texto": "DE MINAS",
+   "zona": "abajo"
+  },
+  {
+   "desde": 32.0,
+   "hasta": 32.0,
+   "texto": "ALAMBRADAS",
+   "zona": "abajo"
+  },
+  {
+   "desde": 32.5,
+   "hasta": 32.5,
+   "texto": "Y TORRES",
+   "zona": "abajo"
+  },
+  {
+   "desde": 33.0,
+   "hasta": 33.0,
+   "texto": "DE VIGILANCIA",
+   "zona": "abajo"
+  },
+  {
+   "desde": 33.5,
+   "hasta": 33.5,
+   "texto": "SE LLAMA LA",
+   "zona": "abajo"
+  },
+  {
+   "desde": 34.0,
+   "hasta": 34.0,
+   "texto": "ZONA / DESHI / ZONA",
+   "zona": "centro"
+  },
+  {
+   "desde": 34.5,
+   "hasta": 34.5,
+   "texto": "ZONA / DESMILITARIZADA / DESMILITARIZADA",
+   "zona": "centro"
+  },
+  {
+   "desde": 35.0,
+   "hasta": 35.0,
+   "texto": "Y JUSTO",
+   "zona": "abajo"
+  },
+  {
+   "desde": 35.5,
+   "hasta": 35.5,
+   "texto": "EN ELMEDIO",
+   "zona": "abajo"
+  },
+  {
+   "desde": 36.0,
+   "hasta": 36.0,
+   "texto": "HAY UN LUGAR",
+   "zona": "abajo"
+  },
+  {
+   "desde": 36.5,
+   "hasta": 36.5,
+   "texto": "DONDE",
+   "zona": "abajo"
+  },
+  {
+   "desde": 37.0,
+   "hasta": 37.0,
+   "texto": "DE LOS DOS",
+   "zona": "abajo"
+  },
+  {
+   "desde": 37.5,
+   "hasta": 37.5,
+   "texto": "LADOS",
+   "zona": "abajo"
+  },
+  {
+   "desde": 38.0,
+   "hasta": 38.0,
+   "texto": "SE MIRAN",
+   "zona": "abajo"
+  },
+  {
+   "desde": 38.5,
+   "hasta": 38.5,
+   "texto": "CARA A CARA",
+   "zona": "abajo"
+  },
+  {
+   "desde": 39.0,
+   "hasta": 39.0,
+   "texto": "SELLAMA",
+   "zona": "abajo"
+  },
+  {
+   "desde": 39.5,
+   "hasta": 39.5,
+   "texto": "PANMUNJOM / PANMUNJOMAHi",
+   "zona": "centro"
+  },
+  {
+   "desde": 40.0,
+   "hasta": 40.0,
+   "texto": "PANMUNJOMAHi",
+   "zona": "abajo"
+  },
+  {
+   "desde": 40.5,
+   "hasta": 40.5,
+   "texto": "PANMUNJOM AHi",
+   "zona": "abajo"
+  },
+  {
+   "desde": 41.0,
+   "hasta": 41.0,
+   "texto": "PARTES",
+   "zona": "abajo"
+  },
+  {
+   "desde": 41.5,
+   "hasta": 41.5,
+   "texto": "LA FRONTERA",
+   "zona": "abajo"
+  },
+  {
+   "desde": 42.0,
+   "hasta": 42.0,
+   "texto": "NO ES UN",
+   "zona": "abajo"
+  },
+  {
+   "desde": 42.5,
+   "hasta": 42.5,
+   "texto": "NOES / MURO",
+   "zona": "centro"
+  },
+  {
+   "desde": 43.0,
+   "hasta": 43.0,
+   "texto": "ESUNA LINEA",
+   "zona": "abajo"
+  },
+  {
+   "desde": 43.5,
+   "hasta": 43.5,
+   "texto": "BAJADECONCRETO",
+   "zona": "abajo"
+  },
+  {
+   "desde": 44.0,
+   "hasta": 44.0,
+   "texto": "BAJADE CONCRETO",
+   "zona": "abajo"
+  },
+  {
+   "desde": 44.5,
+   "hasta": 44.5,
+   "texto": "PASAR",
+   "zona": "abajo"
+  },
+  {
+   "desde": 45.0,
+   "hasta": 45.0,
+   "texto": "DE UN SOLO",
+   "zona": "abajo"
+  },
+  {
+   "desde": 45.5,
+   "hasta": 45.5,
+   "texto": "PASO",
+   "zona": "abajo"
+  },
+  {
+   "desde": 46.0,
+   "hasta": 46.0,
+   "texto": "DEUN LADO",
+   "zona": "abajo"
+  },
+  {
+   "desde": 46.5,
+   "hasta": 46.5,
+   "texto": "DE COREA",
+   "zona": "abajo"
+  },
+  {
+   "desde": 47.0,
+   "hasta": 47.0,
+   "texto": "DELNORTE",
+   "zona": "abajo"
+  },
+  {
+   "desde": 47.5,
+   "hasta": 48.0,
+   "texto": "ELOTRO SOLDADOS",
+   "zona": "abajo"
+  },
+  {
+   "desde": 48.5,
+   "hasta": 48.5,
+   "texto": "DE COREA DEL",
+   "zona": "abajo"
+  },
+  {
+   "desde": 49.0,
+   "hasta": 49.0,
+   "texto": "YDEESTADOS",
+   "zona": "abajo"
+  },
+  {
+   "desde": 49.5,
+   "hasta": 50.0,
+   "texto": "UNIDOSTAN CERCA",
+   "zona": "abajo"
+  },
+  {
+   "desde": 50.5,
+   "hasta": 50.5,
+   "texto": "QUESEVEN",
+   "zona": "abajo"
+  },
+  {
+   "desde": 51.0,
+   "hasta": 51.0,
+   "texto": "LASCARAS",
+   "zona": "abajo"
+  },
+  {
+   "desde": 51.5,
+   "hasta": 51.5,
+   "texto": "Y LOSSOLDADOS",
+   "zona": "abajo"
+  },
+  {
+   "desde": 52.0,
+   "hasta": 52.0,
+   "texto": "QUE COREA",
+   "zona": "abajo"
+  },
+  {
+   "desde": 52.5,
+   "hasta": 52.5,
+   "texto": "DELNORTEMANDA",
+   "zona": "abajo"
+  },
+  {
+   "desde": 53.0,
+   "hasta": 53.0,
+   "texto": "AQUI NO",
+   "zona": "abajo"
+  },
+  {
+   "desde": 53.5,
+   "hasta": 53.5,
+   "texto": "SON SOLDADOS",
+   "zona": "abajo"
+  },
+  {
+   "desde": 54.0,
+   "hasta": 54.0,
+   "texto": "CUALQUIERA",
+   "zona": "abajo"
+  },
+  {
+   "desde": 54.5,
+   "hasta": 54.5,
+   "texto": "SON ELEGIDOS",
+   "zona": "abajo"
+  },
+  {
+   "desde": 55.0,
+   "hasta": 55.0,
+   "texto": "ELEGIDO / SON ELEGIDOS",
+   "zona": "abajo"
+  },
+  {
+   "desde": 55.5,
+   "hasta": 55.5,
+   "texto": "ELEGIDO / UNO POR UNO",
+   "zona": "abajo"
+  },
+  {
+   "desde": 56.0,
+   "hasta": 56.0,
+   "texto": "ELEGIDO / DE FAMILIAS",
+   "zona": "abajo"
+  },
+  {
+   "desde": 56.5,
+   "hasta": 56.5,
+   "texto": "ELEGIDO / QUEELREGIMEN",
+   "zona": "abajo"
+  },
+  {
+   "desde": 57.0,
+   "hasta": 57.0,
+   "texto": "ELEGIDO / CONFIA PORQUE",
+   "zona": "abajo"
+  },
+  {
+   "desde": 57.5,
+   "hasta": 57.5,
+   "texto": "CONFIA PORQUE",
+   "zona": "abajo"
+  },
+  {
+   "desde": 58.0,
+   "hasta": 58.0,
+   "texto": "FUERA",
+   "zona": "abajo"
+  },
+  {
+   "desde": 58.5,
+   "hasta": 58.5,
+   "texto": "AESCAPARSE",
+   "zona": "abajo"
+  },
+  {
+   "desde": 59.0,
+   "hasta": 59.0,
+   "texto": "ALGUNAVEZSERIA",
+   "zona": "abajo"
+  },
+  {
+   "desde": 59.5,
+   "hasta": 59.5,
+   "texto": "POR AQUi",
+   "zona": "abajo"
+  },
+  {
+   "desde": 60.0,
+   "hasta": 60.0,
+   "texto": "UNODEELLOS",
+   "zona": "abajo"
+  },
+  {
+   "desde": 60.5,
+   "hasta": 61.0,
+   "texto": "ES UN JOVEN",
+   "zona": "abajo"
+  },
+  {
+   "desde": 61.5,
+   "hasta": 61.5,
+   "texto": "LLAMADO OH",
+   "zona": "abajo"
+  },
+  {
+   "desde": 62.0,
+   "hasta": 62.0,
+   "texto": "Oh Chong Song / SOLDADO DELNORTE / CHONGSONGTIENE",
+   "zona": "centro"
+  },
+  {
+   "desde": 62.5,
+   "hasta": 62.5,
+   "texto": "CHONGSONGTIENE",
+   "zona": "abajo"
+  },
+  {
+   "desde": 63.0,
+   "hasta": 63.0,
+   "texto": "19 / ANOS / VEINTICUATRO",
+   "zona": "centro"
+  },
+  {
+   "desde": 63.5,
+   "hasta": 63.5,
+   "texto": "24 / ANOS / YYA LLEVA",
+   "zona": "centro"
+  },
+  {
+   "desde": 64.0,
+   "hasta": 64.0,
+   "texto": "OCHO",
+   "zona": "abajo"
+  },
+  {
+   "desde": 64.5,
+   "hasta": 64.5,
+   "texto": "ANOS EN EL EJERCITO / ENELEJERCITO",
+   "zona": "centro"
+  },
+  {
+   "desde": 65.0,
+   "hasta": 65.0,
+   "texto": "Y SU PADRE",
+   "zona": "abajo"
+  },
+  {
+   "desde": 65.5,
+   "hasta": 65.5,
+   "texto": "NO ES",
+   "zona": "abajo"
+  },
+  {
+   "desde": 66.0,
+   "hasta": 66.0,
+   "texto": "PERSONA SEGUN",
+   "zona": "abajo"
+  },
+  {
+   "desde": 66.5,
+   "hasta": 66.5,
+   "texto": "PERSONASEGUN",
+   "zona": "abajo"
+  },
+  {
+   "desde": 67.0,
+   "hasta": 67.0,
+   "texto": "ALGUNOSINFORMES",
+   "zona": "abajo"
+  },
+  {
+   "desde": 67.5,
+   "hasta": 67.5,
+   "texto": "ES GENERAL",
+   "zona": "abajo"
+  },
+  {
+   "desde": 68.0,
+   "hasta": 68.0,
+   "texto": "SU PADRE: GENERA / ES GENERAL",
+   "zona": "centro"
+  },
+  {
+   "desde": 68.5,
+   "hasta": 68.5,
+   "texto": "SU PADRE:GENERAL / DELEJERCITO",
+   "zona": "centro"
+  },
+  {
+   "desde": 69.0,
+   "hasta": 69.0,
+   "texto": "SU PADRE: / NORCOREANO",
+   "zona": "centro"
+  },
+  {
+   "desde": 69.5,
+   "hasta": 69.5,
+   "texto": "EN UN PAiS",
+   "zona": "abajo"
+  },
+  {
+   "desde": 70.0,
+   "hasta": 70.0,
+   "texto": "MILLONES PA / MILLONES",
+   "zona": "centro"
+  },
+  {
+   "desde": 70.5,
+   "hasta": 70.5,
+   "texto": "MILLONES PASAN / HAMBRE / DEPERSONAS",
+   "zona": "centro"
+  },
+  {
+   "desde": 71.0,
+   "hasta": 71.0,
+   "texto": "MILLONES PASAN / HAMBRE / PASANHAMBRE",
+   "zona": "centro"
+  },
+  {
+   "desde": 71.5,
+   "hasta": 71.5,
+   "texto": "ESDE",
+   "zona": "abajo"
+  },
+  {
+   "desde": 72.0,
+   "hasta": 72.0,
+   "texto": "AFORTUNADOS",
+   "zona": "abajo"
+  },
+  {
+   "desde": 72.5,
+   "hasta": 72.5,
+   "texto": "UN AFORTUNADO / AFORTUNADOS",
+   "zona": "centro"
+  },
+  {
+   "desde": 73.0,
+   "hasta": 73.0,
+   "texto": "ALMENOS",
+   "zona": "abajo"
+  },
+  {
+   "desde": 73.5,
+   "hasta": 73.5,
+   "texto": "ESO CREE TODO",
+   "zona": "abajo"
+  },
+  {
+   "desde": 74.0,
+   "hasta": 74.0,
+   "texto": "EL MUNDO",
+   "zona": "abajo"
+  },
+  {
+   "desde": 74.5,
+   "hasta": 74.5,
+   "texto": "ACUEN / ACUERDATE",
+   "zona": "centro"
+  },
+  {
+   "desde": 75.0,
+   "hasta": 75.0,
+   "texto": "ACUERDATE DE ESTO / DE ESTO",
+   "zona": "centro"
+  },
+  {
+   "desde": 75.5,
+   "hasta": 75.5,
+   "texto": "ACUERDATE DE ESTO / PORQUE M&S",
+   "zona": "centro"
+  },
+  {
+   "desde": 76.0,
+   "hasta": 76.0,
+   "texto": "ACUERDATE DE ESTO / ADELANTE",
+   "zona": "centro"
+  },
+  {
+   "desde": 76.5,
+   "hasta": 76.5,
+   "texto": "ACUERDATE DE ESTO / VAAIMPORTAR",
+   "zona": "centro"
+  },
+  {
+   "desde": 77.0,
+   "hasta": 77.0,
+   "texto": "43.88.9784 / PANMUNJOM / DE NOVIEMBRE",
+   "zona": "centro"
+  },
+  {
+   "desde": 77.5,
+   "hasta": 77.5,
+   "texto": "13.11.829 / PANMUNJOM / DE NOVIEMBRE",
+   "zona": "centro"
+  },
+  {
+   "desde": 78.0,
+   "hasta": 78.0,
+   "texto": "13.11.2017 / PANMUNJOM / DIECISIETE",
+   "zona": "centro"
+  },
+  {
+   "desde": 78.5,
+   "hasta": 78.5,
+   "texto": "NUEVOMISILLTIMAHORA·N ·NUEVOMISILLTIMAHORA·N NUEVOMISILLTIMAHORA·N / TENSIONENCOREA TENSIONENCOREA TENSIONEN COREA / NUEVOMISILLTIMAHORA·N NUEVOMISILLTIMAHORA·N NUEVOMISILLTIMAHORA / TENSIONENCOREA TENSIONENCOREA TENSIONENCOREA / NUEVOMISILLTIMAHORA·N OMISILLTIMAHORA·N NUEVOMIS HORA·N / TENSIONENCOREA OREA TENSIONEN / LTIMAHORA·N MISILL NUEVOMIS UORA·N / TENSION / ESE AnO EL",
+   "zona": "centro"
+  },
+  {
+   "desde": 79.0,
+   "hasta": 79.0,
+   "texto": "IUEVOMISILLTIMAHORA·NUE IUEVOMISILLTIMAHORA·NUE IUEVOMISILLTIMAHORA·NUE / TENSIONENCOREA TENSIONENCOREA TENSIONENCOREA / IUEVOMISILWLTIMAHORA·NUE IUEVOMISILLTIMAHORA·NUE IUEVOMISILWLTIMAHORA·NUE / TENSIONENCOREA TENSIONENCOREA TENSIONENCOREA / IUEVOMISILWLTIMAHORA·NUE SIWLTIMAHORA·NUE IUEVOMISI ORA·NUE / TENSIONENCOREA REA TENSION / IUE MAHORA·NU \"LTIM UE IUEVOM ·NUE / TENSIORTEMCOREA TENS / ESE AnO EL",
+   "zona": "centro"
+  },
+  {
+   "desde": 79.5,
+   "hasta": 79.5,
+   "texto": "OMISILLTIMAHORA·NUEVO VOMISILWLTIMAHORA·NUEVO VOMISILWLTIMA HORA·NUEV / TENSIONENCOREA TENSIONENCOREA TENSIONENCOREA / OMISILLTIMAHORA·NUEVO VOMISILWLTIMAHORA·NUEVO VOMISILWLTIMAHORA·NUEV / ENSIONENCOREA TENSIONENCOREA TENSIONEN COREA / OMISIWLTIMAHORA·NUEVO MAHORA·NUEVO VOM ORA·NUEV / TENSIONENCOREA TEN / OMISIU RA·NU IEVO NUEV / TENSI / ENTERO",
+   "zona": "centro"
+  },
+  {
+   "desde": 80.0,
+   "hasta": 80.0,
+   "texto": "HTIMAHORA·NUEVOMI MISILWLTIMAHORA·NUEVOMI MISILULTIMAHORA·NUE / NENCOREA TENSIONENCOREA TENSIONEN COREA / HLTIMAHORA·NUEVOMI MISILWLTIMAHORA·NUEVOMI MISILWLTIMAHORA·NUI / NENCOREA TENSIONENCOREA TENSIONENCOREA / HLTIMAHORA·NUEVOMI HORA·NUEVOMI ORA·NUE / NENCOREA / HT NUE / ESTaNERVIOSO",
+   "zona": "centro"
+  },
+  {
+   "desde": 80.5,
+   "hasta": 80.5,
+   "texto": "COREADELNORTE",
+   "zona": "abajo"
+  },
+  {
+   "desde": 81.0,
+   "hasta": 81.0,
+   "texto": "EST6LANZANDO",
+   "zona": "abajo"
+  },
+  {
+   "desde": 81.5,
+   "hasta": 81.5,
+   "texto": "MISILS / MISILES",
+   "zona": "centro"
+  },
+  {
+   "desde": 82.0,
+   "hasta": 82.0,
+   "texto": "MISILES",
+   "zona": "abajo"
+  },
+  {
+   "desde": 82.5,
+   "hasta": 82.5,
+   "texto": "UNA GUERRA",
+   "zona": "abajo"
+  },
+  {
+   "desde": 83.0,
+   "hasta": 83.0,
+   "texto": "GUERRA CON EE.UU.? / CON ESTADOS",
+   "zona": "centro"
+  },
+  {
+   "desde": 83.5,
+   "hasta": 83.5,
+   "texto": "GUERRA CON EE.UU.? / UNIDOSOTAMBIEN",
+   "zona": "centro"
+  },
+  {
+   "desde": 84.0,
+   "hasta": 84.0,
+   "texto": "UNIDOSOTAMBIEN",
+   "zona": "abajo"
+  },
+  {
+   "desde": 84.5,
+   "hasta": 84.5,
+   "texto": "LO SIENTE",
+   "zona": "abajo"
+  },
+  {
+   "desde": 85.0,
+   "hasta": 85.0,
+   "texto": "DESPUéSDIRaQUE",
+   "zona": "abajo"
+  },
+  {
+   "desde": 85.5,
+   "hasta": 86.0,
+   "texto": "DE VERDAD CREIA",
+   "zona": "abajo"
+  },
+  {
+   "desde": 86.5,
+   "hasta": 86.5,
+   "texto": "IBA A LLEGAR",
+   "zona": "abajo"
+  },
+  {
+   "desde": 87.0,
+   "hasta": 87.0,
+   "texto": "PEROESEDIA",
+   "zona": "abajo"
+  },
+  {
+   "desde": 87.5,
+   "hasta": 87.5,
+   "texto": "PERO ESE DIA",
+   "zona": "abajo"
+  },
+  {
+   "desde": 88.0,
+   "hasta": 88.0,
+   "texto": "LE PASA ALGO",
+   "zona": "abajo"
+  },
+  {
+   "desde": 88.5,
+   "hasta": 88.5,
+   "texto": "Mas",
+   "zona": "abajo"
+  },
+  {
+   "desde": 89.0,
+   "hasta": 89.0,
+   "texto": "ALGO QUE DURANTE",
+   "zona": "abajo"
+  },
+  {
+   "desde": 89.5,
+   "hasta": 89.5,
+   "texto": "ALGOQUEDURANTE",
+   "zona": "abajo"
+  },
+  {
+   "desde": 90.0,
+   "hasta": 90.0,
+   "texto": "MUCHO TIEMPO",
+   "zona": "abajo"
+  },
+  {
+   "desde": 90.5,
+   "hasta": 90.5,
+   "texto": "NAD",
+   "zona": "arriba"
+  },
+  {
+   "desde": 91.0,
+   "hasta": 91.0,
+   "texto": "NADIE PUDO / EXPLICARLO / APODEREXPLICAR",
+   "zona": "centro"
+  },
+  {
+   "desde": 91.5,
+   "hasta": 91.5,
+   "texto": "A PODER EXPLICAR",
+   "zona": "abajo"
+  },
+  {
+   "desde": 92.0,
+   "hasta": 92.5,
+   "texto": "QUE SE SABE",
+   "zona": "abajo"
+  },
+  {
+   "desde": 93.0,
+   "hasta": 93.0,
+   "texto": "POr LA TARDE",
+   "zona": "abajo"
+  },
+  {
+   "desde": 94.0,
+   "hasta": 94.0,
+   "texto": "2-17 / VA AL VOLANTE",
+   "zona": "abajo"
+  },
+  {
+   "desde": 94.5,
+   "hasta": 94.5,
+   "texto": "2-17 / DE UN JEEP",
+   "zona": "abajo"
+  },
+  {
+   "desde": 95.0,
+   "hasta": 95.0,
+   "texto": "2-17 / MILITAR",
+   "zona": "abajo"
+  },
+  {
+   "desde": 95.5,
+   "hasta": 95.5,
+   "texto": "35KM/H / MUY RAPIDO / 60 / 80 / 20 100 / KM/H 120 / Y Va RaPidO",
+   "zona": "centro"
+  },
+  {
+   "desde": 96.0,
+   "hasta": 96.5,
+   "texto": "80KM/H / MUY RAPIDO / 60 / 40 80 / 20 100 / KM/H 120 / MUY RaPIDO BAJA",
+   "zona": "centro"
+  },
+  {
+   "desde": 97.0,
+   "hasta": 97.0,
+   "texto": "POR",
+   "zona": "abajo"
+  },
+  {
+   "desde": 97.5,
+   "hasta": 97.5,
+   "texto": "LLENA DE6RBOLES",
+   "zona": "abajo"
+  },
+  {
+   "desde": 98.0,
+   "hasta": 98.0,
+   "texto": "LLENA DE 6RBOLES",
+   "zona": "abajo"
+  },
+  {
+   "desde": 98.5,
+   "hasta": 98.5,
+   "texto": "CON LAS LUCES",
+   "zona": "abajo"
+  },
+  {
+   "desde": 99.0,
+   "hasta": 99.0,
+   "texto": "DE EMERGENCIA",
+   "zona": "abajo"
+  },
+  {
+   "desde": 99.5,
+   "hasta": 100.0,
+   "texto": "ENCENDIDAS PASA",
+   "zona": "abajo"
+  },
+  {
+   "desde": 100.5,
+   "hasta": 100.5,
+   "texto": "UN PUESTO DE",
+   "zona": "abajo"
+  },
+  {
+   "desde": 101.0,
+   "hasta": 101.0,
+   "texto": "SI / SIN FRENAR",
+   "zona": "centro"
+  },
+  {
+   "desde": 101.5,
+   "hasta": 101.5,
+   "texto": "SIN FRENAR",
+   "zona": "abajo"
+  },
+  {
+   "desde": 102.0,
+   "hasta": 102.0,
+   "texto": "LOS GUARDIAS",
+   "zona": "abajo"
+  },
+  {
+   "desde": 102.5,
+   "hasta": 102.5,
+   "texto": "NO ENTIENDEN",
+   "zona": "abajo"
+  },
+  {
+   "desde": 103.0,
+   "hasta": 103.0,
+   "texto": "QUe ESTa PASANDO",
+   "zona": "abajo"
+  },
+  {
+   "desde": 103.5,
+   "hasta": 103.5,
+   "texto": "Y NO SABEN",
+   "zona": "abajo"
+  },
+  {
+   "desde": 104.0,
+   "hasta": 104.0,
+   "texto": "QUE",
+   "zona": "abajo"
+  },
+  {
+   "desde": 104.5,
+   "hasta": 105.0,
+   "texto": "EN UNOS MINUTOS",
+   "zona": "abajo"
+  },
+  {
+   "desde": 105.5,
+   "hasta": 105.5,
+   "texto": "ESTAR",
+   "zona": "abajo"
+  },
+  {
+   "desde": 106.0,
+   "hasta": 106.0,
+   "texto": "DISPARANDO",
+   "zona": "abajo"
+  },
+  {
+   "desde": 106.5,
+   "hasta": 106.5,
+   "texto": "DELANTE",
+   "zona": "abajo"
+  },
+  {
+   "desde": 107.0,
+   "hasta": 107.0,
+   "texto": "EL PUENTE / TIENE UN PUENTE",
+   "zona": "centro"
+  },
+  {
+   "desde": 107.5,
+   "hasta": 108.0,
+   "texto": "EL PUENTE DE LAS 72 / HORAS / EXTRAnO",
+   "zona": "centro"
+  },
+  {
+   "desde": 108.5,
+   "hasta": 108.5,
+   "texto": "ELPUENTE DE LAS72 / HORAS / ELPUENTE",
+   "zona": "centro"
+  },
+  {
+   "desde": 109.0,
+   "hasta": 109.0,
+   "texto": "ELPUENTE DE LAS 72 / HORAS / DELASSETENTA",
+   "zona": "centro"
+  },
+  {
+   "desde": 109.5,
+   "hasta": 109.5,
+   "texto": "EL PUENTE DELAS72 / HORAS / Y-DOS HORAS",
+   "zona": "centro"
+  },
+  {
+   "desde": 110.0,
+   "hasta": 110.0,
+   "texto": "COREADELNORTE",
+   "zona": "abajo"
+  },
+  {
+   "desde": 110.5,
+   "hasta": 110.5,
+   "texto": "LO CONSTRUYO EN",
+   "zona": "abajo"
+  },
+  {
+   "desde": 111.0,
+   "hasta": 111.0,
+   "texto": "LO CONSTRUYOEN",
+   "zona": "abajo"
+  },
+  {
+   "desde": 111.5,
+   "hasta": 111.5,
+   "texto": "SOLO SETENTA",
+   "zona": "abajo"
+  },
+  {
+   "desde": 112.0,
+   "hasta": 112.0,
+   "texto": "65 / HORAS / Y DOS HORAS",
+   "zona": "centro"
+  },
+  {
+   "desde": 112.5,
+   "hasta": 112.5,
+   "texto": "72 / HORAS / Y DOS HORAS",
+   "zona": "centro"
+  },
+  {
+   "desde": 113.0,
+   "hasta": 113.0,
+   "texto": "3843 / NOVECIENTOS",
+   "zona": "centro"
+  },
+  {
+   "desde": 113.5,
+   "hasta": 113.5,
+   "texto": "1976 / SETENTAYSEIS",
+   "zona": "centro"
+  },
+  {
+   "desde": 114.0,
+   "hasta": 114.0,
+   "texto": "1976 / SETENTA Y SEIS",
+   "zona": "centro"
+  },
+  {
+   "desde": 114.5,
+   "hasta": 114.5,
+   "texto": "1976 / DE UNA PELEA",
+   "zona": "centro"
+  },
+  {
+   "desde": 115.0,
+   "hasta": 115.5,
+   "texto": "1976 / MORTAL EN",
+   "zona": "centro"
+  },
+  {
+   "desde": 116.0,
+   "hasta": 116.0,
+   "texto": "1976 / ESTA MISMA",
+   "zona": "centro"
+  },
+  {
+   "desde": 116.5,
+   "hasta": 116.5,
+   "texto": "FRONTERA OH",
+   "zona": "abajo"
+  },
+  {
+   "desde": 117.0,
+   "hasta": 117.5,
+   "texto": "LO CRUZA A",
+   "zona": "abajo"
+  },
+  {
+   "desde": 118.0,
+   "hasta": 118.5,
+   "texto": "TODAVELOCIDAD",
+   "zona": "abajo"
+  },
+  {
+   "desde": 119.0,
+   "hasta": 119.5,
+   "texto": "ESTE MOMENTO",
+   "zona": "abajo"
+  },
+  {
+   "desde": 120.0,
+   "hasta": 120.0,
+   "texto": "DEL SUR GRABAN",
+   "zona": "abajo"
+  },
+  {
+   "desde": 120.5,
+   "hasta": 120.5,
+   "texto": "CADA SE / 3-11-2017 15:12:43 / DEL SUR GRABAN",
+   "zona": "centro"
+  },
+  {
+   "desde": 121.0,
+   "hasta": 121.0,
+   "texto": "CADA SEGUNDO / GRABADO / REC / 3-11-2017 15:12:43 / CADA SEGUNDO",
+   "zona": "centro"
+  },
+  {
+   "desde": 121.5,
+   "hasta": 121.5,
+   "texto": "REC / 3-11-2017 15:12:44 / CADA SEGUNDO",
+   "zona": "centro"
+  },
+  {
+   "desde": 122.0,
+   "hasta": 122.5,
+   "texto": "A UN ENORME",
+   "zona": "abajo"
+  },
+  {
+   "desde": 123.0,
+   "hasta": 123.0,
+   "texto": "DE PIEDRA",
+   "zona": "abajo"
+  },
+  {
+   "desde": 123.5,
+   "hasta": 123.5,
+   "texto": "CON LA LETRA",
+   "zona": "abajo"
+  },
+  {
+   "desde": 124.0,
+   "hasta": 124.0,
+   "texto": "DEL FUNDADOR",
+   "zona": "abajo"
+  },
+  {
+   "desde": 124.5,
+   "hasta": 124.5,
+   "texto": "DE COREA",
+   "zona": "abajo"
+  },
+  {
+   "desde": 125.0,
+   "hasta": 125.0,
+   "texto": "DEL NORTE",
+   "zona": "abajo"
+  },
+  {
+   "desde": 125.5,
+   "hasta": 126.0,
+   "texto": "KIM IL SUNG",
+   "zona": "abajo"
+  },
+  {
+   "desde": 126.5,
+   "hasta": 127.0,
+   "texto": "NORCOREANOS",
+   "zona": "abajo"
+  },
+  {
+   "desde": 127.5,
+   "hasta": 127.5,
+   "texto": "GIRAN LA CABEZA",
+   "zona": "abajo"
+  },
+  {
+   "desde": 128.0,
+   "hasta": 128.0,
+   "texto": "AQUI NADIE",
+   "zona": "abajo"
+  },
+  {
+   "desde": 128.5,
+   "hasta": 128.5,
+   "texto": "AQUINADIE",
+   "zona": "abajo"
+  },
+  {
+   "desde": 129.0,
+   "hasta": 129.0,
+   "texto": "MANEJAASINUNCA",
+   "zona": "abajo"
+  },
+  {
+   "desde": 129.5,
+   "hasta": 129.5,
+   "texto": "NUNCA / MANEJAASINUNCA",
+   "zona": "centro"
+  },
+  {
+   "desde": 130.0,
+   "hasta": 130.0,
+   "texto": "ALGUNOSEMPIEZAN",
+   "zona": "abajo"
+  },
+  {
+   "desde": 130.5,
+   "hasta": 130.5,
+   "texto": "A CORRER",
+   "zona": "abajo"
+  },
+  {
+   "desde": 131.0,
+   "hasta": 131.0,
+   "texto": "DETRaS DE éL",
+   "zona": "abajo"
+  },
+  {
+   "desde": 131.5,
+   "hasta": 131.5,
+   "texto": "UNOS",
+   "zona": "abajo"
+  },
+  {
+   "desde": 132.0,
+   "hasta": 132.0,
+   "texto": "MINUTOS / CUATRO MINUTOS",
+   "zona": "centro"
+  },
+  {
+   "desde": 132.5,
+   "hasta": 132.5,
+   "texto": "MINUTOS / DESPUESDEPASAR",
+   "zona": "centro"
+  },
+  {
+   "desde": 133.0,
+   "hasta": 133.0,
+   "texto": "MINUTOS / EL PUESTO YA",
+   "zona": "centro"
+  },
+  {
+   "desde": 133.5,
+   "hasta": 133.5,
+   "texto": "CASI LLEGA",
+   "zona": "abajo"
+  },
+  {
+   "desde": 134.0,
+   "hasta": 134.0,
+   "texto": "A LA LINEA",
+   "zona": "abajo"
+  },
+  {
+   "desde": 134.5,
+   "hasta": 135.0,
+   "texto": "ENTONCES",
+   "zona": "abajo"
+  },
+  {
+   "desde": 135.5,
+   "hasta": 135.5,
+   "texto": "A POCOS METROS",
+   "zona": "abajo"
+  },
+  {
+   "desde": 136.0,
+   "hasta": 136.0,
+   "texto": "DELAFRONTERA",
+   "zona": "abajo"
+  },
+  {
+   "desde": 136.5,
+   "hasta": 136.5,
+   "texto": "UNA DE SUS",
+   "zona": "abajo"
+  },
+  {
+   "desde": 137.0,
+   "hasta": 137.0,
+   "texto": "RUEDAS CAE",
+   "zona": "abajo"
+  },
+  {
+   "desde": 137.5,
+   "hasta": 138.0,
+   "texto": "EN UNA ZANJA",
+   "zona": "abajo"
+  },
+  {
+   "desde": 138.5,
+   "hasta": 138.5,
+   "texto": "EL JEEP SE",
+   "zona": "abajo"
+  },
+  {
+   "desde": 139.0,
+   "hasta": 139.0,
+   "texto": "ATASCADO / QUEDAATASCADO",
+   "zona": "centro"
+  },
+  {
+   "desde": 139.5,
+   "hasta": 139.5,
+   "texto": "ACELERA",
+   "zona": "abajo"
+  },
+  {
+   "desde": 140.0,
+   "hasta": 140.5,
+   "texto": "LAS RUEDAS GIRAN",
+   "zona": "abajo"
+  },
+  {
+   "desde": 141.0,
+   "hasta": 141.0,
+   "texto": "NO SE MUEVE",
+   "zona": "abajo"
+  },
+  {
+   "desde": 141.5,
+   "hasta": 141.5,
+   "texto": "DETRaSDE éL",
+   "zona": "abajo"
+  },
+  {
+   "desde": 142.0,
+   "hasta": 142.0,
+   "texto": "DETRaS DE éL",
+   "zona": "abajo"
+  },
+  {
+   "desde": 142.5,
+   "hasta": 142.5,
+   "texto": "CUATRO SOLDADOS",
+   "zona": "abajo"
+  },
+  {
+   "desde": 143.0,
+   "hasta": 143.0,
+   "texto": "CORREN HACIA éL",
+   "zona": "abajo"
+  },
+  {
+   "desde": 143.5,
+   "hasta": 144.0,
+   "texto": "CON SUS ARMAS",
+   "zona": "abajo"
+  },
+  {
+   "desde": 144.5,
+   "hasta": 144.5,
+   "texto": "SON SOLDADOS",
+   "zona": "abajo"
+  },
+  {
+   "desde": 145.0,
+   "hasta": 145.0,
+   "texto": "SU PROPIA / DE SU PROPIA",
+   "zona": "centro"
+  },
+  {
+   "desde": 145.5,
+   "hasta": 145.5,
+   "texto": "UNIDAD OH",
+   "zona": "abajo"
+  },
+  {
+   "desde": 146.0,
+   "hasta": 146.0,
+   "texto": "UNOS SEGUNDOS",
+   "zona": "abajo"
+  },
+  {
+   "desde": 146.5,
+   "hasta": 146.5,
+   "texto": "UNOS SEGUNDO / UNOS SEGUNDOS",
+   "zona": "centro"
+  },
+  {
+   "desde": 147.0,
+   "hasta": 147.0,
+   "texto": "UNOSSEGUNDOS / PARA DECIDIR",
+   "zona": "centro"
+  },
+  {
+   "desde": 147.5,
+   "hasta": 147.5,
+   "texto": "ABRE LA PUERTA",
+   "zona": "abajo"
+  },
+  {
+   "desde": 148.0,
+   "hasta": 148.0,
+   "texto": "CORRE LLEVA",
+   "zona": "abajo"
+  },
+  {
+   "desde": 148.5,
+   "hasta": 148.5,
+   "texto": "Y corre lleVA",
+   "zona": "abajo"
+  },
+  {
+   "desde": 149.0,
+   "hasta": 149.0,
+   "texto": "UNA CHAQUETA",
+   "zona": "abajo"
+  },
+  {
+   "desde": 149.5,
+   "hasta": 150.0,
+   "texto": "GRUESA / ACOLCHADA",
+   "zona": "abajo"
+  },
+  {
+   "desde": 150.5,
+   "hasta": 150.5,
+   "texto": "DE INVIERNO",
+   "zona": "abajo"
+  },
+  {
+   "desde": 151.0,
+   "hasta": 151.0,
+   "texto": "CORRE ENTRE DOS",
+   "zona": "abajo"
+  },
+  {
+   "desde": 151.5,
+   "hasta": 151.5,
+   "texto": "6RBOLES",
+   "zona": "abajo"
+  },
+  {
+   "desde": 152.0,
+   "hasta": 152.0,
+   "texto": "DI DIRECTO",
+   "zona": "abajo"
+  },
+  {
+   "desde": 152.5,
+   "hasta": 152.5,
+   "texto": "HACIA EL SUR",
+   "zona": "abajo"
+  },
+  {
+   "desde": 153.5,
+   "hasta": 153.5,
+   "texto": "CUATRO SOLDADOS",
+   "zona": "abajo"
+  },
+  {
+   "desde": 154.0,
+   "hasta": 154.0,
+   "texto": "SE DETIENEN",
+   "zona": "abajo"
+  },
+  {
+   "desde": 154.5,
+   "hasta": 154.5,
+   "texto": "ABREN FUEGO",
+   "zona": "abajo"
+  },
+  {
+   "desde": 155.0,
+   "hasta": 155.0,
+   "texto": "UNO SE TIRA",
+   "zona": "abajo"
+  },
+  {
+   "desde": 155.5,
+   "hasta": 155.5,
+   "texto": "AL SUELO",
+   "zona": "abajo"
+  },
+  {
+   "desde": 156.0,
+   "hasta": 156.0,
+   "texto": "CON UN FUSIL",
+   "zona": "abajo"
+  },
+  {
+   "desde": 156.5,
+   "hasta": 156.5,
+   "texto": "AK-47 / AK 47 L0S",
+   "zona": "centro"
+  },
+  {
+   "desde": 157.0,
+   "hasta": 157.0,
+   "texto": "AK 47 L0S",
+   "zona": "abajo"
+  },
+  {
+   "desde": 157.5,
+   "hasta": 157.5,
+   "texto": "DISPARAN",
+   "zona": "abajo"
+  },
+  {
+   "desde": 158.0,
+   "hasta": 158.0,
+   "texto": "SUS PISTOLAS",
+   "zona": "abajo"
+  },
+  {
+   "desde": 158.5,
+   "hasta": 158.5,
+   "texto": "ALGUNOSEST&N",
+   "zona": "abajo"
+  },
+  {
+   "desde": 159.0,
+   "hasta": 159.0,
+   "texto": "A SOLO",
+   "zona": "abajo"
+  },
+  {
+   "desde": 159.5,
+   "hasta": 159.5,
+   "texto": "UNOS METROS",
+   "zona": "abajo"
+  },
+  {
+   "desde": 160.0,
+   "hasta": 160.0,
+   "texto": "A UNOS METROS / DE éL UNAS",
+   "zona": "centro"
+  },
+  {
+   "desde": 160.5,
+   "hasta": 160.5,
+   "texto": "CUARENTABALAS",
+   "zona": "abajo"
+  },
+  {
+   "desde": 161.0,
+   "hasta": 161.0,
+   "texto": "20 / BALAS EN SEGUNDOS / CUARENTABALAS",
+   "zona": "centro"
+  },
+  {
+   "desde": 161.5,
+   "hasta": 161.5,
+   "texto": "40 / BALAS EN SEGUNDOS / EN CUESTION",
+   "zona": "centro"
+  },
+  {
+   "desde": 162.0,
+   "hasta": 162.0,
+   "texto": "40 / BALAS EN SEGUNDOS / DESEGUNDOS",
+   "zona": "centro"
+  },
+  {
+   "desde": 162.5,
+   "hasta": 162.5,
+   "texto": "LAS BALAS",
+   "zona": "abajo"
+  },
+  {
+   "desde": 163.0,
+   "hasta": 163.0,
+   "texto": "LE ATRAVIESAN",
+   "zona": "abajo"
+  },
+  {
+   "desde": 163.5,
+   "hasta": 163.5,
+   "texto": "LA CHAQUETA",
+   "zona": "abajo"
+  },
+  {
+   "desde": 164.0,
+   "hasta": 164.0,
+   "texto": "UNA LE DA",
+   "zona": "abajo"
+  },
+  {
+   "desde": 164.5,
+   "hasta": 164.5,
+   "texto": "LUEGO",
+   "zona": "abajo"
+  },
+  {
+   "desde": 165.0,
+   "hasta": 165.0,
+   "texto": "OTRA SIENTE",
+   "zona": "abajo"
+  },
+  {
+   "desde": 165.5,
+   "hasta": 166.0,
+   "texto": "LA SANGRE CORRER",
+   "zona": "abajo"
+  },
+  {
+   "desde": 166.5,
+   "hasta": 166.5,
+   "texto": "POR SU CUERPO",
+   "zona": "abajo"
+  },
+  {
+   "desde": 167.0,
+   "hasta": 167.0,
+   "texto": "SIGUE",
+   "zona": "abajo"
+  },
+  {
+   "desde": 167.5,
+   "hasta": 167.5,
+   "texto": "CORRIENDO",
+   "zona": "abajo"
+  },
+  {
+   "desde": 168.0,
+   "hasta": 168.0,
+   "texto": "CRUZA LA LNEA",
+   "zona": "abajo"
+  },
+  {
+   "desde": 168.5,
+   "hasta": 168.5,
+   "texto": "ENTONCESPASA",
+   "zona": "abajo"
+  },
+  {
+   "desde": 169.0,
+   "hasta": 169.0,
+   "texto": "ENTONCES PASA",
+   "zona": "abajo"
+  },
+  {
+   "desde": 169.5,
+   "hasta": 169.5,
+   "texto": "ALGO QUE ROMPE",
+   "zona": "abajo"
+  },
+  {
+   "desde": 170.0,
+   "hasta": 170.0,
+   "texto": "LA REGLA M&S",
+   "zona": "abajo"
+  },
+  {
+   "desde": 170.5,
+   "hasta": 170.5,
+   "texto": "LA REGLA MaS",
+   "zona": "abajo"
+  },
+  {
+   "desde": 171.0,
+   "hasta": 171.0,
+   "texto": "IMPORTANTEDE",
+   "zona": "abajo"
+  },
+  {
+   "desde": 171.5,
+   "hasta": 171.5,
+   "texto": "ESTAFRONTERA",
+   "zona": "abajo"
+  },
+  {
+   "desde": 172.0,
+   "hasta": 172.0,
+   "texto": "DESDE MIL",
+   "zona": "abajo"
+  },
+  {
+   "desde": 172.5,
+   "hasta": 172.5,
+   "texto": "8249 / ELARMISTICIO / NOVECIENTOS",
+   "zona": "centro"
+  },
+  {
+   "desde": 173.0,
+   "hasta": 173.0,
+   "texto": "1953 / ELARMISTICIO / CINCUENTAYTRES",
+   "zona": "centro"
+  },
+  {
+   "desde": 174.0,
+   "hasta": 174.0,
+   "texto": "DELOSSOLDADOS",
+   "zona": "abajo"
+  },
+  {
+   "desde": 174.5,
+   "hasta": 174.5,
+   "texto": "NORCOREANOS",
+   "zona": "abajo"
+  },
+  {
+   "desde": 175.0,
+   "hasta": 175.0,
+   "texto": "QUELOPERSIGUE",
+   "zona": "abajo"
+  },
+  {
+   "desde": 175.5,
+   "hasta": 175.5,
+   "texto": "CRUZA",
+   "zona": "abajo"
+  },
+  {
+   "desde": 176.0,
+   "hasta": 176.0,
+   "texto": "LA FRONTERA",
+   "zona": "abajo"
+  },
+  {
+   "desde": 176.5,
+   "hasta": 176.5,
+   "texto": "DETR&SDEeL",
+   "zona": "abajo"
+  },
+  {
+   "desde": 177.0,
+   "hasta": 177.0,
+   "texto": "DURANTE",
+   "zona": "abajo"
+  },
+  {
+   "desde": 177.5,
+   "hasta": 177.5,
+   "texto": "UNOS SEGUNDOS",
+   "zona": "abajo"
+  },
+  {
+   "desde": 178.0,
+   "hasta": 178.0,
+   "texto": "UN SOLDADO",
+   "zona": "abajo"
+  },
+  {
+   "desde": 178.5,
+   "hasta": 178.5,
+   "texto": "NORCOREANO",
+   "zona": "abajo"
+  },
+  {
+   "desde": 179.0,
+   "hasta": 179.0,
+   "texto": "ARMADO",
+   "zona": "abajo"
+  },
+  {
+   "desde": 179.5,
+   "hasta": 179.5,
+   "texto": "ESTa PISANDO",
+   "zona": "abajo"
+  },
+  {
+   "desde": 180.0,
+   "hasta": 180.5,
+   "texto": "PISANDO COREA DEL / SUR / COREADELSUR",
+   "zona": "centro"
+  },
+  {
+   "desde": 181.0,
+   "hasta": 181.0,
+   "texto": "SE DA CUENTA",
+   "zona": "abajo"
+  },
+  {
+   "desde": 181.5,
+   "hasta": 181.5,
+   "texto": "HIZO",
+   "zona": "abajo"
+  },
+  {
+   "desde": 182.0,
+   "hasta": 182.0,
+   "texto": "FRENAYREGRESA",
+   "zona": "abajo"
+  },
+  {
+   "desde": 182.5,
+   "hasta": 182.5,
+   "texto": "FRENA Y REGRESA",
+   "zona": "abajo"
+  },
+  {
+   "desde": 183.0,
+   "hasta": 183.0,
+   "texto": "CORRIENDOSEGUN",
+   "zona": "abajo"
+  },
+  {
+   "desde": 183.5,
+   "hasta": 184.0,
+   "texto": "ACUERDO DE ARMISTICIO / PANMUNJOM·27DEJULIODE1953 / NO DISPARAR A TRAVES DE LA LiNEA / NO CRUZAR LA LiNEA / ELARMISTICIO",
+   "zona": "centro"
+  },
+  {
+   "desde": 184.5,
+   "hasta": 184.5,
+   "texto": "ACUERDO DE ARMISTICIO / PANMUNJOM·27DEJULIODE1953 / NO DISPARAR A TRAVES DE LA LiNEA / NO CRUZAR LA LINEA / LAGUERRA",
+   "zona": "centro"
+  },
+  {
+   "desde": 185.0,
+   "hasta": 185.0,
+   "texto": "ACUERDO DE ARMISTICIO / PANMUNJOM·27DEJULIODE1953 / NO DISPARAR A TRAVES DE LA LiNEA / NO CRUZAR LA LiNEA / DISPARAR",
+   "zona": "centro"
+  },
+  {
+   "desde": 185.5,
+   "hasta": 185.5,
+   "texto": "ACUERDO DE ARMISTICIO / PANMUNJOM·27DEJULIODE1953 / NO DISPARAR A TRAVES DE LA LiNEA / NO CRUZAR LA LiNEA / ATRAVéS",
+   "zona": "centro"
+  },
+  {
+   "desde": 186.0,
+   "hasta": 186.0,
+   "texto": "ACUERDO DE ARMISTICIO / PANMUNJOM·27DEJULIODE1953 / NO DISPARAR A TRAVES DE LA LiNEA / NO CRUZAR LA LINEA / DEESTALINEA",
+   "zona": "centro"
+  },
+  {
+   "desde": 186.5,
+   "hasta": 186.5,
+   "texto": "ACUERDO DE ARMISTICIO / PANMUNJOM·27DEJULIODE1953 / NO DISPARAR A TRAVES DE LA LiNEA / NO CRUZAR LA LINEA / 7CRUZARLA",
+   "zona": "centro"
+  },
+  {
+   "desde": 187.0,
+   "hasta": 187.5,
+   "texto": "ACUERDO DE ARMISTICIO / PANMUNJOM·27DEJULIODE1953 / NO DISPARAR A TRAVES DE LA LiNEA / NO CRUZAR LA LiNEA / ESTPROHIBIDO",
+   "zona": "centro"
+  },
+  {
+   "desde": 188.0,
+   "hasta": 188.5,
+   "texto": "ACUERDO DE ARMISTICIO / PANMUNJOM·27DEJULIODE1953 / NO DISPARAR A TRAVES DE LA LiNEA / NO CRUZAR LA LiNEA / COREADELNORTE",
+   "zona": "centro"
+  },
+  {
+   "desde": 189.0,
+   "hasta": 189.0,
+   "texto": "ACUERDO DE ARMISTICIO / PANMUNJOM·27DEJULIODE1953 / NO DISPARAR A TRAVES DE LA LiNEA / NO CRUZAR LA LINEA / HACER",
+   "zona": "centro"
+  },
+  {
+   "desde": 189.5,
+   "hasta": 189.5,
+   "texto": "LAS DOS REGL / ACUERDO DE ARMISTICIO / PANMUNJOM·27 DE JULIO DE 1953 / NO DISPARARI TVIODADOE / NO CRUZAR LA LINEA LADO / LASDOSCOSAS",
+   "zona": "centro"
+  },
+  {
+   "desde": 190.0,
+   "hasta": 190.0,
+   "texto": "LAS DOS REGLAS / ROTAS / DELLADODEL",
+   "zona": "centro"
+  },
+  {
+   "desde": 190.5,
+   "hasta": 190.5,
+   "texto": "SUR",
+   "zona": "abajo"
+  },
+  {
+   "desde": 191.0,
+   "hasta": 191.0,
+   "texto": "DA UNOS",
+   "zona": "abajo"
+  },
+  {
+   "desde": 191.5,
+   "hasta": 191.5,
+   "texto": "PASOS",
+   "zona": "abajo"
+  },
+  {
+   "desde": 192.0,
+   "hasta": 192.0,
+   "texto": "MaS Y",
+   "zona": "abajo"
+  },
+  {
+   "desde": 192.5,
+   "hasta": 192.5,
+   "texto": "Y CAE DETR&S",
+   "zona": "abajo"
+  },
+  {
+   "desde": 193.0,
+   "hasta": 193.0,
+   "texto": "BAJO",
+   "zona": "abajo"
+  },
+  {
+   "desde": 193.5,
+   "hasta": 193.5,
+   "texto": "SOBRE UN MONTON",
+   "zona": "abajo"
+  },
+  {
+   "desde": 194.0,
+   "hasta": 194.0,
+   "texto": "DE HOJAS SECAS",
+   "zona": "abajo"
+  },
+  {
+   "desde": 194.5,
+   "hasta": 194.5,
+   "texto": "DEHOJASSECAS",
+   "zona": "abajo"
+  },
+  {
+   "desde": 195.0,
+   "hasta": 195.0,
+   "texto": "CINCO BALAZOS",
+   "zona": "abajo"
+  },
+  {
+   "desde": 195.5,
+   "hasta": 195.5,
+   "texto": "BALAZOS / CINCO BALAZOS",
+   "zona": "centro"
+  },
+  {
+   "desde": 196.0,
+   "hasta": 196.0,
+   "texto": "PIERDESANGRE",
+   "zona": "abajo"
+  },
+  {
+   "desde": 196.5,
+   "hasta": 196.5,
+   "texto": "MUY R&PIDO Y",
+   "zona": "abajo"
+  },
+  {
+   "desde": 197.0,
+   "hasta": 197.0,
+   "texto": "MUY RaPIDO",
+   "zona": "abajo"
+  },
+  {
+   "desde": 197.5,
+   "hasta": 197.5,
+   "texto": "SE PUEDE MOVER",
+   "zona": "abajo"
+  },
+  {
+   "desde": 198.0,
+   "hasta": 198.0,
+   "texto": "LOS SOLDADOS",
+   "zona": "abajo"
+  },
+  {
+   "desde": 198.5,
+   "hasta": 198.5,
+   "texto": "DEL SUR LO",
+   "zona": "abajo"
+  },
+  {
+   "desde": 199.0,
+   "hasta": 199.0,
+   "texto": "VEN",
+   "zona": "abajo"
+  },
+  {
+   "desde": 199.5,
+   "hasta": 199.5,
+   "texto": "UN PROBLEMA",
+   "zona": "abajo"
+  },
+  {
+   "desde": 200.0,
+   "hasta": 200.0,
+   "texto": "LOS SOLDADOS",
+   "zona": "abajo"
+  },
+  {
+   "desde": 200.5,
+   "hasta": 201.0,
+   "texto": "DEL NORTE SIGUEN",
+   "zona": "abajo"
+  },
+  {
+   "desde": 201.5,
+   "hasta": 201.5,
+   "texto": "AHi CON",
+   "zona": "abajo"
+  },
+  {
+   "desde": 202.0,
+   "hasta": 202.0,
+   "texto": "SUS ARMASSI",
+   "zona": "abajo"
+  },
+  {
+   "desde": 202.5,
+   "hasta": 202.5,
+   "texto": "ALGUIEN",
+   "zona": "abajo"
+  },
+  {
+   "desde": 203.0,
+   "hasta": 203.0,
+   "texto": "SE LEVANTA",
+   "zona": "abajo"
+  },
+  {
+   "desde": 203.5,
+   "hasta": 203.5,
+   "texto": "éL",
+   "zona": "abajo"
+  },
+  {
+   "desde": 204.0,
+   "hasta": 204.0,
+   "texto": "TAMBIEN LE",
+   "zona": "abajo"
+  },
+  {
+   "desde": 204.5,
+   "hasta": 204.5,
+   "texto": "PUEDEN DISPARAR",
+   "zona": "abajo"
+  },
+  {
+   "desde": 205.0,
+   "hasta": 205.0,
+   "texto": "ESTO",
+   "zona": "abajo"
+  },
+  {
+   "desde": 205.5,
+   "hasta": 205.5,
+   "texto": "CONVERTIRSE",
+   "zona": "abajo"
+  },
+  {
+   "desde": 206.0,
+   "hasta": 206.5,
+   "texto": "EN UNA BATALLA",
+   "zona": "abajo"
+  },
+  {
+   "desde": 207.0,
+   "hasta": 207.0,
+   "texto": "ASY QUE",
+   "zona": "abajo"
+  },
+  {
+   "desde": 207.5,
+   "hasta": 207.5,
+   "texto": "TRES SOLDADOS",
+   "zona": "abajo"
+  },
+  {
+   "desde": 208.0,
+   "hasta": 208.0,
+   "texto": "SURCOREANOS",
+   "zona": "abajo"
+  },
+  {
+   "desde": 208.5,
+   "hasta": 208.5,
+   "texto": "MP / ALGO INCREiBLE",
+   "zona": "centro"
+  },
+  {
+   "desde": 209.0,
+   "hasta": 209.0,
+   "texto": "ALGO INCREIBLE / ALGOINCREiBLE",
+   "zona": "centro"
+  },
+  {
+   "desde": 209.5,
+   "hasta": 209.5,
+   "texto": "MP / UN OFICIAL",
+   "zona": "centro"
+  },
+  {
+   "desde": 210.0,
+   "hasta": 210.0,
+   "texto": "MP / YDOSSARGENTOS",
+   "zona": "centro"
+  },
+  {
+   "desde": 210.5,
+   "hasta": 210.5,
+   "texto": "MP / Y DOS SARGENTOS",
+   "zona": "centro"
+  },
+  {
+   "desde": 211.0,
+   "hasta": 211.0,
+   "texto": "MP / TIRANALSUELO",
+   "zona": "centro"
+  },
+  {
+   "desde": 211.5,
+   "hasta": 211.5,
+   "texto": "TIRANALSUELO",
+   "zona": "abajo"
+  },
+  {
+   "desde": 212.0,
+   "hasta": 212.0,
+   "texto": "Y SE ARRASTRAN",
+   "zona": "abajo"
+  },
+  {
+   "desde": 212.5,
+   "hasta": 212.5,
+   "texto": "HACIA éL",
+   "zona": "abajo"
+  },
+  {
+   "desde": 213.0,
+   "hasta": 213.5,
+   "texto": "ENTRELASHOJAS",
+   "zona": "abajo"
+  },
+  {
+   "desde": 214.0,
+   "hasta": 214.0,
+   "texto": "CENTIMETRO / CENTiMETRO",
+   "zona": "centro"
+  },
+  {
+   "desde": 214.5,
+   "hasta": 214.5,
+   "texto": "CENTIMETRO / CENTIMETRO / ACENTIMETRO",
+   "zona": "centro"
+  },
+  {
+   "desde": 215.0,
+   "hasta": 215.0,
+   "texto": "CENTIMETRO / CENTIMETRO / A LA VISTA",
+   "zona": "centro"
+  },
+  {
+   "desde": 215.5,
+   "hasta": 215.5,
+   "texto": "CENTIMETRO / CENTIMETRO / DEL NORTE",
+   "zona": "centro"
+  },
+  {
+   "desde": 216.0,
+   "hasta": 216.0,
+   "texto": "LO AGARRAN",
+   "zona": "abajo"
+  },
+  {
+   "desde": 216.5,
+   "hasta": 216.5,
+   "texto": "Y LO ARRASTRAN",
+   "zona": "abajo"
+  },
+  {
+   "desde": 217.0,
+   "hasta": 217.0,
+   "texto": "HASTA PONERLO",
+   "zona": "abajo"
+  },
+  {
+   "desde": 217.5,
+   "hasta": 217.5,
+   "texto": "A SALVO",
+   "zona": "abajo"
+  },
+  {
+   "desde": 218.0,
+   "hasta": 218.0,
+   "texto": "ESTaVIVO",
+   "zona": "abajo"
+  },
+  {
+   "desde": 218.5,
+   "hasta": 218.5,
+   "texto": "VIVO.PERO APENAS / PEROAPENAS",
+   "zona": "centro"
+  },
+  {
+   "desde": 219.0,
+   "hasta": 219.0,
+   "texto": "VIVO.PERO APENAS / UNHELICOPTERO",
+   "zona": "centro"
+  },
+  {
+   "desde": 219.5,
+   "hasta": 219.5,
+   "texto": "U.S.ARMY / UN HELICOPTERO",
+   "zona": "centro"
+  },
+  {
+   "desde": 220.0,
+   "hasta": 220.0,
+   "texto": "DE ESTADOS",
+   "zona": "abajo"
+  },
+  {
+   "desde": 220.5,
+   "hasta": 220.5,
+   "texto": "U.S / UNIDOS VIENE",
+   "zona": "centro"
+  },
+  {
+   "desde": 221.0,
+   "hasta": 221.0,
+   "texto": "U.S. / A RECOGERLO",
+   "zona": "centro"
+  },
+  {
+   "desde": 221.5,
+   "hasta": 221.5,
+   "texto": "EN EL AIRE",
+   "zona": "abajo"
+  },
+  {
+   "desde": 222.0,
+   "hasta": 222.0,
+   "texto": "UNO DE SUS",
+   "zona": "abajo"
+  },
+  {
+   "desde": 222.5,
+   "hasta": 222.5,
+   "texto": "PULMONES COLAPSA",
+   "zona": "abajo"
+  },
+  {
+   "desde": 223.0,
+   "hasta": 223.0,
+   "texto": "SU PULMON / PULMONES COLAPSA",
+   "zona": "centro"
+  },
+  {
+   "desde": 223.5,
+   "hasta": 223.5,
+   "texto": "LA TRIPULACION",
+   "zona": "abajo"
+  },
+  {
+   "desde": 224.0,
+   "hasta": 224.0,
+   "texto": "ESTADOUNIDENSE",
+   "zona": "abajo"
+  },
+  {
+   "desde": 224.5,
+   "hasta": 224.5,
+   "texto": "LE CLAVA",
+   "zona": "abajo"
+  },
+  {
+   "desde": 225.0,
+   "hasta": 225.0,
+   "texto": "UNA / UNA AGUJA GRANDE",
+   "zona": "centro"
+  },
+  {
+   "desde": 225.5,
+   "hasta": 225.5,
+   "texto": "UNA AGUJA EN EL / PECHO / UNA AGUJA GRANDE",
+   "zona": "centro"
+  },
+  {
+   "desde": 226.0,
+   "hasta": 226.0,
+   "texto": "UNA AGUJA EN EL / PECHO / EN EL PECHO",
+   "zona": "centro"
+  },
+  {
+   "desde": 226.5,
+   "hasta": 226.5,
+   "texto": "UNA AGUJA EN EL / PECHO / PARA QUE PUEDA",
+   "zona": "centro"
+  },
+  {
+   "desde": 227.0,
+   "hasta": 227.0,
+   "texto": "UNA AGUJA EN EL / PECHO / RESPIRANDO",
+   "zona": "centro"
+  },
+  {
+   "desde": 227.5,
+   "hasta": 227.5,
+   "texto": "UNO DE ELLOS",
+   "zona": "abajo"
+  },
+  {
+   "desde": 228.0,
+   "hasta": 228.0,
+   "texto": "UN SARGENTO",
+   "zona": "abajo"
+  },
+  {
+   "desde": 228.5,
+   "hasta": 229.0,
+   "texto": "DE TEXAS LLAMADO",
+   "zona": "abajo"
+  },
+  {
+   "desde": 229.5,
+   "hasta": 230.0,
+   "texto": "Gopal Singh / SARGENTO DE TEXAS / GOPAL SINGH",
+   "zona": "centro"
+  },
+  {
+   "desde": 230.5,
+   "hasta": 230.5,
+   "texto": "ACUERDATE DE ES / DEESENOMBRE",
+   "zona": "centro"
+  },
+  {
+   "desde": 231.0,
+   "hasta": 231.0,
+   "texto": "ACUERDATE DE ESE / NOMBRE / DEESENOMBRE",
+   "zona": "centro"
+  },
+  {
+   "desde": 231.5,
+   "hasta": 232.0,
+   "texto": "ACUERDATE DE ESE / NOMBRE / AnOS DESPUéS",
+   "zona": "centro"
+  },
+  {
+   "desde": 232.5,
+   "hasta": 232.5,
+   "texto": "ACUERDATE DE ESE / NOMBRE / LO VA",
+   "zona": "centro"
+  },
+  {
+   "desde": 233.0,
+   "hasta": 233.0,
+   "texto": "ACUERDATE DE ESE / NOMBRE / ENCONTRARLO",
+   "zona": "centro"
+  },
+  {
+   "desde": 233.5,
+   "hasta": 233.5,
+   "texto": "U.S.ARMY / LLEVAN",
+   "zona": "centro"
+  },
+  {
+   "desde": 234.0,
+   "hasta": 234.0,
+   "texto": "U.S.ARMY / A UN HOSPITAL",
+   "zona": "centro"
+  },
+  {
+   "desde": 234.5,
+   "hasta": 234.5,
+   "texto": "U.S.ARMY / AL SUR DE",
+   "zona": "centro"
+  },
+  {
+   "desde": 235.0,
+   "hasta": 235.0,
+   "texto": "U.S.ARMY / SEuL",
+   "zona": "centro"
+  },
+  {
+   "desde": 235.5,
+   "hasta": 235.5,
+   "texto": "U.S.ARMY / LOS CIRUJANOS",
+   "zona": "centro"
+  },
+  {
+   "desde": 236.0,
+   "hasta": 236.5,
+   "texto": "U.S.ARMY / DE TRAUMA M&S",
+   "zona": "centro"
+  },
+  {
+   "desde": 237.0,
+   "hasta": 237.0,
+   "texto": "U.S.ARMY / FAMOSOS DEL PAiS",
+   "zona": "centro"
+  },
+  {
+   "desde": 237.5,
+   "hasta": 237.5,
+   "texto": "EL EL DOCTOR",
+   "zona": "abajo"
+  },
+  {
+   "desde": 238.0,
+   "hasta": 238.0,
+   "texto": "U.S.ARMY / Lee Cook-jong / CIRUTANODE TRAUMA / EL ELDOCTOR",
+   "zona": "centro"
+  },
+  {
+   "desde": 238.5,
+   "hasta": 238.5,
+   "texto": "U.S.ARMY / Lee Cook-jong / CIRUJANO DE TRAUMA / LEE COOK YOUNG",
+   "zona": "centro"
+  },
+  {
+   "desde": 239.0,
+   "hasta": 239.0,
+   "texto": "AnOS ANTES",
+   "zona": "abajo"
+  },
+  {
+   "desde": 239.5,
+   "hasta": 239.5,
+   "texto": "HABIA SALVADO",
+   "zona": "abajo"
+  },
+  {
+   "desde": 240.0,
+   "hasta": 240.5,
+   "texto": "A UN CAPITaN",
+   "zona": "abajo"
+  },
+  {
+   "desde": 241.0,
+   "hasta": 241.0,
+   "texto": "DE BARCO BALEADO",
+   "zona": "abajo"
+  },
+  {
+   "desde": 241.5,
+   "hasta": 241.5,
+   "texto": "POR PIRATAS",
+   "zona": "abajo"
+  },
+  {
+   "desde": 242.0,
+   "hasta": 242.0,
+   "texto": "PIRATAS SOMALiES / SOMALIES PERO",
+   "zona": "centro"
+  },
+  {
+   "desde": 242.5,
+   "hasta": 242.5,
+   "texto": "HR128 / SOMALIESPERO",
+   "zona": "centro"
+  },
+  {
+   "desde": 243.0,
+   "hasta": 243.5,
+   "texto": "HR128 / HABIA VISTO",
+   "zona": "centro"
+  },
+  {
+   "desde": 244.0,
+   "hasta": 244.0,
+   "texto": "HR1 / NUNCAALGO",
+   "zona": "centro"
+  },
+  {
+   "desde": 244.5,
+   "hasta": 244.5,
+   "texto": "NUNCA ALGO",
+   "zona": "abajo"
+  },
+  {
+   "desde": 245.0,
+   "hasta": 245.0,
+   "texto": "QUE ESTa A",
+   "zona": "abajo"
+  },
+  {
+   "desde": 245.5,
+   "hasta": 245.5,
+   "texto": "DEENCONTRAR",
+   "zona": "abajo"
+  },
+  {
+   "desde": 246.0,
+   "hasta": 246.0,
+   "texto": "PERDIO CASI",
+   "zona": "abajo"
+  },
+  {
+   "desde": 246.5,
+   "hasta": 246.5,
+   "texto": "PERDI6 CASI",
+   "zona": "abajo"
+  },
+  {
+   "desde": 247.0,
+   "hasta": 247.0,
+   "texto": "DE SU SANGRE",
+   "zona": "abajo"
+  },
+  {
+   "desde": 247.5,
+   "hasta": 247.5,
+   "texto": "50% / DESU SANGRE,PERDIDA / DESUSANGRE",
+   "zona": "centro"
+  },
+  {
+   "desde": 248.0,
+   "hasta": 248.0,
+   "texto": "LE ROMPIERON",
+   "zona": "abajo"
+  },
+  {
+   "desde": 248.5,
+   "hasta": 249.0,
+   "texto": "LOS INTESTINOS",
+   "zona": "abajo"
+  },
+  {
+   "desde": 249.5,
+   "hasta": 249.5,
+   "texto": "EN SIETE LUGARES",
+   "zona": "abajo"
+  },
+  {
+   "desde": 250.0,
+   "hasta": 250.0,
+   "texto": "HERIDAS EN ELINTESTINO / ENSIETELUGARES",
+   "zona": "centro"
+  },
+  {
+   "desde": 250.5,
+   "hasta": 250.5,
+   "texto": "HR12 / LO OPERAN",
+   "zona": "centro"
+  },
+  {
+   "desde": 251.0,
+   "hasta": 251.0,
+   "texto": "YLUEGO",
+   "zona": "abajo"
+  },
+  {
+   "desde": 251.5,
+   "hasta": 251.5,
+   "texto": "TIENEN QUE",
+   "zona": "abajo"
+  },
+  {
+   "desde": 252.0,
+   "hasta": 252.0,
+   "texto": "DOS OPERACIONES / A OPERARLO",
+   "zona": "centro"
+  },
+  {
+   "desde": 252.5,
+   "hasta": 252.5,
+   "texto": "HR128 / YMIENTRAS EST&N",
+   "zona": "centro"
+  },
+  {
+   "desde": 253.0,
+   "hasta": 253.0,
+   "texto": "HR128 / YMIENTRASEST&N",
+   "zona": "centro"
+  },
+  {
+   "desde": 253.5,
+   "hasta": 253.5,
+   "texto": "HR128 / DENTRO DEEL",
+   "zona": "centro"
+  },
+  {
+   "desde": 254.0,
+   "hasta": 254.0,
+   "texto": "HR128 / ENCUENTRAN ALGO",
+   "zona": "centro"
+  },
+  {
+   "desde": 254.5,
+   "hasta": 254.5,
+   "texto": "HR 128 / QUELOSDEJA",
+   "zona": "centro"
+  },
+  {
+   "desde": 255.0,
+   "hasta": 255.0,
+   "texto": "HR128 / QUELOSDEJA",
+   "zona": "centro"
+  },
+  {
+   "desde": 255.5,
+   "hasta": 255.5,
+   "texto": "HR128 / HELADOSGUSANOS",
+   "zona": "centro"
+  },
+  {
+   "desde": 256.0,
+   "hasta": 256.0,
+   "texto": "GUSANOS / HELADOSGUSANOS",
+   "zona": "centro"
+  },
+  {
+   "desde": 256.5,
+   "hasta": 256.5,
+   "texto": "GUSANOS",
+   "zona": "arriba"
+  },
+  {
+   "desde": 257.0,
+   "hasta": 257.0,
+   "texto": "DECENAS",
+   "zona": "abajo"
+  },
+  {
+   "desde": 257.5,
+   "hasta": 258.0,
+   "texto": "PARaSITOS",
+   "zona": "abajo"
+  },
+  {
+   "desde": 258.5,
+   "hasta": 258.5,
+   "texto": "VIVIENDO DENTRO",
+   "zona": "abajo"
+  },
+  {
+   "desde": 259.0,
+   "hasta": 259.5,
+   "texto": "DE SU CUERPO",
+   "zona": "abajo"
+  },
+  {
+   "desde": 260.0,
+   "hasta": 260.0,
+   "texto": "25 / 20 / 15 / EL MaS LARGO",
+   "zona": "centro"
+  },
+  {
+   "desde": 260.5,
+   "hasta": 260.5,
+   "texto": "OCM / 25 / 20 / 15 / MIDEVEINTISIETE",
+   "zona": "centro"
+  },
+  {
+   "desde": 261.0,
+   "hasta": 261.0,
+   "texto": "22CM / EL MAS LARGO / 20 25 / MIDEVEINTISIETE",
+   "zona": "centro"
+  },
+  {
+   "desde": 261.5,
+   "hasta": 261.5,
+   "texto": "27CM / EL MAS LARGO / 20 25 / CENTIMETROS",
+   "zona": "centro"
+  },
+  {
+   "desde": 262.0,
+   "hasta": 262.0,
+   "texto": "TAMBIéN TIENE",
+   "zona": "abajo"
+  },
+  {
+   "desde": 262.5,
+   "hasta": 262.5,
+   "texto": "TUBERCULOSIS / TUBERCULOSIS",
+   "zona": "centro"
+  },
+  {
+   "desde": 263.0,
+   "hasta": 263.0,
+   "texto": "TUBERCULOSISY / HEPATITISB / HEPATITIS B",
+   "zona": "centro"
+  },
+  {
+   "desde": 263.5,
+   "hasta": 263.5,
+   "texto": "TUBERCULOSIS / HEPATITISB / HEPATITIS B",
+   "zona": "centro"
+  },
+  {
+   "desde": 264.0,
+   "hasta": 264.0,
+   "texto": "ESTOMAGO",
+   "zona": "abajo"
+  },
+  {
+   "desde": 264.5,
+   "hasta": 264.5,
+   "texto": "CASI",
+   "zona": "abajo"
+  },
+  {
+   "desde": 265.0,
+   "hasta": 265.0,
+   "texto": "NO HAY COMIDA",
+   "zona": "abajo"
+  },
+  {
+   "desde": 265.5,
+   "hasta": 265.5,
+   "texto": "SOLO GRANOS",
+   "zona": "abajo"
+  },
+  {
+   "desde": 266.0,
+   "hasta": 266.0,
+   "texto": "SOLO MAI / DE MAiZ",
+   "zona": "centro"
+  },
+  {
+   "desde": 266.5,
+   "hasta": 266.5,
+   "texto": "SOLO MAiZ CRUDO / DURO Y CRUDO",
+   "zona": "centro"
+  },
+  {
+   "desde": 267.0,
+   "hasta": 267.0,
+   "texto": "ACUeRDATE ESTE",
+   "zona": "abajo"
+  },
+  {
+   "desde": 267.5,
+   "hasta": 267.5,
+   "texto": "ACUeRDATEESTE",
+   "zona": "abajo"
+  },
+  {
+   "desde": 268.0,
+   "hasta": 268.0,
+   "texto": "NO",
+   "zona": "abajo"
+  },
+  {
+   "desde": 268.5,
+   "hasta": 268.5,
+   "texto": "NOES / ES UN CAMPESINO",
+   "zona": "centro"
+  },
+  {
+   "desde": 269.0,
+   "hasta": 269.0,
+   "texto": "NO ES UN CAMPESINO / MUERTODEHAMBRE",
+   "zona": "centro"
+  },
+  {
+   "desde": 269.5,
+   "hasta": 269.5,
+   "texto": "ES UNO",
+   "zona": "abajo"
+  },
+  {
+   "desde": 270.0,
+   "hasta": 270.0,
+   "texto": "DE LOSSOLDADOS",
+   "zona": "abajo"
+  },
+  {
+   "desde": 270.5,
+   "hasta": 271.0,
+   "texto": "ELEGIDOSELHIJO",
+   "zona": "abajo"
+  },
+  {
+   "desde": 271.5,
+   "hasta": 271.5,
+   "texto": "EL HIJO DE / DE UN GENERAL",
+   "zona": "centro"
+  },
+  {
+   "desde": 272.0,
+   "hasta": 272.0,
+   "texto": "EL HIJO DE UN / GENERAL / DE UN GENERAL / ELEGIDO",
+   "zona": "centro"
+  },
+  {
+   "desde": 272.5,
+   "hasta": 272.5,
+   "texto": "ASI VIVEN",
+   "zona": "abajo"
+  },
+  {
+   "desde": 273.0,
+   "hasta": 273.5,
+   "texto": "LOSAFORTUNADOS",
+   "zona": "abajo"
+  },
+  {
+   "desde": 274.0,
+   "hasta": 274.0,
+   "texto": "EY todoS LoS DemaS? / COMO VIVEN",
+   "zona": "centro"
+  },
+  {
+   "desde": 274.5,
+   "hasta": 274.5,
+   "texto": "EY TODOS LOS DEMAS? / TODOS LOS DEMaS",
+   "zona": "centro"
+  },
+  {
+   "desde": 275.0,
+   "hasta": 275.0,
+   "texto": "Y TODOSLOS DEMAS? / TIMAHORA·SOLDADODELNORTE ULTIMAHORA·SOLDADODELNORTE ULTIMA HORA·SOLDADC / TIMAHORA·SOLDADODELNORTE ULTIMAHORA·SOLDADODELNORTE ULTIMAHORA·SOLDADO / DIARIODESEUL / OLDADODELNORT / UZABAJOLASBAL / TIMAHORA·S ORA·SOLDADODELNORTE ULTIMAHORA·SOLDADO / TODA COREA",
+   "zona": "centro"
+  },
+  {
+   "desde": 275.5,
+   "hasta": 275.5,
+   "texto": "IMAHORA·SOLDADODELNORTE ULTIMAHORA·SOLDADODELNORTE ULTIMAHORA·SOLDADO / IMAHORA·SOLDADODELNORTE ULTIMAHORA·SOLDADODELNORTE ULTIMAHORA·SOLDADO / NOTICIAS24 / IMAHORA HORA·SOLDADODELNORTE ULTIMAHORA·SOLDADO / SOLDADODELNORTE / UZABAJOLASBAL / LAMANANA ELHERALDO / BAJO LARUZA BAJO LAS BAL / DEL SUR",
+   "zona": "centro"
+  },
+  {
+   "desde": 276.0,
+   "hasta": 276.0,
+   "texto": "AHORA·SOLDADODELNORTE ULTIMAHORA·SOLDADODELNORTE ULTIMA HORA·SOLDADODE / AHORA·SOLDADODELNORTE ULTIMAHORA·SOLDADODELNORTE ULTIMAHORA·SOLDADODE / AHORA·SOLDADODELNORTE ULTIMAHORA·SOLDADODELNORTE ULTIMAHORA·SOLDADODE / NOTICIAS24 ELOBSERVADOR DIARIODESEUL / HABLADEEL",
+   "zona": "centro"
+  },
+  {
+   "desde": 276.5,
+   "hasta": 276.5,
+   "texto": "DURANTE DIAS O",
+   "zona": "abajo"
+  },
+  {
+   "desde": 277.0,
+   "hasta": 277.0,
+   "texto": "DURANTE DIAS",
+   "zona": "abajo"
+  },
+  {
+   "desde": 277.5,
+   "hasta": 277.5,
+   "texto": "ESTA INCONSCIENTE",
+   "zona": "abajo"
+  },
+  {
+   "desde": 278.0,
+   "hasta": 278.0,
+   "texto": "ESTaINCONSCIENTE",
+   "zona": "abajo"
+  },
+  {
+   "desde": 278.5,
+   "hasta": 278.5,
+   "texto": "CONECTADO",
+   "zona": "abajo"
+  },
+  {
+   "desde": 279.0,
+   "hasta": 279.0,
+   "texto": "A UNAM&QUINA",
+   "zona": "abajo"
+  },
+  {
+   "desde": 279.5,
+   "hasta": 279.5,
+   "texto": "PARA RESPIRAR",
+   "zona": "abajo"
+  },
+  {
+   "desde": 280.0,
+   "hasta": 280.0,
+   "texto": "NADIE SABESI",
+   "zona": "abajo"
+  },
+  {
+   "desde": 280.5,
+   "hasta": 281.0,
+   "texto": "DESPERTARA? / VAADESPERTAR",
+   "zona": "centro"
+  },
+  {
+   "desde": 281.5,
+   "hasta": 281.5,
+   "texto": "QUEUNAMAANA",
+   "zona": "abajo"
+  },
+  {
+   "desde": 282.0,
+   "hasta": 282.5,
+   "texto": "ABRELOSOJOS",
+   "zona": "abajo"
+  },
+  {
+   "desde": 283.0,
+   "hasta": 283.0,
+   "texto": "TEDUELETODO",
+   "zona": "abajo"
+  },
+  {
+   "desde": 283.5,
+   "hasta": 283.5,
+   "texto": "TE DUELE TODO",
+   "zona": "abajo"
+  },
+  {
+   "desde": 284.0,
+   "hasta": 284.0,
+   "texto": "Y lo Primero",
+   "zona": "abajo"
+  },
+  {
+   "desde": 284.5,
+   "hasta": 285.0,
+   "texto": "SABER ES",
+   "zona": "abajo"
+  },
+  {
+   "desde": 285.5,
+   "hasta": 285.5,
+   "texto": "DoNDEESTaESTO",
+   "zona": "abajo"
+  },
+  {
+   "desde": 286.0,
+   "hasta": 286.0,
+   "texto": "《ESTO ES / CO / ES COREA DEL",
+   "zona": "centro"
+  },
+  {
+   "desde": 286.5,
+   "hasta": 286.5,
+   "texto": "《ESTO ES / COREA DEL / SUR?》 / SUR",
+   "zona": "centro"
+  },
+  {
+   "desde": 287.0,
+   "hasta": 287.0,
+   "texto": "《ESTO ES / COREA DEL / SUR?》 / LOS MeDICOS",
+   "zona": "centro"
+  },
+  {
+   "desde": 287.5,
+   "hasta": 287.5,
+   "texto": "《ESTO ES / COREA DEL / SUR?》 / LE DICEN QUE",
+   "zona": "centro"
+  },
+  {
+   "desde": 288.0,
+   "hasta": 288.0,
+   "texto": "SiY ENTONCES",
+   "zona": "abajo"
+  },
+  {
+   "desde": 288.5,
+   "hasta": 288.5,
+   "texto": "PIDE",
+   "zona": "abajo"
+  },
+  {
+   "desde": 289.0,
+   "hasta": 289.0,
+   "texto": "ALGO QUE NADIE",
+   "zona": "abajo"
+  },
+  {
+   "desde": 289.5,
+   "hasta": 289.5,
+   "texto": "mil. / ESPERA MuSICA",
+   "zona": "abajo"
+  },
+  {
+   "desde": 290.0,
+   "hasta": 290.0,
+   "texto": "ESPERA MuSICA",
+   "zona": "abajo"
+  },
+  {
+   "desde": 290.5,
+   "hasta": 290.5,
+   "texto": "POP DE COREA",
+   "zona": "abajo"
+  },
+  {
+   "desde": 291.0,
+   "hasta": 291.0,
+   "texto": "DEL SUR",
+   "zona": "abajo"
+  },
+  {
+   "desde": 291.5,
+   "hasta": 291.5,
+   "texto": "CANCIONES QUE",
+   "zona": "abajo"
+  },
+  {
+   "desde": 292.0,
+   "hasta": 292.0,
+   "texto": "EN EL NORTE",
+   "zona": "abajo"
+  },
+  {
+   "desde": 292.5,
+   "hasta": 292.5,
+   "texto": "PUEDEN COSTAR",
+   "zona": "abajo"
+  },
+  {
+   "desde": 293.0,
+   "hasta": 293.0,
+   "texto": "PROH / UN CASTIGO",
+   "zona": "centro"
+  },
+  {
+   "desde": 293.5,
+   "hasta": 293.5,
+   "texto": "ASi QUE LE",
+   "zona": "abajo"
+  },
+  {
+   "desde": 294.0,
+   "hasta": 294.0,
+   "texto": "PONEN",
+   "zona": "abajo"
+  },
+  {
+   "desde": 294.5,
+   "hasta": 294.5,
+   "texto": "K POP",
+   "zona": "abajo"
+  },
+  {
+   "desde": 295.0,
+   "hasta": 295.0,
+   "texto": "YPELICULAS",
+   "zona": "abajo"
+  },
+  {
+   "desde": 295.5,
+   "hasta": 295.5,
+   "texto": "UNIDOS",
+   "zona": "abajo"
+  },
+  {
+   "desde": 296.0,
+   "hasta": 296.5,
+   "texto": "LE ENCANTAN",
+   "zona": "abajo"
+  },
+  {
+   "desde": 297.0,
+   "hasta": 297.0,
+   "texto": "TODOPODEROSO",
+   "zona": "abajo"
+  },
+  {
+   "desde": 297.5,
+   "hasta": 297.5,
+   "texto": "Y LA SERIE",
+   "zona": "abajo"
+  },
+  {
+   "desde": 298.0,
+   "hasta": 298.5,
+   "texto": "CSI",
+   "zona": "abajo"
+  },
+  {
+   "desde": 299.0,
+   "hasta": 299.0,
+   "texto": "LES DICE A",
+   "zona": "abajo"
+  },
+  {
+   "desde": 299.5,
+   "hasta": 300.0,
+   "texto": "LOS PERIODISTAS",
+   "zona": "abajo"
+  },
+  {
+   "desde": 300.5,
+   "hasta": 300.5,
+   "texto": "《NO SE VA A MOn / A MORIR",
+   "zona": "centro"
+  },
+  {
+   "desde": 301.0,
+   "hasta": 301.5,
+   "texto": "PERODENOCHE",
+   "zona": "abajo"
+  },
+  {
+   "desde": 302.0,
+   "hasta": 302.0,
+   "texto": "TERROR / TIENEPESADILLAS",
+   "zona": "centro"
+  },
+  {
+   "desde": 302.5,
+   "hasta": 302.5,
+   "texto": "TERROR A QUE LO / DEVUELVAN / TIENEPESADILLAS",
+   "zona": "centro"
+  },
+  {
+   "desde": 303.0,
+   "hasta": 303.0,
+   "texto": "TERROR A QUE LO / DEVUELVAN / TIENE TERROR DE",
+   "zona": "centro"
+  },
+  {
+   "desde": 303.5,
+   "hasta": 303.5,
+   "texto": "TERRORA QUE LO / DEVUELVAN / QUELODEVUELVAN",
+   "zona": "centro"
+  },
+  {
+   "desde": 304.0,
+   "hasta": 304.0,
+   "texto": "TERROR A QUE LO / DEVUELVAN / EN ELNORTE",
+   "zona": "centro"
+  },
+  {
+   "desde": 304.5,
+   "hasta": 304.5,
+   "texto": "LA REACCI6N",
+   "zona": "abajo"
+  },
+  {
+   "desde": 305.0,
+   "hasta": 305.0,
+   "texto": "ES RaPIDA",
+   "zona": "abajo"
+  },
+  {
+   "desde": 305.5,
+   "hasta": 306.0,
+   "texto": "CAMBIANATODOS",
+   "zona": "abajo"
+  },
+  {
+   "desde": 306.5,
+   "hasta": 306.5,
+   "texto": "TODOS / LOS GUARDIAS",
+   "zona": "centro"
+  },
+  {
+   "desde": 307.0,
+   "hasta": 307.0,
+   "texto": "TODOS LOS GUARDIAS, / CAMBIADOS / DEESECRUCE",
+   "zona": "centro"
+  },
+  {
+   "desde": 307.5,
+   "hasta": 307.5,
+   "texto": "CAVAN UNA ZANJA",
+   "zona": "abajo"
+  },
+  {
+   "desde": 308.0,
+   "hasta": 308.0,
+   "texto": "CAVANUNA ZANJA",
+   "zona": "abajo"
+  },
+  {
+   "desde": 308.5,
+   "hasta": 308.5,
+   "texto": "JUSTO DONDE SE",
+   "zona": "abajo"
+  },
+  {
+   "desde": 309.0,
+   "hasta": 309.0,
+   "texto": "ATASCOSUJEEP",
+   "zona": "abajo"
+  },
+  {
+   "desde": 309.5,
+   "hasta": 309.5,
+   "texto": "Y PONEN UN",
+   "zona": "abajo"
+  },
+  {
+   "desde": 310.0,
+   "hasta": 310.0,
+   "texto": "PORTON NUEVO",
+   "zona": "abajo"
+  },
+  {
+   "desde": 310.5,
+   "hasta": 310.5,
+   "texto": "EN LACARRETERA",
+   "zona": "abajo"
+  },
+  {
+   "desde": 311.0,
+   "hasta": 311.0,
+   "texto": "EN LA CARRETERA",
+   "zona": "abajo"
+  },
+  {
+   "desde": 311.5,
+   "hasta": 311.5,
+   "texto": "NUNCA MAS / VA A VOLVER",
+   "zona": "centro"
+  },
+  {
+   "desde": 312.0,
+   "hasta": 312.0,
+   "texto": "NUNCA MAS / A BAJAR POR",
+   "zona": "centro"
+  },
+  {
+   "desde": 312.5,
+   "hasta": 312.5,
+   "texto": "NUNCA MAS / ESA CARRETERA",
+   "zona": "centro"
+  },
+  {
+   "desde": 313.0,
+   "hasta": 313.0,
+   "texto": "LOS SOLDADOS QUE",
+   "zona": "abajo"
+  },
+  {
+   "desde": 313.5,
+   "hasta": 313.5,
+   "texto": "Y LOS QUELE / DISPARARON / LE DISPARARON",
+   "zona": "centro"
+  },
+  {
+   "desde": 314.0,
+   "hasta": 314.0,
+   "texto": "Y LOS QUE LE / DISPARARON? / LE DISPARARON",
+   "zona": "centro"
+  },
+  {
+   "desde": 314.5,
+   "hasta": 314.5,
+   "texto": "AnOS DESPUéS",
+   "zona": "abajo"
+  },
+  {
+   "desde": 315.0,
+   "hasta": 315.0,
+   "texto": "VA A",
+   "zona": "abajo"
+  },
+  {
+   "desde": 315.5,
+   "hasta": 315.5,
+   "texto": "DECIR",
+   "zona": "abajo"
+  },
+  {
+   "desde": 316.0,
+   "hasta": 316.0,
+   "texto": "ALGODEELLOS",
+   "zona": "abajo"
+  },
+  {
+   "desde": 316.5,
+   "hasta": 316.5,
+   "texto": "QUENADIEESPERA",
+   "zona": "abajo"
+  },
+  {
+   "desde": 317.0,
+   "hasta": 317.0,
+   "texto": "PERO HAY",
+   "zona": "abajo"
+  },
+  {
+   "desde": 317.5,
+   "hasta": 317.5,
+   "texto": "UNA PREGUNTA",
+   "zona": "abajo"
+  },
+  {
+   "desde": 318.0,
+   "hasta": 318.0,
+   "texto": "ESTA HISTORIA",
+   "zona": "abajo"
+  },
+  {
+   "desde": 318.5,
+   "hasta": 318.5,
+   "texto": "DESDE EL",
+   "zona": "abajo"
+  },
+  {
+   "desde": 319.0,
+   "hasta": 319.0,
+   "texto": "PRINCIPIO POR",
+   "zona": "abajo"
+  },
+  {
+   "desde": 319.5,
+   "hasta": 319.5,
+   "texto": "POR QUE / QUé CORRI6 NO",
+   "zona": "centro"
+  },
+  {
+   "desde": 320.0,
+   "hasta": 320.0,
+   "texto": "POR QUE / CORRIO? / QUé CORRI6 NO",
+   "zona": "centro"
+  },
+  {
+   "desde": 320.5,
+   "hasta": 320.5,
+   "texto": "NO ERA / ERA POBRE",
+   "zona": "centro"
+  },
+  {
+   "desde": 321.0,
+   "hasta": 321.0,
+   "texto": "SU PADRE",
+   "zona": "abajo"
+  },
+  {
+   "desde": 321.5,
+   "hasta": 321.5,
+   "texto": "ERA GENERAL",
+   "zona": "abajo"
+  },
+  {
+   "desde": 322.0,
+   "hasta": 322.0,
+   "texto": "TENiA TODO",
+   "zona": "abajo"
+  },
+  {
+   "desde": 322.5,
+   "hasta": 322.5,
+   "texto": "LO QUE",
+   "zona": "abajo"
+  },
+  {
+   "desde": 323.0,
+   "hasta": 323.0,
+   "texto": "EN ELNORTE",
+   "zona": "abajo"
+  },
+  {
+   "desde": 323.5,
+   "hasta": 323.5,
+   "texto": "SEPUEDETENER",
+   "zona": "abajo"
+  },
+  {
+   "desde": 324.0,
+   "hasta": 324.0,
+   "texto": "EL HERALDO / QUEESCONDEELSOLDADO? / LOS PERI6DICOS",
+   "zona": "centro"
+  },
+  {
+   "desde": 324.5,
+   "hasta": 325.0,
+   "texto": "EL HERALDO / QUEESCONDEELSOLDADO? / PUBLICAN RUMORES",
+   "zona": "centro"
+  },
+  {
+   "desde": 325.5,
+   "hasta": 325.5,
+   "texto": "EL HERALDO / QUEESCONDEELSOLDADO? / SALVAJESQUE",
+   "zona": "centro"
+  },
+  {
+   "desde": 326.0,
+   "hasta": 326.0,
+   "texto": "EL HERALDO / QUE ESCONDE EL SOLDADO? / HABIA COMETIDO",
+   "zona": "centro"
+  },
+  {
+   "desde": 326.5,
+   "hasta": 326.5,
+   "texto": "EL LA MANANA / QUE EUn CRimEn? / UN CRIMEN QUE",
+   "zona": "centro"
+  },
+  {
+   "desde": 327.0,
+   "hasta": 327.0,
+   "texto": "IUERALDO / LA MANANA / UN CRIMEN? / ALGUIEN HABIA",
+   "zona": "centro"
+  },
+  {
+   "desde": 327.5,
+   "hasta": 327.5,
+   "texto": "UERA / LA ALGUIEN MURIO: DIARIO DE SEUL / MUERTO EL",
+   "zona": "centro"
+  },
+  {
+   "desde": 328.0,
+   "hasta": 328.0,
+   "texto": "MUERTO éL",
+   "zona": "abajo"
+  },
+  {
+   "desde": 328.5,
+   "hasta": 328.5,
+   "texto": "《NOESVERDAD》 / NOESVERDAD",
+   "zona": "centro"
+  },
+  {
+   "desde": 329.0,
+   "hasta": 329.0,
+   "texto": "DICIEMBRE / 10 11 12 13 14 / 15 16 17 18 19 20 21 / 22 23 242526 27 28 / 2930 / DURANTE UN AKO",
+   "zona": "centro"
+  },
+  {
+   "desde": 329.5,
+   "hasta": 329.5,
+   "texto": "UN ANO / FEBRERO / 21 / 20 / 19 / 18 28 / 15 18 17 / 15 26 / 24 25 / 22 23 23 28 / 22 / 29 30 30 / 29 / DURANTE UN AKO",
+   "zona": "centro"
+  },
+  {
+   "desde": 330.0,
+   "hasta": 330.0,
+   "texto": "UN ANO DE SILENCIO / QINnr / 15 16 17 18 / 22 23 24252627028 / 2930 / NO DICE NADA",
+   "zona": "centro"
+  },
+  {
+   "desde": 330.5,
+   "hasta": 330.5,
+   "texto": "UN ANO DE SILENCIO / SEPTIEMBRE / 10 11 12 13 14 / 15 16 17 18 19 20 21 / 22 23 24252627 28 / 2930 / NO DICE NADA",
+   "zona": "centro"
+  },
+  {
+   "desde": 331.0,
+   "hasta": 331.0,
+   "texto": "UN ANO DE SILENCIO / NOVIEMBRE / 10 11 12 13 14 / 15 16 17 18 19 20 21 / 22 23 24252627 28 / 2930 / EN PuBLICO",
+   "zona": "centro"
+  },
+  {
+   "desde": 331.5,
+   "hasta": 331.5,
+   "texto": "HASTA QUE",
+   "zona": "abajo"
+  },
+  {
+   "desde": 332.0,
+   "hasta": 332.0,
+   "texto": "LE CUENTA",
+   "zona": "abajo"
+  },
+  {
+   "desde": 332.5,
+   "hasta": 332.5,
+   "texto": "SU VERSION",
+   "zona": "abajo"
+  },
+  {
+   "desde": 333.0,
+   "hasta": 333.0,
+   "texto": "A UN PERI6DICO",
+   "zona": "abajo"
+  },
+  {
+   "desde": 333.5,
+   "hasta": 333.5,
+   "texto": "JAPONéS",
+   "zona": "abajo"
+  },
+  {
+   "desde": 334.0,
+   "hasta": 334.0,
+   "texto": "REC00:13 / Y LA RESPUESTA",
+   "zona": "abajo"
+  },
+  {
+   "desde": 334.5,
+   "hasta": 334.5,
+   "texto": "LARESPUESTA / REC00:19 / YLA RESPUESTA",
+   "zona": "centro"
+  },
+  {
+   "desde": 335.0,
+   "hasta": 335.0,
+   "texto": "LA RESPUESTA / REC00:25 / NO ES",
+   "zona": "centro"
+  },
+  {
+   "desde": 335.5,
+   "hasta": 335.5,
+   "texto": "LARESPUESTA / REC00:31 / LA QUE NADIE",
+   "zona": "centro"
+  },
+  {
+   "desde": 336.0,
+   "hasta": 336.0,
+   "texto": "LA RESPUESTA / REC00:38 / ESPERABA",
+   "zona": "centro"
+  },
+  {
+   "desde": 336.5,
+   "hasta": 336.5,
+   "texto": "ESA MArANA",
+   "zona": "abajo"
+  },
+  {
+   "desde": 337.0,
+   "hasta": 337.5,
+   "texto": "NO TENA NINGUN",
+   "zona": "abajo"
+  },
+  {
+   "desde": 338.0,
+   "hasta": 338.0,
+   "texto": "NINGUN PLAN / PLANDEESCAPAR",
+   "zona": "centro"
+  },
+  {
+   "desde": 338.5,
+   "hasta": 338.5,
+   "texto": "SE HABIA METIDO",
+   "zona": "abajo"
+  },
+  {
+   "desde": 339.0,
+   "hasta": 339.0,
+   "texto": "EN PROBLEMAS",
+   "zona": "abajo"
+  },
+  {
+   "desde": 339.5,
+   "hasta": 339.5,
+   "texto": "CON UNOS AMIGOS",
+   "zona": "abajo"
+  },
+  {
+   "desde": 340.0,
+   "hasta": 340.0,
+   "texto": "CONUNOSAMIGOS",
+   "zona": "abajo"
+  },
+  {
+   "desde": 340.5,
+   "hasta": 340.5,
+   "texto": "Y HABiA ESTADO",
+   "zona": "abajo"
+  },
+  {
+   "desde": 341.0,
+   "hasta": 341.0,
+   "texto": "HABiA ESTADO / BE / BEBIENDO",
+   "zona": "centro"
+  },
+  {
+   "desde": 341.5,
+   "hasta": 341.5,
+   "texto": "A SU PUESTO",
+   "zona": "abajo"
+  },
+  {
+   "desde": 342.0,
+   "hasta": 342.5,
+   "texto": "CRUZO ESE",
+   "zona": "abajo"
+  },
+  {
+   "desde": 343.0,
+   "hasta": 343.0,
+   "texto": "SIN FRENAR Y",
+   "zona": "abajo"
+  },
+  {
+   "desde": 343.5,
+   "hasta": 343.5,
+   "texto": "SIN FRENAR",
+   "zona": "abajo"
+  },
+  {
+   "desde": 344.0,
+   "hasta": 344.0,
+   "texto": "DEL NORTE",
+   "zona": "abajo"
+  },
+  {
+   "desde": 344.5,
+   "hasta": 344.5,
+   "texto": "UN SOLDADO",
+   "zona": "abajo"
+  },
+  {
+   "desde": 345.0,
+   "hasta": 345.5,
+   "texto": "QUE HACE ESO",
+   "zona": "abajo"
+  },
+  {
+   "desde": 346.0,
+   "hasta": 346.0,
+   "texto": "LO PUEDE PAGAR",
+   "zona": "abajo"
+  },
+  {
+   "desde": 346.5,
+   "hasta": 346.5,
+   "texto": "CON / CON SU VIDA",
+   "zona": "centro"
+  },
+  {
+   "desde": 347.0,
+   "hasta": 347.0,
+   "texto": "CON SU VIDA / SABiA QUE",
+   "zona": "centro"
+  },
+  {
+   "desde": 347.5,
+   "hasta": 347.5,
+   "texto": "SI LO ATRAPABAN",
+   "zona": "abajo"
+  },
+  {
+   "desde": 348.0,
+   "hasta": 348.0,
+   "texto": "PODIAN MANDARLO",
+   "zona": "abajo"
+  },
+  {
+   "desde": 348.5,
+   "hasta": 348.5,
+   "texto": "NAAAAMMMMH从X / A UN CAMPO",
+   "zona": "centro"
+  },
+  {
+   "desde": 349.0,
+   "hasta": 349.0,
+   "texto": "PRISION O / FUSILAMIEN / DE PRISIONEROS",
+   "zona": "centro"
+  },
+  {
+   "desde": 349.5,
+   "hasta": 350.0,
+   "texto": "PRISION O / FUSILAMIENTO / FUSILARLO",
+   "zona": "centro"
+  },
+  {
+   "desde": 350.5,
+   "hasta": 350.5,
+   "texto": "ASi QUE NO",
+   "zona": "abajo"
+  },
+  {
+   "desde": 351.0,
+   "hasta": 351.0,
+   "texto": "NO / FREN6",
+   "zona": "centro"
+  },
+  {
+   "desde": 351.5,
+   "hasta": 352.0,
+   "texto": "SIGUI6 MANEJANDO",
+   "zona": "abajo"
+  },
+  {
+   "desde": 352.5,
+   "hasta": 352.5,
+   "texto": "DIRECTO AL UNICO",
+   "zona": "abajo"
+  },
+  {
+   "desde": 353.0,
+   "hasta": 353.0,
+   "texto": "DIRECTO AL NICO",
+   "zona": "abajo"
+  },
+  {
+   "desde": 353.5,
+   "hasta": 353.5,
+   "texto": "LUGAR DEL QUE",
+   "zona": "abajo"
+  },
+  {
+   "desde": 354.0,
+   "hasta": 354.5,
+   "texto": "PODRIA VOLVER",
+   "zona": "abajo"
+  },
+  {
+   "desde": 355.0,
+   "hasta": 355.5,
+   "texto": "LA FRONTERA M&S",
+   "zona": "abajo"
+  },
+  {
+   "desde": 356.0,
+   "hasta": 356.0,
+   "texto": "DEL MUNDO",
+   "zona": "abajo"
+  },
+  {
+   "desde": 356.5,
+   "hasta": 356.5,
+   "texto": "DELMUNDO",
+   "zona": "abajo"
+  },
+  {
+   "desde": 357.0,
+   "hasta": 357.0,
+   "texto": "TENIA MIEDO DE",
+   "zona": "abajo"
+  },
+  {
+   "desde": 357.5,
+   "hasta": 357.5,
+   "texto": "ME EJECUTARAN",
+   "zona": "abajo"
+  },
+  {
+   "desde": 358.0,
+   "hasta": 358.5,
+   "texto": "SI VOLViA DICE",
+   "zona": "abajo"
+  },
+  {
+   "desde": 359.0,
+   "hasta": 359.0,
+   "texto": "ASi QUE CRUCé",
+   "zona": "abajo"
+  },
+  {
+   "desde": 359.5,
+   "hasta": 359.5,
+   "texto": "《ASi QUE CRUC / FRONTERA DICE",
+   "zona": "centro"
+  },
+  {
+   "desde": 360.0,
+   "hasta": 360.0,
+   "texto": "《ASi QUE CRUCE LA / FRONTERA》 / FRONTERA DICE",
+   "zona": "centro"
+  },
+  {
+   "desde": 360.5,
+   "hasta": 360.5,
+   "texto": "SEARREPIENTE",
+   "zona": "abajo"
+  },
+  {
+   "desde": 361.0,
+   "hasta": 361.0,
+   "texto": "Y LOS HOMBRES",
+   "zona": "abajo"
+  },
+  {
+   "desde": 361.5,
+   "hasta": 361.5,
+   "texto": "QUE LE",
+   "zona": "abajo"
+  },
+  {
+   "desde": 362.0,
+   "hasta": 362.0,
+   "texto": "DISPARARON",
+   "zona": "abajo"
+  },
+  {
+   "desde": 362.5,
+   "hasta": 362.5,
+   "texto": "NO LOS CULPA",
+   "zona": "abajo"
+  },
+  {
+   "desde": 363.0,
+   "hasta": 363.0,
+   "texto": "YO",
+   "zona": "abajo"
+  },
+  {
+   "desde": 363.5,
+   "hasta": 363.5,
+   "texto": "EN SU LUGAR",
+   "zona": "abajo"
+  },
+  {
+   "desde": 364.0,
+   "hasta": 364.5,
+   "texto": "DICE",
+   "zona": "abajo"
+  },
+  {
+   "desde": 365.0,
+   "hasta": 365.0,
+   "texto": "《HABRIA HECHO LO / MISMO / LO MISMO HOY",
+   "zona": "centro"
+  },
+  {
+   "desde": 365.5,
+   "hasta": 365.5,
+   "texto": "LO MiSMO HOY",
+   "zona": "abajo"
+  },
+  {
+   "desde": 366.0,
+   "hasta": 366.0,
+   "texto": "TIENEUN NOMBRE",
+   "zona": "abajo"
+  },
+  {
+   "desde": 366.5,
+   "hasta": 366.5,
+   "texto": "NUEVOY UNA",
+   "zona": "abajo"
+  },
+  {
+   "desde": 367.0,
+   "hasta": 367.0,
+   "texto": "UNA / VIDA",
+   "zona": "centro"
+  },
+  {
+   "desde": 367.5,
+   "hasta": 367.5,
+   "texto": "NUEVA CONSIGUI6",
+   "zona": "abajo"
+  },
+  {
+   "desde": 368.0,
+   "hasta": 368.0,
+   "texto": "TRABAJO SE",
+   "zona": "abajo"
+  },
+  {
+   "desde": 368.5,
+   "hasta": 368.5,
+   "texto": "COMPRUNCARRO",
+   "zona": "abajo"
+  },
+  {
+   "desde": 369.0,
+   "hasta": 369.0,
+   "texto": "COMPR6 UN CARRO",
+   "zona": "abajo"
+  },
+  {
+   "desde": 369.5,
+   "hasta": 369.5,
+   "texto": "YA CASI",
+   "zona": "abajo"
+  },
+  {
+   "desde": 370.5,
+   "hasta": 370.5,
+   "texto": "DEL NORTE",
+   "zona": "abajo"
+  },
+  {
+   "desde": 371.0,
+   "hasta": 371.0,
+   "texto": "7TODAVIA",
+   "zona": "abajo"
+  },
+  {
+   "desde": 371.5,
+   "hasta": 371.5,
+   "texto": "HAY UNA PERSONA",
+   "zona": "abajo"
+  },
+  {
+   "desde": 372.0,
+   "hasta": 372.0,
+   "texto": "A LA QUE",
+   "zona": "abajo"
+  },
+  {
+   "desde": 372.5,
+   "hasta": 372.5,
+   "texto": "QUIERE CONOCER",
+   "zona": "abajo"
+  },
+  {
+   "desde": 373.0,
+   "hasta": 373.0,
+   "texto": "EL SARGENTO",
+   "zona": "abajo"
+  },
+  {
+   "desde": 373.5,
+   "hasta": 373.5,
+   "texto": "GOPALSINGH / ESTADOUNIDENSE",
+   "zona": "centro"
+  },
+  {
+   "desde": 374.0,
+   "hasta": 374.0,
+   "texto": "GOPALSINGH / QUELOMANTUVO",
+   "zona": "centro"
+  },
+  {
+   "desde": 374.5,
+   "hasta": 374.5,
+   "texto": "GOPALSINGH / QUE LO MANTUVO",
+   "zona": "centro"
+  },
+  {
+   "desde": 375.0,
+   "hasta": 375.0,
+   "texto": "GOPALSINGH / ENESE",
+   "zona": "centro"
+  },
+  {
+   "desde": 375.5,
+   "hasta": 375.5,
+   "texto": "GOPALSINGH / HELICOPTERO",
+   "zona": "centro"
+  },
+  {
+   "desde": 376.0,
+   "hasta": 376.0,
+   "texto": "CUATRO SOLDADOS",
+   "zona": "abajo"
+  },
+  {
+   "desde": 376.5,
+   "hasta": 376.5,
+   "texto": "SOLDADOS / CUATRO SOLDADOS",
+   "zona": "centro"
+  },
+  {
+   "desde": 377.0,
+   "hasta": 377.0,
+   "texto": "CUARENTA BALAS",
+   "zona": "abajo"
+  },
+  {
+   "desde": 377.5,
+   "hasta": 377.5,
+   "texto": "40 / BALAS / CUARENTA BALAS",
+   "zona": "centro"
+  },
+  {
+   "desde": 378.0,
+   "hasta": 378.0,
+   "texto": "CINCO HERIDAS",
+   "zona": "abajo"
+  },
+  {
+   "desde": 378.5,
+   "hasta": 378.5,
+   "texto": "HERIDAS / CINCO HERIDAS",
+   "zona": "centro"
+  },
+  {
+   "desde": 379.0,
+   "hasta": 379.0,
+   "texto": "Y UN HOMBRE",
+   "zona": "abajo"
+  },
+  {
+   "desde": 379.5,
+   "hasta": 379.5,
+   "texto": "QUE ESA MArANA",
+   "zona": "abajo"
+  },
+  {
+   "desde": 380.0,
+   "hasta": 380.0,
+   "texto": "QUEESAMAANA",
+   "zona": "abajo"
+  },
+  {
+   "desde": 380.5,
+   "hasta": 380.5,
+   "texto": "PENSO EN IRSE",
+   "zona": "abajo"
+  }
+ ],
+ "primer_texto_s": 0.0,
+ "texto_gancho": "SABiAS QUE | UN SOLDADO | DEL NORTE | CRUZO CORRIENDO | LA FRONTERA / LA FRONTERA",
+ "palabras_texto_gancho": 12,
+ "pct_tiempo_con_texto": 99,
+ "habla": {
+  "hay_voz": true,
+  "primera_palabra_s": 0.0,
+  "palabras": 1517,
+  "palabras_por_seg": 3.98,
+  "palabras_por_seg_hablando": 4.43,
+  "palabras_primeros_3s": 13,
+  "frase_primeros_3s": "¿Sabías que un soldado de Corea del Norte cruzó corriendo la frontera más"
+ },
+ "volumen": {
+  "integrado_lufs": -8.0,
+  "por_segundo": [
+   -40.6,
+   -7.1,
+   -6.8,
+   -5.5,
+   -8.3,
+   -7.9,
+   -8.4,
+   -8.0,
+   -9.3,
+   -8.1,
+   -11.2,
+   -6.7,
+   -6.5,
+   -9.8,
+   -6.6,
+   -6.1,
+   -9.6,
+   -7.2,
+   -9.3,
+   -9.1,
+   -9.2,
+   -11.1,
+   -8.5,
+   -8.7,
+   -7.9,
+   -7.4,
+   -8.0,
+   -9.1,
+   -8.2,
+   -8.4,
+   -8.8,
+   -7.4,
+   -8.7,
+   -9.3,
+   -7.6,
+   -9.2,
+   -6.7,
+   -7.2,
+   -8.6,
+   -9.0,
+   -8.5,
+   -9.3,
+   -6.8,
+   -7.2,
+   -8.9,
+   -8.5,
+   -7.8,
+   -10.0,
+   -8.5,
+   -9.6,
+   -9.7,
+   -10.0,
+   -7.3,
+   -7.6,
+   -10.0,
+   -7.3,
+   -8.5,
+   -10.6,
+   -8.9,
+   -9.7,
+   -9.3,
+   -7.5,
+   -9.0,
+   -11.1,
+   -9.4,
+   -8.6,
+   -10.8,
+   -7.6,
+   -8.1,
+   -9.5,
+   -6.8,
+   -9.1,
+   -11.0,
+   -10.2,
+   -10.6,
+   -9.8,
+   -10.2,
+   -7.3,
+   -9.0,
+   -6.3,
+   -9.2,
+   -6.8,
+   -8.1,
+   -10.2,
+   -9.2,
+   -8.7,
+   -7.8,
+   -9.2,
+   -9.7,
+   -8.2,
+   -7.7,
+   -10.4,
+   -8.2,
+   -9.6,
+   -6.8,
+   -10.7,
+   -9.5,
+   -9.2,
+   -9.3,
+   -8.0,
+   -10.1,
+   -8.7,
+   -6.0,
+   -9.5,
+   -7.5,
+   -8.7,
+   -9.3,
+   -6.7,
+   -10.4,
+   -9.4,
+   -8.5,
+   -6.6,
+   -8.6,
+   -6.5,
+   -10.1,
+   -6.9,
+   -10.1,
+   -8.8,
+   -8.6,
+   -7.2,
+   -7.3,
+   -9.8,
+   -6.1,
+   -8.5,
+   -7.5,
+   -8.6,
+   -8.4,
+   -8.2,
+   -8.1,
+   -8.0,
+   -8.1,
+   -9.2,
+   -7.8,
+   -9.5,
+   -8.1,
+   -8.9,
+   -8.1,
+   -7.0,
+   -9.1,
+   -9.9,
+   -8.8,
+   -9.3,
+   -7.9,
+   -7.6,
+   -8.7,
+   -9.0,
+   -6.7,
+   -9.1,
+   -11.3,
+   -9.2,
+   -8.5,
+   -8.2,
+   -8.3,
+   -9.1,
+   -8.6,
+   -7.6,
+   -7.6,
+   -8.9,
+   -9.6,
+   -6.1,
+   -8.0,
+   -8.7,
+   -9.2,
+   -8.0,
+   -8.9,
+   -8.9,
+   -10.4,
+   -10.1,
+   -8.3,
+   -7.2,
+   -6.5,
+   -8.1,
+   -6.3,
+   -9.7,
+   -7.0,
+   -8.2,
+   -9.1,
+   -6.7,
+   -7.2,
+   -7.9,
+   -7.7,
+   -7.6,
+   -8.6,
+   -9.5,
+   -7.0,
+   -8.3,
+   -7.6,
+   -9.5,
+   -8.6,
+   -8.6,
+   -7.7,
+   -8.0,
+   -8.8,
+   -7.6,
+   -8.3,
+   -8.3,
+   -7.0,
+   -9.1,
+   -8.0,
+   -7.6,
+   -8.3,
+   -8.0,
+   -9.7,
+   -7.7,
+   -7.8,
+   -8.9,
+   -9.6,
+   -8.1,
+   -7.1,
+   -8.1,
+   -8.0,
+   -8.7,
+   -7.6,
+   -9.3,
+   -6.9,
+   -9.4,
+   -7.9,
+   -8.6,
+   -9.9,
+   -9.0,
+   -6.8,
+   -9.4,
+   -6.7,
+   -9.9,
+   -7.1,
+   -6.8,
+   -10.2,
+   -8.8,
+   -8.0,
+   -7.9,
+   -9.6,
+   -10.0,
+   -8.8,
+   -10.7,
+   -6.9,
+   -7.5,
+   -6.9,
+   -9.7,
+   -8.2,
+   -9.3,
+   -7.4,
+   -7.7,
+   -9.7,
+   -5.6,
+   -6.8,
+   -7.8,
+   -8.8,
+   -8.7,
+   -7.3,
+   -6.9,
+   -10.5,
+   -7.7,
+   -9.3,
+   -6.4,
+   -7.6,
+   -10.9,
+   -9.5,
+   -7.2,
+   -7.8,
+   -9.8,
+   -6.4,
+   -9.8,
+   -7.8,
+   -9.5,
+   -7.8,
+   -7.9,
+   -7.4,
+   -10.8,
+   -6.8,
+   -8.6,
+   -6.7,
+   -8.3,
+   -8.3,
+   -7.6,
+   -6.5,
+   -7.6,
+   -8.2,
+   -7.8,
+   -8.7,
+   -8.3,
+   -7.9,
+   -9.3,
+   -10.6,
+   -9.9,
+   -7.8,
+   -8.2,
+   -7.6,
+   -7.3,
+   -7.9,
+   -8.0,
+   -9.0,
+   -9.3,
+   -8.0,
+   -10.0,
+   -10.2,
+   -8.6,
+   -8.8,
+   -7.1,
+   -7.6,
+   -7.4,
+   -8.1,
+   -9.5,
+   -10.3,
+   -8.4,
+   -8.3,
+   -10.2,
+   -8.0,
+   -9.6,
+   -8.0,
+   -8.9,
+   -7.3,
+   -7.9,
+   -9.3,
+   -7.8,
+   -8.4,
+   -7.6,
+   -6.8,
+   -8.0,
+   -7.0,
+   -10.4,
+   -8.4,
+   -8.2,
+   -7.9,
+   -8.2,
+   -8.4,
+   -9.5,
+   -7.7,
+   -7.9,
+   -9.3,
+   -7.5,
+   -6.0,
+   -10.1,
+   -6.8,
+   -8.9,
+   -9.9,
+   -6.5,
+   -9.4,
+   -5.7,
+   -10.3,
+   -7.0,
+   -8.7,
+   -8.3,
+   -8.2,
+   -9.2,
+   -8.6,
+   -7.9,
+   -9.1,
+   -7.6,
+   -6.8,
+   -10.5,
+   -9.8,
+   -7.4,
+   -8.8,
+   -5.9,
+   -8.2,
+   -7.7,
+   -8.8,
+   -7.0,
+   -9.4,
+   -9.6,
+   -9.4,
+   -9.9,
+   -8.7,
+   -7.6,
+   -9.2,
+   -9.1,
+   -7.7,
+   -8.7,
+   -9.9,
+   -9.2,
+   -9.4,
+   -6.8,
+   -9.0,
+   -8.9,
+   -6.5,
+   -9.5,
+   -10.4,
+   -10.0,
+   -8.8,
+   -7.9,
+   -6.3,
+   -8.4
+  ],
+  "silencios": []
+ }
+}

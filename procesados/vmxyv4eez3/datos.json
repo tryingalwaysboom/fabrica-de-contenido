@@ -1,0 +1,1592 @@
+{
+ "id": "vmxyv4eez3",
+ "url": "https://vm.tiktok.com/YGWnnf8N2/",
+ "tiktok_id": "7718261007193509141",
+ "titulo": "Ayudar sin que te lo pidan no garantiza que te lo agradezcan. Y sí, hay personas que responden: “Yo no te pedí nada”. Pero aunque la ayuda nazca de ti",
+ "cuenta": "@nicolasroblesconsultor",
+ "duracion": 99.0,
+ "ancho": 1080,
+ "alto": 1920,
+ "frames": 333,
+ "paso": 0.3,
+ "hojas": [
+  {
+   "file": "hoja-01.jpg",
+   "desde": 0.0,
+   "hasta": 4.5
+  },
+  {
+   "file": "hoja-02.jpg",
+   "desde": 4.8,
+   "hasta": 9.3
+  },
+  {
+   "file": "hoja-03.jpg",
+   "desde": 9.6,
+   "hasta": 14.1
+  },
+  {
+   "file": "hoja-04.jpg",
+   "desde": 14.4,
+   "hasta": 18.9
+  },
+  {
+   "file": "hoja-05.jpg",
+   "desde": 19.2,
+   "hasta": 23.7
+  },
+  {
+   "file": "hoja-06.jpg",
+   "desde": 24.0,
+   "hasta": 28.5
+  },
+  {
+   "file": "hoja-07.jpg",
+   "desde": 28.8,
+   "hasta": 33.3
+  },
+  {
+   "file": "hoja-08.jpg",
+   "desde": 33.6,
+   "hasta": 38.1
+  },
+  {
+   "file": "hoja-09.jpg",
+   "desde": 38.4,
+   "hasta": 42.9
+  },
+  {
+   "file": "hoja-10.jpg",
+   "desde": 43.2,
+   "hasta": 47.7
+  },
+  {
+   "file": "hoja-11.jpg",
+   "desde": 48.0,
+   "hasta": 52.5
+  },
+  {
+   "file": "hoja-12.jpg",
+   "desde": 52.8,
+   "hasta": 57.3
+  },
+  {
+   "file": "hoja-13.jpg",
+   "desde": 57.6,
+   "hasta": 62.1
+  },
+  {
+   "file": "hoja-14.jpg",
+   "desde": 62.4,
+   "hasta": 66.9
+  },
+  {
+   "file": "hoja-15.jpg",
+   "desde": 67.2,
+   "hasta": 71.7
+  },
+  {
+   "file": "hoja-16.jpg",
+   "desde": 72.0,
+   "hasta": 76.5
+  },
+  {
+   "file": "hoja-17.jpg",
+   "desde": 76.8,
+   "hasta": 81.3
+  },
+  {
+   "file": "hoja-18.jpg",
+   "desde": 81.6,
+   "hasta": 86.1
+  },
+  {
+   "file": "hoja-19.jpg",
+   "desde": 86.4,
+   "hasta": 90.9
+  },
+  {
+   "file": "hoja-20.jpg",
+   "desde": 91.2,
+   "hasta": 95.7
+  },
+  {
+   "file": "hoja-21.jpg",
+   "desde": 96.0,
+   "hasta": 99.6
+  }
+ ],
+ "portada": "portada.jpg",
+ "medidas": {
+  "cortes": [
+   95.8
+  ],
+  "n_cortes": 1,
+  "primer_corte_s": 95.8,
+  "cortes_por_10s": 0.1,
+  "plano_medio_s": 49.5,
+  "plano_mas_largo_s": 95.8,
+  "texto_pantalla": [
+   {
+    "desde": 0.0,
+    "hasta": 0.0,
+    "texto": "Alpasar / Nicolas Robles",
+    "zona": "centro"
+   },
+   {
+    "desde": 0.5,
+    "hasta": 1.0,
+    "texto": "Al pasar por encima, / Nicolas Robles",
+    "zona": "centro"
+   },
+   {
+    "desde": 1.5,
+    "hasta": 1.5,
+    "texto": "se lleno de espinas. / Nicolas Robles",
+    "zona": "centro"
+   },
+   {
+    "desde": 2.0,
+    "hasta": 2.0,
+    "texto": "se lleno de espinas. / ESPINAS / PORTODOELCUERPO / Nicolas Robles",
+    "zona": "centro"
+   },
+   {
+    "desde": 2.5,
+    "hasta": 2.5,
+    "texto": "Se / ESPINAS / PORTODOELCUERPO / Nicolas Robles",
+    "zona": "centro"
+   },
+   {
+    "desde": 3.0,
+    "hasta": 3.0,
+    "texto": "Sehizo mucho / ESPINAS / PORTODOELCUERPO / Nicolas Robles",
+    "zona": "centro"
+   },
+   {
+    "desde": 3.5,
+    "hasta": 3.5,
+    "texto": "Se hizo mucho dano. / ESPINAS / POR TODOELCUERPO / Nicolas Robles",
+    "zona": "centro"
+   },
+   {
+    "desde": 4.0,
+    "hasta": 4.0,
+    "texto": "Se hizo mucho dano. / ESPINAS / POR TODO EL CUERPO / Nicolas Robles",
+    "zona": "centro"
+   },
+   {
+    "desde": 4.5,
+    "hasta": 4.5,
+    "texto": "Una / ESPINAS / POR TODO EL CUERPO / Nicolas Robles",
+    "zona": "centro"
+   },
+   {
+    "desde": 5.0,
+    "hasta": 5.0,
+    "texto": "Una gallina que / ESPINAS / PORTODOELCUERPO / Nicolas Robles",
+    "zona": "centro"
+   },
+   {
+    "desde": 5.5,
+    "hasta": 5.5,
+    "texto": "Una gallina que pasaba por / ESPINAS / POR TODOELCUERPO / Nicolas Robles",
+    "zona": "centro"
+   },
+   {
+    "desde": 6.0,
+    "hasta": 6.5,
+    "texto": "ahi le pregunto: / ESPINAS / PORTODOELCUERPO / Nicolas Robles",
+    "zona": "centro"
+   },
+   {
+    "desde": 7.0,
+    "hasta": 7.0,
+    "texto": "《Oye, / ESPINAS / POR TODO EL CUERPO / Nicolas Robles",
+    "zona": "centro"
+   },
+   {
+    "desde": 7.5,
+    "hasta": 7.5,
+    "texto": "cobra, / ESPINAS / POR TODO EL CUERPO / Nicolas Robles",
+    "zona": "centro"
+   },
+   {
+    "desde": 8.0,
+    "hasta": 8.0,
+    "texto": "Epor que lloras?》 / EPOR QUE / LLORAS? / Nicolas Robles",
+    "zona": "centro"
+   },
+   {
+    "desde": 8.5,
+    "hasta": 8.5,
+    "texto": "《Tengo / EPOR QUE / LLORAS? / Nicolas Robles",
+    "zona": "centro"
+   },
+   {
+    "desde": 9.0,
+    "hasta": 9.0,
+    "texto": "《Tengo el cuerpo / EPOR QUE / LLORAS? / Nicolas Robles",
+    "zona": "centro"
+   },
+   {
+    "desde": 9.5,
+    "hasta": 9.5,
+    "texto": "《Tengo el cuerpo lleno / EPOR QUE / LLORAS? / Nicolas Robles",
+    "zona": "centro"
+   },
+   {
+    "desde": 10.0,
+    "hasta": 10.5,
+    "texto": "espinas》 / EPOR QUE / LLORAS? / Nicolas Robles",
+    "zona": "centro"
+   },
+   {
+    "desde": 11.0,
+    "hasta": 11.0,
+    "texto": "dijo la cobra / EPOR QUE / LLORAS? / Nicolas Robles",
+    "zona": "centro"
+   },
+   {
+    "desde": 11.5,
+    "hasta": 11.5,
+    "texto": "EPOR QUE / LLORAS? / Nicolas Robles",
+    "zona": "abajo"
+   },
+   {
+    "desde": 12.0,
+    "hasta": 12.0,
+    "texto": "《iY por que no has / Nicolas Robles",
+    "zona": "centro"
+   },
+   {
+    "desde": 12.5,
+    "hasta": 12.5,
+    "texto": "pedidoa ayuda?》 / EPOR QUE NO / HASPEDIDOAYUDA? / Nicolas Robles",
+    "zona": "centro"
+   },
+   {
+    "desde": 13.0,
+    "hasta": 13.0,
+    "texto": "EPOR QUE NO / HASPEDIDOAYUDA? / Nicolas Robles",
+    "zona": "abajo"
+   },
+   {
+    "desde": 13.5,
+    "hasta": 13.5,
+    "texto": "La cobra / EPOR QUE NO / HAS PEDIDO AYUDA? / Nicolas Robles",
+    "zona": "centro"
+   },
+   {
+    "desde": 14.0,
+    "hasta": 14.0,
+    "texto": "La cobra no contesto / NO CONTESTO / Nicolas Robles",
+    "zona": "centro"
+   },
+   {
+    "desde": 14.5,
+    "hasta": 14.5,
+    "texto": "La cobra no contesto. / Nicolas Robles",
+    "zona": "centro"
+   },
+   {
+    "desde": 15.0,
+    "hasta": 15.0,
+    "texto": "Entonces / Nicolas Robles",
+    "zona": "centro"
+   },
+   {
+    "desde": 15.5,
+    "hasta": 16.0,
+    "texto": "Entonces la gallina / Nicolas Robles",
+    "zona": "centro"
+   },
+   {
+    "desde": 16.5,
+    "hasta": 16.5,
+    "texto": "cogio entre / ENTRESUSALAS / SE LA LLEVO A CASA / Nicolas Robles",
+    "zona": "centro"
+   },
+   {
+    "desde": 17.0,
+    "hasta": 17.0,
+    "texto": "cogio entre sus alas, / ENTRESUSALAS / SE LA LLEVO A CASA / Nicolas Robles",
+    "zona": "centro"
+   },
+   {
+    "desde": 17.5,
+    "hasta": 17.5,
+    "texto": "se / ENTRESUSALAS / SE LA LLEVO A CASA / Nicolas Robles",
+    "zona": "centro"
+   },
+   {
+    "desde": 18.0,
+    "hasta": 18.0,
+    "texto": "se la llevoa Su / ENTRESUSALAS / SE LA LLEVO A CASA / Nicolas Robles",
+    "zona": "centro"
+   },
+   {
+    "desde": 18.5,
+    "hasta": 18.5,
+    "texto": "casay / Nicolas Robles",
+    "zona": "centro"
+   },
+   {
+    "desde": 19.0,
+    "hasta": 19.0,
+    "texto": "casa y le quito las / Nicolas Robles",
+    "zona": "centro"
+   },
+   {
+    "desde": 19.5,
+    "hasta": 19.5,
+    "texto": "espinas / Nicolas Robles",
+    "zona": "centro"
+   },
+   {
+    "desde": 20.0,
+    "hasta": 20.0,
+    "texto": "espinas una / UNAA UNA / LE QUITO LAS ESPINAS / Nicolas Robles",
+    "zona": "centro"
+   },
+   {
+    "desde": 20.5,
+    "hasta": 20.5,
+    "texto": "espinas una a una / UNAA UNA / LE QUITO LAS ESPINAS / Nicolas Robles",
+    "zona": "centro"
+   },
+   {
+    "desde": 21.0,
+    "hasta": 21.5,
+    "texto": "La cuido, / UNAAUNA / LE QUITO LAS ESPINAS / Nicolas Robles",
+    "zona": "centro"
+   },
+   {
+    "desde": 22.0,
+    "hasta": 22.0,
+    "texto": "le dio de comer / LE DIO / DE COMER / Nicolas Robles",
+    "zona": "centro"
+   },
+   {
+    "desde": 22.5,
+    "hasta": 22.5,
+    "texto": "le dio de comer / LE DIO / DECOMER / Nicolas Robles",
+    "zona": "centro"
+   },
+   {
+    "desde": 23.0,
+    "hasta": 23.0,
+    "texto": "le hizo un rincon / Nicolas Robles",
+    "zona": "centro"
+   },
+   {
+    "desde": 23.5,
+    "hasta": 23.5,
+    "texto": "calentito / UN RINCON / CALENTITO / Nicolas Robles",
+    "zona": "centro"
+   },
+   {
+    "desde": 24.0,
+    "hasta": 24.0,
+    "texto": "calentito para / UN RINCON / CALENTITO / Nicolas Robles",
+    "zona": "centro"
+   },
+   {
+    "desde": 24.5,
+    "hasta": 24.5,
+    "texto": "recuperal / UN RINCON / CALENTITO / Nicolas Robles",
+    "zona": "centro"
+   },
+   {
+    "desde": 25.0,
+    "hasta": 25.0,
+    "texto": "recuperara / Nicolas Robles",
+    "zona": "centro"
+   },
+   {
+    "desde": 25.5,
+    "hasta": 25.5,
+    "texto": "Al dia / Nicolas Robles",
+    "zona": "centro"
+   },
+   {
+    "desde": 26.0,
+    "hasta": 26.0,
+    "texto": "Al dia siguiente, / Nicolas Robles",
+    "zona": "centro"
+   },
+   {
+    "desde": 26.5,
+    "hasta": 26.5,
+    "texto": "la / Nicolas Robles",
+    "zona": "centro"
+   },
+   {
+    "desde": 27.0,
+    "hasta": 27.0,
+    "texto": "la cobra intento / Nicolas Robles",
+    "zona": "centro"
+   },
+   {
+    "desde": 27.5,
+    "hasta": 27.5,
+    "texto": "la cobra intento salir / Nicolas Robles",
+    "zona": "centro"
+   },
+   {
+    "desde": 28.0,
+    "hasta": 28.5,
+    "texto": "arrastrandose. / Nicolas Robles",
+    "zona": "centro"
+   },
+   {
+    "desde": 29.0,
+    "hasta": 29.0,
+    "texto": "《iAdonde vas?》, / Nicolas Robles",
+    "zona": "centro"
+   },
+   {
+    "desde": 29.5,
+    "hasta": 29.5,
+    "texto": "pregunto / Nicolas Robles",
+    "zona": "centro"
+   },
+   {
+    "desde": 30.0,
+    "hasta": 30.0,
+    "texto": "le pregunto la gallina. / Nicolas Robles",
+    "zona": "centro"
+   },
+   {
+    "desde": 30.5,
+    "hasta": 30.5,
+    "texto": "Nicolas Robles",
+    "zona": "abajo"
+   },
+   {
+    "desde": 31.0,
+    "hasta": 31.0,
+    "texto": "《A buscar una / Nicolas Robles",
+    "zona": "centro"
+   },
+   {
+    "desde": 31.5,
+    "hasta": 31.5,
+    "texto": "《A buscar una aplanta / UNAPLANTA / PARA QUE ME CURE / Nicolas Robles",
+    "zona": "centro"
+   },
+   {
+    "desde": 32.0,
+    "hasta": 32.0,
+    "texto": "que me cure / UNAPLANTA / PARA QUE ME CURE / Nicolas Robles",
+    "zona": "centro"
+   },
+   {
+    "desde": 32.5,
+    "hasta": 32.5,
+    "texto": "contesto / UNAPLANTA / PARA QUE ME CURE / Nicolas Robles",
+    "zona": "centro"
+   },
+   {
+    "desde": 33.0,
+    "hasta": 33.5,
+    "texto": "contesto la cobra / UNAPLANTA / PARA QUE ME CURE / Nicolas Robles",
+    "zona": "centro"
+   },
+   {
+    "desde": 34.0,
+    "hasta": 34.0,
+    "texto": "《iY por que no me / UNAPLANTA / PARA QUEME CURE / Nicolas Robles",
+    "zona": "centro"
+   },
+   {
+    "desde": 34.5,
+    "hasta": 34.5,
+    "texto": "has pedido ayudar / EPOR QUE NO / MEHASPEDIDOAYUDA? / Nicolas Robles",
+    "zona": "centro"
+   },
+   {
+    "desde": 35.0,
+    "hasta": 35.0,
+    "texto": "has pedido ayuda?》. / EPOR QUE NO / MEHASPEDIDO AYUDA? / Nicolas Robles",
+    "zona": "centro"
+   },
+   {
+    "desde": 35.5,
+    "hasta": 35.5,
+    "texto": "Otra vez, / OTRAVEZ / NO CONTESTO / Nicolas Robles",
+    "zona": "centro"
+   },
+   {
+    "desde": 36.0,
+    "hasta": 36.0,
+    "texto": "cobra / OTRAVEZ / NO CONTESTO / Nicolas Robles",
+    "zona": "centro"
+   },
+   {
+    "desde": 36.5,
+    "hasta": 37.0,
+    "texto": "la cobra no contesto. / OTRAVEZ / NO CONTESTO / Nicolas Robles",
+    "zona": "centro"
+   },
+   {
+    "desde": 37.5,
+    "hasta": 37.5,
+    "texto": "OTRAVEZ / NO CONTESTO / Nicolas Robles",
+    "zona": "abajo"
+   },
+   {
+    "desde": 38.0,
+    "hasta": 38.0,
+    "texto": "La gallina / OTRAVEZ / NO CONTESTO / Nicolas Robles",
+    "zona": "centro"
+   },
+   {
+    "desde": 38.5,
+    "hasta": 38.5,
+    "texto": "monte, / ALMONTE / APORLAPLANTA / Nicolas Robles",
+    "zona": "centro"
+   },
+   {
+    "desde": 39.0,
+    "hasta": 39.0,
+    "texto": "monte, / ALMONTE / A POR LA PLANTA / Nicolas Robles",
+    "zona": "centro"
+   },
+   {
+    "desde": 39.5,
+    "hasta": 39.5,
+    "texto": "encontro / ALMONTE / APORLAPLANTA / Nicolas Robles",
+    "zona": "centro"
+   },
+   {
+    "desde": 40.0,
+    "hasta": 40.0,
+    "texto": "encontro la planta, / ALMONTE / APORLAPLANTA / Nicolas Robles",
+    "zona": "centro"
+   },
+   {
+    "desde": 40.5,
+    "hasta": 40.5,
+    "texto": "preparo el / ALMONTE / APORLAPLANTA / Nicolas Robles",
+    "zona": "centro"
+   },
+   {
+    "desde": 41.0,
+    "hasta": 41.0,
+    "texto": "preparo el remedio / ALMONTE / A POR LA PLANTA / Nicolas Robles",
+    "zona": "centro"
+   },
+   {
+    "desde": 41.5,
+    "hasta": 41.5,
+    "texto": "preparo el remedio y se / AL MONTE / A PORLA PLANTA / Nicolas Robles",
+    "zona": "centro"
+   },
+   {
+    "desde": 42.0,
+    "hasta": 42.0,
+    "texto": "lo puso con / EL REMEDIO / CON CUIDADO / Nicolas Robles",
+    "zona": "centro"
+   },
+   {
+    "desde": 42.5,
+    "hasta": 42.5,
+    "texto": "lo puso con cuidado. / EL REMEDIO / CON CUIDADO / Nicolas Robles",
+    "zona": "centro"
+   },
+   {
+    "desde": 43.0,
+    "hasta": 43.0,
+    "texto": "Dias / Nicolas Robles",
+    "zona": "centro"
+   },
+   {
+    "desde": 43.5,
+    "hasta": 43.5,
+    "texto": "Dias despues, / Nicolas Robles",
+    "zona": "centro"
+   },
+   {
+    "desde": 44.0,
+    "hasta": 44.0,
+    "texto": "la cobra / Nicolas Robles",
+    "zona": "centro"
+   },
+   {
+    "desde": 44.5,
+    "hasta": 44.5,
+    "texto": "la cobra volvio / Nicolas Robles",
+    "zona": "centro"
+   },
+   {
+    "desde": 45.0,
+    "hasta": 45.0,
+    "texto": "la cobra volvio a salir / Nicolas Robles",
+    "zona": "centro"
+   },
+   {
+    "desde": 45.5,
+    "hasta": 45.5,
+    "texto": "yun / Nicolas Robles",
+    "zona": "centro"
+   },
+   {
+    "desde": 46.0,
+    "hasta": 46.0,
+    "texto": "y un cocodrilo / UN COCODRILO / ENORME / Nicolas Robles",
+    "zona": "centro"
+   },
+   {
+    "desde": 46.5,
+    "hasta": 46.5,
+    "texto": "y un cocodrilo enorme / UN COCODRILO / ENORME / Nicolas Robles",
+    "zona": "centro"
+   },
+   {
+    "desde": 47.0,
+    "hasta": 47.0,
+    "texto": "y un cocodrilo enorme casi / UN COCODRILO / ENORME / Nicolas Robles",
+    "zona": "centro"
+   },
+   {
+    "desde": 47.5,
+    "hasta": 48.0,
+    "texto": "la atrapa. / UN COCODRILO / ENORME / Nicolas Robles",
+    "zona": "centro"
+   },
+   {
+    "desde": 48.5,
+    "hasta": 48.5,
+    "texto": "La gallina corrio / UN COCODRILO / ENORME / Nicolas Robles",
+    "zona": "centro"
+   },
+   {
+    "desde": 49.0,
+    "hasta": 49.0,
+    "texto": "ayudarla / UN COCODRILO / ENORME / Nicolas Robles",
+    "zona": "centro"
+   },
+   {
+    "desde": 49.5,
+    "hasta": 49.5,
+    "texto": "ayudarla con / UN COCODRILO / ENORME / Nicolas Robles",
+    "zona": "centro"
+   },
+   {
+    "desde": 50.0,
+    "hasta": 50.0,
+    "texto": "ayudarla con una piedra / UNAPIEDRA / ENTRELASALAS / Nicolas Robles",
+    "zona": "centro"
+   },
+   {
+    "desde": 50.5,
+    "hasta": 50.5,
+    "texto": "entre las / UNAPIEDRA / ENTRELASALAS / Nicolas Robles",
+    "zona": "centro"
+   },
+   {
+    "desde": 51.0,
+    "hasta": 51.0,
+    "texto": "entre las alas, / UNAPIEDRA / ENTRELASALAS / Nicolas Robles",
+    "zona": "centro"
+   },
+   {
+    "desde": 51.5,
+    "hasta": 51.5,
+    "texto": "levanto / UNAPIEDRA / ENTRELASALAS / Nicolas Robles",
+    "zona": "centro"
+   },
+   {
+    "desde": 52.0,
+    "hasta": 52.0,
+    "texto": "la levanto como si fuera / UNAPIEDRA / ENTRELASALAS / Nicolas Robles",
+    "zona": "centro"
+   },
+   {
+    "desde": 52.5,
+    "hasta": 52.5,
+    "texto": "tirarsela / UNA PIEDRA / ENTRELASALAS / Nicolas Robles",
+    "zona": "centro"
+   },
+   {
+    "desde": 53.0,
+    "hasta": 53.0,
+    "texto": "a tirarselay / UNA PIEDRA / ENTRELAS ALAS / Nicolas Robles",
+    "zona": "centro"
+   },
+   {
+    "desde": 53.5,
+    "hasta": 53.5,
+    "texto": "a tirarsela y espanto / LO ESPANTO / Nicolas Robles",
+    "zona": "centro"
+   },
+   {
+    "desde": 54.0,
+    "hasta": 54.5,
+    "texto": "cocodrilo. / LO ESPANTO / Nicolas Robles",
+    "zona": "centro"
+   },
+   {
+    "desde": 55.0,
+    "hasta": 55.0,
+    "texto": "Luego / LO ESPANTO / Nicolas Robles",
+    "zona": "centro"
+   },
+   {
+    "desde": 55.5,
+    "hasta": 55.5,
+    "texto": "Luego miro a / LO ESPANTO / Nicolas Robles",
+    "zona": "centro"
+   },
+   {
+    "desde": 56.0,
+    "hasta": 56.0,
+    "texto": "al los / LO ESPANTO / Nicolas Robles",
+    "zona": "centro"
+   },
+   {
+    "desde": 56.5,
+    "hasta": 56.5,
+    "texto": "a los ojos: / LO ESPANTO / Nicolas Robles",
+    "zona": "centro"
+   },
+   {
+    "desde": 57.0,
+    "hasta": 57.0,
+    "texto": "《iPor que no / LO ESPANTO / Nicolas Robles",
+    "zona": "centro"
+   },
+   {
+    "desde": 57.5,
+    "hasta": 57.5,
+    "texto": "《iPor que no me pediste / EPOR QUE NO / MEPEDISTEAYUDA? / Nicolas Robles",
+    "zona": "centro"
+   },
+   {
+    "desde": 58.0,
+    "hasta": 58.0,
+    "texto": "ayuda?》. / EPOR QUE NO / MEPEDISTEAYUDA? / Nicolas Robles",
+    "zona": "centro"
+   },
+   {
+    "desde": 58.5,
+    "hasta": 58.5,
+    "texto": "Pero / EPOR QUE NO / MEPEDISTEAYUDA? / Nicolas Robles",
+    "zona": "centro"
+   },
+   {
+    "desde": 59.0,
+    "hasta": 59.0,
+    "texto": "Pero la cobra / EPOR QUE NO / MEPEDISTEAYUDA? / Nicolas Robles",
+    "zona": "centro"
+   },
+   {
+    "desde": 59.5,
+    "hasta": 60.0,
+    "texto": "contestaba. / NUNCA / CONTESTABA / Nicolas Robles",
+    "zona": "centro"
+   },
+   {
+    "desde": 60.5,
+    "hasta": 60.5,
+    "texto": "Pasaron / Nicolas Robles",
+    "zona": "centro"
+   },
+   {
+    "desde": 61.0,
+    "hasta": 61.0,
+    "texto": "Pasaron los dias / Nicolas Robles",
+    "zona": "centro"
+   },
+   {
+    "desde": 61.5,
+    "hasta": 61.5,
+    "texto": "Pasaron los dias y la / Nicolas Robles",
+    "zona": "centro"
+   },
+   {
+    "desde": 62.0,
+    "hasta": 62.0,
+    "texto": "cobra se curo / Nicolas Robles",
+    "zona": "centro"
+   },
+   {
+    "desde": 62.5,
+    "hasta": 62.5,
+    "texto": "cobra se curo del todo. / SECURO / DEL TODO / Nicolas Robles",
+    "zona": "centro"
+   },
+   {
+    "desde": 63.0,
+    "hasta": 63.0,
+    "texto": "cobra se curo del todo. / SE CURO / DEL TODO / Nicolas Robles",
+    "zona": "centro"
+   },
+   {
+    "desde": 63.5,
+    "hasta": 63.5,
+    "texto": "La gallina / SE CURO / DEL TODO / Nicolas Robles",
+    "zona": "centro"
+   },
+   {
+    "desde": 64.0,
+    "hasta": 64.0,
+    "texto": "La gallina la llamo / SE CURO / DEL TODO / Nicolas Robles",
+    "zona": "centro"
+   },
+   {
+    "desde": 64.5,
+    "hasta": 64.5,
+    "texto": "le dijo: / SE CURO / DEL TODO / Nicolas Robles",
+    "zona": "centro"
+   },
+   {
+    "desde": 65.0,
+    "hasta": 65.0,
+    "texto": "《Venga, / TELLEVO / A TUCASA / Nicolas Robles",
+    "zona": "centro"
+   },
+   {
+    "desde": 65.5,
+    "hasta": 65.5,
+    "texto": "que te ellevo / TELLEVO / A TUCASA / Nicolas Robles",
+    "zona": "centro"
+   },
+   {
+    "desde": 66.0,
+    "hasta": 66.0,
+    "texto": "casa》 / TELLEVO / A TUCASA / Nicolas Robles",
+    "zona": "centro"
+   },
+   {
+    "desde": 66.5,
+    "hasta": 66.5,
+    "texto": "en ese / TELLEVO / A TUCASA / Nicolas Robles",
+    "zona": "centro"
+   },
+   {
+    "desde": 67.0,
+    "hasta": 67.0,
+    "texto": "en ese momento, / TELLEVO / A TUCASA / Nicolas Robles",
+    "zona": "centro"
+   },
+   {
+    "desde": 67.5,
+    "hasta": 67.5,
+    "texto": "la / TELLEVO / A TUCASA / Nicolas Robles",
+    "zona": "centro"
+   },
+   {
+    "desde": 68.0,
+    "hasta": 68.5,
+    "texto": "la cobra se lanzo / TELLEVO / A TUCASA / Nicolas Robles",
+    "zona": "centro"
+   },
+   {
+    "desde": 69.0,
+    "hasta": 69.0,
+    "texto": "mordio. / LA MORDIO / Nicolas Robles",
+    "zona": "centro"
+   },
+   {
+    "desde": 69.5,
+    "hasta": 69.5,
+    "texto": "《Por / LA MORDIO / Nicolas Robles",
+    "zona": "centro"
+   },
+   {
+    "desde": 70.0,
+    "hasta": 70.5,
+    "texto": "《iPor que me has mordido? / LA MORDIO / Nicolas Robles",
+    "zona": "centro"
+   },
+   {
+    "desde": 71.0,
+    "hasta": 71.0,
+    "texto": "ESe te ha olvidado / 2SETE / HA OLVIDADO? / TODO LO QUE HEHECHO POR TI / Nicolas Robles",
+    "zona": "centro"
+   },
+   {
+    "desde": 71.5,
+    "hasta": 71.5,
+    "texto": "ESe te ha olvidado todo / 2SETE / HAOLVIDADO? / TODOLOQUEHEHECHOPORTI / Nicolas Robles",
+    "zona": "centro"
+   },
+   {
+    "desde": 72.0,
+    "hasta": 72.0,
+    "texto": "lo que hehecho / SETE / HAOLVIDADO? / TODOLOQUEHEHECHOPORTI / Nicolas Robles",
+    "zona": "centro"
+   },
+   {
+    "desde": 72.5,
+    "hasta": 72.5,
+    "texto": "ti?》 / 2SETE / HAOLVIDADO? / TODOLOQUEHEHECHOPORTI / Nicolas Robles",
+    "zona": "centro"
+   },
+   {
+    "desde": 73.0,
+    "hasta": 73.0,
+    "texto": "grito / 2SETE / HAOLVIDADO? / TODOLOQUEHEHECHOPORTI / Nicolas Robles",
+    "zona": "centro"
+   },
+   {
+    "desde": 73.5,
+    "hasta": 73.5,
+    "texto": "grito lagallina. / 2SETE / HAOLVIDADO? / TODOLOQUEHEHECHOPORTI / Nicolas Robles",
+    "zona": "centro"
+   },
+   {
+    "desde": 74.0,
+    "hasta": 74.0,
+    "texto": "Yla cobra / 2SETE / HAOLVIDADO? / TODOLOQUEHEHECHOPORTI / Nicolas Robles",
+    "zona": "centro"
+   },
+   {
+    "desde": 74.5,
+    "hasta": 75.0,
+    "texto": "Y la cobra le contesto, / SETE / HAOLVIDADO? / TODOLOQUEHEHECHOPORTI / Nicolas Robles",
+    "zona": "centro"
+   },
+   {
+    "desde": 75.5,
+    "hasta": 75.5,
+    "texto": "muy fria: / SETE / HAOLVIDADO? / TODOLOQUEHEHECHOPORTI / Nicolas Robles",
+    "zona": "centro"
+   },
+   {
+    "desde": 76.0,
+    "hasta": 76.0,
+    "texto": "《No / 2SETE / HAOLVIDADO? / TODOLOQUEHEHECHOPORTI / Nicolas Robles",
+    "zona": "centro"
+   },
+   {
+    "desde": 76.5,
+    "hasta": 77.0,
+    "texto": "《No se me ha olvidado. / 2SETE / HAOLVIDADO? / TODOLOQUEHEHECHOPORTI / Nicolas Robles",
+    "zona": "centro"
+   },
+   {
+    "desde": 77.5,
+    "hasta": 77.5,
+    "texto": "Peroyo / 2SE TE / HA OLVIDADO? / TODO LO QUEHEHECHO POR TI / Nicolas Robles",
+    "zona": "centro"
+   },
+   {
+    "desde": 78.0,
+    "hasta": 78.0,
+    "texto": "Pero yo nunca te / YO NUNCA / TEPEDINADA / Nicolas Robles",
+    "zona": "centro"
+   },
+   {
+    "desde": 78.5,
+    "hasta": 78.5,
+    "texto": "nada. / YO NUNCA / TEPEDINADA / Nicolas Robles",
+    "zona": "centro"
+   },
+   {
+    "desde": 79.0,
+    "hasta": 79.0,
+    "texto": "Me / Nicolas Robles",
+    "zona": "centro"
+   },
+   {
+    "desde": 79.5,
+    "hasta": 79.5,
+    "texto": "Me ayudaste / MEAYUDASTE / PORQUE QUISISTE / Nicolas Robles",
+    "zona": "centro"
+   },
+   {
+    "desde": 80.0,
+    "hasta": 80.0,
+    "texto": "Me ayudaste porque / MEAYUDASTE / PORQUE QUISISTE / Nicolas Robles",
+    "zona": "centro"
+   },
+   {
+    "desde": 80.5,
+    "hasta": 80.5,
+    "texto": "quisiste》 / MEAYUDASTE / PORQUE QUISISTE / Nicolas Robles",
+    "zona": "centro"
+   },
+   {
+    "desde": 81.0,
+    "hasta": 81.0,
+    "texto": "quisiste》. / Nicolas Robles",
+    "zona": "centro"
+   },
+   {
+    "desde": 81.5,
+    "hasta": 81.5,
+    "texto": "En la vida / Nicolas Robles",
+    "zona": "centro"
+   },
+   {
+    "desde": 82.0,
+    "hasta": 82.0,
+    "texto": "En la vida hay mucha / Nicolas Robles",
+    "zona": "centro"
+   },
+   {
+    "desde": 82.5,
+    "hasta": 82.5,
+    "texto": "gente / MUCHAGENTE / ES ASi / Nicolas Robles",
+    "zona": "centro"
+   },
+   {
+    "desde": 83.0,
+    "hasta": 83.0,
+    "texto": "gente asi. / MUCHAGENTE / ES ASi / Nicolas Robles",
+    "zona": "centro"
+   },
+   {
+    "desde": 83.5,
+    "hasta": 83.5,
+    "texto": "No lo agradece, / NOLOAGRADECE / NO VALORA LO QUE HACES / Nicolas Robles",
+    "zona": "centro"
+   },
+   {
+    "desde": 84.0,
+    "hasta": 84.0,
+    "texto": "No lo agradece, / NOLOAGRADECE / NOVALORALOQUEHACES / Nicolas Robles",
+    "zona": "centro"
+   },
+   {
+    "desde": 84.5,
+    "hasta": 84.5,
+    "texto": "no valora / NOLOAGRADECE / NOVALORALOQUEHACES / Nicolas Robles",
+    "zona": "centro"
+   },
+   {
+    "desde": 85.0,
+    "hasta": 85.0,
+    "texto": "no valora lo que haces / NOLOAGRADECE / NOVALORALOQUEHACES / Nicolas Robles",
+    "zona": "centro"
+   },
+   {
+    "desde": 85.5,
+    "hasta": 85.5,
+    "texto": "porella. / NOLOAGRADECE / NOVALORALOQUEHACES / Nicolas Robles",
+    "zona": "centro"
+   },
+   {
+    "desde": 86.0,
+    "hasta": 86.0,
+    "texto": "Tu / Nicolas Robles",
+    "zona": "centro"
+   },
+   {
+    "desde": 86.5,
+    "hasta": 86.5,
+    "texto": "Tu ayudas / TU AYUDAS / Y AYUDAS / Nicolas Robles",
+    "zona": "centro"
+   },
+   {
+    "desde": 87.0,
+    "hasta": 87.0,
+    "texto": "Tu ayudas y ayudas, / TU AYUDAS / Y AYUDAS / Nicolas Robles",
+    "zona": "centro"
+   },
+   {
+    "desde": 87.5,
+    "hasta": 87.5,
+    "texto": "TU AYUDAS / Y AYUDAS / Nicolas Robles",
+    "zona": "abajo"
+   },
+   {
+    "desde": 88.0,
+    "hasta": 88.0,
+    "texto": "luego se dan / TU AYUDAS / Y AYUDAS / Nicolas Robles",
+    "zona": "centro"
+   },
+   {
+    "desde": 88.5,
+    "hasta": 88.5,
+    "texto": "vuelta / 《YONUNCA / TEPEDINADA> / Nicolas Robles",
+    "zona": "centro"
+   },
+   {
+    "desde": 89.0,
+    "hasta": 89.0,
+    "texto": "vuelta y te dicen: / 《YONUNCA / TEPEDINADA> / Nicolas Robles",
+    "zona": "centro"
+   },
+   {
+    "desde": 89.5,
+    "hasta": 89.5,
+    "texto": "《Yo nunca / 《YONUNCA / TEPEDINADA> / Nicolas Robles",
+    "zona": "centro"
+   },
+   {
+    "desde": 90.0,
+    "hasta": 90.0,
+    "texto": "《Yo nunca te pedi / 《YONUNCA / TEPEDINADA> / Nicolas Robles",
+    "zona": "centro"
+   },
+   {
+    "desde": 90.5,
+    "hasta": 90.5,
+    "texto": "《Yo nunca te pedi nada》 / KYO NUNCA / TE PEDINADA> / Nicolas Robles",
+    "zona": "centro"
+   },
+   {
+    "desde": 91.0,
+    "hasta": 91.0,
+    "texto": "Acuerdate / ACUERDATE / DELACOBRAYLA GALLINA / Nicolas Robles",
+    "zona": "centro"
+   },
+   {
+    "desde": 91.5,
+    "hasta": 91.5,
+    "texto": "Acuerdate de la / ACUERDATE / DELACOBRAYLA GALLINA / Nicolas Robles",
+    "zona": "centro"
+   },
+   {
+    "desde": 92.0,
+    "hasta": 92.0,
+    "texto": "ACUERDATE / DELACOBRAYLA GALLINA / Nicolas Robles",
+    "zona": "abajo"
+   },
+   {
+    "desde": 92.5,
+    "hasta": 92.5,
+    "texto": "gallina. / ACUERDATE / DELACOBRAYLA GALLINA / Nicolas Robles",
+    "zona": "centro"
+   },
+   {
+    "desde": 93.0,
+    "hasta": 93.0,
+    "texto": "No / Nicolas Robles",
+    "zona": "centro"
+   },
+   {
+    "desde": 93.5,
+    "hasta": 94.0,
+    "texto": "No todas las personas / NO TODAS / LASPERSONAS / Nicolas Robles",
+    "zona": "centro"
+   },
+   {
+    "desde": 94.5,
+    "hasta": 94.5,
+    "texto": "merecen / NO TODAS / LASPERSONAS / MERECENTUAYUDA / Nicolas Robles",
+    "zona": "centro"
+   },
+   {
+    "desde": 95.0,
+    "hasta": 95.0,
+    "texto": "merecen tu ayuda. / NO TODAS / LASPERSONAS / MERECENTUAYUDA / Nicolas Robles",
+    "zona": "centro"
+   },
+   {
+    "desde": 95.5,
+    "hasta": 95.5,
+    "texto": "NO TODAS / LASPERSONAS / MERECENTUAYUDA",
+    "zona": "abajo"
+   },
+   {
+    "desde": 96.0,
+    "hasta": 96.0,
+    "texto": "REDESSO! / @NICOLASROBLESCONSULTOR / NICOLASROBLES",
+    "zona": "arriba"
+   },
+   {
+    "desde": 96.5,
+    "hasta": 96.5,
+    "texto": "REDESSOCIALES / @NICOLASROBLESCONSULTOR / NICOLASROBLES",
+    "zona": "arriba"
+   },
+   {
+    "desde": 97.0,
+    "hasta": 97.0,
+    "texto": "REDESSOCIALES / @NICOLASROBLESCONSULTOR / NICOLASROBLES / SiGUEME Y COMPARTE",
+    "zona": "centro"
+   },
+   {
+    "desde": 97.5,
+    "hasta": 97.5,
+    "texto": "REDESSOCIALES / @NICOLASROBLESCONSULTOR / NICOLASROBLES / SiGUEMEY COMPARTE",
+    "zona": "centro"
+   },
+   {
+    "desde": 98.0,
+    "hasta": 98.5,
+    "texto": "REDESSOCIALES / @NICOLASROBLESCONSULTOR / NICOLASROBLES / SiGUEME Y COMPARTE",
+    "zona": "centro"
+   },
+   {
+    "desde": 99.0,
+    "hasta": 99.5,
+    "texto": "REDESSOCIALES / @NICOLASROBLESCONSULTOR / NICOLASROBLES / SiGUEMEY COMPARTE",
+    "zona": "centro"
+   }
+  ],
+  "primer_texto_s": 0.0,
+  "texto_gancho": "Alpasar / Nicolas Robles | Al pasar por encima, / Nicolas Robles | se lleno de espinas. / Nicolas Robles | se lleno de espinas. / ESPINAS / PORTODOELCUERPO / Nicolas Robles | Se / ESPINAS / PORTODOELCUERPO / Nicolas Robles",
+  "palabras_texto_gancho": 28,
+  "pct_tiempo_con_texto": 100,
+  "habla": {
+   "hay_voz": true,
+   "primera_palabra_s": 0.0,
+   "palabras": 325,
+   "palabras_por_seg": 3.28,
+   "palabras_por_seg_hablando": 4.13,
+   "palabras_primeros_3s": 10,
+   "frase_primeros_3s": "Al pasar por encima se llenó de espinas. Se hizo"
+  },
+  "volumen": {
+   "integrado_lufs": -14.2,
+   "por_segundo": [
+    -45.2,
+    -13.1,
+    -21.5,
+    -15.4,
+    -22.8,
+    -12.4,
+    -15.5,
+    -14.3,
+    -17.9,
+    -12.0,
+    -17.0,
+    -20.7,
+    -12.8,
+    -15.5,
+    -24.2,
+    -13.3,
+    -13.9,
+    -16.6,
+    -14.1,
+    -14.3,
+    -19.1,
+    -15.6,
+    -13.8,
+    -12.9,
+    -16.4,
+    -16.9,
+    -14.6,
+    -12.4,
+    -20.3,
+    -14.3,
+    -19.1,
+    -13.0,
+    -16.6,
+    -20.6,
+    -12.8,
+    -15.1,
+    -16.1,
+    -24.7,
+    -13.6,
+    -18.7,
+    -14.3,
+    -14.1,
+    -19.2,
+    -14.5,
+    -14.6,
+    -13.5,
+    -11.4,
+    -16.6,
+    -17.1,
+    -12.1,
+    -14.0,
+    -16.5,
+    -13.5,
+    -14.4,
+    -23.7,
+    -12.1,
+    -20.1,
+    -14.8,
+    -19.4,
+    -16.8,
+    -20.8,
+    -13.7,
+    -16.5,
+    -20.5,
+    -14.5,
+    -14.7,
+    -17.4,
+    -14.4,
+    -13.9,
+    -17.9,
+    -15.1,
+    -12.2,
+    -12.7,
+    -18.7,
+    -14.8,
+    -20.2,
+    -14.2,
+    -19.1,
+    -16.7,
+    -18.7,
+    -21.0,
+    -20.6,
+    -16.6,
+    -17.9,
+    -17.8,
+    -18.4,
+    -16.3,
+    -15.2,
+    -12.8,
+    -15.7,
+    -21.5,
+    -14.7,
+    -20.1,
+    -15.2,
+    -18.3,
+    -66.4,
+    -20.5,
+    -15.8,
+    -29.8,
+    -47.1
+   ],
+   "silencios": [
+    {
+     "desde": 95.1,
+     "hasta": 96.1
+    },
+    {
+     "desde": 98.5,
+     "hasta": 98.9
+    },
+    {
+     "desde": 99.0,
+     "hasta": 99.5
+    },
+    {
+     "desde": 99.5,
+     "hasta": 99.9
+    }
+   ]
+  }
+ },
+ "m": {
+  "vistas": 4400000,
+  "likes": 326700,
+  "coment": 1396,
+  "compart": 57300,
+  "guard": 33315
+ },
+ "audio": {
+  "url": "https://vm.tiktok.com/YGWnnf8N2/",
+  "idioma": "es",
+  "modelo": "small",
+  "texto": "Al pasar por encima se llenó de espinas. Se hizo mucho daño. Una gallina que pasaba por ahí le preguntó, Oye, cobra, ¿por qué lloras? Tengo el cuerpo lleno de espinas, dijo la cobra. ¿Y por qué no has pedido ayuda? La cobra no contestó. Entonces la gallina la cogió entre sus alas, se la llevó a su casa y le quitó las espinas una a una. La cuidó, le dio de comer y le hizo un rincón calentito para que se recuperara. Al día siguiente, la cobra intentó salir arrastrándose. ¿A dónde vas? le preguntó la gallina. A buscar una planta para que me cure, contestó la cobra. ¿Y por qué no me has pedido ayuda? Otra vez, la cobra no contestó. La gallina se fue al monte, encontró la planta, preparó el remedio y se lo puso con cuidado. Días después, la cobra volvió a salir y un cocodrilo enorme casi la atrapa. La gallina corrió a ayudarla con una piedra entre las alas, la levantó como si fuera a tirársela y espantó al cocodrilo. Luego, miró a la cobra a los ojos. ¿Por qué no me pediste ayuda? Pero la cobra nunca contestaba. Pasaron los días y la cobra se curó del todo. La gallina la llamó y le dijo, venga, que te llevo a tu casa. Y en ese momento, la cobra se lanzó y la mordió. ¿Por qué me has mordido? ¿Se te ha olvidado todo lo que he hecho por ti? Gritó la gallina. Y la cobra le contestó, muy fría. No se me ha olvidado, pero yo nunca te pedí nada. Me ayudaste porque quisiste. En la vida hay mucha gente así. No lo agradece, no valora lo que haces por ella. Tú ayudas y ayudas. Y luego se dan la vuelta y te dicen, yo nunca te pedí nada. Acuérdate de la cobra y la gallina. No todas las personas merecen tu ayuda. Sígueme para más contenido.",
+  "segmentos": [
+   {
+    "inicio": 0.0,
+    "fin": 2.1,
+    "texto": "Al pasar por encima se llenó de espinas."
+   },
+   {
+    "inicio": 2.5,
+    "fin": 3.9,
+    "texto": "Se hizo mucho daño."
+   },
+   {
+    "inicio": 4.5,
+    "fin": 6.6,
+    "texto": "Una gallina que pasaba por ahí le preguntó,"
+   },
+   {
+    "inicio": 6.8,
+    "fin": 8.3,
+    "texto": "Oye, cobra, ¿por qué lloras?"
+   },
+   {
+    "inicio": 8.7,
+    "fin": 11.3,
+    "texto": "Tengo el cuerpo lleno de espinas, dijo la cobra."
+   },
+   {
+    "inicio": 11.8,
+    "fin": 12.7,
+    "texto": "¿Y por qué no has pedido ayuda?"
+   },
+   {
+    "inicio": 13.1,
+    "fin": 14.4,
+    "texto": "La cobra no contestó."
+   },
+   {
+    "inicio": 14.9,
+    "fin": 17.3,
+    "texto": "Entonces la gallina la cogió entre sus alas,"
+   },
+   {
+    "inicio": 17.7,
+    "fin": 20.6,
+    "texto": "se la llevó a su casa y le quitó las espinas una a una."
+   },
+   {
+    "inicio": 20.8,
+    "fin": 22.3,
+    "texto": "La cuidó, le dio de comer"
+   },
+   {
+    "inicio": 22.3,
+    "fin": 25.2,
+    "texto": "y le hizo un rincón calentito para que se recuperara."
+   },
+   {
+    "inicio": 25.5,
+    "fin": 28.4,
+    "texto": "Al día siguiente, la cobra intentó salir arrastrándose."
+   },
+   {
+    "inicio": 28.4,
+    "fin": 30.4,
+    "texto": "¿A dónde vas? le preguntó la gallina."
+   },
+   {
+    "inicio": 30.8,
+    "fin": 33.4,
+    "texto": "A buscar una planta para que me cure, contestó la cobra."
+   },
+   {
+    "inicio": 33.7,
+    "fin": 34.9,
+    "texto": "¿Y por qué no me has pedido ayuda?"
+   },
+   {
+    "inicio": 35.3,
+    "fin": 37.2,
+    "texto": "Otra vez, la cobra no contestó."
+   },
+   {
+    "inicio": 37.7,
+    "fin": 40.2,
+    "texto": "La gallina se fue al monte, encontró la planta,"
+   },
+   {
+    "inicio": 40.5,
+    "fin": 42.6,
+    "texto": "preparó el remedio y se lo puso con cuidado."
+   },
+   {
+    "inicio": 43.1,
+    "fin": 45.2,
+    "texto": "Días después, la cobra volvió a salir"
+   },
+   {
+    "inicio": 45.2,
+    "fin": 47.7,
+    "texto": "y un cocodrilo enorme casi la atrapa."
+   },
+   {
+    "inicio": 48.1,
+    "fin": 51.0,
+    "texto": "La gallina corrió a ayudarla con una piedra entre las alas,"
+   },
+   {
+    "inicio": 51.3,
+    "fin": 54.4,
+    "texto": "la levantó como si fuera a tirársela y espantó al cocodrilo."
+   },
+   {
+    "inicio": 54.9,
+    "fin": 56.6,
+    "texto": "Luego, miró a la cobra a los ojos."
+   },
+   {
+    "inicio": 56.6,
+    "fin": 58.1,
+    "texto": "¿Por qué no me pediste ayuda?"
+   },
+   {
+    "inicio": 58.4,
+    "fin": 60.3,
+    "texto": "Pero la cobra nunca contestaba."
+   },
+   {
+    "inicio": 60.5,
+    "fin": 62.8,
+    "texto": "Pasaron los días y la cobra se curó del todo."
+   },
+   {
+    "inicio": 63.3,
+    "fin": 64.6,
+    "texto": "La gallina la llamó y le dijo,"
+   },
+   {
+    "inicio": 64.9,
+    "fin": 66.2,
+    "texto": "venga, que te llevo a tu casa."
+   },
+   {
+    "inicio": 66.5,
+    "fin": 69.3,
+    "texto": "Y en ese momento, la cobra se lanzó y la mordió."
+   },
+   {
+    "inicio": 69.5,
+    "fin": 70.5,
+    "texto": "¿Por qué me has mordido?"
+   },
+   {
+    "inicio": 70.9,
+    "fin": 72.7,
+    "texto": "¿Se te ha olvidado todo lo que he hecho por ti?"
+   },
+   {
+    "inicio": 72.9,
+    "fin": 73.7,
+    "texto": "Gritó la gallina."
+   },
+   {
+    "inicio": 74.0,
+    "fin": 75.8,
+    "texto": "Y la cobra le contestó, muy fría."
+   },
+   {
+    "inicio": 76.1,
+    "fin": 78.8,
+    "texto": "No se me ha olvidado, pero yo nunca te pedí nada."
+   },
+   {
+    "inicio": 79.2,
+    "fin": 80.9,
+    "texto": "Me ayudaste porque quisiste."
+   },
+   {
+    "inicio": 81.3,
+    "fin": 83.0,
+    "texto": "En la vida hay mucha gente así."
+   },
+   {
+    "inicio": 83.3,
+    "fin": 85.8,
+    "texto": "No lo agradece, no valora lo que haces por ella."
+   },
+   {
+    "inicio": 85.8,
+    "fin": 87.5,
+    "texto": "Tú ayudas y ayudas."
+   },
+   {
+    "inicio": 87.6,
+    "fin": 89.2,
+    "texto": "Y luego se dan la vuelta y te dicen,"
+   },
+   {
+    "inicio": 89.5,
+    "fin": 90.6,
+    "texto": "yo nunca te pedí nada."
+   },
+   {
+    "inicio": 91.0,
+    "fin": 92.7,
+    "texto": "Acuérdate de la cobra y la gallina."
+   },
+   {
+    "inicio": 93.0,
+    "fin": 95.0,
+    "texto": "No todas las personas merecen tu ayuda."
+   },
+   {
+    "inicio": 96.7,
+    "fin": 98.1,
+    "texto": "Sígueme para más contenido."
+   }
+  ],
+  "descripcion": "Ayudar sin que te lo pidan no garantiza que te lo agradezcan. Y sí, hay personas que responden: “Yo no te pedí nada”. Pero aunque la ayuda nazca de ti, agradecerla también habla de quién eres. Yo creo que ayudar no debería hacerse esperando algo a cambio, pero reconocer el gesto siempre se agradece.",
+  "musica": "sonido original – Nicolas Robles"
+ }
+}

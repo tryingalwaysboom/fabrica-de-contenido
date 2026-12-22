@@ -1,0 +1,1483 @@
+{
+ "id": "vmxyv4iyg22",
+ "url": "https://vm.tiktok.com/YGWnnfRv4/",
+ "tiktok_id": "7703828774382521622",
+ "titulo": "Si por los altavoces del supermercado dicen tu nombre, no vayas a la caja siete. Paola se rio de las normas pegadas en su carrito. Hasta que los demás",
+ "cuenta": "@agiladorada3",
+ "duracion": 95.0,
+ "ancho": 1080,
+ "alto": 1920,
+ "frames": 318,
+ "paso": 0.3,
+ "hojas": [
+  {
+   "file": "hoja-01.jpg",
+   "desde": 0.0,
+   "hasta": 4.5
+  },
+  {
+   "file": "hoja-02.jpg",
+   "desde": 4.8,
+   "hasta": 9.3
+  },
+  {
+   "file": "hoja-03.jpg",
+   "desde": 9.6,
+   "hasta": 14.1
+  },
+  {
+   "file": "hoja-04.jpg",
+   "desde": 14.4,
+   "hasta": 18.9
+  },
+  {
+   "file": "hoja-05.jpg",
+   "desde": 19.2,
+   "hasta": 23.7
+  },
+  {
+   "file": "hoja-06.jpg",
+   "desde": 24.0,
+   "hasta": 28.5
+  },
+  {
+   "file": "hoja-07.jpg",
+   "desde": 28.8,
+   "hasta": 33.3
+  },
+  {
+   "file": "hoja-08.jpg",
+   "desde": 33.6,
+   "hasta": 38.1
+  },
+  {
+   "file": "hoja-09.jpg",
+   "desde": 38.4,
+   "hasta": 42.9
+  },
+  {
+   "file": "hoja-10.jpg",
+   "desde": 43.2,
+   "hasta": 47.7
+  },
+  {
+   "file": "hoja-11.jpg",
+   "desde": 48.0,
+   "hasta": 52.5
+  },
+  {
+   "file": "hoja-12.jpg",
+   "desde": 52.8,
+   "hasta": 57.3
+  },
+  {
+   "file": "hoja-13.jpg",
+   "desde": 57.6,
+   "hasta": 62.1
+  },
+  {
+   "file": "hoja-14.jpg",
+   "desde": 62.4,
+   "hasta": 66.9
+  },
+  {
+   "file": "hoja-15.jpg",
+   "desde": 67.2,
+   "hasta": 71.7
+  },
+  {
+   "file": "hoja-16.jpg",
+   "desde": 72.0,
+   "hasta": 76.5
+  },
+  {
+   "file": "hoja-17.jpg",
+   "desde": 76.8,
+   "hasta": 81.3
+  },
+  {
+   "file": "hoja-18.jpg",
+   "desde": 81.6,
+   "hasta": 86.1
+  },
+  {
+   "file": "hoja-19.jpg",
+   "desde": 86.4,
+   "hasta": 90.9
+  },
+  {
+   "file": "hoja-20.jpg",
+   "desde": 91.2,
+   "hasta": 95.1
+  }
+ ],
+ "portada": "portada.jpg",
+ "medidas": {
+  "cortes": [
+   11.57,
+   16.97,
+   20.65,
+   36.48,
+   40.57,
+   44.62,
+   45.12,
+   45.57,
+   46.73,
+   53.93,
+   57.45,
+   64.77,
+   66.48
+  ],
+  "n_cortes": 13,
+  "primer_corte_s": 11.57,
+  "cortes_por_10s": 1.37,
+  "plano_medio_s": 6.79,
+  "plano_mas_largo_s": 28.52,
+  "texto_pantalla": [
+   {
+    "desde": 0.0,
+    "hasta": 0.0,
+    "texto": "Si estas / LACTEOS",
+    "zona": "arriba"
+   },
+   {
+    "desde": 0.5,
+    "hasta": 0.5,
+    "texto": "Si estas sola en / LACTEOS",
+    "zona": "arriba"
+   },
+   {
+    "desde": 1.0,
+    "hasta": 1.0,
+    "texto": "supermercado / LACTEOS",
+    "zona": "arriba"
+   },
+   {
+    "desde": 1.5,
+    "hasta": 1.5,
+    "texto": "supermercado de / LACTEOS",
+    "zona": "arriba"
+   },
+   {
+    "desde": 2.0,
+    "hasta": 2.0,
+    "texto": "supermercado de / noche / LACTEOS",
+    "zona": "arriba"
+   },
+   {
+    "desde": 2.5,
+    "hasta": 2.5,
+    "texto": "los / LACTEOS",
+    "zona": "arriba"
+   },
+   {
+    "desde": 3.0,
+    "hasta": 3.0,
+    "texto": "los altavoces / LACTEOS",
+    "zona": "centro"
+   },
+   {
+    "desde": 3.5,
+    "hasta": 3.5,
+    "texto": "los altavoces dicen / LACTEOS",
+    "zona": "arriba"
+   },
+   {
+    "desde": 4.0,
+    "hasta": 4.0,
+    "texto": "los altavoces_dicen tu / nombre,",
+    "zona": "arriba"
+   },
+   {
+    "desde": 4.5,
+    "hasta": 4.5,
+    "texto": "los altavoces dicen tu / nombre,",
+    "zona": "arriba"
+   },
+   {
+    "desde": 5.0,
+    "hasta": 5.0,
+    "texto": "no vayas / LACTEOS",
+    "zona": "arriba"
+   },
+   {
+    "desde": 5.5,
+    "hasta": 5.5,
+    "texto": "no vayas a la caja",
+    "zona": "arriba"
+   },
+   {
+    "desde": 6.0,
+    "hasta": 6.5,
+    "texto": "no vayas a la caja / siete.",
+    "zona": "arriba"
+   },
+   {
+    "desde": 7.0,
+    "hasta": 7.0,
+    "texto": "Y si los",
+    "zona": "arriba"
+   },
+   {
+    "desde": 7.5,
+    "hasta": 7.5,
+    "texto": "si los demas / clientes / ACTEOS",
+    "zona": "arriba"
+   },
+   {
+    "desde": 8.0,
+    "hasta": 8.0,
+    "texto": "quedan / LACTEOS",
+    "zona": "arriba"
+   },
+   {
+    "desde": 8.5,
+    "hasta": 9.0,
+    "texto": "quedan quietos, / LACTEOS",
+    "zona": "arriba"
+   },
+   {
+    "desde": 9.5,
+    "hasta": 9.5,
+    "texto": "quedan quietos, tu / tampoco",
+    "zona": "arriba"
+   },
+   {
+    "desde": 10.0,
+    "hasta": 10.0,
+    "texto": "muevas.",
+    "zona": "arriba"
+   },
+   {
+    "desde": 10.5,
+    "hasta": 10.5,
+    "texto": "muevas. / L4GCTEOS",
+    "zona": "arriba"
+   },
+   {
+    "desde": 11.0,
+    "hasta": 11.0,
+    "texto": "muevas. / LACTEOS",
+    "zona": "arriba"
+   },
+   {
+    "desde": 11.5,
+    "hasta": 11.5,
+    "texto": "Paola / RCADO / ABIERTO",
+    "zona": "centro"
+   },
+   {
+    "desde": 12.0,
+    "hasta": 12.0,
+    "texto": "Paola tiene veintiseis / Paola / 26anios",
+    "zona": "centro"
+   },
+   {
+    "desde": 12.5,
+    "hasta": 13.0,
+    "texto": "Paola tiene veintiseis / anos / Paola / 26anos",
+    "zona": "centro"
+   },
+   {
+    "desde": 13.5,
+    "hasta": 13.5,
+    "texto": "entra al / ABIERTO / Paola / 26 anos",
+    "zona": "centro"
+   },
+   {
+    "desde": 14.0,
+    "hasta": 14.0,
+    "texto": "entra al / supermercado / ABIERT / Paola / 26 anos",
+    "zona": "centro"
+   },
+   {
+    "desde": 14.5,
+    "hasta": 14.5,
+    "texto": "entra al / supermercado cinco / Paola / 26 anos",
+    "zona": "centro"
+   },
+   {
+    "desde": 15.0,
+    "hasta": 15.0,
+    "texto": "minutos",
+    "zona": "arriba"
+   },
+   {
+    "desde": 15.5,
+    "hasta": 15.5,
+    "texto": "minutos antes de",
+    "zona": "arriba"
+   },
+   {
+    "desde": 16.0,
+    "hasta": 16.5,
+    "texto": "minutos antes de que / cierre.",
+    "zona": "arriba"
+   },
+   {
+    "desde": 17.0,
+    "hasta": 17.0,
+    "texto": "En el carrito / Normas para el / ultimo cliente / 2...3....",
+    "zona": "centro"
+   },
+   {
+    "desde": 17.5,
+    "hasta": 17.5,
+    "texto": "En el carrito que / coge / Normaspara el / himo cliente",
+    "zona": "centro"
+   },
+   {
+    "desde": 18.0,
+    "hasta": 18.0,
+    "texto": "En el carrito que / coge hay / Normaspara el / himo cliente",
+    "zona": "centro"
+   },
+   {
+    "desde": 18.5,
+    "hasta": 18.5,
+    "texto": "dn papel / Normaspara el / himo cliente",
+    "zona": "centro"
+   },
+   {
+    "desde": 19.0,
+    "hasta": 19.0,
+    "texto": "un papel pegadoa / Normas para el / limo cliente",
+    "zona": "centro"
+   },
+   {
+    "desde": 19.5,
+    "hasta": 19.5,
+    "texto": "un papel pegado a la / manija. / Normaspara el / timo cliente",
+    "zona": "centro"
+   },
+   {
+    "desde": 20.0,
+    "hasta": 20.0,
+    "texto": "ur papel pegadd a a / manija. / Normaspara el / limo cliente",
+    "zona": "centro"
+   },
+   {
+    "desde": 20.5,
+    "hasta": 20.5,
+    "texto": "\"Normas / Normas para el / ultimo cliente / 1. Si se apaga / la misica, / no hables. / 2.Si dicen tu / nombre,no / vayas a la / caja7. / 3.Si los demas se / aunetos",
+    "zona": "abajo"
+   },
+   {
+    "desde": 21.0,
+    "hasta": 21.0,
+    "texto": "\"Normas para / Normas para el / ultimo cliente / 1. Si se apaga / la misica, / no hables. / 2.Si dicen tu / nombre,no / vayas a la / caja7. / 3.Si los demas se / annetos",
+    "zona": "abajo"
+   },
+   {
+    "desde": 21.5,
+    "hasta": 21.5,
+    "texto": "\"Normas para el / ultimo / Normas para el / ultimo cliente / 1. Si se apaga / la misica, / no hables. / 2.Si dicen tu / nombre,no / vayas a la / caja7. / 3.Si los demas se / nnetos",
+    "zona": "abajo"
+   },
+   {
+    "desde": 22.0,
+    "hasta": 22.0,
+    "texto": "cliente.\" / Normas para el / ultimo cliente / 1.Si se apaga / la misica, / no hables. / 2.Si dicen tu / nombre,no / vayas a la / caja7. / 3.Si los demas se",
+    "zona": "abajo"
+   },
+   {
+    "desde": 22.5,
+    "hasta": 22.5,
+    "texto": "cliente.\" / Normas para el / ultimo cliente / 1. Si se apaga / la misica, / no hables. / 2.Si dicen tu / nombre,no / vayas a la / caja7. / 3.Si los demas se",
+    "zona": "abajo"
+   },
+   {
+    "desde": 23.0,
+    "hasta": 23.0,
+    "texto": "Uno. / Normas para el / ultimo cliente / 1. Si se apaga / la misica, / no hables. / 2.Si dicen tu / nombre,no / vayas a la / caja7. / 3.Si los demas se / quedan quietos / quedate quieta / ti tambien.",
+    "zona": "centro"
+   },
+   {
+    "desde": 23.5,
+    "hasta": 23.5,
+    "texto": "Uno. / Normas para el / ultimo cliente / 1. Si se apaga / la musica, / no hables. / 2.Si dicen tu / nombre,no / vayas a la / caja7. / 3.Si los demas se / quedan quietos / quedate quieta / ti tambien.",
+    "zona": "centro"
+   },
+   {
+    "desde": 24.0,
+    "hasta": 24.0,
+    "texto": "Uno. Si se apaga / Normas para el / ultimo cliente / 1. Si se apaga / la musica, / no hables. / 2.Si dicen tu / nombre,no / vayas a la / caja7. / 3.Si los demas se / quedan quietos / quedate quieta / ti tambien.",
+    "zona": "centro"
+   },
+   {
+    "desde": 24.5,
+    "hasta": 24.5,
+    "texto": "Uno. Si se apaga la / musica, / Normas para el / ultimo cliente / 1. Si se apaga / la misica, / no hables. / 2.Si dicen tu / nombre,no / vayas a la / caja7. / 3.Si los demas se / quedan quietos / quedate quieta / tu tambien.",
+    "zona": "centro"
+   },
+   {
+    "desde": 25.0,
+    "hasta": 25.0,
+    "texto": "Uno. Si se apaga la / musica, / Normas para el / ultimo cliente / 1. Si se apaga / la musica, / no hables. / 2.Si dicen tu / nombre,no / vayas a la / caja7. / 3.Si los demas se / quedan quietos / quedate quieta / tu tambien.",
+    "zona": "centro"
+   },
+   {
+    "desde": 25.5,
+    "hasta": 25.5,
+    "texto": "no hables. / Normas para el / ultimo cliente / 1. Si se apaga / la musica, / no hables. / 2.Si dicen tu / nombre,no / vayas a la / caja 7. / 3.Si los demas se / quedan quietos / quedate quieta / ti tambien.",
+    "zona": "centro"
+   },
+   {
+    "desde": 26.0,
+    "hasta": 26.0,
+    "texto": "no hables. / Normas para el / ultimo cliente / 1. Si se apaga / la misica, / no hables. / 2.Si dicen tu / nombre,no / vayas a la / caja 7. / 3.Si los demas se / quedan quietos / quedate quieta / ti tambien.",
+    "zona": "centro"
+   },
+   {
+    "desde": 26.5,
+    "hasta": 26.5,
+    "texto": "Don / Nori ura el / ultimo cliente / 1. Si se apaga / la musica, / no hables. / 2.Si dicen tu / nombre,no / vayas a la / caja 7. / 3.Si los demas se / quedan quietos, / quedate quieta / tui tambien.",
+    "zona": "centro"
+   },
+   {
+    "desde": 27.0,
+    "hasta": 27.0,
+    "texto": "Dos. naspar'ael / hmo cliente / 1. Si se apay / la misica, / no hables. / 2.Si dicen tu / nombre, no / vayas a la / caja 7. / 3.Si los demas se / quedan quietos, / quedate quieta / tu tambien.",
+    "zona": "centro"
+   },
+   {
+    "desde": 27.5,
+    "hasta": 27.5,
+    "texto": "Dos. Si para el / cliente / 1.Si se upuy / la misica, / no hables. / 2.Si dicen tu / nombre, no / vayas a la / caja 7. / 3.Si los demas se / quedan quietos, / quedate quieta / tii tambien.",
+    "zona": "centro"
+   },
+   {
+    "desde": 28.0,
+    "hasta": 28.0,
+    "texto": "Dos. Si dicen tu / 1.Si se upug / la misica, / no hables. / 2.Si dicen tu / nombre, no / vayas a la / caja 7. / 3.Si los demas se / quedan quietos, / quedate quieta / tui tambien.",
+    "zona": "centro"
+   },
+   {
+    "desde": 28.5,
+    "hasta": 28.5,
+    "texto": "Dos. Si dicen tu / nombre, / 1. Si se upu / la misica, / no hables. / 2.Si dicen tu / nombre, no / vayas a la / caja 7. / 3.Si los demas se / quedan quietos, / quedate quieta / ti tambien.",
+    "zona": "centro"
+   },
+   {
+    "desde": 29.0,
+    "hasta": 29.0,
+    "texto": "mas para el / vayas imo cliente / 1. Si se upe / la musica, / no hables. / 2.Si dicen tu / nombre, no / vayas a la / caja 7. / 3.Si los demas se / quedan quietos, / quedate quieta / tii tambien.",
+    "zona": "centro"
+   },
+   {
+    "desde": 29.5,
+    "hasta": 29.5,
+    "texto": "as para el / vayas a la cliente / 1.Si se / la misica, / no hables. / 2.Si dicen tu / nombre, no / vayas a la / caja 7. / 3.Si los demas se / quedan quietos, / quedate quieta / ti tambien.",
+    "zona": "centro"
+   },
+   {
+    "desde": 30.0,
+    "hasta": 30.0,
+    "texto": "vayas a la caja siete. / 1.Sis / la misica, / no hables. / 2.Si dicen tu / nombre, no / vayas a la / 3.Si los demas se / quedan quietos, / quedate quieta / ti tambien.",
+    "zona": "centro"
+   },
+   {
+    "desde": 30.5,
+    "hasta": 30.5,
+    "texto": "vayas a la caja siete. / 1.Si s / la misica, / no hables. / 2.Si dicen tu / nombre, no / vayas a la / caja / 3.Si los demas se / quedan quietos, / quedate quieta / ti tambien.",
+    "zona": "centro"
+   },
+   {
+    "desde": 31.0,
+    "hasta": 31.0,
+    "texto": "Normas para / vayas a la caja siete. / 1.Sis / la musica, / no hables. / 2.Si dicen tu / nombre,no / vayas a la / caja / 3.Si los demas se / quedan quietos, / quedate quieta / tu tambien.",
+    "zona": "centro"
+   },
+   {
+    "desde": 31.5,
+    "hasta": 31.5,
+    "texto": "ultimo cliente / 1.Si se apaga / Tres. hables. / Si / nombre,no / vayas a la / caja / 3.Si los demas se / quedan quietos, / quedate quieta / tiu tambien.",
+    "zona": "centro"
+   },
+   {
+    "desde": 32.0,
+    "hasta": 32.0,
+    "texto": "ultimoclente / 1.Si se apaga / misica / Tres. hables. / nombre,no / vayas a la / caja / 3.Si los demas se / quedan quietos, / quédate quieta / ti tambien.",
+    "zona": "arriba"
+   },
+   {
+    "desde": 32.5,
+    "hasta": 32.5,
+    "texto": "ultmochente / 1.Si se apaga / Tres. Si los demas / 2.Sic / nombre,no / vayas a la / cajo / 3.Si los demas se / quedan quietos, / quedate quieta / tiu tambien.",
+    "zona": "centro"
+   },
+   {
+    "desde": 33.0,
+    "hasta": 33.0,
+    "texto": "ultmociieit / 1. Si se apaga / quietos, les / 2.Sid / nomore,ito / vayas a la / cajo / 3.Si los demas se / quedan quietos, / quedate quieta / ti tambien.",
+    "zona": "centro"
+   },
+   {
+    "desde": 33.5,
+    "hasta": 33.5,
+    "texto": "1.Si se apaga / quietos, les / 2.Si d / nomore,tlo / vayas a la / caja / 3. Si los demas se / quedan quietos, / quedate quieta / tiu tambien.",
+    "zona": "centro"
+   },
+   {
+    "desde": 34.0,
+    "hasta": 34.0,
+    "texto": "1. Si se apaga / quietos, quedate / 2.Si dicon / nomture,rlo / vayas a la / cajo / 3.Si los demas se / quedan quietos, / quedate quieta / ti tambien.",
+    "zona": "centro"
+   },
+   {
+    "desde": 34.5,
+    "hasta": 34.5,
+    "texto": "1.Si se apaga / quietos,quedate / 2.Si quieta / nonture,rlo / vayas a la / caja / 3.Si los demas se / quedan quietos, / quedate quieta / ti tambien.",
+    "zona": "centro"
+   },
+   {
+    "desde": 35.0,
+    "hasta": 35.0,
+    "texto": "1. Si se apaga / tambien. / 2.Si dicen / nonture, / vayas a la / caja / 3.Si los demas se / quedan quietos, / quedate quieta / tiu tambien.",
+    "zona": "centro"
+   },
+   {
+    "desde": 35.5,
+    "hasta": 35.5,
+    "texto": "1.Si se apaga / tambien. / 2.Si dicen / nonture, 01 / vayas a la / caja / 3.Si los demas se / quedan quietos, / quedate quieta / tiu tambien.",
+    "zona": "centro"
+   },
+   {
+    "desde": 36.0,
+    "hasta": 36.0,
+    "texto": "1.Si se apaga / no hables / 2.Si dicen / nonuure, / vayas a la / caja / 3.Si los demas se / quedan quietos, / quedate quieta / tiu tambien.",
+    "zona": "centro"
+   },
+   {
+    "desde": 36.5,
+    "hasta": 36.5,
+    "texto": "Paola",
+    "zona": "arriba"
+   },
+   {
+    "desde": 37.0,
+    "hasta": 37.0,
+    "texto": "Paola se rie,",
+    "zona": "arriba"
+   },
+   {
+    "desde": 37.5,
+    "hasta": 37.5,
+    "texto": "Paola se rie, lo",
+    "zona": "arriba"
+   },
+   {
+    "desde": 38.0,
+    "hasta": 38.0,
+    "texto": "Paola se rie, lo arruga",
+    "zona": "arriba"
+   },
+   {
+    "desde": 38.5,
+    "hasta": 38.5,
+    "texto": "lo tira",
+    "zona": "arriba"
+   },
+   {
+    "desde": 39.0,
+    "hasta": 39.0,
+    "texto": "tira-dentro del",
+    "zona": "arriba"
+   },
+   {
+    "desde": 39.5,
+    "hasta": 39.5,
+    "texto": "ardentro del / carrito.",
+    "zona": "arriba"
+   },
+   {
+    "desde": 40.0,
+    "hasta": 40.0,
+    "texto": "tira dentro del / carrito.",
+    "zona": "arriba"
+   },
+   {
+    "desde": 40.5,
+    "hasta": 40.5,
+    "texto": "Enel / LACTEOS / REE EEE",
+    "zona": "centro"
+   },
+   {
+    "desde": 41.0,
+    "hasta": 41.0,
+    "texto": "En el pasillo de la / LACTEOS",
+    "zona": "arriba"
+   },
+   {
+    "desde": 41.5,
+    "hasta": 41.5,
+    "texto": "En el pasillo de la / leche, / LACTEOS / EEEEEE",
+    "zona": "centro"
+   },
+   {
+    "desde": 42.0,
+    "hasta": 42.0,
+    "texto": "la musica / ACTEOS",
+    "zona": "arriba"
+   },
+   {
+    "desde": 42.5,
+    "hasta": 42.5,
+    "texto": "la musica se corta / ACTEOS",
+    "zona": "arriba"
+   },
+   {
+    "desde": 43.0,
+    "hasta": 43.0,
+    "texto": "la musica se corta de / golpe. / ACTEOS",
+    "zona": "arriba"
+   },
+   {
+    "desde": 43.5,
+    "hasta": 43.5,
+    "texto": "la mu sica se corta de / golpe. / ACTEOS",
+    "zona": "arriba"
+   },
+   {
+    "desde": 44.0,
+    "hasta": 44.0,
+    "texto": "Solo / LACTEOS",
+    "zona": "arriba"
+   },
+   {
+    "desde": 44.5,
+    "hasta": 44.5,
+    "texto": "Solo se oye el",
+    "zona": "arriba"
+   },
+   {
+    "desde": 45.0,
+    "hasta": 45.0,
+    "texto": "Solo se oye el / zumbido",
+    "zona": "arriba"
+   },
+   {
+    "desde": 45.5,
+    "hasta": 45.5,
+    "texto": "as neveras.",
+    "zona": "arriba"
+   },
+   {
+    "desde": 46.0,
+    "hasta": 46.0,
+    "texto": "las neveras.",
+    "zona": "arriba"
+   },
+   {
+    "desde": 46.5,
+    "hasta": 46.5,
+    "texto": "Entonces, / DAVATOP",
+    "zona": "arriba"
+   },
+   {
+    "desde": 47.0,
+    "hasta": 47.0,
+    "texto": "Entonces,",
+    "zona": "arriba"
+   },
+   {
+    "desde": 47.5,
+    "hasta": 47.5,
+    "texto": "Entonces, por los",
+    "zona": "arriba"
+   },
+   {
+    "desde": 48.0,
+    "hasta": 48.5,
+    "texto": "Entonces, por los / altavoces,",
+    "zona": "arriba"
+   },
+   {
+    "desde": 49.0,
+    "hasta": 49.0,
+    "texto": "una voz",
+    "zona": "arriba"
+   },
+   {
+    "desde": 49.5,
+    "hasta": 49.5,
+    "texto": "una voz de mujer",
+    "zona": "arriba"
+   },
+   {
+    "desde": 50.0,
+    "hasta": 50.0,
+    "texto": "una voz de mujer / dice:",
+    "zona": "arriba"
+   },
+   {
+    "desde": 50.5,
+    "hasta": 51.0,
+    "texto": "—Paola,",
+    "zona": "arriba"
+   },
+   {
+    "desde": 51.5,
+    "hasta": 51.5,
+    "texto": "-Paola, la",
+    "zona": "arriba"
+   },
+   {
+    "desde": 52.0,
+    "hasta": 52.0,
+    "texto": "—Paola,la / esperamos",
+    "zona": "arriba"
+   },
+   {
+    "desde": 52.5,
+    "hasta": 52.5,
+    "texto": "caja",
+    "zona": "arriba"
+   },
+   {
+    "desde": 53.0,
+    "hasta": 53.5,
+    "texto": "caja siete.",
+    "zona": "arriba"
+   },
+   {
+    "desde": 54.0,
+    "hasta": 54.0,
+    "texto": "Pero / 00",
+    "zona": "centro"
+   },
+   {
+    "desde": 54.5,
+    "hasta": 54.5,
+    "texto": "Pero ella nunca / 00",
+    "zona": "centro"
+   },
+   {
+    "desde": 55.0,
+    "hasta": 55.0,
+    "texto": "Pero ellal nunca lleha / dicho / 00",
+    "zona": "centro"
+   },
+   {
+    "desde": 55.5,
+    "hasta": 55.5,
+    "texto": "su nombre",
+    "zona": "arriba"
+   },
+   {
+    "desde": 56.0,
+    "hasta": 56.0,
+    "texto": "su nombre a nadie",
+    "zona": "arriba"
+   },
+   {
+    "desde": 56.5,
+    "hasta": 56.5,
+    "texto": "su nombre a nadie / aqui. / 00",
+    "zona": "centro"
+   },
+   {
+    "desde": 57.0,
+    "hasta": 57.0,
+    "texto": "su nombre a nadie / aqui. / O0",
+    "zona": "centro"
+   },
+   {
+    "desde": 57.5,
+    "hasta": 57.5,
+    "texto": "Al fondo / ACTEO",
+    "zona": "arriba"
+   },
+   {
+    "desde": 58.0,
+    "hasta": 58.0,
+    "texto": "Al fondo del pasillo, / ACEOS / LACTEOS",
+    "zona": "centro"
+   },
+   {
+    "desde": 58.5,
+    "hasta": 58.5,
+    "texto": "Al fondo del pasillo, / los / LACTEOS / LACTEOS",
+    "zona": "arriba"
+   },
+   {
+    "desde": 59.0,
+    "hasta": 59.0,
+    "texto": "otros / LACTEOS / LACTEOS",
+    "zona": "arriba"
+   },
+   {
+    "desde": 59.5,
+    "hasta": 59.5,
+    "texto": "otros clientes se / OS / LACTEOS",
+    "zona": "arriba"
+   },
+   {
+    "desde": 60.0,
+    "hasta": 60.0,
+    "texto": "otros clientes se han / quedado / PCTEOS / LACTEOS",
+    "zona": "arriba"
+   },
+   {
+    "desde": 60.5,
+    "hasta": 60.5,
+    "texto": "quietos. / LACTEOS",
+    "zona": "arriba"
+   },
+   {
+    "desde": 61.0,
+    "hasta": 61.0,
+    "texto": "quietos. / LACTEO / LACTEOS",
+    "zona": "arriba"
+   },
+   {
+    "desde": 61.5,
+    "hasta": 61.5,
+    "texto": "De espaldas, / ACTEOS / LACTEOS",
+    "zona": "arriba"
+   },
+   {
+    "desde": 62.0,
+    "hasta": 62.0,
+    "texto": "De espaldas, / LACEOS / LACTEOS",
+    "zona": "arriba"
+   },
+   {
+    "desde": 62.5,
+    "hasta": 62.5,
+    "texto": "De espaldas, tiesos / CTEOS / LACTEOS",
+    "zona": "arriba"
+   },
+   {
+    "desde": 63.0,
+    "hasta": 63.0,
+    "texto": "De espaldas, tiesos / como / ACTEBS LACTEOS",
+    "zona": "arriba"
+   },
+   {
+    "desde": 63.5,
+    "hasta": 63.5,
+    "texto": "maniquies. / LACTEOS",
+    "zona": "arriba"
+   },
+   {
+    "desde": 64.0,
+    "hasta": 64.0,
+    "texto": "maniquies. / LACTEG LACTEOS",
+    "zona": "arriba"
+   },
+   {
+    "desde": 64.5,
+    "hasta": 64.5,
+    "texto": "El corazon / ACTEOS LACTEOS",
+    "zona": "arriba"
+   },
+   {
+    "desde": 65.0,
+    "hasta": 65.0,
+    "texto": "EI corazon le golpea",
+    "zona": "arriba"
+   },
+   {
+    "desde": 65.5,
+    "hasta": 65.5,
+    "texto": "EI corazonlle golpea / pecho,",
+    "zona": "arriba"
+   },
+   {
+    "desde": 66.0,
+    "hasta": 66.0,
+    "texto": "EI corazonle golpea / pecho,",
+    "zona": "arriba"
+   },
+   {
+    "desde": 66.5,
+    "hasta": 66.5,
+    "texto": "pero Paola / LACTEOS / ACTEOS / LACTEOS",
+    "zona": "centro"
+   },
+   {
+    "desde": 67.0,
+    "hasta": 67.0,
+    "texto": "pero Paala no / LAGTEOS / ACTEOS / LACTEOS",
+    "zona": "centro"
+   },
+   {
+    "desde": 67.5,
+    "hasta": 67.5,
+    "texto": "peroPada no se / mueve. / LAGTEOS / LACTEOS / LACTEOS",
+    "zona": "centro"
+   },
+   {
+    "desde": 68.0,
+    "hasta": 68.0,
+    "texto": "peroPaola no se / mueve. / LACTECS / CIEOS / LACTEOS",
+    "zona": "centro"
+   },
+   {
+    "desde": 68.5,
+    "hasta": 68.5,
+    "texto": "Uno / ACTECS / ACTEOS / ACTEOS",
+    "zona": "centro"
+   },
+   {
+    "desde": 69.0,
+    "hasta": 69.0,
+    "texto": "Uno a uno, / LACTEOS / LACTEOS",
+    "zona": "centro"
+   },
+   {
+    "desde": 69.5,
+    "hasta": 69.5,
+    "texto": "Uno a uno, los / clientes / LACTOS / LACTEOS",
+    "zona": "arriba"
+   },
+   {
+    "desde": 70.0,
+    "hasta": 70.0,
+    "texto": "Uno a uno, los / clientes giran / LACTEOS",
+    "zona": "arriba"
+   },
+   {
+    "desde": 70.5,
+    "hasta": 70.5,
+    "texto": "cabeza / LACTEOS",
+    "zona": "arriba"
+   },
+   {
+    "desde": 71.0,
+    "hasta": 71.0,
+    "texto": "cabeza hacia / ACTEOS / LACTEOS",
+    "zona": "centro"
+   },
+   {
+    "desde": 71.5,
+    "hasta": 71.5,
+    "texto": "cabeza hacia ella, / ACTEOS / LACTEOS",
+    "zona": "centro"
+   },
+   {
+    "desde": 72.0,
+    "hasta": 72.0,
+    "texto": "mover / ACTEOS / LACTEOS",
+    "zona": "centro"
+   },
+   {
+    "desde": 72.5,
+    "hasta": 72.5,
+    "texto": "mover el cuerpo. / LACES / LACTEOS / 100000",
+    "zona": "centro"
+   },
+   {
+    "desde": 73.0,
+    "hasta": 73.0,
+    "texto": "mover el cuerpo. / ZACTEOS / LACTEOS",
+    "zona": "centro"
+   },
+   {
+    "desde": 73.5,
+    "hasta": 73.5,
+    "texto": "Las uce / LACTEOS / LACTEOS",
+    "zona": "arriba"
+   },
+   {
+    "desde": 74.0,
+    "hasta": 74.0,
+    "texto": "Las luces se apagan, / LACTES / LACTEOS",
+    "zona": "centro"
+   },
+   {
+    "desde": 74.5,
+    "hasta": 74.5,
+    "texto": "Las luces se apagan, / LACTEOS",
+    "zona": "arriba"
+   },
+   {
+    "desde": 75.0,
+    "hasta": 75.0,
+    "texto": "Las luces se apagan, / todas / LACTEOS",
+    "zona": "arriba"
+   },
+   {
+    "desde": 75.5,
+    "hasta": 75.5,
+    "texto": "menos / LACTEOS",
+    "zona": "arriba"
+   },
+   {
+    "desde": 76.0,
+    "hasta": 76.5,
+    "texto": "menos una: / LACTEOS",
+    "zona": "arriba"
+   },
+   {
+    "desde": 77.0,
+    "hasta": 77.0,
+    "texto": "menos una:la de la / caja / LACTEOS",
+    "zona": "arriba"
+   },
+   {
+    "desde": 77.5,
+    "hasta": 77.5,
+    "texto": "siete. / LACTEOS",
+    "zona": "centro"
+   },
+   {
+    "desde": 78.0,
+    "hasta": 78.0,
+    "texto": "CAAP / LACTEOS",
+    "zona": "centro"
+   },
+   {
+    "desde": 78.5,
+    "hasta": 78.5,
+    "texto": "el carrito",
+    "zona": "arriba"
+   },
+   {
+    "desde": 79.0,
+    "hasta": 79.0,
+    "texto": "el carrito empieza",
+    "zona": "arriba"
+   },
+   {
+    "desde": 79.5,
+    "hasta": 79.5,
+    "texto": "el carrito empieza a / rodar",
+    "zona": "arriba"
+   },
+   {
+    "desde": 80.0,
+    "hasta": 80.0,
+    "texto": "solo,",
+    "zona": "arriba"
+   },
+   {
+    "desde": 80.5,
+    "hasta": 80.5,
+    "texto": "solo, hacia",
+    "zona": "arriba"
+   },
+   {
+    "desde": 81.0,
+    "hasta": 81.0,
+    "texto": "solo, hacia alla.",
+    "zona": "arriba"
+   },
+   {
+    "desde": 81.5,
+    "hasta": 81.5,
+    "texto": "Paola",
+    "zona": "arriba"
+   },
+   {
+    "desde": 82.0,
+    "hasta": 82.0,
+    "texto": "Paola lo agarra",
+    "zona": "arriba"
+   },
+   {
+    "desde": 82.5,
+    "hasta": 82.5,
+    "texto": "Paola lo agarra fuerte / para",
+    "zona": "arriba"
+   },
+   {
+    "desde": 83.0,
+    "hasta": 83.5,
+    "texto": "frenarlo.",
+    "zona": "arriba"
+   },
+   {
+    "desde": 84.0,
+    "hasta": 84.0,
+    "texto": "Pero sobre",
+    "zona": "arriba"
+   },
+   {
+    "desde": 84.5,
+    "hasta": 84.5,
+    "texto": "Pero sobre su mano,",
+    "zona": "arriba"
+   },
+   {
+    "desde": 85.0,
+    "hasta": 85.0,
+    "texto": "Pero sobre su mano, / enla",
+    "zona": "arriba"
+   },
+   {
+    "desde": 85.5,
+    "hasta": 85.5,
+    "texto": "manija,",
+    "zona": "arriba"
+   },
+   {
+    "desde": 86.0,
+    "hasta": 86.0,
+    "texto": "manija, hay",
+    "zona": "arriba"
+   },
+   {
+    "desde": 86.5,
+    "hasta": 86.5,
+    "texto": "manija, hay otra",
+    "zona": "arriba"
+   },
+   {
+    "desde": 87.0,
+    "hasta": 87.0,
+    "texto": "manija, hay otra / mano.",
+    "zona": "arriba"
+   },
+   {
+    "desde": 87.5,
+    "hasta": 88.0,
+    "texto": "manija, hay otra / mano. Fria.",
+    "zona": "arriba"
+   },
+   {
+    "desde": 88.5,
+    "hasta": 88.5,
+    "texto": "una / CC",
+    "zona": "centro"
+   },
+   {
+    "desde": 89.0,
+    "hasta": 89.0,
+    "texto": "una voz, / CC",
+    "zona": "centro"
+   },
+   {
+    "desde": 89.5,
+    "hasta": 89.5,
+    "texto": "una voz, pegada / CC",
+    "zona": "centro"
+   },
+   {
+    "desde": 90.0,
+    "hasta": 90.0,
+    "texto": "una voz, pegada a / su",
+    "zona": "arriba"
+   },
+   {
+    "desde": 90.5,
+    "hasta": 90.5,
+    "texto": "oido,le / CC",
+    "zona": "centro"
+   },
+   {
+    "desde": 91.0,
+    "hasta": 91.5,
+    "texto": "oido, ,le susurra:",
+    "zona": "arriba"
+   },
+   {
+    "desde": 92.0,
+    "hasta": 92.0,
+    "texto": "—Ya es / CC",
+    "zona": "centro"
+   },
+   {
+    "desde": 92.5,
+    "hasta": 93.0,
+    "texto": "—Ya es hora de / pagar,",
+    "zona": "arriba"
+   },
+   {
+    "desde": 93.5,
+    "hasta": 93.5,
+    "texto": "Ya es hora de / pagar, / CC",
+    "zona": "centro"
+   },
+   {
+    "desde": 94.0,
+    "hasta": 95.0,
+    "texto": "Ya es hora de / pagar, Paola. / OC",
+    "zona": "centro"
+   }
+  ],
+  "primer_texto_s": 0.0,
+  "texto_gancho": "Si estas / LACTEOS | Si estas sola en / LACTEOS | supermercado / LACTEOS | supermercado de / LACTEOS | supermercado de / noche / LACTEOS | los / LACTEOS",
+  "palabras_texto_gancho": 19,
+  "pct_tiempo_con_texto": 100,
+  "habla": {
+   "hay_voz": true,
+   "primera_palabra_s": 0.0,
+   "palabras": 246,
+   "palabras_por_seg": 2.59,
+   "palabras_por_seg_hablando": 3.64,
+   "palabras_primeros_3s": 12,
+   "frase_primeros_3s": "Si estás sola en el supermercado de noche y por los altavoces"
+  },
+  "volumen": {
+   "integrado_lufs": -21.1,
+   "por_segundo": [
+    -49.5,
+    -19.1,
+    -24.4,
+    -20.2,
+    -20.6,
+    -20.6,
+    -28.0,
+    -20.9,
+    -20.9,
+    -25.2,
+    -29.9,
+    -29.6,
+    -19.0,
+    -21.0,
+    -20.5,
+    -20.2,
+    -33.0,
+    -21.2,
+    -21.5,
+    -22.7,
+    -29.7,
+    -19.6,
+    -35.5,
+    -28.2,
+    -20.4,
+    -22.7,
+    -33.7,
+    -30.4,
+    -19.6,
+    -20.4,
+    -25.8,
+    -29.8,
+    -26.2,
+    -21.2,
+    -23.8,
+    -29.3,
+    -30.2,
+    -22.4,
+    -19.9,
+    -23.1,
+    -31.4,
+    -20.2,
+    -21.6,
+    -27.7,
+    -21.6,
+    -21.1,
+    -27.8,
+    -23.8,
+    -23.7,
+    -19.4,
+    -28.7,
+    -23.6,
+    -19.0,
+    -27.5,
+    -19.2,
+    -20.1,
+    -25.1,
+    -27.6,
+    -20.7,
+    -20.5,
+    -24.8,
+    -28.7,
+    -27.4,
+    -24.5,
+    -26.1,
+    -19.8,
+    -27.6,
+    -23.1,
+    -27.4,
+    -20.6,
+    -20.3,
+    -24.5,
+    -23.6,
+    -27.9,
+    -18.6,
+    -20.8,
+    -28.2,
+    -27.4,
+    -26.6,
+    -20.3,
+    -26.5,
+    -24.5,
+    -19.1,
+    -27.0,
+    -20.9,
+    -23.6,
+    -26.0,
+    -31.6,
+    -26.8,
+    -24.4,
+    -20.3,
+    -31.3,
+    -21.2,
+    -28.2,
+    -29.5,
+    -38.5
+   ],
+   "silencios": [
+    {
+     "desde": 22.3,
+     "hasta": 22.8
+    }
+   ]
+  }
+ },
+ "m": {
+  "vistas": 2300000,
+  "likes": 213500,
+  "coment": 1322,
+  "compart": 14200,
+  "guard": 24163
+ },
+ "audio": {
+  "url": "https://vm.tiktok.com/YGWnnfRv4/",
+  "idioma": "es",
+  "modelo": "small",
+  "texto": "Si estás sola en el supermercado de noche y por los altavoces dicen tu nombre, no vayas a la caja 7. Y si los demás clientes se quedan quietos, tú tampoco te muevas. Paola tiene 26 años y entra al supermercado 5 minutos antes de que cierre. En el carrito que coge hay un papel pegado a la manija. Normas para el último cliente. 1. Si se apaga la música, no hables. 2. Si dicen tu nombre, no vayas a la caja 7. 3. Si los demás se quedan quietos, quédate quieta tú también. Paola se ríe, lo arruga y lo tira dentro del carrito. En el pasillo de la leche, la música se corta de golpe. Sólo se oye el zumbido de las neveras. Entonces, por los altavoces, una voz de mujer dice, Paola, la esperamos en la caja 7. Pero ella nunca le ha dicho su nombre a nadie aquí. Al fondo del pasillo, los otros clientes se han quedado quietos. De espaldas, tiesos como maniquíes. El corazón le golpea el pecho, pero Paola no se mueve. Uno a uno, los clientes giran la cabeza hacia ella, sin mover el cuerpo. Las luces se apagan, todas menos una, la de la caja 7. Y el carrito empieza a rodar solo, hacia allá. Paola lo agarra fuerte para frenarlo, pero sobre su mano, en la manija, hay otra mano, fría. Y una voz, pegada a su oído, le susurro. Ya es hora de pagar, Paola.",
+  "segmentos": [
+   {
+    "inicio": 0.0,
+    "fin": 5.5,
+    "texto": "Si estás sola en el supermercado de noche y por los altavoces dicen tu nombre, no vayas"
+   },
+   {
+    "inicio": 5.5,
+    "fin": 6.3,
+    "texto": "a la caja 7."
+   },
+   {
+    "inicio": 6.9,
+    "fin": 10.4,
+    "texto": "Y si los demás clientes se quedan quietos, tú tampoco te muevas."
+   },
+   {
+    "inicio": 11.5,
+    "fin": 16.3,
+    "texto": "Paola tiene 26 años y entra al supermercado 5 minutos antes de que cierre."
+   },
+   {
+    "inicio": 17.0,
+    "fin": 19.8,
+    "texto": "En el carrito que coge hay un papel pegado a la manija."
+   },
+   {
+    "inicio": 20.4,
+    "fin": 22.4,
+    "texto": "Normas para el último cliente."
+   },
+   {
+    "inicio": 23.0,
+    "fin": 23.2,
+    "texto": "1."
+   },
+   {
+    "inicio": 23.9,
+    "fin": 25.8,
+    "texto": "Si se apaga la música, no hables."
+   },
+   {
+    "inicio": 26.4,
+    "fin": 27.0,
+    "texto": "2."
+   },
+   {
+    "inicio": 27.0,
+    "fin": 30.4,
+    "texto": "Si dicen tu nombre, no vayas a la caja 7."
+   },
+   {
+    "inicio": 31.3,
+    "fin": 31.6,
+    "texto": "3."
+   },
+   {
+    "inicio": 32.3,
+    "fin": 35.4,
+    "texto": "Si los demás se quedan quietos, quédate quieta tú también."
+   },
+   {
+    "inicio": 36.5,
+    "fin": 39.8,
+    "texto": "Paola se ríe, lo arruga y lo tira dentro del carrito."
+   },
+   {
+    "inicio": 40.5,
+    "fin": 43.3,
+    "texto": "En el pasillo de la leche, la música se corta de golpe."
+   },
+   {
+    "inicio": 44.0,
+    "fin": 46.0,
+    "texto": "Sólo se oye el zumbido de las neveras."
+   },
+   {
+    "inicio": 46.7,
+    "fin": 50.0,
+    "texto": "Entonces, por los altavoces, una voz de mujer dice,"
+   },
+   {
+    "inicio": 50.6,
+    "fin": 53.2,
+    "texto": "Paola, la esperamos en la caja 7."
+   },
+   {
+    "inicio": 53.8,
+    "fin": 56.7,
+    "texto": "Pero ella nunca le ha dicho su nombre a nadie aquí."
+   },
+   {
+    "inicio": 57.3,
+    "fin": 60.9,
+    "texto": "Al fondo del pasillo, los otros clientes se han quedado quietos."
+   },
+   {
+    "inicio": 61.4,
+    "fin": 64.0,
+    "texto": "De espaldas, tiesos como maniquíes."
+   },
+   {
+    "inicio": 64.5,
+    "fin": 67.9,
+    "texto": "El corazón le golpea el pecho, pero Paola no se mueve."
+   },
+   {
+    "inicio": 68.4,
+    "fin": 71.6,
+    "texto": "Uno a uno, los clientes giran la cabeza hacia ella,"
+   },
+   {
+    "inicio": 71.9,
+    "fin": 72.8,
+    "texto": "sin mover el cuerpo."
+   },
+   {
+    "inicio": 73.6,
+    "fin": 77.6,
+    "texto": "Las luces se apagan, todas menos una, la de la caja 7."
+   },
+   {
+    "inicio": 78.2,
+    "fin": 81.0,
+    "texto": "Y el carrito empieza a rodar solo, hacia allá."
+   },
+   {
+    "inicio": 81.6,
+    "fin": 83.4,
+    "texto": "Paola lo agarra fuerte para frenarlo,"
+   },
+   {
+    "inicio": 83.9,
+    "fin": 88.1,
+    "texto": "pero sobre su mano, en la manija, hay otra mano, fría."
+   },
+   {
+    "inicio": 88.7,
+    "fin": 91.2,
+    "texto": "Y una voz, pegada a su oído, le susurro."
+   },
+   {
+    "inicio": 91.9,
+    "fin": 94.3,
+    "texto": "Ya es hora de pagar, Paola."
+   }
+  ],
+  "descripcion": "Si por los altavoces del supermercado dicen tu nombre, no vayas a la caja siete. Paola se rio de las normas pegadas en su carrito. Hasta que los demás clientes se quedaron quietos. #terror #historias #supermercado #miedo #parati",
+  "musica": "sonido original - THE kick – THE kick"
+ }
+}

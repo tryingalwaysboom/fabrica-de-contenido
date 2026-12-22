@@ -1,0 +1,2173 @@
+{
+ "cortes": [
+  0.63,
+  1.87,
+  2.47,
+  3.5,
+  4.67,
+  5.57,
+  6.2,
+  7.17,
+  7.77,
+  8.37,
+  9.43,
+  10.1,
+  11.07,
+  14.63,
+  15.23,
+  16.43,
+  17.57,
+  18.83,
+  20.27,
+  21.13,
+  22.37,
+  23.13,
+  24.53,
+  25.37,
+  27.0,
+  28.33,
+  29.37,
+  30.47,
+  31.77,
+  32.53,
+  33.8,
+  34.43,
+  35.47,
+  36.57,
+  43.77,
+  45.37,
+  46.43,
+  47.4,
+  49.0,
+  49.97,
+  50.83,
+  52.07,
+  53.53,
+  54.7,
+  56.07,
+  56.77,
+  57.7,
+  59.2,
+  61.0,
+  62.47,
+  63.7,
+  65.17,
+  66.03,
+  67.57,
+  68.6,
+  69.67,
+  70.87,
+  72.4,
+  73.23,
+  76.13,
+  77.2,
+  78.17,
+  79.6,
+  80.37,
+  81.17,
+  81.8,
+  83.53,
+  84.83,
+  86.73,
+  87.93,
+  89.4,
+  90.33,
+  91.23,
+  92.07,
+  92.7,
+  93.57,
+  94.8,
+  96.47,
+  97.67,
+  98.8,
+  100.37,
+  101.97,
+  103.87,
+  105.73,
+  106.47,
+  107.33,
+  109.07,
+  109.93,
+  111.77,
+  113.17,
+  114.5,
+  115.47,
+  116.7,
+  118.23,
+  119.03,
+  119.77,
+  120.83,
+  121.53,
+  123.87,
+  125.0,
+  126.4,
+  127.57,
+  129.2,
+  132.1,
+  132.77,
+  133.6,
+  135.0,
+  136.6,
+  137.37,
+  138.37,
+  139.17,
+  140.83,
+  142.17,
+  143.4,
+  145.1,
+  148.07,
+  148.8,
+  149.97,
+  151.17,
+  154.07,
+  155.33,
+  157.03,
+  158.37,
+  159.17,
+  159.77,
+  160.2,
+  160.7,
+  162.13,
+  163.3,
+  164.63,
+  165.6,
+  166.8,
+  168.0,
+  168.67,
+  170.13,
+  170.9,
+  172.0,
+  173.57
+ ],
+ "n_cortes": 138,
+ "primer_corte_s": 0.63,
+ "cortes_por_10s": 7.93,
+ "plano_medio_s": 1.25,
+ "plano_mas_largo_s": 7.2,
+ "texto_pantalla": [
+  {
+   "desde": 0.0,
+   "hasta": 0.0,
+   "texto": "En este pueblo",
+   "zona": "abajo"
+  },
+  {
+   "desde": 0.5,
+   "hasta": 1.0,
+   "texto": "todos son",
+   "zona": "abajo"
+  },
+  {
+   "desde": 1.5,
+   "hasta": 1.5,
+   "texto": "ciegos",
+   "zona": "abajo"
+  },
+  {
+   "desde": 2.0,
+   "hasta": 2.0,
+   "texto": "Menos yo",
+   "zona": "abajo"
+  },
+  {
+   "desde": 2.5,
+   "hasta": 2.5,
+   "texto": "Por eso soy",
+   "zona": "abajo"
+  },
+  {
+   "desde": 3.0,
+   "hasta": 3.0,
+   "texto": "que sabe",
+   "zona": "abajo"
+  },
+  {
+   "desde": 3.5,
+   "hasta": 3.5,
+   "texto": "que aqui vive",
+   "zona": "abajo"
+  },
+  {
+   "desde": 4.0,
+   "hasta": 4.0,
+   "texto": "un monstruo",
+   "zona": "abajo"
+  },
+  {
+   "desde": 4.5,
+   "hasta": 4.5,
+   "texto": "Y que",
+   "zona": "abajo"
+  },
+  {
+   "desde": 5.0,
+   "hasta": 5.0,
+   "texto": "se nos lleva...",
+   "zona": "abajo"
+  },
+  {
+   "desde": 5.5,
+   "hasta": 5.5,
+   "texto": "oun e ap",
+   "zona": "abajo"
+  },
+  {
+   "desde": 6.0,
+   "hasta": 6.0,
+   "texto": "Si alguna vez",
+   "zona": "abajo"
+  },
+  {
+   "desde": 6.5,
+   "hasta": 6.5,
+   "texto": "se da cuenta",
+   "zona": "abajo"
+  },
+  {
+   "desde": 7.0,
+   "hasta": 7.0,
+   "texto": "anb ap",
+   "zona": "abajo"
+  },
+  {
+   "desde": 7.5,
+   "hasta": 7.5,
+   "texto": "lo veo... sigo",
+   "zona": "abajo"
+  },
+  {
+   "desde": 8.0,
+   "hasta": 8.0,
+   "texto": "yo",
+   "zona": "abajo"
+  },
+  {
+   "desde": 8.5,
+   "hasta": 8.5,
+   "texto": "Asi que hago",
+   "zona": "abajo"
+  },
+  {
+   "desde": 9.0,
+   "hasta": 9.0,
+   "texto": "de ciego",
+   "zona": "abajo"
+  },
+  {
+   "desde": 9.5,
+   "hasta": 9.5,
+   "texto": "Como todos",
+   "zona": "abajo"
+  },
+  {
+   "desde": 10.0,
+   "hasta": 10.0,
+   "texto": "Es tan alto",
+   "zona": "abajo"
+  },
+  {
+   "desde": 10.5,
+   "hasta": 10.5,
+   "texto": "que se agacha",
+   "zona": "abajo"
+  },
+  {
+   "desde": 11.0,
+   "hasta": 11.0,
+   "texto": "para pasar",
+   "zona": "abajo"
+  },
+  {
+   "desde": 11.5,
+   "hasta": 11.5,
+   "texto": "por cada",
+   "zona": "abajo"
+  },
+  {
+   "desde": 12.0,
+   "hasta": 12.0,
+   "texto": "puerta",
+   "zona": "abajo"
+  },
+  {
+   "desde": 12.5,
+   "hasta": 12.5,
+   "texto": "Y dondedeberia",
+   "zona": "abajo"
+  },
+  {
+   "desde": 13.0,
+   "hasta": 13.5,
+   "texto": "tener la cara...",
+   "zona": "abajo"
+  },
+  {
+   "desde": 14.0,
+   "hasta": 14.0,
+   "texto": "tiene ojos",
+   "zona": "abajo"
+  },
+  {
+   "desde": 14.5,
+   "hasta": 14.5,
+   "texto": "Cientos",
+   "zona": "abajo"
+  },
+  {
+   "desde": 15.0,
+   "hasta": 15.0,
+   "texto": "Ycada uno",
+   "zona": "abajo"
+  },
+  {
+   "desde": 15.5,
+   "hasta": 16.0,
+   "texto": "se mueve solo",
+   "zona": "abajo"
+  },
+  {
+   "desde": 16.5,
+   "hasta": 16.5,
+   "texto": "Nadie sabe",
+   "zona": "abajo"
+  },
+  {
+   "desde": 17.0,
+   "hasta": 17.0,
+   "texto": "que esta aqui",
+   "zona": "abajo"
+  },
+  {
+   "desde": 17.5,
+   "hasta": 17.5,
+   "texto": "Porque puede",
+   "zona": "abajo"
+  },
+  {
+   "desde": 18.0,
+   "hasta": 18.0,
+   "texto": "copiar",
+   "zona": "abajo"
+  },
+  {
+   "desde": 18.5,
+   "hasta": 18.5,
+   "texto": "cualquier voz",
+   "zona": "abajo"
+  },
+  {
+   "desde": 19.0,
+   "hasta": 19.0,
+   "texto": "que haya",
+   "zona": "abajo"
+  },
+  {
+   "desde": 19.5,
+   "hasta": 20.0,
+   "texto": "alguna vez",
+   "zona": "abajo"
+  },
+  {
+   "desde": 20.5,
+   "hasta": 20.5,
+   "texto": "Y cuando nadie",
+   "zona": "abajo"
+  },
+  {
+   "desde": 21.0,
+   "hasta": 21.0,
+   "texto": "ve...tu voz",
+   "zona": "abajo"
+  },
+  {
+   "desde": 21.5,
+   "hasta": 21.5,
+   "texto": "es todo",
+   "zona": "abajo"
+  },
+  {
+   "desde": 22.0,
+   "hasta": 22.0,
+   "texto": "lo que eres",
+   "zona": "abajo"
+  },
+  {
+   "desde": 22.5,
+   "hasta": 22.5,
+   "texto": "LUNES / sowepnw soN",
+   "zona": "centro"
+  },
+  {
+   "desde": 23.0,
+   "hasta": 23.5,
+   "texto": "cuando yo tenia",
+   "zona": "abajo"
+  },
+  {
+   "desde": 24.0,
+   "hasta": 24.0,
+   "texto": "cinco anos...",
+   "zona": "abajo"
+  },
+  {
+   "desde": 24.5,
+   "hasta": 24.5,
+   "texto": "y nadie nos",
+   "zona": "abajo"
+  },
+  {
+   "desde": 25.0,
+   "hasta": 25.0,
+   "texto": "avis?",
+   "zona": "abajo"
+  },
+  {
+   "desde": 25.5,
+   "hasta": 25.5,
+   "texto": "Aqui andamos",
+   "zona": "abajo"
+  },
+  {
+   "desde": 26.0,
+   "hasta": 26.0,
+   "texto": "agarrados",
+   "zona": "abajo"
+  },
+  {
+   "desde": 26.5,
+   "hasta": 26.5,
+   "texto": "de sogas",
+   "zona": "abajo"
+  },
+  {
+   "desde": 27.0,
+   "hasta": 27.0,
+   "texto": "que van",
+   "zona": "abajo"
+  },
+  {
+   "desde": 27.5,
+   "hasta": 27.5,
+   "texto": "de puerta",
+   "zona": "abajo"
+  },
+  {
+   "desde": 28.0,
+   "hasta": 28.0,
+   "texto": "en puerta",
+   "zona": "abajo"
+  },
+  {
+   "desde": 28.5,
+   "hasta": 28.5,
+   "texto": "alguien",
+   "zona": "abajo"
+  },
+  {
+   "desde": 29.0,
+   "hasta": 29.0,
+   "texto": "desaparece",
+   "zona": "abajo"
+  },
+  {
+   "desde": 29.5,
+   "hasta": 29.5,
+   "texto": "todos dicen",
+   "zona": "abajo"
+  },
+  {
+   "desde": 30.0,
+   "hasta": 30.0,
+   "texto": "lo mismo",
+   "zona": "abajo"
+  },
+  {
+   "desde": 30.5,
+   "hasta": 30.5,
+   "texto": "soltado",
+   "zona": "abajo"
+  },
+  {
+   "desde": 31.0,
+   "hasta": 31.5,
+   "texto": "de la soga",
+   "zona": "abajo"
+  },
+  {
+   "desde": 32.0,
+   "hasta": 32.0,
+   "texto": "No se solto",
+   "zona": "abajo"
+  },
+  {
+   "desde": 32.5,
+   "hasta": 32.5,
+   "texto": "El monstruo",
+   "zona": "abajo"
+  },
+  {
+   "desde": 33.0,
+   "hasta": 33.0,
+   "texto": "le movi6",
+   "zona": "abajo"
+  },
+  {
+   "desde": 33.5,
+   "hasta": 33.5,
+   "texto": "la soga unos",
+   "zona": "abajo"
+  },
+  {
+   "desde": 34.0,
+   "hasta": 34.0,
+   "texto": "pasos...",
+   "zona": "abajo"
+  },
+  {
+   "desde": 34.5,
+   "hasta": 34.5,
+   "texto": "y lo esperé",
+   "zona": "abajo"
+  },
+  {
+   "desde": 35.0,
+   "hasta": 35.0,
+   "texto": "al final",
+   "zona": "abajo"
+  },
+  {
+   "desde": 35.5,
+   "hasta": 35.5,
+   "texto": "Juega con",
+   "zona": "abajo"
+  },
+  {
+   "desde": 36.0,
+   "hasta": 36.0,
+   "texto": "nosotros",
+   "zona": "abajo"
+  },
+  {
+   "desde": 36.5,
+   "hasta": 36.5,
+   "texto": "La senora Perez",
+   "zona": "abajo"
+  },
+  {
+   "desde": 37.0,
+   "hasta": 37.0,
+   "texto": "le habla",
+   "zona": "abajo"
+  },
+  {
+   "desde": 37.5,
+   "hasta": 37.5,
+   "texto": "a su esposo",
+   "zona": "abajo"
+  },
+  {
+   "desde": 38.0,
+   "hasta": 38.5,
+   "texto": "las noches",
+   "zona": "abajo"
+  },
+  {
+   "desde": 39.0,
+   "hasta": 39.0,
+   "texto": "Hace seis anos",
+   "zona": "abajo"
+  },
+  {
+   "desde": 39.5,
+   "hasta": 39.5,
+   "texto": "que no esta",
+   "zona": "abajo"
+  },
+  {
+   "desde": 40.0,
+   "hasta": 40.5,
+   "texto": "Ramon",
+   "zona": "abajo"
+  },
+  {
+   "desde": 41.0,
+   "hasta": 41.5,
+   "texto": "testas ahi?",
+   "zona": "abajo"
+  },
+  {
+   "desde": 42.0,
+   "hasta": 42.5,
+   "texto": "Y el monstruo",
+   "zona": "abajo"
+  },
+  {
+   "desde": 43.0,
+   "hasta": 43.5,
+   "texto": "en su sillon",
+   "zona": "abajo"
+  },
+  {
+   "desde": 44.0,
+   "hasta": 44.0,
+   "texto": "la voz",
+   "zona": "abajo"
+  },
+  {
+   "desde": 44.5,
+   "hasta": 45.0,
+   "texto": "le contesta",
+   "zona": "abajo"
+  },
+  {
+   "desde": 45.5,
+   "hasta": 46.0,
+   "texto": "Aqui estoy",
+   "zona": "abajo"
+  },
+  {
+   "desde": 46.5,
+   "hasta": 46.5,
+   "texto": "Pobre senora",
+   "zona": "abajo"
+  },
+  {
+   "desde": 47.0,
+   "hasta": 47.0,
+   "texto": "Pérez",
+   "zona": "abajo"
+  },
+  {
+   "desde": 47.5,
+   "hasta": 47.5,
+   "texto": "No sabe con",
+   "zona": "abajo"
+  },
+  {
+   "desde": 48.0,
+   "hasta": 48.5,
+   "texto": "quién habla",
+   "zona": "abajo"
+  },
+  {
+   "desde": 49.0,
+   "hasta": 49.0,
+   "texto": "Mi mejor amigo",
+   "zona": "abajo"
+  },
+  {
+   "desde": 49.5,
+   "hasta": 49.5,
+   "texto": "Tomi",
+   "zona": "abajo"
+  },
+  {
+   "desde": 50.0,
+   "hasta": 50.5,
+   "texto": "por todos lados",
+   "zona": "abajo"
+  },
+  {
+   "desde": 51.0,
+   "hasta": 51.0,
+   "texto": "haciendo ruido",
+   "zona": "abajo"
+  },
+  {
+   "desde": 51.5,
+   "hasta": 51.5,
+   "texto": "de avi6n",
+   "zona": "abajo"
+  },
+  {
+   "desde": 52.0,
+   "hasta": 52.0,
+   "texto": "Aunque nunca",
+   "zona": "abajo"
+  },
+  {
+   "desde": 52.5,
+   "hasta": 52.5,
+   "texto": "habia visto",
+   "zona": "abajo"
+  },
+  {
+   "desde": 53.0,
+   "hasta": 53.0,
+   "texto": "oun",
+   "zona": "abajo"
+  },
+  {
+   "desde": 53.5,
+   "hasta": 53.5,
+   "texto": "Desapareci6",
+   "zona": "abajo"
+  },
+  {
+   "desde": 54.0,
+   "hasta": 54.0,
+   "texto": "el aho pasado",
+   "zona": "abajo"
+  },
+  {
+   "desde": 54.5,
+   "hasta": 54.5,
+   "texto": "Ahora",
+   "zona": "abajo"
+  },
+  {
+   "desde": 55.0,
+   "hasta": 55.0,
+   "texto": "el monstruo",
+   "zona": "abajo"
+  },
+  {
+   "desde": 55.5,
+   "hasta": 55.5,
+   "texto": "por la calle",
+   "zona": "abajo"
+  },
+  {
+   "desde": 56.0,
+   "hasta": 56.0,
+   "texto": "haciendo",
+   "zona": "abajo"
+  },
+  {
+   "desde": 56.5,
+   "hasta": 56.5,
+   "texto": "ese ruido",
+   "zona": "abajo"
+  },
+  {
+   "desde": 57.5,
+   "hasta": 58.0,
+   "texto": "Y su mama",
+   "zona": "abajo"
+  },
+  {
+   "desde": 58.5,
+   "hasta": 58.5,
+   "texto": "en elporche",
+   "zona": "abajo"
+  },
+  {
+   "desde": 59.0,
+   "hasta": 59.0,
+   "texto": "Escuchalocomo",
+   "zona": "abajo"
+  },
+  {
+   "desde": 59.5,
+   "hasta": 60.0,
+   "texto": "Escuchalo como",
+   "zona": "abajo"
+  },
+  {
+   "desde": 60.5,
+   "hasta": 60.5,
+   "texto": "corre",
+   "zona": "abajo"
+  },
+  {
+   "desde": 61.0,
+   "hasta": 61.0,
+   "texto": "Habia otra",
+   "zona": "abajo"
+  },
+  {
+   "desde": 61.5,
+   "hasta": 61.5,
+   "texto": "chica que podia",
+   "zona": "abajo"
+  },
+  {
+   "desde": 62.0,
+   "hasta": 62.0,
+   "texto": "ver",
+   "zona": "abajo"
+  },
+  {
+   "desde": 62.5,
+   "hasta": 62.5,
+   "texto": "Sofi",
+   "zona": "abajo"
+  },
+  {
+   "desde": 63.0,
+   "hasta": 63.0,
+   "texto": "Cuando yo tenia",
+   "zona": "abajo"
+  },
+  {
+   "desde": 63.5,
+   "hasta": 63.5,
+   "texto": "me puso algo",
+   "zona": "abajo"
+  },
+  {
+   "desde": 64.0,
+   "hasta": 64.0,
+   "texto": "chiquito",
+   "zona": "abajo"
+  },
+  {
+   "desde": 64.5,
+   "hasta": 64.5,
+   "texto": "en la mano",
+   "zona": "abajo"
+  },
+  {
+   "desde": 65.0,
+   "hasta": 65.0,
+   "texto": "Guardala",
+   "zona": "abajo"
+  },
+  {
+   "desde": 65.5,
+   "hasta": 65.5,
+   "texto": "para cuando",
+   "zona": "abajo"
+  },
+  {
+   "desde": 66.0,
+   "hasta": 66.0,
+   "texto": "de verdad",
+   "zona": "abajo"
+  },
+  {
+   "desde": 66.5,
+   "hasta": 67.0,
+   "texto": "necesites ver",
+   "zona": "abajo"
+  },
+  {
+   "desde": 67.5,
+   "hasta": 67.5,
+   "texto": "Era una",
+   "zona": "abajo"
+  },
+  {
+   "desde": 68.0,
+   "hasta": 68.0,
+   "texto": "linternita",
+   "zona": "abajo"
+  },
+  {
+   "desde": 68.5,
+   "hasta": 68.5,
+   "texto": "La tnica",
+   "zona": "abajo"
+  },
+  {
+   "desde": 69.0,
+   "hasta": 69.0,
+   "texto": "del pueblo",
+   "zona": "abajo"
+  },
+  {
+   "desde": 69.5,
+   "hasta": 70.0,
+   "texto": "Al otro dia",
+   "zona": "abajo"
+  },
+  {
+   "desde": 70.5,
+   "hasta": 70.5,
+   "texto": "en la plaza",
+   "zona": "abajo"
+  },
+  {
+   "desde": 71.0,
+   "hasta": 71.0,
+   "texto": "Sofi sehal6",
+   "zona": "abajo"
+  },
+  {
+   "desde": 71.5,
+   "hasta": 71.5,
+   "texto": "al monstruo",
+   "zona": "abajo"
+  },
+  {
+   "desde": 72.0,
+   "hasta": 72.0,
+   "texto": "y grito",
+   "zona": "abajo"
+  },
+  {
+   "desde": 72.5,
+   "hasta": 72.5,
+   "texto": "&Que es eso?",
+   "zona": "abajo"
+  },
+  {
+   "desde": 73.0,
+   "hasta": 73.0,
+   "texto": "500 / El monstruo",
+   "zona": "abajo"
+  },
+  {
+   "desde": 73.5,
+   "hasta": 73.5,
+   "texto": "El monstruo",
+   "zona": "abajo"
+  },
+  {
+   "desde": 74.0,
+   "hasta": 74.0,
+   "texto": "se agacho...",
+   "zona": "abajo"
+  },
+  {
+   "desde": 74.5,
+   "hasta": 74.5,
+   "texto": "y le paso",
+   "zona": "abajo"
+  },
+  {
+   "desde": 75.0,
+   "hasta": 75.0,
+   "texto": "por delante",
+   "zona": "abajo"
+  },
+  {
+   "desde": 75.5,
+   "hasta": 75.5,
+   "texto": "de la cara",
+   "zona": "abajo"
+  },
+  {
+   "desde": 76.0,
+   "hasta": 76.0,
+   "texto": "Sofi se ech6",
+   "zona": "abajo"
+  },
+  {
+   "desde": 76.5,
+   "hasta": 76.5,
+   "texto": "para atras",
+   "zona": "abajo"
+  },
+  {
+   "desde": 77.0,
+   "hasta": 77.0,
+   "texto": "A la mahana",
+   "zona": "abajo"
+  },
+  {
+   "desde": 77.5,
+   "hasta": 77.5,
+   "texto": "todos decian",
+   "zona": "abajo"
+  },
+  {
+   "desde": 78.0,
+   "hasta": 78.0,
+   "texto": "que se habria",
+   "zona": "abajo"
+  },
+  {
+   "desde": 78.5,
+   "hasta": 78.5,
+   "texto": "soltado",
+   "zona": "abajo"
+  },
+  {
+   "desde": 79.0,
+   "hasta": 79.0,
+   "texto": "ebos el ap",
+   "zona": "abajo"
+  },
+  {
+   "desde": 79.5,
+   "hasta": 79.5,
+   "texto": "Asi que",
+   "zona": "abajo"
+  },
+  {
+   "desde": 80.0,
+   "hasta": 80.0,
+   "texto": "aprendi",
+   "zona": "abajo"
+  },
+  {
+   "desde": 80.5,
+   "hasta": 80.5,
+   "texto": "Nunca moverme",
+   "zona": "abajo"
+  },
+  {
+   "desde": 81.0,
+   "hasta": 81.0,
+   "texto": "Nunca",
+   "zona": "abajo"
+  },
+  {
+   "desde": 81.5,
+   "hasta": 81.5,
+   "texto": "parpadear",
+   "zona": "abajo"
+  },
+  {
+   "desde": 82.0,
+   "hasta": 82.0,
+   "texto": "Y chocarme",
+   "zona": "abajo"
+  },
+  {
+   "desde": 82.5,
+   "hasta": 82.5,
+   "texto": "una pared",
+   "zona": "abajo"
+  },
+  {
+   "desde": 83.0,
+   "hasta": 83.0,
+   "texto": "en cuando",
+   "zona": "abajo"
+  },
+  {
+   "desde": 83.5,
+   "hasta": 83.5,
+   "texto": "ALCALDE / iDesde",
+   "zona": "centro"
+  },
+  {
+   "desde": 84.0,
+   "hasta": 84.5,
+   "texto": "ALCALDE / que llegaste",
+   "zona": "centro"
+  },
+  {
+   "desde": 85.0,
+   "hasta": 85.0,
+   "texto": "ALCALDE / escucho chocar",
+   "zona": "abajo"
+  },
+  {
+   "desde": 85.5,
+   "hasta": 85.5,
+   "texto": "ALCALD / paredes todo",
+   "zona": "abajo"
+  },
+  {
+   "desde": 86.0,
+   "hasta": 86.0,
+   "texto": "ALCALDE / paredes todo",
+   "zona": "abajo"
+  },
+  {
+   "desde": 86.5,
+   "hasta": 86.5,
+   "texto": "el dia!",
+   "zona": "abajo"
+  },
+  {
+   "desde": 87.0,
+   "hasta": 87.0,
+   "texto": "amarillos",
+   "zona": "abajo"
+  },
+  {
+   "desde": 87.5,
+   "hasta": 87.5,
+   "texto": "ayudan",
+   "zona": "abajo"
+  },
+  {
+   "desde": 88.0,
+   "hasta": 88.0,
+   "texto": "el monstruo",
+   "zona": "abajo"
+  },
+  {
+   "desde": 88.5,
+   "hasta": 88.5,
+   "texto": "cree que son",
+   "zona": "abajo"
+  },
+  {
+   "desde": 89.0,
+   "hasta": 89.0,
+   "texto": "de ciego",
+   "zona": "abajo"
+  },
+  {
+   "desde": 89.5,
+   "hasta": 89.5,
+   "texto": "me paso",
+   "zona": "abajo"
+  },
+  {
+   "desde": 90.0,
+   "hasta": 90.0,
+   "texto": "la mano",
+   "zona": "abajo"
+  },
+  {
+   "desde": 90.5,
+   "hasta": 90.5,
+   "texto": "por delante",
+   "zona": "abajo"
+  },
+  {
+   "desde": 91.0,
+   "hasta": 91.0,
+   "texto": "de la cara",
+   "zona": "abajo"
+  },
+  {
+   "desde": 91.5,
+   "hasta": 91.5,
+   "texto": "no parpadee",
+   "zona": "abajo"
+  },
+  {
+   "desde": 92.0,
+   "hasta": 92.0,
+   "texto": "Siete anos",
+   "zona": "abajo"
+  },
+  {
+   "desde": 92.5,
+   "hasta": 92.5,
+   "texto": "nunca",
+   "zona": "abajo"
+  },
+  {
+   "desde": 93.0,
+   "hasta": 93.0,
+   "texto": "se dio cuenta",
+   "zona": "abajo"
+  },
+  {
+   "desde": 93.5,
+   "hasta": 93.5,
+   "texto": "Soy el mejor",
+   "zona": "abajo"
+  },
+  {
+   "desde": 94.0,
+   "hasta": 94.5,
+   "texto": "del mundo",
+   "zona": "abajo"
+  },
+  {
+   "desde": 95.0,
+   "hasta": 95.0,
+   "texto": "el pueblo",
+   "zona": "abajo"
+  },
+  {
+   "desde": 95.5,
+   "hasta": 95.5,
+   "texto": "una sola",
+   "zona": "abajo"
+  },
+  {
+   "desde": 96.0,
+   "hasta": 96.0,
+   "texto": "lampara",
+   "zona": "abajo"
+  },
+  {
+   "desde": 96.5,
+   "hasta": 96.5,
+   "texto": ":Para que?",
+   "zona": "abajo"
+  },
+  {
+   "desde": 97.0,
+   "hasta": 97.0,
+   "texto": "Asi que",
+   "zona": "abajo"
+  },
+  {
+   "desde": 97.5,
+   "hasta": 97.5,
+   "texto": "de noche... soy",
+   "zona": "abajo"
+  },
+  {
+   "desde": 98.0,
+   "hasta": 98.0,
+   "texto": "ciego",
+   "zona": "abajo"
+  },
+  {
+   "desde": 98.5,
+   "hasta": 98.5,
+   "texto": "de verdad",
+   "zona": "abajo"
+  },
+  {
+   "desde": 99.0,
+   "hasta": 99.0,
+   "texto": "ep aw anb",
+   "zona": "abajo"
+  },
+  {
+   "desde": 99.5,
+   "hasta": 99.5,
+   "texto": "paz es",
+   "zona": "abajo"
+  },
+  {
+   "desde": 100.0,
+   "hasta": 100.0,
+   "texto": "mi mama",
+   "zona": "abajo"
+  },
+  {
+   "desde": 100.5,
+   "hasta": 101.0,
+   "texto": "por la escalera",
+   "zona": "abajo"
+  },
+  {
+   "desde": 101.5,
+   "hasta": 101.5,
+   "texto": "soye",
+   "zona": "abajo"
+  },
+  {
+   "desde": 102.0,
+   "hasta": 102.0,
+   "texto": "Le qued6 mal",
+   "zona": "abajo"
+  },
+  {
+   "desde": 102.5,
+   "hasta": 102.5,
+   "texto": "la pierna",
+   "zona": "abajo"
+  },
+  {
+   "desde": 103.0,
+   "hasta": 103.0,
+   "texto": "Ahora duerme",
+   "zona": "abajo"
+  },
+  {
+   "desde": 103.5,
+   "hasta": 103.5,
+   "texto": "abajo",
+   "zona": "abajo"
+  },
+  {
+   "desde": 104.0,
+   "hasta": 104.0,
+   "texto": "se habra",
+   "zona": "abajo"
+  },
+  {
+   "desde": 104.5,
+   "hasta": 104.5,
+   "texto": "soltado",
+   "zona": "abajo"
+  },
+  {
+   "desde": 105.0,
+   "hasta": 105.0,
+   "texto": "ebos el ap",
+   "zona": "abajo"
+  },
+  {
+   "desde": 105.5,
+   "hasta": 105.5,
+   "texto": "Pero todas",
+   "zona": "abajo"
+  },
+  {
+   "desde": 106.0,
+   "hasta": 106.0,
+   "texto": "las noches",
+   "zona": "abajo"
+  },
+  {
+   "desde": 106.5,
+   "hasta": 106.5,
+   "texto": "a oscuras",
+   "zona": "abajo"
+  },
+  {
+   "desde": 107.0,
+   "hasta": 107.0,
+   "texto": "sube igual",
+   "zona": "abajo"
+  },
+  {
+   "desde": 107.5,
+   "hasta": 107.5,
+   "texto": "Y me pone",
+   "zona": "abajo"
+  },
+  {
+   "desde": 108.0,
+   "hasta": 108.0,
+   "texto": "las manos frias",
+   "zona": "abajo"
+  },
+  {
+   "desde": 108.5,
+   "hasta": 108.5,
+   "texto": "en la cara",
+   "zona": "abajo"
+  },
+  {
+   "desde": 109.0,
+   "hasta": 109.5,
+   "texto": "Dejame verte..",
+   "zona": "abajo"
+  },
+  {
+   "desde": 110.0,
+   "hasta": 110.0,
+   "texto": "Ahi estas",
+   "zona": "abajo"
+  },
+  {
+   "desde": 110.5,
+   "hasta": 110.5,
+   "texto": "Y un minuto",
+   "zona": "abajo"
+  },
+  {
+   "desde": 111.0,
+   "hasta": 111.5,
+   "texto": "después",
+   "zona": "abajo"
+  },
+  {
+   "desde": 112.0,
+   "hasta": 112.5,
+   "texto": "de la escalera",
+   "zona": "abajo"
+  },
+  {
+   "desde": 113.0,
+   "hasta": 113.0,
+   "texto": "Buenas noches",
+   "zona": "abajo"
+  },
+  {
+   "desde": 113.5,
+   "hasta": 113.5,
+   "texto": "Buenasnoches",
+   "zona": "abajo"
+  },
+  {
+   "desde": 114.0,
+   "hasta": 114.0,
+   "texto": "mi amor!",
+   "zona": "abajo"
+  },
+  {
+   "desde": 114.5,
+   "hasta": 114.5,
+   "texto": ";Buenas noches",
+   "zona": "abajo"
+  },
+  {
+   "desde": 115.0,
+   "hasta": 115.0,
+   "texto": "mama!",
+   "zona": "abajo"
+  },
+  {
+   "desde": 115.5,
+   "hasta": 115.5,
+   "texto": "La semana",
+   "zona": "abajo"
+  },
+  {
+   "desde": 116.0,
+   "hasta": 116.0,
+   "texto": "en el desayuno",
+   "zona": "abajo"
+  },
+  {
+   "desde": 116.5,
+   "hasta": 116.5,
+   "texto": "le dije",
+   "zona": "abajo"
+  },
+  {
+   "desde": 117.0,
+   "hasta": 117.0,
+   "texto": "que no subiera",
+   "zona": "abajo"
+  },
+  {
+   "desde": 117.5,
+   "hasta": 117.5,
+   "texto": "mas la",
+   "zona": "abajo"
+  },
+  {
+   "desde": 118.0,
+   "hasta": 118.5,
+   "texto": "Por su pierna",
+   "zona": "abajo"
+  },
+  {
+   "desde": 119.0,
+   "hasta": 119.5,
+   "texto": "Dej6 de comer",
+   "zona": "abajo"
+  },
+  {
+   "desde": 120.0,
+   "hasta": 120.5,
+   "texto": "&Que escalera?",
+   "zona": "abajo"
+  },
+  {
+   "desde": 121.0,
+   "hasta": 121.0,
+   "texto": "Mi amor...",
+   "zona": "abajo"
+  },
+  {
+   "desde": 121.5,
+   "hasta": 122.0,
+   "texto": "no subo esa",
+   "zona": "abajo"
+  },
+  {
+   "desde": 122.5,
+   "hasta": 122.5,
+   "texto": "escalera desde",
+   "zona": "abajo"
+  },
+  {
+   "desde": 123.0,
+   "hasta": 123.5,
+   "texto": "que me cai",
+   "zona": "abajo"
+  },
+  {
+   "desde": 124.0,
+   "hasta": 124.0,
+   "texto": "eipod on",
+   "zona": "abajo"
+  },
+  {
+   "desde": 124.5,
+   "hasta": 124.5,
+   "texto": "respirar",
+   "zona": "abajo"
+  },
+  {
+   "desde": 125.0,
+   "hasta": 125.0,
+   "texto": "Mama no",
+   "zona": "abajo"
+  },
+  {
+   "desde": 125.5,
+   "hasta": 126.0,
+   "texto": "de la soga",
+   "zona": "abajo"
+  },
+  {
+   "desde": 126.5,
+   "hasta": 126.5,
+   "texto": "El monstruo",
+   "zona": "abajo"
+  },
+  {
+   "desde": 127.0,
+   "hasta": 127.0,
+   "texto": "se la movi6",
+   "zona": "abajo"
+  },
+  {
+   "desde": 127.5,
+   "hasta": 127.5,
+   "texto": "Para que nunca",
+   "zona": "abajo"
+  },
+  {
+   "desde": 128.0,
+   "hasta": 128.0,
+   "texto": "mas pudiera",
+   "zona": "abajo"
+  },
+  {
+   "desde": 128.5,
+   "hasta": 128.5,
+   "texto": "subir",
+   "zona": "abajo"
+  },
+  {
+   "desde": 129.0,
+   "hasta": 129.0,
+   "texto": "Y todas",
+   "zona": "abajo"
+  },
+  {
+   "desde": 129.5,
+   "hasta": 129.5,
+   "texto": "las noches",
+   "zona": "abajo"
+  },
+  {
+   "desde": 130.0,
+   "hasta": 130.0,
+   "texto": "durante siete",
+   "zona": "abajo"
+  },
+  {
+   "desde": 130.5,
+   "hasta": 130.5,
+   "texto": "anos",
+   "zona": "abajo"
+  },
+  {
+   "desde": 131.0,
+   "hasta": 131.0,
+   "texto": "el que subia",
+   "zona": "abajo"
+  },
+  {
+   "desde": 131.5,
+   "hasta": 131.5,
+   "texto": "era él",
+   "zona": "abajo"
+  },
+  {
+   "desde": 132.0,
+   "hasta": 132.5,
+   "texto": "Con su voz",
+   "zona": "abajo"
+  },
+  {
+   "desde": 133.0,
+   "hasta": 133.5,
+   "texto": "en mi cara",
+   "zona": "abajo"
+  },
+  {
+   "desde": 134.0,
+   "hasta": 134.0,
+   "texto": "Esa noche me",
+   "zona": "abajo"
+  },
+  {
+   "desde": 134.5,
+   "hasta": 134.5,
+   "texto": "a oscuras",
+   "zona": "abajo"
+  },
+  {
+   "desde": 135.0,
+   "hasta": 135.0,
+   "texto": "con la",
+   "zona": "abajo"
+  },
+  {
+   "desde": 135.5,
+   "hasta": 135.5,
+   "texto": "de Sofi",
+   "zona": "abajo"
+  },
+  {
+   "desde": 136.0,
+   "hasta": 136.0,
+   "texto": "en la mano",
+   "zona": "abajo"
+  },
+  {
+   "desde": 136.5,
+   "hasta": 136.5,
+   "texto": "Tenia",
+   "zona": "abajo"
+  },
+  {
+   "desde": 137.0,
+   "hasta": 137.0,
+   "texto": "que verlo",
+   "zona": "abajo"
+  },
+  {
+   "desde": 137.5,
+   "hasta": 137.5,
+   "texto": "La puerta",
+   "zona": "abajo"
+  },
+  {
+   "desde": 138.0,
+   "hasta": 138.0,
+   "texto": "se abri6",
+   "zona": "abajo"
+  },
+  {
+   "desde": 138.5,
+   "hasta": 138.5,
+   "texto": "Soy yo",
+   "zona": "abajo"
+  },
+  {
+   "desde": 139.0,
+   "hasta": 139.5,
+   "texto": "Dos manos frias",
+   "zona": "abajo"
+  },
+  {
+   "desde": 140.0,
+   "hasta": 140.0,
+   "texto": "bajaron",
+   "zona": "abajo"
+  },
+  {
+   "desde": 140.5,
+   "hasta": 140.5,
+   "texto": "a mi cara",
+   "zona": "abajo"
+  },
+  {
+   "desde": 141.0,
+   "hasta": 141.5,
+   "texto": "Déjame verte",
+   "zona": "abajo"
+  },
+  {
+   "desde": 142.0,
+   "hasta": 142.0,
+   "texto": "prendi",
+   "zona": "abajo"
+  },
+  {
+   "desde": 142.5,
+   "hasta": 143.0,
+   "texto": "la linterna",
+   "zona": "abajo"
+  },
+  {
+   "desde": 143.5,
+   "hasta": 144.0,
+   "texto": "a un centimetro",
+   "zona": "abajo"
+  },
+  {
+   "desde": 144.5,
+   "hasta": 144.5,
+   "texto": "de mi cara",
+   "zona": "abajo"
+  },
+  {
+   "desde": 145.0,
+   "hasta": 145.0,
+   "texto": "Todos sus ojos",
+   "zona": "abajo"
+  },
+  {
+   "desde": 145.5,
+   "hasta": 145.5,
+   "texto": "se dieron",
+   "zona": "abajo"
+  },
+  {
+   "desde": 146.0,
+   "hasta": 146.0,
+   "texto": "vuelta hacia",
+   "zona": "abajo"
+  },
+  {
+   "desde": 146.5,
+   "hasta": 146.5,
+   "texto": "la luz",
+   "zona": "abajo"
+  },
+  {
+   "desde": 147.0,
+   "hasta": 147.0,
+   "texto": "Y despues",
+   "zona": "abajo"
+  },
+  {
+   "desde": 147.5,
+   "hasta": 147.5,
+   "texto": "todos juntos...",
+   "zona": "abajo"
+  },
+  {
+   "desde": 148.0,
+   "hasta": 148.5,
+   "texto": "hacia mi",
+   "zona": "abajo"
+  },
+  {
+   "desde": 149.0,
+   "hasta": 149.0,
+   "texto": "los estaba",
+   "zona": "abajo"
+  },
+  {
+   "desde": 149.5,
+   "hasta": 149.5,
+   "texto": "mirando",
+   "zona": "abajo"
+  },
+  {
+   "desde": 150.0,
+   "hasta": 150.0,
+   "texto": "Ahi entendi",
+   "zona": "abajo"
+  },
+  {
+   "desde": 150.5,
+   "hasta": 150.5,
+   "texto": "lo que habia",
+   "zona": "abajo"
+  },
+  {
+   "desde": 151.0,
+   "hasta": 151.0,
+   "texto": "Los ciegos",
+   "zona": "abajo"
+  },
+  {
+   "desde": 151.5,
+   "hasta": 151.5,
+   "texto": "no prenden",
+   "zona": "abajo"
+  },
+  {
+   "desde": 152.0,
+   "hasta": 152.0,
+   "texto": "linternas",
+   "zona": "abajo"
+  },
+  {
+   "desde": 152.5,
+   "hasta": 152.5,
+   "texto": "Siete anos",
+   "zona": "abajo"
+  },
+  {
+   "desde": 153.0,
+   "hasta": 153.0,
+   "texto": "haciendo",
+   "zona": "abajo"
+  },
+  {
+   "desde": 153.5,
+   "hasta": 153.5,
+   "texto": "'de ciego",
+   "zona": "abajo"
+  },
+  {
+   "desde": 154.0,
+   "hasta": 154.0,
+   "texto": "Y acababa",
+   "zona": "abajo"
+  },
+  {
+   "desde": 154.5,
+   "hasta": 154.5,
+   "texto": "de contarselo",
+   "zona": "abajo"
+  },
+  {
+   "desde": 155.0,
+   "hasta": 155.0,
+   "texto": "opot",
+   "zona": "abajo"
+  },
+  {
+   "desde": 155.5,
+   "hasta": 155.5,
+   "texto": "la cara",
+   "zona": "abajo"
+  },
+  {
+   "desde": 156.0,
+   "hasta": 156.0,
+   "texto": "un poquito mas",
+   "zona": "abajo"
+  },
+  {
+   "desde": 156.5,
+   "hasta": 156.5,
+   "texto": "fuerte",
+   "zona": "abajo"
+  },
+  {
+   "desde": 157.0,
+   "hasta": 157.0,
+   "texto": "la voz",
+   "zona": "abajo"
+  },
+  {
+   "desde": 157.5,
+   "hasta": 157.5,
+   "texto": "de mama",
+   "zona": "abajo"
+  },
+  {
+   "desde": 158.0,
+   "hasta": 158.0,
+   "texto": "susurro",
+   "zona": "abajo"
+  },
+  {
+   "desde": 158.5,
+   "hasta": 159.0,
+   "texto": "Ahi estas",
+   "zona": "abajo"
+  },
+  {
+   "desde": 159.5,
+   "hasta": 159.5,
+   "texto": "Se acerco.",
+   "zona": "abajo"
+  },
+  {
+   "desde": 160.0,
+   "hasta": 160.0,
+   "texto": "la linterna",
+   "zona": "abajo"
+  },
+  {
+   "desde": 160.5,
+   "hasta": 161.0,
+   "texto": "Y a oscuras",
+   "zona": "abajo"
+  },
+  {
+   "desde": 161.5,
+   "hasta": 161.5,
+   "texto": "las noches",
+   "zona": "abajo"
+  },
+  {
+   "desde": 162.0,
+   "hasta": 162.0,
+   "texto": "mama grit6",
+   "zona": "abajo"
+  },
+  {
+   "desde": 162.5,
+   "hasta": 163.0,
+   "texto": "desde abajo",
+   "zona": "abajo"
+  },
+  {
+   "desde": 163.5,
+   "hasta": 163.5,
+   "texto": ";Buenas noches",
+   "zona": "abajo"
+  },
+  {
+   "desde": 164.0,
+   "hasta": 164.0,
+   "texto": "mi amor!",
+   "zona": "abajo"
+  },
+  {
+   "desde": 164.5,
+   "hasta": 165.0,
+   "texto": "Quise gritar",
+   "zona": "abajo"
+  },
+  {
+   "desde": 165.5,
+   "hasta": 165.5,
+   "texto": "Una mano fria",
+   "zona": "abajo"
+  },
+  {
+   "desde": 166.0,
+   "hasta": 166.0,
+   "texto": "me tapo",
+   "zona": "abajo"
+  },
+  {
+   "desde": 166.5,
+   "hasta": 166.5,
+   "texto": "la boca",
+   "zona": "abajo"
+  },
+  {
+   "desde": 167.0,
+   "hasta": 167.0,
+   "texto": "opel e",
+   "zona": "abajo"
+  },
+  {
+   "desde": 167.5,
+   "hasta": 167.5,
+   "texto": "de mi oido...",
+   "zona": "abajo"
+  },
+  {
+   "desde": 168.0,
+   "hasta": 168.0,
+   "texto": ".\"opio jw ap",
+   "zona": "abajo"
+  },
+  {
+   "desde": 168.5,
+   "hasta": 168.5,
+   "texto": "con mi voz...",
+   "zona": "abajo"
+  },
+  {
+   "desde": 169.0,
+   "hasta": 169.0,
+   "texto": "contesto",
+   "zona": "abajo"
+  },
+  {
+   "desde": 169.5,
+   "hasta": 169.5,
+   "texto": ";Buenas noches",
+   "zona": "abajo"
+  },
+  {
+   "desde": 170.0,
+   "hasta": 170.0,
+   "texto": "Dale like",
+   "zona": "abajo"
+  },
+  {
+   "desde": 170.5,
+   "hasta": 170.5,
+   "texto": "y suscribete..",
+   "zona": "abajo"
+  },
+  {
+   "desde": 171.0,
+   "hasta": 171.0,
+   "texto": "y si esta",
+   "zona": "abajo"
+  },
+  {
+   "desde": 171.5,
+   "hasta": 171.5,
+   "texto": "noche alguien",
+   "zona": "abajo"
+  },
+  {
+   "desde": 172.0,
+   "hasta": 172.5,
+   "texto": "te dice dejame",
+   "zona": "abajo"
+  },
+  {
+   "desde": 173.0,
+   "hasta": 173.0,
+   "texto": "verte",
+   "zona": "abajo"
+  },
+  {
+   "desde": 173.5,
+   "hasta": 173.5,
+   "texto": "no prendas",
+   "zona": "abajo"
+  },
+  {
+   "desde": 174.0,
+   "hasta": 174.5,
+   "texto": "la luz",
+   "zona": "abajo"
+  }
+ ],
+ "primer_texto_s": 0.0,
+ "texto_gancho": "En este pueblo | todos son | ciegos | Menos yo | Por eso soy",
+ "palabras_texto_gancho": 11,
+ "pct_tiempo_con_texto": 100,
+ "habla": {
+  "hay_voz": true,
+  "primera_palabra_s": 0.0,
+  "palabras": 716,
+  "palabras_por_seg": 4.11,
+  "palabras_por_seg_hablando": 4.84,
+  "palabras_primeros_3s": 13,
+  "frase_primeros_3s": "En este pueblo todos son ciegos, menos yo. Por eso soy el único"
+ },
+ "volumen": {
+  "integrado_lufs": -15.2,
+  "por_segundo": [
+   -46.5,
+   -14.9,
+   -14.3,
+   -13.9,
+   -13.5,
+   -13.9,
+   -14.0,
+   -15.7,
+   -15.5,
+   -16.1,
+   -16.4,
+   -17.3,
+   -16.1,
+   -15.8,
+   -15.3,
+   -15.3,
+   -15.3,
+   -17.8,
+   -16.2,
+   -16.6,
+   -15.0,
+   -16.3,
+   -15.1,
+   -13.2,
+   -14.1,
+   -15.7,
+   -15.6,
+   -16.0,
+   -15.8,
+   -15.5,
+   -16.3,
+   -16.7,
+   -15.4,
+   -14.9,
+   -16.5,
+   -17.3,
+   -17.1,
+   -16.1,
+   -16.2,
+   -15.8,
+   -15.8,
+   -15.6,
+   -15.0,
+   -15.2,
+   -15.1,
+   -15.9,
+   -15.9,
+   -15.9,
+   -16.4,
+   -13.9,
+   -16.0,
+   -13.7,
+   -14.9,
+   -16.5,
+   -15.8,
+   -14.8,
+   -16.7,
+   -16.1,
+   -14.1,
+   -15.3,
+   -15.2,
+   -15.3,
+   -16.4,
+   -14.6,
+   -15.0,
+   -14.9,
+   -14.7,
+   -16.2,
+   -15.4,
+   -16.5,
+   -14.5,
+   -14.4,
+   -15.1,
+   -15.0,
+   -14.7,
+   -15.6,
+   -15.7,
+   -14.9,
+   -14.8,
+   -16.8,
+   -15.1,
+   -16.0,
+   -16.1,
+   -17.0,
+   -15.9,
+   -15.4,
+   -16.7,
+   -13.7,
+   -15.0,
+   -15.3,
+   -15.2,
+   -17.0,
+   -16.4,
+   -15.6,
+   -15.7,
+   -14.0,
+   -16.4,
+   -16.3,
+   -16.3,
+   -13.8,
+   -15.7,
+   -14.9,
+   -15.6,
+   -15.9,
+   -14.9,
+   -16.1,
+   -14.8,
+   -15.6,
+   -15.8,
+   -16.1,
+   -14.8,
+   -15.6,
+   -16.3,
+   -15.0,
+   -14.9,
+   -14.9,
+   -14.3,
+   -14.8,
+   -15.6,
+   -15.8,
+   -14.3,
+   -14.9,
+   -13.5,
+   -14.2,
+   -15.5,
+   -14.0,
+   -14.7,
+   -15.1,
+   -15.3,
+   -15.2,
+   -14.1,
+   -15.6,
+   -15.8,
+   -15.3,
+   -14.7,
+   -15.2,
+   -15.2,
+   -16.2,
+   -15.5,
+   -16.7,
+   -15.6,
+   -14.2,
+   -15.7,
+   -15.1,
+   -15.2,
+   -14.8,
+   -14.8,
+   -14.5,
+   -15.4,
+   -14.8,
+   -14.8,
+   -15.1,
+   -14.5,
+   -14.3,
+   -15.6,
+   -17.2,
+   -17.2,
+   -15.8,
+   -14.7,
+   -16.6,
+   -16.8,
+   -14.8,
+   -14.9,
+   -15.7,
+   -14.8,
+   -15.2,
+   -15.2,
+   -15.3,
+   -15.6,
+   -16.6,
+   -15.8,
+   -15.4,
+   -15.2,
+   -16.1,
+   -18.7
+  ],
+  "silencios": []
+ }
+}

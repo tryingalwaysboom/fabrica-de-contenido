@@ -1,0 +1,971 @@
+{
+ "id": "vmxyv4mjv37",
+ "url": "https://vm.tiktok.com/YGWaDu4Ep/",
+ "tiktok_id": "7707805245950201120",
+ "titulo": "Así se inventó la cremallera 🤐 ¿Cuántas veces se te ha roto a ti la cremallera? 😤",
+ "cuenta": "@nuncateloexplicaron",
+ "duracion": 62.0,
+ "ancho": 1080,
+ "alto": 1920,
+ "frames": 208,
+ "paso": 0.3,
+ "hojas": [
+  {
+   "file": "hoja-01.jpg",
+   "desde": 0.0,
+   "hasta": 4.5
+  },
+  {
+   "file": "hoja-02.jpg",
+   "desde": 4.8,
+   "hasta": 9.3
+  },
+  {
+   "file": "hoja-03.jpg",
+   "desde": 9.6,
+   "hasta": 14.1
+  },
+  {
+   "file": "hoja-04.jpg",
+   "desde": 14.4,
+   "hasta": 18.9
+  },
+  {
+   "file": "hoja-05.jpg",
+   "desde": 19.2,
+   "hasta": 23.7
+  },
+  {
+   "file": "hoja-06.jpg",
+   "desde": 24.0,
+   "hasta": 28.5
+  },
+  {
+   "file": "hoja-07.jpg",
+   "desde": 28.8,
+   "hasta": 33.3
+  },
+  {
+   "file": "hoja-08.jpg",
+   "desde": 33.6,
+   "hasta": 38.1
+  },
+  {
+   "file": "hoja-09.jpg",
+   "desde": 38.4,
+   "hasta": 42.9
+  },
+  {
+   "file": "hoja-10.jpg",
+   "desde": 43.2,
+   "hasta": 47.7
+  },
+  {
+   "file": "hoja-11.jpg",
+   "desde": 48.0,
+   "hasta": 52.5
+  },
+  {
+   "file": "hoja-12.jpg",
+   "desde": 52.8,
+   "hasta": 57.3
+  },
+  {
+   "file": "hoja-13.jpg",
+   "desde": 57.6,
+   "hasta": 62.1
+  }
+ ],
+ "portada": "portada.jpg",
+ "medidas": {
+  "cortes": [
+   52.17,
+   57.18
+  ],
+  "n_cortes": 2,
+  "primer_corte_s": 52.17,
+  "cortes_por_10s": 0.32,
+  "plano_medio_s": 20.67,
+  "plano_mas_largo_s": 52.17,
+  "texto_pantalla": [
+   {
+    "desde": 0.0,
+    "hasta": 0.0,
+    "texto": "Porqué",
+    "zona": "arriba"
+   },
+   {
+    "desde": 0.5,
+    "hasta": 0.5,
+    "texto": "Por que no / puedes cerrar",
+    "zona": "arriba"
+   },
+   {
+    "desde": 1.0,
+    "hasta": 1.0,
+    "texto": "cremallera",
+    "zona": "arriba"
+   },
+   {
+    "desde": 1.5,
+    "hasta": 1.5,
+    "texto": "cremallera con",
+    "zona": "arriba"
+   },
+   {
+    "desde": 2.0,
+    "hasta": 2.0,
+    "texto": "cremallera con los / dedos,",
+    "zona": "arriba"
+   },
+   {
+    "desde": 2.5,
+    "hasta": 2.5,
+    "texto": "aunque",
+    "zona": "arriba"
+   },
+   {
+    "desde": 3.0,
+    "hasta": 3.0,
+    "texto": "aunque tengas los",
+    "zona": "arriba"
+   },
+   {
+    "desde": 3.5,
+    "hasta": 3.5,
+    "texto": "aunque tengas los / dientes",
+    "zona": "arriba"
+   },
+   {
+    "desde": 4.0,
+    "hasta": 4.5,
+    "texto": "delante?",
+    "zona": "arriba"
+   },
+   {
+    "desde": 5.0,
+    "hasta": 5.0,
+    "texto": "Porque esconde",
+    "zona": "arriba"
+   },
+   {
+    "desde": 5.5,
+    "hasta": 5.5,
+    "texto": "Porque esconde un / truco",
+    "zona": "arriba"
+   },
+   {
+    "desde": 6.0,
+    "hasta": 6.0,
+    "texto": "tardo",
+    "zona": "arriba"
+   },
+   {
+    "desde": 6.5,
+    "hasta": 6.5,
+    "texto": "tardo veinte / 1893→1894",
+    "zona": "centro"
+   },
+   {
+    "desde": 7.0,
+    "hasta": 7.0,
+    "texto": "tardo veini ieanos / en / 1893→1909",
+    "zona": "centro"
+   },
+   {
+    "desde": 7.5,
+    "hasta": 8.0,
+    "texto": "inventarse. / 1893→1913",
+    "zona": "centro"
+   },
+   {
+    "desde": 8.5,
+    "hasta": 8.5,
+    "texto": "Eni 893",
+    "zona": "arriba"
+   },
+   {
+    "desde": 9.0,
+    "hasta": 9.0,
+    "texto": "En 1893,",
+    "zona": "arriba"
+   },
+   {
+    "desde": 9.5,
+    "hasta": 9.5,
+    "texto": "En1893,Whitc0mb",
+    "zona": "arriba"
+   },
+   {
+    "desde": 10.0,
+    "hasta": 10.0,
+    "texto": "En1893,Whitcomb",
+    "zona": "arriba"
+   },
+   {
+    "desde": 10.5,
+    "hasta": 11.0,
+    "texto": "En1893,Whitcomb / Judson",
+    "zona": "arriba"
+   },
+   {
+    "desde": 11.5,
+    "hasta": 11.5,
+    "texto": "queria",
+    "zona": "arriba"
+   },
+   {
+    "desde": 12.0,
+    "hasta": 12.0,
+    "texto": "queria dejar de / atarse",
+    "zona": "arriba"
+   },
+   {
+    "desde": 12.5,
+    "hasta": 12.5,
+    "texto": "botas",
+    "zona": "arriba"
+   },
+   {
+    "desde": 13.0,
+    "hasta": 13.0,
+    "texto": "botas.ojab",
+    "zona": "arriba"
+   },
+   {
+    "desde": 13.5,
+    "hasta": 13.5,
+    "texto": "botas ojala ojal.",
+    "zona": "arriba"
+   },
+   {
+    "desde": 14.0,
+    "hasta": 14.0,
+    "texto": "botas ojal aojal.",
+    "zona": "arriba"
+   },
+   {
+    "desde": 14.5,
+    "hasta": 14.5,
+    "texto": "Invento",
+    "zona": "arriba"
+   },
+   {
+    "desde": 15.0,
+    "hasta": 15.0,
+    "texto": "Invento dos",
+    "zona": "arriba"
+   },
+   {
+    "desde": 15.5,
+    "hasta": 15.5,
+    "texto": "Invento dos filas de",
+    "zona": "arriba"
+   },
+   {
+    "desde": 16.0,
+    "hasta": 16.0,
+    "texto": "que",
+    "zona": "arriba"
+   },
+   {
+    "desde": 16.5,
+    "hasta": 16.5,
+    "texto": "que se / enganchabar",
+    "zona": "arriba"
+   },
+   {
+    "desde": 17.0,
+    "hasta": 17.5,
+    "texto": "tiron,",
+    "zona": "arriba"
+   },
+   {
+    "desde": 18.0,
+    "hasta": 18.5,
+    "texto": "tiron,pero se / atascaban",
+    "zona": "arriba"
+   },
+   {
+    "desde": 19.0,
+    "hasta": 19.0,
+    "texto": "abrian",
+    "zona": "arriba"
+   },
+   {
+    "desde": 19.5,
+    "hasta": 20.0,
+    "texto": "abrian solos.",
+    "zona": "arriba"
+   },
+   {
+    "desde": 20.5,
+    "hasta": 20.5,
+    "texto": "Hasta que un",
+    "zona": "arriba"
+   },
+   {
+    "desde": 21.0,
+    "hasta": 21.5,
+    "texto": "Hasta que un / ingeniero sueco,",
+    "zona": "arriba"
+   },
+   {
+    "desde": 22.0,
+    "hasta": 22.0,
+    "texto": "Gideon",
+    "zona": "arriba"
+   },
+   {
+    "desde": 22.5,
+    "hasta": 22.5,
+    "texto": "Gideon Sundback,",
+    "zona": "arriba"
+   },
+   {
+    "desde": 23.0,
+    "hasta": 23.0,
+    "texto": "Gideon Sundback, / los cambio",
+    "zona": "arriba"
+   },
+   {
+    "desde": 23.5,
+    "hasta": 23.5,
+    "texto": "por",
+    "zona": "arriba"
+   },
+   {
+    "desde": 24.0,
+    "hasta": 24.5,
+    "texto": "por dientes.",
+    "zona": "arriba"
+   },
+   {
+    "desde": 25.0,
+    "hasta": 25.0,
+    "texto": "Cada",
+    "zona": "arriba"
+   },
+   {
+    "desde": 25.5,
+    "hasta": 25.5,
+    "texto": "Cada diente tiene",
+    "zona": "arriba"
+   },
+   {
+    "desde": 26.0,
+    "hasta": 26.0,
+    "texto": "Cada diente tiene / un bultito",
+    "zona": "arriba"
+   },
+   {
+    "desde": 26.5,
+    "hasta": 26.5,
+    "texto": "arriba",
+    "zona": "arriba"
+   },
+   {
+    "desde": 27.0,
+    "hasta": 27.0,
+    "texto": "arriba y un hueco",
+    "zona": "arriba"
+   },
+   {
+    "desde": 27.5,
+    "hasta": 27.5,
+    "texto": "arriba y un hueco / debajo,",
+    "zona": "arriba"
+   },
+   {
+    "desde": 28.0,
+    "hasta": 28.0,
+    "texto": "arriba y un hueco / debajo,y",
+    "zona": "arriba"
+   },
+   {
+    "desde": 28.5,
+    "hasta": 28.5,
+    "texto": "encaja con",
+    "zona": "arriba"
+   },
+   {
+    "desde": 29.0,
+    "hasta": 29.0,
+    "texto": "encaja con el de / enfrente",
+    "zona": "arriba"
+   },
+   {
+    "desde": 29.5,
+    "hasta": 29.5,
+    "texto": "encaja con el de / enfrente como",
+    "zona": "arriba"
+   },
+   {
+    "desde": 30.0,
+    "hasta": 30.5,
+    "texto": "vasos apilados.",
+    "zona": "arriba"
+   },
+   {
+    "desde": 31.0,
+    "hasta": 31.0,
+    "texto": "Pero",
+    "zona": "arriba"
+   },
+   {
+    "desde": 31.5,
+    "hasta": 31.5,
+    "texto": "Pero con la fila",
+    "zona": "arriba"
+   },
+   {
+    "desde": 32.0,
+    "hasta": 32.0,
+    "texto": "Pero con la f / recta,",
+    "zona": "arriba"
+   },
+   {
+    "desde": 32.5,
+    "hasta": 32.5,
+    "texto": "con la fila / recta,lentre",
+    "zona": "arriba"
+   },
+   {
+    "desde": 33.0,
+    "hasta": 33.0,
+    "texto": "1111 diente y",
+    "zona": "arriba"
+   },
+   {
+    "desde": 33.5,
+    "hasta": 33.5,
+    "texto": "diente y diente",
+    "zona": "arriba"
+   },
+   {
+    "desde": 34.0,
+    "hasta": 34.0,
+    "texto": "diente y diente no / cabe",
+    "zona": "arriba"
+   },
+   {
+    "desde": 34.5,
+    "hasta": 34.5,
+    "texto": "con su",
+    "zona": "arriba"
+   },
+   {
+    "desde": 35.0,
+    "hasta": 35.5,
+    "texto": "con su bultito.",
+    "zona": "arriba"
+   },
+   {
+    "desde": 36.0,
+    "hasta": 36.0,
+    "texto": "Por eso existe",
+    "zona": "arriba"
+   },
+   {
+    "desde": 36.5,
+    "hasta": 36.5,
+    "texto": "Por eso existe el",
+    "zona": "arriba"
+   },
+   {
+    "desde": 37.0,
+    "hasta": 37.0,
+    "texto": "Pofeso existe el / carro:",
+    "zona": "arriba"
+   },
+   {
+    "desde": 37.5,
+    "hasta": 37.5,
+    "texto": "Por eso existe el / carro: su",
+    "zona": "arriba"
+   },
+   {
+    "desde": 38.0,
+    "hasta": 38.5,
+    "texto": "forma de Y",
+    "zona": "arriba"
+   },
+   {
+    "desde": 39.0,
+    "hasta": 39.5,
+    "texto": "forma de Y dobla / las filas,",
+    "zona": "arriba"
+   },
+   {
+    "desde": 40.0,
+    "hasta": 40.0,
+    "texto": "los dientes",
+    "zona": "arriba"
+   },
+   {
+    "desde": 40.5,
+    "hasta": 40.5,
+    "texto": "os dientes se / abren",
+    "zona": "arriba"
+   },
+   {
+    "desde": 41.0,
+    "hasta": 41.0,
+    "texto": "un",
+    "zona": "arriba"
+   },
+   {
+    "desde": 41.5,
+    "hasta": 42.0,
+    "texto": "un abanico.",
+    "zona": "arriba"
+   },
+   {
+    "desde": 42.5,
+    "hasta": 42.5,
+    "texto": "El de enfrente",
+    "zona": "arriba"
+   },
+   {
+    "desde": 43.0,
+    "hasta": 43.0,
+    "texto": "El de enfrente / entra",
+    "zona": "arriba"
+   },
+   {
+    "desde": 43.5,
+    "hasta": 43.5,
+    "texto": "El de enfrente / entra delado",
+    "zona": "arriba"
+   },
+   {
+    "desde": 44.0,
+    "hasta": 44.0,
+    "texto": "salir,",
+    "zona": "arriba"
+   },
+   {
+    "desde": 44.5,
+    "hasta": 44.5,
+    "texto": "yal salir /a",
+    "zona": "arriba"
+   },
+   {
+    "desde": 45.0,
+    "hasta": 45.5,
+    "texto": "endereza",
+    "zona": "arriba"
+   },
+   {
+    "desde": 46.0,
+    "hasta": 46.0,
+    "texto": "endereza yo deja",
+    "zona": "arriba"
+   },
+   {
+    "desde": 46.5,
+    "hasta": 46.5,
+    "texto": "endereza y lo deja / atrapado.",
+    "zona": "arriba"
+   },
+   {
+    "desde": 47.0,
+    "hasta": 47.0,
+    "texto": "enderezay lo deja / atrapado.",
+    "zona": "arriba"
+   },
+   {
+    "desde": 47.5,
+    "hasta": 47.5,
+    "texto": "Con los dedos",
+    "zona": "arriba"
+   },
+   {
+    "desde": 48.0,
+    "hasta": 48.0,
+    "texto": "Con los dedos / tendrias",
+    "zona": "arriba"
+   },
+   {
+    "desde": 48.5,
+    "hasta": 48.5,
+    "texto": "hacerlo",
+    "zona": "arriba"
+   },
+   {
+    "desde": 49.0,
+    "hasta": 49.0,
+    "texto": "hacerlo gon cada",
+    "zona": "arriba"
+   },
+   {
+    "desde": 49.5,
+    "hasta": 49.5,
+    "texto": "hacerlo concada / diente, LAAALALAALLL",
+    "zona": "arriba"
+   },
+   {
+    "desde": 50.0,
+    "hasta": 50.0,
+    "texto": "vez",
+    "zona": "arriba"
+   },
+   {
+    "desde": 50.5,
+    "hasta": 50.5,
+    "texto": "vez yen",
+    "zona": "arriba"
+   },
+   {
+    "desde": 51.0,
+    "hasta": 51.0,
+    "texto": "vez yenella angulo",
+    "zona": "arriba"
+   },
+   {
+    "desde": 51.5,
+    "hasta": 51.5,
+    "texto": "vezyenel angulo / exacto",
+    "zona": "arriba"
+   },
+   {
+    "desde": 52.0,
+    "hasta": 52.0,
+    "texto": "Por",
+    "zona": "arriba"
+   },
+   {
+    "desde": 52.5,
+    "hasta": 52.5,
+    "texto": "Por algo se llama",
+    "zona": "arriba"
+   },
+   {
+    "desde": 53.0,
+    "hasta": 53.0,
+    "texto": "PO algo se llama / cremallera:",
+    "zona": "arriba"
+   },
+   {
+    "desde": 53.5,
+    "hasta": 53.5,
+    "texto": "DO algo se llama / cremallera:",
+    "zona": "arriba"
+   },
+   {
+    "desde": 54.0,
+    "hasta": 54.0,
+    "texto": "as se",
+    "zona": "arriba"
+   },
+   {
+    "desde": 54.5,
+    "hasta": 54.5,
+    "texto": "asi se llamaba ya",
+    "zona": "arriba"
+   },
+   {
+    "desde": 55.0,
+    "hasta": 55.0,
+    "texto": "con",
+    "zona": "arriba"
+   },
+   {
+    "desde": 55.5,
+    "hasta": 55.5,
+    "texto": "con dient",
+    "zona": "arriba"
+   },
+   {
+    "desde": 56.0,
+    "hasta": 56.5,
+    "texto": "con dientes de los / engranajes.",
+    "zona": "arriba"
+   },
+   {
+    "desde": 57.0,
+    "hasta": 57.0,
+    "texto": "Cada",
+    "zona": "arriba"
+   },
+   {
+    "desde": 57.5,
+    "hasta": 57.5,
+    "texto": "Cada vezAue te / subes",
+    "zona": "arriba"
+   },
+   {
+    "desde": 58.0,
+    "hasta": 58.5,
+    "texto": "chaqueta",
+    "zona": "arriba"
+   },
+   {
+    "desde": 59.0,
+    "hasta": 59.0,
+    "texto": "chaqueta,cientos / de",
+    "zona": "arriba"
+   },
+   {
+    "desde": 59.5,
+    "hasta": 59.5,
+    "texto": "chaguetacientos / dedientes",
+    "zona": "arriba"
+   },
+   {
+    "desde": 60.0,
+    "hasta": 60.0,
+    "texto": "hacen este",
+    "zona": "arriba"
+   },
+   {
+    "desde": 60.5,
+    "hasta": 60.5,
+    "texto": "hacen este bailel elen",
+    "zona": "arriba"
+   },
+   {
+    "desde": 61.0,
+    "hasta": 62.0,
+    "texto": "segundo.",
+    "zona": "arriba"
+   }
+  ],
+  "primer_texto_s": 0.0,
+  "texto_gancho": "Porqué | Por que no / puedes cerrar | cremallera | cremallera con | cremallera con los / dedos, | aunque",
+  "palabras_texto_gancho": 14,
+  "pct_tiempo_con_texto": 100,
+  "habla": {
+   "hay_voz": true,
+   "primera_palabra_s": 0.0,
+   "palabras": 186,
+   "palabras_por_seg": 3.0,
+   "palabras_por_seg_hablando": 3.56,
+   "palabras_primeros_3s": 12,
+   "frase_primeros_3s": "¿Por qué no puedes cerrar una cremallera con los dedos, aunque tengas"
+  },
+  "volumen": {
+   "integrado_lufs": -21.1,
+   "por_segundo": [
+    -50.0,
+    -19.4,
+    -23.5,
+    -19.3,
+    -41.1,
+    -19.6,
+    -19.8,
+    -21.8,
+    -43.1,
+    -21.8,
+    -22.4,
+    -21.6,
+    -20.2,
+    -22.0,
+    -33.4,
+    -19.9,
+    -23.4,
+    -23.6,
+    -21.3,
+    -26.2,
+    -33.1,
+    -21.7,
+    -22.4,
+    -24.1,
+    -32.2,
+    -23.8,
+    -20.2,
+    -22.6,
+    -25.5,
+    -21.4,
+    -31.4,
+    -29.2,
+    -23.8,
+    -20.3,
+    -22.5,
+    -34.1,
+    -20.9,
+    -31.2,
+    -19.1,
+    -24.7,
+    -20.7,
+    -23.9,
+    -32.6,
+    -20.4,
+    -23.2,
+    -22.8,
+    -24.7,
+    -28.9,
+    -21.6,
+    -22.6,
+    -22.7,
+    -32.1,
+    -24.8,
+    -24.6,
+    -21.4,
+    -20.2,
+    -31.7,
+    -25.4,
+    -23.8,
+    -21.7,
+    -22.1,
+    -49.9,
+    -106.8
+   ],
+   "silencios": [
+    {
+     "desde": 4.2,
+     "hasta": 4.8
+    },
+    {
+     "desde": 8.0,
+     "hasta": 8.6
+    },
+    {
+     "desde": 14.2,
+     "hasta": 14.7
+    },
+    {
+     "desde": 19.8,
+     "hasta": 20.4
+    },
+    {
+     "desde": 24.5,
+     "hasta": 25.1
+    },
+    {
+     "desde": 30.6,
+     "hasta": 31.2
+    },
+    {
+     "desde": 35.3,
+     "hasta": 35.8
+    },
+    {
+     "desde": 37.2,
+     "hasta": 37.6
+    },
+    {
+     "desde": 41.8,
+     "hasta": 42.4
+    },
+    {
+     "desde": 46.8,
+     "hasta": 47.4
+    },
+    {
+     "desde": 51.6,
+     "hasta": 52.2
+    },
+    {
+     "desde": 53.6,
+     "hasta": 54.1
+    },
+    {
+     "desde": 56.6,
+     "hasta": 57.1
+    },
+    {
+     "desde": 61.3,
+     "hasta": 62.4
+    }
+   ]
+  }
+ },
+ "m": {
+  "vistas": 3600000,
+  "likes": 134900,
+  "coment": 355,
+  "compart": 5943,
+  "guard": 9452
+ },
+ "audio": {
+  "url": "https://vm.tiktok.com/YGWaDu4Ep/",
+  "idioma": "es",
+  "modelo": "small",
+  "texto": "¿Por qué no puedes cerrar una cremallera con los dedos, aunque tengas los dientes delante? Porque esconde un truco que tardó 20 años en inventarse. En 1893, Whitcomb Yattson quería dejar de atarse las botas ojala ojal. Inventó dos filas de ganchos que se enganchaban de un tirón, pero se atascaban y se abrían solos. Hasta que un ingeniero sueco, Gideon Sundback, los cambió por dientes. Cada diente tiene un bultito arriba y un hueco debajo y encaja con el de enfrente como vasos apilados. Pero con la fila recta, entre diente y diente, no cabe otro con su bultito. Por eso existe el carro. Su forma de Y dobla las filas y los dientes se abren como un abanico. El de enfrente entra de lado y al salir, la fila se endereza y lo deja atrapado. Con los dedos tendrías que hacerlo con cada diente, a la vez y en el ángulo exacto. Por algo se llama cremallera. Así se llamaba ya la barra con dientes de los engranajes. Cada vez que te subes la chaqueta, cientos de dientes hacen este baile en un segundo.",
+  "segmentos": [
+   {
+    "inicio": 0.0,
+    "fin": 4.1,
+    "texto": "¿Por qué no puedes cerrar una cremallera con los dedos, aunque tengas los dientes delante?"
+   },
+   {
+    "inicio": 4.7,
+    "fin": 7.9,
+    "texto": "Porque esconde un truco que tardó 20 años en inventarse."
+   },
+   {
+    "inicio": 8.5,
+    "fin": 14.0,
+    "texto": "En 1893, Whitcomb Yattson quería dejar de atarse las botas ojala ojal."
+   },
+   {
+    "inicio": 14.5,
+    "fin": 19.4,
+    "texto": "Inventó dos filas de ganchos que se enganchaban de un tirón, pero se atascaban y se abrían"
+   },
+   {
+    "inicio": 19.4,
+    "fin": 19.9,
+    "texto": "solos."
+   },
+   {
+    "inicio": 20.3,
+    "fin": 24.3,
+    "texto": "Hasta que un ingeniero sueco, Gideon Sundback, los cambió por dientes."
+   },
+   {
+    "inicio": 24.9,
+    "fin": 29.7,
+    "texto": "Cada diente tiene un bultito arriba y un hueco debajo y encaja con el de enfrente como"
+   },
+   {
+    "inicio": 29.7,
+    "fin": 30.5,
+    "texto": "vasos apilados."
+   },
+   {
+    "inicio": 31.0,
+    "fin": 35.2,
+    "texto": "Pero con la fila recta, entre diente y diente, no cabe otro con su bultito."
+   },
+   {
+    "inicio": 35.7,
+    "fin": 37.1,
+    "texto": "Por eso existe el carro."
+   },
+   {
+    "inicio": 37.6,
+    "fin": 41.8,
+    "texto": "Su forma de Y dobla las filas y los dientes se abren como un abanico."
+   },
+   {
+    "inicio": 42.3,
+    "fin": 46.8,
+    "texto": "El de enfrente entra de lado y al salir, la fila se endereza y lo deja atrapado."
+   },
+   {
+    "inicio": 47.2,
+    "fin": 51.7,
+    "texto": "Con los dedos tendrías que hacerlo con cada diente, a la vez y en el ángulo exacto."
+   },
+   {
+    "inicio": 52.0,
+    "fin": 53.6,
+    "texto": "Por algo se llama cremallera."
+   },
+   {
+    "inicio": 53.6,
+    "fin": 56.5,
+    "texto": "Así se llamaba ya la barra con dientes de los engranajes."
+   },
+   {
+    "inicio": 57.0,
+    "fin": 61.3,
+    "texto": "Cada vez que te subes la chaqueta, cientos de dientes hacen este baile en un segundo."
+   }
+  ],
+  "descripcion": "Así se inventó la cremallera 🤐 ¿Cuántas veces se te ha roto a ti la cremallera? 😤",
+  "musica": "sonido original – Nunca te lo explicaron"
+ }
+}

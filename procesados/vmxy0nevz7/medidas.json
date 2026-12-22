@@ -1,0 +1,1288 @@
+{
+ "cortes": [
+  12.73,
+  25.05,
+  35.93,
+  38.93,
+  41.17,
+  48.13,
+  63.25,
+  68.2,
+  74.08,
+  83.37,
+  91.85,
+  100.17
+ ],
+ "n_cortes": 12,
+ "primer_corte_s": 12.73,
+ "cortes_por_10s": 1.14,
+ "plano_medio_s": 8.08,
+ "plano_mas_largo_s": 15.12,
+ "texto_pantalla": [
+  {
+   "desde": 0.0,
+   "hasta": 0.0,
+   "texto": "POR QUE / Date / Sirort",
+   "zona": "centro"
+  },
+  {
+   "desde": 0.5,
+   "hasta": 0.5,
+   "texto": "POR QUE LOS / CIENTIFICOS / Short Date",
+   "zona": "centro"
+  },
+  {
+   "desde": 1.0,
+   "hasta": 1.0,
+   "texto": "QUIEREN / Date / Short",
+   "zona": "centro"
+  },
+  {
+   "desde": 1.5,
+   "hasta": 1.5,
+   "texto": "QUIERENREVIVIR / AL / Date / Short",
+   "zona": "centro"
+  },
+  {
+   "desde": 2.0,
+   "hasta": 2.0,
+   "texto": "QUIEREN REVIVIR / ALMAMUT, / Daté / Short",
+   "zona": "centro"
+  },
+  {
+   "desde": 2.5,
+   "hasta": 2.5,
+   "texto": "QUIERENREVIVIR / AL MAMUT, PERO / Short Dateé",
+   "zona": "centro"
+  },
+  {
+   "desde": 3.0,
+   "hasta": 3.0,
+   "texto": "NADIE QUIERE / Date / Short",
+   "zona": "centro"
+  },
+  {
+   "desde": 3.5,
+   "hasta": 3.5,
+   "texto": "NADIE QUIERE / REVIVIR / Date / Short",
+   "zona": "centro"
+  },
+  {
+   "desde": 4.0,
+   "hasta": 4.0,
+   "texto": "MASTODONTE? / Short Date",
+   "zona": "centro"
+  },
+  {
+   "desde": 4.5,
+   "hasta": 4.5,
+   "texto": "MASTODONTE? / Daté",
+   "zona": "centro"
+  },
+  {
+   "desde": 5.0,
+   "hasta": 5.0,
+   "texto": "SI SE / Short Date",
+   "zona": "centro"
+  },
+  {
+   "desde": 5.5,
+   "hasta": 5.5,
+   "texto": "SISE VEN CASI / Date / Short",
+   "zona": "centro"
+  },
+  {
+   "desde": 6.0,
+   "hasta": 6.0,
+   "texto": "SISE VEN CASI / IGUALES: / Date / Short",
+   "zona": "centro"
+  },
+  {
+   "desde": 6.5,
+   "hasta": 7.0,
+   "texto": "GIGANTES, / Date / Short",
+   "zona": "centro"
+  },
+  {
+   "desde": 7.5,
+   "hasta": 7.5,
+   "texto": "GIGANTES,CON / TROMPA / TROMPA / Dateé / Short",
+   "zona": "centro"
+  },
+  {
+   "desde": 8.0,
+   "hasta": 8.0,
+   "texto": "GIGANTES,CON / TROMPAY / TROMPA TROMPA / Daté / Short",
+   "zona": "centro"
+  },
+  {
+   "desde": 8.5,
+   "hasta": 8.5,
+   "texto": "COLMILLOS / TROMPA TROMPA / COLMILLOS / Date / Short",
+   "zona": "centro"
+  },
+  {
+   "desde": 9.0,
+   "hasta": 9.5,
+   "texto": "COLMILLOS / ENORMES. / TROMPA TROMPA / COLMILLOS / Date / Short",
+   "zona": "centro"
+  },
+  {
+   "desde": 10.0,
+   "hasta": 10.0,
+   "texto": "PERO / TROMPA TROMPA / COLMILLOS / Date / Short",
+   "zona": "centro"
+  },
+  {
+   "desde": 10.5,
+   "hasta": 10.5,
+   "texto": "PERO NI SIQUIERA / Date / Short",
+   "zona": "centro"
+  },
+  {
+   "desde": 11.0,
+   "hasta": 11.0,
+   "texto": "MISMA / Date / Short",
+   "zona": "centro"
+  },
+  {
+   "desde": 11.5,
+   "hasta": 12.0,
+   "texto": "MISMAFAMILIA. / ELEFANTIDOS MAMUTIDOS / Date / Short",
+   "zona": "centro"
+  },
+  {
+   "desde": 12.5,
+   "hasta": 12.5,
+   "texto": "PARA / Short Date",
+   "zona": "centro"
+  },
+  {
+   "desde": 13.0,
+   "hasta": 13.0,
+   "texto": "PARAREVIVIR / MNN / Short Date",
+   "zona": "centro"
+  },
+  {
+   "desde": 13.5,
+   "hasta": 13.5,
+   "texto": "PARAREVIVIRUN / ANIMAL, / MNMN / Short Date",
+   "zona": "centro"
+  },
+  {
+   "desde": 14.0,
+   "hasta": 14.0,
+   "texto": "NECESITAS / Short Date",
+   "zona": "centro"
+  },
+  {
+   "desde": 14.5,
+   "hasta": 14.5,
+   "texto": "NECESITAS SU / Short Date",
+   "zona": "centro"
+  },
+  {
+   "desde": 15.0,
+   "hasta": 15.0,
+   "texto": "NECESITASSU / ADN: / IMMN / Short Date",
+   "zona": "centro"
+  },
+  {
+   "desde": 15.5,
+   "hasta": 15.5,
+   "texto": "NECESITASSU / ADN: / Short Date",
+   "zona": "centro"
+  },
+  {
+   "desde": 16.0,
+   "hasta": 16.0,
+   "texto": "NECESITASSU / ADN: EL / Short Date",
+   "zona": "centro"
+  },
+  {
+   "desde": 16.5,
+   "hasta": 16.5,
+   "texto": "INSTRUCCIONES / CCCG CCTA / Short Date",
+   "zona": "centro"
+  },
+  {
+   "desde": 17.0,
+   "hasta": 17.0,
+   "texto": "INSTRUCCIONES / TAGCTCG CTCTCTT CGATCCT CCAACCG CCGGATT CTTTCTT GATGTAAA AAGGCCT GTCCAAC TGCCTAT CATACTT / Date / Short",
+   "zona": "centro"
+  },
+  {
+   "desde": 17.5,
+   "hasta": 17.5,
+   "texto": "INSTRUCCIONES / QUELLEVA / TAGCTCGGTCCA CTCTCTTGCTCG ATCCTCTCAA CG AACCGAATCG CGGATTACCAT GATGTAAAGTGG CCACGATTAATC CTGAACCATTAT TAGTCGACGTCG AAGGCCTGTAGC GTCCAACATGTG TGCCTATAATTA CATACTTGGAGA / GTAAT / Date / Short",
+   "zona": "centro"
+  },
+  {
+   "desde": 18.0,
+   "hasta": 18.0,
+   "texto": "CELULA. / TAGCTCGGTCCA CTCTCTTGCTCG CGATCCTCTCAA CCAACCGAATCG CCGGATTACCAT CTTT GATGTAAAGTGG / CTTGTAAT / Date / Short",
+   "zona": "centro"
+  },
+  {
+   "desde": 18.5,
+   "hasta": 18.5,
+   "texto": "CELULA. / TAGCTCGGTCCA CTCTCTTGCTCG CGATCCTCTCAA CCAACCGAATCG CCGGATTACCAT CTTTCTTGTAAT GATGTAAAGTGG CCACGATTAATC CTGAACCATTAT TAGTCGACGTCG AAGGCCTGTAGC GTCCAACATGTG TGCCTATAATTA CATACTTGGAGA / Date / Short",
+   "zona": "centro"
+  },
+  {
+   "desde": 19.0,
+   "hasta": 19.0,
+   "texto": "CUANDO / TAGCTCGGTCCA CTCTCTTGCTCG CGATCCTCTCAA CCAACCGAATCG CCGGATTACCAT CTTTCTTGTAAT GATGTAAAGTGG CCACGATTAATC CTGAACCATTAT TAGTCGACGTCG AAGGCCTGTAGC GTCCAACATGTG TGCCTATAATTA CATACTTGGAGA / Date / Short",
+   "zona": "centro"
+  },
+  {
+   "desde": 19.5,
+   "hasta": 19.5,
+   "texto": "Y CUANDO UN / ANIMAL / TAGCTCGGTCCA CTCTCTTGCTCG CGATCCTCTCAA CCAACCGAATCG CCGGATTACCAT CTTTCTTGTAAT GATGTAAAGTGG CCACGATTAATC CTGAACCATTAT TAGTCGACGTCG AAGGCCTGTAGC GTCCAACATGTG TGCCTATAATTA CATACTTGGAGA / Date / Short",
+   "zona": "centro"
+  },
+  {
+   "desde": 20.0,
+   "hasta": 20.0,
+   "texto": "Y CUANDO UN / ANIMALMUERE, / TAGCTCGGTCCA CTCTCTTGCTCG CGATCCTCTCAA CCAACCGAATCG CCGGATTACCAT CTTTCTTGTAAT GATGTAAAGTGG CCACGATTAATC CTGAACCATTAT TAGTCGACGTCG AAGGCCTGTAGC GTCCAACATGTG TGCCTATAATTA CATACTTGGAGA",
+   "zona": "arriba"
+  },
+  {
+   "desde": 20.5,
+   "hasta": 20.5,
+   "texto": "MANUAL / TAGCTCGGTCCA CTCTCTTGCTCG CGATCCTCTCAA CCAACCGAATCG CCGGATTACCAT CTTTCTTGTAAT GATGTAAAGTGG CCACGATTAATC CTGAACCATTAT TAGTCGACGTCG AAGGCCTGTAGC GTCCAACATGTG TGCCTATAATTA CATACTTGGAGA",
+   "zona": "centro"
+  },
+  {
+   "desde": 21.0,
+   "hasta": 21.0,
+   "texto": "MANUALSE / EMPIEZA / TAGCTCGGTCCA CTCTCTTGCTCG CGATCCTCTCAA CAACCGAATCG CCGGATTACCAT CTTTCTTGTAAT GATGTAAAGTGG CCACGATTAATC CTGAACCATTAT TAGTCGACGTCG AAGGCCTGTAGC GTCCAACATGTG TGCCTATAATTA CATACTTGGAGA",
+   "zona": "arriba"
+  },
+  {
+   "desde": 21.5,
+   "hasta": 21.5,
+   "texto": "MANUALSE / EMPIEZAA / PUDRIR, / TAGCTCGGTCCA CTCTCTTGCTCG CGATCCTCTCAA CAACCGAATCG CCGGATTACCAT CTTTCTTGTAAT GATGTAAAGTGG CCACGATTAATC CTGAACCATTAT TAGTCGACGTCG AAGBCCTGTAGC GTCCAACATGTG TGCCTATAATTA CATACTTGGAGA / Short",
+   "zona": "centro"
+  },
+  {
+   "desde": 22.0,
+   "hasta": 22.0,
+   "texto": "MANUALSE / EMPIEZAA / PUDRIR, / AGCTCGGTCCA CTCTCTTGCTCG CGATCCTCTCAA CCAACCGAATCG CCGGATTACCAT CTTTCTTGTAAT GATGTAAAGTGG CCACBATTAATC CTGAACCATTAT TAGTCGACGTCG AAGGCCTGTAGC GTCCAACATGTG TGCCTATAATTA CATACTTGGAGA / Short",
+   "zona": "centro"
+  },
+  {
+   "desde": 22.5,
+   "hasta": 22.5,
+   "texto": "COMO UN LIBRO / TGC TAT TG / GGTC AC",
+   "zona": "centro"
+  },
+  {
+   "desde": 23.0,
+   "hasta": 23.0,
+   "texto": "COMO UN LIBRO / OLVIDADO / Short",
+   "zona": "centro"
+  },
+  {
+   "desde": 23.5,
+   "hasta": 23.5,
+   "texto": "COMO UN LIBRO / OLVIDADO BAJO / LA / Short",
+   "zona": "arriba"
+  },
+  {
+   "desde": 24.0,
+   "hasta": 24.0,
+   "texto": "LLUVIA. / Short",
+   "zona": "centro"
+  },
+  {
+   "desde": 24.5,
+   "hasta": 24.5,
+   "texto": "LLUVIA. / Short Date",
+   "zona": "centro"
+  },
+  {
+   "desde": 25.0,
+   "hasta": 25.0,
+   "texto": "ELMAMUT / Date",
+   "zona": "centro"
+  },
+  {
+   "desde": 25.5,
+   "hasta": 25.5,
+   "texto": "ELMAMUT TUVO. / Date",
+   "zona": "centro"
+  },
+  {
+   "desde": 26.0,
+   "hasta": 26.0,
+   "texto": "EL MAMUT TUVO / SUERTE: / Date'",
+   "zona": "centro"
+  },
+  {
+   "desde": 26.5,
+   "hasta": 26.5,
+   "texto": "EL MAMUT TUVO / SUERTE:VIVIA / Daté",
+   "zona": "centro"
+  },
+  {
+   "desde": 27.0,
+   "hasta": 27.0,
+   "texto": "EL NORTE / Date'",
+   "zona": "centro"
+  },
+  {
+   "desde": 27.5,
+   "hasta": 27.5,
+   "texto": "EL.NORTE / HELADO'",
+   "zona": "arriba"
+  },
+  {
+   "desde": 28.0,
+   "hasta": 28.0,
+   "texto": "EL NORTE / HELADO, Y",
+   "zona": "arriba"
+  },
+  {
+   "desde": 28.5,
+   "hasta": 28.5,
+   "texto": "QUEDARON",
+   "zona": "arriba"
+  },
+  {
+   "desde": 29.0,
+   "hasta": 29.5,
+   "texto": "QUEDARON / CONGELADOS,",
+   "zona": "arriba"
+  },
+  {
+   "desde": 30.0,
+   "hasta": 30.0,
+   "texto": "QUEDARON / CONGELADO / COMO",
+   "zona": "arriba"
+  },
+  {
+   "desde": 30.5,
+   "hasta": 30.5,
+   "texto": "CARNE EN EL",
+   "zona": "arriba"
+  },
+  {
+   "desde": 31.0,
+   "hasta": 31.0,
+   "texto": "CARNE ENEL / CONGELADOR.",
+   "zona": "arriba"
+  },
+  {
+   "desde": 31.5,
+   "hasta": 31.5,
+   "texto": "CARNE EN EL / CONGELADOR.",
+   "zona": "arriba"
+  },
+  {
+   "desde": 32.0,
+   "hasta": 32.0,
+   "texto": "AHi,",
+   "zona": "arriba"
+  },
+  {
+   "desde": 32.5,
+   "hasta": 32.5,
+   "texto": "AHi, SU ADN / TIERRA HELADA / NNN / Short",
+   "zona": "centro"
+  },
+  {
+   "desde": 33.0,
+   "hasta": 33.0,
+   "texto": "AHi, SU ADN / AGUANTO / TIERRA HELADA / XNN / 79748 / Date' / Short ANOS",
+   "zona": "centro"
+  },
+  {
+   "desde": 33.5,
+   "hasta": 33.5,
+   "texto": "AHi, SU ADN / AGUANTO MAS / TIERRA HELADA / NN / 0821697 / Date / Short ANOS",
+   "zona": "centro"
+  },
+  {
+   "desde": 34.0,
+   "hasta": 34.0,
+   "texto": "UN / TIERRA HELADA / NN / 0996418 / Date / Short ANOS",
+   "zona": "centro"
+  },
+  {
+   "desde": 34.5,
+   "hasta": 34.5,
+   "texto": "UN MILLON DE / TIERRA HELADA / NNN / 1000000 / Date / Short ANOS",
+   "zona": "centro"
+  },
+  {
+   "desde": 35.0,
+   "hasta": 35.0,
+   "texto": "UN MILLON DE / ANOS. / TIERRA HELADA / 1000000 / Date` / Short ANOS",
+   "zona": "centro"
+  },
+  {
+   "desde": 35.5,
+   "hasta": 35.5,
+   "texto": "UN MILLON DE / ANOS. / TIERRA HELADA / NN / 1000000 / Short ANOS",
+   "zona": "centro"
+  },
+  {
+   "desde": 36.0,
+   "hasta": 36.0,
+   "texto": "ELMASTODONTE / Daté / Short",
+   "zona": "centro"
+  },
+  {
+   "desde": 36.5,
+   "hasta": 36.5,
+   "texto": "ELMASTODONTE / VIViA / Dateé / Short",
+   "zona": "centro"
+  },
+  {
+   "desde": 37.0,
+   "hasta": 37.0,
+   "texto": "ELMASTODONTE / VIViA EN / BOSQUES / Daté / Short",
+   "zona": "centro"
+  },
+  {
+   "desde": 37.5,
+   "hasta": 37.5,
+   "texto": "MAS CALIDOS, / Date / Short",
+   "zona": "centro"
+  },
+  {
+   "desde": 38.0,
+   "hasta": 38.0,
+   "texto": "MAS CALIDOS, / Date / hort",
+   "zona": "centro"
+  },
+  {
+   "desde": 38.5,
+   "hasta": 38.5,
+   "texto": "MAS CALIDOS, / POR TODA / Date / Short",
+   "zona": "centro"
+  },
+  {
+   "desde": 39.0,
+   "hasta": 39.0,
+   "texto": "NORTEAMERICA, / Date\" / Short",
+   "zona": "centro"
+  },
+  {
+   "desde": 39.5,
+   "hasta": 39.5,
+   "texto": "NORTEAMERICA, / HASTA / Date / Short",
+   "zona": "centro"
+  },
+  {
+   "desde": 40.0,
+   "hasta": 40.5,
+   "texto": "NORTEAMERICA, / HASTA MEXICO. / MEXICO / Date- / Short",
+   "zona": "centro"
+  },
+  {
+   "desde": 41.0,
+   "hasta": 41.0,
+   "texto": "SIN / Short Date",
+   "zona": "centro"
+  },
+  {
+   "desde": 41.5,
+   "hasta": 41.5,
+   "texto": "SIN HIELO QUE / LOS / Short Date",
+   "zona": "centro"
+  },
+  {
+   "desde": 42.0,
+   "hasta": 42.0,
+   "texto": "SIN HIELO QUE / LOS GUARDARA, / Short Date",
+   "zona": "centro"
+  },
+  {
+   "desde": 42.5,
+   "hasta": 42.5,
+   "texto": "CASI / Short Date",
+   "zona": "centro"
+  },
+  {
+   "desde": 43.0,
+   "hasta": 43.0,
+   "texto": "CASI TODOS / Short Date",
+   "zona": "centro"
+  },
+  {
+   "desde": 43.5,
+   "hasta": 43.5,
+   "texto": "CASITODOS SE / LES PUDRIO / NNND / Short Date",
+   "zona": "centro"
+  },
+  {
+   "desde": 44.0,
+   "hasta": 45.0,
+   "texto": "ADN. / Short Date",
+   "zona": "centro"
+  },
+  {
+   "desde": 45.5,
+   "hasta": 45.5,
+   "texto": "PERO ESE NI / Short Date'",
+   "zona": "centro"
+  },
+  {
+   "desde": 46.0,
+   "hasta": 46.0,
+   "texto": "PERO ESENI / SIQUIERA / Short Date",
+   "zona": "centro"
+  },
+  {
+   "desde": 46.5,
+   "hasta": 46.5,
+   "texto": "PROBLEMA / Date' / Short",
+   "zona": "centro"
+  },
+  {
+   "desde": 47.0,
+   "hasta": 47.0,
+   "texto": "PROBLEMA MAS / GRANDE. / Short Date",
+   "zona": "centro"
+  },
+  {
+   "desde": 47.5,
+   "hasta": 47.5,
+   "texto": "PROBLEMA MAS / GRANDE. / Date / Short",
+   "zona": "centro"
+  },
+  {
+   "desde": 48.0,
+   "hasta": 48.5,
+   "texto": "LOS CIENTIFICOS / VACIA / Date / Short",
+   "zona": "centro"
+  },
+  {
+   "desde": 49.0,
+   "hasta": 49.0,
+   "texto": "LOS CIENTIFICOS / NO CREAN / VACIA / Date / Short",
+   "zona": "centro"
+  },
+  {
+   "desde": 49.5,
+   "hasta": 49.5,
+   "texto": "ANIMAL / VACIA / Date / Short",
+   "zona": "centro"
+  },
+  {
+   "desde": 50.0,
+   "hasta": 50.5,
+   "texto": "ANIMALDESDE / CERO: / VACIA / Date / Short",
+   "zona": "centro"
+  },
+  {
+   "desde": 51.0,
+   "hasta": 51.0,
+   "texto": "ANIMALDESDE / CERO:LE / CAMBIAN / Date / Short",
+   "zona": "centro"
+  },
+  {
+   "desde": 51.5,
+   "hasta": 51.5,
+   "texto": "EL ADNA / NINNN / Date / Short",
+   "zona": "centro"
+  },
+  {
+   "desde": 52.0,
+   "hasta": 52.0,
+   "texto": "ELADNASU / Date / Short",
+   "zona": "centro"
+  },
+  {
+   "desde": 52.5,
+   "hasta": 52.5,
+   "texto": "EL ADN A SU / PARIENTE VIVO / Date' / Short",
+   "zona": "centro"
+  },
+  {
+   "desde": 53.0,
+   "hasta": 53.0,
+   "texto": "MAS / NINNIA / Date / Short",
+   "zona": "centro"
+  },
+  {
+   "desde": 53.5,
+   "hasta": 53.5,
+   "texto": "MAS CERCANO, / UNNNIN / Date' / Short",
+   "zona": "centro"
+  },
+  {
+   "desde": 54.0,
+   "hasta": 54.0,
+   "texto": "MAS CERCANO, / PIEZA / ANNDCD / Date' / Short",
+   "zona": "centro"
+  },
+  {
+   "desde": 54.5,
+   "hasta": 54.5,
+   "texto": "MAS CERCANO, / PIEZA POR / INNININ / Date' / Short",
+   "zona": "centro"
+  },
+  {
+   "desde": 55.0,
+   "hasta": 55.0,
+   "texto": "MAS CERCANO, / PIEZAPORPIEZA. / MM / Date' / Short",
+   "zona": "centro"
+  },
+  {
+   "desde": 55.5,
+   "hasta": 55.5,
+   "texto": "MAS CERCANO, / PIEZAPORPIEZA. / Date / Short",
+   "zona": "centro"
+  },
+  {
+   "desde": 56.0,
+   "hasta": 56.0,
+   "texto": "PARA EL MAMUT / ININNIN / Dateé / short",
+   "zona": "centro"
+  },
+  {
+   "desde": 56.5,
+   "hasta": 56.5,
+   "texto": "PARA EL MAMUT",
+   "zona": "arriba"
+  },
+  {
+   "desde": 57.0,
+   "hasta": 57.0,
+   "texto": "PARA EL MAMUT / ESEPARIENTE",
+   "zona": "arriba"
+  },
+  {
+   "desde": 57.5,
+   "hasta": 57.5,
+   "texto": "EL / ort",
+   "zona": "centro"
+  },
+  {
+   "desde": 58.0,
+   "hasta": 58.0,
+   "texto": "ELELEFANTE / INNNN / ELEFANTE ASIATICO MAMUT",
+   "zona": "centro"
+  },
+  {
+   "desde": 58.5,
+   "hasta": 58.5,
+   "texto": "ELELEFANTE / ASIATICO: / INDNIX / ELEFANTE ASIATICO MAMUT",
+   "zona": "centro"
+  },
+  {
+   "desde": 59.0,
+   "hasta": 59.0,
+   "texto": "ELELEFANTE / ASIATICO: / ELEFANTE ASIATICO MAMUT",
+   "zona": "centro"
+  },
+  {
+   "desde": 59.5,
+   "hasta": 59.5,
+   "texto": "COMPARTEN / ELEFANTE ASIATICO MAMUT",
+   "zona": "centro"
+  },
+  {
+   "desde": 60.0,
+   "hasta": 61.5,
+   "texto": "COMPARTENEL / 99,6 % / 99.6 / ELEFANTE ASIATICO MAMUT",
+   "zona": "centro"
+  },
+  {
+   "desde": 62.0,
+   "hasta": 62.5,
+   "texto": "COMPARTENEL / 99,6%DESUADN. / 99.6 / ELEFANTE ASIATICO MAMUT",
+   "zona": "centro"
+  },
+  {
+   "desde": 63.0,
+   "hasta": 63.0,
+   "texto": "SE / 99.6 / ELEFANTE ASIATICO MAMUT",
+   "zona": "centro"
+  },
+  {
+   "desde": 63.5,
+   "hasta": 63.5,
+   "texto": "SE SEPARARON / Daté / Short",
+   "zona": "centro"
+  },
+  {
+   "desde": 64.0,
+   "hasta": 64.0,
+   "texto": "SE SEPARARON / HACE UNOS / Date / Short",
+   "zona": "centro"
+  },
+  {
+   "desde": 64.5,
+   "hasta": 64.5,
+   "texto": "MILLONES / HACE6MILLONESDEANOS / Daté / Short",
+   "zona": "centro"
+  },
+  {
+   "desde": 65.0,
+   "hasta": 65.0,
+   "texto": "MILLONESDE / ANOS, / HACE6MILLONESDEANOS / Daté",
+   "zona": "centro"
+  },
+  {
+   "desde": 65.5,
+   "hasta": 65.5,
+   "texto": "MILLONESDE / ANOS,CASI / HACE6MILLONESDEANOS / Daté",
+   "zona": "centro"
+  },
+  {
+   "desde": 66.0,
+   "hasta": 66.0,
+   "texto": "MISMO / HACE6MILLONESDEANOS / Date / Short",
+   "zona": "centro"
+  },
+  {
+   "desde": 66.5,
+   "hasta": 66.5,
+   "texto": "MISMOQUETU / HACE6MILLONESDEANOS / Dateé / Short",
+   "zona": "centro"
+  },
+  {
+   "desde": 67.0,
+   "hasta": 67.5,
+   "texto": "MISMO QUE TUY / UNCHIMPANCE. / HACE6MILLONESDEANOS / Date / Short",
+   "zona": "centro"
+  },
+  {
+   "desde": 68.0,
+   "hasta": 68.0,
+   "texto": "BASTA / NN / Date' / Short",
+   "zona": "centro"
+  },
+  {
+   "desde": 68.5,
+   "hasta": 68.5,
+   "texto": "BASTA CON / CAMBIARLE / MNNNO / Date\" / Short",
+   "zona": "centro"
+  },
+  {
+   "desde": 69.0,
+   "hasta": 69.0,
+   "texto": "ELEFANTE / Date' / Short",
+   "zona": "centro"
+  },
+  {
+   "desde": 69.5,
+   "hasta": 69.5,
+   "texto": "ELEFANTEUNOS / XMDND / Date / Short",
+   "zona": "centro"
+  },
+  {
+   "desde": 70.0,
+   "hasta": 70.0,
+   "texto": "ELEFANTEUNOS / CUANTOS / Date\" / Short",
+   "zona": "centro"
+  },
+  {
+   "desde": 70.5,
+   "hasta": 70.5,
+   "texto": "ELEFANTEUNOS / CUANTOSGENES: / Date\" / Short",
+   "zona": "centro"
+  },
+  {
+   "desde": 71.0,
+   "hasta": 71.0,
+   "texto": "EL PELO, / INDNIN / PELO / Date\" / Short",
+   "zona": "centro"
+  },
+  {
+   "desde": 71.5,
+   "hasta": 71.5,
+   "texto": "El PelO, La / PELO / Date\" / Short",
+   "zona": "centro"
+  },
+  {
+   "desde": 72.0,
+   "hasta": 72.0,
+   "texto": "EL PELO, LA / GRASA, / PELO GRASA / Date' / Short",
+   "zona": "centro"
+  },
+  {
+   "desde": 72.5,
+   "hasta": 72.5,
+   "texto": "El PelO, LA / GRASA, EL / AGUANTE / MN / PELO GRASA / Dates / Short",
+   "zona": "centro"
+  },
+  {
+   "desde": 73.0,
+   "hasta": 73.0,
+   "texto": "AL FRiO. / PELO GRASA FRIO / Date's / Short",
+   "zona": "centro"
+  },
+  {
+   "desde": 73.5,
+   "hasta": 73.5,
+   "texto": "AL FRiO. / MM / PELO GRASA FRIO / Date's / Short",
+   "zona": "centro"
+  },
+  {
+   "desde": 74.0,
+   "hasta": 74.0,
+   "texto": "PERO EL / 06 / 6MILLONES / MILLONES DE ANOS / Date",
+   "zona": "centro"
+  },
+  {
+   "desde": 74.5,
+   "hasta": 74.5,
+   "texto": "PERO EL / MASTODONTE / 07 / 6MILLONES / MILLONES DE ANOS / Date / Short",
+   "zona": "centro"
+  },
+  {
+   "desde": 75.0,
+   "hasta": 75.0,
+   "texto": "PERO EL / MASTODONTE SE / 1-1 / 6MILLONES / MILLONES DE ANOS / Date / Short",
+   "zona": "centro"
+  },
+  {
+   "desde": 75.5,
+   "hasta": 75.5,
+   "texto": "DE / 6MILLONES / MILLONES DE ANOS / Date",
+   "zona": "centro"
+  },
+  {
+   "desde": 76.0,
+   "hasta": 76.0,
+   "texto": "DE LOS / ELEFANTES / 6MILLONES 23 / MILLONES DE ANOS / Date",
+   "zona": "centro"
+  },
+  {
+   "desde": 76.5,
+   "hasta": 76.5,
+   "texto": "DE LOS / ELEFANTES HACE / 6MILLONES / 25 / MILLONES DE ANOS / Date",
+   "zona": "centro"
+  },
+  {
+   "desde": 77.0,
+   "hasta": 77.5,
+   "texto": "DE LOS / ELEFANTES HACE / UNOS 25 / 6MILLONES / 25 / MILLONES DE ANOS / Date- / Short 25MILLONES",
+   "zona": "centro"
+  },
+  {
+   "desde": 78.0,
+   "hasta": 78.0,
+   "texto": "MILLONES / 6MILLONES / 25 / MILLONES DE ANOS / Date / 25MILLONES",
+   "zona": "centro"
+  },
+  {
+   "desde": 78.5,
+   "hasta": 79.0,
+   "texto": "MILLONESDE / ANoS. / 6MILLONES / 25 / MILLONES DE ANOS / Date / Short 25MILLONES",
+   "zona": "centro"
+  },
+  {
+   "desde": 79.5,
+   "hasta": 79.5,
+   "texto": "ESO ES COMO / 6MILLONES / Datef / 25MILLONES",
+   "zona": "centro"
+  },
+  {
+   "desde": 80.0,
+   "hasta": 80.0,
+   "texto": "ESO ES COMO / QUERER HACER / 6MILLONES / Datef / Short 25MILLONES",
+   "zona": "centro"
+  },
+  {
+   "desde": 80.5,
+   "hasta": 80.5,
+   "texto": "HUMANO... / 6MILLONES / Date / Short 25MILLONES",
+   "zona": "centro"
+  },
+  {
+   "desde": 81.0,
+   "hasta": 81.0,
+   "texto": "HUMANO... / 6MILLONES / Date / 25MILLONES",
+   "zona": "centro"
+  },
+  {
+   "desde": 81.5,
+   "hasta": 81.5,
+   "texto": "HUMANO.. / EMPEZANDO / 6MILLONES / Datef / Short 25MILLONES",
+   "zona": "centro"
+  },
+  {
+   "desde": 82.0,
+   "hasta": 82.0,
+   "texto": "HUMANO / EMPEZANDOPOR / UN / 6MILLONES / Date / Short 25MILLONES",
+   "zona": "centro"
+  },
+  {
+   "desde": 82.5,
+   "hasta": 83.0,
+   "texto": "MACACO. / 6MILLONES / Date- / Short 25MILLONES",
+   "zona": "centro"
+  },
+  {
+   "desde": 83.5,
+   "hasta": 83.5,
+   "texto": "HABRIA QUE / CNDNID / Date\" / Short",
+   "zona": "centro"
+  },
+  {
+   "desde": 84.0,
+   "hasta": 84.0,
+   "texto": "HABRiA QUE / REHACER AL / Date\" / Short",
+   "zona": "centro"
+  },
+  {
+   "desde": 84.5,
+   "hasta": 84.5,
+   "texto": "HABRiA QUE / REHACERAL / ELEFANTE / Date\" / Short",
+   "zona": "centro"
+  },
+  {
+   "desde": 85.0,
+   "hasta": 85.0,
+   "texto": "CASI / Date\" / Short",
+   "zona": "centro"
+  },
+  {
+   "desde": 85.5,
+   "hasta": 85.5,
+   "texto": "CASIENTERO, / Date\" / Short",
+   "zona": "centro"
+  },
+  {
+   "desde": 86.0,
+   "hasta": 86.0,
+   "texto": "CASI ENTERO, Y / Date\" / Short",
+   "zona": "centro"
+  },
+  {
+   "desde": 86.5,
+   "hasta": 86.5,
+   "texto": "CASI ENTERO, Y / LUEGO / Date / Short",
+   "zona": "centro"
+  },
+  {
+   "desde": 87.0,
+   "hasta": 87.0,
+   "texto": "ELEFANTA / ELEFANTA / Date\" / Short",
+   "zona": "centro"
+  },
+  {
+   "desde": 87.5,
+   "hasta": 87.5,
+   "texto": "ELEFANTA / TENDRIA / ELEFANTA / Date\" / Short",
+   "zona": "centro"
+  },
+  {
+   "desde": 88.0,
+   "hasta": 88.0,
+   "texto": "ELEFANTA / TENDRIA QUE / CARGARLO / ELEFANTA / Date",
+   "zona": "centro"
+  },
+  {
+   "desde": 88.5,
+   "hasta": 88.5,
+   "texto": "22 / MESES / Date",
+   "zona": "centro"
+  },
+  {
+   "desde": 89.0,
+   "hasta": 89.0,
+   "texto": "22 / 20 / MESES / Short Date",
+   "zona": "centro"
+  },
+  {
+   "desde": 89.5,
+   "hasta": 89.5,
+   "texto": "22 MESES / 22 / MESES / Date / Shor",
+   "zona": "centro"
+  },
+  {
+   "desde": 90.0,
+   "hasta": 90.0,
+   "texto": "22MESES SIN / SABER / 22 / MESES / Date'",
+   "zona": "centro"
+  },
+  {
+   "desde": 90.5,
+   "hasta": 90.5,
+   "texto": "ACEPTARIA. / 22 / MESES / Date' / Short",
+   "zona": "centro"
+  },
+  {
+   "desde": 91.0,
+   "hasta": 91.0,
+   "texto": "ACEPTARIA. / 22 / MESES / Date",
+   "zona": "centro"
+  },
+  {
+   "desde": 91.5,
+   "hasta": 91.5,
+   "texto": "ACEPTARIA. / 22 / MESES / Short Date",
+   "zona": "centro"
+  },
+  {
+   "desde": 92.0,
+   "hasta": 92.0,
+   "texto": "ASi QUE EL / MASTODONTE / Date / Short",
+   "zona": "centro"
+  },
+  {
+   "desde": 92.5,
+   "hasta": 92.5,
+   "texto": "ASi QUEEL / MASTODONTE / PRIMO / Date' / Short",
+   "zona": "centro"
+  },
+  {
+   "desde": 93.0,
+   "hasta": 93.0,
+   "texto": "ASI QUEEL / MASTODONTENO / ES / PRIMO / Date / Short",
+   "zona": "centro"
+  },
+  {
+   "desde": 93.5,
+   "hasta": 93.5,
+   "texto": "UN PRIMO DEL / PRIMO / Date / Short",
+   "zona": "centro"
+  },
+  {
+   "desde": 94.0,
+   "hasta": 94.0,
+   "texto": "UNPRIMODEL / MAMUT: / PRIMO / Date' / Short",
+   "zona": "centro"
+  },
+  {
+   "desde": 94.5,
+   "hasta": 94.5,
+   "texto": "UNPRIMODEL / MAMUT:ES UNA / PRIMO",
+   "zona": "arriba"
+  },
+  {
+   "desde": 95.0,
+   "hasta": 95.0,
+   "texto": "FAMILIA / Short Date",
+   "zona": "centro"
+  },
+  {
+   "desde": 95.5,
+   "hasta": 95.5,
+   "texto": "FAMILIAENTERA / Short' Date",
+   "zona": "centro"
+  },
+  {
+   "desde": 96.0,
+   "hasta": 96.5,
+   "texto": "FAMILIAENTERA / QUESEAPAGO, / Short Date",
+   "zona": "centro"
+  },
+  {
+   "desde": 97.0,
+   "hasta": 97.0,
+   "texto": "SIN DEJAR / Short",
+   "zona": "centro"
+  },
+  {
+   "desde": 97.5,
+   "hasta": 97.5,
+   "texto": "SINDEJARA / NADIE / PARIENTESVIVOS / Short",
+   "zona": "centro"
+  },
+  {
+   "desde": 98.0,
+   "hasta": 98.0,
+   "texto": "SINDEJARA / NADIEVIVOQUE / PARIENTESVIVOS / Date / Short",
+   "zona": "centro"
+  },
+  {
+   "desde": 98.5,
+   "hasta": 98.5,
+   "texto": "PUEDATRAERLA / PARIENTESVIVOS / Datex / Short",
+   "zona": "centro"
+  },
+  {
+   "desde": 99.0,
+   "hasta": 99.5,
+   "texto": "PUEDA TRAERLA / DEVUELTA / PARIENTESVIVOS / Date- / Short",
+   "zona": "centro"
+  },
+  {
+   "desde": 100.0,
+   "hasta": 100.0,
+   "texto": "POR / MAMMUTHUS",
+   "zona": "centro"
+  },
+  {
+   "desde": 100.5,
+   "hasta": 100.5,
+   "texto": "POR ESO, / Date'- / Short / MAMMUTHUS",
+   "zona": "centro"
+  },
+  {
+   "desde": 101.0,
+   "hasta": 101.0,
+   "texto": "POR ESO,LA / PROXIMA / Date'- / Short / MAMMUTHUS",
+   "zona": "centro"
+  },
+  {
+   "desde": 101.5,
+   "hasta": 101.5,
+   "texto": "VEAS / Date' / Short / MAMMUTHUS",
+   "zona": "centro"
+  },
+  {
+   "desde": 102.0,
+   "hasta": 102.0,
+   "texto": "VEAS SUS HUESOS / Date'- / Short / MAMMUTHUS",
+   "zona": "centro"
+  },
+  {
+   "desde": 102.5,
+   "hasta": 102.5,
+   "texto": "VEAS SUS HUESOS / EN UN MUSEO, / Date'- / Short / MAMMUTHUS",
+   "zona": "centro"
+  },
+  {
+   "desde": 103.0,
+   "hasta": 103.0,
+   "texto": "VEAS SUSHUESOS / EN UNMUSEO, / Date'- / Short / MAMMUTHUS",
+   "zona": "centro"
+  },
+  {
+   "desde": 103.5,
+   "hasta": 104.0,
+   "texto": "PREGUNTATE: / Date'` / Short un / MAMMUTHUS",
+   "zona": "centro"
+  },
+  {
+   "desde": 104.5,
+   "hasta": 104.5,
+   "texto": "PREGUNTATE: / Date / Short",
+   "zona": "centro"
+  }
+ ],
+ "primer_texto_s": 0.0,
+ "texto_gancho": "POR QUE / Date / Sirort | POR QUE LOS / CIENTIFICOS / Short Date | QUIEREN / Date / Short | QUIERENREVIVIR / AL / Date / Short | QUIEREN REVIVIR / ALMAMUT, / Daté / Short | QUIERENREVIVIR / AL MAMUT, PERO / Short Dateé",
+ "palabras_texto_gancho": 28,
+ "pct_tiempo_con_texto": 100,
+ "habla": {
+  "hay_voz": true,
+  "primera_palabra_s": 0.0,
+  "palabras": 285,
+  "palabras_por_seg": 2.71,
+  "palabras_por_seg_hablando": 3.33,
+  "palabras_primeros_3s": 10,
+  "frase_primeros_3s": "¿Por qué los científicos quieren revivir al mamut pero nadie"
+ },
+ "volumen": {
+  "integrado_lufs": -20.7,
+  "por_segundo": [
+   -50.0,
+   -18.7,
+   -21.4,
+   -19.4,
+   -22.2,
+   -21.9,
+   -22.8,
+   -20.8,
+   -19.0,
+   -23.7,
+   -21.9,
+   -19.7,
+   -25.8,
+   -17.8,
+   -21.2,
+   -23.5,
+   -20.8,
+   -20.5,
+   -24.6,
+   -20.0,
+   -20.4,
+   -21.4,
+   -22.5,
+   -20.5,
+   -27.3,
+   -20.4,
+   -22.1,
+   -19.5,
+   -21.2,
+   -21.5,
+   -21.9,
+   -24.9,
+   -20.7,
+   -19.0,
+   -19.6,
+   -27.6,
+   -19.4,
+   -19.6,
+   -23.3,
+   -22.5,
+   -25.1,
+   -20.0,
+   -21.9,
+   -21.2,
+   -23.5,
+   -22.4,
+   -19.9,
+   -22.6,
+   -20.6,
+   -18.8,
+   -23.0,
+   -19.1,
+   -19.5,
+   -22.2,
+   -24.3,
+   -26.1,
+   -20.9,
+   -19.9,
+   -21.4,
+   -22.9,
+   -18.9,
+   -20.4,
+   -22.5,
+   -20.8,
+   -19.3,
+   -22.7,
+   -19.9,
+   -22.5,
+   -21.9,
+   -20.0,
+   -21.8,
+   -21.0,
+   -21.2,
+   -22.8,
+   -20.6,
+   -19.7,
+   -20.4,
+   -19.9,
+   -20.4,
+   -22.1,
+   -18.6,
+   -22.5,
+   -21.4,
+   -22.8,
+   -19.4,
+   -21.0,
+   -21.0,
+   -19.5,
+   -19.9,
+   -20.2,
+   -20.8,
+   -24.9,
+   -19.3,
+   -19.2,
+   -24.4,
+   -19.6,
+   -24.6,
+   -20.5,
+   -21.8,
+   -26.6,
+   -23.9,
+   -20.4,
+   -20.5,
+   -22.5,
+   -29.8,
+   -29.9
+  ],
+  "silencios": []
+ }
+}

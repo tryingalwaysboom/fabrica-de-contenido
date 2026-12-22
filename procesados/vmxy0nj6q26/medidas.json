@@ -1,0 +1,1135 @@
+{
+ "cortes": [
+  10.87,
+  21.93,
+  31.97,
+  45.03,
+  54.23,
+  71.87,
+  81.5
+ ],
+ "n_cortes": 7,
+ "primer_corte_s": 10.87,
+ "cortes_por_10s": 0.73,
+ "plano_medio_s": 12.0,
+ "plano_mas_largo_s": 17.64,
+ "texto_pantalla": [
+  {
+   "desde": 0.0,
+   "hasta": 0.0,
+   "texto": "VACA",
+   "zona": "abajo"
+  },
+  {
+   "desde": 0.5,
+   "hasta": 0.5,
+   "texto": "UNOS",
+   "zona": "abajo"
+  },
+  {
+   "desde": 1.0,
+   "hasta": 1.0,
+   "texto": "50 kg al dia / CINCUENTA",
+   "zona": "centro"
+  },
+  {
+   "desde": 1.5,
+   "hasta": 1.5,
+   "texto": "50 kg al dia / DE",
+   "zona": "centro"
+  },
+  {
+   "desde": 2.0,
+   "hasta": 2.0,
+   "texto": "50 kg al dia / MIERDA",
+   "zona": "centro"
+  },
+  {
+   "desde": 2.5,
+   "hasta": 2.5,
+   "texto": "50 kg al dia / DIA",
+   "zona": "centro"
+  },
+  {
+   "desde": 3.0,
+   "hasta": 3.0,
+   "texto": "50可 / TE",
+   "zona": "centro"
+  },
+  {
+   "desde": 3.5,
+   "hasta": 3.5,
+   "texto": "300 vacas / TRESCIENTAS",
+   "zona": "centro"
+  },
+  {
+   "desde": 4.0,
+   "hasta": 4.0,
+   "texto": "300 vacas / VACAS",
+   "zona": "centro"
+  },
+  {
+   "desde": 4.5,
+   "hasta": 4.5,
+   "texto": "300 vacas / EN.",
+   "zona": "centro"
+  },
+  {
+   "desde": 5.0,
+   "hasta": 5.0,
+   "texto": "300 vacas / GALPON",
+   "zona": "centro"
+  },
+  {
+   "desde": 5.5,
+   "hasta": 5.5,
+   "texto": "300 vacas / SERIAN",
+   "zona": "centro"
+  },
+  {
+   "desde": 6.0,
+   "hasta": 6.0,
+   "texto": "15 toneladas / QUINCE",
+   "zona": "centro"
+  },
+  {
+   "desde": 6.5,
+   "hasta": 6.5,
+   "texto": "15 toneladas / TONELADAS",
+   "zona": "centro"
+  },
+  {
+   "desde": 7.0,
+   "hasta": 7.0,
+   "texto": "15 toneladas / MIERDA",
+   "zona": "centro"
+  },
+  {
+   "desde": 7.5,
+   "hasta": 7.5,
+   "texto": "15 toneladas / LOS",
+   "zona": "centro"
+  },
+  {
+   "desde": 8.0,
+   "hasta": 8.0,
+   "texto": "15 toneladas / DiAS",
+   "zona": "centro"
+  },
+  {
+   "desde": 8.5,
+   "hasta": 8.5,
+   "texto": "BARRER",
+   "zona": "abajo"
+  },
+  {
+   "desde": 9.0,
+   "hasta": 9.0,
+   "texto": "MIERDA",
+   "zona": "abajo"
+  },
+  {
+   "desde": 9.5,
+   "hasta": 9.5,
+   "texto": "MANO",
+   "zona": "abajo"
+  },
+  {
+   "desde": 10.0,
+   "hasta": 10.5,
+   "texto": "IMPOSIBLE",
+   "zona": "abajo"
+  },
+  {
+   "desde": 11.0,
+   "hasta": 11.0,
+   "texto": "TO",
+   "zona": "abajo"
+  },
+  {
+   "desde": 11.5,
+   "hasta": 12.0,
+   "texto": "INTELIGENTE",
+   "zona": "abajo"
+  },
+  {
+   "desde": 13.0,
+   "hasta": 13.0,
+   "texto": "TRACTOR",
+   "zona": "abajo"
+  },
+  {
+   "desde": 13.5,
+   "hasta": 13.5,
+   "texto": "PALA",
+   "zona": "abajo"
+  },
+  {
+   "desde": 14.0,
+   "hasta": 14.0,
+   "texto": "GIGANTE",
+   "zona": "abajo"
+  },
+  {
+   "desde": 14.5,
+   "hasta": 14.5,
+   "texto": "EMPUJAS",
+   "zona": "abajo"
+  },
+  {
+   "desde": 15.0,
+   "hasta": 15.0,
+   "texto": "POR",
+   "zona": "abajo"
+  },
+  {
+   "desde": 15.5,
+   "hasta": 16.0,
+   "texto": "PASILLOS",
+   "zona": "abajo"
+  },
+  {
+   "desde": 16.5,
+   "hasta": 16.5,
+   "texto": "ES",
+   "zona": "abajo"
+  },
+  {
+   "desde": 17.0,
+   "hasta": 17.5,
+   "texto": "PALA BARREDORA / BARREDORA",
+   "zona": "centro"
+  },
+  {
+   "desde": 18.0,
+   "hasta": 18.0,
+   "texto": "PERO",
+   "zona": "abajo"
+  },
+  {
+   "desde": 18.5,
+   "hasta": 18.5,
+   "texto": "QUE",
+   "zona": "abajo"
+  },
+  {
+   "desde": 19.0,
+   "hasta": 19.0,
+   "texto": "SEGUIDO",
+   "zona": "abajo"
+  },
+  {
+   "desde": 19.5,
+   "hasta": 19.5,
+   "texto": "QUE",
+   "zona": "abajo"
+  },
+  {
+   "desde": 20.0,
+   "hasta": 20.0,
+   "texto": "PASAS",
+   "zona": "abajo"
+  },
+  {
+   "desde": 20.5,
+   "hasta": 20.5,
+   "texto": "DiA",
+   "zona": "abajo"
+  },
+  {
+   "desde": 21.0,
+   "hasta": 21.0,
+   "texto": "DEL",
+   "zona": "abajo"
+  },
+  {
+   "desde": 21.5,
+   "hasta": 21.5,
+   "texto": "TRACTOR",
+   "zona": "abajo"
+  },
+  {
+   "desde": 22.5,
+   "hasta": 23.0,
+   "texto": "INTELIGENTE",
+   "zona": "abajo"
+  },
+  {
+   "desde": 23.5,
+   "hasta": 23.5,
+   "texto": "LA",
+   "zona": "abajo"
+  },
+  {
+   "desde": 24.5,
+   "hasta": 24.5,
+   "texto": "QUE",
+   "zona": "abajo"
+  },
+  {
+   "desde": 25.0,
+   "hasta": 25.0,
+   "texto": "UN",
+   "zona": "abajo"
+  },
+  {
+   "desde": 26.0,
+   "hasta": 26.0,
+   "texto": "BARRE",
+   "zona": "abajo"
+  },
+  {
+   "desde": 26.5,
+   "hasta": 27.0,
+   "texto": "PASILLO",
+   "zona": "abajo"
+  },
+  {
+   "desde": 27.5,
+   "hasta": 27.5,
+   "texto": "ESE",
+   "zona": "abajo"
+  },
+  {
+   "desde": 28.0,
+   "hasta": 28.5,
+   "texto": "SCRAPER / SCRAPER",
+   "zona": "centro"
+  },
+  {
+   "desde": 29.0,
+   "hasta": 29.0,
+   "texto": "TODA",
+   "zona": "abajo"
+  },
+  {
+   "desde": 29.5,
+   "hasta": 29.5,
+   "texto": "MIERDA",
+   "zona": "abajo"
+  },
+  {
+   "desde": 30.0,
+   "hasta": 30.5,
+   "texto": "AMONTONADA",
+   "zona": "abajo"
+  },
+  {
+   "desde": 31.0,
+   "hasta": 31.0,
+   "texto": "DEL",
+   "zona": "abajo"
+  },
+  {
+   "desde": 31.5,
+   "hasta": 32.0,
+   "texto": "PASILLO",
+   "zona": "abajo"
+  },
+  {
+   "desde": 32.5,
+   "hasta": 33.0,
+   "texto": "INTELIGENTE",
+   "zona": "abajo"
+  },
+  {
+   "desde": 33.5,
+   "hasta": 33.5,
+   "texto": "HACES",
+   "zona": "abajo"
+  },
+  {
+   "desde": 34.0,
+   "hasta": 34.0,
+   "texto": "PALA",
+   "zona": "abajo"
+  },
+  {
+   "desde": 34.5,
+   "hasta": 34.5,
+   "texto": "EMPUJE",
+   "zona": "abajo"
+  },
+  {
+   "desde": 35.0,
+   "hasta": 35.0,
+   "texto": "CANAL",
+   "zona": "abajo"
+  },
+  {
+   "desde": 35.5,
+   "hasta": 35.5,
+   "texto": "LLEVA",
+   "zona": "abajo"
+  },
+  {
+   "desde": 36.0,
+   "hasta": 36.0,
+   "texto": "UN",
+   "zona": "abajo"
+  },
+  {
+   "desde": 36.5,
+   "hasta": 37.0,
+   "texto": "GRANDE",
+   "zona": "abajo"
+  },
+  {
+   "desde": 37.5,
+   "hasta": 37.5,
+   "texto": "Es",
+   "zona": "abajo"
+  },
+  {
+   "desde": 38.0,
+   "hasta": 38.0,
+   "texto": "FOSA DE ESTIERCOL / DE",
+   "zona": "centro"
+  },
+  {
+   "desde": 38.5,
+   "hasta": 38.5,
+   "texto": "FOSA DE ESTIERCOL / ESTIERCOL",
+   "zona": "centro"
+  },
+  {
+   "desde": 39.0,
+   "hasta": 39.0,
+   "texto": "FOSA DEESTIERCOL / ESTIERCOL",
+   "zona": "centro"
+  },
+  {
+   "desde": 39.5,
+   "hasta": 39.5,
+   "texto": "EN",
+   "zona": "abajo"
+  },
+  {
+   "desde": 40.0,
+   "hasta": 40.0,
+   "texto": "ARRIBA",
+   "zona": "abajo"
+  },
+  {
+   "desde": 40.5,
+   "hasta": 40.5,
+   "texto": "FORMA",
+   "zona": "abajo"
+  },
+  {
+   "desde": 41.0,
+   "hasta": 41.0,
+   "texto": "COSTRA",
+   "zona": "abajo"
+  },
+  {
+   "desde": 41.5,
+   "hasta": 41.5,
+   "texto": "DURA",
+   "zona": "abajo"
+  },
+  {
+   "desde": 42.0,
+   "hasta": 42.0,
+   "texto": "ABAJO",
+   "zona": "abajo"
+  },
+  {
+   "desde": 42.5,
+   "hasta": 42.5,
+   "texto": "ASIENTA",
+   "zona": "abajo"
+  },
+  {
+   "desde": 43.0,
+   "hasta": 43.0,
+   "texto": "TODO",
+   "zona": "abajo"
+  },
+  {
+   "desde": 43.5,
+   "hasta": 43.5,
+   "texto": "YA",
+   "zona": "abajo"
+  },
+  {
+   "desde": 44.0,
+   "hasta": 44.0,
+   "texto": "PUEDES",
+   "zona": "abajo"
+  },
+  {
+   "desde": 44.5,
+   "hasta": 44.5,
+   "texto": "SACAR",
+   "zona": "abajo"
+  },
+  {
+   "desde": 45.5,
+   "hasta": 46.0,
+   "texto": "INTELIGENTE",
+   "zona": "abajo"
+  },
+  {
+   "desde": 46.5,
+   "hasta": 46.5,
+   "texto": "PONES",
+   "zona": "abajo"
+  },
+  {
+   "desde": 47.0,
+   "hasta": 47.0,
+   "texto": "ASPAS",
+   "zona": "abajo"
+  },
+  {
+   "desde": 47.5,
+   "hasta": 47.5,
+   "texto": "REVUELVEN",
+   "zona": "abajo"
+  },
+  {
+   "desde": 48.0,
+   "hasta": 48.5,
+   "texto": "PARAR",
+   "zona": "abajo"
+  },
+  {
+   "desde": 49.0,
+   "hasta": 49.0,
+   "texto": "ESE",
+   "zona": "abajo"
+  },
+  {
+   "desde": 49.5,
+   "hasta": 50.0,
+   "texto": "AGITADOR / AGITADOR",
+   "zona": "centro"
+  },
+  {
+   "desde": 50.5,
+   "hasta": 50.5,
+   "texto": "TANOUE",
+   "zona": "abajo"
+  },
+  {
+   "desde": 51.0,
+   "hasta": 51.0,
+   "texto": "SALEN",
+   "zona": "abajo"
+  },
+  {
+   "desde": 51.5,
+   "hasta": 51.5,
+   "texto": "BURBUJAS",
+   "zona": "abajo"
+  },
+  {
+   "desde": 52.0,
+   "hasta": 52.0,
+   "texto": "QUE",
+   "zona": "abajo"
+  },
+  {
+   "desde": 52.5,
+   "hasta": 52.5,
+   "texto": "HORRIBLE",
+   "zona": "abajo"
+  },
+  {
+   "desde": 53.0,
+   "hasta": 53.0,
+   "texto": "SE",
+   "zona": "abajo"
+  },
+  {
+   "desde": 53.5,
+   "hasta": 53.5,
+   "texto": "AL",
+   "zona": "abajo"
+  },
+  {
+   "desde": 54.0,
+   "hasta": 54.0,
+   "texto": "AIRE",
+   "zona": "abajo"
+  },
+  {
+   "desde": 54.5,
+   "hasta": 54.5,
+   "texto": "QUE",
+   "zona": "abajo"
+  },
+  {
+   "desde": 55.0,
+   "hasta": 55.0,
+   "texto": "INTELIGENTE",
+   "zona": "abajo"
+  },
+  {
+   "desde": 55.5,
+   "hasta": 55.5,
+   "texto": "TAPAS",
+   "zona": "abajo"
+  },
+  {
+   "desde": 56.0,
+   "hasta": 56.0,
+   "texto": "TANOUE",
+   "zona": "abajo"
+  },
+  {
+   "desde": 56.5,
+   "hasta": 57.0,
+   "texto": "ADENTRO",
+   "zona": "abajo"
+  },
+  {
+   "desde": 57.5,
+   "hasta": 57.5,
+   "texto": "AIRE",
+   "zona": "abajo"
+  },
+  {
+   "desde": 58.0,
+   "hasta": 58.0,
+   "texto": "UNAS",
+   "zona": "abajo"
+  },
+  {
+   "desde": 58.5,
+   "hasta": 58.5,
+   "texto": "BACTERIAS",
+   "zona": "abajo"
+  },
+  {
+   "desde": 59.0,
+   "hasta": 59.0,
+   "texto": "LA",
+   "zona": "abajo"
+  },
+  {
+   "desde": 60.0,
+   "hasta": 60.0,
+   "texto": "CONVIERTEN",
+   "zona": "abajo"
+  },
+  {
+   "desde": 60.5,
+   "hasta": 60.5,
+   "texto": "GAS",
+   "zona": "abajo"
+  },
+  {
+   "desde": 61.0,
+   "hasta": 61.0,
+   "texto": "ESE",
+   "zona": "abajo"
+  },
+  {
+   "desde": 61.5,
+   "hasta": 61.5,
+   "texto": "EL",
+   "zona": "abajo"
+  },
+  {
+   "desde": 62.0,
+   "hasta": 62.5,
+   "texto": "BIODIGESTOR / BIODIGESTOR",
+   "zona": "centro"
+  },
+  {
+   "desde": 63.0,
+   "hasta": 63.0,
+   "texto": "BIODIGESTOR / MAS",
+   "zona": "centro"
+  },
+  {
+   "desde": 63.5,
+   "hasta": 63.5,
+   "texto": "ES",
+   "zona": "abajo"
+  },
+  {
+   "desde": 64.0,
+   "hasta": 64.0,
+   "texto": "GAS",
+   "zona": "abajo"
+  },
+  {
+   "desde": 64.5,
+   "hasta": 65.0,
+   "texto": "CH4 metano / METANO,",
+   "zona": "centro"
+  },
+  {
+   "desde": 65.5,
+   "hasta": 65.5,
+   "texto": "CH4 metano / MISMO",
+   "zona": "centro"
+  },
+  {
+   "desde": 66.0,
+   "hasta": 66.0,
+   "texto": "CH4 metano / USAS",
+   "zona": "centro"
+  },
+  {
+   "desde": 66.5,
+   "hasta": 67.0,
+   "texto": "CH4 metano / COCINAR",
+   "zona": "centro"
+  },
+  {
+   "desde": 67.5,
+   "hasta": 67.5,
+   "texto": "PERO",
+   "zona": "abajo"
+  },
+  {
+   "desde": 68.0,
+   "hasta": 68.0,
+   "texto": "UN",
+   "zona": "abajo"
+  },
+  {
+   "desde": 68.5,
+   "hasta": 68.5,
+   "texto": "LLENO",
+   "zona": "abajo"
+  },
+  {
+   "desde": 69.0,
+   "hasta": 69.0,
+   "texto": "GAS",
+   "zona": "abajo"
+  },
+  {
+   "desde": 69.5,
+   "hasta": 69.5,
+   "texto": "PAGAS",
+   "zona": "abajo"
+  },
+  {
+   "desde": 70.0,
+   "hasta": 70.0,
+   "texto": "luz / FORTUNA",
+   "zona": "centro"
+  },
+  {
+   "desde": 70.5,
+   "hasta": 70.5,
+   "texto": "luz / LUZ",
+   "zona": "centro"
+  },
+  {
+   "desde": 71.0,
+   "hasta": 71.5,
+   "texto": "luz / ORDENAR",
+   "zona": "centro"
+  },
+  {
+   "desde": 72.0,
+   "hasta": 72.0,
+   "texto": "TU",
+   "zona": "abajo"
+  },
+  {
+   "desde": 72.5,
+   "hasta": 72.5,
+   "texto": "INTELIGENTE",
+   "zona": "abajo"
+  },
+  {
+   "desde": 73.0,
+   "hasta": 73.0,
+   "texto": "QUEMAS",
+   "zona": "abajo"
+  },
+  {
+   "desde": 73.5,
+   "hasta": 73.5,
+   "texto": "ESE",
+   "zona": "abajo"
+  },
+  {
+   "desde": 74.0,
+   "hasta": 74.0,
+   "texto": "UN",
+   "zona": "abajo"
+  },
+  {
+   "desde": 74.5,
+   "hasta": 74.5,
+   "texto": "QUE",
+   "zona": "abajo"
+  },
+  {
+   "desde": 75.0,
+   "hasta": 75.5,
+   "texto": "GENERADOR",
+   "zona": "abajo"
+  },
+  {
+   "desde": 76.0,
+   "hasta": 76.0,
+   "texto": "ESE",
+   "zona": "abajo"
+  },
+  {
+   "desde": 76.5,
+   "hasta": 77.5,
+   "texto": "MOTOGENERADOR / MOTOGENERADOR",
+   "zona": "centro"
+  },
+  {
+   "desde": 78.0,
+   "hasta": 78.0,
+   "texto": "FINAL",
+   "zona": "abajo"
+  },
+  {
+   "desde": 78.5,
+   "hasta": 79.0,
+   "texto": "BIODIGESTOR",
+   "zona": "abajo"
+  },
+  {
+   "desde": 79.5,
+   "hasta": 79.5,
+   "texto": "UN",
+   "zona": "abajo"
+  },
+  {
+   "desde": 80.0,
+   "hasta": 80.0,
+   "texto": "ESPESO",
+   "zona": "abajo"
+  },
+  {
+   "desde": 80.5,
+   "hasta": 80.5,
+   "texto": "YA",
+   "zona": "abajo"
+  },
+  {
+   "desde": 81.0,
+   "hasta": 81.5,
+   "texto": "GAS",
+   "zona": "abajo"
+  },
+  {
+   "desde": 82.0,
+   "hasta": 82.0,
+   "texto": "ERES",
+   "zona": "abajo"
+  },
+  {
+   "desde": 82.5,
+   "hasta": 82.5,
+   "texto": "INTELIGENTE",
+   "zona": "abajo"
+  },
+  {
+   "desde": 83.0,
+   "hasta": 83.0,
+   "texto": "RIEGAS",
+   "zona": "abajo"
+  },
+  {
+   "desde": 83.5,
+   "hasta": 83.5,
+   "texto": "CAMPO",
+   "zona": "abajo"
+  },
+  {
+   "desde": 84.0,
+   "hasta": 84.0,
+   "texto": "POROUE",
+   "zona": "abajo"
+  },
+  {
+   "desde": 84.5,
+   "hasta": 84.5,
+   "texto": "ABONO",
+   "zona": "abajo"
+  },
+  {
+   "desde": 85.0,
+   "hasta": 85.0,
+   "texto": "ESE",
+   "zona": "abajo"
+  },
+  {
+   "desde": 85.5,
+   "hasta": 85.5,
+   "texto": "EL",
+   "zona": "abajo"
+  },
+  {
+   "desde": 86.0,
+   "hasta": 86.0,
+   "texto": "BIOL / BIOL",
+   "zona": "centro"
+  },
+  {
+   "desde": 86.5,
+   "hasta": 86.5,
+   "texto": "BIOL / FELICIDADES",
+   "zona": "centro"
+  },
+  {
+   "desde": 87.0,
+   "hasta": 87.0,
+   "texto": "FELICIDADES",
+   "zona": "abajo"
+  },
+  {
+   "desde": 87.5,
+   "hasta": 87.5,
+   "texto": "CONSTRUISTE",
+   "zona": "abajo"
+  },
+  {
+   "desde": 88.0,
+   "hasta": 88.0,
+   "texto": "UNA",
+   "zona": "abajo"
+  },
+  {
+   "desde": 88.5,
+   "hasta": 88.5,
+   "texto": "PLANTADEBIOGAS / DE",
+   "zona": "centro"
+  },
+  {
+   "desde": 89.0,
+   "hasta": 89.0,
+   "texto": "PLANTA DE BIOGAS / QUE",
+   "zona": "centro"
+  },
+  {
+   "desde": 89.5,
+   "hasta": 89.5,
+   "texto": "PLANTA DEBIOGAS",
+   "zona": "arriba"
+  },
+  {
+   "desde": 90.0,
+   "hasta": 90.0,
+   "texto": "PLANTA DEBIOGAS / DE.",
+   "zona": "centro"
+  },
+  {
+   "desde": 90.5,
+   "hasta": 90.5,
+   "texto": "PLANTA DEBIOGAS / VACAS",
+   "zona": "centro"
+  },
+  {
+   "desde": 91.0,
+   "hasta": 91.0,
+   "texto": "PLANTA DEBIOGAS / PARA",
+   "zona": "centro"
+  },
+  {
+   "desde": 91.5,
+   "hasta": 91.5,
+   "texto": "PLANTA DE BIOGAS / DE",
+   "zona": "centro"
+  },
+  {
+   "desde": 92.0,
+   "hasta": 92.5,
+   "texto": "+100 casas / CASAS",
+   "zona": "centro"
+  },
+  {
+   "desde": 93.0,
+   "hasta": 93.0,
+   "texto": "+100 casas / MANDASELO",
+   "zona": "centro"
+  },
+  {
+   "desde": 93.5,
+   "hasta": 93.5,
+   "texto": "+100 casas / QUIEN",
+   "zona": "centro"
+  },
+  {
+   "desde": 94.0,
+   "hasta": 94.0,
+   "texto": "+100 casas / LA",
+   "zona": "centro"
+  },
+  {
+   "desde": 94.5,
+   "hasta": 94.5,
+   "texto": "+100 casas / NO",
+   "zona": "centro"
+  },
+  {
+   "desde": 95.0,
+   "hasta": 95.0,
+   "texto": "+100 casas / PARA",
+   "zona": "centro"
+  },
+  {
+   "desde": 95.5,
+   "hasta": 95.5,
+   "texto": "+100 casas / NADA",
+   "zona": "centro"
+  },
+  {
+   "desde": 96.0,
+   "hasta": 96.0,
+   "texto": "+100 casas",
+   "zona": "arriba"
+  }
+ ],
+ "primer_texto_s": 0.0,
+ "texto_gancho": "VACA | UNOS | 50 kg al dia / CINCUENTA | 50 kg al dia / DE | 50 kg al dia / MIERDA | 50 kg al dia / DIA",
+ "palabras_texto_gancho": 22,
+ "pct_tiempo_con_texto": 97,
+ "habla": {
+  "hay_voz": true,
+  "primera_palabra_s": 0.0,
+  "palabras": 322,
+  "palabras_por_seg": 3.35,
+  "palabras_por_seg_hablando": 3.94,
+  "palabras_primeros_3s": 10,
+  "frase_primeros_3s": "Una vaca caga unos 50 kilos de mierda por día."
+ },
+ "volumen": {
+  "integrado_lufs": -14.1,
+  "por_segundo": [
+   -45.1,
+   -13.3,
+   -15.3,
+   -18.9,
+   -14.0,
+   -18.0,
+   -12.9,
+   -13.5,
+   -19.0,
+   -12.9,
+   -16.8,
+   -14.0,
+   -14.6,
+   -13.7,
+   -14.1,
+   -15.4,
+   -18.5,
+   -16.3,
+   -22.9,
+   -14.3,
+   -14.1,
+   -14.7,
+   -14.7,
+   -14.1,
+   -13.4,
+   -14.4,
+   -13.6,
+   -19.0,
+   -19.5,
+   -13.6,
+   -13.8,
+   -16.9,
+   -15.8,
+   -15.3,
+   -13.1,
+   -13.7,
+   -14.3,
+   -19.5,
+   -14.9,
+   -30.1,
+   -13.7,
+   -15.2,
+   -17.6,
+   -15.5,
+   -14.9,
+   -16.2,
+   -13.2,
+   -13.9,
+   -16.6,
+   -13.6,
+   -18.4,
+   -13.4,
+   -13.2,
+   -13.9,
+   -16.9,
+   -13.6,
+   -15.7,
+   -14.8,
+   -15.1,
+   -12.6,
+   -14.5,
+   -16.1,
+   -17.9,
+   -13.4,
+   -13.8,
+   -16.6,
+   -14.7,
+   -19.9,
+   -13.5,
+   -14.4,
+   -13.8,
+   -15.9,
+   -14.3,
+   -14.8,
+   -13.4,
+   -14.5,
+   -13.8,
+   -17.5,
+   -12.7,
+   -13.8,
+   -14.3,
+   -16.7,
+   -13.0,
+   -13.8,
+   -14.0,
+   -15.0,
+   -21.0,
+   -16.5,
+   -13.0,
+   -13.8,
+   -14.0,
+   -13.5,
+   -23.8,
+   -17.5,
+   -13.8,
+   -19.8,
+   -96.0
+  ],
+  "silencios": [
+   {
+    "desde": 17.7,
+    "hasta": 18.2
+   },
+   {
+    "desde": 28.6,
+    "hasta": 29.0
+   },
+   {
+    "desde": 39.0,
+    "hasta": 39.5
+   },
+   {
+    "desde": 62.6,
+    "hasta": 63.0
+   },
+   {
+    "desde": 86.2,
+    "hasta": 86.6
+   },
+   {
+    "desde": 92.6,
+    "hasta": 93.1
+   },
+   {
+    "desde": 95.7,
+    "hasta": 96.7
+   }
+  ]
+ }
+}

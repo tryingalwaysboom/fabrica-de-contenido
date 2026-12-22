@@ -1,0 +1,262 @@
+{
+ "id": "vmxy0nevz7",
+ "url": "https://vm.tiktok.com/YGWntKc9j/",
+ "tiktok_id": "7708082792520748306",
+ "titulo": "¿Por qué quieren revivir al mamut y no al mastodonte? 🦣 Se parecen muchísimo, pero ni siquiera son de la misma familia. El mamut tiene un primo vivo c",
+ "cuenta": "@dateunshortxtra",
+ "duracion": 105.0,
+ "ancho": 1080,
+ "alto": 1920,
+ "frames": 350,
+ "paso": 0.3,
+ "hojas": [
+  {
+   "file": "hoja-01.jpg",
+   "desde": 0.0,
+   "hasta": 4.5
+  },
+  {
+   "file": "hoja-02.jpg",
+   "desde": 4.8,
+   "hasta": 9.3
+  },
+  {
+   "file": "hoja-03.jpg",
+   "desde": 9.6,
+   "hasta": 14.1
+  },
+  {
+   "file": "hoja-04.jpg",
+   "desde": 14.4,
+   "hasta": 18.9
+  },
+  {
+   "file": "hoja-05.jpg",
+   "desde": 19.2,
+   "hasta": 23.7
+  },
+  {
+   "file": "hoja-06.jpg",
+   "desde": 24.0,
+   "hasta": 28.5
+  },
+  {
+   "file": "hoja-07.jpg",
+   "desde": 28.8,
+   "hasta": 33.3
+  },
+  {
+   "file": "hoja-08.jpg",
+   "desde": 33.6,
+   "hasta": 38.1
+  },
+  {
+   "file": "hoja-09.jpg",
+   "desde": 38.4,
+   "hasta": 42.9
+  },
+  {
+   "file": "hoja-10.jpg",
+   "desde": 43.2,
+   "hasta": 47.7
+  },
+  {
+   "file": "hoja-11.jpg",
+   "desde": 48.0,
+   "hasta": 52.5
+  },
+  {
+   "file": "hoja-12.jpg",
+   "desde": 52.8,
+   "hasta": 57.3
+  },
+  {
+   "file": "hoja-13.jpg",
+   "desde": 57.6,
+   "hasta": 62.1
+  },
+  {
+   "file": "hoja-14.jpg",
+   "desde": 62.4,
+   "hasta": 66.9
+  },
+  {
+   "file": "hoja-15.jpg",
+   "desde": 67.2,
+   "hasta": 71.7
+  },
+  {
+   "file": "hoja-16.jpg",
+   "desde": 72.0,
+   "hasta": 76.5
+  },
+  {
+   "file": "hoja-17.jpg",
+   "desde": 76.8,
+   "hasta": 81.3
+  },
+  {
+   "file": "hoja-18.jpg",
+   "desde": 81.6,
+   "hasta": 86.1
+  },
+  {
+   "file": "hoja-19.jpg",
+   "desde": 86.4,
+   "hasta": 90.9
+  },
+  {
+   "file": "hoja-20.jpg",
+   "desde": 91.2,
+   "hasta": 95.7
+  },
+  {
+   "file": "hoja-21.jpg",
+   "desde": 96.0,
+   "hasta": 100.5
+  },
+  {
+   "file": "hoja-22.jpg",
+   "desde": 100.8,
+   "hasta": 104.7
+  }
+ ],
+ "portada": "portada.jpg",
+ "m": {
+  "vistas": 6700000,
+  "likes": 670900,
+  "coment": 2057,
+  "compart": 16900,
+  "guard": 48903
+ },
+ "audio": {
+  "url": "https://vm.tiktok.com/YGWntKc9j/",
+  "idioma": "es",
+  "modelo": "small",
+  "texto": "¿Por qué los científicos quieren revivir al mamut pero nadie quiere revivir al mastodonte? Si se ven casi iguales, gigantes, con trompa y con colmillos enormes, pero ni siquiera son de la misma familia. Para revivir un animal, necesitas su ADN, el manual de instrucciones que lleva cada célula. Y cuando un animal muere, ese manual se empieza a pudrir, como un libro olvidado bajo la lluvia. El mamut tuvo suerte, vivía en el norte helado, y muchos quedaron congelados, como carne en el congelador. Ahí, su ADN aguantó más de un millón de años. El mastodonte vivía en bosques más cálidos, por toda Norteamérica, hasta México. Sin hielo que los guardara, a casi todos se les pudrió el ADN. Pero ese ni siquiera es el problema más grande. Los científicos no crean un animal desde cero, le cambian el ADN a su pariente vivo más cercano, pieza por pieza. Para el mamut, ese pariente es el elefante asiático. Comparten el 99,6% de su ADN. Se separaron hace unos 6 millones de años, casi lo mismo que tú y un chimpanzee. Basta con cambiarle al elefante unos cuantos genes, el pelo, la grasa, el aguante al frío. Pero el mastodonte se separó de los elefantes hace unos 25 millones de años. Esto es como querer hacer un humano empezando por un macaco. Habría que rehacer al elefante casi entero, y luego, una elefanta tendría que cargarlo 22 meses sin saber si lo aceptaría. Así que el mastodonte no es un primo del mamut. Es una familia entera que se apagó, sin dejar a nadie vivo que pueda traerla de vuelta. Por eso, la próxima vez que veas sus huesos en un museo, pregúntate.",
+  "segmentos": [
+   {
+    "inicio": 0.0,
+    "fin": 5.2,
+    "texto": "¿Por qué los científicos quieren revivir al mamut pero nadie quiere revivir al mastodonte?"
+   },
+   {
+    "inicio": 5.2,
+    "fin": 11.0,
+    "texto": "Si se ven casi iguales, gigantes, con trompa y con colmillos enormes, pero ni siquiera son"
+   },
+   {
+    "inicio": 11.0,
+    "fin": 12.9,
+    "texto": "de la misma familia."
+   },
+   {
+    "inicio": 12.9,
+    "fin": 19.0,
+    "texto": "Para revivir un animal, necesitas su ADN, el manual de instrucciones que lleva cada célula."
+   },
+   {
+    "inicio": 19.0,
+    "fin": 25.1,
+    "texto": "Y cuando un animal muere, ese manual se empieza a pudrir, como un libro olvidado bajo la lluvia."
+   },
+   {
+    "inicio": 25.1,
+    "fin": 30.7,
+    "texto": "El mamut tuvo suerte, vivía en el norte helado, y muchos quedaron congelados, como carne en"
+   },
+   {
+    "inicio": 30.7,
+    "fin": 31.7,
+    "texto": "el congelador."
+   },
+   {
+    "inicio": 31.7,
+    "fin": 36.0,
+    "texto": "Ahí, su ADN aguantó más de un millón de años."
+   },
+   {
+    "inicio": 36.0,
+    "fin": 41.2,
+    "texto": "El mastodonte vivía en bosques más cálidos, por toda Norteamérica, hasta México."
+   },
+   {
+    "inicio": 41.2,
+    "fin": 45.4,
+    "texto": "Sin hielo que los guardara, a casi todos se les pudrió el ADN."
+   },
+   {
+    "inicio": 45.4,
+    "fin": 48.2,
+    "texto": "Pero ese ni siquiera es el problema más grande."
+   },
+   {
+    "inicio": 48.2,
+    "fin": 53.0,
+    "texto": "Los científicos no crean un animal desde cero, le cambian el ADN a su pariente vivo"
+   },
+   {
+    "inicio": 53.0,
+    "fin": 55.9,
+    "texto": "más cercano, pieza por pieza."
+   },
+   {
+    "inicio": 55.9,
+    "fin": 59.3,
+    "texto": "Para el mamut, ese pariente es el elefante asiático."
+   },
+   {
+    "inicio": 59.3,
+    "fin": 63.3,
+    "texto": "Comparten el 99,6% de su ADN."
+   },
+   {
+    "inicio": 63.3,
+    "fin": 68.3,
+    "texto": "Se separaron hace unos 6 millones de años, casi lo mismo que tú y un chimpanzee."
+   },
+   {
+    "inicio": 68.3,
+    "fin": 74.2,
+    "texto": "Basta con cambiarle al elefante unos cuantos genes, el pelo, la grasa, el aguante al frío."
+   },
+   {
+    "inicio": 74.2,
+    "fin": 79.6,
+    "texto": "Pero el mastodonte se separó de los elefantes hace unos 25 millones de años."
+   },
+   {
+    "inicio": 79.6,
+    "fin": 83.4,
+    "texto": "Esto es como querer hacer un humano empezando por un macaco."
+   },
+   {
+    "inicio": 83.4,
+    "fin": 88.6,
+    "texto": "Habría que rehacer al elefante casi entero, y luego, una elefanta tendría que cargarlo"
+   },
+   {
+    "inicio": 88.6,
+    "fin": 91.8,
+    "texto": "22 meses sin saber si lo aceptaría."
+   },
+   {
+    "inicio": 91.8,
+    "fin": 94.6,
+    "texto": "Así que el mastodonte no es un primo del mamut."
+   },
+   {
+    "inicio": 94.6,
+    "fin": 100.2,
+    "texto": "Es una familia entera que se apagó, sin dejar a nadie vivo que pueda traerla de vuelta."
+   },
+   {
+    "inicio": 100.2,
+    "fin": 104.0,
+    "texto": "Por eso, la próxima vez que veas sus huesos en un museo, pregúntate."
+   }
+  ],
+  "descripcion": "¿Por qué quieren revivir al mamut y no al mastodonte? 🦣 Se parecen muchísimo, pero ni siquiera son de la misma familia. El mamut tiene un primo vivo casi idéntico; el mastodonte se separó de los elefantes hace unos 25 millones de años. Mándaselo a ese amigo que cree que el mamut y el mastodonte son lo mismo. ¿Tú revivirías a alguno de los dos? Te leo en los comentarios. #mastodonte #mamut #desextincion #ciencia #paleontologia ",
+  "musica": "nhạc nền - Plennus – Plennus"
+ }
+}

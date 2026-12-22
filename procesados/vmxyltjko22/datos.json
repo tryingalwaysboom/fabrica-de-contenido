@@ -1,0 +1,805 @@
+{
+ "id": "vmxyltjko22",
+ "url": "https://vm.tiktok.com/YGWnnfRXc/",
+ "tiktok_id": "7546403359327063318",
+ "titulo": "Pequeños gestos que exponen emociones profundas #psicologiaoscura #datospsicologicos #emociones #reflexion #fabulosamente",
+ "cuenta": "@fabuloso01",
+ "duracion": 65.0,
+ "ancho": 576,
+ "alto": 1024,
+ "frames": 218,
+ "paso": 0.3,
+ "hojas": [
+  {
+   "file": "hoja-01.jpg",
+   "desde": 0.0,
+   "hasta": 4.5
+  },
+  {
+   "file": "hoja-02.jpg",
+   "desde": 4.8,
+   "hasta": 9.3
+  },
+  {
+   "file": "hoja-03.jpg",
+   "desde": 9.6,
+   "hasta": 14.1
+  },
+  {
+   "file": "hoja-04.jpg",
+   "desde": 14.4,
+   "hasta": 18.9
+  },
+  {
+   "file": "hoja-05.jpg",
+   "desde": 19.2,
+   "hasta": 23.7
+  },
+  {
+   "file": "hoja-06.jpg",
+   "desde": 24.0,
+   "hasta": 28.5
+  },
+  {
+   "file": "hoja-07.jpg",
+   "desde": 28.8,
+   "hasta": 33.3
+  },
+  {
+   "file": "hoja-08.jpg",
+   "desde": 33.6,
+   "hasta": 38.1
+  },
+  {
+   "file": "hoja-09.jpg",
+   "desde": 38.4,
+   "hasta": 42.9
+  },
+  {
+   "file": "hoja-10.jpg",
+   "desde": 43.2,
+   "hasta": 47.7
+  },
+  {
+   "file": "hoja-11.jpg",
+   "desde": 48.0,
+   "hasta": 52.5
+  },
+  {
+   "file": "hoja-12.jpg",
+   "desde": 52.8,
+   "hasta": 57.3
+  },
+  {
+   "file": "hoja-13.jpg",
+   "desde": 57.6,
+   "hasta": 62.1
+  },
+  {
+   "file": "hoja-14.jpg",
+   "desde": 62.4,
+   "hasta": 65.1
+  }
+ ],
+ "portada": "portada.jpg",
+ "medidas": {
+  "cortes": [
+   1.3,
+   3.57,
+   5.33,
+   17.4,
+   22.27,
+   31.57,
+   41.87,
+   44.43,
+   50.07,
+   56.57,
+   62.37
+  ],
+  "n_cortes": 11,
+  "primer_corte_s": 1.3,
+  "cortes_por_10s": 1.69,
+  "plano_medio_s": 5.42,
+  "plano_mas_largo_s": 12.07,
+  "texto_pantalla": [
+   {
+    "desde": 0.5,
+    "hasta": 1.0,
+    "texto": "Segun la psicologia...",
+    "zona": "centro"
+   },
+   {
+    "desde": 1.5,
+    "hasta": 1.5,
+    "texto": "hay conductas",
+    "zona": "centro"
+   },
+   {
+    "desde": 2.0,
+    "hasta": 2.5,
+    "texto": "que parecen normales",
+    "zona": "centro"
+   },
+   {
+    "desde": 3.0,
+    "hasta": 3.5,
+    "texto": "pero revelan",
+    "zona": "centro"
+   },
+   {
+    "desde": 4.0,
+    "hasta": 4.0,
+    "texto": "mucho mas",
+    "zona": "centro"
+   },
+   {
+    "desde": 4.5,
+    "hasta": 4.5,
+    "texto": "muestran.",
+    "zona": "centro"
+   },
+   {
+    "desde": 5.5,
+    "hasta": 5.5,
+    "texto": "Uno:",
+    "zona": "centro"
+   },
+   {
+    "desde": 6.5,
+    "hasta": 7.0,
+    "texto": "cuando una persona",
+    "zona": "centro"
+   },
+   {
+    "desde": 7.5,
+    "hasta": 7.5,
+    "texto": "duerme demasiado",
+    "zona": "centro"
+   },
+   {
+    "desde": 8.0,
+    "hasta": 8.0,
+    "texto": "no siempre",
+    "zona": "centro"
+   },
+   {
+    "desde": 8.5,
+    "hasta": 9.0,
+    "texto": "es cansancio",
+    "zona": "centro"
+   },
+   {
+    "desde": 9.5,
+    "hasta": 10.0,
+    "texto": "muchas veces",
+    "zona": "centro"
+   },
+   {
+    "desde": 10.5,
+    "hasta": 10.5,
+    "texto": "es tristeza",
+    "zona": "centro"
+   },
+   {
+    "desde": 11.0,
+    "hasta": 11.0,
+    "texto": "acumulada",
+    "zona": "centro"
+   },
+   {
+    "desde": 11.5,
+    "hasta": 11.5,
+    "texto": "que se traduce",
+    "zona": "centro"
+   },
+   {
+    "desde": 12.0,
+    "hasta": 12.5,
+    "texto": "en necesidad",
+    "zona": "centro"
+   },
+   {
+    "desde": 13.0,
+    "hasta": 13.5,
+    "texto": "de desconexi6n.",
+    "zona": "centro"
+   },
+   {
+    "desde": 14.0,
+    "hasta": 14.0,
+    "texto": "Dos",
+    "zona": "centro"
+   },
+   {
+    "desde": 14.5,
+    "hasta": 14.5,
+    "texto": "MVW / WWMW / si alguien",
+    "zona": "centro"
+   },
+   {
+    "desde": 15.0,
+    "hasta": 15.0,
+    "texto": "si alguien,",
+    "zona": "centro"
+   },
+   {
+    "desde": 15.5,
+    "hasta": 15.5,
+    "texto": "se irrita",
+    "zona": "centro"
+   },
+   {
+    "desde": 16.0,
+    "hasta": 16.0,
+    "texto": "por detalles",
+    "zona": "centro"
+   },
+   {
+    "desde": 16.5,
+    "hasta": 17.0,
+    "texto": "insignificantes",
+    "zona": "centro"
+   },
+   {
+    "desde": 17.5,
+    "hasta": 17.5,
+    "texto": "no es simple",
+    "zona": "centro"
+   },
+   {
+    "desde": 18.0,
+    "hasta": 18.5,
+    "texto": "mal caracter",
+    "zona": "centro"
+   },
+   {
+    "desde": 19.0,
+    "hasta": 19.0,
+    "texto": "en realidad",
+    "zona": "centro"
+   },
+   {
+    "desde": 19.5,
+    "hasta": 20.0,
+    "texto": "esta necesitando",
+    "zona": "centro"
+   },
+   {
+    "desde": 20.5,
+    "hasta": 21.0,
+    "texto": "afecto y seguridad",
+    "zona": "centro"
+   },
+   {
+    "desde": 21.5,
+    "hasta": 21.5,
+    "texto": "emocional.",
+    "zona": "centro"
+   },
+   {
+    "desde": 22.5,
+    "hasta": 22.5,
+    "texto": "Tres",
+    "zona": "centro"
+   },
+   {
+    "desde": 23.0,
+    "hasta": 23.0,
+    "texto": "cuando",
+    "zona": "centro"
+   },
+   {
+    "desde": 23.5,
+    "hasta": 23.5,
+    "texto": "alguien dedica",
+    "zona": "centro"
+   },
+   {
+    "desde": 24.0,
+    "hasta": 24.5,
+    "texto": "su energia",
+    "zona": "centro"
+   },
+   {
+    "desde": 25.0,
+    "hasta": 25.0,
+    "texto": "a hacer felices",
+    "zona": "centro"
+   },
+   {
+    "desde": 25.5,
+    "hasta": 26.0,
+    "texto": "a los demas",
+    "zona": "centro"
+   },
+   {
+    "desde": 26.5,
+    "hasta": 26.5,
+    "texto": "en el fondo",
+    "zona": "centro"
+   },
+   {
+    "desde": 27.0,
+    "hasta": 27.0,
+    "texto": "suele estar",
+    "zona": "centro"
+   },
+   {
+    "desde": 27.5,
+    "hasta": 27.5,
+    "texto": "luchando",
+    "zona": "centro"
+   },
+   {
+    "desde": 28.0,
+    "hasta": 28.5,
+    "texto": "con una soledad",
+    "zona": "centro"
+   },
+   {
+    "desde": 29.0,
+    "hasta": 30.0,
+    "texto": "que intenta ocultar",
+    "zona": "centro"
+   },
+   {
+    "desde": 30.5,
+    "hasta": 31.0,
+    "texto": "Cuatro",
+    "zona": "centro"
+   },
+   {
+    "desde": 31.5,
+    "hasta": 32.5,
+    "texto": "escribe la frase:",
+    "zona": "centro"
+   },
+   {
+    "desde": 33.0,
+    "hasta": 33.0,
+    "texto": "cuando me muera",
+    "zona": "centro"
+   },
+   {
+    "desde": 33.5,
+    "hasta": 33.5,
+    "texto": "iré a...",
+    "zona": "centro"
+   },
+   {
+    "desde": 34.0,
+    "hasta": 34.0,
+    "texto": "y deja",
+    "zona": "centro"
+   },
+   {
+    "desde": 34.5,
+    "hasta": 34.5,
+    "texto": "ydeja",
+    "zona": "centro"
+   },
+   {
+    "desde": 35.0,
+    "hasta": 35.5,
+    "texto": "que el autocorrector",
+    "zona": "centro"
+   },
+   {
+    "desde": 36.0,
+    "hasta": 36.0,
+    "texto": "complete.",
+    "zona": "centro"
+   },
+   {
+    "desde": 36.5,
+    "hasta": 37.5,
+    "texto": "E1 resultado revela",
+    "zona": "centro"
+   },
+   {
+    "desde": 38.0,
+    "hasta": 38.5,
+    "texto": "de manera inconsciente",
+    "zona": "centro"
+   },
+   {
+    "desde": 39.0,
+    "hasta": 39.0,
+    "texto": "1o que mas",
+    "zona": "centro"
+   },
+   {
+    "desde": 39.5,
+    "hasta": 40.0,
+    "texto": "en tu mente.",
+    "zona": "centro"
+   },
+   {
+    "desde": 41.0,
+    "hasta": 41.0,
+    "texto": "Cinco",
+    "zona": "centro"
+   },
+   {
+    "desde": 42.0,
+    "hasta": 42.0,
+    "texto": "las personas",
+    "zona": "centro"
+   },
+   {
+    "desde": 42.5,
+    "hasta": 42.5,
+    "texto": "que rien",
+    "zona": "centro"
+   },
+   {
+    "desde": 43.0,
+    "hasta": 44.0,
+    "texto": "mostrando sus dientes",
+    "zona": "centro"
+   },
+   {
+    "desde": 44.5,
+    "hasta": 44.5,
+    "texto": "suelen proyectar",
+    "zona": "centro"
+   },
+   {
+    "desde": 45.0,
+    "hasta": 45.5,
+    "texto": "mas carisma",
+    "zona": "centro"
+   },
+   {
+    "desde": 46.0,
+    "hasta": 46.0,
+    "texto": "disposici6n",
+    "zona": "centro"
+   },
+   {
+    "desde": 46.5,
+    "hasta": 46.5,
+    "texto": "disposicion",
+    "zona": "centro"
+   },
+   {
+    "desde": 47.0,
+    "hasta": 47.0,
+    "texto": "a la bondad",
+    "zona": "centro"
+   },
+   {
+    "desde": 47.5,
+    "hasta": 48.0,
+    "texto": "porque comunican",
+    "zona": "centro"
+   },
+   {
+    "desde": 48.5,
+    "hasta": 49.5,
+    "texto": "apertura y confianza",
+    "zona": "centro"
+   },
+   {
+    "desde": 50.0,
+    "hasta": 50.0,
+    "texto": "Seis",
+    "zona": "centro"
+   },
+   {
+    "desde": 51.0,
+    "hasta": 51.0,
+    "texto": "cuando",
+    "zona": "centro"
+   },
+   {
+    "desde": 51.5,
+    "hasta": 51.5,
+    "texto": "poco",
+    "zona": "centro"
+   },
+   {
+    "desde": 52.0,
+    "hasta": 52.0,
+    "texto": "pero lo hace",
+    "zona": "centro"
+   },
+   {
+    "desde": 52.5,
+    "hasta": 52.5,
+    "texto": "con/rapidez",
+    "zona": "centro"
+   },
+   {
+    "desde": 53.0,
+    "hasta": 53.0,
+    "texto": "con rapidez",
+    "zona": "centro"
+   },
+   {
+    "desde": 53.5,
+    "hasta": 53.5,
+    "texto": "suele estar",
+    "zona": "centro"
+   },
+   {
+    "desde": 54.0,
+    "hasta": 54.0,
+    "texto": "guardando",
+    "zona": "centro"
+   },
+   {
+    "desde": 54.5,
+    "hasta": 54.5,
+    "texto": "informacion que",
+    "zona": "centro"
+   },
+   {
+    "desde": 55.0,
+    "hasta": 56.0,
+    "texto": "no desea compartir.",
+    "zona": "centro"
+   },
+   {
+    "desde": 56.5,
+    "hasta": 57.0,
+    "texto": "Estos detalles",
+    "zona": "centro"
+   },
+   {
+    "desde": 57.5,
+    "hasta": 58.0,
+    "texto": "no son casuales",
+    "zona": "centro"
+   },
+   {
+    "desde": 59.0,
+    "hasta": 59.0,
+    "texto": "son sefiales",
+    "zona": "centro"
+   },
+   {
+    "desde": 59.5,
+    "hasta": 59.5,
+    "texto": "conductuales",
+    "zona": "centro"
+   },
+   {
+    "desde": 60.0,
+    "hasta": 60.0,
+    "texto": "que el cuerpo",
+    "zona": "centro"
+   },
+   {
+    "desde": 60.5,
+    "hasta": 60.5,
+    "texto": "y la mente",
+    "zona": "centro"
+   },
+   {
+    "desde": 61.0,
+    "hasta": 61.0,
+    "texto": "emiten / om",
+    "zona": "centro"
+   },
+   {
+    "desde": 61.5,
+    "hasta": 62.0,
+    "texto": "sin filtro",
+    "zona": "centro"
+   },
+   {
+    "desde": 62.5,
+    "hasta": 62.5,
+    "texto": "pequehios codigos",
+    "zona": "centro"
+   },
+   {
+    "desde": 63.0,
+    "hasta": 63.0,
+    "texto": "pequefios codigos",
+    "zona": "centro"
+   },
+   {
+    "desde": 63.5,
+    "hasta": 63.5,
+    "texto": "que muestran",
+    "zona": "centro"
+   },
+   {
+    "desde": 64.0,
+    "hasta": 64.0,
+    "texto": "lo que no",
+    "zona": "centro"
+   },
+   {
+    "desde": 64.5,
+    "hasta": 65.0,
+    "texto": "con palabras.",
+    "zona": "centro"
+   }
+  ],
+  "primer_texto_s": 0.5,
+  "texto_gancho": "Segun la psicologia... | hay conductas | que parecen normales",
+  "palabras_texto_gancho": 8,
+  "pct_tiempo_con_texto": 95,
+  "habla": {
+   "hay_voz": true,
+   "primera_palabra_s": 0.0,
+   "palabras": 179,
+   "palabras_por_seg": 2.75,
+   "palabras_por_seg_hablando": 3.28,
+   "palabras_primeros_3s": 8,
+   "frase_primeros_3s": "Según la psicología, hay conductas que parecen normales,"
+  },
+  "volumen": {
+   "integrado_lufs": -13.9,
+   "por_segundo": [
+    -45.0,
+    -13.0,
+    -13.3,
+    -13.0,
+    -15.4,
+    -15.7,
+    -20.0,
+    -12.6,
+    -14.4,
+    -13.0,
+    -11.5,
+    -12.9,
+    -13.2,
+    -15.3,
+    -14.9,
+    -12.2,
+    -13.9,
+    -12.1,
+    -19.9,
+    -16.0,
+    -12.6,
+    -15.0,
+    -19.4,
+    -15.5,
+    -13.7,
+    -15.1,
+    -15.3,
+    -13.2,
+    -13.2,
+    -15.7,
+    -19.8,
+    -17.1,
+    -15.5,
+    -16.1,
+    -14.4,
+    -12.7,
+    -16.1,
+    -13.5,
+    -13.1,
+    -14.4,
+    -17.8,
+    -20.0,
+    -13.9,
+    -14.2,
+    -13.6,
+    -14.0,
+    -14.5,
+    -18.2,
+    -13.6,
+    -16.2,
+    -16.9,
+    -13.8,
+    -14.5,
+    -14.8,
+    -13.0,
+    -13.1,
+    -18.1,
+    -13.6,
+    -16.5,
+    -13.3,
+    -14.2,
+    -14.0,
+    -13.9,
+    -11.6,
+    -13.7,
+    -14.4
+   ],
+   "silencios": []
+  }
+ },
+ "m": {
+  "vistas": 6500000,
+  "likes": 889200,
+  "coment": 19000,
+  "compart": 62400,
+  "guard": 137257
+ },
+ "audio": {
+  "url": "https://vm.tiktok.com/YGWnnfRXc/",
+  "idioma": "es",
+  "modelo": "small",
+  "texto": "Según la psicología, hay conductas que parecen normales, pero revelan mucho más de lo que muestran. 1. Cuando una persona duerme demasiado no siempre es cansancio. Muchas veces es tristeza acumulada que se traduce en necesidad de desconexión. 2. Si alguien se irrita por detalles insignificantes no es simple mal carácter. En realidad está necesitando afecto y seguridad emocional. 3. Cuando alguien dedica su energía a nacer felices a los demás, en el fondo suele estar luchando con una soledad interna que intenta ocultar. 4. Escribe la frase, cuando me muera idea, y deja que el autocorrector complete. El resultado revela de manera inconsciente lo que más circula en tu mente. 5. Las personas que ríen mostrando sus dientes suelen proyectar mascarisma y mayor disposición a la bondad, porque comunican apertura y confianza. 6. Cuando alguien habla poco pero lo hace con rapidez, suele estar guardando información que no desea compartir. Estos detalles no son casuales. Son señales conductuales que el cuerpo y la mente emiten sin filtro. Pequeños códigos que muestran lo que no se dice con palabras.",
+  "segmentos": [
+   {
+    "inicio": 0.0,
+    "fin": 5.0,
+    "texto": "Según la psicología, hay conductas que parecen normales, pero revelan mucho más de lo que muestran."
+   },
+   {
+    "inicio": 5.3,
+    "fin": 9.2,
+    "texto": "1. Cuando una persona duerme demasiado no siempre es cansancio."
+   },
+   {
+    "inicio": 9.7,
+    "fin": 13.5,
+    "texto": "Muchas veces es tristeza acumulada que se traduce en necesidad de desconexión."
+   },
+   {
+    "inicio": 13.9,
+    "fin": 18.5,
+    "texto": "2. Si alguien se irrita por detalles insignificantes no es simple mal carácter."
+   },
+   {
+    "inicio": 18.9,
+    "fin": 21.8,
+    "texto": "En realidad está necesitando afecto y seguridad emocional."
+   },
+   {
+    "inicio": 22.3,
+    "fin": 26.0,
+    "texto": "3. Cuando alguien dedica su energía a nacer felices a los demás,"
+   },
+   {
+    "inicio": 26.0,
+    "fin": 30.2,
+    "texto": "en el fondo suele estar luchando con una soledad interna que intenta ocultar."
+   },
+   {
+    "inicio": 30.9,
+    "fin": 36.1,
+    "texto": "4. Escribe la frase, cuando me muera idea, y deja que el autocorrector complete."
+   },
+   {
+    "inicio": 36.7,
+    "fin": 40.1,
+    "texto": "El resultado revela de manera inconsciente lo que más circula en tu mente."
+   },
+   {
+    "inicio": 40.7,
+    "fin": 47.3,
+    "texto": "5. Las personas que ríen mostrando sus dientes suelen proyectar mascarisma y mayor disposición a la bondad,"
+   },
+   {
+    "inicio": 47.4,
+    "fin": 49.6,
+    "texto": "porque comunican apertura y confianza."
+   },
+   {
+    "inicio": 49.9,
+    "fin": 53.1,
+    "texto": "6. Cuando alguien habla poco pero lo hace con rapidez,"
+   },
+   {
+    "inicio": 53.1,
+    "fin": 56.0,
+    "texto": "suele estar guardando información que no desea compartir."
+   },
+   {
+    "inicio": 56.5,
+    "fin": 58.4,
+    "texto": "Estos detalles no son casuales."
+   },
+   {
+    "inicio": 58.7,
+    "fin": 62.0,
+    "texto": "Son señales conductuales que el cuerpo y la mente emiten sin filtro."
+   },
+   {
+    "inicio": 62.3,
+    "fin": 65.0,
+    "texto": "Pequeños códigos que muestran lo que no se dice con palabras."
+   }
+  ],
+  "descripcion": "Pequeños gestos que exponen emociones profundas #psicologiaoscura #datospsicologicos #emociones #reflexion #fabulosamente ",
+  "musica": "sonido original - Fabulosamente – Fabulosamente"
+ }
+}

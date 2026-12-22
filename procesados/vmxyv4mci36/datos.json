@@ -1,0 +1,1318 @@
+{
+ "id": "vmxyv4mci36",
+ "url": "https://vm.tiktok.com/YGWaDuXXr/",
+ "tiktok_id": "7704793300317850912",
+ "titulo": "Por esto siempre tienes los pies fríos en la cama 🥶 Etiqueta a esa persona que siempre te pone encima los pies congelados 👀",
+ "cuenta": "@nuncateloexplicaron",
+ "duracion": 84.0,
+ "ancho": 1080,
+ "alto": 1920,
+ "frames": 280,
+ "paso": 0.3,
+ "hojas": [
+  {
+   "file": "hoja-01.jpg",
+   "desde": 0.0,
+   "hasta": 4.5
+  },
+  {
+   "file": "hoja-02.jpg",
+   "desde": 4.8,
+   "hasta": 9.3
+  },
+  {
+   "file": "hoja-03.jpg",
+   "desde": 9.6,
+   "hasta": 14.1
+  },
+  {
+   "file": "hoja-04.jpg",
+   "desde": 14.4,
+   "hasta": 18.9
+  },
+  {
+   "file": "hoja-05.jpg",
+   "desde": 19.2,
+   "hasta": 23.7
+  },
+  {
+   "file": "hoja-06.jpg",
+   "desde": 24.0,
+   "hasta": 28.5
+  },
+  {
+   "file": "hoja-07.jpg",
+   "desde": 28.8,
+   "hasta": 33.3
+  },
+  {
+   "file": "hoja-08.jpg",
+   "desde": 33.6,
+   "hasta": 38.1
+  },
+  {
+   "file": "hoja-09.jpg",
+   "desde": 38.4,
+   "hasta": 42.9
+  },
+  {
+   "file": "hoja-10.jpg",
+   "desde": 43.2,
+   "hasta": 47.7
+  },
+  {
+   "file": "hoja-11.jpg",
+   "desde": 48.0,
+   "hasta": 52.5
+  },
+  {
+   "file": "hoja-12.jpg",
+   "desde": 52.8,
+   "hasta": 57.3
+  },
+  {
+   "file": "hoja-13.jpg",
+   "desde": 57.6,
+   "hasta": 62.1
+  },
+  {
+   "file": "hoja-14.jpg",
+   "desde": 62.4,
+   "hasta": 66.9
+  },
+  {
+   "file": "hoja-15.jpg",
+   "desde": 67.2,
+   "hasta": 71.7
+  },
+  {
+   "file": "hoja-16.jpg",
+   "desde": 72.0,
+   "hasta": 76.5
+  },
+  {
+   "file": "hoja-17.jpg",
+   "desde": 76.8,
+   "hasta": 81.3
+  },
+  {
+   "file": "hoja-18.jpg",
+   "desde": 81.6,
+   "hasta": 83.7
+  }
+ ],
+ "portada": "portada.jpg",
+ "medidas": {
+  "cortes": [
+   13.33,
+   16.2,
+   23.4,
+   29.45,
+   34.8,
+   41.2,
+   53.6,
+   71.6
+  ],
+  "n_cortes": 8,
+  "primer_corte_s": 13.33,
+  "cortes_por_10s": 0.95,
+  "plano_medio_s": 9.33,
+  "plano_mas_largo_s": 18.0,
+  "texto_pantalla": [
+   {
+    "desde": 0.0,
+    "hasta": 0.0,
+    "texto": "EPor que",
+    "zona": "arriba"
+   },
+   {
+    "desde": 0.5,
+    "hasta": 0.5,
+    "texto": "Por que tu pareja",
+    "zona": "arriba"
+   },
+   {
+    "desde": 1.0,
+    "hasta": 1.0,
+    "texto": "tiene / 23:12 / 38° / 16°",
+    "zona": "centro"
+   },
+   {
+    "desde": 1.5,
+    "hasta": 1.5,
+    "texto": "tiene los pies / 23:12 / 38° / 16°",
+    "zona": "centro"
+   },
+   {
+    "desde": 2.0,
+    "hasta": 2.0,
+    "texto": "tienelos pies / helados, / 23:12 / 38°",
+    "zona": "arriba"
+   },
+   {
+    "desde": 2.5,
+    "hasta": 2.5,
+    "texto": "lleve / 23:12 / 38° / 23,4C",
+    "zona": "arriba"
+   },
+   {
+    "desde": 3.0,
+    "hasta": 3.0,
+    "texto": "lleve un buen rato / 23:13 / 38° / 23,4°C / 16°",
+    "zona": "centro"
+   },
+   {
+    "desde": 3.5,
+    "hasta": 3.5,
+    "texto": "lleve un buen rato / metida / 23:38 / 38° / 23,4°C 32,2°C / 16°",
+    "zona": "centro"
+   },
+   {
+    "desde": 4.0,
+    "hasta": 4.0,
+    "texto": "la cama? / 00:01 / 38° / 23,4°C 32,2°C / 16°",
+    "zona": "centro"
+   },
+   {
+    "desde": 4.5,
+    "hasta": 4.5,
+    "texto": "la cama? / 00:03 / 38° / 23,4°C 32,2°C / 16°",
+    "zona": "centro"
+   },
+   {
+    "desde": 5.0,
+    "hasta": 5.0,
+    "texto": "No es solo / 00:03 / 38° / 23,4°C 32,2°C / 16°",
+    "zona": "centro"
+   },
+   {
+    "desde": 5.5,
+    "hasta": 6.0,
+    "texto": "No es solo el frio: / 00:03 / 38° / 16°",
+    "zona": "centro"
+   },
+   {
+    "desde": 6.5,
+    "hasta": 6.5,
+    "texto": "pies / 00:03 / 38° / 16°",
+    "zona": "centro"
+   },
+   {
+    "desde": 7.0,
+    "hasta": 7.0,
+    "texto": "pies pueden estar / 00:03 / 38° / 16°",
+    "zona": "centro"
+   },
+   {
+    "desde": 7.5,
+    "hasta": 7.5,
+    "texto": "pies pueden estar / desvelando / 00:03 / 38° / 16°",
+    "zona": "centro"
+   },
+   {
+    "desde": 8.0,
+    "hasta": 8.0,
+    "texto": "algo sobre / 00:03 / 38° / 16°",
+    "zona": "centro"
+   },
+   {
+    "desde": 8.5,
+    "hasta": 9.0,
+    "texto": "algo sobre su / cabeza. / 00:03 / 38° / 16°",
+    "zona": "centro"
+   },
+   {
+    "desde": 9.5,
+    "hasta": 9.5,
+    "texto": "Para / 00:03 / 38° / 16°",
+    "zona": "centro"
+   },
+   {
+    "desde": 10.0,
+    "hasta": 10.0,
+    "texto": "Para dormirte, / 00:03 / 38° / 16°",
+    "zona": "centro"
+   },
+   {
+    "desde": 10.5,
+    "hasta": 10.5,
+    "texto": "Para dormirte,tu / cuerpo / 00:03 / 38° / 37,0°C / 16°",
+    "zona": "centro"
+   },
+   {
+    "desde": 11.0,
+    "hasta": 11.0,
+    "texto": "Para dormirte,tu / cuerpo tiene / 00:03 / 38° / 37,0°C / 16°",
+    "zona": "centro"
+   },
+   {
+    "desde": 11.5,
+    "hasta": 11.5,
+    "texto": "que bajar su / 00:03 / 38° / 37,0C / 16°",
+    "zona": "centro"
+   },
+   {
+    "desde": 12.0,
+    "hasta": 12.0,
+    "texto": "que bajar su / temperatura / 00:03 / 38° / 36,7℃ / 16°",
+    "zona": "centro"
+   },
+   {
+    "desde": 12.5,
+    "hasta": 13.0,
+    "texto": "dentro, / 00:03 / 38° / 36,6℃ / 16°",
+    "zona": "centro"
+   },
+   {
+    "desde": 13.5,
+    "hasta": 13.5,
+    "texto": "dentro, como un / ordenador / 38° / 16°",
+    "zona": "centro"
+   },
+   {
+    "desde": 14.0,
+    "hasta": 14.0,
+    "texto": "se / 38° / 16°",
+    "zona": "centro"
+   },
+   {
+    "desde": 14.5,
+    "hasta": 14.5,
+    "texto": "se enfria / 38° / 16°",
+    "zona": "centro"
+   },
+   {
+    "desde": 15.0,
+    "hasta": 15.5,
+    "texto": "se enfrialantes de / apagarse. / 38° / 16°",
+    "zona": "centro"
+   },
+   {
+    "desde": 16.0,
+    "hasta": 16.0,
+    "texto": "38° / 16°",
+    "zona": "centro"
+   },
+   {
+    "desde": 16.5,
+    "hasta": 16.5,
+    "texto": "ese calor / 38° / 16°",
+    "zona": "centro"
+   },
+   {
+    "desde": 17.0,
+    "hasta": 17.0,
+    "texto": "ese calor lo / suelta / 38 / 16°",
+    "zona": "centro"
+   },
+   {
+    "desde": 17.5,
+    "hasta": 17.5,
+    "texto": "los pies:",
+    "zona": "arriba"
+   },
+   {
+    "desde": 18.0,
+    "hasta": 18.0,
+    "texto": "los pies: / 38°",
+    "zona": "arriba"
+   },
+   {
+    "desde": 18.5,
+    "hasta": 18.5,
+    "texto": "los pies:tienen / 88°",
+    "zona": "arriba"
+   },
+   {
+    "desde": 19.0,
+    "hasta": 19.0,
+    "texto": "compuertas / 89 / 16°",
+    "zona": "centro"
+   },
+   {
+    "desde": 19.5,
+    "hasta": 19.5,
+    "texto": "compuertas que se",
+    "zona": "arriba"
+   },
+   {
+    "desde": 20.0,
+    "hasta": 20.0,
+    "texto": "compuertas que se / abren",
+    "zona": "arriba"
+   },
+   {
+    "desde": 20.5,
+    "hasta": 20.5,
+    "texto": "llenan",
+    "zona": "arriba"
+   },
+   {
+    "desde": 21.0,
+    "hasta": 21.0,
+    "texto": "llenan de sangre",
+    "zona": "arriba"
+   },
+   {
+    "desde": 21.5,
+    "hasta": 21.5,
+    "texto": "llenan de sangre / caliente,",
+    "zona": "arriba"
+   },
+   {
+    "desde": 22.0,
+    "hasta": 22.0,
+    "texto": "como un",
+    "zona": "arriba"
+   },
+   {
+    "desde": 22.5,
+    "hasta": 22.5,
+    "texto": "como unradiador.",
+    "zona": "arriba"
+   },
+   {
+    "desde": 23.0,
+    "hasta": 23.0,
+    "texto": "como unradiador. / 38",
+    "zona": "arriba"
+   },
+   {
+    "desde": 23.5,
+    "hasta": 23.5,
+    "texto": "Por eso, / 38°",
+    "zona": "arriba"
+   },
+   {
+    "desde": 24.0,
+    "hasta": 24.5,
+    "texto": "Por eso,en un / estudio, / 38°",
+    "zona": "arriba"
+   },
+   {
+    "desde": 25.0,
+    "hasta": 25.0,
+    "texto": "que mejor / predecia / 38°",
+    "zona": "arriba"
+   },
+   {
+    "desde": 25.5,
+    "hasta": 25.5,
+    "texto": "que mejor / predecia / 38° / 16° / 27,4° 33,0° 24,0° 30,4",
+    "zona": "centro"
+   },
+   {
+    "desde": 26.0,
+    "hasta": 26.0,
+    "texto": "que mejor / predecia quien se / 38° / 16° / 27,4° 33,0° 24,0° 30,4°",
+    "zona": "centro"
+   },
+   {
+    "desde": 26.5,
+    "hasta": 26.5,
+    "texto": "iba a dormir / 38° / 16° / 27,4° 33,0° 24,0° 30,4°",
+    "zona": "centro"
+   },
+   {
+    "desde": 27.0,
+    "hasta": 27.0,
+    "texto": "iba a dormir rapido / 38° / 16° / 27,4° 33,0° 24,0° 30,4°",
+    "zona": "centro"
+   },
+   {
+    "desde": 27.5,
+    "hasta": 27.5,
+    "texto": "iba a dormir rapido / eran / 16° / 27,4° 33,0° 24,0° 30,4°",
+    "zona": "centro"
+   },
+   {
+    "desde": 28.0,
+    "hasta": 28.0,
+    "texto": "pies / MU / 16° / 27,4° 33,0° 24,0° 30,4°",
+    "zona": "centro"
+   },
+   {
+    "desde": 28.5,
+    "hasta": 29.0,
+    "texto": "pies calientes. / 16° / 27,4° 33,0° 24,0° 30,4°",
+    "zona": "centro"
+   },
+   {
+    "desde": 29.5,
+    "hasta": 29.5,
+    "texto": "Pero esas",
+    "zona": "arriba"
+   },
+   {
+    "desde": 30.0,
+    "hasta": 30.0,
+    "texto": "Pero esas / compuertas",
+    "zona": "arriba"
+   },
+   {
+    "desde": 30.5,
+    "hasta": 30.5,
+    "texto": "conlro",
+    "zona": "arriba"
+   },
+   {
+    "desde": 31.0,
+    "hasta": 31.0,
+    "texto": "controla tu sistema",
+    "zona": "arriba"
+   },
+   {
+    "desde": 31.5,
+    "hasta": 31.5,
+    "texto": "controla tu sistema / de",
+    "zona": "arriba"
+   },
+   {
+    "desde": 32.0,
+    "hasta": 32.0,
+    "texto": "controla tu sistema / de alerta,",
+    "zona": "arriba"
+   },
+   {
+    "desde": 32.5,
+    "hasta": 32.5,
+    "texto": "el mismo",
+    "zona": "arriba"
+   },
+   {
+    "desde": 33.0,
+    "hasta": 33.0,
+    "texto": "el mismo que se / enciende",
+    "zona": "arriba"
+   },
+   {
+    "desde": 33.5,
+    "hasta": 33.5,
+    "texto": "el estres.",
+    "zona": "arriba"
+   },
+   {
+    "desde": 34.0,
+    "hasta": 34.0,
+    "texto": "elestres.",
+    "zona": "arriba"
+   },
+   {
+    "desde": 34.5,
+    "hasta": 34.5,
+    "texto": "En",
+    "zona": "arriba"
+   },
+   {
+    "desde": 35.0,
+    "hasta": 35.0,
+    "texto": "En tension, / 38",
+    "zona": "arriba"
+   },
+   {
+    "desde": 35.5,
+    "hasta": 35.5,
+    "texto": "En tension,tus / nervios / 38",
+    "zona": "arriba"
+   },
+   {
+    "desde": 36.0,
+    "hasta": 36.0,
+    "texto": "sueltan / 38",
+    "zona": "arriba"
+   },
+   {
+    "desde": 36.5,
+    "hasta": 36.5,
+    "texto": "sueltan / noradrenalina, / 38",
+    "zona": "arriba"
+   },
+   {
+    "desde": 37.0,
+    "hasta": 37.0,
+    "texto": "sueltan / noradrenalina,",
+    "zona": "arriba"
+   },
+   {
+    "desde": 37.5,
+    "hasta": 37.5,
+    "texto": "prima / 38°",
+    "zona": "arriba"
+   },
+   {
+    "desde": 38.0,
+    "hasta": 38.5,
+    "texto": "prima de la / adrenalina, / 38°",
+    "zona": "arriba"
+   },
+   {
+    "desde": 39.0,
+    "hasta": 39.0,
+    "texto": "prima de la / adrenalina,ylas / 38°",
+    "zona": "arriba"
+   },
+   {
+    "desde": 39.5,
+    "hasta": 39.5,
+    "texto": "cpmpuertas / 38°",
+    "zona": "arriba"
+   },
+   {
+    "desde": 40.0,
+    "hasta": 40.5,
+    "texto": "compuertas se / cierran. / 38°",
+    "zona": "arriba"
+   },
+   {
+    "desde": 41.0,
+    "hasta": 41.0,
+    "texto": "Es / 38° / 16°",
+    "zona": "centro"
+   },
+   {
+    "desde": 41.5,
+    "hasta": 41.5,
+    "texto": "Es lo mismo que te / 38° / 16°",
+    "zona": "centro"
+   },
+   {
+    "desde": 42.0,
+    "hasta": 42.0,
+    "texto": "blanco / 38° / 16°",
+    "zona": "centro"
+   },
+   {
+    "desde": 42.5,
+    "hasta": 42.5,
+    "texto": "blanco dells susto: / 38° / 16°",
+    "zona": "centro"
+   },
+   {
+    "desde": 43.0,
+    "hasta": 43.0,
+    "texto": "blanco del susto: lla / 38° / 16°",
+    "zona": "centro"
+   },
+   {
+    "desde": 43.5,
+    "hasta": 43.5,
+    "texto": "blanco delsusto: la / sangre / 38° / 16°",
+    "zona": "centro"
+   },
+   {
+    "desde": 44.0,
+    "hasta": 44.0,
+    "texto": "retira / 38° / 16°",
+    "zona": "centro"
+   },
+   {
+    "desde": 44.5,
+    "hasta": 45.0,
+    "texto": "retira de la piel. / 38° / 16°",
+    "zona": "centro"
+   },
+   {
+    "desde": 45.5,
+    "hasta": 45.5,
+    "texto": "Asi que / 00:03 / 38° / 16°",
+    "zona": "centro"
+   },
+   {
+    "desde": 46.0,
+    "hasta": 46.0,
+    "texto": "Asi que si te metes / 00:03 / 38°",
+    "zona": "arriba"
+   },
+   {
+    "desde": 46.5,
+    "hasta": 46.5,
+    "texto": "la cama / 00:03 / 38° / 16°",
+    "zona": "centro"
+   },
+   {
+    "desde": 47.0,
+    "hasta": 47.0,
+    "texto": "la cama con la / cabeza / 00:03 / 38° / 16°",
+    "zona": "centro"
+   },
+   {
+    "desde": 47.5,
+    "hasta": 47.5,
+    "texto": "mil, / 00:03 / 38° / 16°",
+    "zona": "centro"
+   },
+   {
+    "desde": 48.0,
+    "hasta": 48.0,
+    "texto": "mil, los / 00:03 / 38° / 16°",
+    "zona": "centro"
+   },
+   {
+    "desde": 48.5,
+    "hasta": 48.5,
+    "texto": "mil,los pies se / 00:03 / 38° / 16°",
+    "zona": "centro"
+   },
+   {
+    "desde": 49.0,
+    "hasta": 49.0,
+    "texto": "helados, / 00:03 / 38° / 16°",
+    "zona": "centro"
+   },
+   {
+    "desde": 49.5,
+    "hasta": 49.5,
+    "texto": "helados,el / 00:03 / 38° / 16°",
+    "zona": "centro"
+   },
+   {
+    "desde": 50.0,
+    "hasta": 50.0,
+    "texto": "helados,el calor se / 00:03 / 38° / 16°",
+    "zona": "centro"
+   },
+   {
+    "desde": 50.5,
+    "hasta": 50.5,
+    "texto": "atrapado / 00:03 / 38° / 16°",
+    "zona": "centro"
+   },
+   {
+    "desde": 51.0,
+    "hasta": 51.0,
+    "texto": "atrapadoldentro, / 00:03 / 38° / 16°",
+    "zona": "centro"
+   },
+   {
+    "desde": 51.5,
+    "hasta": 51.5,
+    "texto": "atrapadoldentro,y / 00:03 / 38° / 16°",
+    "zona": "centro"
+   },
+   {
+    "desde": 52.0,
+    "hasta": 52.0,
+    "texto": "atrapado dentro,y / sueno / 00:28 / 38° / 16°",
+    "zona": "centro"
+   },
+   {
+    "desde": 52.5,
+    "hasta": 52.5,
+    "texto": "llega. / 02:16 / 38° / 16°",
+    "zona": "centro"
+   },
+   {
+    "desde": 53.0,
+    "hasta": 53.0,
+    "texto": "llega / 02:41 / 38° / 16°",
+    "zona": "centro"
+   },
+   {
+    "desde": 53.5,
+    "hasta": 53.5,
+    "texto": "De hecho, / Pies calientes",
+    "zona": "arriba"
+   },
+   {
+    "desde": 54.0,
+    "hasta": 54.0,
+    "texto": "De hecho, a quien / Pies calientes",
+    "zona": "arriba"
+   },
+   {
+    "desde": 54.5,
+    "hasta": 54.5,
+    "texto": "De hecho, a quien / tiene manos / Pies calientes / Manos y pies frios",
+    "zona": "arriba"
+   },
+   {
+    "desde": 55.0,
+    "hasta": 55.0,
+    "texto": "y pies / Pies calientes / Manos y pies frios",
+    "zona": "centro"
+   },
+   {
+    "desde": 55.5,
+    "hasta": 55.5,
+    "texto": "y pies frios / Pies calientes / Manos y pies frios",
+    "zona": "centro"
+   },
+   {
+    "desde": 56.0,
+    "hasta": 56.0,
+    "texto": "y pies frios le / cuesta / Pies calientes / Manos y pies frios",
+    "zona": "arriba"
+   },
+   {
+    "desde": 56.5,
+    "hasta": 56.5,
+    "texto": "dormirse / Pies calientes / Manos y pies frios",
+    "zona": "centro"
+   },
+   {
+    "desde": 57.0,
+    "hasta": 57.0,
+    "texto": "dormirse casi el / Pies calientes / Manos y pies frios",
+    "zona": "centro"
+   },
+   {
+    "desde": 57.5,
+    "hasta": 57.5,
+    "texto": "dormirse casi el / doblede / Pies calientes / Manos y pies frios",
+    "zona": "arriba"
+   },
+   {
+    "desde": 58.0,
+    "hasta": 58.5,
+    "texto": "veces. / Pies calientes / Manos y pies frios x2",
+    "zona": "centro"
+   },
+   {
+    "desde": 59.0,
+    "hasta": 59.0,
+    "texto": "Ojo,",
+    "zona": "arriba"
+   },
+   {
+    "desde": 59.5,
+    "hasta": 59.5,
+    "texto": "Ojo, no siempre",
+    "zona": "arriba"
+   },
+   {
+    "desde": 60.0,
+    "hasta": 60.0,
+    "texto": "Ojo,no siempre es / estres:",
+    "zona": "arriba"
+   },
+   {
+    "desde": 60.5,
+    "hasta": 60.5,
+    "texto": "Ojo, no siempre es / estres:",
+    "zona": "arriba"
+   },
+   {
+    "desde": 61.0,
+    "hasta": 61.0,
+    "texto": "tambien cuenta",
+    "zona": "arriba"
+   },
+   {
+    "desde": 61.5,
+    "hasta": 61.5,
+    "texto": "tambien cuenta el / frio, / 21°℃",
+    "zona": "arriba"
+   },
+   {
+    "desde": 62.0,
+    "hasta": 62.0,
+    "texto": "tambien cuenta el / frio, la / 17°℃",
+    "zona": "arriba"
+   },
+   {
+    "desde": 62.5,
+    "hasta": 62.5,
+    "texto": "circulaci6n / 16 °℃",
+    "zona": "arriba"
+   },
+   {
+    "desde": 63.0,
+    "hasta": 63.0,
+    "texto": "circulacion de cada / uno, / 16°℃",
+    "zona": "arriba"
+   },
+   {
+    "desde": 63.5,
+    "hasta": 63.5,
+    "texto": "circulacion de cada / uno, y / 16°℃",
+    "zona": "arriba"
+   },
+   {
+    "desde": 64.0,
+    "hasta": 64.0,
+    "texto": "las mujeres / 16 °℃",
+    "zona": "centro"
+   },
+   {
+    "desde": 64.5,
+    "hasta": 64.5,
+    "texto": "las mujeres les / pasa / 16 ℃ / 12 %",
+    "zona": "centro"
+   },
+   {
+    "desde": 65.0,
+    "hasta": 65.0,
+    "texto": "las mujeres] les / pasa mucho / 16 ℃ / 30 %",
+    "zona": "centro"
+   },
+   {
+    "desde": 65.5,
+    "hasta": 65.5,
+    "texto": "mas. / 16 °℃ / 31 %",
+    "zona": "centro"
+   },
+   {
+    "desde": 66.0,
+    "hasta": 66.0,
+    "texto": "38° / 16°",
+    "zona": "centro"
+   },
+   {
+    "desde": 66.5,
+    "hasta": 66.5,
+    "texto": "Yen un pequeno / erimento, / 38° / 16°",
+    "zona": "centro"
+   },
+   {
+    "desde": 67.0,
+    "hasta": 67.0,
+    "texto": "en un pequeno / experimento, / 38° / 16°",
+    "zona": "centro"
+   },
+   {
+    "desde": 67.5,
+    "hasta": 67.5,
+    "texto": "con / 38° / 16°",
+    "zona": "centro"
+   },
+   {
+    "desde": 68.0,
+    "hasta": 68.0,
+    "texto": "con calcetines / 38° / 169",
+    "zona": "centro"
+   },
+   {
+    "desde": 68.5,
+    "hasta": 68.5,
+    "texto": "con calcetinesla / gente",
+    "zona": "arriba"
+   },
+   {
+    "desde": 69.0,
+    "hasta": 69.0,
+    "texto": "dormia",
+    "zona": "arriba"
+   },
+   {
+    "desde": 69.5,
+    "hasta": 69.5,
+    "texto": "dormia unos",
+    "zona": "arriba"
+   },
+   {
+    "desde": 70.0,
+    "hasta": 70.0,
+    "texto": "dormia unos siete / minutos / min",
+    "zona": "arriba"
+   },
+   {
+    "desde": 70.5,
+    "hasta": 71.0,
+    "texto": "antes. / min",
+    "zona": "arriba"
+   },
+   {
+    "desde": 71.5,
+    "hasta": 71.5,
+    "texto": "Asi que / 00:47 / 38° / 16°",
+    "zona": "centro"
+   },
+   {
+    "desde": 72.0,
+    "hasta": 72.0,
+    "texto": "Asi que cuando te / 00:47 / 38° / 16°",
+    "zona": "centro"
+   },
+   {
+    "desde": 72.5,
+    "hasta": 72.5,
+    "texto": "Asi que cuando te / planta / 00:47 / 38° / 16°",
+    "zona": "centro"
+   },
+   {
+    "desde": 73.0,
+    "hasta": 73.0,
+    "texto": "pies helados / 00:47 / 38° / 16°",
+    "zona": "centro"
+   },
+   {
+    "desde": 73.5,
+    "hasta": 73.5,
+    "texto": "pies helados / encima, / 00:47 / 38° / 16°",
+    "zona": "centro"
+   },
+   {
+    "desde": 74.0,
+    "hasta": 74.0,
+    "texto": "pies helados / encima,no / 00:47 / 38° / 16°",
+    "zona": "centro"
+   },
+   {
+    "desde": 74.5,
+    "hasta": 75.0,
+    "texto": "esta fastidiando: / 00:47 / 38° / 16°",
+    "zona": "centro"
+   },
+   {
+    "desde": 75.5,
+    "hasta": 75.5,
+    "texto": "esta fastidiando:te / esta / 00:47 / 38° / 16°",
+    "zona": "centro"
+   },
+   {
+    "desde": 76.0,
+    "hasta": 76.0,
+    "texto": "usando de / 00:47 / 38° / 16°",
+    "zona": "centro"
+   },
+   {
+    "desde": 76.5,
+    "hasta": 76.5,
+    "texto": "usando de calcetin / 00:47 / 38° / 16°",
+    "zona": "centro"
+   },
+   {
+    "desde": 77.0,
+    "hasta": 77.0,
+    "texto": "usando de calcetin / para poder / 00:47 / 38° / 16°",
+    "zona": "centro"
+   },
+   {
+    "desde": 77.5,
+    "hasta": 78.0,
+    "texto": "dormirse. / 00:47 / 38° / 16°",
+    "zona": "centro"
+   },
+   {
+    "desde": 78.5,
+    "hasta": 78.5,
+    "texto": "Enviaselo / 00:47 / 38° / 16°",
+    "zona": "centro"
+   },
+   {
+    "desde": 79.0,
+    "hasta": 79.0,
+    "texto": "Enviaselo a quien / 00:47 / 38°",
+    "zona": "arriba"
+   },
+   {
+    "desde": 79.5,
+    "hasta": 79.5,
+    "texto": "Enviaseloa quien / te poneilos / 00:47 / 38°",
+    "zona": "arriba"
+   },
+   {
+    "desde": 80.0,
+    "hasta": 80.0,
+    "texto": "pies congelados / 00:47 / 38° / 16°",
+    "zona": "centro"
+   },
+   {
+    "desde": 80.5,
+    "hasta": 80.5,
+    "texto": "pies congelados / encima / 00:47 / 38° / 16°",
+    "zona": "centro"
+   },
+   {
+    "desde": 81.0,
+    "hasta": 81.0,
+    "texto": "pies congelados / encima justo / 00:47 / 38° / 16°",
+    "zona": "centro"
+   },
+   {
+    "desde": 81.5,
+    "hasta": 81.5,
+    "texto": "cuando te / 00:47 / 38° / 16°",
+    "zona": "centro"
+   },
+   {
+    "desde": 82.0,
+    "hasta": 82.0,
+    "texto": "cuando te estabas / quedando / 00:47 / 389 / 16°",
+    "zona": "centro"
+   },
+   {
+    "desde": 82.5,
+    "hasta": 82.5,
+    "texto": "dormido. / 00:47 / 38° / 16°",
+    "zona": "centro"
+   },
+   {
+    "desde": 83.0,
+    "hasta": 83.5,
+    "texto": "dormido.",
+    "zona": "arriba"
+   }
+  ],
+  "primer_texto_s": 0.0,
+  "texto_gancho": "EPor que | Por que tu pareja | tiene / 23:12 / 38° / 16° | tiene los pies / 23:12 / 38° / 16° | tienelos pies / helados, / 23:12 / 38° | lleve / 23:12 / 38° / 23,4C",
+  "palabras_texto_gancho": 25,
+  "pct_tiempo_con_texto": 100,
+  "habla": {
+   "hay_voz": true,
+   "primera_palabra_s": 0.0,
+   "palabras": 262,
+   "palabras_por_seg": 3.12,
+   "palabras_por_seg_hablando": 3.9,
+   "palabras_primeros_3s": 12,
+   "frase_primeros_3s": "¿Por qué tu pareja siempre tiene los pies helados, aunque lleve un"
+  },
+  "volumen": {
+   "integrado_lufs": -21.2,
+   "por_segundo": [
+    -50.6,
+    -19.9,
+    -21.5,
+    -20.6,
+    -36.8,
+    -21.2,
+    -27.8,
+    -19.9,
+    -21.5,
+    -46.3,
+    -21.5,
+    -21.6,
+    -21.7,
+    -26.9,
+    -21.3,
+    -28.7,
+    -24.3,
+    -23.8,
+    -30.5,
+    -20.2,
+    -20.5,
+    -23.5,
+    -23.6,
+    -34.0,
+    -23.0,
+    -22.1,
+    -20.5,
+    -21.9,
+    -28.1,
+    -36.7,
+    -21.8,
+    -22.1,
+    -24.2,
+    -22.6,
+    -37.4,
+    -21.4,
+    -21.0,
+    -24.2,
+    -21.2,
+    -23.0,
+    -32.2,
+    -25.9,
+    -21.3,
+    -26.9,
+    -24.4,
+    -35.2,
+    -21.7,
+    -21.5,
+    -22.1,
+    -27.1,
+    -20.2,
+    -23.5,
+    -24.9,
+    -35.5,
+    -21.8,
+    -21.6,
+    -23.0,
+    -21.6,
+    -39.0,
+    -22.0,
+    -28.0,
+    -21.7,
+    -26.1,
+    -22.5,
+    -20.7,
+    -28.1,
+    -27.0,
+    -24.1,
+    -23.2,
+    -22.4,
+    -26.1,
+    -33.9,
+    -20.5,
+    -20.4,
+    -23.2,
+    -26.8,
+    -21.8,
+    -22.4,
+    -33.7,
+    -17.5,
+    -21.8,
+    -22.9,
+    -21.7,
+    -76.3,
+    -106.8
+   ],
+   "silencios": [
+    {
+     "desde": 4.3,
+     "hasta": 4.8
+    },
+    {
+     "desde": 5.8,
+     "hasta": 6.3
+    },
+    {
+     "desde": 9.0,
+     "hasta": 9.7
+    },
+    {
+     "desde": 15.6,
+     "hasta": 16.2
+    },
+    {
+     "desde": 18.0,
+     "hasta": 18.5
+    },
+    {
+     "desde": 22.7,
+     "hasta": 23.4
+    },
+    {
+     "desde": 28.9,
+     "hasta": 29.5
+    },
+    {
+     "desde": 34.2,
+     "hasta": 34.8
+    },
+    {
+     "desde": 40.6,
+     "hasta": 41.2
+    },
+    {
+     "desde": 44.8,
+     "hasta": 45.5
+    },
+    {
+     "desde": 52.9,
+     "hasta": 53.6
+    },
+    {
+     "desde": 58.2,
+     "hasta": 58.8
+    },
+    {
+     "desde": 60.5,
+     "hasta": 60.9
+    },
+    {
+     "desde": 65.7,
+     "hasta": 66.2
+    },
+    {
+     "desde": 70.9,
+     "hasta": 71.6
+    },
+    {
+     "desde": 77.9,
+     "hasta": 78.5
+    },
+    {
+     "desde": 83.0,
+     "hasta": 84.1
+    }
+   ]
+  }
+ },
+ "m": {
+  "vistas": 7100000,
+  "likes": 213700,
+  "coment": 1205,
+  "compart": 155500,
+  "guard": 37868
+ },
+ "audio": {
+  "url": "https://vm.tiktok.com/YGWaDuXXr/",
+  "idioma": "es",
+  "modelo": "small",
+  "texto": "¿Por qué tu pareja siempre tiene los pies helados, aunque lleve un buen rato metida en la cama? No es solo el frío, sus pies pueden estar desvelando algo sobre su cabeza. Para dormirte, tu cuerpo tiene que bajar su temperatura por dentro, como un ordenador que se enfría antes de apagarse, y ese calor lo suelta por los pies. Tienen unas compuertas que se abren y los llenan de sangre caliente, como un radiador. Por eso, en un estudio, lo que mejor predecía quién se iba a dormir rápido eran unos pies calientes. Pero esas compuertas las controla tu sistema de alerta, el mismo que se enciende con el estrés. En tensión, tus nervios sueltan noradrenalina, la prima de la adrenalina, y las compuertas se cierran. Es lo mismo que te deja blanco del susto, la sangre se retira de la piel. Así que, si te metes en la cama con la cabeza a mil, los pies se quedan helados, el calor se queda atrapado dentro y el sueño no llega. De hecho, a quien tienen manos y pies fríos, le cuesta dormirse casi el doble de veces. Ojo, no siempre es estrés, también cuenta el frío, la circulación de cada uno, y a las mujeres les pasa mucho más. Y en un pequeño experimento, con calcetines, la gente se dormía unos 7 minutos antes. Así que, cuando te planta los pies helados encima, no te está fastidiando, te está usando de calcetín para poder dormirse. Envíaselo a quien te pone los pies congelados encima justo cuando te estabas quedando dormido.",
+  "segmentos": [
+   {
+    "inicio": 0.0,
+    "fin": 4.3,
+    "texto": "¿Por qué tu pareja siempre tiene los pies helados, aunque lleve un buen rato metida en la cama?"
+   },
+   {
+    "inicio": 4.8,
+    "fin": 8.9,
+    "texto": "No es solo el frío, sus pies pueden estar desvelando algo sobre su cabeza."
+   },
+   {
+    "inicio": 9.6,
+    "fin": 14.1,
+    "texto": "Para dormirte, tu cuerpo tiene que bajar su temperatura por dentro, como un ordenador"
+   },
+   {
+    "inicio": 14.1,
+    "fin": 19.5,
+    "texto": "que se enfría antes de apagarse, y ese calor lo suelta por los pies. Tienen unas compuertas"
+   },
+   {
+    "inicio": 19.5,
+    "fin": 24.4,
+    "texto": "que se abren y los llenan de sangre caliente, como un radiador. Por eso, en un estudio,"
+   },
+   {
+    "inicio": 24.8,
+    "fin": 28.7,
+    "texto": "lo que mejor predecía quién se iba a dormir rápido eran unos pies calientes."
+   },
+   {
+    "inicio": 29.2,
+    "fin": 34.1,
+    "texto": "Pero esas compuertas las controla tu sistema de alerta, el mismo que se enciende con el estrés."
+   },
+   {
+    "inicio": 34.7,
+    "fin": 40.6,
+    "texto": "En tensión, tus nervios sueltan noradrenalina, la prima de la adrenalina, y las compuertas se cierran."
+   },
+   {
+    "inicio": 41.1,
+    "fin": 45.8,
+    "texto": "Es lo mismo que te deja blanco del susto, la sangre se retira de la piel. Así que,"
+   },
+   {
+    "inicio": 46.0,
+    "fin": 50.5,
+    "texto": "si te metes en la cama con la cabeza a mil, los pies se quedan helados, el calor se queda"
+   },
+   {
+    "inicio": 50.5,
+    "fin": 55.8,
+    "texto": "atrapado dentro y el sueño no llega. De hecho, a quien tienen manos y pies fríos,"
+   },
+   {
+    "inicio": 55.8,
+    "fin": 61.9,
+    "texto": "le cuesta dormirse casi el doble de veces. Ojo, no siempre es estrés, también cuenta el frío,"
+   },
+   {
+    "inicio": 62.2,
+    "fin": 67.5,
+    "texto": "la circulación de cada uno, y a las mujeres les pasa mucho más. Y en un pequeño experimento,"
+   },
+   {
+    "inicio": 67.7,
+    "fin": 72.7,
+    "texto": "con calcetines, la gente se dormía unos 7 minutos antes. Así que, cuando te planta"
+   },
+   {
+    "inicio": 72.7,
+    "fin": 77.9,
+    "texto": "los pies helados encima, no te está fastidiando, te está usando de calcetín para poder dormirse."
+   },
+   {
+    "inicio": 78.5,
+    "fin": 83.0,
+    "texto": "Envíaselo a quien te pone los pies congelados encima justo cuando te estabas quedando dormido."
+   }
+  ],
+  "descripcion": "Por esto siempre tienes los pies fríos en la cama 🥶 Etiqueta a esa persona que siempre te pone encima los pies congelados 👀",
+  "musica": "sonido original – Nunca te lo explicaron"
+ }
+}

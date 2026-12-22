@@ -1,0 +1,1043 @@
+{
+ "id": "vmxyltm8i33",
+ "url": "https://vm.tiktok.com/YGWnnfdvo/",
+ "tiktok_id": "7707779533394545941",
+ "titulo": "🚗 Si un coche te sigue de noche, lo peor que puedes hacer es pisar a fondo. Ni acelerar ni irte a tu casa: compruébalo con una vuelta completa a una g",
+ "cuenta": "@desarmadoyoutube",
+ "duracion": 88.0,
+ "ancho": 1080,
+ "alto": 1920,
+ "frames": 293,
+ "paso": 0.3,
+ "hojas": [
+  {
+   "file": "hoja-01.jpg",
+   "desde": 0.0,
+   "hasta": 4.5
+  },
+  {
+   "file": "hoja-02.jpg",
+   "desde": 4.8,
+   "hasta": 9.3
+  },
+  {
+   "file": "hoja-03.jpg",
+   "desde": 9.6,
+   "hasta": 14.1
+  },
+  {
+   "file": "hoja-04.jpg",
+   "desde": 14.4,
+   "hasta": 18.9
+  },
+  {
+   "file": "hoja-05.jpg",
+   "desde": 19.2,
+   "hasta": 23.7
+  },
+  {
+   "file": "hoja-06.jpg",
+   "desde": 24.0,
+   "hasta": 28.5
+  },
+  {
+   "file": "hoja-07.jpg",
+   "desde": 28.8,
+   "hasta": 33.3
+  },
+  {
+   "file": "hoja-08.jpg",
+   "desde": 33.6,
+   "hasta": 38.1
+  },
+  {
+   "file": "hoja-09.jpg",
+   "desde": 38.4,
+   "hasta": 42.9
+  },
+  {
+   "file": "hoja-10.jpg",
+   "desde": 43.2,
+   "hasta": 47.7
+  },
+  {
+   "file": "hoja-11.jpg",
+   "desde": 48.0,
+   "hasta": 52.5
+  },
+  {
+   "file": "hoja-12.jpg",
+   "desde": 52.8,
+   "hasta": 57.3
+  },
+  {
+   "file": "hoja-13.jpg",
+   "desde": 57.6,
+   "hasta": 62.1
+  },
+  {
+   "file": "hoja-14.jpg",
+   "desde": 62.4,
+   "hasta": 66.9
+  },
+  {
+   "file": "hoja-15.jpg",
+   "desde": 67.2,
+   "hasta": 71.7
+  },
+  {
+   "file": "hoja-16.jpg",
+   "desde": 72.0,
+   "hasta": 76.5
+  },
+  {
+   "file": "hoja-17.jpg",
+   "desde": 76.8,
+   "hasta": 81.3
+  },
+  {
+   "file": "hoja-18.jpg",
+   "desde": 81.6,
+   "hasta": 86.1
+  },
+  {
+   "file": "hoja-19.jpg",
+   "desde": 86.4,
+   "hasta": 87.6
+  }
+ ],
+ "portada": "portada.jpg",
+ "medidas": {
+  "cortes": [],
+  "n_cortes": 0,
+  "primer_corte_s": null,
+  "cortes_por_10s": 0.0,
+  "plano_medio_s": 88.0,
+  "plano_mas_largo_s": 88.0,
+  "texto_pantalla": [
+   {
+    "desde": 0.0,
+    "hasta": 0.0,
+    "texto": "si un coche te",
+    "zona": "arriba"
+   },
+   {
+    "desde": 0.5,
+    "hasta": 0.5,
+    "texto": "si un coche te sigue",
+    "zona": "arriba"
+   },
+   {
+    "desde": 1.0,
+    "hasta": 1.0,
+    "texto": "coche te sigue",
+    "zona": "arriba"
+   },
+   {
+    "desde": 1.5,
+    "hasta": 1.5,
+    "texto": "lo peor:",
+    "zona": "arriba"
+   },
+   {
+    "desde": 2.0,
+    "hasta": 2.0,
+    "texto": "Io peor:",
+    "zona": "arriba"
+   },
+   {
+    "desde": 2.5,
+    "hasta": 2.5,
+    "texto": "lo peor: / 26 / km/h·ilustrativo",
+    "zona": "centro"
+   },
+   {
+    "desde": 3.0,
+    "hasta": 3.0,
+    "texto": "lo peor: / bar a f~ / 26 / km/h·ilustrativo",
+    "zona": "centro"
+   },
+   {
+    "desde": 3.5,
+    "hasta": 3.5,
+    "texto": "lo peor: / pisar a fondo / 43 / km/h·ilustrativo",
+    "zona": "centro"
+   },
+   {
+    "desde": 4.0,
+    "hasta": 4.0,
+    "texto": "lo peor: / pisar a fondo / 66 / km/h· ilustrativo",
+    "zona": "centro"
+   },
+   {
+    "desde": 4.5,
+    "hasta": 4.5,
+    "texto": "lo peor: / pisar a fondo / 88 / km/h·ilustrativo",
+    "zona": "centro"
+   },
+   {
+    "desde": 5.0,
+    "hasta": 5.0,
+    "texto": "lo`peor: / pisar a fondo / 111 / km/h·ilustrativo",
+    "zona": "centro"
+   },
+   {
+    "desde": 5.5,
+    "hasta": 5.5,
+    "texto": "133 / km/h·ilustrativo",
+    "zona": "abajo"
+   },
+   {
+    "desde": 6.0,
+    "hasta": 6.0,
+    "texto": "el que termina / 156 / km/h·ilustrativo",
+    "zona": "centro"
+   },
+   {
+    "desde": 6.5,
+    "hasta": 6.5,
+    "texto": "el que termina / br zado a un poste. / km/h·ilustrativo",
+    "zona": "centro"
+   },
+   {
+    "desde": 7.0,
+    "hasta": 7.0,
+    "texto": "no es / km/h· ilustrativo",
+    "zona": "centro"
+   },
+   {
+    "desde": 7.5,
+    "hasta": 7.5,
+    "texto": "no es él / km/h· ilustrativo",
+    "zona": "centro"
+   },
+   {
+    "desde": 8.0,
+    "hasta": 8.5,
+    "texto": "no es él / eres tu / km/h·ilustrativo",
+    "zona": "centro"
+   },
+   {
+    "desde": 9.0,
+    "hasta": 9.5,
+    "texto": "y lo segundo!",
+    "zona": "arriba"
+   },
+   {
+    "desde": 10.0,
+    "hasta": 10.0,
+    "texto": "y lo segundo: / manejar",
+    "zona": "arriba"
+   },
+   {
+    "desde": 10.5,
+    "hasta": 11.0,
+    "texto": "y lo segundo: / manejar a tu casa",
+    "zona": "arriba"
+   },
+   {
+    "desde": 11.5,
+    "hasta": 11.5,
+    "texto": "y lo segundo: / maneiar a tu casa",
+    "zona": "arriba"
+   },
+   {
+    "desde": 12.0,
+    "hasta": 12.0,
+    "texto": "llegas, abres,",
+    "zona": "arriba"
+   },
+   {
+    "desde": 12.5,
+    "hasta": 13.5,
+    "texto": "Illegas, abres,",
+    "zona": "arriba"
+   },
+   {
+    "desde": 14.0,
+    "hasta": 14.0,
+    "texto": "Ilegas, abres, / te bajas...",
+    "zona": "arriba"
+   },
+   {
+    "desde": 15.0,
+    "hasta": 16.0,
+    "texto": "y ahora él sabe",
+    "zona": "arriba"
+   },
+   {
+    "desde": 16.5,
+    "hasta": 16.5,
+    "texto": "ahora él sabe / donde vives",
+    "zona": "arriba"
+   },
+   {
+    "desde": 17.0,
+    "hasta": 17.0,
+    "texto": "y ahora él sabe / donde vives",
+    "zona": "arriba"
+   },
+   {
+    "desde": 17.5,
+    "hasta": 19.5,
+    "texto": "primero, comprueba",
+    "zona": "arriba"
+   },
+   {
+    "desde": 20.0,
+    "hasta": 20.5,
+    "texto": "primero, comprueba / que de verdad te sigue",
+    "zona": "arriba"
+   },
+   {
+    "desde": 21.0,
+    "hasta": 21.0,
+    "texto": "comprueba / de verdad te sigue",
+    "zona": "arriba"
+   },
+   {
+    "desde": 21.5,
+    "hasta": 21.5,
+    "texto": "dale la vuelta",
+    "zona": "arriba"
+   },
+   {
+    "desde": 22.0,
+    "hasta": 22.0,
+    "texto": "dale la vuelta / completa a",
+    "zona": "arriba"
+   },
+   {
+    "desde": 22.5,
+    "hasta": 22.5,
+    "texto": "dale la vuelta / completa a una glorieta",
+    "zona": "arriba"
+   },
+   {
+    "desde": 23.0,
+    "hasta": 23.0,
+    "texto": "vuelta / una glorieta",
+    "zona": "arriba"
+   },
+   {
+    "desde": 23.5,
+    "hasta": 24.5,
+    "texto": "o dobla tres veces",
+    "zona": "arriba"
+   },
+   {
+    "desde": 25.0,
+    "hasta": 25.0,
+    "texto": "o dobla tres veces / a la derecha",
+    "zona": "arriba"
+   },
+   {
+    "desde": 26.0,
+    "hasta": 26.0,
+    "texto": "nadie da una",
+    "zona": "arriba"
+   },
+   {
+    "desde": 26.5,
+    "hasta": 28.5,
+    "texto": "nadie da una / vuelta entera",
+    "zona": "arriba"
+   },
+   {
+    "desde": 29.5,
+    "hasta": 30.5,
+    "texto": "si el tambien la da",
+    "zona": "arriba"
+   },
+   {
+    "desde": 31.0,
+    "hasta": 31.5,
+    "texto": "si él tambien la da / ya no es casualidad",
+    "zona": "arriba"
+   },
+   {
+    "desde": 32.0,
+    "hasta": 32.0,
+    "texto": "pon",
+    "zona": "arriba"
+   },
+   {
+    "desde": 32.5,
+    "hasta": 32.5,
+    "texto": "pon los seguros",
+    "zona": "arriba"
+   },
+   {
+    "desde": 33.0,
+    "hasta": 33.0,
+    "texto": "pon los seguros / llama a emergencias",
+    "zona": "arriba"
+   },
+   {
+    "desde": 33.5,
+    "hasta": 33.5,
+    "texto": "los seguros / llama a emergencias",
+    "zona": "arriba"
+   },
+   {
+    "desde": 34.0,
+    "hasta": 35.0,
+    "texto": "con el manos libres",
+    "zona": "arriba"
+   },
+   {
+    "desde": 35.5,
+    "hasta": 36.0,
+    "texto": "con el manos libres / 911",
+    "zona": "centro"
+   },
+   {
+    "desde": 36.5,
+    "hasta": 38.0,
+    "texto": "con el manos libres / 911 112",
+    "zona": "centro"
+   },
+   {
+    "desde": 39.0,
+    "hasta": 39.0,
+    "texto": "diles como es",
+    "zona": "arriba"
+   },
+   {
+    "desde": 39.5,
+    "hasta": 39.5,
+    "texto": "diles como es / placa",
+    "zona": "centro"
+   },
+   {
+    "desde": 40.0,
+    "hasta": 40.0,
+    "texto": "diles como es / color / placa",
+    "zona": "centro"
+   },
+   {
+    "desde": 40.5,
+    "hasta": 40.5,
+    "texto": "diles como es / modelo / color / placa",
+    "zona": "centro"
+   },
+   {
+    "desde": 41.0,
+    "hasta": 41.0,
+    "texto": "como es / he / modelo / color / placa",
+    "zona": "centro"
+   },
+   {
+    "desde": 41.5,
+    "hasta": 41.5,
+    "texto": "y por donde / modelo / placa colur",
+    "zona": "centro"
+   },
+   {
+    "desde": 42.0,
+    "hasta": 43.0,
+    "texto": "y por donde vas",
+    "zona": "arriba"
+   },
+   {
+    "desde": 44.0,
+    "hasta": 44.0,
+    "texto": "maneja a normal",
+    "zona": "arriba"
+   },
+   {
+    "desde": 44.5,
+    "hasta": 44.5,
+    "texto": "maneja normal / sin correr",
+    "zona": "arriba"
+   },
+   {
+    "desde": 45.0,
+    "hasta": 45.0,
+    "texto": "maneia normal / sin correr",
+    "zona": "arriba"
+   },
+   {
+    "desde": 45.5,
+    "hasta": 45.5,
+    "texto": "hasta una",
+    "zona": "arriba"
+   },
+   {
+    "desde": 46.0,
+    "hasta": 46.0,
+    "texto": "hasta una estacion",
+    "zona": "arriba"
+   },
+   {
+    "desde": 46.5,
+    "hasta": 46.5,
+    "texto": "hasta una estacion / de-policia",
+    "zona": "arriba"
+   },
+   {
+    "desde": 47.0,
+    "hasta": 47.0,
+    "texto": "ah / POLICIA",
+    "zona": "arriba"
+   },
+   {
+    "desde": 47.5,
+    "hasta": 49.5,
+    "texto": "ahi no quiere / POLICIA",
+    "zona": "arriba"
+   },
+   {
+    "desde": 50.0,
+    "hasta": 50.0,
+    "texto": "ahi no quiere / vean / POLICIA",
+    "zona": "arriba"
+   },
+   {
+    "desde": 50.5,
+    "hasta": 50.5,
+    "texto": "si no hal / POLICIA",
+    "zona": "arriba"
+   },
+   {
+    "desde": 51.0,
+    "hasta": 51.5,
+    "texto": "si no hay una cerca",
+    "zona": "arriba"
+   },
+   {
+    "desde": 52.0,
+    "hasta": 53.0,
+    "texto": "si no hay una cerca / un lugar abierto",
+    "zona": "arriba"
+   },
+   {
+    "desde": 54.0,
+    "hasta": 54.0,
+    "texto": "con Tuz, camaras",
+    "zona": "arriba"
+   },
+   {
+    "desde": 54.5,
+    "hasta": 54.5,
+    "texto": "con luz, camaras",
+    "zona": "arriba"
+   },
+   {
+    "desde": 55.0,
+    "hasta": 55.0,
+    "texto": "con luz, camaras / y gente",
+    "zona": "arriba"
+   },
+   {
+    "desde": 55.5,
+    "hasta": 55.5,
+    "texto": "con luz, camaras / y'gente",
+    "zona": "arriba"
+   },
+   {
+    "desde": 56.0,
+    "hasta": 56.0,
+    "texto": "con luz, camaras / gente",
+    "zona": "arriba"
+   },
+   {
+    "desde": 56.5,
+    "hasta": 56.5,
+    "texto": "con luz, camaras / y gente",
+    "zona": "arriba"
+   },
+   {
+    "desde": 57.0,
+    "hasta": 57.0,
+    "texto": "88",
+    "zona": "arriba"
+   },
+   {
+    "desde": 57.5,
+    "hasta": 58.0,
+    "texto": "en el semaforo",
+    "zona": "arriba"
+   },
+   {
+    "desde": 58.5,
+    "hasta": 58.5,
+    "texto": "en el semaforo / deja espacio",
+    "zona": "arriba"
+   },
+   {
+    "desde": 59.5,
+    "hasta": 59.5,
+    "texto": "que se vean las",
+    "zona": "arriba"
+   },
+   {
+    "desde": 60.0,
+    "hasta": 60.0,
+    "texto": "que se vean las / ruedas",
+    "zona": "arriba"
+   },
+   {
+    "desde": 60.5,
+    "hasta": 62.0,
+    "texto": "que se vean las / ruedas del de enfrente",
+    "zona": "arriba"
+   },
+   {
+    "desde": 63.0,
+    "hasta": 63.5,
+    "texto": "si se baja",
+    "zona": "arriba"
+   },
+   {
+    "desde": 64.0,
+    "hasta": 64.0,
+    "texto": "si se baja / camina hacia ti",
+    "zona": "arriba"
+   },
+   {
+    "desde": 64.5,
+    "hasta": 64.5,
+    "texto": "se baja / caina haci",
+    "zona": "arriba"
+   },
+   {
+    "desde": 65.0,
+    "hasta": 65.0,
+    "texto": "giras y te",
+    "zona": "arriba"
+   },
+   {
+    "desde": 65.5,
+    "hasta": 66.0,
+    "texto": "giras y te vas",
+    "zona": "arriba"
+   },
+   {
+    "desde": 67.0,
+    "hasta": 68.5,
+    "texto": "si te dan un golpecito",
+    "zona": "arriba"
+   },
+   {
+    "desde": 69.0,
+    "hasta": 70.0,
+    "texto": "si te dan un golpecito / no te bajes",
+    "zona": "arriba"
+   },
+   {
+    "desde": 70.5,
+    "hasta": 70.5,
+    "texto": "es",
+    "zona": "arriba"
+   },
+   {
+    "desde": 71.0,
+    "hasta": 71.0,
+    "texto": "es un truco viejo",
+    "zona": "arriba"
+   },
+   {
+    "desde": 71.5,
+    "hasta": 72.0,
+    "texto": "es un truco viejo / para sacarte",
+    "zona": "arriba"
+   },
+   {
+    "desde": 72.5,
+    "hasta": 72.5,
+    "texto": "truco viejo",
+    "zona": "arriba"
+   },
+   {
+    "desde": 73.0,
+    "hasta": 74.0,
+    "texto": "hazle senas",
+    "zona": "arriba"
+   },
+   {
+    "desde": 74.5,
+    "hasta": 74.5,
+    "texto": "hazle senas / y vete a la policia",
+    "zona": "arriba"
+   },
+   {
+    "desde": 75.0,
+    "hasta": 75.0,
+    "texto": "hazle senas / y'vete a la policia",
+    "zona": "arriba"
+   },
+   {
+    "desde": 75.5,
+    "hasta": 75.5,
+    "texto": "a la policia",
+    "zona": "arriba"
+   },
+   {
+    "desde": 76.0,
+    "hasta": 77.0,
+    "texto": "y si solo",
+    "zona": "arriba"
+   },
+   {
+    "desde": 77.5,
+    "hasta": 77.5,
+    "texto": "y si solo / andaba perdido..",
+    "zona": "arriba"
+   },
+   {
+    "desde": 78.0,
+    "hasta": 78.0,
+    "texto": "solo",
+    "zona": "arriba"
+   },
+   {
+    "desde": 78.5,
+    "hasta": 79.0,
+    "texto": "ahi le explican",
+    "zona": "arriba"
+   },
+   {
+    "desde": 79.5,
+    "hasta": 80.0,
+    "texto": "ahi le explican / como llegar",
+    "zona": "arriba"
+   },
+   {
+    "desde": 81.0,
+    "hasta": 81.0,
+    "texto": "no lo pierdes",
+    "zona": "arriba"
+   },
+   {
+    "desde": 81.5,
+    "hasta": 81.5,
+    "texto": "no lo pierdes / ni.lo llevas",
+    "zona": "arriba"
+   },
+   {
+    "desde": 82.0,
+    "hasta": 82.0,
+    "texto": "no lo pierdes / ni lo.llevas a casa",
+    "zona": "arriba"
+   },
+   {
+    "desde": 82.5,
+    "hasta": 82.5,
+    "texto": "casa",
+    "zona": "arriba"
+   },
+   {
+    "desde": 83.0,
+    "hasta": 83.0,
+    "texto": "lo llevas",
+    "zona": "arriba"
+   },
+   {
+    "desde": 83.5,
+    "hasta": 83.5,
+    "texto": "lo llevas / a.la bolicia",
+    "zona": "arriba"
+   },
+   {
+    "desde": 84.0,
+    "hasta": 84.0,
+    "texto": "lo llevas / a'la policia",
+    "zona": "arriba"
+   },
+   {
+    "desde": 85.0,
+    "hasta": 85.0,
+    "texto": "la proxima vez",
+    "zona": "arriba"
+   },
+   {
+    "desde": 85.5,
+    "hasta": 85.5,
+    "texto": "la proxima vez / que mires el",
+    "zona": "arriba"
+   },
+   {
+    "desde": 86.0,
+    "hasta": 86.5,
+    "texto": "la proxima vez / que mires el retrovisor",
+    "zona": "arriba"
+   },
+   {
+    "desde": 87.0,
+    "hasta": 87.0,
+    "texto": "recuerda:",
+    "zona": "arriba"
+   }
+  ],
+  "primer_texto_s": 0.0,
+  "texto_gancho": "si un coche te | si un coche te sigue | coche te sigue | lo peor: | Io peor: | lo peor: / 26 / km/h·ilustrativo",
+  "palabras_texto_gancho": 21,
+  "pct_tiempo_con_texto": 93,
+  "habla": {
+   "hay_voz": true,
+   "primera_palabra_s": 0.0,
+   "palabras": 292,
+   "palabras_por_seg": 3.32,
+   "palabras_por_seg_hablando": 4.19,
+   "palabras_primeros_3s": 13,
+   "frase_primeros_3s": "Si un coche te sigue de noche, lo peor que puedes hacer es"
+  },
+  "volumen": {
+   "integrado_lufs": -13.1,
+   "por_segundo": [
+    -44.8,
+    -14.3,
+    -12.6,
+    -14.6,
+    -17.8,
+    -12.7,
+    -12.2,
+    -12.4,
+    -16.2,
+    -14.8,
+    -14.6,
+    -14.1,
+    -15.5,
+    -14.7,
+    -14.5,
+    -14.5,
+    -12.1,
+    -16.1,
+    -12.2,
+    -13.1,
+    -11.9,
+    -17.1,
+    -11.7,
+    -13.9,
+    -11.8,
+    -15.5,
+    -11.6,
+    -12.7,
+    -12.3,
+    -16.8,
+    -12.1,
+    -14.2,
+    -15.3,
+    -11.8,
+    -12.6,
+    -15.0,
+    -11.4,
+    -11.8,
+    -15.5,
+    -13.4,
+    -12.6,
+    -13.1,
+    -15.2,
+    -13.8,
+    -13.3,
+    -14.8,
+    -12.8,
+    -15.2,
+    -11.2,
+    -13.4,
+    -16.6,
+    -12.6,
+    -11.5,
+    -13.4,
+    -14.0,
+    -14.6,
+    -12.7,
+    -16.1,
+    -13.3,
+    -16.7,
+    -11.9,
+    -13.0,
+    -14.5,
+    -13.5,
+    -13.2,
+    -12.9,
+    -15.2,
+    -13.2,
+    -13.3,
+    -12.0,
+    -15.7,
+    -12.7,
+    -15.2,
+    -14.3,
+    -12.7,
+    -13.1,
+    -15.2,
+    -11.8,
+    -12.5,
+    -12.4,
+    -16.2,
+    -12.0,
+    -12.8,
+    -14.9,
+    -16.4,
+    -12.8,
+    -12.8,
+    -18.4
+   ],
+   "silencios": []
+  }
+ },
+ "m": {
+  "vistas": 5600000,
+  "likes": 257500,
+  "coment": 733,
+  "compart": 39000,
+  "guard": 43069
+ },
+ "audio": {
+  "url": "https://vm.tiktok.com/YGWnnfdvo/",
+  "idioma": "es",
+  "modelo": "small",
+  "texto": "Si un coche te sigue de noche, lo peor que puedes hacer es pisar a fondo. A 160 por hora, el que termina abrazado a un poste no es él. Eres tú. Y lo segundo, manejar directo a tu casa. Llegas, abres el garaje, te bajas. Y ahora, él también sabe dónde vives. Primero, sin perder tiempo, comprueba que de verdad te sigue. Dale la vuelta completa a una glorieta, o dobla tres veces seguidas a la derecha. Nadie da una vuelta entera para salir por la misma calle por donde entró. Si él también la da, ya no es casualidad. Pon los seguros y llama a emergencias con el manos libres. El 911, el 112 o el número de tu país. Diles la placa, el color y el modelo de su coche y por dónde vas. Y mientras, maneja normal, sin correr, hasta una estación de policía. Es el último lugar donde alguien que te sigue quiere que lo vean. Si no hay una cerca, ve a un lugar abierto toda la noche, con luz, cámaras y gente, como una estación de servicio. En los semáforos, deja espacio. Tienes que ver las ruedas de atrás del coche de enfrente tocando el piso. Si alguien se baja y camina hacia ti, giras el volante y te vas. Y si te dan un golpecito por detrás, no te bajes a revisar el parachoques. Es un truco viejo para sacarte del coche. Hazle señas de que te siga y vete directo a la policía. Y si resulta que el pobre solo andaba perdido, ahí mismo le explican cómo llegar. Así que no lo pierdes ni lo llevas a tu casa. Lo llevas a la policía. Y la próxima vez que mires el retrovisor, recuerda.",
+  "segmentos": [
+   {
+    "inicio": 0.0,
+    "fin": 4.0,
+    "texto": "Si un coche te sigue de noche, lo peor que puedes hacer es pisar a fondo."
+   },
+   {
+    "inicio": 4.5,
+    "fin": 8.0,
+    "texto": "A 160 por hora, el que termina abrazado a un poste no es él."
+   },
+   {
+    "inicio": 8.4,
+    "fin": 8.9,
+    "texto": "Eres tú."
+   },
+   {
+    "inicio": 9.4,
+    "fin": 11.8,
+    "texto": "Y lo segundo, manejar directo a tu casa."
+   },
+   {
+    "inicio": 12.4,
+    "fin": 14.7,
+    "texto": "Llegas, abres el garaje, te bajas."
+   },
+   {
+    "inicio": 15.3,
+    "fin": 17.3,
+    "texto": "Y ahora, él también sabe dónde vives."
+   },
+   {
+    "inicio": 17.8,
+    "fin": 21.3,
+    "texto": "Primero, sin perder tiempo, comprueba que de verdad te sigue."
+   },
+   {
+    "inicio": 21.7,
+    "fin": 23.6,
+    "texto": "Dale la vuelta completa a una glorieta,"
+   },
+   {
+    "inicio": 23.8,
+    "fin": 25.6,
+    "texto": "o dobla tres veces seguidas a la derecha."
+   },
+   {
+    "inicio": 26.0,
+    "fin": 29.4,
+    "texto": "Nadie da una vuelta entera para salir por la misma calle por donde entró."
+   },
+   {
+    "inicio": 29.4,
+    "fin": 32.0,
+    "texto": "Si él también la da, ya no es casualidad."
+   },
+   {
+    "inicio": 32.5,
+    "fin": 35.0,
+    "texto": "Pon los seguros y llama a emergencias con el manos libres."
+   },
+   {
+    "inicio": 35.4,
+    "fin": 38.5,
+    "texto": "El 911, el 112 o el número de tu país."
+   },
+   {
+    "inicio": 39.0,
+    "fin": 42.6,
+    "texto": "Diles la placa, el color y el modelo de su coche y por dónde vas."
+   },
+   {
+    "inicio": 43.1,
+    "fin": 47.1,
+    "texto": "Y mientras, maneja normal, sin correr, hasta una estación de policía."
+   },
+   {
+    "inicio": 47.4,
+    "fin": 50.4,
+    "texto": "Es el último lugar donde alguien que te sigue quiere que lo vean."
+   },
+   {
+    "inicio": 50.8,
+    "fin": 53.7,
+    "texto": "Si no hay una cerca, ve a un lugar abierto toda la noche,"
+   },
+   {
+    "inicio": 53.9,
+    "fin": 57.1,
+    "texto": "con luz, cámaras y gente, como una estación de servicio."
+   },
+   {
+    "inicio": 57.1,
+    "fin": 59.2,
+    "texto": "En los semáforos, deja espacio."
+   },
+   {
+    "inicio": 59.7,
+    "fin": 62.7,
+    "texto": "Tienes que ver las ruedas de atrás del coche de enfrente tocando el piso."
+   },
+   {
+    "inicio": 63.2,
+    "fin": 66.6,
+    "texto": "Si alguien se baja y camina hacia ti, giras el volante y te vas."
+   },
+   {
+    "inicio": 67.1,
+    "fin": 70.6,
+    "texto": "Y si te dan un golpecito por detrás, no te bajes a revisar el parachoques."
+   },
+   {
+    "inicio": 70.9,
+    "fin": 72.8,
+    "texto": "Es un truco viejo para sacarte del coche."
+   },
+   {
+    "inicio": 73.2,
+    "fin": 75.9,
+    "texto": "Hazle señas de que te siga y vete directo a la policía."
+   },
+   {
+    "inicio": 76.3,
+    "fin": 78.4,
+    "texto": "Y si resulta que el pobre solo andaba perdido,"
+   },
+   {
+    "inicio": 78.7,
+    "fin": 80.1,
+    "texto": "ahí mismo le explican cómo llegar."
+   },
+   {
+    "inicio": 80.6,
+    "fin": 82.7,
+    "texto": "Así que no lo pierdes ni lo llevas a tu casa."
+   },
+   {
+    "inicio": 83.2,
+    "fin": 84.6,
+    "texto": "Lo llevas a la policía."
+   },
+   {
+    "inicio": 84.6,
+    "fin": 87.6,
+    "texto": "Y la próxima vez que mires el retrovisor, recuerda."
+   }
+  ],
+  "descripcion": "🚗 Si un coche te sigue de noche, lo peor que puedes hacer es pisar a fondo. Ni acelerar ni irte a tu casa: compruébalo con una vuelta completa a una glorieta, pon los seguros, llama a emergencias y llévalo a la policía. 🏎️ Cada 1 % más de velocidad media sube un 4 % el riesgo de un choque mortal (OMS). 🏠 No vayas a tu casa: llama a emergencias, da tu ubicación y cómo es su coche, y ve a una estación de policía o a un lugar abierto, con luz y gente (Policía de Houston; Oficina de Salud de la Mujer de EE. UU.). 🔁 Si después de la tercera o cuarta vuelta a la derecha sigue detrás, lo más probable es que te siga (Corrections1, Police1). 🚦 En el semáforo, deja espacio para ver las ruedas del coche de enfrente; y si te chocan por detrás a propósito, no te bajes: hazle señas de que te siga a un lugar seguro, como la policía (Patrulla de Caminos de California). 📞 El 112 sirve en toda la Unión Europea y en otros países; en buena parte de América es el 911 (Comisión Europea). Usa siempre el manos libres. ⚠️ La Policía de Houston aconseja no perder tiempo con las vueltas: si copia tus movimientos, ve directo a la policía. ¿Tú qué harías primero? 👇 #seguridad #manejo #consejos #curiosidades #datoscuriosos #queharias",
+  "musica": "sonido original - Desarmado – Desarmado"
+ }
+}

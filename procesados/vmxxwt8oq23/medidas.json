@@ -1,0 +1,706 @@
+{
+ "cortes": [
+  2.8,
+  11.97,
+  25.9,
+  35.53,
+  38.9,
+  45.07,
+  50.3,
+  58.8
+ ],
+ "n_cortes": 8,
+ "primer_corte_s": 2.8,
+ "cortes_por_10s": 1.31,
+ "plano_medio_s": 6.78,
+ "plano_mas_largo_s": 13.93,
+ "texto_pantalla": [
+  {
+   "desde": 0.0,
+   "hasta": 0.0,
+   "texto": "Como / SAPIENS",
+   "zona": "abajo"
+  },
+  {
+   "desde": 0.5,
+   "hasta": 0.5,
+   "texto": "operacion / SAPIENS",
+   "zona": "abajo"
+  },
+  {
+   "desde": 1.0,
+   "hasta": 1.0,
+   "texto": "SAPIENS",
+   "zona": "abajo"
+  },
+  {
+   "desde": 1.5,
+   "hasta": 1.5,
+   "texto": "con laser / SAPIENS",
+   "zona": "abajo"
+  },
+  {
+   "desde": 2.0,
+   "hasta": 2.5,
+   "texto": "en realidad / SAPIENS",
+   "zona": "abajo"
+  },
+  {
+   "desde": 3.0,
+   "hasta": 3.0,
+   "texto": "colocan / SAPIENS",
+   "zona": "abajo"
+  },
+  {
+   "desde": 3.5,
+   "hasta": 3.5,
+   "texto": "gotas / SAPIENS",
+   "zona": "abajo"
+  },
+  {
+   "desde": 4.0,
+   "hasta": 4.0,
+   "texto": "anestesicas / SAPIENS",
+   "zona": "abajo"
+  },
+  {
+   "desde": 4.5,
+   "hasta": 4.5,
+   "texto": "para dormir / SAPIENS",
+   "zona": "abajo"
+  },
+  {
+   "desde": 5.0,
+   "hasta": 5.5,
+   "texto": "la superficie / SAPIENS",
+   "zona": "abajo"
+  },
+  {
+   "desde": 6.0,
+   "hasta": 6.0,
+   "texto": "delojo / SAPIENS",
+   "zona": "abajo"
+  },
+  {
+   "desde": 6.5,
+   "hasta": 6.5,
+   "texto": "Despues",
+   "zona": "abajo"
+  },
+  {
+   "desde": 7.0,
+   "hasta": 7.0,
+   "texto": "ponen",
+   "zona": "abajo"
+  },
+  {
+   "desde": 7.5,
+   "hasta": 7.5,
+   "texto": "un pequeno / SAPIENS",
+   "zona": "abajo"
+  },
+  {
+   "desde": 8.0,
+   "hasta": 8.0,
+   "texto": "separador",
+   "zona": "abajo"
+  },
+  {
+   "desde": 8.5,
+   "hasta": 8.5,
+   "texto": "entre / SAPIENS",
+   "zona": "abajo"
+  },
+  {
+   "desde": 9.0,
+   "hasta": 9.0,
+   "texto": "losparpados / SAPIENS",
+   "zona": "abajo"
+  },
+  {
+   "desde": 9.5,
+   "hasta": 10.0,
+   "texto": "nopueda / SAPIENS",
+   "zona": "abajo"
+  },
+  {
+   "desde": 10.5,
+   "hasta": 10.5,
+   "texto": "cerrarlos / SAPIENS",
+   "zona": "abajo"
+  },
+  {
+   "desde": 11.0,
+   "hasta": 11.5,
+   "texto": "la cirugia / SAPIENS",
+   "zona": "abajo"
+  },
+  {
+   "desde": 12.0,
+   "hasta": 12.0,
+   "texto": "Luego / SAPIENS",
+   "zona": "abajo"
+  },
+  {
+   "desde": 12.5,
+   "hasta": 12.5,
+   "texto": "un laser / SAPIENS",
+   "zona": "abajo"
+  },
+  {
+   "desde": 13.0,
+   "hasta": 13.0,
+   "texto": "hace / SAPIENS",
+   "zona": "abajo"
+  },
+  {
+   "desde": 13.5,
+   "hasta": 14.0,
+   "texto": "circular / SAPIENS",
+   "zona": "abajo"
+  },
+  {
+   "desde": 14.5,
+   "hasta": 14.5,
+   "texto": "muy delgado / SAPIENS",
+   "zona": "abajo"
+  },
+  {
+   "desde": 15.0,
+   "hasta": 15.0,
+   "texto": "en la parte / SAPIENS",
+   "zona": "abajo"
+  },
+  {
+   "desde": 15.5,
+   "hasta": 15.5,
+   "texto": "frontal / SAPIENS",
+   "zona": "abajo"
+  },
+  {
+   "desde": 16.0,
+   "hasta": 16.5,
+   "texto": "de la cornea / SAPIENS",
+   "zona": "abajo"
+  },
+  {
+   "desde": 17.0,
+   "hasta": 17.0,
+   "texto": "pero deja",
+   "zona": "abajo"
+  },
+  {
+   "desde": 17.5,
+   "hasta": 17.5,
+   "texto": "un pequeno / SAPIEN",
+   "zona": "abajo"
+  },
+  {
+   "desde": 18.0,
+   "hasta": 18.0,
+   "texto": "borde / SAPIEN",
+   "zona": "abajo"
+  },
+  {
+   "desde": 18.5,
+   "hasta": 18.5,
+   "texto": "sin cortar / SAPIEN",
+   "zona": "abajo"
+  },
+  {
+   "desde": 19.0,
+   "hasta": 19.0,
+   "texto": "Asi / SAPIEI",
+   "zona": "abajo"
+  },
+  {
+   "desde": 19.5,
+   "hasta": 19.5,
+   "texto": "una especie / SAPIER",
+   "zona": "abajo"
+  },
+  {
+   "desde": 20.0,
+   "hasta": 20.5,
+   "texto": "de tapita",
+   "zona": "abajo"
+  },
+  {
+   "desde": 21.0,
+   "hasta": 21.0,
+   "texto": "transparente / SAPIEN",
+   "zona": "abajo"
+  },
+  {
+   "desde": 21.5,
+   "hasta": 21.5,
+   "texto": "el cirujano / SAPIEN",
+   "zona": "abajo"
+  },
+  {
+   "desde": 22.0,
+   "hasta": 22.0,
+   "texto": "puede",
+   "zona": "abajo"
+  },
+  {
+   "desde": 22.5,
+   "hasta": 22.5,
+   "texto": "levantar / SAPIEN",
+   "zona": "abajo"
+  },
+  {
+   "desde": 23.0,
+   "hasta": 23.0,
+   "texto": "Debajo",
+   "zona": "abajo"
+  },
+  {
+   "desde": 23.5,
+   "hasta": 23.5,
+   "texto": "queda",
+   "zona": "abajo"
+  },
+  {
+   "desde": 24.0,
+   "hasta": 24.0,
+   "texto": "la parte",
+   "zona": "abajo"
+  },
+  {
+   "desde": 24.5,
+   "hasta": 24.5,
+   "texto": "interna / SAPIENS",
+   "zona": "abajo"
+  },
+  {
+   "desde": 25.0,
+   "hasta": 25.0,
+   "texto": "dela cornea / SAPIENS",
+   "zona": "abajo"
+  },
+  {
+   "desde": 25.5,
+   "hasta": 25.5,
+   "texto": "de la cornea / SAPIENS",
+   "zona": "abajo"
+  },
+  {
+   "desde": 26.0,
+   "hasta": 26.0,
+   "texto": "Entonces / SAPIENS",
+   "zona": "abajo"
+  },
+  {
+   "desde": 26.5,
+   "hasta": 27.0,
+   "texto": "otrolaser / SAPIENS",
+   "zona": "abajo"
+  },
+  {
+   "desde": 27.5,
+   "hasta": 28.0,
+   "texto": "cantidades / SAPIENS",
+   "zona": "abajo"
+  },
+  {
+   "desde": 28.5,
+   "hasta": 29.0,
+   "texto": "microscopicas / SAPIENS",
+   "zona": "abajo"
+  },
+  {
+   "desde": 29.5,
+   "hasta": 29.5,
+   "texto": "detejido / SAPIENS",
+   "zona": "abajo"
+  },
+  {
+   "desde": 30.0,
+   "hasta": 30.0,
+   "texto": "cambiar / SAPIENS",
+   "zona": "abajo"
+  },
+  {
+   "desde": 30.5,
+   "hasta": 31.0,
+   "texto": "ligeramente / SAPIENS",
+   "zona": "abajo"
+  },
+  {
+   "desde": 31.5,
+   "hasta": 31.5,
+   "texto": "suforma / SAPIENS",
+   "zona": "abajo"
+  },
+  {
+   "desde": 32.0,
+   "hasta": 32.0,
+   "texto": "Sitienes",
+   "zona": "abajo"
+  },
+  {
+   "desde": 32.5,
+   "hasta": 32.5,
+   "texto": "miopia",
+   "zona": "abajo"
+  },
+  {
+   "desde": 33.0,
+   "hasta": 33.5,
+   "texto": "porejemplo",
+   "zona": "abajo"
+  },
+  {
+   "desde": 34.0,
+   "hasta": 34.0,
+   "texto": "aplana / SAPENS",
+   "zona": "abajo"
+  },
+  {
+   "desde": 34.5,
+   "hasta": 34.5,
+   "texto": "elcentro / SAIENS",
+   "zona": "abajo"
+  },
+  {
+   "desde": 35.0,
+   "hasta": 35.0,
+   "texto": "la cornea / SAPIENS",
+   "zona": "abajo"
+  },
+  {
+   "desde": 35.5,
+   "hasta": 35.5,
+   "texto": "para que / SAPIENS",
+   "zona": "abajo"
+  },
+  {
+   "desde": 36.0,
+   "hasta": 36.0,
+   "texto": "vuelva / SAPIENS",
+   "zona": "abajo"
+  },
+  {
+   "desde": 36.5,
+   "hasta": 36.5,
+   "texto": "aenfocarse / SAPIENS",
+   "zona": "abajo"
+  },
+  {
+   "desde": 37.0,
+   "hasta": 37.5,
+   "texto": "correctamente / SAPIENS",
+   "zona": "abajo"
+  },
+  {
+   "desde": 38.0,
+   "hasta": 38.5,
+   "texto": "la retina / SAPIENS",
+   "zona": "abajo"
+  },
+  {
+   "desde": 39.0,
+   "hasta": 39.5,
+   "texto": "termina / SAPIE",
+   "zona": "abajo"
+  },
+  {
+   "desde": 40.0,
+   "hasta": 40.0,
+   "texto": "el cirujano / SAPIE",
+   "zona": "abajo"
+  },
+  {
+   "desde": 40.5,
+   "hasta": 40.5,
+   "texto": "nuevamente / SAPIENS!",
+   "zona": "abajo"
+  },
+  {
+   "desde": 41.0,
+   "hasta": 41.0,
+   "texto": "la pequena / SAPIENS",
+   "zona": "abajo"
+  },
+  {
+   "desde": 41.5,
+   "hasta": 41.5,
+   "texto": "la pequena / SAPIEN",
+   "zona": "abajo"
+  },
+  {
+   "desde": 42.0,
+   "hasta": 42.0,
+   "texto": "de cornea / SAPIEI",
+   "zona": "abajo"
+  },
+  {
+   "desde": 42.5,
+   "hasta": 42.5,
+   "texto": "yla acomoda / SAPIEN",
+   "zona": "abajo"
+  },
+  {
+   "desde": 43.0,
+   "hasta": 43.0,
+   "texto": "yla acomoda / SAPIENS",
+   "zona": "abajo"
+  },
+  {
+   "desde": 43.5,
+   "hasta": 43.5,
+   "texto": "exactamente / SAPIENS",
+   "zona": "abajo"
+  },
+  {
+   "desde": 44.0,
+   "hasta": 44.0,
+   "texto": "en su lugar / SAPIEN",
+   "zona": "abajo"
+  },
+  {
+   "desde": 44.5,
+   "hasta": 44.5,
+   "texto": "en su lugar / SAPIER",
+   "zona": "abajo"
+  },
+  {
+   "desde": 45.0,
+   "hasta": 45.5,
+   "texto": "Nonecesita / SAPIENS",
+   "zona": "abajo"
+  },
+  {
+   "desde": 46.0,
+   "hasta": 46.0,
+   "texto": "puntos / SAPIENS",
+   "zona": "abajo"
+  },
+  {
+   "desde": 46.5,
+   "hasta": 46.5,
+   "texto": "Lapropia / SAPIENS",
+   "zona": "abajo"
+  },
+  {
+   "desde": 47.0,
+   "hasta": 47.0,
+   "texto": "superficie / SAPIENS",
+   "zona": "abajo"
+  },
+  {
+   "desde": 47.5,
+   "hasta": 47.5,
+   "texto": "delojo / SAPIENS",
+   "zona": "abajo"
+  },
+  {
+   "desde": 48.0,
+   "hasta": 48.0,
+   "texto": "comienza / SAPIENS",
+   "zona": "abajo"
+  },
+  {
+   "desde": 48.5,
+   "hasta": 48.5,
+   "texto": "aadherirse / SAPIENS",
+   "zona": "abajo"
+  },
+  {
+   "desde": 49.0,
+   "hasta": 49.0,
+   "texto": "mientras / SAPIENS",
+   "zona": "abajo"
+  },
+  {
+   "desde": 49.5,
+   "hasta": 50.0,
+   "texto": "cicatriza / SAPIENS",
+   "zona": "abajo"
+  },
+  {
+   "desde": 50.5,
+   "hasta": 50.5,
+   "texto": "puede / SAPIENS",
+   "zona": "abajo"
+  },
+  {
+   "desde": 51.0,
+   "hasta": 51.0,
+   "texto": "apenas / SAPIENS",
+   "zona": "abajo"
+  },
+  {
+   "desde": 51.5,
+   "hasta": 51.5,
+   "texto": "un par / SAPIENS",
+   "zona": "abajo"
+  },
+  {
+   "desde": 52.0,
+   "hasta": 52.0,
+   "texto": "de minutos / SAPIENS",
+   "zona": "abajo"
+  },
+  {
+   "desde": 52.5,
+   "hasta": 52.5,
+   "texto": "porojo / SAPIENS",
+   "zona": "abajo"
+  },
+  {
+   "desde": 53.0,
+   "hasta": 53.0,
+   "texto": "ynormalmente / SAPIENS",
+   "zona": "abajo"
+  },
+  {
+   "desde": 53.5,
+   "hasta": 53.5,
+   "texto": "permaneces / SAPIENS",
+   "zona": "abajo"
+  },
+  {
+   "desde": 54.0,
+   "hasta": 54.0,
+   "texto": "despierto / SAPIENS",
+   "zona": "abajo"
+  },
+  {
+   "desde": 54.5,
+   "hasta": 55.0,
+   "texto": "durante / SAPIENS",
+   "zona": "abajo"
+  },
+  {
+   "desde": 55.5,
+   "hasta": 56.0,
+   "texto": "elprocedimiento / SAPIENS",
+   "zona": "abajo"
+  },
+  {
+   "desde": 56.5,
+   "hasta": 57.0,
+   "texto": "No duele / SAPIENS",
+   "zona": "abajo"
+  },
+  {
+   "desde": 57.5,
+   "hasta": 57.5,
+   "texto": "una operaci6n / SAPIENS",
+   "zona": "abajo"
+  },
+  {
+   "desde": 58.0,
+   "hasta": 58.5,
+   "texto": "segura / SAPIENS",
+   "zona": "abajo"
+  },
+  {
+   "desde": 59.0,
+   "hasta": 59.0,
+   "texto": "Mas segura / SAPIEN",
+   "zona": "abajo"
+  },
+  {
+   "desde": 59.5,
+   "hasta": 59.5,
+   "texto": "deloque / SAPIER",
+   "zona": "abajo"
+  },
+  {
+   "desde": 60.0,
+   "hasta": 60.0,
+   "texto": "nos podemos / SAPIEN",
+   "zona": "abajo"
+  },
+  {
+   "desde": 60.5,
+   "hasta": 61.5,
+   "texto": "imaginar / SAPIEN",
+   "zona": "abajo"
+  }
+ ],
+ "primer_texto_s": 0.0,
+ "texto_gancho": "Como / SAPIENS | operacion / SAPIENS | SAPIENS | con laser / SAPIENS | en realidad / SAPIENS",
+ "palabras_texto_gancho": 11,
+ "pct_tiempo_con_texto": 100,
+ "habla": {
+  "hay_voz": true,
+  "primera_palabra_s": 0.0,
+  "palabras": 182,
+  "palabras_por_seg": 2.98,
+  "palabras_por_seg_hablando": 3.26,
+  "palabras_primeros_3s": 11,
+  "frase_primeros_3s": "¿Cómo es una operación de ojo con láser en realidad? Primero"
+ },
+ "volumen": {
+  "integrado_lufs": -21.0,
+  "por_segundo": [
+   -49.3,
+   -19.3,
+   -23.3,
+   -19.9,
+   -20.9,
+   -20.1,
+   -22.2,
+   -21.2,
+   -20.9,
+   -23.1,
+   -21.5,
+   -23.6,
+   -20.5,
+   -23.4,
+   -20.1,
+   -21.5,
+   -22.4,
+   -22.4,
+   -21.6,
+   -21.5,
+   -22.7,
+   -21.6,
+   -20.5,
+   -20.7,
+   -24.2,
+   -24.1,
+   -20.6,
+   -21.7,
+   -20.4,
+   -21.6,
+   -20.6,
+   -21.4,
+   -21.5,
+   -21.6,
+   -20.8,
+   -21.9,
+   -20.5,
+   -21.0,
+   -21.5,
+   -20.3,
+   -20.0,
+   -23.6,
+   -21.1,
+   -21.2,
+   -20.9,
+   -20.9,
+   -23.3,
+   -21.6,
+   -20.1,
+   -20.9,
+   -21.5,
+   -23.1,
+   -21.7,
+   -22.7,
+   -20.9,
+   -21.4,
+   -24.5,
+   -23.4,
+   -23.1,
+   -19.3,
+   -21.9,
+   -30.5
+  ],
+  "silencios": []
+ }
+}

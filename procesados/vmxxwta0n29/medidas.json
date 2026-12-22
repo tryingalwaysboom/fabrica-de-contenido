@@ -1,0 +1,716 @@
+{
+ "cortes": [
+  5.77
+ ],
+ "n_cortes": 1,
+ "primer_corte_s": 5.77,
+ "cortes_por_10s": 0.17,
+ "plano_medio_s": 30.0,
+ "plano_mas_largo_s": 54.23,
+ "texto_pantalla": [
+  {
+   "desde": 0.0,
+   "hasta": 0.0,
+   "texto": "Cuando",
+   "zona": "abajo"
+  },
+  {
+   "desde": 0.5,
+   "hasta": 0.5,
+   "texto": "un punto / SAPIENS",
+   "zona": "abajo"
+  },
+  {
+   "desde": 1.0,
+   "hasta": 1.0,
+   "texto": "negro / SAPIENS",
+   "zona": "abajo"
+  },
+  {
+   "desde": 1.5,
+   "hasta": 1.5,
+   "texto": "ese color / SAPIENS",
+   "zona": "abajo"
+  },
+  {
+   "desde": 2.0,
+   "hasta": 2.0,
+   "texto": "oscuro / SAPIENS",
+   "zona": "abajo"
+  },
+  {
+   "desde": 2.5,
+   "hasta": 2.5,
+   "texto": "no significa / SAPIENS",
+   "zona": "abajo"
+  },
+  {
+   "desde": 3.0,
+   "hasta": 3.0,
+   "texto": "que tengas / SAPIENS",
+   "zona": "abajo"
+  },
+  {
+   "desde": 3.5,
+   "hasta": 3.5,
+   "texto": "suciedad / SAPIENS",
+   "zona": "abajo"
+  },
+  {
+   "desde": 4.0,
+   "hasta": 4.0,
+   "texto": "atrapada / SAPIENS",
+   "zona": "abajo"
+  },
+  {
+   "desde": 4.5,
+   "hasta": 4.5,
+   "texto": "Dentro / SAPIENS",
+   "zona": "abajo"
+  },
+  {
+   "desde": 5.0,
+   "hasta": 5.0,
+   "texto": "delporo / SAPIENS",
+   "zona": "abajo"
+  },
+  {
+   "desde": 5.5,
+   "hasta": 5.5,
+   "texto": "hayuna / SAPIENS",
+   "zona": "abajo"
+  },
+  {
+   "desde": 6.0,
+   "hasta": 6.0,
+   "texto": "de grasa",
+   "zona": "abajo"
+  },
+  {
+   "desde": 7.0,
+   "hasta": 7.0,
+   "texto": "SAPIENS",
+   "zona": "abajo"
+  },
+  {
+   "desde": 7.5,
+   "hasta": 7.5,
+   "texto": "celulas / SAPIENS",
+   "zona": "abajo"
+  },
+  {
+   "desde": 8.0,
+   "hasta": 8.5,
+   "texto": "muertas / SAPIENS",
+   "zona": "abajo"
+  },
+  {
+   "desde": 9.0,
+   "hasta": 9.0,
+   "texto": "ypequenos / SAPIENS",
+   "zona": "abajo"
+  },
+  {
+   "desde": 9.5,
+   "hasta": 9.5,
+   "texto": "restos / SAPIENS",
+   "zona": "abajo"
+  },
+  {
+   "desde": 10.0,
+   "hasta": 10.5,
+   "texto": "acumulando / SAPIENS",
+   "zona": "abajo"
+  },
+  {
+   "desde": 11.0,
+   "hasta": 11.0,
+   "texto": "ese poro / APIENS",
+   "zona": "abajo"
+  },
+  {
+   "desde": 11.5,
+   "hasta": 11.5,
+   "texto": "sigue / IENS",
+   "zona": "abajo"
+  },
+  {
+   "desde": 12.0,
+   "hasta": 12.0,
+   "texto": "abierto",
+   "zona": "abajo"
+  },
+  {
+   "desde": 12.5,
+   "hasta": 13.0,
+   "texto": "de arriba / SAPIENS",
+   "zona": "abajo"
+  },
+  {
+   "desde": 13.5,
+   "hasta": 13.5,
+   "texto": "en contacto / SAPIENS",
+   "zona": "abajo"
+  },
+  {
+   "desde": 14.0,
+   "hasta": 14.5,
+   "texto": "con elaire / SAPIENS",
+   "zona": "abajo"
+  },
+  {
+   "desde": 15.0,
+   "hasta": 15.0,
+   "texto": "se oxida / SAPIENS",
+   "zona": "abajo"
+  },
+  {
+   "desde": 15.5,
+   "hasta": 15.5,
+   "texto": "ysevuelve / SAPIENS",
+   "zona": "abajo"
+  },
+  {
+   "desde": 16.0,
+   "hasta": 16.5,
+   "texto": "negra / SAPIENS",
+   "zona": "abajo"
+  },
+  {
+   "desde": 17.0,
+   "hasta": 17.0,
+   "texto": "cuando / SAPIENS",
+   "zona": "abajo"
+  },
+  {
+   "desde": 17.5,
+   "hasta": 18.0,
+   "texto": "loaprietas / SAPIENS",
+   "zona": "abajo"
+  },
+  {
+   "desde": 18.5,
+   "hasta": 18.5,
+   "texto": "como / SAPIENS",
+   "zona": "abajo"
+  },
+  {
+   "desde": 19.0,
+   "hasta": 19.0,
+   "texto": "un pequeno / SAPIENS",
+   "zona": "abajo"
+  },
+  {
+   "desde": 19.5,
+   "hasta": 19.5,
+   "texto": "tapon / SAPIENS",
+   "zona": "abajo"
+  },
+  {
+   "desde": 20.0,
+   "hasta": 20.5,
+   "texto": "amarillento / SAPIENS",
+   "zona": "abajo"
+  },
+  {
+   "desde": 21.0,
+   "hasta": 21.5,
+   "texto": "oblanquecino / SAPIENS",
+   "zona": "abajo"
+  },
+  {
+   "desde": 22.0,
+   "hasta": 22.0,
+   "texto": "Ese material / SAPIENS",
+   "zona": "abajo"
+  },
+  {
+   "desde": 22.5,
+   "hasta": 22.5,
+   "texto": "estaba / SAPIENS",
+   "zona": "abajo"
+  },
+  {
+   "desde": 23.0,
+   "hasta": 23.0,
+   "texto": "compactado / SAPIENS",
+   "zona": "abajo"
+  },
+  {
+   "desde": 23.5,
+   "hasta": 23.5,
+   "texto": "dentro / SAPIENS",
+   "zona": "abajo"
+  },
+  {
+   "desde": 24.0,
+   "hasta": 24.5,
+   "texto": "delporo / SAPIENS",
+   "zona": "abajo"
+  },
+  {
+   "desde": 25.0,
+   "hasta": 25.0,
+   "texto": "cuidado / SAPIENS",
+   "zona": "abajo"
+  },
+  {
+   "desde": 25.5,
+   "hasta": 25.5,
+   "texto": "siloaprietas / SAPIENS",
+   "zona": "abajo"
+  },
+  {
+   "desde": 26.0,
+   "hasta": 26.0,
+   "texto": "demasiado / SAPIENS",
+   "zona": "abajo"
+  },
+  {
+   "desde": 26.5,
+   "hasta": 26.5,
+   "texto": "puedes / SAPIENS",
+   "zona": "abajo"
+  },
+  {
+   "desde": 27.0,
+   "hasta": 27.0,
+   "texto": "lastimar / SAPIENS",
+   "zona": "abajo"
+  },
+  {
+   "desde": 27.5,
+   "hasta": 27.5,
+   "texto": "lapiel / SAPIENS",
+   "zona": "abajo"
+  },
+  {
+   "desde": 28.0,
+   "hasta": 28.0,
+   "texto": "inflamar / SAPIENS",
+   "zona": "abajo"
+  },
+  {
+   "desde": 28.5,
+   "hasta": 28.5,
+   "texto": "la zona / SAPIENS",
+   "zona": "abajo"
+  },
+  {
+   "desde": 29.0,
+   "hasta": 29.5,
+   "texto": "empujar / SAPIENS",
+   "zona": "abajo"
+  },
+  {
+   "desde": 30.0,
+   "hasta": 30.0,
+   "texto": "dellcontenido / SAPIENS",
+   "zona": "abajo"
+  },
+  {
+   "desde": 30.5,
+   "hasta": 31.0,
+   "texto": "mas profundo / SAPIENS",
+   "zona": "abajo"
+  },
+  {
+   "desde": 31.5,
+   "hasta": 31.5,
+   "texto": "A diferencia / SAPIENS",
+   "zona": "abajo"
+  },
+  {
+   "desde": 32.0,
+   "hasta": 32.0,
+   "texto": "de una / SAPIENS",
+   "zona": "abajo"
+  },
+  {
+   "desde": 32.5,
+   "hasta": 32.5,
+   "texto": "espinilla / SAPIENS",
+   "zona": "abajo"
+  },
+  {
+   "desde": 33.0,
+   "hasta": 33.0,
+   "texto": "elporo / SAPIENS",
+   "zona": "abajo"
+  },
+  {
+   "desde": 33.5,
+   "hasta": 33.5,
+   "texto": "queda / SAPIENS",
+   "zona": "abajo"
+  },
+  {
+   "desde": 34.0,
+   "hasta": 34.0,
+   "texto": "completamente / SAPIENS",
+   "zona": "abajo"
+  },
+  {
+   "desde": 34.5,
+   "hasta": 34.5,
+   "texto": "cerrado / SAPIENS",
+   "zona": "abajo"
+  },
+  {
+   "desde": 35.0,
+   "hasta": 35.0,
+   "texto": "ahi / SAPIENS",
+   "zona": "abajo"
+  },
+  {
+   "desde": 35.5,
+   "hasta": 35.5,
+   "texto": "la grasa / SAPIENS",
+   "zona": "abajo"
+  },
+  {
+   "desde": 36.0,
+   "hasta": 36.0,
+   "texto": "ylascelulas / SAPIENS",
+   "zona": "abajo"
+  },
+  {
+   "desde": 36.5,
+   "hasta": 36.5,
+   "texto": "muertas / SAPIENS",
+   "zona": "abajo"
+  },
+  {
+   "desde": 37.0,
+   "hasta": 37.0,
+   "texto": "atrapadas / SAPIENS",
+   "zona": "abajo"
+  },
+  {
+   "desde": 37.5,
+   "hasta": 37.5,
+   "texto": "debajo / SAPIENS",
+   "zona": "abajo"
+  },
+  {
+   "desde": 38.0,
+   "hasta": 38.5,
+   "texto": "SAPIENS",
+   "zona": "abajo"
+  },
+  {
+   "desde": 39.0,
+   "hasta": 39.0,
+   "texto": "Las bacterias / SAPIENS",
+   "zona": "abajo"
+  },
+  {
+   "desde": 39.5,
+   "hasta": 39.5,
+   "texto": "pueden",
+   "zona": "abajo"
+  },
+  {
+   "desde": 40.0,
+   "hasta": 40.0,
+   "texto": "multiplicarse / SAPI",
+   "zona": "abajo"
+  },
+  {
+   "desde": 40.5,
+   "hasta": 40.5,
+   "texto": "yel cuerpo",
+   "zona": "abajo"
+  },
+  {
+   "desde": 41.0,
+   "hasta": 41.0,
+   "texto": "responde",
+   "zona": "abajo"
+  },
+  {
+   "desde": 41.5,
+   "hasta": 41.5,
+   "texto": "inflamando",
+   "zona": "abajo"
+  },
+  {
+   "desde": 42.0,
+   "hasta": 42.0,
+   "texto": "toda",
+   "zona": "abajo"
+  },
+  {
+   "desde": 42.5,
+   "hasta": 42.5,
+   "texto": "la zona",
+   "zona": "abajo"
+  },
+  {
+   "desde": 43.0,
+   "hasta": 43.0,
+   "texto": "sepone / SAPIENS",
+   "zona": "abajo"
+  },
+  {
+   "desde": 43.5,
+   "hasta": 43.5,
+   "texto": "roja / SAPIENS",
+   "zona": "abajo"
+  },
+  {
+   "desde": 44.0,
+   "hasta": 44.0,
+   "texto": "se hincha / SAPIENS",
+   "zona": "abajo"
+  },
+  {
+   "desde": 44.5,
+   "hasta": 44.5,
+   "texto": "yempieza / SAPIENS",
+   "zona": "abajo"
+  },
+  {
+   "desde": 45.0,
+   "hasta": 45.0,
+   "texto": "a doler / SAPIENS",
+   "zona": "abajo"
+  },
+  {
+   "desde": 45.5,
+   "hasta": 45.5,
+   "texto": "Ysi / IENS",
+   "zona": "abajo"
+  },
+  {
+   "desde": 46.0,
+   "hasta": 46.0,
+   "texto": "celulas",
+   "zona": "abajo"
+  },
+  {
+   "desde": 46.5,
+   "hasta": 46.5,
+   "texto": "dedefensa",
+   "zona": "abajo"
+  },
+  {
+   "desde": 47.0,
+   "hasta": 47.0,
+   "texto": "yrestos",
+   "zona": "abajo"
+  },
+  {
+   "desde": 47.5,
+   "hasta": 47.5,
+   "texto": "dentro / APIENS",
+   "zona": "abajo"
+  },
+  {
+   "desde": 48.0,
+   "hasta": 48.0,
+   "texto": "dentro / APIEN",
+   "zona": "abajo"
+  },
+  {
+   "desde": 48.5,
+   "hasta": 48.5,
+   "texto": "aparece / SAPIENS",
+   "zona": "abajo"
+  },
+  {
+   "desde": 49.0,
+   "hasta": 49.0,
+   "texto": "esa punta / SAPIENS",
+   "zona": "abajo"
+  },
+  {
+   "desde": 49.5,
+   "hasta": 49.5,
+   "texto": "blanca / SAPIENS",
+   "zona": "abajo"
+  },
+  {
+   "desde": 50.0,
+   "hasta": 50.5,
+   "texto": "sndap / SAPIENS",
+   "zona": "abajo"
+  },
+  {
+   "desde": 51.0,
+   "hasta": 51.0,
+   "texto": "Asique / SAPIENS",
+   "zona": "abajo"
+  },
+  {
+   "desde": 51.5,
+   "hasta": 51.5,
+   "texto": "negro / SAPIENS",
+   "zona": "abajo"
+  },
+  {
+   "desde": 52.0,
+   "hasta": 52.0,
+   "texto": "estä / SAPIENS",
+   "zona": "abajo"
+  },
+  {
+   "desde": 52.5,
+   "hasta": 52.5,
+   "texto": "abierto / SAPIENS",
+   "zona": "abajo"
+  },
+  {
+   "desde": 53.0,
+   "hasta": 53.5,
+   "texto": "yoxidado / SAPIENS",
+   "zona": "abajo"
+  },
+  {
+   "desde": 54.0,
+   "hasta": 54.0,
+   "texto": "la espinilla / SAPIENS",
+   "zona": "abajo"
+  },
+  {
+   "desde": 54.5,
+   "hasta": 55.0,
+   "texto": "cerrada / SAPIENS",
+   "zona": "abajo"
+  },
+  {
+   "desde": 55.5,
+   "hasta": 55.5,
+   "texto": "inflamada / SAPIENS",
+   "zona": "abajo"
+  },
+  {
+   "desde": 56.0,
+   "hasta": 56.0,
+   "texto": "mas / SAPIENS",
+   "zona": "abajo"
+  },
+  {
+   "desde": 56.5,
+   "hasta": 56.5,
+   "texto": "irritada / SAPIENS",
+   "zona": "abajo"
+  },
+  {
+   "desde": 57.0,
+   "hasta": 57.0,
+   "texto": "por dentro / SAPIENS",
+   "zona": "abajo"
+  },
+  {
+   "desde": 57.5,
+   "hasta": 57.5,
+   "texto": "De cualquier / SAPIENS",
+   "zona": "abajo"
+  },
+  {
+   "desde": 58.0,
+   "hasta": 58.5,
+   "texto": "forma / SAPIENS",
+   "zona": "abajo"
+  },
+  {
+   "desde": 59.0,
+   "hasta": 59.0,
+   "texto": "no exprimas / SAPIENS",
+   "zona": "abajo"
+  },
+  {
+   "desde": 59.5,
+   "hasta": 59.5,
+   "texto": "de losdos / SAPIENS",
+   "zona": "abajo"
+  },
+  {
+   "desde": 60.0,
+   "hasta": 60.0,
+   "texto": "SAPIENS",
+   "zona": "abajo"
+  }
+ ],
+ "primer_texto_s": 0.0,
+ "texto_gancho": "Cuando | un punto / SAPIENS | negro / SAPIENS | ese color / SAPIENS | oscuro / SAPIENS | no significa / SAPIENS",
+ "palabras_texto_gancho": 14,
+ "pct_tiempo_con_texto": 100,
+ "habla": {
+  "hay_voz": true,
+  "primera_palabra_s": 0.0,
+  "palabras": 193,
+  "palabras_por_seg": 3.22,
+  "palabras_por_seg_hablando": 3.68,
+  "palabras_primeros_3s": 12,
+  "frase_primeros_3s": "Cuando te sale un punto negro, ese color oscuro no significa que"
+ },
+ "volumen": {
+  "integrado_lufs": -25.6,
+  "por_segundo": [
+   -54.2,
+   -25.9,
+   -26.4,
+   -28.1,
+   -29.0,
+   -25.6,
+   -26.9,
+   -27.7,
+   -26.5,
+   -27.5,
+   -27.0,
+   -26.8,
+   -27.9,
+   -27.6,
+   -27.8,
+   -25.6,
+   -26.4,
+   -25.7,
+   -27.1,
+   -26.6,
+   -25.8,
+   -26.0,
+   -25.9,
+   -25.7,
+   -26.3,
+   -25.4,
+   -24.2,
+   -25.5,
+   -27.3,
+   -27.7,
+   -27.9,
+   -27.3,
+   -24.7,
+   -24.8,
+   -26.0,
+   -26.1,
+   -24.7,
+   -26.1,
+   -26.5,
+   -25.6,
+   -25.6,
+   -25.1,
+   -25.7,
+   -24.1,
+   -24.3,
+   -24.8,
+   -23.5,
+   -24.0,
+   -24.6,
+   -23.9,
+   -25.8,
+   -25.3,
+   -24.4,
+   -24.5,
+   -24.9,
+   -23.9,
+   -24.0,
+   -26.0,
+   -27.9,
+   -24.3,
+   -28.8
+  ],
+  "silencios": []
+ }
+}

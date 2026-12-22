@@ -89,8 +89,11 @@ def run(vid, url):
     shutil.rmtree(d_out, ignore_errors=True); os.makedirs(d_out)
     info, src, dur = descargar(vid, url)
     segs, inf, palabras = transcribir(src)
-    med = medir(src, dur, palabras)
-    cs = med["cortes"]
+    try:
+        med = medir(src, dur, palabras)
+    except Exception as e:  # sin medidas el vídeo sigue sirviendo: no se pierde
+        med = {"error": str(e)[:300]}
+    cs = med.get("cortes") or []
     frame(src, min(0.5, dur / 2), 360).save(os.path.join(d_out, "portada.jpg"), quality=82)
     fr = extract_frames(src, W)
     hojas = []

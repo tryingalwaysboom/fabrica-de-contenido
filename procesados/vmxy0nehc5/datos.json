@@ -1,0 +1,137 @@
+{
+ "id": "vmxy0nehc5",
+ "url": "https://vm.tiktok.com/YGWntKWRD/",
+ "tiktok_id": "7701255356621655318",
+ "titulo": "Si cambias solo dos ruedas, casi seguro que las pones donde no toca. Delante se gastan, pero las nuevas van detrás: con lluvia, te pueden salvar de un",
+ "cuenta": "@importacrew",
+ "duracion": 42.0,
+ "ancho": 1080,
+ "alto": 1920,
+ "frames": 143,
+ "paso": 0.3,
+ "hojas": [
+  {
+   "file": "hoja-01.jpg",
+   "desde": 0.0,
+   "hasta": 4.5
+  },
+  {
+   "file": "hoja-02.jpg",
+   "desde": 4.8,
+   "hasta": 9.3
+  },
+  {
+   "file": "hoja-03.jpg",
+   "desde": 9.6,
+   "hasta": 14.1
+  },
+  {
+   "file": "hoja-04.jpg",
+   "desde": 14.4,
+   "hasta": 18.9
+  },
+  {
+   "file": "hoja-05.jpg",
+   "desde": 19.2,
+   "hasta": 23.7
+  },
+  {
+   "file": "hoja-06.jpg",
+   "desde": 24.0,
+   "hasta": 28.5
+  },
+  {
+   "file": "hoja-07.jpg",
+   "desde": 28.8,
+   "hasta": 33.3
+  },
+  {
+   "file": "hoja-08.jpg",
+   "desde": 33.6,
+   "hasta": 38.1
+  },
+  {
+   "file": "hoja-09.jpg",
+   "desde": 38.4,
+   "hasta": 42.6
+  }
+ ],
+ "portada": "portada.jpg",
+ "m": {
+  "vistas": 2800000,
+  "likes": 89900,
+  "coment": 858,
+  "compart": 13500,
+  "guard": 11589
+ },
+ "audio": {
+  "url": "https://vm.tiktok.com/YGWntKWRD/",
+  "idioma": "es",
+  "modelo": "small",
+  "texto": "Si compras solo dos neumáticos nuevos, probablemente los pondrías donde no toca. Delante o detrás. Casi todos los ponen delante, porque es donde más se gastan. Pero cuando llueve, una rueda gastada no puede echar el agua y se queda flotando encima. Si flotan las de delante, el coche se abre en la curva. Sueltas el gas y vuelve a agarrar. Pero si flotan las de atrás, la parte trasera se te escapa y el coche da un trompo. Es como un dardo. Las plumas de atrás lo mantienen recto. Tíralo al revés y se da la vuelta. Así que las nuevas siempre detrás, aunque tu coche sea de tracción delantera. Únete a la comunidad de Importa Crew y que tus ruedas nuevas vayan donde tocan.",
+  "segmentos": [
+   {
+    "inicio": 0.0,
+    "fin": 5.0,
+    "texto": "Si compras solo dos neumáticos nuevos, probablemente los pondrías donde no toca."
+   },
+   {
+    "inicio": 5.0,
+    "fin": 6.9,
+    "texto": "Delante o detrás."
+   },
+   {
+    "inicio": 6.9,
+    "fin": 10.5,
+    "texto": "Casi todos los ponen delante, porque es donde más se gastan."
+   },
+   {
+    "inicio": 10.5,
+    "fin": 16.0,
+    "texto": "Pero cuando llueve, una rueda gastada no puede echar el agua y se queda flotando encima."
+   },
+   {
+    "inicio": 16.0,
+    "fin": 19.4,
+    "texto": "Si flotan las de delante, el coche se abre en la curva."
+   },
+   {
+    "inicio": 19.4,
+    "fin": 21.8,
+    "texto": "Sueltas el gas y vuelve a agarrar."
+   },
+   {
+    "inicio": 21.8,
+    "fin": 27.0,
+    "texto": "Pero si flotan las de atrás, la parte trasera se te escapa y el coche da un trompo."
+   },
+   {
+    "inicio": 27.0,
+    "fin": 28.2,
+    "texto": "Es como un dardo."
+   },
+   {
+    "inicio": 28.2,
+    "fin": 30.5,
+    "texto": "Las plumas de atrás lo mantienen recto."
+   },
+   {
+    "inicio": 30.5,
+    "fin": 32.9,
+    "texto": "Tíralo al revés y se da la vuelta."
+   },
+   {
+    "inicio": 32.9,
+    "fin": 37.6,
+    "texto": "Así que las nuevas siempre detrás, aunque tu coche sea de tracción delantera."
+   },
+   {
+    "inicio": 37.6,
+    "fin": 41.7,
+    "texto": "Únete a la comunidad de Importa Crew y que tus ruedas nuevas vayan donde tocan."
+   }
+  ],
+  "descripcion": "Si cambias solo dos ruedas, casi seguro que las pones donde no toca. Delante se gastan, pero las nuevas van detrás: con lluvia, te pueden salvar de un trompo. #trucos #motor #coche",
+  "musica": "sonido original – 𝐈𝐦𝐩𝐨𝐫𝐭𝐚 𝐂𝐫𝐞𝐰 🇪🇺"
+ }
+}

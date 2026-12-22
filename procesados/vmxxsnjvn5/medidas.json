@@ -1,0 +1,851 @@
+{
+ "cortes": [],
+ "n_cortes": 0,
+ "primer_corte_s": null,
+ "cortes_por_10s": 0.0,
+ "plano_medio_s": 69.0,
+ "plano_mas_largo_s": 69.0,
+ "texto_pantalla": [
+  {
+   "desde": 0.0,
+   "hasta": 0.0,
+   "texto": ":Dormir",
+   "zona": "arriba"
+  },
+  {
+   "desde": 0.5,
+   "hasta": 0.5,
+   "texto": "Dormir con",
+   "zona": "arriba"
+  },
+  {
+   "desde": 1.0,
+   "hasta": 1.0,
+   "texto": "Dormir con brasier / hace / 00",
+   "zona": "arriba"
+  },
+  {
+   "desde": 1.5,
+   "hasta": 2.0,
+   "texto": "Dormir con brasier / hace dano?",
+   "zona": "arriba"
+  },
+  {
+   "desde": 2.5,
+   "hasta": 2.5,
+   "texto": "Te dijeron",
+   "zona": "arriba"
+  },
+  {
+   "desde": 3.0,
+   "hasta": 3.0,
+   "texto": "Te dijeron que,",
+   "zona": "arriba"
+  },
+  {
+   "desde": 3.5,
+   "hasta": 3.5,
+   "texto": "Te dijeron que si lo",
+   "zona": "arriba"
+  },
+  {
+   "desde": 4.0,
+   "hasta": 4.0,
+   "texto": "toda",
+   "zona": "arriba"
+  },
+  {
+   "desde": 4.5,
+   "hasta": 4.5,
+   "texto": "toda la noche,",
+   "zona": "arriba"
+  },
+  {
+   "desde": 5.0,
+   "hasta": 5.0,
+   "texto": "toda la noche,te",
+   "zona": "arriba"
+  },
+  {
+   "desde": 5.5,
+   "hasta": 5.5,
+   "texto": "toda la noche,te / puede dar",
+   "zona": "arriba"
+  },
+  {
+   "desde": 6.0,
+   "hasta": 6.0,
+   "texto": "cancer.",
+   "zona": "arriba"
+  },
+  {
+   "desde": 7.0,
+   "hasta": 7.0,
+   "texto": "sinal lo",
+   "zona": "arriba"
+  },
+  {
+   "desde": 7.5,
+   "hasta": 7.5,
+   "texto": "anb sesn ol ou s",
+   "zona": "arriba"
+  },
+  {
+   "desde": 8.0,
+   "hasta": 8.0,
+   "texto": "se te cae",
+   "zona": "arriba"
+  },
+  {
+   "desde": 8.5,
+   "hasta": 8.5,
+   "texto": "se te cae lel pecho.",
+   "zona": "arriba"
+  },
+  {
+   "desde": 9.0,
+   "hasta": 9.0,
+   "texto": "eCual",
+   "zona": "arriba"
+  },
+  {
+   "desde": 9.5,
+   "hasta": 9.5,
+   "texto": "ECual es verdad?",
+   "zona": "arriba"
+  },
+  {
+   "desde": 10.0,
+   "hasta": 10.0,
+   "texto": "Cual es verdad?",
+   "zona": "arriba"
+  },
+  {
+   "desde": 10.5,
+   "hasta": 11.0,
+   "texto": "Cual esverdad? / Ninguna.",
+   "zona": "arriba"
+  },
+  {
+   "desde": 11.5,
+   "hasta": 11.5,
+   "texto": "Ese",
+   "zona": "arriba"
+  },
+  {
+   "desde": 12.0,
+   "hasta": 12.0,
+   "texto": "Ese miedo al",
+   "zona": "arriba"
+  },
+  {
+   "desde": 12.5,
+   "hasta": 12.5,
+   "texto": "Ese miedo al cancer",
+   "zona": "arriba"
+  },
+  {
+   "desde": 13.0,
+   "hasta": 13.0,
+   "texto": "Ese miedo al cancer / no salio",
+   "zona": "arriba"
+  },
+  {
+   "desde": 13.5,
+   "hasta": 14.0,
+   "texto": "de un estudio",
+   "zona": "arriba"
+  },
+  {
+   "desde": 14.5,
+   "hasta": 14.5,
+   "texto": "de un estudio: sali6 / 1995",
+   "zona": "centro"
+  },
+  {
+   "desde": 15.0,
+   "hasta": 15.0,
+   "texto": "de un estudio:salio / de un / 1995",
+   "zona": "arriba"
+  },
+  {
+   "desde": 15.5,
+   "hasta": 15.5,
+   "texto": "libro. / 1995 / capitulo 1 -—",
+   "zona": "arriba"
+  },
+  {
+   "desde": 16.0,
+   "hasta": 16.0,
+   "texto": "Sus / 1995 / capitulo 1 -",
+   "zona": "arriba"
+  },
+  {
+   "desde": 16.5,
+   "hasta": 16.5,
+   "texto": "Sus autores / 1995 / capitulo 1 - / elbrasieratrapalas",
+   "zona": "centro"
+  },
+  {
+   "desde": 17.0,
+   "hasta": 17.0,
+   "texto": "Sus autores decian / que / 1995 / capitulo 1 - / 《el brasier atrapa las toxinas》",
+   "zona": "centro"
+  },
+  {
+   "desde": 17.5,
+   "hasta": 17.5,
+   "texto": "brasier / 1995 / capitulo 1 - / 《el brasier atrapa las toxinas》",
+   "zona": "centro"
+  },
+  {
+   "desde": 18.0,
+   "hasta": 18.0,
+   "texto": "brasier aprieta / 1995 / capitulo 1 - / 《el brasier atrapa las toxinas>",
+   "zona": "centro"
+  },
+  {
+   "desde": 18.5,
+   "hasta": 18.5,
+   "texto": "brasier aprieta los / 1995 / capitulo 1 - / 《el brasier atrapa las toxinas>",
+   "zona": "centro"
+  },
+  {
+   "desde": 19.0,
+   "hasta": 19.0,
+   "texto": "brasier aprieta los / conductos / capitulo 1 - / <el brasier atrapa las toxinas>",
+   "zona": "centro"
+  },
+  {
+   "desde": 19.5,
+   "hasta": 19.5,
+   "texto": "que limpian / 1995 / capitulo 1 - / 《el brasier atrapa las toxinas>",
+   "zona": "centro"
+  },
+  {
+   "desde": 20.0,
+   "hasta": 20.0,
+   "texto": "que limpian el pecho, / 1995 / capitulo 1 - / 《el brasier atrapa las toxinas》",
+   "zona": "centro"
+  },
+  {
+   "desde": 20.5,
+   "hasta": 20.5,
+   "texto": "que limpian el pecho / 1995 / capitulo 1- / 《el brasier atrapa las toxinas>",
+   "zona": "centro"
+  },
+  {
+   "desde": 21.0,
+   "hasta": 21.0,
+   "texto": "ahi se / 1995 / capitulo 1 - / 《el brasier atrapa las toxinas>",
+   "zona": "centro"
+  },
+  {
+   "desde": 21.5,
+   "hasta": 21.5,
+   "texto": "ahi se quedan las / 1995 / capitulo 1- / <el brasier atrapa las toxinas>",
+   "zona": "centro"
+  },
+  {
+   "desde": 22.0,
+   "hasta": 22.0,
+   "texto": "ahi se quedan las / toxinas. / 1995° / capitulo 1- / 《el brasier atrapa las toxinas>",
+   "zona": "centro"
+  },
+  {
+   "desde": 22.5,
+   "hasta": 22.5,
+   "texto": "1995 / capitulo 1- / <el brasier atrapa las toxinas>",
+   "zona": "centro"
+  },
+  {
+   "desde": 23.0,
+   "hasta": 23.0,
+   "texto": "Sonaba / 1995 / capitulo 1 — / 《el brasier atrapa las toxinas>",
+   "zona": "centro"
+  },
+  {
+   "desde": 23.5,
+   "hasta": 23.5,
+   "texto": "Sonaba logico, / 1995 / capitulo 1 - / 《el brasier atrapa las toxinas》",
+   "zona": "centro"
+  },
+  {
+   "desde": 24.0,
+   "hasta": 24.0,
+   "texto": "Sonaba logico pero / 1995 / capitulo 1- / 《el brasier atrapa las toxinas》",
+   "zona": "centro"
+  },
+  {
+   "desde": 24.5,
+   "hasta": 24.5,
+   "texto": "1995 / capitulo 1 - / 《el brasier atrapa las toxinas>",
+   "zona": "centro"
+  },
+  {
+   "desde": 25.0,
+   "hasta": 25.0,
+   "texto": "habia comprobado. / 1995 / capitulo 1- / SIN PRUEBA / 《el brasier atrapa las toxinas>",
+   "zona": "centro"
+  },
+  {
+   "desde": 25.5,
+   "hasta": 25.5,
+   "texto": "habia comprobado. / 1995 / capitulo 1- / SINPRUEBAF / <el brasier atrapa las toxinas>",
+   "zona": "centro"
+  },
+  {
+   "desde": 26.0,
+   "hasta": 26.0,
+   "texto": "Hasta / 1995 / capitulo 1- / SIN PRUEBA / <el brasier atrapa las toxinas>",
+   "zona": "centro"
+  },
+  {
+   "desde": 26.5,
+   "hasta": 26.5,
+   "texto": "Hasta que un estudio / 1995 / capitulo1- CONTROLES / SINPRUEBA / 《el brasier atrapa las toxinas>",
+   "zona": "centro"
+  },
+  {
+   "desde": 27.0,
+   "hasta": 27.0,
+   "texto": "Ceun / comparo / 2014 / ESTUDIO DE CASOSY CONTROLES",
+   "zona": "arriba"
+  },
+  {
+   "desde": 27.5,
+   "hasta": 27.5,
+   "texto": "mas / 2014 / ESTUDIO DE CASOS Y.CONTROLES",
+   "zona": "arriba"
+  },
+  {
+   "desde": 28.0,
+   "hasta": 28.5,
+   "texto": "1.500 / 2014 / ESTUDIO DE CASOSY CONTROLES / +1.500",
+   "zona": "centro"
+  },
+  {
+   "desde": 29.0,
+   "hasta": 29.0,
+   "texto": "1.500 / mujeres, / 2014 / ESTUDIO DECASOSYCONTROLES / +1.500",
+   "zona": "centro"
+  },
+  {
+   "desde": 29.5,
+   "hasta": 29.5,
+   "texto": "1.500 / mujeres,con / 2014 / ESTUDIODECASOSY CONTROLES / +1.500",
+   "zona": "centro"
+  },
+  {
+   "desde": 30.0,
+   "hasta": 30.0,
+   "texto": "cancer / 2014 / ESTUDIO DECASOSYCONTROLES / con cancer sin cancer",
+   "zona": "centro"
+  },
+  {
+   "desde": 30.5,
+   "hasta": 30.5,
+   "texto": "sin / 2014 / ESTUDIO DE CASOSY CONTROLES / con cancer sin cancer",
+   "zona": "centro"
+  },
+  {
+   "desde": 31.0,
+   "hasta": 31.0,
+   "texto": "y sin él. / 2014 / ESTUDIO DECASOSYCONTROLES / con cancer sin cancer",
+   "zona": "centro"
+  },
+  {
+   "desde": 31.5,
+   "hasta": 31.5,
+   "texto": "horas / 2014 / ESTUDIO DECASOSYCONTROLES / concancer sincancer",
+   "zona": "centro"
+  },
+  {
+   "desde": 32.0,
+   "hasta": 32.0,
+   "texto": "horas al dia, / 2014 / ESTUDIODECASOSYCONTROLES / concancer sincancer",
+   "zona": "centro"
+  },
+  {
+   "desde": 32.5,
+   "hasta": 32.5,
+   "texto": "varilla, / 2014 / ESTUDIO DECASOSYCONTROLES / concancer sincancer",
+   "zona": "centro"
+  },
+  {
+   "desde": 33.0,
+   "hasta": 33.0,
+   "texto": "varilla, / 2014 / ESTUDIODECASOSYCONTROLES / concancer sincancer",
+   "zona": "centro"
+  },
+  {
+   "desde": 33.5,
+   "hasta": 33.5,
+   "texto": "edad / 2014 / ESTUDIO DECASOSYCONTROLES / concancer sincancer",
+   "zona": "centro"
+  },
+  {
+   "desde": 34.0,
+   "hasta": 34.0,
+   "texto": "empezaron: / 2014 / ESTUDIO DECASOSYCONTROLES / concancer sincancer",
+   "zona": "centro"
+  },
+  {
+   "desde": 34.5,
+   "hasta": 34.5,
+   "texto": "empezaron: / 2014 / ESTUDIO DECASOSY CONTROLES / con cancer sincancer",
+   "zona": "centro"
+  },
+  {
+   "desde": 35.0,
+   "hasta": 35.0,
+   "texto": "nada / 2014 / ESTUDIO DECASOSY CONTROLES / concancer sincancer",
+   "zona": "centro"
+  },
+  {
+   "desde": 35.5,
+   "hasta": 35.5,
+   "texto": "nada cambiaba / 2014 / ESTUDIO DECASOSYCONTROLES / concancer sincancer",
+   "zona": "centro"
+  },
+  {
+   "desde": 36.0,
+   "hasta": 36.5,
+   "texto": "nada / riesgo. / 2014 / ESTUDIO DECASOSYCONTROLES / concancer sincancer",
+   "zona": "centro"
+  },
+  {
+   "desde": 37.0,
+   "hasta": 37.0,
+   "texto": "Y lodel / YCONTROLES / 1995 / sin cancer",
+   "zona": "centro"
+  },
+  {
+   "desde": 37.5,
+   "hasta": 37.5,
+   "texto": "Y,lo del pecho caido / 000",
+   "zona": "centro"
+  },
+  {
+   "desde": 38.0,
+   "hasta": 38.0,
+   "texto": "o del pecho caido / tampoco:",
+   "zona": "arriba"
+  },
+  {
+   "desde": 38.5,
+   "hasta": 38.5,
+   "texto": "b del pecho caido / tampoco:",
+   "zona": "arriba"
+  },
+  {
+   "desde": 39.0,
+   "hasta": 39.0,
+   "texto": "no",
+   "zona": "arriba"
+  },
+  {
+   "desde": 39.5,
+   "hasta": 39.5,
+   "texto": "no hay pruebas",
+   "zona": "arriba"
+  },
+  {
+   "desde": 40.0,
+   "hasta": 40.0,
+   "texto": "brasier",
+   "zona": "arriba"
+  },
+  {
+   "desde": 40.5,
+   "hasta": 40.5,
+   "texto": "brasier lo",
+   "zona": "arriba"
+  },
+  {
+   "desde": 41.0,
+   "hasta": 41.0,
+   "texto": "brasier lo evite,",
+   "zona": "arriba"
+  },
+  {
+   "desde": 41.5,
+   "hasta": 41.5,
+   "texto": "brasier lo evite, ni de / dia",
+   "zona": "arriba"
+  },
+  {
+   "desde": 42.0,
+   "hasta": 42.0,
+   "texto": "ni de",
+   "zona": "arriba"
+  },
+  {
+   "desde": 42.5,
+   "hasta": 42.5,
+   "texto": "ni de noche.",
+   "zona": "arriba"
+  },
+  {
+   "desde": 43.0,
+   "hasta": 43.0,
+   "texto": "que",
+   "zona": "arriba"
+  },
+  {
+   "desde": 43.5,
+   "hasta": 43.5,
+   "texto": "Lo que lo hace caer",
+   "zona": "arriba"
+  },
+  {
+   "desde": 44.0,
+   "hasta": 44.0,
+   "texto": "Lo que lo hace caer / es",
+   "zona": "arriba"
+  },
+  {
+   "desde": 44.5,
+   "hasta": 44.5,
+   "texto": "la edad, / EDA / 26",
+   "zona": "centro"
+  },
+  {
+   "desde": 45.0,
+   "hasta": 45.0,
+   "texto": "la edad,los / EDAD / 31",
+   "zona": "centro"
+  },
+  {
+   "desde": 45.5,
+   "hasta": 45.5,
+   "texto": "laledad,loscambios / de / EDAD / 35",
+   "zona": "centro"
+  },
+  {
+   "desde": 46.0,
+   "hasta": 46.0,
+   "texto": "laedad,loscambios / depeso / EDAD / 40",
+   "zona": "centro"
+  },
+  {
+   "desde": 46.5,
+   "hasta": 46.5,
+   "texto": "los embarazos / EDAD / 44",
+   "zona": "centro"
+  },
+  {
+   "desde": 47.0,
+   "hasta": 47.0,
+   "texto": "los embarazos / EDAD / 45",
+   "zona": "centro"
+  },
+  {
+   "desde": 47.5,
+   "hasta": 48.0,
+   "texto": "los embarazos y el / cigarro. / EDAD / 45",
+   "zona": "centro"
+  },
+  {
+   "desde": 48.5,
+   "hasta": 48.5,
+   "texto": "Entonces, / EDAD / 45",
+   "zona": "centro"
+  },
+  {
+   "desde": 49.0,
+   "hasta": 49.0,
+   "texto": "Entonces,",
+   "zona": "arriba"
+  },
+  {
+   "desde": 49.5,
+   "hasta": 49.5,
+   "texto": "Entonces, dormir",
+   "zona": "arriba"
+  },
+  {
+   "desde": 50.0,
+   "hasta": 50.0,
+   "texto": "Entonces,idormir / con él",
+   "zona": "arriba"
+  },
+  {
+   "desde": 50.5,
+   "hasta": 51.0,
+   "texto": "hace algo?",
+   "zona": "arriba"
+  },
+  {
+   "desde": 51.5,
+   "hasta": 51.5,
+   "texto": "Solo",
+   "zona": "arriba"
+  },
+  {
+   "desde": 52.0,
+   "hasta": 52.5,
+   "texto": "Solo si te aprieta:",
+   "zona": "arriba"
+  },
+  {
+   "desde": 53.0,
+   "hasta": 53.0,
+   "texto": "Solo si te aprieta: / varilla",
+   "zona": "arriba"
+  },
+  {
+   "desde": 53.5,
+   "hasta": 53.5,
+   "texto": "se clava,",
+   "zona": "arriba"
+  },
+  {
+   "desde": 54.0,
+   "hasta": 54.0,
+   "texto": "se clava,te",
+   "zona": "arriba"
+  },
+  {
+   "desde": 54.5,
+   "hasta": 54.5,
+   "texto": "se clava, te marca",
+   "zona": "arriba"
+  },
+  {
+   "desde": 55.0,
+   "hasta": 55.0,
+   "texto": "se clavate marca la / piel,",
+   "zona": "arriba"
+  },
+  {
+   "desde": 55.5,
+   "hasta": 56.0,
+   "texto": "te da calor",
+   "zona": "arriba"
+  },
+  {
+   "desde": 56.5,
+   "hasta": 56.5,
+   "texto": "te da calor y duermes",
+   "zona": "arriba"
+  },
+  {
+   "desde": 57.0,
+   "hasta": 57.0,
+   "texto": "te da calor y duermes / peor.",
+   "zona": "arriba"
+  },
+  {
+   "desde": 57.5,
+   "hasta": 57.5,
+   "texto": "Asi",
+   "zona": "arriba"
+  },
+  {
+   "desde": 58.0,
+   "hasta": 58.0,
+   "texto": "Asi que no / 000",
+   "zona": "centro"
+  },
+  {
+   "desde": 58.5,
+   "hasta": 59.0,
+   "texto": "Asi que no es / peligroso",
+   "zona": "arriba"
+  },
+  {
+   "desde": 59.5,
+   "hasta": 60.0,
+   "texto": "milagroso:",
+   "zona": "arriba"
+  },
+  {
+   "desde": 60.5,
+   "hasta": 60.5,
+   "texto": "milagroso:si / duermes",
+   "zona": "arriba"
+  },
+  {
+   "desde": 61.0,
+   "hasta": 61.0,
+   "texto": "milagroso:si / duermes comoda,",
+   "zona": "arriba"
+  },
+  {
+   "desde": 61.5,
+   "hasta": 62.0,
+   "texto": "dejatelo;",
+   "zona": "arriba"
+  },
+  {
+   "desde": 62.5,
+   "hasta": 62.5,
+   "texto": "dejatelo;si te",
+   "zona": "arriba"
+  },
+  {
+   "desde": 63.0,
+   "hasta": 63.0,
+   "texto": "dejatelo;si te / aprieta,",
+   "zona": "arriba"
+  },
+  {
+   "desde": 63.5,
+   "hasta": 64.0,
+   "texto": "quitatelo.",
+   "zona": "arriba"
+  },
+  {
+   "desde": 64.5,
+   "hasta": 64.5,
+   "texto": "sigueme,",
+   "zona": "arriba"
+  },
+  {
+   "desde": 65.0,
+   "hasta": 65.0,
+   "texto": "sigueme,que",
+   "zona": "arriba"
+  },
+  {
+   "desde": 65.5,
+   "hasta": 65.5,
+   "texto": "sigueme, que en tu / cajon",
+   "zona": "arriba"
+  },
+  {
+   "desde": 66.0,
+   "hasta": 66.0,
+   "texto": "quedan",
+   "zona": "arriba"
+  },
+  {
+   "desde": 66.5,
+   "hasta": 66.5,
+   "texto": "ledan mas",
+   "zona": "arriba"
+  },
+  {
+   "desde": 67.0,
+   "hasta": 67.0,
+   "texto": "quedan mas mitos / por",
+   "zona": "arriba"
+  },
+  {
+   "desde": 67.5,
+   "hasta": 68.5,
+   "texto": "desmentir.",
+   "zona": "arriba"
+  }
+ ],
+ "primer_texto_s": 0.0,
+ "texto_gancho": ":Dormir | Dormir con | Dormir con brasier / hace / 00 | Dormir con brasier / hace dano? | Te dijeron",
+ "palabras_texto_gancho": 15,
+ "pct_tiempo_con_texto": 99,
+ "habla": {
+  "hay_voz": true,
+  "primera_palabra_s": 0.0,
+  "palabras": 194,
+  "palabras_por_seg": 2.81,
+  "palabras_por_seg_hablando": 3.48,
+  "palabras_primeros_3s": 7,
+  "frase_primeros_3s": "¿Dormir con brasier hace daño? Te dijeron"
+ },
+ "volumen": {
+  "integrado_lufs": -23.3,
+  "por_segundo": [
+   -52.3,
+   -23.8,
+   -33.3,
+   -23.1,
+   -22.0,
+   -22.9,
+   -27.9,
+   -21.6,
+   -24.4,
+   -29.8,
+   -35.5,
+   -27.3,
+   -22.5,
+   -22.6,
+   -30.7,
+   -25.4,
+   -25.8,
+   -24.4,
+   -23.3,
+   -24.2,
+   -26.0,
+   -22.8,
+   -32.6,
+   -24.9,
+   -21.8,
+   -30.9,
+   -24.8,
+   -22.9,
+   -22.7,
+   -27.1,
+   -24.6,
+   -28.6,
+   -23.4,
+   -21.7,
+   -23.9,
+   -22.9,
+   -31.1,
+   -23.3,
+   -25.0,
+   -24.5,
+   -25.4,
+   -24.9,
+   -26.6,
+   -25.0,
+   -24.1,
+   -25.5,
+   -23.8,
+   -24.0,
+   -28.0,
+   -25.2,
+   -23.7,
+   -26.9,
+   -27.7,
+   -22.9,
+   -23.5,
+   -23.6,
+   -23.4,
+   -29.6,
+   -22.7,
+   -23.0,
+   -29.0,
+   -24.0,
+   -27.6,
+   -24.5,
+   -28.6,
+   -23.4,
+   -21.5,
+   -24.9,
+   -75.6
+  ],
+  "silencios": [
+   {
+    "desde": 2.0,
+    "hasta": 2.5
+   },
+   {
+    "desde": 8.8,
+    "hasta": 9.2
+   },
+   {
+    "desde": 9.9,
+    "hasta": 10.5
+   },
+   {
+    "desde": 11.2,
+    "hasta": 11.6
+   },
+   {
+    "desde": 67.9,
+    "hasta": 69.1
+   }
+  ]
+ }
+}

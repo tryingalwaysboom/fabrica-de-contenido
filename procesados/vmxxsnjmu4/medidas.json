@@ -1,0 +1,1032 @@
+{
+ "cortes": [],
+ "n_cortes": 0,
+ "primer_corte_s": null,
+ "cortes_por_10s": 0.0,
+ "plano_medio_s": 87.0,
+ "plano_mas_largo_s": 87.0,
+ "texto_pantalla": [
+  {
+   "desde": 0.0,
+   "hasta": 0.0,
+   "texto": "Quitate",
+   "zona": "arriba"
+  },
+  {
+   "desde": 0.5,
+   "hasta": 1.0,
+   "texto": "Quitate un arete",
+   "zona": "arriba"
+  },
+  {
+   "desde": 1.5,
+   "hasta": 1.5,
+   "texto": "Quitate un arete y",
+   "zona": "arriba"
+  },
+  {
+   "desde": 2.0,
+   "hasta": 2.5,
+   "texto": "Quitate un arete y / huelelo.",
+   "zona": "arriba"
+  },
+  {
+   "desde": 3.5,
+   "hasta": 3.5,
+   "texto": "Ahora",
+   "zona": "arriba"
+  },
+  {
+   "desde": 4.0,
+   "hasta": 4.5,
+   "texto": "Ahora si,",
+   "zona": "arriba"
+  },
+  {
+   "desde": 5.0,
+   "hasta": 5.0,
+   "texto": "Ahora si,tenemos / que",
+   "zona": "arriba"
+  },
+  {
+   "desde": 5.5,
+   "hasta": 5.5,
+   "texto": "Ahora si tenemos / quehablar.",
+   "zona": "arriba"
+  },
+  {
+   "desde": 6.0,
+   "hasta": 6.0,
+   "texto": "iPor",
+   "zona": "arriba"
+  },
+  {
+   "desde": 6.5,
+   "hasta": 6.5,
+   "texto": "Por que huele",
+   "zona": "arriba"
+  },
+  {
+   "desde": 7.0,
+   "hasta": 7.0,
+   "texto": "Por a huele a / queso,",
+   "zona": "arriba"
+  },
+  {
+   "desde": 7.5,
+   "hasta": 7.5,
+   "texto": "te banas",
+   "zona": "arriba"
+  },
+  {
+   "desde": 8.0,
+   "hasta": 8.0,
+   "texto": "te banas todos",
+   "zona": "arriba"
+  },
+  {
+   "desde": 8.5,
+   "hasta": 9.0,
+   "texto": "te banas todos los / dias?",
+   "zona": "arriba"
+  },
+  {
+   "desde": 9.5,
+   "hasta": 9.5,
+   "texto": "Mira",
+   "zona": "arriba"
+  },
+  {
+   "desde": 10.0,
+   "hasta": 10.0,
+   "texto": "Mira bien el",
+   "zona": "arriba"
+  },
+  {
+   "desde": 10.5,
+   "hasta": 10.5,
+   "texto": "Mira bien e palito:",
+   "zona": "arriba"
+  },
+  {
+   "desde": 11.0,
+   "hasta": 11.0,
+   "texto": "Mira bien el palito: / Eves",
+   "zona": "arriba"
+  },
+  {
+   "desde": 11.5,
+   "hasta": 11.5,
+   "texto": "pastita",
+   "zona": "arriba"
+  },
+  {
+   "desde": 12.0,
+   "hasta": 12.5,
+   "texto": "pastita blanca?",
+   "zona": "arriba"
+  },
+  {
+   "desde": 13.0,
+   "hasta": 13.0,
+   "texto": "pastita blanca? No es",
+   "zona": "arriba"
+  },
+  {
+   "desde": 14.0,
+   "hasta": 14.0,
+   "texto": "la calle.",
+   "zona": "arriba"
+  },
+  {
+   "desde": 14.5,
+   "hasta": 14.5,
+   "texto": "la calle.Ay,",
+   "zona": "arriba"
+  },
+  {
+   "desde": 15.0,
+   "hasta": 15.5,
+   "texto": "la calle. Ay, Beba,",
+   "zona": "arriba"
+  },
+  {
+   "desde": 16.0,
+   "hasta": 16.0,
+   "texto": "la calle. Ay,Beba,la / hiciste",
+   "zona": "arriba"
+  },
+  {
+   "desde": 17.0,
+   "hasta": 17.0,
+   "texto": "tu.",
+   "zona": "arriba"
+  },
+  {
+   "desde": 17.5,
+   "hasta": 17.5,
+   "texto": "Cuando",
+   "zona": "arriba"
+  },
+  {
+   "desde": 18.0,
+   "hasta": 18.5,
+   "texto": "Cuando tu / perforacion",
+   "zona": "arriba"
+  },
+  {
+   "desde": 19.0,
+   "hasta": 19.0,
+   "texto": "Cuando tu / perforacion sano,",
+   "zona": "arriba"
+  },
+  {
+   "desde": 19.5,
+   "hasta": 19.5,
+   "texto": "agujero",
+   "zona": "arriba"
+  },
+  {
+   "desde": 20.0,
+   "hasta": 20.0,
+   "texto": "agujero se forro",
+   "zona": "arriba"
+  },
+  {
+   "desde": 20.5,
+   "hasta": 20.5,
+   "texto": "agujero se forro de",
+   "zona": "arriba"
+  },
+  {
+   "desde": 21.0,
+   "hasta": 21.5,
+   "texto": "dentro,",
+   "zona": "arriba"
+  },
+  {
+   "desde": 22.0,
+   "hasta": 22.5,
+   "texto": "dentro,como un / tunel.",
+   "zona": "arriba"
+  },
+  {
+   "desde": 23.0,
+   "hasta": 23.0,
+   "texto": "en ese",
+   "zona": "arriba"
+  },
+  {
+   "desde": 23.5,
+   "hasta": 23.5,
+   "texto": "Yen ese tunel",
+   "zona": "arriba"
+  },
+  {
+   "desde": 24.0,
+   "hasta": 24.0,
+   "texto": "en ese tunel seva",
+   "zona": "arriba"
+  },
+  {
+   "desde": 24.5,
+   "hasta": 24.5,
+   "texto": "juntando",
+   "zona": "arriba"
+  },
+  {
+   "desde": 25.0,
+   "hasta": 25.0,
+   "texto": "juntando lo de toda",
+   "zona": "arriba"
+  },
+  {
+   "desde": 25.5,
+   "hasta": 25.5,
+   "texto": "juntando lo de toda / tu",
+   "zona": "arriba"
+  },
+  {
+   "desde": 26.0,
+   "hasta": 26.0,
+   "texto": "juntando lo de toda / tu piel:",
+   "zona": "arriba"
+  },
+  {
+   "desde": 26.5,
+   "hasta": 26.5,
+   "texto": "grasa,",
+   "zona": "arriba"
+  },
+  {
+   "desde": 27.0,
+   "hasta": 27.0,
+   "texto": "grasa, sudor",
+   "zona": "arriba"
+  },
+  {
+   "desde": 27.5,
+   "hasta": 27.5,
+   "texto": "grasa, sudor y",
+   "zona": "arriba"
+  },
+  {
+   "desde": 28.0,
+   "hasta": 28.0,
+   "texto": "grasa,,sudor y celulas",
+   "zona": "arriba"
+  },
+  {
+   "desde": 28.5,
+   "hasta": 28.5,
+   "texto": "muertas.",
+   "zona": "arriba"
+  },
+  {
+   "desde": 29.0,
+   "hasta": 29.0,
+   "texto": "Pero",
+   "zona": "arriba"
+  },
+  {
+   "desde": 29.5,
+   "hasta": 29.5,
+   "texto": "Pero de ahi no",
+   "zona": "arriba"
+  },
+  {
+   "desde": 30.0,
+   "hasta": 30.0,
+   "texto": "Pero de ahi no sale,",
+   "zona": "arriba"
+  },
+  {
+   "desde": 31.0,
+   "hasta": 31.0,
+   "texto": "la tuerquita",
+   "zona": "arriba"
+  },
+  {
+   "desde": 31.5,
+   "hasta": 31.5,
+   "texto": "la tuerquita lel tapa",
+   "zona": "arriba"
+  },
+  {
+   "desde": 32.0,
+   "hasta": 32.5,
+   "texto": "puerta.",
+   "zona": "arriba"
+  },
+  {
+   "desde": 33.0,
+   "hasta": 33.0,
+   "texto": "Es como dejar",
+   "zona": "arriba"
+  },
+  {
+   "desde": 33.5,
+   "hasta": 34.0,
+   "texto": "Es como dejar la / mantequilla",
+   "zona": "arriba"
+  },
+  {
+   "desde": 34.5,
+   "hasta": 34.5,
+   "texto": "fuera del",
+   "zona": "arriba"
+  },
+  {
+   "desde": 35.0,
+   "hasta": 35.5,
+   "texto": "fuera del / refrigerador",
+   "zona": "arriba"
+  },
+  {
+   "desde": 36.0,
+   "hasta": 36.0,
+   "texto": "pone",
+   "zona": "arriba"
+  },
+  {
+   "desde": 36.5,
+   "hasta": 36.5,
+   "texto": "pone rancia.",
+   "zona": "arriba"
+  },
+  {
+   "desde": 37.0,
+   "hasta": 37.0,
+   "texto": "ponel rancia.",
+   "zona": "arriba"
+  },
+  {
+   "desde": 37.5,
+   "hasta": 37.5,
+   "texto": "Y en lo oscuro",
+   "zona": "arriba"
+  },
+  {
+   "desde": 38.0,
+   "hasta": 38.0,
+   "texto": "en lo oscuro y",
+   "zona": "arriba"
+  },
+  {
+   "desde": 38.5,
+   "hasta": 38.5,
+   "texto": "en lo oscuro / humedo,",
+   "zona": "arriba"
+  },
+  {
+   "desde": 39.0,
+   "hasta": 39.0,
+   "texto": "las bacterias",
+   "zona": "arriba"
+  },
+  {
+   "desde": 39.5,
+   "hasta": 39.5,
+   "texto": "bacterias hacen",
+   "zona": "arriba"
+  },
+  {
+   "desde": 40.0,
+   "hasta": 40.0,
+   "texto": "las bacterias hacen / fiesta:",
+   "zona": "arriba"
+  },
+  {
+   "desde": 40.5,
+   "hasta": 40.5,
+   "texto": "bacterias Thacen / fiesta:",
+   "zona": "arriba"
+  },
+  {
+   "desde": 41.0,
+   "hasta": 41.0,
+   "texto": "comen",
+   "zona": "arriba"
+  },
+  {
+   "desde": 41.5,
+   "hasta": 41.5,
+   "texto": "comen esa",
+   "zona": "arriba"
+  },
+  {
+   "desde": 42.0,
+   "hasta": 42.0,
+   "texto": "comen esa grasa",
+   "zona": "arriba"
+  },
+  {
+   "desde": 42.5,
+   "hasta": 42.5,
+   "texto": "comenresa grasa y / sueltan",
+   "zona": "arriba"
+  },
+  {
+   "desde": 43.0,
+   "hasta": 43.0,
+   "texto": "acidos",
+   "zona": "arriba"
+  },
+  {
+   "desde": 43.5,
+   "hasta": 43.5,
+   "texto": "acidos que huelen",
+   "zona": "arriba"
+  },
+  {
+   "desde": 44.0,
+   "hasta": 44.0,
+   "texto": "dos quehuelen a / queso.",
+   "zona": "arriba"
+  },
+  {
+   "desde": 44.5,
+   "hasta": 44.5,
+   "texto": "acidos que huelen a / queso.",
+   "zona": "arriba"
+  },
+  {
+   "desde": 45.0,
+   "hasta": 45.0,
+   "texto": "Tanto,",
+   "zona": "arriba"
+  },
+  {
+   "desde": 45.5,
+   "hasta": 46.0,
+   "texto": "Tanto, que las / dermatologas",
+   "zona": "arriba"
+  },
+  {
+   "desde": 46.5,
+   "hasta": 46.5,
+   "texto": "pusieron",
+   "zona": "arriba"
+  },
+  {
+   "desde": 47.0,
+   "hasta": 47.5,
+   "texto": "pusieron nombre:",
+   "zona": "arriba"
+  },
+  {
+   "desde": 48.0,
+   "hasta": 48.0,
+   "texto": "pusieron nombre: / queso de",
+   "zona": "arriba"
+  },
+  {
+   "desde": 48.5,
+   "hasta": 49.0,
+   "texto": "oreja. / ear cheese",
+   "zona": "centro"
+  },
+  {
+   "desde": 49.5,
+   "hasta": 49.5,
+   "texto": "ear cheese",
+   "zona": "centro"
+  },
+  {
+   "desde": 50.0,
+   "hasta": 50.0,
+   "texto": "Tranquila,",
+   "zona": "arriba"
+  },
+  {
+   "desde": 50.5,
+   "hasta": 50.5,
+   "texto": "ranquila, Beba:",
+   "zona": "arriba"
+  },
+  {
+   "desde": 51.0,
+   "hasta": 51.0,
+   "texto": "Tranquila,Beba:",
+   "zona": "arriba"
+  },
+  {
+   "desde": 51.5,
+   "hasta": 51.5,
+   "texto": "Tranquila,Beba:es / normal,",
+   "zona": "arriba"
+  },
+  {
+   "desde": 52.0,
+   "hasta": 52.0,
+   "texto": "aunque",
+   "zona": "arriba"
+  },
+  {
+   "desde": 52.5,
+   "hasta": 52.5,
+   "texto": "aunque te hayas / 2026 / 2024",
+   "zona": "arriba"
+  },
+  {
+   "desde": 53.0,
+   "hasta": 53.0,
+   "texto": "aunque te hayas / perforado / 2021 / -v10",
+   "zona": "arriba"
+  },
+  {
+   "desde": 53.5,
+   "hasta": 53.5,
+   "texto": "aunque te hayas / perforadob hace / 2018 / 2015",
+   "zona": "arriba"
+  },
+  {
+   "desde": 54.0,
+   "hasta": 54.0,
+   "texto": "15 anos. / 2012",
+   "zona": "arriba"
+  },
+  {
+   "desde": 54.5,
+   "hasta": 54.5,
+   "texto": "Pero",
+   "zona": "arriba"
+  },
+  {
+   "desde": 55.0,
+   "hasta": 55.5,
+   "texto": "Pero ojo:",
+   "zona": "arriba"
+  },
+  {
+   "desde": 56.0,
+   "hasta": 56.0,
+   "texto": "Pero ojo: si sale",
+   "zona": "arriba"
+  },
+  {
+   "desde": 56.5,
+   "hasta": 56.5,
+   "texto": "Pero ojo: si sale pus / amarillo",
+   "zona": "arriba"
+  },
+  {
+   "desde": 57.5,
+   "hasta": 57.5,
+   "texto": "verde,",
+   "zona": "arriba"
+  },
+  {
+   "desde": 58.0,
+   "hasta": 58.0,
+   "texto": "overde,te",
+   "zona": "arriba"
+  },
+  {
+   "desde": 58.5,
+   "hasta": 58.5,
+   "texto": "overde,teduele，",
+   "zona": "arriba"
+  },
+  {
+   "desde": 59.0,
+   "hasta": 59.0,
+   "texto": "overde,eduele,se / hincha",
+   "zona": "arriba"
+  },
+  {
+   "desde": 60.0,
+   "hasta": 60.5,
+   "texto": "o se calienta,",
+   "zona": "arriba"
+  },
+  {
+   "desde": 61.0,
+   "hasta": 61.0,
+   "texto": "o se calienta,eso",
+   "zona": "arriba"
+  },
+  {
+   "desde": 61.5,
+   "hasta": 61.5,
+   "texto": "es",
+   "zona": "arriba"
+  },
+  {
+   "desde": 62.0,
+   "hasta": 62.0,
+   "texto": "queso,",
+   "zona": "arriba"
+  },
+  {
+   "desde": 62.5,
+   "hasta": 62.5,
+   "texto": "es queso.Eso",
+   "zona": "arriba"
+  },
+  {
+   "desde": 63.0,
+   "hasta": 63.0,
+   "texto": "es queso.Eso es de",
+   "zona": "arriba"
+  },
+  {
+   "desde": 63.5,
+   "hasta": 63.5,
+   "texto": "almedico.",
+   "zona": "arriba"
+  },
+  {
+   "desde": 64.0,
+   "hasta": 64.0,
+   "texto": "medico.",
+   "zona": "arriba"
+  },
+  {
+   "desde": 64.5,
+   "hasta": 64.5,
+   "texto": "solo",
+   "zona": "arriba"
+  },
+  {
+   "desde": 65.0,
+   "hasta": 65.0,
+   "texto": "Si solo huele,",
+   "zona": "arriba"
+  },
+  {
+   "desde": 65.5,
+   "hasta": 65.5,
+   "texto": "Si solo huele se quita",
+   "zona": "arriba"
+  },
+  {
+   "desde": 66.0,
+   "hasta": 66.0,
+   "texto": "Si solo huele,se quita / facil:",
+   "zona": "arriba"
+  },
+  {
+   "desde": 67.0,
+   "hasta": 67.0,
+   "texto": "agua yli jabon",
+   "zona": "arriba"
+  },
+  {
+   "desde": 67.5,
+   "hasta": 67.5,
+   "texto": "agua y jabon suave",
+   "zona": "arriba"
+  },
+  {
+   "desde": 68.0,
+   "hasta": 68.0,
+   "texto": "oreja,",
+   "zona": "arriba"
+  },
+  {
+   "desde": 68.5,
+   "hasta": 68.5,
+   "texto": "oreja,y tambien",
+   "zona": "arriba"
+  },
+  {
+   "desde": 69.0,
+   "hasta": 69.0,
+   "texto": "oreja,y tambien en",
+   "zona": "arriba"
+  },
+  {
+   "desde": 69.5,
+   "hasta": 69.5,
+   "texto": "oreja,y tambienen el / arete",
+   "zona": "arriba"
+  },
+  {
+   "desde": 70.0,
+   "hasta": 70.5,
+   "texto": "y su tuerquita.",
+   "zona": "arriba"
+  },
+  {
+   "desde": 71.0,
+   "hasta": 71.0,
+   "texto": "Asi que",
+   "zona": "arriba"
+  },
+  {
+   "desde": 71.5,
+   "hasta": 71.5,
+   "texto": "Asi que no huele",
+   "zona": "arriba"
+  },
+  {
+   "desde": 72.0,
+   "hasta": 72.5,
+   "texto": "Asi que no huele el / arete:",
+   "zona": "arriba"
+  },
+  {
+   "desde": 73.0,
+   "hasta": 73.0,
+   "texto": "hueleel",
+   "zona": "arriba"
+  },
+  {
+   "desde": 73.5,
+   "hasta": 73.5,
+   "texto": "hueleel quesito",
+   "zona": "arriba"
+  },
+  {
+   "desde": 74.0,
+   "hasta": 74.0,
+   "texto": "huele elguesito que / hace",
+   "zona": "arriba"
+  },
+  {
+   "desde": 74.5,
+   "hasta": 74.5,
+   "texto": "oreja,",
+   "zona": "arriba"
+  },
+  {
+   "desde": 75.0,
+   "hasta": 75.0,
+   "texto": "oreja, y",
+   "zona": "arriba"
+  },
+  {
+   "desde": 75.5,
+   "hasta": 75.5,
+   "texto": "oreja,y tu le",
+   "zona": "arriba"
+  },
+  {
+   "desde": 76.0,
+   "hasta": 76.0,
+   "texto": "oreja, y tu le ponias",
+   "zona": "arriba"
+  },
+  {
+   "desde": 76.5,
+   "hasta": 76.5,
+   "texto": "tapa.",
+   "zona": "arriba"
+  },
+  {
+   "desde": 77.0,
+   "hasta": 77.0,
+   "texto": "Cuentame",
+   "zona": "arriba"
+  },
+  {
+   "desde": 77.5,
+   "hasta": 77.5,
+   "texto": "Cuentame a que",
+   "zona": "arriba"
+  },
+  {
+   "desde": 78.0,
+   "hasta": 78.0,
+   "texto": "Cuentame a que te / olio",
+   "zona": "arriba"
+  },
+  {
+   "desde": 78.5,
+   "hasta": 78.5,
+   "texto": "tuyo,",
+   "zona": "arriba"
+  },
+  {
+   "desde": 79.0,
+   "hasta": 79.0,
+   "texto": "tuyo,o que otra",
+   "zona": "arriba"
+  },
+  {
+   "desde": 79.5,
+   "hasta": 79.5,
+   "texto": "tuyo,o que otra cosa",
+   "zona": "arriba"
+  },
+  {
+   "desde": 80.0,
+   "hasta": 80.0,
+   "texto": "da pena",
+   "zona": "arriba"
+  },
+  {
+   "desde": 80.5,
+   "hasta": 80.5,
+   "texto": "da pena preguntar.",
+   "zona": "arriba"
+  },
+  {
+   "desde": 81.0,
+   "hasta": 81.0,
+   "texto": "da pena preguntar.Y",
+   "zona": "arriba"
+  },
+  {
+   "desde": 81.5,
+   "hasta": 81.5,
+   "texto": "da pena preguntar. / sigueme,",
+   "zona": "arriba"
+  },
+  {
+   "desde": 82.0,
+   "hasta": 82.0,
+   "texto": "Beba,",
+   "zona": "arriba"
+  },
+  {
+   "desde": 82.5,
+   "hasta": 82.5,
+   "texto": "Beba, que aqui",
+   "zona": "arriba"
+  },
+  {
+   "desde": 83.0,
+   "hasta": 83.0,
+   "texto": "Beba, que aqui nada",
+   "zona": "arriba"
+  },
+  {
+   "desde": 83.5,
+   "hasta": 83.5,
+   "texto": "Beba, que aqui nada / nos da",
+   "zona": "arriba"
+  },
+  {
+   "desde": 84.0,
+   "hasta": 84.0,
+   "texto": "asco.",
+   "zona": "arriba"
+  },
+  {
+   "desde": 85.0,
+   "hasta": 85.0,
+   "texto": "ahora...",
+   "zona": "arriba"
+  },
+  {
+   "desde": 85.5,
+   "hasta": 85.5,
+   "texto": "nora. huele",
+   "zona": "arriba"
+  },
+  {
+   "desde": 86.0,
+   "hasta": 86.5,
+   "texto": "Yahora..hueleel / otro.",
+   "zona": "arriba"
+  },
+  {
+   "desde": 87.0,
+   "hasta": 87.0,
+   "texto": "Y ahora..hueleel / otro.",
+   "zona": "arriba"
+  }
+ ],
+ "primer_texto_s": 0.0,
+ "texto_gancho": "Quitate | Quitate un arete | Quitate un arete y | Quitate un arete y / huelelo.",
+ "palabras_texto_gancho": 13,
+ "pct_tiempo_con_texto": 96,
+ "habla": {
+  "hay_voz": true,
+  "primera_palabra_s": 0.0,
+  "palabras": 231,
+  "palabras_por_seg": 2.66,
+  "palabras_por_seg_hablando": 3.32,
+  "palabras_primeros_3s": 5,
+  "frase_primeros_3s": "Quítate un arete y huélelo."
+ },
+ "volumen": {
+  "integrado_lufs": -22.0,
+  "por_segundo": [
+   -50.1,
+   -32.6,
+   -29.1,
+   -25.0,
+   -27.9,
+   -28.5,
+   -28.6,
+   -23.2,
+   -21.7,
+   -29.1,
+   -24.6,
+   -26.6,
+   -25.3,
+   -19.9,
+   -34.2,
+   -31.0,
+   -23.2,
+   -27.5,
+   -22.3,
+   -22.2,
+   -21.4,
+   -25.0,
+   -24.2,
+   -22.4,
+   -22.1,
+   -21.6,
+   -24.1,
+   -22.1,
+   -25.2,
+   -22.2,
+   -23.8,
+   -22.7,
+   -24.9,
+   -21.4,
+   -21.3,
+   -28.5,
+   -22.1,
+   -27.5,
+   -22.0,
+   -22.1,
+   -25.9,
+   -22.3,
+   -22.3,
+   -23.2,
+   -25.6,
+   -21.8,
+   -21.6,
+   -28.5,
+   -21.0,
+   -31.2,
+   -23.0,
+   -24.0,
+   -22.2,
+   -21.9,
+   -26.7,
+   -24.4,
+   -21.7,
+   -21.5,
+   -23.1,
+   -24.7,
+   -21.9,
+   -21.7,
+   -27.5,
+   -21.9,
+   -31.4,
+   -23.2,
+   -23.4,
+   -21.2,
+   -25.1,
+   -21.9,
+   -29.6,
+   -21.7,
+   -25.5,
+   -23.3,
+   -21.7,
+   -25.1,
+   -23.3,
+   -25.3,
+   -24.5,
+   -21.1,
+   -21.2,
+   -24.8,
+   -23.9,
+   -20.7,
+   -33.1,
+   -24.5,
+   -28.4,
+   -46.8
+  ],
+  "silencios": [
+   {
+    "desde": 5.6,
+    "hasta": 6.1
+   },
+   {
+    "desde": 9.2,
+    "hasta": 9.7
+   },
+   {
+    "desde": 12.5,
+    "hasta": 12.9
+   },
+   {
+    "desde": 14.3,
+    "hasta": 14.7
+   },
+   {
+    "desde": 17.2,
+    "hasta": 17.7
+   },
+   {
+    "desde": 49.6,
+    "hasta": 50.1
+   },
+   {
+    "desde": 64.0,
+    "hasta": 64.5
+   },
+   {
+    "desde": 84.2,
+    "hasta": 84.6
+   }
+  ]
+ }
+}

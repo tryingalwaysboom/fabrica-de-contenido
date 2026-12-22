@@ -1,0 +1,1344 @@
+{
+ "id": "vmxyv4mrq38",
+ "url": "https://vm.tiktok.com/YGWnnfJpf/",
+ "tiktok_id": "7702804603133316374",
+ "titulo": "¿Llenar el depósito hace que te dure más la gasolina ⛽️ Vosotros qué pensáis de esto ¿Verdad o Mito?",
+ "cuenta": "@nuncateloexplicaron",
+ "duracion": 88.0,
+ "ancho": 1080,
+ "alto": 1920,
+ "frames": 294,
+ "paso": 0.3,
+ "hojas": [
+  {
+   "file": "hoja-01.jpg",
+   "desde": 0.0,
+   "hasta": 4.5
+  },
+  {
+   "file": "hoja-02.jpg",
+   "desde": 4.8,
+   "hasta": 9.3
+  },
+  {
+   "file": "hoja-03.jpg",
+   "desde": 9.6,
+   "hasta": 14.1
+  },
+  {
+   "file": "hoja-04.jpg",
+   "desde": 14.4,
+   "hasta": 18.9
+  },
+  {
+   "file": "hoja-05.jpg",
+   "desde": 19.2,
+   "hasta": 23.7
+  },
+  {
+   "file": "hoja-06.jpg",
+   "desde": 24.0,
+   "hasta": 28.5
+  },
+  {
+   "file": "hoja-07.jpg",
+   "desde": 28.8,
+   "hasta": 33.3
+  },
+  {
+   "file": "hoja-08.jpg",
+   "desde": 33.6,
+   "hasta": 38.1
+  },
+  {
+   "file": "hoja-09.jpg",
+   "desde": 38.4,
+   "hasta": 42.9
+  },
+  {
+   "file": "hoja-10.jpg",
+   "desde": 43.2,
+   "hasta": 47.7
+  },
+  {
+   "file": "hoja-11.jpg",
+   "desde": 48.0,
+   "hasta": 52.5
+  },
+  {
+   "file": "hoja-12.jpg",
+   "desde": 52.8,
+   "hasta": 57.3
+  },
+  {
+   "file": "hoja-13.jpg",
+   "desde": 57.6,
+   "hasta": 62.1
+  },
+  {
+   "file": "hoja-14.jpg",
+   "desde": 62.4,
+   "hasta": 66.9
+  },
+  {
+   "file": "hoja-15.jpg",
+   "desde": 67.2,
+   "hasta": 71.7
+  },
+  {
+   "file": "hoja-16.jpg",
+   "desde": 72.0,
+   "hasta": 76.5
+  },
+  {
+   "file": "hoja-17.jpg",
+   "desde": 76.8,
+   "hasta": 81.3
+  },
+  {
+   "file": "hoja-18.jpg",
+   "desde": 81.6,
+   "hasta": 86.1
+  },
+  {
+   "file": "hoja-19.jpg",
+   "desde": 86.4,
+   "hasta": 87.9
+  }
+ ],
+ "portada": "portada.jpg",
+ "medidas": {
+  "cortes": [
+   42.68,
+   69.28
+  ],
+  "n_cortes": 2,
+  "primer_corte_s": 42.68,
+  "cortes_por_10s": 0.23,
+  "plano_medio_s": 29.33,
+  "plano_mas_largo_s": 42.68,
+  "texto_pantalla": [
+   {
+    "desde": 0.0,
+    "hasta": 0.0,
+    "texto": "2Llenar / 1/2",
+    "zona": "arriba"
+   },
+   {
+    "desde": 0.5,
+    "hasta": 0.5,
+    "texto": "i Llenar el deposito",
+    "zona": "arriba"
+   },
+   {
+    "desde": 1.0,
+    "hasta": 1.0,
+    "texto": "QQ / arriba",
+    "zona": "arriba"
+   },
+   {
+    "desde": 1.5,
+    "hasta": 1.5,
+    "texto": "arriba",
+    "zona": "arriba"
+   },
+   {
+    "desde": 2.0,
+    "hasta": 2.0,
+    "texto": "arriba hace que / 1/2",
+    "zona": "arriba"
+   },
+   {
+    "desde": 2.5,
+    "hasta": 2.5,
+    "texto": "arriba hace que la / gasolina / 1/2",
+    "zona": "arriba"
+   },
+   {
+    "desde": 3.0,
+    "hasta": 3.5,
+    "texto": "dure mas? / 1/2",
+    "zona": "arriba"
+   },
+   {
+    "desde": 4.0,
+    "hasta": 4.0,
+    "texto": "Hay quien / 1/2 / LLENC / 60,0L / 0,0 L",
+    "zona": "centro"
+   },
+   {
+    "desde": 4.5,
+    "hasta": 5.0,
+    "texto": "Hay quien lo jura. / 1/2 / LLENC / 60,0L / 0,0 L",
+    "zona": "centro"
+   },
+   {
+    "desde": 5.5,
+    "hasta": 5.5,
+    "texto": "quien / LLENC / 60,0L / 0,0 L",
+    "zona": "arriba"
+   },
+   {
+    "desde": 6.0,
+    "hasta": 6.0,
+    "texto": "LLENG / 60,0L / guien solo echa / 1/2 / 16,5 L",
+    "zona": "arriba"
+   },
+   {
+    "desde": 6.5,
+    "hasta": 7.0,
+    "texto": "LLENG / 60,0L / deposito, / 30,0 L / MEDIO",
+    "zona": "arriba"
+   },
+   {
+    "desde": 7.5,
+    "hasta": 7.5,
+    "texto": "LLENC / 60,0L / dice / 30,0L / MEDIO",
+    "zona": "arriba"
+   },
+   {
+    "desde": 8.0,
+    "hasta": 8.0,
+    "texto": "deposito, porque LLENC / dice que asi 60,0L / 30,0L / MEDIO",
+    "zona": "centro"
+   },
+   {
+    "desde": 8.5,
+    "hasta": 9.0,
+    "texto": "gasta menos. / LLENC / 60,0L / 30,0L / MEDIO",
+    "zona": "centro"
+   },
+   {
+    "desde": 9.5,
+    "hasta": 10.0,
+    "texto": "Y lo curioso / LLENC / 60,0L / 30,0L / MEDIO",
+    "zona": "centro"
+   },
+   {
+    "desde": 10.5,
+    "hasta": 10.5,
+    "texto": "fisica / LLENC / 60.0L / 30,0L / MEDIO",
+    "zona": "centro"
+   },
+   {
+    "desde": 11.0,
+    "hasta": 11.0,
+    "texto": "fisica / LLENC / 60,0L / 43kg / 30,0L / MEDIO",
+    "zona": "centro"
+   },
+   {
+    "desde": 11.5,
+    "hasta": 11.5,
+    "texto": "fisicales da la / razon... LLENC / 60,0L / 43 kg / 30,0 L / MEDIO / 22 kg",
+    "zona": "centro"
+   },
+   {
+    "desde": 12.0,
+    "hasta": 12.0,
+    "texto": "fisicales da la / razon... LLENC / 60,0L / 43kg / 30,0 L / MEDIO / 22kg",
+    "zona": "centro"
+   },
+   {
+    "desde": 12.5,
+    "hasta": 12.5,
+    "texto": "fisicales da la / razon...a LLENC / 60,0L / 43 kg / 30,0 L / MEDIO / 22kg",
+    "zona": "centro"
+   },
+   {
+    "desde": 13.0,
+    "hasta": 13.0,
+    "texto": "los de medio / LLENC / 60,0L / 43kg / 30,0 L / MEDIO / 22kg",
+    "zona": "centro"
+   },
+   {
+    "desde": 13.5,
+    "hasta": 13.5,
+    "texto": "los de medio / deposito. LLENC / 60,0L / 43 kg / 30,0 L / MEDIO / 22 kg",
+    "zona": "centro"
+   },
+   {
+    "desde": 14.0,
+    "hasta": 14.0,
+    "texto": "los de medio / deposito. LLENC / 60,0L / 43kg / 30,0L / MEDIO / 22kg",
+    "zona": "centro"
+   },
+   {
+    "desde": 14.5,
+    "hasta": 14.5,
+    "texto": "La gasolina / 0 kg",
+    "zona": "centro"
+   },
+   {
+    "desde": 15.0,
+    "hasta": 15.0,
+    "texto": "La gasolina pesa: / 0 kg",
+    "zona": "centro"
+   },
+   {
+    "desde": 15.5,
+    "hasta": 15.5,
+    "texto": "La gasolina pesa: / 15 kg",
+    "zona": "centro"
+   },
+   {
+    "desde": 16.0,
+    "hasta": 16.0,
+    "texto": "La gasolina pesa: / un deposito / 29kg",
+    "zona": "centro"
+   },
+   {
+    "desde": 16.5,
+    "hasta": 16.5,
+    "texto": "lleno / 37 kg",
+    "zona": "centro"
+   },
+   {
+    "desde": 17.0,
+    "hasta": 17.0,
+    "texto": "lleno son mas / 42kg",
+    "zona": "centro"
+   },
+   {
+    "desde": 17.5,
+    "hasta": 17.5,
+    "texto": "lleno son mas de / 40 / 43kg",
+    "zona": "centro"
+   },
+   {
+    "desde": 18.0,
+    "hasta": 18.0,
+    "texto": "lleno son mas de / 40kilos, / 43kg",
+    "zona": "centro"
+   },
+   {
+    "desde": 18.5,
+    "hasta": 18.5,
+    "texto": "como llevar / 43kg",
+    "zona": "centro"
+   },
+   {
+    "desde": 19.0,
+    "hasta": 20.0,
+    "texto": "como llevar a otro / pasajero. / 43kg",
+    "zona": "centro"
+   },
+   {
+    "desde": 20.5,
+    "hasta": 20.5,
+    "texto": "cuanto mas / 8,0 L/100 km",
+    "zona": "arriba"
+   },
+   {
+    "desde": 21.0,
+    "hasta": 21.0,
+    "texto": "cuanto mas pesa / 8,0 L/100 km",
+    "zona": "arriba"
+   },
+   {
+    "desde": 21.5,
+    "hasta": 21.5,
+    "texto": "cuanto mas pesa el / coche, / 8,0 L/100km",
+    "zona": "arriba"
+   },
+   {
+    "desde": 22.0,
+    "hasta": 22.5,
+    "texto": "gasta. / 8,1 L/100 km",
+    "zona": "arriba"
+   },
+   {
+    "desde": 23.0,
+    "hasta": 23.0,
+    "texto": "Pero / 60 L",
+    "zona": "arriba"
+   },
+   {
+    "desde": 23.5,
+    "hasta": 23.5,
+    "texto": "Pero haz la / 60 L",
+    "zona": "arriba"
+   },
+   {
+    "desde": 24.0,
+    "hasta": 24.0,
+    "texto": "Pero haz la cuenta: / 60L",
+    "zona": "arriba"
+   },
+   {
+    "desde": 24.5,
+    "hasta": 24.5,
+    "texto": "Pero haz la cuenta: / echando / 60L",
+    "zona": "arriba"
+   },
+   {
+    "desde": 25.0,
+    "hasta": 25.0,
+    "texto": "medio / 60 L",
+    "zona": "arriba"
+   },
+   {
+    "desde": 25.5,
+    "hasta": 25.5,
+    "texto": "medio deposito, / 60 L / 1/2",
+    "zona": "centro"
+   },
+   {
+    "desde": 26.0,
+    "hasta": 26.0,
+    "texto": "medio deposito, te / ahorras / 60L / 1/2",
+    "zona": "centro"
+   },
+   {
+    "desde": 26.5,
+    "hasta": 26.5,
+    "texto": "medio deposito, te / ahorras mas / 60 L / 1/2",
+    "zona": "centro"
+   },
+   {
+    "desde": 27.0,
+    "hasta": 27.0,
+    "texto": "menos... / 60 L / 1/2",
+    "zona": "centro"
+   },
+   {
+    "desde": 27.5,
+    "hasta": 27.5,
+    "texto": "omenos...un / 60L / 1/2",
+    "zona": "centro"
+   },
+   {
+    "desde": 28.0,
+    "hasta": 28.0,
+    "texto": "omenos...un vaso / de / 60L / 1/2 / ~ 0,2 L",
+    "zona": "centro"
+   },
+   {
+    "desde": 28.5,
+    "hasta": 29.0,
+    "texto": "gasolina. / 60 L / 1/2 / ≈ 0,2 L",
+    "zona": "centro"
+   },
+   {
+    "desde": 29.5,
+    "hasta": 29.5,
+    "texto": "Y si vas el",
+    "zona": "arriba"
+   },
+   {
+    "desde": 30.0,
+    "hasta": 30.0,
+    "texto": "veces",
+    "zona": "arriba"
+   },
+   {
+    "desde": 30.5,
+    "hasta": 31.0,
+    "texto": "veces a la / gasolinera, / x2",
+    "zona": "arriba"
+   },
+   {
+    "desde": 31.5,
+    "hasta": 31.5,
+    "texto": "desvio / +2km x2",
+    "zona": "centro"
+   },
+   {
+    "desde": 32.0,
+    "hasta": 32.0,
+    "texto": "desviolya / +2km x2",
+    "zona": "centro"
+   },
+   {
+    "desde": 32.5,
+    "hasta": 33.0,
+    "texto": "desviolya se lo / come. / +2km x2",
+    "zona": "arriba"
+   },
+   {
+    "desde": 33.5,
+    "hasta": 34.0,
+    "texto": "Entonces, / 1/2",
+    "zona": "centro"
+   },
+   {
+    "desde": 34.5,
+    "hasta": 34.5,
+    "texto": "Entonces, ipor qué / tanta / 1/2",
+    "zona": "arriba"
+   },
+   {
+    "desde": 35.0,
+    "hasta": 35.0,
+    "texto": "Entonces, ipor que / tanta gente / 1/2",
+    "zona": "arriba"
+   },
+   {
+    "desde": 35.5,
+    "hasta": 35.5,
+    "texto": "notalque / 1/2",
+    "zona": "centro"
+   },
+   {
+    "desde": 36.0,
+    "hasta": 36.0,
+    "texto": "notalque lleno le / 1/2",
+    "zona": "centro"
+   },
+   {
+    "desde": 36.5,
+    "hasta": 37.0,
+    "texto": "notalque lleno le / dura mas? / 1/2",
+    "zona": "arriba"
+   },
+   {
+    "desde": 37.5,
+    "hasta": 37.5,
+    "texto": "Por la / 1/2",
+    "zona": "centro"
+   },
+   {
+    "desde": 38.0,
+    "hasta": 38.5,
+    "texto": "Por la aguja: / km / 1/2",
+    "zona": "centro"
+   },
+   {
+    "desde": 39.0,
+    "hasta": 39.0,
+    "texto": "Por la aguja: / muchas / km / 1/2",
+    "zona": "arriba"
+   },
+   {
+    "desde": 39.5,
+    "hasta": 39.5,
+    "texto": "ajustadas / km / 1/2",
+    "zona": "centro"
+   },
+   {
+    "desde": 40.0,
+    "hasta": 40.0,
+    "texto": "ajustadas para / km / 1/2",
+    "zona": "centro"
+   },
+   {
+    "desde": 40.5,
+    "hasta": 40.5,
+    "texto": "ajustadas para / quedarse en / km / 1/2",
+    "zona": "arriba"
+   },
+   {
+    "desde": 41.0,
+    "hasta": 41.0,
+    "texto": "lleno los / 19km / 1/2",
+    "zona": "centro"
+   },
+   {
+    "desde": 41.5,
+    "hasta": 41.5,
+    "texto": "lleno los primeros / kilometros. / 37 km / 1/2",
+    "zona": "arriba"
+   },
+   {
+    "desde": 42.0,
+    "hasta": 42.0,
+    "texto": "lleno los primeros / kilometros. / 45 km / 1/2",
+    "zona": "arriba"
+   },
+   {
+    "desde": 42.5,
+    "hasta": 42.5,
+    "texto": "Y ademas,",
+    "zona": "arriba"
+   },
+   {
+    "desde": 43.0,
+    "hasta": 43.0,
+    "texto": "ademas,",
+    "zona": "arriba"
+   },
+   {
+    "desde": 43.5,
+    "hasta": 43.5,
+    "texto": "/ ademas, el / deposito",
+    "zona": "arriba"
+   },
+   {
+    "desde": 44.0,
+    "hasta": 44.0,
+    "texto": "/ ademas, el / deposito no es",
+    "zona": "arriba"
+   },
+   {
+    "desde": 44.5,
+    "hasta": 44.5,
+    "texto": "una caja: / 60 L",
+    "zona": "arriba"
+   },
+   {
+    "desde": 45.0,
+    "hasta": 45.0,
+    "texto": "una caja: tiene / 60 L",
+    "zona": "arriba"
+   },
+   {
+    "desde": 45.5,
+    "hasta": 45.5,
+    "texto": "una caja:tiene / formas / 60 L",
+    "zona": "arriba"
+   },
+   {
+    "desde": 46.0,
+    "hasta": 46.0,
+    "texto": "una caja: tiene / formasraras, / 60 L",
+    "zona": "arriba"
+   },
+   {
+    "desde": 46.5,
+    "hasta": 46.5,
+    "texto": "para encajar / 60 L",
+    "zona": "arriba"
+   },
+   {
+    "desde": 47.0,
+    "hasta": 47.0,
+    "texto": "para encajar entre / lasruedas / 60 L",
+    "zona": "arriba"
+   },
+   {
+    "desde": 47.5,
+    "hasta": 47.5,
+    "texto": "yel / 60 L",
+    "zona": "arriba"
+   },
+   {
+    "desde": 48.0,
+    "hasta": 48.0,
+    "texto": "y el tubo de / 60 L",
+    "zona": "arriba"
+   },
+   {
+    "desde": 48.5,
+    "hasta": 48.5,
+    "texto": "yel tubo de / escape. / 60 L",
+    "zona": "arriba"
+   },
+   {
+    "desde": 49.0,
+    "hasta": 49.0,
+    "texto": "la / 60 L",
+    "zona": "arriba"
+   },
+   {
+    "desde": 49.5,
+    "hasta": 49.5,
+    "texto": "Y la aguja / 60 L",
+    "zona": "arriba"
+   },
+   {
+    "desde": 50.0,
+    "hasta": 50.0,
+    "texto": "flotador, / 60 L",
+    "zona": "arriba"
+   },
+   {
+    "desde": 50.5,
+    "hasta": 50.5,
+    "texto": "flotador, / 60 L / 1/2",
+    "zona": "centro"
+   },
+   {
+    "desde": 51.0,
+    "hasta": 51.0,
+    "texto": "flotador, que no / mide / 60 L",
+    "zona": "arriba"
+   },
+   {
+    "desde": 51.5,
+    "hasta": 51.5,
+    "texto": "flotador, que no / mide litros: / 60 L",
+    "zona": "arriba"
+   },
+   {
+    "desde": 52.0,
+    "hasta": 52.0,
+    "texto": "mide / 12",
+    "zona": "centro"
+   },
+   {
+    "desde": 52.5,
+    "hasta": 52.5,
+    "texto": "mide la altura / 1/2",
+    "zona": "centro"
+   },
+   {
+    "desde": 53.0,
+    "hasta": 54.0,
+    "texto": "mide la alturalde la / gasolina.",
+    "zona": "arriba"
+   },
+   {
+    "desde": 54.5,
+    "hasta": 54.5,
+    "texto": "Si arriba / 1/2",
+    "zona": "centro"
+   },
+   {
+    "desde": 55.0,
+    "hasta": 55.0,
+    "texto": "Si arriba es mas / ancho, / 1/2",
+    "zona": "centro"
+   },
+   {
+    "desde": 55.5,
+    "hasta": 55.5,
+    "texto": "Si arriba es mas / ancho, el / 1/2",
+    "zona": "centro"
+   },
+   {
+    "desde": 56.0,
+    "hasta": 56.0,
+    "texto": "nivel baja / 1/2",
+    "zona": "centro"
+   },
+   {
+    "desde": 56.5,
+    "hasta": 57.0,
+    "texto": "nivel baja / despacio... / 1/2",
+    "zona": "centro"
+   },
+   {
+    "desde": 57.5,
+    "hasta": 57.5,
+    "texto": "abajo, / 1/2",
+    "zona": "centro"
+   },
+   {
+    "desde": 58.0,
+    "hasta": 58.0,
+    "texto": "abajo, donde",
+    "zona": "arriba"
+   },
+   {
+    "desde": 58.5,
+    "hasta": 58.5,
+    "texto": "abajo,donde es / estrecho,",
+    "zona": "arriba"
+   },
+   {
+    "desde": 59.0,
+    "hasta": 59.0,
+    "texto": "desploma. / 1/2",
+    "zona": "centro"
+   },
+   {
+    "desde": 59.5,
+    "hasta": 59.5,
+    "texto": "desploma.",
+    "zona": "arriba"
+   },
+   {
+    "desde": 60.0,
+    "hasta": 60.0,
+    "texto": "desploma. / 1/2",
+    "zona": "centro"
+   },
+   {
+    "desde": 60.5,
+    "hasta": 60.5,
+    "texto": "Por eso tanta / 1/2",
+    "zona": "centro"
+   },
+   {
+    "desde": 61.0,
+    "hasta": 61.0,
+    "texto": "Por eso tanta / gente / 1/2",
+    "zona": "arriba"
+   },
+   {
+    "desde": 61.5,
+    "hasta": 61.5,
+    "texto": "Por eso tanta / gente cuenta / 1/2",
+    "zona": "arriba"
+   },
+   {
+    "desde": 62.0,
+    "hasta": 62.0,
+    "texto": "la primera / 1/2",
+    "zona": "centro"
+   },
+   {
+    "desde": 62.5,
+    "hasta": 62.5,
+    "texto": "la primera mitad / 1/2",
+    "zona": "centro"
+   },
+   {
+    "desde": 63.0,
+    "hasta": 63.0,
+    "texto": "la primera mitad le / dura una / 1/2",
+    "zona": "arriba"
+   },
+   {
+    "desde": 63.5,
+    "hasta": 64.0,
+    "texto": "eternidad..",
+    "zona": "arriba"
+   },
+   {
+    "desde": 64.5,
+    "hasta": 64.5,
+    "texto": "eternidad...y la / segunda",
+    "zona": "arriba"
+   },
+   {
+    "desde": 65.0,
+    "hasta": 65.0,
+    "texto": "eternidad...y la / segunda / 1/2",
+    "zona": "arriba"
+   },
+   {
+    "desde": 65.5,
+    "hasta": 66.0,
+    "texto": "vuela. / 1/2",
+    "zona": "centro"
+   },
+   {
+    "desde": 66.5,
+    "hasta": 66.5,
+    "texto": "luego estan / 1/2",
+    "zona": "centro"
+   },
+   {
+    "desde": 67.0,
+    "hasta": 67.0,
+    "texto": "luego estan los / 1/2",
+    "zona": "centro"
+   },
+   {
+    "desde": 67.5,
+    "hasta": 67.5,
+    "texto": "siempre / 1/2",
+    "zona": "centro"
+   },
+   {
+    "desde": 68.0,
+    "hasta": 68.0,
+    "texto": "siempre en / 1/2",
+    "zona": "centro"
+   },
+   {
+    "desde": 68.5,
+    "hasta": 68.5,
+    "texto": "siempre en / reserva. / 1/2",
+    "zona": "arriba"
+   },
+   {
+    "desde": 69.0,
+    "hasta": 69.0,
+    "texto": "La / 1/2",
+    "zona": "centro"
+   },
+   {
+    "desde": 69.5,
+    "hasta": 69.5,
+    "texto": "La bomba",
+    "zona": "arriba"
+   },
+   {
+    "desde": 70.0,
+    "hasta": 70.0,
+    "texto": "La bombalva / dentro",
+    "zona": "arriba"
+   },
+   {
+    "desde": 70.5,
+    "hasta": 70.5,
+    "texto": "deposito,",
+    "zona": "arriba"
+   },
+   {
+    "desde": 71.0,
+    "hasta": 71.0,
+    "texto": "deposito, y",
+    "zona": "arriba"
+   },
+   {
+    "desde": 71.5,
+    "hasta": 71.5,
+    "texto": "deposito, y es la / gasolina",
+    "zona": "arriba"
+   },
+   {
+    "desde": 72.0,
+    "hasta": 72.0,
+    "texto": "que",
+    "zona": "arriba"
+   },
+   {
+    "desde": 72.5,
+    "hasta": 73.0,
+    "texto": "que la enfria.",
+    "zona": "arriba"
+   },
+   {
+    "desde": 73.5,
+    "hasta": 73.5,
+    "texto": "que la enfria. Sin / gasolina",
+    "zona": "arriba"
+   },
+   {
+    "desde": 74.0,
+    "hasta": 74.0,
+    "texto": "alrededor,",
+    "zona": "arriba"
+   },
+   {
+    "desde": 74.5,
+    "hasta": 75.0,
+    "texto": "alrededor, se / calienta",
+    "zona": "arriba"
+   },
+   {
+    "desde": 75.5,
+    "hasta": 76.0,
+    "texto": "rompe.",
+    "zona": "arriba"
+   },
+   {
+    "desde": 76.5,
+    "hasta": 76.5,
+    "texto": "Asi que / 1/2 / LLENC / 60,0L / 1/2 / 3,0 L",
+    "zona": "centro"
+   },
+   {
+    "desde": 77.0,
+    "hasta": 77.0,
+    "texto": "Asi que lleno / 1/2 / LLENC / 60,0L / 1/2 / 3,0 L",
+    "zona": "centro"
+   },
+   {
+    "desde": 77.5,
+    "hasta": 77.5,
+    "texto": "Asi que lleno no / dura / 1/2 / LLENC / 60,0L / 1/2 / 3,0 L",
+    "zona": "centro"
+   },
+   {
+    "desde": 78.0,
+    "hasta": 78.0,
+    "texto": "Asi que lleno no / dura mas: / 1/2 / LLENC / 60,0L / 1/2 / 3,0 L",
+    "zona": "centro"
+   },
+   {
+    "desde": 78.5,
+    "hasta": 78.5,
+    "texto": "solo lo / 1/2 / LLENC / 60,0L / 1/2 / 3,0 L",
+    "zona": "centro"
+   },
+   {
+    "desde": 79.0,
+    "hasta": 79.0,
+    "texto": "solo loparece. / 1/2 / LLENC / 60,0L / 1/2 / 3,0L",
+    "zona": "centro"
+   },
+   {
+    "desde": 79.5,
+    "hasta": 79.5,
+    "texto": "solo lo parece. / 1/2 / LLENC / 60,0L / 3,0 L",
+    "zona": "centro"
+   },
+   {
+    "desde": 80.0,
+    "hasta": 80.0,
+    "texto": "LLENC / 60,0L / solo lo parece. en / reserva, / 3,0 L",
+    "zona": "arriba"
+   },
+   {
+    "desde": 80.5,
+    "hasta": 80.5,
+    "texto": "LLENG / 60,0L / barato / 1/2 / 3,0 L",
+    "zona": "arriba"
+   },
+   {
+    "desde": 81.0,
+    "hasta": 81.0,
+    "texto": ".LENG / 60,0L / barato / 1/2 / 3,0 L",
+    "zona": "arriba"
+   },
+   {
+    "desde": 81.5,
+    "hasta": 81.5,
+    "texto": "LLENC / 60,0L / baratosalecaro. / 12 / 3,0 L",
+    "zona": "arriba"
+   },
+   {
+    "desde": 82.0,
+    "hasta": 82.0,
+    "texto": "LLENC / 60,0L / obaratosalecaro. / 12 / 3,0 L",
+    "zona": "arriba"
+   },
+   {
+    "desde": 82.5,
+    "hasta": 82.5,
+    "texto": "LLENC / 60,0L / Ahora dime / 3,0 L",
+    "zona": "arriba"
+   },
+   {
+    "desde": 83.0,
+    "hasta": 83.0,
+    "texto": "LLENC / 60,0L / Ahora dime tu: / 3,0 L",
+    "zona": "arriba"
+   },
+   {
+    "desde": 83.5,
+    "hasta": 83.5,
+    "texto": "dura / LLENC / 60,0L / 3,0 L",
+    "zona": "arriba"
+   },
+   {
+    "desde": 84.0,
+    "hasta": 84.0,
+    "texto": "dura mas cuando / LLENC / 60,0L / 3,0 L",
+    "zona": "arriba"
+   },
+   {
+    "desde": 84.5,
+    "hasta": 84.5,
+    "texto": "dura mas cuando / lo llenas, 60,0L / LLENO / 3,0L",
+    "zona": "arriba"
+   },
+   {
+    "desde": 85.0,
+    "hasta": 85.0,
+    "texto": "eres / LLENC / 60,0L / LLENO / 3,0 L",
+    "zona": "arriba"
+   },
+   {
+    "desde": 85.5,
+    "hasta": 85.5,
+    "texto": "eres de los / LLENC / 60,0L / LLENO / 3,0L",
+    "zona": "arriba"
+   },
+   {
+    "desde": 86.0,
+    "hasta": 86.0,
+    "texto": "eres de los de / veinte LLENC / 60,0L / LLENO / 20,00 / 20E",
+    "zona": "centro"
+   },
+   {
+    "desde": 86.5,
+    "hasta": 86.5,
+    "texto": "LLENC / 60,0L / LLENO / 20,00 / 20E",
+    "zona": "centro"
+   },
+   {
+    "desde": 87.0,
+    "hasta": 87.5,
+    "texto": "listo? / LLENC / 60,0L / LLENO / 20,00 / 20E",
+    "zona": "centro"
+   }
+  ],
+  "primer_texto_s": 0.0,
+  "texto_gancho": "2Llenar / 1/2 | i Llenar el deposito | QQ / arriba | arriba | arriba hace que / 1/2 | arriba hace que la / gasolina / 1/2",
+  "palabras_texto_gancho": 22,
+  "pct_tiempo_con_texto": 100,
+  "habla": {
+   "hay_voz": true,
+   "primera_palabra_s": 0.0,
+   "palabras": 262,
+   "palabras_por_seg": 2.98,
+   "palabras_por_seg_hablando": 3.77,
+   "palabras_primeros_3s": 10,
+   "frase_primeros_3s": "Llenar el depósito hasta arriba hace que la gasolina te"
+  },
+  "volumen": {
+   "integrado_lufs": -21.1,
+   "por_segundo": [
+    -49.8,
+    -21.0,
+    -22.0,
+    -30.4,
+    -23.3,
+    -28.8,
+    -18.4,
+    -25.3,
+    -22.6,
+    -36.2,
+    -22.6,
+    -21.1,
+    -42.2,
+    -23.0,
+    -37.9,
+    -27.1,
+    -21.6,
+    -21.1,
+    -24.4,
+    -23.8,
+    -30.2,
+    -22.6,
+    -31.6,
+    -28.0,
+    -32.1,
+    -21.1,
+    -21.9,
+    -23.9,
+    -25.9,
+    -32.6,
+    -21.3,
+    -22.7,
+    -22.0,
+    -36.8,
+    -26.4,
+    -23.3,
+    -22.4,
+    -42.4,
+    -31.4,
+    -21.3,
+    -21.1,
+    -22.0,
+    -32.8,
+    -22.2,
+    -21.7,
+    -25.2,
+    -22.7,
+    -20.9,
+    -30.4,
+    -24.8,
+    -24.4,
+    -22.8,
+    -23.4,
+    -26.9,
+    -30.4,
+    -23.2,
+    -22.2,
+    -26.1,
+    -23.9,
+    -28.8,
+    -31.5,
+    -21.2,
+    -21.3,
+    -22.3,
+    -24.9,
+    -27.2,
+    -33.8,
+    -21.4,
+    -25.9,
+    -27.6,
+    -21.5,
+    -24.9,
+    -26.2,
+    -30.5,
+    -20.1,
+    -24.1,
+    -29.8,
+    -19.1,
+    -24.6,
+    -28.0,
+    -19.7,
+    -22.5,
+    -28.9,
+    -30.2,
+    -20.2,
+    -22.4,
+    -18.8,
+    -58.2,
+    -106.8
+   ],
+   "silencios": [
+    {
+     "desde": 3.5,
+     "hasta": 4.0
+    },
+    {
+     "desde": 4.8,
+     "hasta": 5.3
+    },
+    {
+     "desde": 9.0,
+     "hasta": 9.6
+    },
+    {
+     "desde": 12.1,
+     "hasta": 12.7
+    },
+    {
+     "desde": 13.9,
+     "hasta": 14.6
+    },
+    {
+     "desde": 15.6,
+     "hasta": 16.1
+    },
+    {
+     "desde": 19.8,
+     "hasta": 20.3
+    },
+    {
+     "desde": 22.5,
+     "hasta": 23.2
+    },
+    {
+     "desde": 24.1,
+     "hasta": 24.6
+    },
+    {
+     "desde": 28.7,
+     "hasta": 29.3
+    },
+    {
+     "desde": 32.8,
+     "hasta": 33.5
+    },
+    {
+     "desde": 36.9,
+     "hasta": 37.6
+    },
+    {
+     "desde": 38.3,
+     "hasta": 38.8
+    },
+    {
+     "desde": 42.3,
+     "hasta": 42.7
+    },
+    {
+     "desde": 48.6,
+     "hasta": 49.1
+    },
+    {
+     "desde": 53.8,
+     "hasta": 54.3
+    },
+    {
+     "desde": 59.7,
+     "hasta": 60.3
+    },
+    {
+     "desde": 65.7,
+     "hasta": 66.4
+    },
+    {
+     "desde": 68.7,
+     "hasta": 69.3
+    },
+    {
+     "desde": 72.8,
+     "hasta": 73.3
+    },
+    {
+     "desde": 81.8,
+     "hasta": 82.4
+    },
+    {
+     "desde": 83.0,
+     "hasta": 83.4
+    },
+    {
+     "desde": 87.4,
+     "hasta": 88.2
+    }
+   ]
+  }
+ },
+ "m": {
+  "vistas": 2300000,
+  "likes": 67600,
+  "coment": 776,
+  "compart": 21900,
+  "guard": 9993
+ },
+ "audio": {
+  "url": "https://vm.tiktok.com/YGWnnfJpf/",
+  "idioma": "es",
+  "modelo": "small",
+  "texto": "Llenar el depósito hasta arriba hace que la gasolina te dure más, hay quien lo jura, y hay quien solo echa medio depósito, porque dice que así gasta menos. Y lo curioso es que la física les da la razón, a los de medio depósito. La gasolina pesa, un depósito lleno son más de 40 kilos, como llevar a otro pasajero, y cuanto más pesa el coche, más gasta. Pero hazla cuenta, echando medio depósito te ahorras más o menos un vaso de gasolina. Y si vas el doble de veces a la gasolinera, el desvío ya se lo come. Entonces, ¿por qué tanta gente nota que lleno le dura más? Por la aguja. Muchas están ajustadas para quedarse en lleno los primeros kilómetros. Y además, el depósito no es una caja, tiene formas raras para encajar entre las ruedas y el tubo de escape. Y la aguja va con un flotador, que no mide litros, mide la altura de la gasolina. Si arriba es más ancho, el nivel baja despacio, y abajo, donde es estrecho, se desploma. Por eso, tanta gente cuenta que la primera mitad le dura una eternidad, y la segunda, vuela. Y luego están los que van siempre en reserva. La bomba va dentro del depósito, y es la gasolina la que la enfría. Sin gasolina alrededor, se calienta y se rompe. Así que lleno no dura más, solo lo parece. Y en reserva, lo barato sale caro. Ahora dime tú, ¿a ti te dura más cuando lo llenas, o eres de los de 20 euros y listo?",
+  "segmentos": [
+   {
+    "inicio": 0.0,
+    "fin": 4.7,
+    "texto": "Llenar el depósito hasta arriba hace que la gasolina te dure más, hay quien lo jura,"
+   },
+   {
+    "inicio": 5.4,
+    "fin": 8.8,
+    "texto": "y hay quien solo echa medio depósito, porque dice que así gasta menos."
+   },
+   {
+    "inicio": 9.6,
+    "fin": 13.9,
+    "texto": "Y lo curioso es que la física les da la razón, a los de medio depósito."
+   },
+   {
+    "inicio": 14.5,
+    "fin": 19.7,
+    "texto": "La gasolina pesa, un depósito lleno son más de 40 kilos, como llevar a otro pasajero,"
+   },
+   {
+    "inicio": 20.2,
+    "fin": 22.5,
+    "texto": "y cuanto más pesa el coche, más gasta."
+   },
+   {
+    "inicio": 23.1,
+    "fin": 28.7,
+    "texto": "Pero hazla cuenta, echando medio depósito te ahorras más o menos un vaso de gasolina."
+   },
+   {
+    "inicio": 28.7,
+    "fin": 32.7,
+    "texto": "Y si vas el doble de veces a la gasolinera, el desvío ya se lo come."
+   },
+   {
+    "inicio": 33.3,
+    "fin": 36.7,
+    "texto": "Entonces, ¿por qué tanta gente nota que lleno le dura más?"
+   },
+   {
+    "inicio": 37.3,
+    "fin": 42.1,
+    "texto": "Por la aguja. Muchas están ajustadas para quedarse en lleno los primeros kilómetros."
+   },
+   {
+    "inicio": 42.5,
+    "fin": 47.8,
+    "texto": "Y además, el depósito no es una caja, tiene formas raras para encajar entre las ruedas y"
+   },
+   {
+    "inicio": 47.8,
+    "fin": 53.7,
+    "texto": "el tubo de escape. Y la aguja va con un flotador, que no mide litros, mide la altura de la gasolina."
+   },
+   {
+    "inicio": 54.2,
+    "fin": 59.7,
+    "texto": "Si arriba es más ancho, el nivel baja despacio, y abajo, donde es estrecho, se desploma."
+   },
+   {
+    "inicio": 60.3,
+    "fin": 65.6,
+    "texto": "Por eso, tanta gente cuenta que la primera mitad le dura una eternidad, y la segunda, vuela."
+   },
+   {
+    "inicio": 66.3,
+    "fin": 72.0,
+    "texto": "Y luego están los que van siempre en reserva. La bomba va dentro del depósito, y es la gasolina"
+   },
+   {
+    "inicio": 72.0,
+    "fin": 76.0,
+    "texto": "la que la enfría. Sin gasolina alrededor, se calienta y se rompe."
+   },
+   {
+    "inicio": 76.5,
+    "fin": 81.9,
+    "texto": "Así que lleno no dura más, solo lo parece. Y en reserva, lo barato sale caro."
+   },
+   {
+    "inicio": 81.9,
+    "fin": 87.2,
+    "texto": "Ahora dime tú, ¿a ti te dura más cuando lo llenas, o eres de los de 20 euros y listo?"
+   }
+  ],
+  "descripcion": "¿Llenar el depósito hace que te dure más la gasolina ⛽️ Vosotros qué pensáis de esto ¿Verdad o Mito?",
+  "musica": "sonido original – Nunca te lo explicaron"
+ }
+}

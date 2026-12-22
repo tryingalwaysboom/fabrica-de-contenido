@@ -1,0 +1,1514 @@
+{
+ "cortes": [
+  5.33,
+  7.3,
+  11.33,
+  13.23,
+  14.63,
+  15.73,
+  18.07,
+  19.4,
+  20.5,
+  21.97,
+  23.0,
+  24.43,
+  26.57,
+  27.93,
+  29.77,
+  31.57,
+  32.8,
+  34.13,
+  34.83,
+  36.53,
+  37.97,
+  39.37,
+  40.77,
+  41.7,
+  43.13,
+  44.47,
+  46.13,
+  47.77,
+  49.73,
+  51.0,
+  53.1,
+  54.33,
+  56.13,
+  57.83,
+  59.43,
+  60.87,
+  62.67,
+  63.67,
+  64.87,
+  66.13,
+  68.07,
+  69.9,
+  71.8,
+  73.57,
+  74.53,
+  76.27,
+  77.6,
+  78.77,
+  80.13,
+  80.8,
+  82.03,
+  82.87,
+  85.2,
+  87.17,
+  88.63,
+  89.5,
+  90.33,
+  92.6,
+  94.33,
+  96.27,
+  100.47,
+  102.6,
+  104.37,
+  105.2,
+  105.97,
+  107.03,
+  108.23,
+  109.13,
+  109.87,
+  111.3,
+  113.07,
+  114.8,
+  117.1,
+  118.77,
+  120.2,
+  121.47
+ ],
+ "n_cortes": 76,
+ "primer_corte_s": 5.33,
+ "cortes_por_10s": 6.18,
+ "plano_medio_s": 1.6,
+ "plano_mas_largo_s": 5.33,
+ "texto_pantalla": [
+  {
+   "desde": 0.0,
+   "hasta": 0.0,
+   "texto": "405 10 / ANOS / ANOS / ANOS / En este pueblo",
+   "zona": "arriba"
+  },
+  {
+   "desde": 0.5,
+   "hasta": 0.5,
+   "texto": "13 / ANOS 12 / ANOS / AAOS 10 / ANOS / ALLOS / ANOS / En este pueblo",
+   "zona": "arriba"
+  },
+  {
+   "desde": 1.0,
+   "hasta": 1.0,
+   "texto": "15 / ANOS 14 / ANOS 13 / ANGS 10 / ANOS / ANOS / LNOS / te hace un ano",
+   "zona": "arriba"
+  },
+  {
+   "desde": 1.5,
+   "hasta": 1.5,
+   "texto": "VOS 17 / ANOS 16 / AHO / 14 / 05 13 / RNOS 12 / ANOS / ANOS 10 / mas grande",
+   "zona": "arriba"
+  },
+  {
+   "desde": 2.0,
+   "hasta": 2.0,
+   "texto": "19 / ANOS / 16 / NOS 15 / ANOS / ANO / Un nene",
+   "zona": "centro"
+  },
+  {
+   "desde": 2.5,
+   "hasta": 2.5,
+   "texto": "21 / ANOS 21 / ANU / 18 / 17 / ANOS 16 / ANOS / sube corriendo",
+   "zona": "centro"
+  },
+  {
+   "desde": 3.0,
+   "hasta": 3.0,
+   "texto": "23 / ANOS / ANO / 18 / ANOS / la escalera",
+   "zona": "arriba"
+  },
+  {
+   "desde": 3.5,
+   "hasta": 3.5,
+   "texto": "25 / ANOS / 22 / ANO / de su casa...",
+   "zona": "arriba"
+  },
+  {
+   "desde": 4.0,
+   "hasta": 4.0,
+   "texto": "y llega arriba",
+   "zona": "abajo"
+  },
+  {
+   "desde": 4.5,
+   "hasta": 5.0,
+   "texto": "con bigote",
+   "zona": "abajo"
+  },
+  {
+   "desde": 5.5,
+   "hasta": 6.0,
+   "texto": "Subes, creces",
+   "zona": "abajo"
+  },
+  {
+   "desde": 6.5,
+   "hasta": 7.0,
+   "texto": "Bajas, te achicas",
+   "zona": "abajo"
+  },
+  {
+   "desde": 7.5,
+   "hasta": 7.5,
+   "texto": "Los chicos",
+   "zona": "abajo"
+  },
+  {
+   "desde": 8.0,
+   "hasta": 8.0,
+   "texto": "seis escalones",
+   "zona": "abajo"
+  },
+  {
+   "desde": 8.5,
+   "hasta": 8.5,
+   "texto": "para poder",
+   "zona": "abajo"
+  },
+  {
+   "desde": 9.0,
+   "hasta": 9.0,
+   "texto": "manejar",
+   "zona": "abajo"
+  },
+  {
+   "desde": 9.5,
+   "hasta": 9.5,
+   "texto": "uejeq 人",
+   "zona": "abajo"
+  },
+  {
+   "desde": 10.0,
+   "hasta": 10.0,
+   "texto": "corriendoantes",
+   "zona": "abajo"
+  },
+  {
+   "desde": 10.5,
+   "hasta": 11.0,
+   "texto": "de que los reten",
+   "zona": "abajo"
+  },
+  {
+   "desde": 11.5,
+   "hasta": 12.0,
+   "texto": "bajan al s6tano",
+   "zona": "abajo"
+  },
+  {
+   "desde": 12.5,
+   "hasta": 12.5,
+   "texto": "a la rayuela",
+   "zona": "abajo"
+  },
+  {
+   "desde": 13.0,
+   "hasta": 13.5,
+   "texto": "Y las mamas",
+   "zona": "abajo"
+  },
+  {
+   "desde": 14.0,
+   "hasta": 14.0,
+   "texto": "dos escalones",
+   "zona": "abajo"
+  },
+  {
+   "desde": 14.5,
+   "hasta": 15.0,
+   "texto": "cuando necesitan",
+   "zona": "abajo"
+  },
+  {
+   "desde": 15.5,
+   "hasta": 15.5,
+   "texto": "paciencia",
+   "zona": "abajo"
+  },
+  {
+   "desde": 16.0,
+   "hasta": 16.0,
+   "texto": "tiene",
+   "zona": "abajo"
+  },
+  {
+   "desde": 16.5,
+   "hasta": 16.5,
+   "texto": "su escalera",
+   "zona": "abajo"
+  },
+  {
+   "desde": 17.0,
+   "hasta": 17.0,
+   "texto": "La cocina",
+   "zona": "abajo"
+  },
+  {
+   "desde": 17.5,
+   "hasta": 17.5,
+   "texto": "para los grandes",
+   "zona": "abajo"
+  },
+  {
+   "desde": 18.0,
+   "hasta": 18.0,
+   "texto": "El cuarto",
+   "zona": "abajo"
+  },
+  {
+   "desde": 18.5,
+   "hasta": 18.5,
+   "texto": "de juegos",
+   "zona": "abajo"
+  },
+  {
+   "desde": 19.0,
+   "hasta": 19.0,
+   "texto": "opot ap ojeqe",
+   "zona": "abajo"
+  },
+  {
+   "desde": 19.5,
+   "hasta": 19.5,
+   "texto": "PROHIBIDO / ELASCENSOR / Y el ascensor",
+   "zona": "centro"
+  },
+  {
+   "desde": 20.0,
+   "hasta": 20.0,
+   "texto": "PROHIBIDO / ELASCENSOR / esta prohibido",
+   "zona": "centro"
+  },
+  {
+   "desde": 20.5,
+   "hasta": 20.5,
+   "texto": "PROHIBIDO / ELASCENSOR / 0000000 / desde que el portero",
+   "zona": "centro"
+  },
+  {
+   "desde": 21.0,
+   "hasta": 21.0,
+   "texto": "PROHIBIDO / ELASCENSOR / desde que el portero",
+   "zona": "centro"
+  },
+  {
+   "desde": 21.5,
+   "hasta": 21.5,
+   "texto": "PROHIBIDO / ELASCENSOR / en ascensor...",
+   "zona": "centro"
+  },
+  {
+   "desde": 22.0,
+   "hasta": 22.0,
+   "texto": "PROHIBIDO / ASCENSOR / 010 / y baj6 en panales",
+   "zona": "centro"
+  },
+  {
+   "desde": 22.5,
+   "hasta": 22.5,
+   "texto": "PROHIBIDO / SCENSOR / y baj6 en panales",
+   "zona": "centro"
+  },
+  {
+   "desde": 23.0,
+   "hasta": 23.0,
+   "texto": "ALCALDiA / 10 / DOMINGO / La alcaldia",
+   "zona": "centro"
+  },
+  {
+   "desde": 23.5,
+   "hasta": 23.5,
+   "texto": "ALCALDiA / 50 / 30 / 10 / DOMINGO / esta en el piso",
+   "zona": "centro"
+  },
+  {
+   "desde": 24.0,
+   "hasta": 24.0,
+   "texto": "ALCALDIA / 10 / cincuenta",
+   "zona": "centro"
+  },
+  {
+   "desde": 24.5,
+   "hasta": 24.5,
+   "texto": "50 / 30 / Elalcaldevive / 10",
+   "zona": "centro"
+  },
+  {
+   "desde": 25.0,
+   "hasta": 25.0,
+   "texto": "50 / 30 / arriba de todo / 10",
+   "zona": "centro"
+  },
+  {
+   "desde": 25.5,
+   "hasta": 26.0,
+   "texto": "50 / 30 / Nunca baja / 10",
+   "zona": "abajo"
+  },
+  {
+   "desde": 26.5,
+   "hasta": 26.5,
+   "texto": "ALCALDIA / 10 / DOM / Nunca baja",
+   "zona": "centro"
+  },
+  {
+   "desde": 27.0,
+   "hasta": 27.0,
+   "texto": "ALCALDIA / 10 / lo vio nunca",
+   "zona": "centro"
+  },
+  {
+   "desde": 27.5,
+   "hasta": 27.5,
+   "texto": "ALCALDIA / 10 / en la calle",
+   "zona": "centro"
+  },
+  {
+   "desde": 28.0,
+   "hasta": 28.0,
+   "texto": "LUNES LUNI / sowepnw son",
+   "zona": "centro"
+  },
+  {
+   "desde": 28.5,
+   "hasta": 28.5,
+   "texto": "LUNES LUN / un tunes...",
+   "zona": "centro"
+  },
+  {
+   "desde": 29.0,
+   "hasta": 29.0,
+   "texto": "y nadie nos avis6",
+   "zona": "abajo"
+  },
+  {
+   "desde": 29.5,
+   "hasta": 29.5,
+   "texto": "y nadie nos avis?",
+   "zona": "abajo"
+  },
+  {
+   "desde": 30.0,
+   "hasta": 30.0,
+   "texto": "estaba",
+   "zona": "abajo"
+  },
+  {
+   "desde": 30.5,
+   "hasta": 30.5,
+   "texto": "subiendo cuatro",
+   "zona": "abajo"
+  },
+  {
+   "desde": 31.0,
+   "hasta": 31.0,
+   "texto": "escalones",
+   "zona": "abajo"
+  },
+  {
+   "desde": 31.5,
+   "hasta": 31.5,
+   "texto": "Me iba a dormir",
+   "zona": "abajo"
+  },
+  {
+   "desde": 32.0,
+   "hasta": 32.5,
+   "texto": "con doce anos",
+   "zona": "abajo"
+  },
+  {
+   "desde": 33.0,
+   "hasta": 33.0,
+   "texto": "y me despertaba",
+   "zona": "abajo"
+  },
+  {
+   "desde": 33.5,
+   "hasta": 33.5,
+   "texto": "con dieciseis",
+   "zona": "abajo"
+  },
+  {
+   "desde": 34.0,
+   "hasta": 34.5,
+   "texto": "Con bigote",
+   "zona": "abajo"
+  },
+  {
+   "desde": 35.0,
+   "hasta": 35.0,
+   "texto": "a desayunar",
+   "zona": "abajo"
+  },
+  {
+   "desde": 35.5,
+   "hasta": 35.5,
+   "texto": "y volvia",
+   "zona": "abajo"
+  },
+  {
+   "desde": 36.0,
+   "hasta": 36.0,
+   "texto": "a tener doce",
+   "zona": "abajo"
+  },
+  {
+   "desde": 36.5,
+   "hasta": 36.5,
+   "texto": "ESCUELA / En la escuela",
+   "zona": "centro"
+  },
+  {
+   "desde": 37.0,
+   "hasta": 37.0,
+   "texto": "ESCUELA / me decian",
+   "zona": "centro"
+  },
+  {
+   "desde": 37.5,
+   "hasta": 37.5,
+   "texto": "ESCUELA / el Bigotito",
+   "zona": "centro"
+  },
+  {
+   "desde": 38.0,
+   "hasta": 38.0,
+   "texto": "Un dia",
+   "zona": "abajo"
+  },
+  {
+   "desde": 38.5,
+   "hasta": 38.5,
+   "texto": "elalcalde",
+   "zona": "abajo"
+  },
+  {
+   "desde": 39.0,
+   "hasta": 39.0,
+   "texto": "llamar",
+   "zona": "abajo"
+  },
+  {
+   "desde": 39.5,
+   "hasta": 39.5,
+   "texto": "30 / Tenia que subir",
+   "zona": "centro"
+  },
+  {
+   "desde": 40.0,
+   "hasta": 40.5,
+   "texto": "30 / a la alcaldia",
+   "zona": "centro"
+  },
+  {
+   "desde": 41.0,
+   "hasta": 41.0,
+   "texto": "ALCALDI / 10 / DOMINGO / cincuenta escalones",
+   "zona": "centro"
+  },
+  {
+   "desde": 41.5,
+   "hasta": 41.5,
+   "texto": "cincuenta escalones",
+   "zona": "abajo"
+  },
+  {
+   "desde": 42.0,
+   "hasta": 42.0,
+   "texto": "Diez escalones",
+   "zona": "abajo"
+  },
+  {
+   "desde": 42.5,
+   "hasta": 43.0,
+   "texto": "veintid6s anos",
+   "zona": "abajo"
+  },
+  {
+   "desde": 43.5,
+   "hasta": 44.0,
+   "texto": "me crecia la barba",
+   "zona": "abajo"
+  },
+  {
+   "desde": 44.5,
+   "hasta": 44.5,
+   "texto": "cincuenta",
+   "zona": "abajo"
+  },
+  {
+   "desde": 45.0,
+   "hasta": 45.0,
+   "texto": "legué arriba",
+   "zona": "abajo"
+  },
+  {
+   "desde": 45.5,
+   "hasta": 45.5,
+   "texto": "con baston",
+   "zona": "abajo"
+  },
+  {
+   "desde": 46.0,
+   "hasta": 46.0,
+   "texto": "Elalcalde",
+   "zona": "abajo"
+  },
+  {
+   "desde": 46.5,
+   "hasta": 46.5,
+   "texto": "me esperaba",
+   "zona": "abajo"
+  },
+  {
+   "desde": 47.0,
+   "hasta": 47.5,
+   "texto": "en su sillon",
+   "zona": "abajo"
+  },
+  {
+   "desde": 48.0,
+   "hasta": 48.0,
+   "texto": "ALCALDE / Viejito",
+   "zona": "centro"
+  },
+  {
+   "desde": 48.5,
+   "hasta": 48.5,
+   "texto": "ALCALDE / con galera",
+   "zona": "centro"
+  },
+  {
+   "desde": 49.0,
+   "hasta": 49.0,
+   "texto": "ALCALDE / de enojado",
+   "zona": "centro"
+  },
+  {
+   "desde": 49.5,
+   "hasta": 49.5,
+   "texto": "CALDE / de enojado",
+   "zona": "centro"
+  },
+  {
+   "desde": 50.0,
+   "hasta": 50.0,
+   "texto": "ALCALDE / iDesde que llegaste",
+   "zona": "centro"
+  },
+  {
+   "desde": 50.5,
+   "hasta": 50.5,
+   "texto": "ALCALDE / Desde que llegaste",
+   "zona": "centro"
+  },
+  {
+   "desde": 51.0,
+   "hasta": 51.5,
+   "texto": "todos suben",
+   "zona": "abajo"
+  },
+  {
+   "desde": 52.0,
+   "hasta": 52.0,
+   "texto": "y bajan",
+   "zona": "abajo"
+  },
+  {
+   "desde": 52.5,
+   "hasta": 52.5,
+   "texto": "sin permiso!",
+   "zona": "abajo"
+  },
+  {
+   "desde": 53.0,
+   "hasta": 53.0,
+   "texto": "CALDE / Me dio",
+   "zona": "centro"
+  },
+  {
+   "desde": 53.5,
+   "hasta": 53.5,
+   "texto": "CALDE / una multa",
+   "zona": "centro"
+  },
+  {
+   "desde": 54.0,
+   "hasta": 54.0,
+   "texto": "ALCALDE / JLTA / y me ech6",
+   "zona": "centro"
+  },
+  {
+   "desde": 54.5,
+   "hasta": 54.5,
+   "texto": "3030 / los cincuenta",
+   "zona": "centro"
+  },
+  {
+   "desde": 55.0,
+   "hasta": 55.0,
+   "texto": "3030 / escalones",
+   "zona": "centro"
+  },
+  {
+   "desde": 55.5,
+   "hasta": 55.5,
+   "texto": "3030 / achicandome",
+   "zona": "centro"
+  },
+  {
+   "desde": 56.0,
+   "hasta": 56.0,
+   "texto": "ALCALDiA / DOMING / MULTA / Abajo tenia",
+   "zona": "centro"
+  },
+  {
+   "desde": 56.5,
+   "hasta": 56.5,
+   "texto": "ALCALDIA / DOMIN / MULTA / doce otra vez",
+   "zona": "centro"
+  },
+  {
+   "desde": 57.0,
+   "hasta": 57.5,
+   "texto": "ALCALDIA / DOMIN MULTA / Y una multa",
+   "zona": "centro"
+  },
+  {
+   "desde": 58.0,
+   "hasta": 58.0,
+   "texto": "Pero en su despacho",
+   "zona": "abajo"
+  },
+  {
+   "desde": 58.5,
+   "hasta": 58.5,
+   "texto": "habia cosas",
+   "zona": "abajo"
+  },
+  {
+   "desde": 59.0,
+   "hasta": 59.0,
+   "texto": "raras",
+   "zona": "abajo"
+  },
+  {
+   "desde": 59.5,
+   "hasta": 60.0,
+   "texto": "Una pelota de futbol",
+   "zona": "abajo"
+  },
+  {
+   "desde": 60.5,
+   "hasta": 60.5,
+   "texto": "Un autito",
+   "zona": "abajo"
+  },
+  {
+   "desde": 61.0,
+   "hasta": 61.0,
+   "texto": "Y en la pared",
+   "zona": "abajo"
+  },
+  {
+   "desde": 61.5,
+   "hasta": 61.5,
+   "texto": "un dibujo",
+   "zona": "abajo"
+  },
+  {
+   "desde": 62.0,
+   "hasta": 62.5,
+   "texto": "con crayones",
+   "zona": "abajo"
+  },
+  {
+   "desde": 63.0,
+   "hasta": 63.5,
+   "texto": "un nene con galera",
+   "zona": "abajo"
+  },
+  {
+   "desde": 64.0,
+   "hasta": 64.5,
+   "texto": "desde mi ventana",
+   "zona": "abajo"
+  },
+  {
+   "desde": 65.0,
+   "hasta": 65.0,
+   "texto": "50 / 30 / vi i una luz",
+   "zona": "centro"
+  },
+  {
+   "desde": 65.5,
+   "hasta": 65.5,
+   "texto": "50 / 30 / en la alcaldia",
+   "zona": "centro"
+  },
+  {
+   "desde": 66.0,
+   "hasta": 66.0,
+   "texto": "LCALDE / Elalcalde",
+   "zona": "centro"
+  },
+  {
+   "desde": 66.5,
+   "hasta": 66.5,
+   "texto": "LCALDE / estaba sentado",
+   "zona": "centro"
+  },
+  {
+   "desde": 67.0,
+   "hasta": 67.0,
+   "texto": "LCALDE / en el escalon",
+   "zona": "centro"
+  },
+  {
+   "desde": 67.5,
+   "hasta": 67.5,
+   "texto": "LCALDE / mas alto...",
+   "zona": "centro"
+  },
+  {
+   "desde": 68.0,
+   "hasta": 68.5,
+   "texto": "30 / mirando la plaza",
+   "zona": "abajo"
+  },
+  {
+   "desde": 69.0,
+   "hasta": 69.0,
+   "texto": "30 / Donde jugaban",
+   "zona": "abajo"
+  },
+  {
+   "desde": 69.5,
+   "hasta": 69.5,
+   "texto": "30 / los chicos",
+   "zona": "abajo"
+  },
+  {
+   "desde": 70.0,
+   "hasta": 70.0,
+   "texto": "10 / INGO / Al otro dia",
+   "zona": "centro"
+  },
+  {
+   "desde": 70.5,
+   "hasta": 70.5,
+   "texto": "ALCALD / 10 / MINGO / subi otra vez",
+   "zona": "centro"
+  },
+  {
+   "desde": 71.0,
+   "hasta": 71.0,
+   "texto": "ALCAL / 10 / OMINGO / con mi pelota",
+   "zona": "centro"
+  },
+  {
+   "desde": 71.5,
+   "hasta": 71.5,
+   "texto": "ALCA / 10",
+   "zona": "centro"
+  },
+  {
+   "desde": 72.0,
+   "hasta": 72.5,
+   "texto": "Cincuenta escalones",
+   "zona": "abajo"
+  },
+  {
+   "desde": 73.0,
+   "hasta": 73.0,
+   "texto": "Otravezlabarba",
+   "zona": "abajo"
+  },
+  {
+   "desde": 73.5,
+   "hasta": 73.5,
+   "texto": "Otravezel baston",
+   "zona": "abajo"
+  },
+  {
+   "desde": 74.0,
+   "hasta": 74.0,
+   "texto": "Otra vez el baston",
+   "zona": "abajo"
+  },
+  {
+   "desde": 74.5,
+   "hasta": 74.5,
+   "texto": "Llegué arriba",
+   "zona": "abajo"
+  },
+  {
+   "desde": 75.0,
+   "hasta": 75.0,
+   "texto": "con baston",
+   "zona": "abajo"
+  },
+  {
+   "desde": 75.5,
+   "hasta": 76.0,
+   "texto": "Y se la tiré",
+   "zona": "abajo"
+  },
+  {
+   "desde": 76.5,
+   "hasta": 76.5,
+   "texto": "La pelota rebot6",
+   "zona": "abajo"
+  },
+  {
+   "desde": 77.0,
+   "hasta": 77.0,
+   "texto": "DOMINGO / en su escritorio...",
+   "zona": "centro"
+  },
+  {
+   "desde": 77.5,
+   "hasta": 77.5,
+   "texto": "y se fue",
+   "zona": "abajo"
+  },
+  {
+   "desde": 78.0,
+   "hasta": 78.0,
+   "texto": "escaleras abajo",
+   "zona": "abajo"
+  },
+  {
+   "desde": 78.5,
+   "hasta": 78.5,
+   "texto": "BUI / escaleras abajo",
+   "zona": "centro"
+  },
+  {
+   "desde": 79.0,
+   "hasta": 79.0,
+   "texto": "Elalcaldesalto",
+   "zona": "abajo"
+  },
+  {
+   "desde": 79.5,
+   "hasta": 79.5,
+   "texto": "a buscarla",
+   "zona": "abajo"
+  },
+  {
+   "desde": 80.0,
+   "hasta": 80.0,
+   "texto": "ALCALDE / sin pensar",
+   "zona": "centro"
+  },
+  {
+   "desde": 80.5,
+   "hasta": 80.5,
+   "texto": "sin pensar",
+   "zona": "abajo"
+  },
+  {
+   "desde": 81.0,
+   "hasta": 81.0,
+   "texto": "50 / Baj6 un escalon",
+   "zona": "centro"
+  },
+  {
+   "desde": 81.5,
+   "hasta": 81.5,
+   "texto": "50 / Dos",
+   "zona": "centro"
+  },
+  {
+   "desde": 82.0,
+   "hasta": 82.0,
+   "texto": "Diez",
+   "zona": "abajo"
+  },
+  {
+   "desde": 82.5,
+   "hasta": 82.5,
+   "texto": "01 / Cuarenta",
+   "zona": "centro"
+  },
+  {
+   "desde": 83.0,
+   "hasta": 83.0,
+   "texto": "ALCALDIA / DOMINGO / ALCALDE / Y en la puerta",
+   "zona": "centro"
+  },
+  {
+   "desde": 83.5,
+   "hasta": 83.5,
+   "texto": "ALCALDiA / DOMINGO / ALCAEDE",
+   "zona": "centro"
+  },
+  {
+   "desde": 84.0,
+   "hasta": 84.0,
+   "texto": "ALCALDiA / OMINGO / AIQADE / aparecio",
+   "zona": "centro"
+  },
+  {
+   "desde": 84.5,
+   "hasta": 84.5,
+   "texto": "ALCALDiA / ALCAIDE / de ocho anos",
+   "zona": "centro"
+  },
+  {
+   "desde": 85.0,
+   "hasta": 85.5,
+   "texto": "ALCALDE / Con una galera",
+   "zona": "centro"
+  },
+  {
+   "desde": 86.0,
+   "hasta": 86.0,
+   "texto": "ALCALDE / que le tapaba",
+   "zona": "centro"
+  },
+  {
+   "desde": 86.5,
+   "hasta": 86.5,
+   "texto": "ALCALDE / hasta la nariz",
+   "zona": "centro"
+  },
+  {
+   "desde": 87.0,
+   "hasta": 87.0,
+   "texto": "ALCALDIA / Los chicos",
+   "zona": "centro"
+  },
+  {
+   "desde": 87.5,
+   "hasta": 87.5,
+   "texto": "ALCALDiA / ezerd el ap",
+   "zona": "centro"
+  },
+  {
+   "desde": 88.0,
+   "hasta": 88.0,
+   "texto": "ALCALDiA / dejaron de jugar",
+   "zona": "centro"
+  },
+  {
+   "desde": 88.5,
+   "hasta": 88.5,
+   "texto": "ALCALDiA / DOMINGO / Nadie lo reconoci6",
+   "zona": "centro"
+  },
+  {
+   "desde": 89.0,
+   "hasta": 89.0,
+   "texto": "ALCALDiA / Nadie lo reconoci6",
+   "zona": "centro"
+  },
+  {
+   "desde": 89.5,
+   "hasta": 90.0,
+   "texto": "Entonces entendi",
+   "zona": "abajo"
+  },
+  {
+   "desde": 90.5,
+   "hasta": 90.5,
+   "texto": "Elalcalde",
+   "zona": "abajo"
+  },
+  {
+   "desde": 91.0,
+   "hasta": 91.0,
+   "texto": "no se quedaba",
+   "zona": "abajo"
+  },
+  {
+   "desde": 91.5,
+   "hasta": 92.0,
+   "texto": "porque le gustaba",
+   "zona": "abajo"
+  },
+  {
+   "desde": 92.5,
+   "hasta": 92.5,
+   "texto": "Se quedaba",
+   "zona": "abajo"
+  },
+  {
+   "desde": 93.0,
+   "hasta": 93.0,
+   "texto": "arriba",
+   "zona": "abajo"
+  },
+  {
+   "desde": 93.5,
+   "hasta": 94.0,
+   "texto": "era un nene",
+   "zona": "abajo"
+  },
+  {
+   "desde": 94.5,
+   "hasta": 94.5,
+   "texto": "30 / ALCALDE / Y le daba",
+   "zona": "centro"
+  },
+  {
+   "desde": 95.0,
+   "hasta": 95.0,
+   "texto": "30 / ALCALDE / que lo vieran",
+   "zona": "centro"
+  },
+  {
+   "desde": 95.5,
+   "hasta": 96.0,
+   "texto": "30 / ALCALDE / chiquito",
+   "zona": "centro"
+  },
+  {
+   "desde": 96.5,
+   "hasta": 97.0,
+   "texto": "a la alcaldia",
+   "zona": "abajo"
+  },
+  {
+   "desde": 97.5,
+   "hasta": 97.5,
+   "texto": "soye ouso so e",
+   "zona": "abajo"
+  },
+  {
+   "desde": 98.0,
+   "hasta": 98.0,
+   "texto": "para jugar",
+   "zona": "abajo"
+  },
+  {
+   "desde": 98.5,
+   "hasta": 98.5,
+   "texto": "a ser alcalde",
+   "zona": "abajo"
+  },
+  {
+   "desde": 99.0,
+   "hasta": 99.0,
+   "texto": "Y nunca",
+   "zona": "abajo"
+  },
+  {
+   "desde": 99.5,
+   "hasta": 99.5,
+   "texto": "mas se anim6",
+   "zona": "abajo"
+  },
+  {
+   "desde": 100.0,
+   "hasta": 100.0,
+   "texto": "a bajar",
+   "zona": "abajo"
+  },
+  {
+   "desde": 100.5,
+   "hasta": 100.5,
+   "texto": "30 / Hacia",
+   "zona": "abajo"
+  },
+  {
+   "desde": 101.0,
+   "hasta": 101.0,
+   "texto": "30 / cincuenta ahos",
+   "zona": "abajo"
+  },
+  {
+   "desde": 101.5,
+   "hasta": 101.5,
+   "texto": "30 / la plaza",
+   "zona": "abajo"
+  },
+  {
+   "desde": 102.0,
+   "hasta": 102.0,
+   "texto": "30",
+   "zona": "centro"
+  },
+  {
+   "desde": 102.5,
+   "hasta": 103.0,
+   "texto": "50 / Bajé corriendo",
+   "zona": "centro"
+  },
+  {
+   "desde": 103.5,
+   "hasta": 103.5,
+   "texto": "escalon",
+   "zona": "abajo"
+  },
+  {
+   "desde": 104.0,
+   "hasta": 104.0,
+   "texto": "a escal6n",
+   "zona": "abajo"
+  },
+  {
+   "desde": 104.5,
+   "hasta": 104.5,
+   "texto": "DOMINGO / y le pasé",
+   "zona": "centro"
+  },
+  {
+   "desde": 105.5,
+   "hasta": 105.5,
+   "texto": "AICADE / Me la devolvi6",
+   "zona": "centro"
+  },
+  {
+   "desde": 106.0,
+   "hasta": 106.0,
+   "texto": "50 / 30 / ALCALDE / Con la galera",
+   "zona": "centro"
+  },
+  {
+   "desde": 106.5,
+   "hasta": 106.5,
+   "texto": "50 / 30 / LCALDE / cayendose",
+   "zona": "centro"
+  },
+  {
+   "desde": 107.0,
+   "hasta": 107.0,
+   "texto": ":Jugamos",
+   "zona": "abajo"
+  },
+  {
+   "desde": 107.5,
+   "hasta": 107.5,
+   "texto": "a la escondida?",
+   "zona": "abajo"
+  },
+  {
+   "desde": 108.0,
+   "hasta": 108.0,
+   "texto": "30 / a la escondida?",
+   "zona": "centro"
+  },
+  {
+   "desde": 108.5,
+   "hasta": 108.5,
+   "texto": "30 / Miro la escalera",
+   "zona": "centro"
+  },
+  {
+   "desde": 109.0,
+   "hasta": 109.0,
+   "texto": "30 / LCALDE / Mir6 la plaza",
+   "zona": "centro"
+  },
+  {
+   "desde": 109.5,
+   "hasta": 109.5,
+   "texto": "30 / CALDE",
+   "zona": "centro"
+  },
+  {
+   "desde": 110.0,
+   "hasta": 110.0,
+   "texto": "ALCALI / Y salio",
+   "zona": "centro"
+  },
+  {
+   "desde": 110.5,
+   "hasta": 110.5,
+   "texto": "ALC / DOMINGO / a esconderse",
+   "zona": "centro"
+  },
+  {
+   "desde": 111.0,
+   "hasta": 111.0,
+   "texto": "DOMINGO / a esconderse",
+   "zona": "centro"
+  },
+  {
+   "desde": 111.5,
+   "hasta": 111.5,
+   "texto": "ALCALDIA / DOMINGO / Ahoraelalcalde",
+   "zona": "centro"
+  },
+  {
+   "desde": 112.0,
+   "hasta": 112.0,
+   "texto": "ALCALDI / DOMINGO / baja todos",
+   "zona": "centro"
+  },
+  {
+   "desde": 112.5,
+   "hasta": 112.5,
+   "texto": "ALCALDI / DOMINGO / ALCAIDE / los domingos",
+   "zona": "centro"
+  },
+  {
+   "desde": 113.0,
+   "hasta": 113.0,
+   "texto": "LUNES A SABADO / ALCAIDE / Gobierna",
+   "zona": "centro"
+  },
+  {
+   "desde": 113.5,
+   "hasta": 113.5,
+   "texto": "LUNES A SABADO / ALCALDE / de lunes",
+   "zona": "centro"
+  },
+  {
+   "desde": 114.0,
+   "hasta": 114.0,
+   "texto": "LUNES A SABADO / ALCADE / con baston",
+   "zona": "centro"
+  },
+  {
+   "desde": 114.5,
+   "hasta": 114.5,
+   "texto": "LUNESA SABAD / AQADE / con baston",
+   "zona": "centro"
+  },
+  {
+   "desde": 115.0,
+   "hasta": 115.0,
+   "texto": "Y los domingos",
+   "zona": "abajo"
+  },
+  {
+   "desde": 115.5,
+   "hasta": 115.5,
+   "texto": "juega",
+   "zona": "abajo"
+  },
+  {
+   "desde": 116.0,
+   "hasta": 116.0,
+   "texto": "a la escondida",
+   "zona": "abajo"
+  },
+  {
+   "desde": 116.5,
+   "hasta": 116.5,
+   "texto": "con ocho anos",
+   "zona": "abajo"
+  },
+  {
+   "desde": 117.0,
+   "hasta": 117.0,
+   "texto": "50 / Cuando le toca",
+   "zona": "centro"
+  },
+  {
+   "desde": 117.5,
+   "hasta": 117.5,
+   "texto": "50 / contar",
+   "zona": "centro"
+  },
+  {
+   "desde": 118.0,
+   "hasta": 118.5,
+   "texto": "10 / sube un escalon",
+   "zona": "centro"
+  },
+  {
+   "desde": 119.0,
+   "hasta": 119.0,
+   "texto": "LCALDE / que de grande",
+   "zona": "abajo"
+  },
+  {
+   "desde": 119.5,
+   "hasta": 119.5,
+   "texto": "CALDE / mas rapido",
+   "zona": "abajo"
+  },
+  {
+   "desde": 120.0,
+   "hasta": 120.0,
+   "texto": "mas rapido",
+   "zona": "abajo"
+  },
+  {
+   "desde": 120.5,
+   "hasta": 120.5,
+   "texto": "lo encontramos",
+   "zona": "abajo"
+  },
+  {
+   "desde": 121.0,
+   "hasta": 121.0,
+   "texto": "primero",
+   "zona": "abajo"
+  },
+  {
+   "desde": 121.5,
+   "hasta": 121.5,
+   "texto": "Es el unico",
+   "zona": "abajo"
+  },
+  {
+   "desde": 122.0,
+   "hasta": 122.0,
+   "texto": "que se esconde",
+   "zona": "abajo"
+  },
+  {
+   "desde": 122.5,
+   "hasta": 122.5,
+   "texto": "con galera",
+   "zona": "abajo"
+  }
+ ],
+ "primer_texto_s": 0.0,
+ "texto_gancho": "405 10 / ANOS / ANOS / ANOS / En este pueblo | 13 / ANOS 12 / ANOS / AAOS 10 / ANOS / ALLOS / ANOS / En este pueblo | 15 / ANOS 14 / ANOS 13 / ANGS 10 / ANOS / ANOS / LNOS / te hace un ano | VOS 17 / ANOS 16 / AHO / 14 / 05 13 / RNOS 12 / ANOS / ANOS 10 / mas grande | 19 / ANOS / 16 / NOS 15 / ANOS / ANO / Un nene | 21 / ANOS 21 / ANU / 18 / 17 / ANOS 16 / ANOS / sube corriendo",
+ "palabras_texto_gancho": 69,
+ "pct_tiempo_con_texto": 100,
+ "habla": {
+  "hay_voz": true,
+  "primera_palabra_s": 0.0,
+  "palabras": 511,
+  "palabras_por_seg": 4.15,
+  "palabras_por_seg_hablando": 4.82,
+  "palabras_primeros_3s": 15,
+  "frase_primeros_3s": "En este pueblo, cada escalón te hace un año más grande. Un nene sube corriendo"
+ },
+ "volumen": {
+  "integrado_lufs": -15.2,
+  "por_segundo": [
+   -46.7,
+   -14.7,
+   -14.1,
+   -14.7,
+   -15.5,
+   -14.7,
+   -15.1,
+   -14.6,
+   -14.5,
+   -16.9,
+   -15.8,
+   -16.7,
+   -15.9,
+   -14.9,
+   -14.9,
+   -16.2,
+   -17.6,
+   -16.8,
+   -16.1,
+   -16.2,
+   -15.3,
+   -15.3,
+   -14.9,
+   -15.4,
+   -16.2,
+   -15.9,
+   -15.1,
+   -15.3,
+   -14.5,
+   -15.2,
+   -15.2,
+   -16.0,
+   -14.4,
+   -15.3,
+   -16.0,
+   -15.1,
+   -16.4,
+   -15.2,
+   -14.8,
+   -14.8,
+   -15.3,
+   -14.7,
+   -15.2,
+   -16.1,
+   -15.0,
+   -15.2,
+   -15.8,
+   -16.0,
+   -15.7,
+   -16.7,
+   -13.5,
+   -12.7,
+   -12.8,
+   -14.9,
+   -15.0,
+   -14.5,
+   -15.7,
+   -15.3,
+   -14.8,
+   -15.9,
+   -16.2,
+   -15.2,
+   -15.8,
+   -15.6,
+   -14.8,
+   -15.6,
+   -15.6,
+   -14.5,
+   -15.5,
+   -15.5,
+   -15.0,
+   -15.6,
+   -15.3,
+   -15.3,
+   -15.2,
+   -15.4,
+   -16.5,
+   -14.9,
+   -16.3,
+   -15.7,
+   -16.1,
+   -14.9,
+   -15.8,
+   -14.1,
+   -13.9,
+   -15.1,
+   -15.7,
+   -15.2,
+   -16.4,
+   -15.3,
+   -15.4,
+   -15.6,
+   -16.0,
+   -16.0,
+   -14.9,
+   -14.7,
+   -15.0,
+   -15.0,
+   -16.5,
+   -15.1,
+   -16.3,
+   -15.1,
+   -16.6,
+   -15.3,
+   -16.1,
+   -16.9,
+   -15.8,
+   -14.6,
+   -14.8,
+   -15.9,
+   -15.5,
+   -15.3,
+   -15.7,
+   -15.2,
+   -15.3,
+   -14.5,
+   -15.1,
+   -15.9,
+   -15.3,
+   -14.9,
+   -16.1,
+   -15.1,
+   -14.5,
+   -18.2
+  ],
+  "silencios": []
+ }
+}

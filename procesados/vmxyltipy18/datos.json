@@ -1,0 +1,988 @@
+{
+ "id": "vmxyltipy18",
+ "url": "https://vm.tiktok.com/YGWaDuVSm/",
+ "tiktok_id": "7721155966749740327",
+ "titulo": "Si de verdad amas a alguien, lo vas a amar dos veces. La primera es fácil: te enamoras de su sonrisa, de sus bromas, de cómo te hace sentir. La segund",
+ "cuenta": "@psicologo_nicolassalcedo",
+ "duracion": 65.0,
+ "ancho": 1080,
+ "alto": 1920,
+ "frames": 218,
+ "paso": 0.3,
+ "hojas": [
+  {
+   "file": "hoja-01.jpg",
+   "desde": 0.0,
+   "hasta": 4.5
+  },
+  {
+   "file": "hoja-02.jpg",
+   "desde": 4.8,
+   "hasta": 9.3
+  },
+  {
+   "file": "hoja-03.jpg",
+   "desde": 9.6,
+   "hasta": 14.1
+  },
+  {
+   "file": "hoja-04.jpg",
+   "desde": 14.4,
+   "hasta": 18.9
+  },
+  {
+   "file": "hoja-05.jpg",
+   "desde": 19.2,
+   "hasta": 23.7
+  },
+  {
+   "file": "hoja-06.jpg",
+   "desde": 24.0,
+   "hasta": 28.5
+  },
+  {
+   "file": "hoja-07.jpg",
+   "desde": 28.8,
+   "hasta": 33.3
+  },
+  {
+   "file": "hoja-08.jpg",
+   "desde": 33.6,
+   "hasta": 38.1
+  },
+  {
+   "file": "hoja-09.jpg",
+   "desde": 38.4,
+   "hasta": 42.9
+  },
+  {
+   "file": "hoja-10.jpg",
+   "desde": 43.2,
+   "hasta": 47.7
+  },
+  {
+   "file": "hoja-11.jpg",
+   "desde": 48.0,
+   "hasta": 52.5
+  },
+  {
+   "file": "hoja-12.jpg",
+   "desde": 52.8,
+   "hasta": 57.3
+  },
+  {
+   "file": "hoja-13.jpg",
+   "desde": 57.6,
+   "hasta": 62.1
+  },
+  {
+   "file": "hoja-14.jpg",
+   "desde": 62.4,
+   "hasta": 65.1
+  }
+ ],
+ "portada": "portada.jpg",
+ "medidas": {
+  "cortes": [
+   5.53,
+   11.25,
+   15.7,
+   17.15,
+   20.03,
+   24.78,
+   27.43,
+   30.82,
+   34.63,
+   46.95,
+   49.25,
+   51.0,
+   56.9,
+   63.38
+  ],
+  "n_cortes": 14,
+  "primer_corte_s": 5.53,
+  "cortes_por_10s": 2.15,
+  "plano_medio_s": 4.33,
+  "plano_mas_largo_s": 12.32,
+  "texto_pantalla": [
+   {
+    "desde": 0.0,
+    "hasta": 0.0,
+    "texto": "Hay un",
+    "zona": "arriba"
+   },
+   {
+    "desde": 0.5,
+    "hasta": 0.5,
+    "texto": "Hay un viejo dicho",
+    "zona": "arriba"
+   },
+   {
+    "desde": 1.0,
+    "hasta": 1.0,
+    "texto": "Hay un viejo dicho / turco que",
+    "zona": "arriba"
+   },
+   {
+    "desde": 1.5,
+    "hasta": 2.0,
+    "texto": "dice:",
+    "zona": "arriba"
+   },
+   {
+    "desde": 2.5,
+    "hasta": 2.5,
+    "texto": "dice: si de verdad",
+    "zona": "arriba"
+   },
+   {
+    "desde": 3.0,
+    "hasta": 3.0,
+    "texto": "dice: si de verdad / amas",
+    "zona": "arriba"
+   },
+   {
+    "desde": 3.5,
+    "hasta": 3.5,
+    "texto": "alguien,",
+    "zona": "arriba"
+   },
+   {
+    "desde": 4.0,
+    "hasta": 4.0,
+    "texto": "alguien, lo",
+    "zona": "arriba"
+   },
+   {
+    "desde": 4.5,
+    "hasta": 4.5,
+    "texto": "alguien, lo amas dos",
+    "zona": "arriba"
+   },
+   {
+    "desde": 5.0,
+    "hasta": 5.0,
+    "texto": "alguien, lo amas dos / veces.",
+    "zona": "arriba"
+   },
+   {
+    "desde": 5.5,
+    "hasta": 5.5,
+    "texto": "La primera",
+    "zona": "arriba"
+   },
+   {
+    "desde": 6.0,
+    "hasta": 6.0,
+    "texto": "La primera vez",
+    "zona": "arriba"
+   },
+   {
+    "desde": 6.5,
+    "hasta": 6.5,
+    "texto": "La primera vez es facil.",
+    "zona": "arriba"
+   },
+   {
+    "desde": 7.0,
+    "hasta": 7.0,
+    "texto": "Te enamoras",
+    "zona": "arriba"
+   },
+   {
+    "desde": 7.5,
+    "hasta": 7.5,
+    "texto": "Te enamoras de su",
+    "zona": "arriba"
+   },
+   {
+    "desde": 8.0,
+    "hasta": 8.5,
+    "texto": "Te enamoras de su / sonrisa,",
+    "zona": "arriba"
+   },
+   {
+    "desde": 9.5,
+    "hasta": 9.5,
+    "texto": "sus bromas,",
+    "zona": "arriba"
+   },
+   {
+    "desde": 10.0,
+    "hasta": 10.0,
+    "texto": "sus bromas, de como",
+    "zona": "arriba"
+   },
+   {
+    "desde": 10.5,
+    "hasta": 11.0,
+    "texto": "sentir.",
+    "zona": "arriba"
+   },
+   {
+    "desde": 11.5,
+    "hasta": 11.5,
+    "texto": "Amas la",
+    "zona": "arriba"
+   },
+   {
+    "desde": 12.0,
+    "hasta": 12.5,
+    "texto": "Amas la version / divertida",
+    "zona": "arriba"
+   },
+   {
+    "desde": 13.0,
+    "hasta": 13.0,
+    "texto": "ligera",
+    "zona": "arriba"
+   },
+   {
+    "desde": 13.5,
+    "hasta": 14.0,
+    "texto": "ligera de esa persona.",
+    "zona": "arriba"
+   },
+   {
+    "desde": 14.5,
+    "hasta": 14.5,
+    "texto": "La que le muestra",
+    "zona": "arriba"
+   },
+   {
+    "desde": 15.0,
+    "hasta": 15.0,
+    "texto": "el mundo.",
+    "zona": "arriba"
+   },
+   {
+    "desde": 15.5,
+    "hasta": 15.5,
+    "texto": "La",
+    "zona": "arriba"
+   },
+   {
+    "desde": 16.0,
+    "hasta": 16.0,
+    "texto": "La que no te",
+    "zona": "arriba"
+   },
+   {
+    "desde": 16.5,
+    "hasta": 16.5,
+    "texto": "La que no te cuesta / nada.",
+    "zona": "arriba"
+   },
+   {
+    "desde": 17.0,
+    "hasta": 17.5,
+    "texto": "Pero,",
+    "zona": "arriba"
+   },
+   {
+    "desde": 18.0,
+    "hasta": 18.5,
+    "texto": "Pero, tarde o / temprano,",
+    "zona": "arriba"
+   },
+   {
+    "desde": 19.0,
+    "hasta": 19.0,
+    "texto": "Pero, tarde o / temprano, ves",
+    "zona": "arriba"
+   },
+   {
+    "desde": 19.5,
+    "hasta": 19.5,
+    "texto": "resto.",
+    "zona": "arriba"
+   },
+   {
+    "desde": 20.0,
+    "hasta": 21.0,
+    "texto": "Las inseguridades,",
+    "zona": "arriba"
+   },
+   {
+    "desde": 21.5,
+    "hasta": 22.0,
+    "texto": "Las inseguridades, el / trauma,",
+    "zona": "arriba"
+   },
+   {
+    "desde": 22.5,
+    "hasta": 22.5,
+    "texto": "las partes",
+    "zona": "arriba"
+   },
+   {
+    "desde": 23.0,
+    "hasta": 23.0,
+    "texto": "las partes que le / esconde",
+    "zona": "arriba"
+   },
+   {
+    "desde": 23.5,
+    "hasta": 23.5,
+    "texto": "casi",
+    "zona": "arriba"
+   },
+   {
+    "desde": 24.0,
+    "hasta": 24.5,
+    "texto": "casi todos.",
+    "zona": "arriba"
+   },
+   {
+    "desde": 25.0,
+    "hasta": 25.0,
+    "texto": "Como reacciona",
+    "zona": "arriba"
+   },
+   {
+    "desde": 25.5,
+    "hasta": 25.5,
+    "texto": "Como reacciona / cuando esta",
+    "zona": "arriba"
+   },
+   {
+    "desde": 26.0,
+    "hasta": 26.0,
+    "texto": "bajo estres",
+    "zona": "arriba"
+   },
+   {
+    "desde": 26.5,
+    "hasta": 26.5,
+    "texto": "bajo estrés o tiene",
+    "zona": "arriba"
+   },
+   {
+    "desde": 27.0,
+    "hasta": 27.0,
+    "texto": "bajo estrés o tiene / miedo.",
+    "zona": "arriba"
+   },
+   {
+    "desde": 27.5,
+    "hasta": 27.5,
+    "texto": "Las cosas",
+    "zona": "arriba"
+   },
+   {
+    "desde": 28.0,
+    "hasta": 28.0,
+    "texto": "Las cosas de esa",
+    "zona": "arriba"
+   },
+   {
+    "desde": 28.5,
+    "hasta": 28.5,
+    "texto": "Las cosas de esa / persona",
+    "zona": "arriba"
+   },
+   {
+    "desde": 29.0,
+    "hasta": 29.0,
+    "texto": "no",
+    "zona": "arriba"
+   },
+   {
+    "desde": 29.5,
+    "hasta": 29.5,
+    "texto": "no son faciles",
+    "zona": "arriba"
+   },
+   {
+    "desde": 30.0,
+    "hasta": 30.5,
+    "texto": "no son faciles de llevar.",
+    "zona": "arriba"
+   },
+   {
+    "desde": 31.0,
+    "hasta": 31.0,
+    "texto": "Las mismas",
+    "zona": "arriba"
+   },
+   {
+    "desde": 31.5,
+    "hasta": 31.5,
+    "texto": "Las mismas que / tambien",
+    "zona": "arriba"
+   },
+   {
+    "desde": 32.0,
+    "hasta": 32.0,
+    "texto": "tu,",
+    "zona": "arriba"
+   },
+   {
+    "desde": 32.5,
+    "hasta": 32.5,
+    "texto": "tu, aunque",
+    "zona": "arriba"
+   },
+   {
+    "desde": 33.0,
+    "hasta": 33.0,
+    "texto": "tu, aunque no siempre",
+    "zona": "arriba"
+   },
+   {
+    "desde": 33.5,
+    "hasta": 33.5,
+    "texto": "tu, aunque no siempre / las",
+    "zona": "arriba"
+   },
+   {
+    "desde": 34.0,
+    "hasta": 34.0,
+    "texto": "ensenes.",
+    "zona": "arriba"
+   },
+   {
+    "desde": 34.5,
+    "hasta": 34.5,
+    "texto": "Ahi",
+    "zona": "arriba"
+   },
+   {
+    "desde": 35.0,
+    "hasta": 35.0,
+    "texto": "Ahi es",
+    "zona": "arriba"
+   },
+   {
+    "desde": 35.5,
+    "hasta": 35.5,
+    "texto": "Ahi es cuando la / mayoria",
+    "zona": "arriba"
+   },
+   {
+    "desde": 36.0,
+    "hasta": 36.0,
+    "texto": "Ahi es cuando la / mayoria se",
+    "zona": "arriba"
+   },
+   {
+    "desde": 36.5,
+    "hasta": 36.5,
+    "texto": "Cuando",
+    "zona": "arriba"
+   },
+   {
+    "desde": 37.0,
+    "hasta": 37.0,
+    "texto": "Cuando deja de",
+    "zona": "arriba"
+   },
+   {
+    "desde": 37.5,
+    "hasta": 37.5,
+    "texto": "Cuando deja de ser / divertido",
+    "zona": "arriba"
+   },
+   {
+    "desde": 38.0,
+    "hasta": 38.0,
+    "texto": "empieza",
+    "zona": "arriba"
+   },
+   {
+    "desde": 38.5,
+    "hasta": 38.5,
+    "texto": "empieza a ser",
+    "zona": "arriba"
+   },
+   {
+    "desde": 39.0,
+    "hasta": 39.0,
+    "texto": "empieza a ser real.",
+    "zona": "arriba"
+   },
+   {
+    "desde": 39.5,
+    "hasta": 39.5,
+    "texto": "Pero si",
+    "zona": "arriba"
+   },
+   {
+    "desde": 40.0,
+    "hasta": 40.5,
+    "texto": "Pero si te quedas,",
+    "zona": "arriba"
+   },
+   {
+    "desde": 41.0,
+    "hasta": 41.0,
+    "texto": "Pero si te quedas, si / eliges",
+    "zona": "arriba"
+   },
+   {
+    "desde": 41.5,
+    "hasta": 41.5,
+    "texto": "a esa",
+    "zona": "arriba"
+   },
+   {
+    "desde": 42.0,
+    "hasta": 42.0,
+    "texto": "a esa persona despues",
+    "zona": "arriba"
+   },
+   {
+    "desde": 42.5,
+    "hasta": 42.5,
+    "texto": "a esa persona despues / deverlo",
+    "zona": "arriba"
+   },
+   {
+    "desde": 43.0,
+    "hasta": 43.5,
+    "texto": "todo,",
+    "zona": "arriba"
+   },
+   {
+    "desde": 44.0,
+    "hasta": 44.0,
+    "texto": "todo, ese es",
+    "zona": "arriba"
+   },
+   {
+    "desde": 44.5,
+    "hasta": 44.5,
+    "texto": "todo, ese es el / segundo",
+    "zona": "arriba"
+   },
+   {
+    "desde": 45.0,
+    "hasta": 45.0,
+    "texto": "todo, ese es el / segundo amor.",
+    "zona": "arriba"
+   },
+   {
+    "desde": 45.5,
+    "hasta": 45.5,
+    "texto": "ese",
+    "zona": "arriba"
+   },
+   {
+    "desde": 46.0,
+    "hasta": 46.0,
+    "texto": "ese es el",
+    "zona": "arriba"
+   },
+   {
+    "desde": 46.5,
+    "hasta": 46.5,
+    "texto": "ese es el que / importa.",
+    "zona": "arriba"
+   },
+   {
+    "desde": 47.0,
+    "hasta": 47.0,
+    "texto": "El primer",
+    "zona": "arriba"
+   },
+   {
+    "desde": 47.5,
+    "hasta": 47.5,
+    "texto": "El primer amor",
+    "zona": "arriba"
+   },
+   {
+    "desde": 48.0,
+    "hasta": 48.0,
+    "texto": "El primer amor / simplemente",
+    "zona": "arriba"
+   },
+   {
+    "desde": 48.5,
+    "hasta": 48.5,
+    "texto": "pasa.",
+    "zona": "arriba"
+   },
+   {
+    "desde": 49.5,
+    "hasta": 49.5,
+    "texto": "El segundo",
+    "zona": "arriba"
+   },
+   {
+    "desde": 50.0,
+    "hasta": 50.0,
+    "texto": "El segundo lo ellges",
+    "zona": "arriba"
+   },
+   {
+    "desde": 50.5,
+    "hasta": 50.5,
+    "texto": "El segundo lo eliges tu.",
+    "zona": "arriba"
+   },
+   {
+    "desde": 51.0,
+    "hasta": 51.0,
+    "texto": "Ojo,",
+    "zona": "arriba"
+   },
+   {
+    "desde": 51.5,
+    "hasta": 52.0,
+    "texto": "Ojo, quedarte",
+    "zona": "arriba"
+   },
+   {
+    "desde": 52.5,
+    "hasta": 52.5,
+    "texto": "Ojo, quedarte no / significa",
+    "zona": "arriba"
+   },
+   {
+    "desde": 53.0,
+    "hasta": 53.0,
+    "texto": "aguantarlo",
+    "zona": "arriba"
+   },
+   {
+    "desde": 53.5,
+    "hasta": 53.5,
+    "texto": "aguantarlo todo:",
+    "zona": "arriba"
+   },
+   {
+    "desde": 54.0,
+    "hasta": 54.0,
+    "texto": "aguantarlo todo: el",
+    "zona": "arriba"
+   },
+   {
+    "desde": 54.5,
+    "hasta": 54.5,
+    "texto": "aguantarlo todo: el / respeto",
+    "zona": "arriba"
+   },
+   {
+    "desde": 55.0,
+    "hasta": 55.0,
+    "texto": "el cuidado",
+    "zona": "arriba"
+   },
+   {
+    "desde": 55.5,
+    "hasta": 55.5,
+    "texto": "el cuidado no",
+    "zona": "arriba"
+   },
+   {
+    "desde": 56.0,
+    "hasta": 56.5,
+    "texto": "el cuidado no se / negocian.",
+    "zona": "arriba"
+   },
+   {
+    "desde": 57.0,
+    "hasta": 57.0,
+    "texto": "Pero cualquiera",
+    "zona": "arriba"
+   },
+   {
+    "desde": 57.5,
+    "hasta": 57.5,
+    "texto": "Pero cualquiera puede",
+    "zona": "arriba"
+   },
+   {
+    "desde": 58.0,
+    "hasta": 58.0,
+    "texto": "alguien",
+    "zona": "arriba"
+   },
+   {
+    "desde": 58.5,
+    "hasta": 58.5,
+    "texto": "alguien en su mejor",
+    "zona": "arriba"
+   },
+   {
+    "desde": 59.0,
+    "hasta": 59.5,
+    "texto": "alguien en su mejor / momento.",
+    "zona": "arriba"
+   },
+   {
+    "desde": 60.0,
+    "hasta": 60.0,
+    "texto": "El amor",
+    "zona": "arriba"
+   },
+   {
+    "desde": 60.5,
+    "hasta": 60.5,
+    "texto": "El amor real es",
+    "zona": "arriba"
+   },
+   {
+    "desde": 61.0,
+    "hasta": 61.5,
+    "texto": "quedarte",
+    "zona": "arriba"
+   },
+   {
+    "desde": 62.0,
+    "hasta": 62.0,
+    "texto": "quedarte por todo",
+    "zona": "arriba"
+   },
+   {
+    "desde": 62.5,
+    "hasta": 63.0,
+    "texto": "quedarte por todo lo / demas.",
+    "zona": "arriba"
+   },
+   {
+    "desde": 63.5,
+    "hasta": 63.5,
+    "texto": "Espero que",
+    "zona": "arriba"
+   },
+   {
+    "desde": 64.0,
+    "hasta": 65.0,
+    "texto": "Espero que te ayude.",
+    "zona": "arriba"
+   }
+  ],
+  "primer_texto_s": 0.0,
+  "texto_gancho": "Hay un | Hay un viejo dicho | Hay un viejo dicho / turco que | dice: | dice: si de verdad",
+  "palabras_texto_gancho": 17,
+  "pct_tiempo_con_texto": 99,
+  "habla": {
+   "hay_voz": true,
+   "primera_palabra_s": 0.0,
+   "palabras": 198,
+   "palabras_por_seg": 3.05,
+   "palabras_por_seg_hablando": 3.82,
+   "palabras_primeros_3s": 11,
+   "frase_primeros_3s": "Hay un viejo dicho turco que dice, si de verdad amas"
+  },
+  "volumen": {
+   "integrado_lufs": -20.8,
+   "por_segundo": [
+    -49.1,
+    -19.7,
+    -22.4,
+    -20.4,
+    -21.3,
+    -27.4,
+    -21.2,
+    -24.7,
+    -21.6,
+    -22.3,
+    -22.6,
+    -24.3,
+    -19.8,
+    -21.3,
+    -22.8,
+    -22.5,
+    -22.4,
+    -24.7,
+    -20.2,
+    -25.5,
+    -23.7,
+    -24.9,
+    -23.0,
+    -21.5,
+    -29.2,
+    -19.2,
+    -20.4,
+    -21.0,
+    -20.3,
+    -21.4,
+    -29.7,
+    -19.5,
+    -22.9,
+    -22.3,
+    -31.5,
+    -20.6,
+    -22.9,
+    -18.9,
+    -23.4,
+    -24.7,
+    -24.6,
+    -19.4,
+    -20.2,
+    -28.5,
+    -20.8,
+    -22.9,
+    -26.8,
+    -19.9,
+    -25.3,
+    -24.6,
+    -24.6,
+    -23.0,
+    -19.8,
+    -24.2,
+    -24.3,
+    -19.3,
+    -32.6,
+    -18.9,
+    -20.3,
+    -32.7,
+    -20.2,
+    -22.5,
+    -26.1,
+    -32.5,
+    -37.1,
+    -49.7
+   ],
+   "silencios": [
+    {
+     "desde": 30.3,
+     "hasta": 30.7
+    },
+    {
+     "desde": 34.1,
+     "hasta": 34.6
+    },
+    {
+     "desde": 43.2,
+     "hasta": 43.7
+    },
+    {
+     "desde": 53.7,
+     "hasta": 54.1
+    },
+    {
+     "desde": 56.2,
+     "hasta": 56.7
+    },
+    {
+     "desde": 59.2,
+     "hasta": 59.7
+    },
+    {
+     "desde": 62.7,
+     "hasta": 63.2
+    },
+    {
+     "desde": 64.9,
+     "hasta": 65.3
+    }
+   ]
+  }
+ },
+ "m": {
+  "vistas": 3000000,
+  "likes": 358300,
+  "coment": 533,
+  "compart": 77200,
+  "guard": 46903
+ },
+ "audio": {
+  "url": "https://vm.tiktok.com/YGWaDuVSm/",
+  "idioma": "es",
+  "modelo": "small",
+  "texto": "Hay un viejo dicho turco que dice, si de verdad amas a alguien, lo amas dos veces. La primera vez es fácil. Te enamoras de su sonrisa, de sus bromas, de cómo te hace sentir. Amas la versión divertida y ligera de esa persona. La que le muestra a todo el mundo, la que no te cuesta nada. Pero tarde o temprano ves el resto. Las inseguridades, el trauma, las partes que le esconde a casi todos. ¿Cómo reacciona cuando está bajo estrés o tiene miedo? Las cosas de esa persona que no son fáciles de llevar. Las mismas que también tienes tú, aunque no siempre las enseñes. Ahí es cuando la mayoría se va, cuando deja de ser divertido y empieza a ser real. Pero si te quedas, si eliges a esa persona después de verlo todo, ese es el segundo amor. Y ese es el que importa. El primer amor simplemente te pasa, el segundo lo eliges tú. Ojo, quedarte no significa aguantarlo todo. El respeto y el cuidado no se negocian. Pero cualquiera puede amar a alguien en su mejor momento. El amor real es decidir quedarte por todo lo demás. Espero que te ayude.",
+  "segmentos": [
+   {
+    "inicio": 0.0,
+    "fin": 5.2,
+    "texto": "Hay un viejo dicho turco que dice, si de verdad amas a alguien, lo amas dos veces."
+   },
+   {
+    "inicio": 5.6,
+    "fin": 6.8,
+    "texto": "La primera vez es fácil."
+   },
+   {
+    "inicio": 7.2,
+    "fin": 11.0,
+    "texto": "Te enamoras de su sonrisa, de sus bromas, de cómo te hace sentir."
+   },
+   {
+    "inicio": 11.4,
+    "fin": 14.1,
+    "texto": "Amas la versión divertida y ligera de esa persona."
+   },
+   {
+    "inicio": 14.3,
+    "fin": 16.9,
+    "texto": "La que le muestra a todo el mundo, la que no te cuesta nada."
+   },
+   {
+    "inicio": 17.2,
+    "fin": 19.8,
+    "texto": "Pero tarde o temprano ves el resto."
+   },
+   {
+    "inicio": 20.1,
+    "fin": 24.3,
+    "texto": "Las inseguridades, el trauma, las partes que le esconde a casi todos."
+   },
+   {
+    "inicio": 24.7,
+    "fin": 27.2,
+    "texto": "¿Cómo reacciona cuando está bajo estrés o tiene miedo?"
+   },
+   {
+    "inicio": 27.2,
+    "fin": 30.3,
+    "texto": "Las cosas de esa persona que no son fáciles de llevar."
+   },
+   {
+    "inicio": 30.7,
+    "fin": 34.1,
+    "texto": "Las mismas que también tienes tú, aunque no siempre las enseñes."
+   },
+   {
+    "inicio": 34.5,
+    "fin": 39.0,
+    "texto": "Ahí es cuando la mayoría se va, cuando deja de ser divertido y empieza a ser real."
+   },
+   {
+    "inicio": 39.4,
+    "fin": 45.0,
+    "texto": "Pero si te quedas, si eliges a esa persona después de verlo todo, ese es el segundo amor."
+   },
+   {
+    "inicio": 45.3,
+    "fin": 46.5,
+    "texto": "Y ese es el que importa."
+   },
+   {
+    "inicio": 46.8,
+    "fin": 50.6,
+    "texto": "El primer amor simplemente te pasa, el segundo lo eliges tú."
+   },
+   {
+    "inicio": 50.9,
+    "fin": 53.7,
+    "texto": "Ojo, quedarte no significa aguantarlo todo."
+   },
+   {
+    "inicio": 54.1,
+    "fin": 56.3,
+    "texto": "El respeto y el cuidado no se negocian."
+   },
+   {
+    "inicio": 56.3,
+    "fin": 59.2,
+    "texto": "Pero cualquiera puede amar a alguien en su mejor momento."
+   },
+   {
+    "inicio": 59.7,
+    "fin": 62.6,
+    "texto": "El amor real es decidir quedarte por todo lo demás."
+   },
+   {
+    "inicio": 63.2,
+    "fin": 64.0,
+    "texto": "Espero que te ayude."
+   }
+  ],
+  "descripcion": "Si de verdad amas a alguien, lo vas a amar dos veces. La primera es fácil: te enamoras de su sonrisa, de sus bromas, de cómo te hace sentir. La segunda llega cuando ves el resto: sus miedos, sus inseguridades, lo que le cuesta enseñar. Ahí es cuando la mayoría se va. El primer amor te pasa. El segundo lo eliges tú. Y quedarte no significa aguantarlo todo: el respeto y el cuidado no se negocian.",
+  "musica": "original sound – Psicólogo Nicolás Salcedo 🧠"
+ }
+}

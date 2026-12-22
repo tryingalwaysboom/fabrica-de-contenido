@@ -1,0 +1,649 @@
+{
+ "cortes": [
+  3.62,
+  16.12,
+  21.33,
+  27.08,
+  30.29,
+  37.42,
+  40.96,
+  46.38,
+  49.79,
+  52.83,
+  60.83
+ ],
+ "n_cortes": 11,
+ "primer_corte_s": 3.62,
+ "cortes_por_10s": 1.64,
+ "plano_medio_s": 5.58,
+ "plano_mas_largo_s": 12.5,
+ "texto_pantalla": [
+  {
+   "desde": 0.0,
+   "hasta": 0.0,
+   "texto": "CONTENIDO / GENERADOPOR / Asifunciona / unlavado nasal, / por eso te mejoras en segundos",
+   "zona": "centro"
+  },
+  {
+   "desde": 0.5,
+   "hasta": 0.5,
+   "texto": "CONTENIDO / GENERADOPOR / Asifunciona / un lavado nasal, / por eso te mejoras en segundos",
+   "zona": "centro"
+  },
+  {
+   "desde": 1.0,
+   "hasta": 1.5,
+   "texto": "CONTENIDO / GENERADOPOR / Asifunciona / unlavadonasal, / por eso te mejoras en segundos",
+   "zona": "centro"
+  },
+  {
+   "desde": 2.0,
+   "hasta": 2.0,
+   "texto": "CONTENIDO / GENERADOPOR / Asi funciona / unlavadonasal, / por eso te mejoras en segundos",
+   "zona": "centro"
+  },
+  {
+   "desde": 2.5,
+   "hasta": 2.5,
+   "texto": "CONTENIDO / GENERADOPOR / Asi funciona / un lavadonasal, / por eso te mejoras en segundos",
+   "zona": "centro"
+  },
+  {
+   "desde": 3.0,
+   "hasta": 3.0,
+   "texto": "CONTENIDO / GENERADOPOR / Asifunciona / un lavadonasal, / por eso te mejoras en segundos",
+   "zona": "centro"
+  },
+  {
+   "desde": 3.5,
+   "hasta": 4.5,
+   "texto": "CONTENIDO / GENERADOPORIA / Asi funciona / un lavadonasal, / por eso te mejoras en segundos",
+   "zona": "centro"
+  },
+  {
+   "desde": 5.0,
+   "hasta": 5.5,
+   "texto": "CONTENIDO / GENERADOPORIA / Asi funciona / unlavadonasal, / por eso te mejoras en segundos",
+   "zona": "centro"
+  },
+  {
+   "desde": 6.0,
+   "hasta": 6.0,
+   "texto": "CONTENIDO / GENERADOPORIA / Asi funciona / un lavadonasal, / por eso te mejoras en segundos",
+   "zona": "centro"
+  },
+  {
+   "desde": 6.5,
+   "hasta": 7.0,
+   "texto": "CONTENIDO / GENERADOPORIA / Asi funciona / un lavado nasal, / por eso te mejoras en segundos",
+   "zona": "centro"
+  },
+  {
+   "desde": 7.5,
+   "hasta": 7.5,
+   "texto": "COMNIDO / GEX RADOPORIA / Asi funciona / un lavadonasal, / por eso te mejoras en segundos",
+   "zona": "centro"
+  },
+  {
+   "desde": 8.0,
+   "hasta": 8.5,
+   "texto": "Asi funciona / un lavado nasal, / por eso te mejoras en segundos",
+   "zona": "abajo"
+  },
+  {
+   "desde": 9.0,
+   "hasta": 9.0,
+   "texto": "Asi funciona / un lavadonasal, / por eso te mejoras en segundos",
+   "zona": "abajo"
+  },
+  {
+   "desde": 9.5,
+   "hasta": 9.5,
+   "texto": "Asi funciona / un lavado nasal / queda atrapado dentro",
+   "zona": "abajo"
+  },
+  {
+   "desde": 10.0,
+   "hasta": 10.5,
+   "texto": "queda atrapado dentro",
+   "zona": "abajo"
+  },
+  {
+   "desde": 11.0,
+   "hasta": 11.0,
+   "texto": "de tus senos",
+   "zona": "abajo"
+  },
+  {
+   "desde": 11.5,
+   "hasta": 11.5,
+   "texto": "NERADOPORIA / para nasales.",
+   "zona": "centro"
+  },
+  {
+   "desde": 12.0,
+   "hasta": 12.0,
+   "texto": "CONTENIDO / GENERADO PORIA / para nasales.",
+   "zona": "arriba"
+  },
+  {
+   "desde": 12.5,
+   "hasta": 13.5,
+   "texto": "CONTENIDO / GENERADOPORIA / Ese moco bloquea el",
+   "zona": "arriba"
+  },
+  {
+   "desde": 14.0,
+   "hasta": 14.0,
+   "texto": "GENERADOPORIA / paso del aire,",
+   "zona": "centro"
+  },
+  {
+   "desde": 14.5,
+   "hasta": 14.5,
+   "texto": "CONTENIDO / GENERADO PORIA",
+   "zona": "arriba"
+  },
+  {
+   "desde": 15.0,
+   "hasta": 15.0,
+   "texto": "GENERADO PORIA / impide el",
+   "zona": "centro"
+  },
+  {
+   "desde": 15.5,
+   "hasta": 15.5,
+   "texto": "GENERADO PORIA / drenaje natural",
+   "zona": "centro"
+  },
+  {
+   "desde": 16.0,
+   "hasta": 16.0,
+   "texto": "CONTENIDO / GENERADOPORIA / drenaje natural",
+   "zona": "arriba"
+  },
+  {
+   "desde": 16.5,
+   "hasta": 17.0,
+   "texto": "CONTENIDO / GENERADOPORIA / y genera esa presion",
+   "zona": "arriba"
+  },
+  {
+   "desde": 17.5,
+   "hasta": 18.5,
+   "texto": "CONTENIDO / GENERADOPORIA / incomoda que se siente",
+   "zona": "arriba"
+  },
+  {
+   "desde": 19.0,
+   "hasta": 19.0,
+   "texto": "CONTENIDO / GENERADOPORIA / en la frente,",
+   "zona": "arriba"
+  },
+  {
+   "desde": 19.5,
+   "hasta": 19.5,
+   "texto": "CONTENIDO / GENERADOPORIA",
+   "zona": "arriba"
+  },
+  {
+   "desde": 20.0,
+   "hasta": 21.0,
+   "texto": "CONTENIDO / GENERADOPORIA / los ojos y la nariz.",
+   "zona": "arriba"
+  },
+  {
+   "desde": 21.5,
+   "hasta": 21.5,
+   "texto": "CONTENIDO / GENERADO PORIA / Cuando hay inflamaci6n,",
+   "zona": "arriba"
+  },
+  {
+   "desde": 22.0,
+   "hasta": 22.0,
+   "texto": "CONTENIDO / GENERADOPORIA / Cuando hay inflamacion,",
+   "zona": "arriba"
+  },
+  {
+   "desde": 22.5,
+   "hasta": 22.5,
+   "texto": "CONTENIDO / GENERADO PORIA",
+   "zona": "arriba"
+  },
+  {
+   "desde": 23.0,
+   "hasta": 23.5,
+   "texto": "CONTENIDO / GENERADOPORIA / conductos se estrechan.",
+   "zona": "arriba"
+  },
+  {
+   "desde": 24.0,
+   "hasta": 24.0,
+   "texto": "CONTENIDO / GENERADOPORIA / conductosse estrechan:",
+   "zona": "arriba"
+  },
+  {
+   "desde": 24.5,
+   "hasta": 24.5,
+   "texto": "CONTENIDO / GENERADO PORIA",
+   "zona": "arriba"
+  },
+  {
+   "desde": 25.0,
+   "hasta": 25.0,
+   "texto": "CONTENIDO / GENERADO PORIA / El moco no puede salir",
+   "zona": "arriba"
+  },
+  {
+   "desde": 25.5,
+   "hasta": 25.5,
+   "texto": "CONIENIDO / GENERADOPORIA / El moco no puede salir",
+   "zona": "arriba"
+  },
+  {
+   "desde": 26.0,
+   "hasta": 26.0,
+   "texto": "CONTENIDO / GENERADO PORIAY / El moco no puede salir",
+   "zona": "arriba"
+  },
+  {
+   "desde": 26.5,
+   "hasta": 26.5,
+   "texto": "CONTENIDO / GENERADO PORIA / y se queda acumulado.",
+   "zona": "arriba"
+  },
+  {
+   "desde": 27.0,
+   "hasta": 27.0,
+   "texto": "CONTENIDO / GENERADOPOR / y se queda acumulado.",
+   "zona": "arriba"
+  },
+  {
+   "desde": 27.5,
+   "hasta": 27.5,
+   "texto": "CONTENIDO / GENERADOPO / / se queda acumulado.",
+   "zona": "arriba"
+  },
+  {
+   "desde": 28.0,
+   "hasta": 29.0,
+   "texto": "CONTENIDO / GENERADOPOR / Ahi es donde entra el",
+   "zona": "arriba"
+  },
+  {
+   "desde": 29.5,
+   "hasta": 29.5,
+   "texto": "CONTENIDO / GENERADOPOR / lavado nasal.",
+   "zona": "arriba"
+  },
+  {
+   "desde": 30.0,
+   "hasta": 30.0,
+   "texto": "CONTENIDO / GENERADOPOR",
+   "zona": "arriba"
+  },
+  {
+   "desde": 30.5,
+   "hasta": 31.0,
+   "texto": "CONTENIDO / GENERADOPORIA / Al aplicar suero,",
+   "zona": "arriba"
+  },
+  {
+   "desde": 31.5,
+   "hasta": 32.0,
+   "texto": "CONTENIDO / GENERADOPORIA / el liquido recorre los",
+   "zona": "arriba"
+  },
+  {
+   "desde": 32.5,
+   "hasta": 33.0,
+   "texto": "CONTENIDO / GENERADOPORIA / conductos nasales",
+   "zona": "arriba"
+  },
+  {
+   "desde": 33.5,
+   "hasta": 33.5,
+   "texto": "CONTENIDO / GENERADOPORIA",
+   "zona": "arriba"
+  },
+  {
+   "desde": 34.0,
+   "hasta": 34.0,
+   "texto": "CONTENIDO / GENERADOPORIA / yentra en contactocon",
+   "zona": "arriba"
+  },
+  {
+   "desde": 34.5,
+   "hasta": 34.5,
+   "texto": "CONTENIDO / GENERADOPORIA / y entra en contacto con",
+   "zona": "arriba"
+  },
+  {
+   "desde": 35.0,
+   "hasta": 35.0,
+   "texto": "CONTENIDO / GENERADOPORIA / esas",
+   "zona": "arriba"
+  },
+  {
+   "desde": 35.5,
+   "hasta": 36.5,
+   "texto": "CONTENIDO / GENERADOPORIA / secreciones atrapadas",
+   "zona": "arriba"
+  },
+  {
+   "desde": 37.0,
+   "hasta": 37.0,
+   "texto": "CONTENIDO / GENERADOPORIA / Su funcion es",
+   "zona": "arriba"
+  },
+  {
+   "desde": 37.5,
+   "hasta": 37.5,
+   "texto": "CONTENIDO / GENERADOPOR / Su funcion es",
+   "zona": "arriba"
+  },
+  {
+   "desde": 38.0,
+   "hasta": 39.0,
+   "texto": "CONTENIDO / GENERADOPOR / aflojarlas, diluirlas",
+   "zona": "arriba"
+  },
+  {
+   "desde": 39.5,
+   "hasta": 39.5,
+   "texto": "CONTENIDO / GENERADOPOR",
+   "zona": "arriba"
+  },
+  {
+   "desde": 40.0,
+   "hasta": 40.5,
+   "texto": "CONTENIDO / GENERADOPOR / y facilitar que se",
+   "zona": "arriba"
+  },
+  {
+   "desde": 41.0,
+   "hasta": 41.5,
+   "texto": "CONTENIDO / GENERADO PORIA / desprendan de las",
+   "zona": "arriba"
+  },
+  {
+   "desde": 42.0,
+   "hasta": 42.5,
+   "texto": "CONTENIDO / GENERADO PORIA / paredes internas.",
+   "zona": "arriba"
+  },
+  {
+   "desde": 43.0,
+   "hasta": 44.0,
+   "texto": "CONTENIDO / GENERADOPORIA / Poco a poco, ese moco",
+   "zona": "arriba"
+  },
+  {
+   "desde": 44.5,
+   "hasta": 45.0,
+   "texto": "CONTENIDO / GENERADO PORIA / comienza a",
+   "zona": "arriba"
+  },
+  {
+   "desde": 45.5,
+   "hasta": 45.5,
+   "texto": "CONTENIDO / GENERADO PORIA / moverse y a salir.",
+   "zona": "arriba"
+  },
+  {
+   "desde": 46.0,
+   "hasta": 46.0,
+   "texto": "CONTENIDO / GENERADO PORIA",
+   "zona": "arriba"
+  },
+  {
+   "desde": 46.5,
+   "hasta": 46.5,
+   "texto": "CONTENIDO / GENERADOPOR",
+   "zona": "arriba"
+  },
+  {
+   "desde": 47.0,
+   "hasta": 47.5,
+   "texto": "CONTENIDO / GENERADOPOR / conductos se liberan",
+   "zona": "arriba"
+  },
+  {
+   "desde": 48.0,
+   "hasta": 48.0,
+   "texto": "CONTENIDO / GENERADOPOR",
+   "zona": "arriba"
+  },
+  {
+   "desde": 48.5,
+   "hasta": 48.5,
+   "texto": "CONTENIDO / GENERADOPOR / elaire vuelve a",
+   "zona": "arriba"
+  },
+  {
+   "desde": 49.0,
+   "hasta": 49.5,
+   "texto": "CONTENIDO / GENERADOPOR / fluir con normalidad.",
+   "zona": "arriba"
+  },
+  {
+   "desde": 50.0,
+   "hasta": 50.0,
+   "texto": "CONTENIDO / GENERADOPORIA / fluir con normalidad.",
+   "zona": "arriba"
+  },
+  {
+   "desde": 50.5,
+   "hasta": 51.0,
+   "texto": "CONTENIDO / GENERADOPORIA / Por eso muchas personas",
+   "zona": "arriba"
+  },
+  {
+   "desde": 51.5,
+   "hasta": 51.5,
+   "texto": "CONTENIDO / GENERADOPORIA / sienten alivioen",
+   "zona": "arriba"
+  },
+  {
+   "desde": 52.0,
+   "hasta": 52.0,
+   "texto": "CONTENIDO / GENERADO PORIA / sienten alivio en",
+   "zona": "arriba"
+  },
+  {
+   "desde": 52.5,
+   "hasta": 53.0,
+   "texto": "CONTENIDO / GENERADOPORIA / cuestion de segundos.",
+   "zona": "arriba"
+  },
+  {
+   "desde": 53.5,
+   "hasta": 54.0,
+   "texto": "CONTENIDO / GENERADOPORIA",
+   "zona": "arriba"
+  },
+  {
+   "desde": 54.5,
+   "hasta": 55.0,
+   "texto": "CONTENIDO / GENERADOPORIA / Disminuye la presion,",
+   "zona": "arriba"
+  },
+  {
+   "desde": 55.5,
+   "hasta": 55.5,
+   "texto": "CONTENIDO / GENERADO PORIA",
+   "zona": "arriba"
+  },
+  {
+   "desde": 56.0,
+   "hasta": 56.5,
+   "texto": "CONTENIDO / GENERADOPORIA / mejora la respiracion",
+   "zona": "arriba"
+  },
+  {
+   "desde": 57.0,
+   "hasta": 57.0,
+   "texto": "CONTENIDO / GENERADOPORIA",
+   "zona": "arriba"
+  },
+  {
+   "desde": 57.5,
+   "hasta": 59.0,
+   "texto": "CONTENIDO / GENERADOPORIA / y la nariz empieza a",
+   "zona": "arriba"
+  },
+  {
+   "desde": 59.5,
+   "hasta": 60.0,
+   "texto": "CONTENIDO / GENERADOPORIA / funcionar mejor.",
+   "zona": "arriba"
+  },
+  {
+   "desde": 60.5,
+   "hasta": 60.5,
+   "texto": "CONTENIDO / GENERADOPORIA",
+   "zona": "arriba"
+  },
+  {
+   "desde": 61.0,
+   "hasta": 62.0,
+   "texto": "No es magia,",
+   "zona": "abajo"
+  },
+  {
+   "desde": 62.5,
+   "hasta": 63.0,
+   "texto": "es simplemente ayudar a",
+   "zona": "abajo"
+  },
+  {
+   "desde": 63.5,
+   "hasta": 63.5,
+   "texto": "tu cuerpo a eliminar",
+   "zona": "abajo"
+  },
+  {
+   "desde": 64.0,
+   "hasta": 64.5,
+   "texto": "CONTENIDO / GENERADOPORIA / tu cuerpo a eliminar",
+   "zona": "arriba"
+  },
+  {
+   "desde": 65.0,
+   "hasta": 65.5,
+   "texto": "CONTENIDO / GENERADOPORIA / lo que no puedes sacar",
+   "zona": "arriba"
+  },
+  {
+   "desde": 66.0,
+   "hasta": 66.0,
+   "texto": "GENERADOPORIA / por si solo.",
+   "zona": "centro"
+  },
+  {
+   "desde": 66.5,
+   "hasta": 66.5,
+   "texto": "GENERADO PORIA / por si solo.",
+   "zona": "centro"
+  },
+  {
+   "desde": 67.0,
+   "hasta": 67.0,
+   "texto": "CONTENIDO / GENERADO PORIA / por si solo.",
+   "zona": "arriba"
+  },
+  {
+   "desde": 67.5,
+   "hasta": 67.5,
+   "texto": "CONTENIDO / GENERADO PORIA",
+   "zona": "arriba"
+  }
+ ],
+ "primer_texto_s": 0.0,
+ "texto_gancho": "CONTENIDO / GENERADOPOR / Asifunciona / unlavado nasal, / por eso te mejoras en segundos | CONTENIDO / GENERADOPOR / Asifunciona / un lavado nasal, / por eso te mejoras en segundos | CONTENIDO / GENERADOPOR / Asifunciona / unlavadonasal, / por eso te mejoras en segundos | CONTENIDO / GENERADOPOR / Asi funciona / unlavadonasal, / por eso te mejoras en segundos | CONTENIDO / GENERADOPOR / Asi funciona / un lavadonasal, / por eso te mejoras en segundos",
+ "palabras_texto_gancho": 56,
+ "pct_tiempo_con_texto": 100,
+ "habla": {
+  "hay_voz": true,
+  "primera_palabra_s": 0.0,
+  "palabras": 181,
+  "palabras_por_seg": 2.7,
+  "palabras_por_seg_hablando": 3.08,
+  "palabras_primeros_3s": 9,
+  "frase_primeros_3s": "Así funciona un lavado nasal, por eso te mejoras"
+ },
+ "volumen": {
+  "integrado_lufs": -17.4,
+  "por_segundo": [
+   -47.4,
+   -15.8,
+   -17.4,
+   -18.3,
+   -24.8,
+   -21.2,
+   -15.5,
+   -19.7,
+   -18.5,
+   -17.4,
+   -19.1,
+   -17.8,
+   -20.2,
+   -14.6,
+   -18.6,
+   -16.2,
+   -17.4,
+   -16.2,
+   -18.6,
+   -19.2,
+   -18.1,
+   -19.2,
+   -18.1,
+   -17.8,
+   -19.1,
+   -17.6,
+   -21.1,
+   -16.6,
+   -16.0,
+   -18.0,
+   -19.0,
+   -16.5,
+   -18.0,
+   -21.1,
+   -19.2,
+   -18.5,
+   -22.2,
+   -20.1,
+   -21.0,
+   -20.6,
+   -17.8,
+   -18.4,
+   -22.0,
+   -18.3,
+   -17.0,
+   -15.3,
+   -21.8,
+   -17.8,
+   -17.1,
+   -17.2,
+   -19.7,
+   -17.7,
+   -18.6,
+   -21.3,
+   -20.1,
+   -20.2,
+   -16.5,
+   -20.3,
+   -20.2,
+   -16.0,
+   -23.1,
+   -17.2,
+   -19.9,
+   -16.9,
+   -18.2,
+   -19.4,
+   -20.6,
+   -23.2
+  ],
+  "silencios": []
+ }
+}

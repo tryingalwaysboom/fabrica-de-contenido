@@ -39,6 +39,34 @@ def load(path):
             out.append(r)
     return out
 
+import unicodedata
+
+
+def clean(t):
+    t = re.sub(r"#\S+", " ", t or "")
+    t = "".join(ch for ch in t if ch.isalnum() or ch in " .-_'¿?¡!")
+    return re.sub(r"\s+", " ", t).strip()
+
+
+def carpeta_cat(c):
+    c = clean((c or "Sin categoría").replace(",", ""))
+    return c[:40] or "Sin categoría"
+
+
+def titulo3(v):
+    au = v.get("audio") or {}
+    for src in (v.get("titulo"), au.get("descripcion"), (v.get("estudio") or {}).get("resumen")):
+        w = [x for x in re.split(r"\s+", clean(src)) if re.search(r"\w", x)]
+        w = [x.strip("¿?¡!.'") for x in w if x.strip("¿?¡!.'")]
+        if w:
+            return " ".join(w[:3])
+    return "sin título"
+
+
+def nombre(v):
+    cuenta = "@" + re.sub(r"[^\w.\-]", "", (v.get("cuenta") or "sin-cuenta").lstrip("@"))
+    return f"{cuenta} - {titulo3(v)}"
+
 
 def slug(s):
     s = re.sub(r"[^a-zA-Z0-9_-]+", "-", (s or "sin-cuenta").lstrip("@")).strip("-").lower()
@@ -105,11 +133,18 @@ def main(a):
     vers = load(a[2] if len(a) > 2 else None)
     names = {v["id"]: v.get("cuenta") or v["id"] for v in videos}
     todos, videos = videos, [v for v in videos if v.get("completo")]  # al repo solo van los vídeos completos
+    usados, rutas = set(), {}
+    for v in sorted(videos, key=lambda v: v.get("creado") or ""):
+        cat, base = carpeta_cat(v.get("categoria") or (v.get("estudio") or {}).get("categoria")), nombre(v)
+        r, n = f"videos/{cat}/{base}", 2
+        while r.lower() in usados:
+            r, n = f"videos/{cat}/{base} ({n})", n + 1
+        usados.add(r.lower()); rutas[v["id"]] = r
     for v in videos:
-        base = f"videos/{slug(v.get('cuenta'))}_{v['id']}"
+        base = rutas[v["id"]]
         m = v.get("m") or {}
         write(base + "/metricas.json", json.dumps({
-            "id": v["id"], "cuenta": v.get("cuenta"), "plataforma": v.get("plat"), "nicho": v.get("nicho"),
+            "id": v["id"], "cuenta": v.get("cuenta"), "categoria": v.get("categoria"), "titulo": v.get("titulo") or (v.get("audio") or {}).get("descripcion"), "plataforma": v.get("plat"), "nicho": v.get("nicho"),
             "enlace": v.get("enlace"), "duracion_s": v.get("dur"), "creado": v.get("creado"),
             "estado": v.get("estado"), **{k: m.get(k) for k in ("vistas", "likes", "coment", "compart", "guard", "segu")},
             "por_1000_vistas": {k: per1k(m, k) for k in ("likes", "coment", "compart", "guard")}},
@@ -137,11 +172,13 @@ def main(a):
     ids = {v["id"] for v in todos}
     if ids:  # si la lectura vino vacía no se borra nada, por seguridad
         import shutil, glob
-        for d in glob.glob(os.path.join(ROOT, "videos", "*_*")):
-            if os.path.isdir(d) and d.rsplit("_", 1)[-1] not in {v["id"] for v in videos} and ids:
-                shutil.rmtree(d); print("borrado", os.path.basename(d))
+        esperadas = {os.path.join(ROOT, r) for r in rutas.values()}
+        for d in glob.glob(os.path.join(ROOT, "videos", "*")) + glob.glob(os.path.join(ROOT, "videos", "*", "*")):
+            if os.path.isdir(d) and d not in esperadas and not any(e.startswith(d + os.sep) for e in esperadas):
+                shutil.rmtree(d); print("borrado", os.path.relpath(d, ROOT))
+        completos = {v["id"] for v in todos if v.get("completo")}
         for d in glob.glob(os.path.join(ROOT, "procesados", "*")):
-            if os.path.isdir(d) and os.path.basename(d) not in ids:
+            if os.path.isdir(d) and (os.path.basename(d) not in ids or os.path.basename(d) in completos):
                 shutil.rmtree(d); print("borrado procesado", os.path.basename(d))
         con_hojas = {v["id"] for v in todos if v.get("hojas") and v.get("completo")}
         for f in glob.glob(os.path.join(ROOT, "procesados", "*", "*.jpg")):
@@ -151,11 +188,19 @@ def main(a):
         if os.path.exists(q):
             keep = [l for l in open(q, encoding="utf-8").read().splitlines() if l.split()[:1] and l.split()[0] in ids]
             open(q, "w", encoding="utf-8").write("\n".join(keep) + ("\n" if keep else ""))
-    rows = sorted(videos, key=lambda v: -((v.get("m") or {}).get("vistas") or 0))
-    write("videos/INDICE.md", "# Vídeos estudiados\n\n| Cuenta | Nicho | Vistas | Com/1K | Guard/1K | Compart/1K | Gancho |\n|---|---|---|---|---|---|---|\n"
-          + "\n".join(f"| [{v.get('cuenta') or 'Sin cuenta'}]({slug(v.get('cuenta'))}_{v['id']}/estudio.md) | {v.get('nicho', '')} | "
-                      f"{(v.get('m') or {}).get('vistas')} | {per1k(v.get('m') or {}, 'coment')} | {per1k(v.get('m') or {}, 'guard')} | "
-                      f"{per1k(v.get('m') or {}, 'compart')} | {((v.get('estudio') or {}).get('gancho') or {}).get('nota', '')} |" for v in rows))
+    porcat = {}
+    for v in videos:
+        porcat.setdefault(carpeta_cat(v.get("categoria") or (v.get("estudio") or {}).get("categoria")), []).append(v)
+    out = ["# Vídeos estudiados", "", f"{len(videos)} vídeos completos en {len(porcat)} categorías.", ""]
+    for cat in sorted(porcat, key=lambda c: -len(porcat[c])):
+        out += [f"## {cat} ({len(porcat[cat])})", "", "| Vídeo | Vistas | Com/1K | Guard/1K | Compart/1K | Gancho |", "|---|---|---|---|---|---|"]
+        for v in sorted(porcat[cat], key=lambda v: -((v.get("m") or {}).get("vistas") or 0)):
+            m = v.get("m") or {}
+            link = rutas[v["id"]][len("videos/"):].replace(" ", "%20").replace("(", "%28").replace(")", "%29")
+            out.append(f"| [{os.path.basename(rutas[v['id']])}]({link}/estudio.md) | {m.get('vistas')} | {per1k(m, 'coment')} | "
+                       f"{per1k(m, 'guard')} | {per1k(m, 'compart')} | {((v.get('estudio') or {}).get('gancho') or {}).get('nota', '')} |")
+        out.append("")
+    write("videos/INDICE.md", "\n".join(out))
     print(f"{len(videos)} vídeos · cerebro v{cer.get('version') if cer else 0} · {len(vers)} versiones")
 
 

@@ -10,7 +10,7 @@ Mira TODAS las hojas, en orden, una por una. No inventes nada que no se vea ni s
 
 Escribe en español, concreto, citando segundos y textos exactos. El resultado es un objeto JSON con EXACTAMENTE esta forma (es el campo "estudio" del documento):
 
-{"resumen":"2 frases de qué es el vídeo","formato":"POV, tutorial, storytime, sketch…","emocion_principal":"",
+{"categoria":"una de: Storytime animado | Serie por partes | Terror y misterio | Tutorial práctico | Salud, cuerpo y belleza | Datos curiosos | Historia y geografía | Relaciones y social | Humor y sketch | Retos y recopilaciones | Recetas y comida | Motivación y reflexión | Tecnología e IA | Otros","resumen":"2 frases de qué es el vídeo","formato":"POV, tutorial, storytime, sketch…","emocion_principal":"",
 "gancho":{"segundos":"0-?s","visual":"","texto_pantalla":"texto exacto","tecnica":"nombre corto","por_que_funciona":"","nota":1},
 "desarrollo":{"estructura":"","cambios_plano":"cada cuántos segundos cambia (con el nº de cortes)","trucos_retencion":[""],"textos_y_animaciones":""},
 "cierre":{"tipo":"","loop":"sí/no y cómo","cta":"","por_que":""},
@@ -23,4 +23,4 @@ Escribe en español, concreto, citando segundos y textos exactos. El resultado e
 "aprendizajes":["regla corta y accionable"],
 "vs_cerebro":""}
 
-"gancho.nota" es un número del 1 al 10.
+"gancho.nota" es un número del 1 al 10. "categoria" es exactamente una de la lista (la que mejor describa el tipo de vídeo); copia también ese valor al campo "categoria" del documento del vídeo si está vacío.

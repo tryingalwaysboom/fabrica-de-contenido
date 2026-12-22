@@ -80,7 +80,7 @@ def run(vid, url):
     segs, inf = model().transcribe(src, beam_size=5, vad_filter=True)
     segs = [{"inicio": round(s.start, 1), "fin": round(s.end, 1), "texto": s.text.strip()} for s in segs]
     g = lambda k: info.get(k)
-    datos = {"id": vid, "url": url, "cuenta": "@" + (g("uploader") or g("channel") or "").lstrip("@"),
+    datos = {"id": vid, "url": url, "tiktok_id": str(g("id") or ""), "titulo": ((g("description") or "").strip().splitlines() or [""])[0][:150], "cuenta": "@" + (g("uploader") or g("channel") or "").lstrip("@"),
              "duracion": round(dur, 2), "ancho": g("width"), "alto": g("height"), "frames": len(fr), "paso": PASO,
              "hojas": hojas, "portada": "portada.jpg",
              "m": {"vistas": g("view_count"), "likes": g("like_count"), "coment": g("comment_count"),

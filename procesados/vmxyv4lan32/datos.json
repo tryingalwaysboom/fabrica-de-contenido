@@ -1,0 +1,1042 @@
+{
+ "id": "vmxyv4lan32",
+ "url": "https://vm.tiktok.com/YGWnnfdfu/",
+ "tiktok_id": "7699861952469814550",
+ "titulo": "¿Cómo sabe Google Maps que hay un atasco? 📍 ¿Y tú eres más de Google Maps o de Waze? 🤔",
+ "cuenta": "@nuncateloexplicaron",
+ "duracion": 64.0,
+ "ancho": 1080,
+ "alto": 1920,
+ "frames": 215,
+ "paso": 0.3,
+ "hojas": [
+  {
+   "file": "hoja-01.jpg",
+   "desde": 0.0,
+   "hasta": 4.5
+  },
+  {
+   "file": "hoja-02.jpg",
+   "desde": 4.8,
+   "hasta": 9.3
+  },
+  {
+   "file": "hoja-03.jpg",
+   "desde": 9.6,
+   "hasta": 14.1
+  },
+  {
+   "file": "hoja-04.jpg",
+   "desde": 14.4,
+   "hasta": 18.9
+  },
+  {
+   "file": "hoja-05.jpg",
+   "desde": 19.2,
+   "hasta": 23.7
+  },
+  {
+   "file": "hoja-06.jpg",
+   "desde": 24.0,
+   "hasta": 28.5
+  },
+  {
+   "file": "hoja-07.jpg",
+   "desde": 28.8,
+   "hasta": 33.3
+  },
+  {
+   "file": "hoja-08.jpg",
+   "desde": 33.6,
+   "hasta": 38.1
+  },
+  {
+   "file": "hoja-09.jpg",
+   "desde": 38.4,
+   "hasta": 42.9
+  },
+  {
+   "file": "hoja-10.jpg",
+   "desde": 43.2,
+   "hasta": 47.7
+  },
+  {
+   "file": "hoja-11.jpg",
+   "desde": 48.0,
+   "hasta": 52.5
+  },
+  {
+   "file": "hoja-12.jpg",
+   "desde": 52.8,
+   "hasta": 57.3
+  },
+  {
+   "file": "hoja-13.jpg",
+   "desde": 57.6,
+   "hasta": 62.1
+  },
+  {
+   "file": "hoja-14.jpg",
+   "desde": 62.4,
+   "hasta": 64.2
+  }
+ ],
+ "portada": "portada.jpg",
+ "medidas": {
+  "cortes": [],
+  "n_cortes": 0,
+  "primer_corte_s": null,
+  "cortes_por_10s": 0.0,
+  "plano_medio_s": 64.0,
+  "plano_mas_largo_s": 64.0,
+  "texto_pantalla": [
+   {
+    "desde": 0.0,
+    "hasta": 0.0,
+    "texto": "iComo sabe",
+    "zona": "arriba"
+   },
+   {
+    "desde": 0.5,
+    "hasta": 0.5,
+    "texto": "icomo sabe / Google",
+    "zona": "arriba"
+   },
+   {
+    "desde": 1.0,
+    "hasta": 1.0,
+    "texto": "iComo sabe / Google Maps que",
+    "zona": "arriba"
+   },
+   {
+    "desde": 1.5,
+    "hasta": 1.5,
+    "texto": "un atasco",
+    "zona": "arriba"
+   },
+   {
+    "desde": 2.0,
+    "hasta": 2.0,
+    "texto": "un atascoldelante",
+    "zona": "arriba"
+   },
+   {
+    "desde": 2.5,
+    "hasta": 2.5,
+    "texto": "una atasco delante / deti,",
+    "zona": "arriba"
+   },
+   {
+    "desde": 3.0,
+    "hasta": 3.0,
+    "texto": "justo",
+    "zona": "arriba"
+   },
+   {
+    "desde": 3.5,
+    "hasta": 3.5,
+    "texto": "justo donde",
+    "zona": "arriba"
+   },
+   {
+    "desde": 4.0,
+    "hasta": 4.5,
+    "texto": "justodonde / empieza?",
+    "zona": "arriba"
+   },
+   {
+    "desde": 5.0,
+    "hasta": 5.0,
+    "texto": "Nadieesta",
+    "zona": "arriba"
+   },
+   {
+    "desde": 5.5,
+    "hasta": 5.5,
+    "texto": "Nadie esta / vigilando",
+    "zona": "arriba"
+   },
+   {
+    "desde": 6.0,
+    "hasta": 6.0,
+    "texto": "carretera",
+    "zona": "arriba"
+   },
+   {
+    "desde": 6.5,
+    "hasta": 7.0,
+    "texto": "carretera desde / arriba:",
+    "zona": "arriba"
+   },
+   {
+    "desde": 7.5,
+    "hasta": 7.5,
+    "texto": "chivato",
+    "zona": "arriba"
+   },
+   {
+    "desde": 8.0,
+    "hasta": 8.0,
+    "texto": "chivato es 11",
+    "zona": "arriba"
+   },
+   {
+    "desde": 8.5,
+    "hasta": 8.5,
+    "texto": "chivato es tu movil.",
+    "zona": "arriba"
+   },
+   {
+    "desde": 9.0,
+    "hasta": 9.0,
+    "texto": "chivato es tumovil.",
+    "zona": "arriba"
+   },
+   {
+    "desde": 9.5,
+    "hasta": 9.5,
+    "texto": "Con la ubicacion",
+    "zona": "arriba"
+   },
+   {
+    "desde": 10.0,
+    "hasta": 10.0,
+    "texto": "Conn ubidacion / activada,",
+    "zona": "arriba"
+   },
+   {
+    "desde": 10.5,
+    "hasta": 10.5,
+    "texto": "Con la ubicacion / activada,",
+    "zona": "arriba"
+   },
+   {
+    "desde": 11.0,
+    "hasta": 11.0,
+    "texto": "va diciendo",
+    "zona": "arriba"
+   },
+   {
+    "desde": 11.5,
+    "hasta": 11.5,
+    "texto": "va diciendoa / Google",
+    "zona": "arriba"
+   },
+   {
+    "desde": 12.0,
+    "hasta": 12.5,
+    "texto": "estas,",
+    "zona": "arriba"
+   },
+   {
+    "desde": 13.0,
+    "hasta": 13.0,
+    "texto": "estas,unay",
+    "zona": "arriba"
+   },
+   {
+    "desde": 13.5,
+    "hasta": 14.0,
+    "texto": "estas,una y otra / vez.",
+    "zona": "arriba"
+   },
+   {
+    "desde": 14.5,
+    "hasta": 14.5,
+    "texto": "Con dos",
+    "zona": "arriba"
+   },
+   {
+    "desde": 15.0,
+    "hasta": 15.0,
+    "texto": "Con dos de esos / puntos",
+    "zona": "arriba"
+   },
+   {
+    "desde": 15.5,
+    "hasta": 15.5,
+    "texto": "el",
+    "zona": "arriba"
+   },
+   {
+    "desde": 16.0,
+    "hasta": 16.0,
+    "texto": "el tiempogue epasa / 8:14:22 / 8:14:21",
+    "zona": "centro"
+   },
+   {
+    "desde": 16.5,
+    "hasta": 16.5,
+    "texto": "ellos, / 8:14:22 / 30 m / 8:14:21",
+    "zona": "centro"
+   },
+   {
+    "desde": 17.0,
+    "hasta": 17.0,
+    "texto": "ellos,ya / 8:14:22 / 30 m / 8:14:21",
+    "zona": "centro"
+   },
+   {
+    "desde": 17.5,
+    "hasta": 17.5,
+    "texto": "ellos,ya sabe / 8:14:22 / 30 m / 8:14:21",
+    "zona": "centro"
+   },
+   {
+    "desde": 18.0,
+    "hasta": 18.0,
+    "texto": "ellos,ya sabea que / velocidad / 8:14:22 / 108km/h 30m / 8:14:21",
+    "zona": "centro"
+   },
+   {
+    "desde": 18.5,
+    "hasta": 18.5,
+    "texto": "vas. / 8:14:22 / 108 km/h 30 m / 8:14:21",
+    "zona": "centro"
+   },
+   {
+    "desde": 19.0,
+    "hasta": 19.0,
+    "texto": "vas.",
+    "zona": "arriba"
+   },
+   {
+    "desde": 19.5,
+    "hasta": 19.5,
+    "texto": "entu carretera",
+    "zona": "arriba"
+   },
+   {
+    "desde": 20.0,
+    "hasta": 20.0,
+    "texto": "en tu carretera / hay",
+    "zona": "arriba"
+   },
+   {
+    "desde": 20.5,
+    "hasta": 20.5,
+    "texto": "muchisimos",
+    "zona": "arriba"
+   },
+   {
+    "desde": 21.0,
+    "hasta": 21.0,
+    "texto": "muchisimos / moviles",
+    "zona": "arriba"
+   },
+   {
+    "desde": 21.5,
+    "hasta": 21.5,
+    "texto": "muchisimos / moviles haciendo",
+    "zona": "arriba"
+   },
+   {
+    "desde": 22.0,
+    "hasta": 22.0,
+    "texto": "mismoala",
+    "zona": "arriba"
+   },
+   {
+    "desde": 22.5,
+    "hasta": 22.5,
+    "texto": "mismo a la vez.",
+    "zona": "arriba"
+   },
+   {
+    "desde": 23.0,
+    "hasta": 23.0,
+    "texto": "Si en",
+    "zona": "arriba"
+   },
+   {
+    "desde": 23.5,
+    "hasta": 23.5,
+    "texto": "Si en an tramo",
+    "zona": "arriba"
+   },
+   {
+    "desde": 24.5,
+    "hasta": 24.5,
+    "texto": "a cien, / 102km/h / 97km/h",
+    "zona": "centro"
+   },
+   {
+    "desde": 25.0,
+    "hasta": 25.0,
+    "texto": "a ciena linea / 102km/h / 97km/h",
+    "zona": "centro"
+   },
+   {
+    "desde": 25.5,
+    "hasta": 25.5,
+    "texto": "a ciena linea se / pinta / 102km/h / 97km/h",
+    "zona": "centro"
+   },
+   {
+    "desde": 26.0,
+    "hasta": 26.0,
+    "texto": "deverde. / 102km/h / 97km/h",
+    "zona": "centro"
+   },
+   {
+    "desde": 26.5,
+    "hasta": 26.5,
+    "texto": "Pero",
+    "zona": "arriba"
+   },
+   {
+    "desde": 27.0,
+    "hasta": 27.0,
+    "texto": "Persi los de",
+    "zona": "arriba"
+   },
+   {
+    "desde": 27.5,
+    "hasta": 27.5,
+    "texto": "Perb si los de / delante bajan",
+    "zona": "arriba"
+   },
+   {
+    "desde": 28.0,
+    "hasta": 28.0,
+    "texto": "de golpe",
+    "zona": "arriba"
+   },
+   {
+    "desde": 28.5,
+    "hasta": 28.5,
+    "texto": "de golpe a diez, / 11km/h",
+    "zona": "centro"
+   },
+   {
+    "desde": 29.0,
+    "hasta": 29.0,
+    "texto": "de golpe a diez,se / uelve / 9km/h / 11km/h / 12km/h",
+    "zona": "centro"
+   },
+   {
+    "desde": 29.5,
+    "hasta": 30.0,
+    "texto": "roja. / 9km/h / 11km/h / 12km/h",
+    "zona": "centro"
+   },
+   {
+    "desde": 30.5,
+    "hasta": 30.5,
+    "texto": "No es",
+    "zona": "arriba"
+   },
+   {
+    "desde": 31.0,
+    "hasta": 31.0,
+    "texto": "No es almilimetro:",
+    "zona": "arriba"
+   },
+   {
+    "desde": 31.5,
+    "hasta": 31.5,
+    "texto": "o es al milimetro: / cada",
+    "zona": "arriba"
+   },
+   {
+    "desde": 32.0,
+    "hasta": 32.0,
+    "texto": "sabe",
+    "zona": "arriba"
+   },
+   {
+    "desde": 32.5,
+    "hasta": 32.5,
+    "texto": "sabe donde esta",
+    "zona": "arriba"
+   },
+   {
+    "desde": 33.0,
+    "hasta": 33.0,
+    "texto": "sabe donde esta / con unos",
+    "zona": "arriba"
+   },
+   {
+    "desde": 33.5,
+    "hasta": 33.5,
+    "texto": "sabe donde esta / con unos cinco",
+    "zona": "arriba"
+   },
+   {
+    "desde": 34.0,
+    "hasta": 34.0,
+    "texto": "metros de error, / 5m",
+    "zona": "arriba"
+   },
+   {
+    "desde": 34.5,
+    "hasta": 34.5,
+    "texto": "metros de error,lo / que / 5m",
+    "zona": "arriba"
+   },
+   {
+    "desde": 35.0,
+    "hasta": 35.5,
+    "texto": "coche. / 5m / 1coche",
+    "zona": "centro"
+   },
+   {
+    "desde": 36.0,
+    "hasta": 36.0,
+    "texto": "ero con",
+    "zona": "arriba"
+   },
+   {
+    "desde": 36.5,
+    "hasta": 36.5,
+    "texto": "Perocom tantos",
+    "zona": "arriba"
+   },
+   {
+    "desde": 37.0,
+    "hasta": 37.0,
+    "texto": "junto",
+    "zona": "arriba"
+   },
+   {
+    "desde": 37.5,
+    "hasta": 37.5,
+    "texto": "juntos,",
+    "zona": "arriba"
+   },
+   {
+    "desde": 38.0,
+    "hasta": 38.0,
+    "texto": "juntosel rojo",
+    "zona": "arriba"
+   },
+   {
+    "desde": 38.5,
+    "hasta": 38.5,
+    "texto": "juntatel rojo / empleza iuste",
+    "zona": "arriba"
+   },
+   {
+    "desde": 39.0,
+    "hasta": 39.0,
+    "texto": "donde",
+    "zona": "arriba"
+   },
+   {
+    "desde": 39.5,
+    "hasta": 39.5,
+    "texto": "dondela gente",
+    "zona": "arriba"
+   },
+   {
+    "desde": 40.0,
+    "hasta": 40.5,
+    "texto": "frenar.",
+    "zona": "arriba"
+   },
+   {
+    "desde": 41.0,
+    "hasta": 41.0,
+    "texto": "Ademas,",
+    "zona": "arriba"
+   },
+   {
+    "desde": 41.5,
+    "hasta": 41.5,
+    "texto": "Ademas,recuerda",
+    "zona": "arriba"
+   },
+   {
+    "desde": 42.0,
+    "hasta": 42.0,
+    "texto": "Ademas,recuerda / como / lunes8:15",
+    "zona": "centro"
+   },
+   {
+    "desde": 42.5,
+    "hasta": 42.5,
+    "texto": "Ademas,recuerda / como suele / martes 8:15 / lunes8:15",
+    "zona": "centro"
+   },
+   {
+    "desde": 43.0,
+    "hasta": 43.0,
+    "texto": "estar esa carretera / martes8:15 / lunes8:15",
+    "zona": "centro"
+   },
+   {
+    "desde": 43.5,
+    "hasta": 43.5,
+    "texto": "estar esa carretera / a esta / martes8:15 / lunes8:15",
+    "zona": "centro"
+   },
+   {
+    "desde": 44.0,
+    "hasta": 44.0,
+    "texto": "hora, / 8d / miercoles 8:15 / martes 8:15 / lunes 8:15",
+    "zona": "centro"
+   },
+   {
+    "desde": 44.5,
+    "hasta": 44.5,
+    "texto": "hora,y calcula / miercoles 8:15 / martes 8:15 / lunes 8:15",
+    "zona": "centro"
+   },
+   {
+    "desde": 45.0,
+    "hasta": 45.0,
+    "texto": "hora,y calcula / como",
+    "zona": "arriba"
+   },
+   {
+    "desde": 45.5,
+    "hasta": 45.5,
+    "texto": "hora,y calcula / como estara",
+    "zona": "arriba"
+   },
+   {
+    "desde": 46.0,
+    "hasta": 46.0,
+    "texto": "cuando llegues",
+    "zona": "arriba"
+   },
+   {
+    "desde": 46.5,
+    "hasta": 46.5,
+    "texto": "cuandolleguestu. / Llegas8:52",
+    "zona": "arriba"
+   },
+   {
+    "desde": 47.0,
+    "hasta": 47.0,
+    "texto": "Se / Llegas 8:52",
+    "zona": "arriba"
+   },
+   {
+    "desde": 47.5,
+    "hasta": 47.5,
+    "texto": "Se fia tanto",
+    "zona": "arriba"
+   },
+   {
+    "desde": 48.0,
+    "hasta": 48.0,
+    "texto": "Se fia tanto de los / moviles",
+    "zona": "arriba"
+   },
+   {
+    "desde": 48.5,
+    "hasta": 48.5,
+    "texto": "que",
+    "zona": "arriba"
+   },
+   {
+    "desde": 49.0,
+    "hasta": 49.0,
+    "texto": "que un artista",
+    "zona": "arriba"
+   },
+   {
+    "desde": 49.5,
+    "hasta": 49.5,
+    "texto": "que un artista se / invento",
+    "zona": "arriba"
+   },
+   {
+    "desde": 50.0,
+    "hasta": 50.0,
+    "texto": "atasco",
+    "zona": "arriba"
+   },
+   {
+    "desde": 50.5,
+    "hasta": 50.5,
+    "texto": "atasco en Berlin,",
+    "zona": "arriba"
+   },
+   {
+    "desde": 51.0,
+    "hasta": 51.0,
+    "texto": "atasco en Berlin, / con 99",
+    "zona": "arriba"
+   },
+   {
+    "desde": 51.5,
+    "hasta": 51.5,
+    "texto": "atasco en Berlin, / con99 / 99 moviles",
+    "zona": "arriba"
+   },
+   {
+    "desde": 52.0,
+    "hasta": 52.0,
+    "texto": "moviles / 99 moviles",
+    "zona": "arriba"
+   },
+   {
+    "desde": 52.5,
+    "hasta": 53.0,
+    "texto": "moviles en un / carrito. / 99 moviles",
+    "zona": "arriba"
+   },
+   {
+    "desde": 53.5,
+    "hasta": 53.5,
+    "texto": "Iba",
+    "zona": "arriba"
+   },
+   {
+    "desde": 54.0,
+    "hasta": 54.0,
+    "texto": "ba andando,",
+    "zona": "arriba"
+   },
+   {
+    "desde": 54.5,
+    "hasta": 54.5,
+    "texto": "lba a andando, / despacito,",
+    "zona": "arriba"
+   },
+   {
+    "desde": 55.0,
+    "hasta": 55.0,
+    "texto": "Iba andando, / despacito,",
+    "zona": "arriba"
+   },
+   {
+    "desde": 55.5,
+    "hasta": 55.5,
+    "texto": "calle",
+    "zona": "arriba"
+   },
+   {
+    "desde": 56.0,
+    "hasta": 56.0,
+    "texto": "calle vacia se",
+    "zona": "arriba"
+   },
+   {
+    "desde": 56.5,
+    "hasta": 56.5,
+    "texto": "calle vacia se puso",
+    "zona": "arriba"
+   },
+   {
+    "desde": 57.0,
+    "hasta": 57.0,
+    "texto": "el",
+    "zona": "arriba"
+   },
+   {
+    "desde": 57.5,
+    "hasta": 57.5,
+    "texto": "el mapa.",
+    "zona": "arriba"
+   },
+   {
+    "desde": 58.0,
+    "hasta": 58.0,
+    "texto": "Asi",
+    "zona": "arriba"
+   },
+   {
+    "desde": 58.5,
+    "hasta": 58.5,
+    "texto": "Asi que la proxlma",
+    "zona": "arriba"
+   },
+   {
+    "desde": 59.0,
+    "hasta": 59.0,
+    "texto": "Asi que la proxima / vez",
+    "zona": "arriba"
+   },
+   {
+    "desde": 59.5,
+    "hasta": 59.5,
+    "texto": "estes parado",
+    "zona": "arriba"
+   },
+   {
+    "desde": 60.0,
+    "hasta": 60.0,
+    "texto": "estes parado en / ese",
+    "zona": "arriba"
+   },
+   {
+    "desde": 60.5,
+    "hasta": 60.5,
+    "texto": "estes parado en / ese rojo,",
+    "zona": "arriba"
+   },
+   {
+    "desde": 61.0,
+    "hasta": 61.0,
+    "texto": "piensa",
+    "zona": "arriba"
+   },
+   {
+    "desde": 61.5,
+    "hasta": 61.5,
+    "texto": "piensa que tu / movil",
+    "zona": "arriba"
+   },
+   {
+    "desde": 62.0,
+    "hasta": 62.0,
+    "texto": "piensa que tu / movil tambien",
+    "zona": "arriba"
+   },
+   {
+    "desde": 62.5,
+    "hasta": 62.5,
+    "texto": "esta",
+    "zona": "arriba"
+   },
+   {
+    "desde": 63.0,
+    "hasta": 63.0,
+    "texto": "estapintando.",
+    "zona": "arriba"
+   },
+   {
+    "desde": 63.5,
+    "hasta": 64.0,
+    "texto": "esta pintando.",
+    "zona": "arriba"
+   }
+  ],
+  "primer_texto_s": 0.0,
+  "texto_gancho": "iComo sabe | icomo sabe / Google | iComo sabe / Google Maps que | un atasco | un atascoldelante | una atasco delante / deti,",
+  "palabras_texto_gancho": 18,
+  "pct_tiempo_con_texto": 100,
+  "habla": {
+   "hay_voz": true,
+   "primera_palabra_s": 0.0,
+   "palabras": 205,
+   "palabras_por_seg": 3.2,
+   "palabras_por_seg_hablando": 3.8,
+   "palabras_primeros_3s": 12,
+   "frase_primeros_3s": "¿Cómo sabe Google Maps que hay un atasco delante de ti y"
+  },
+  "volumen": {
+   "integrado_lufs": -21.1,
+   "por_segundo": [
+    -49.2,
+    -19.9,
+    -21.2,
+    -23.6,
+    -39.7,
+    -20.1,
+    -20.7,
+    -28.7,
+    -22.9,
+    -33.6,
+    -18.6,
+    -19.4,
+    -23.0,
+    -24.0,
+    -33.5,
+    -23.7,
+    -20.3,
+    -22.2,
+    -26.3,
+    -30.1,
+    -19.5,
+    -22.1,
+    -29.5,
+    -24.9,
+    -21.0,
+    -22.5,
+    -33.1,
+    -20.4,
+    -21.2,
+    -23.9,
+    -35.6,
+    -24.6,
+    -20.0,
+    -23.2,
+    -22.8,
+    -33.3,
+    -20.6,
+    -24.2,
+    -23.6,
+    -23.0,
+    -34.8,
+    -27.4,
+    -20.6,
+    -20.8,
+    -24.0,
+    -20.7,
+    -31.7,
+    -26.9,
+    -22.3,
+    -20.9,
+    -21.4,
+    -21.4,
+    -21.9,
+    -34.8,
+    -25.9,
+    -25.4,
+    -23.3,
+    -32.6,
+    -26.8,
+    -21.2,
+    -20.7,
+    -24.9,
+    -22.3,
+    -40.5,
+    -92.0
+   ],
+   "silencios": [
+    {
+     "desde": 4.3,
+     "hasta": 5.0
+    },
+    {
+     "desde": 7.0,
+     "hasta": 7.5
+    },
+    {
+     "desde": 8.9,
+     "hasta": 9.5
+    },
+    {
+     "desde": 13.8,
+     "hasta": 14.5
+    },
+    {
+     "desde": 18.7,
+     "hasta": 19.3
+    },
+    {
+     "desde": 22.5,
+     "hasta": 23.2
+    },
+    {
+     "desde": 26.3,
+     "hasta": 26.8
+    },
+    {
+     "desde": 29.9,
+     "hasta": 30.5
+    },
+    {
+     "desde": 35.4,
+     "hasta": 36.0
+    },
+    {
+     "desde": 40.5,
+     "hasta": 41.2
+    },
+    {
+     "desde": 46.6,
+     "hasta": 47.2
+    },
+    {
+     "desde": 53.1,
+     "hasta": 53.6
+    },
+    {
+     "desde": 57.5,
+     "hasta": 58.1
+    },
+    {
+     "desde": 63.4,
+     "hasta": 64.5
+    }
+   ]
+  }
+ },
+ "m": {
+  "vistas": 8800000,
+  "likes": 623200,
+  "coment": 2719,
+  "compart": 85100,
+  "guard": 57049
+ },
+ "audio": {
+  "url": "https://vm.tiktok.com/YGWnnfdfu/",
+  "idioma": "es",
+  "modelo": "small",
+  "texto": "¿Cómo sabe Google Maps que hay un atasco delante de ti y justo dónde empieza? Nadie está vigilando la carretera desde arriba. El chivato es tu móvil. Con la ubicación activada le va diciendo a Google dónde estás, una y otra vez. Con dos de esos puntos y el tiempo que pasa entre ellos, ya sabe a qué velocidad vas. Y en tu carretera hay muchísimos móviles haciendo lo mismo a la vez. Si en un tramo todos van a 100, la línea se pinta de verde. Pero si los de delante bajan de golpe a 10, se vuelve roja. No es al milímetro. Cada móvil sabe dónde está con unos 5 metros de error, lo que mide un coche. Pero con tantos móviles juntos, el rojo empieza justo donde la gente empieza a frenar. Además, recuerda cómo suele estar esa carretera a esta hora y calcula cómo estará cuando llegues tú. Se fía tanto de los móviles que un artista se inventó un atasco en Berlín con 99 móviles en un carrito. Iban dando, despacito, y la calle vacía se puso roja en el mapa. Así que, la próxima vez que estés parado en ese rojo, piensa que tu móvil también lo está pintando.",
+  "segmentos": [
+   {
+    "inicio": 0.0,
+    "fin": 4.3,
+    "texto": "¿Cómo sabe Google Maps que hay un atasco delante de ti y justo dónde empieza?"
+   },
+   {
+    "inicio": 4.9,
+    "fin": 6.9,
+    "texto": "Nadie está vigilando la carretera desde arriba."
+   },
+   {
+    "inicio": 7.4,
+    "fin": 8.9,
+    "texto": "El chivato es tu móvil."
+   },
+   {
+    "inicio": 9.5,
+    "fin": 13.9,
+    "texto": "Con la ubicación activada le va diciendo a Google dónde estás, una y otra vez."
+   },
+   {
+    "inicio": 14.4,
+    "fin": 18.6,
+    "texto": "Con dos de esos puntos y el tiempo que pasa entre ellos, ya sabe a qué velocidad vas."
+   },
+   {
+    "inicio": 19.3,
+    "fin": 22.6,
+    "texto": "Y en tu carretera hay muchísimos móviles haciendo lo mismo a la vez."
+   },
+   {
+    "inicio": 23.0,
+    "fin": 26.2,
+    "texto": "Si en un tramo todos van a 100, la línea se pinta de verde."
+   },
+   {
+    "inicio": 26.2,
+    "fin": 29.9,
+    "texto": "Pero si los de delante bajan de golpe a 10, se vuelve roja."
+   },
+   {
+    "inicio": 30.4,
+    "fin": 31.3,
+    "texto": "No es al milímetro."
+   },
+   {
+    "inicio": 31.6,
+    "fin": 35.5,
+    "texto": "Cada móvil sabe dónde está con unos 5 metros de error, lo que mide un coche."
+   },
+   {
+    "inicio": 35.9,
+    "fin": 40.6,
+    "texto": "Pero con tantos móviles juntos, el rojo empieza justo donde la gente empieza a frenar."
+   },
+   {
+    "inicio": 41.1,
+    "fin": 46.6,
+    "texto": "Además, recuerda cómo suele estar esa carretera a esta hora y calcula cómo estará cuando llegues tú."
+   },
+   {
+    "inicio": 47.1,
+    "fin": 53.1,
+    "texto": "Se fía tanto de los móviles que un artista se inventó un atasco en Berlín con 99 móviles en un carrito."
+   },
+   {
+    "inicio": 53.1,
+    "fin": 57.5,
+    "texto": "Iban dando, despacito, y la calle vacía se puso roja en el mapa."
+   },
+   {
+    "inicio": 58.0,
+    "fin": 63.4,
+    "texto": "Así que, la próxima vez que estés parado en ese rojo, piensa que tu móvil también lo está pintando."
+   }
+  ],
+  "descripcion": "¿Cómo sabe Google Maps que hay un atasco? 📍 ¿Y tú eres más de Google Maps o de Waze? 🤔",
+  "musica": "sonido original – Nunca te lo explicaron"
+ }
+}

@@ -1,0 +1,1635 @@
+{
+ "cortes": [
+  23.6,
+  31.6,
+  48.07,
+  100.4,
+  106.57,
+  122.57,
+  171.7,
+  183.47,
+  195.77,
+  241.83,
+  254.0
+ ],
+ "n_cortes": 11,
+ "primer_corte_s": 23.6,
+ "cortes_por_10s": 0.41,
+ "plano_medio_s": 22.25,
+ "plano_mas_largo_s": 52.33,
+ "texto_pantalla": [
+  {
+   "desde": 0.0,
+   "hasta": 0.0,
+   "texto": "Asi es el viaje del / espermatozoide. / La fecundacion",
+   "zona": "abajo"
+  },
+  {
+   "desde": 0.5,
+   "hasta": 0.5,
+   "texto": "Asies el viaje del / espermatozoide. / La fecundacion",
+   "zona": "abajo"
+  },
+  {
+   "desde": 1.0,
+   "hasta": 1.5,
+   "texto": "Asi es el viaje del / espermatozoide. / La fecundacion",
+   "zona": "abajo"
+  },
+  {
+   "desde": 2.0,
+   "hasta": 4.0,
+   "texto": "Asies el viaje del / espermatozoide. / La fecundacion",
+   "zona": "abajo"
+  },
+  {
+   "desde": 4.5,
+   "hasta": 4.5,
+   "texto": "Asi es el viaje del / espermatozoide. / Antes de que nacieras,mas de / Laiecuoaacior",
+   "zona": "abajo"
+  },
+  {
+   "desde": 5.0,
+   "hasta": 5.0,
+   "texto": "Asi es el viaje del / espermatozoide. / Antes de que nacieras,mas de / Laiecuodacior",
+   "zona": "abajo"
+  },
+  {
+   "desde": 5.5,
+   "hasta": 5.5,
+   "texto": "Asies el viaje del / espermatozoide. / Antes de que nacieras,mas de / aiecuooaacion",
+   "zona": "abajo"
+  },
+  {
+   "desde": 6.0,
+   "hasta": 6.5,
+   "texto": "Antes de que nacieras, mas de / 300",
+   "zona": "abajo"
+  },
+  {
+   "desde": 7.0,
+   "hasta": 9.0,
+   "texto": "millones de espermatozoides / compitieron",
+   "zona": "abajo"
+  },
+  {
+   "desde": 9.5,
+   "hasta": 10.0,
+   "texto": "por ocupar tu lugar.",
+   "zona": "abajo"
+  },
+  {
+   "desde": 11.0,
+   "hasta": 11.5,
+   "texto": "Todos murieron.Todos",
+   "zona": "abajo"
+  },
+  {
+   "desde": 12.0,
+   "hasta": 12.0,
+   "texto": "Todos murleron.Todos",
+   "zona": "abajo"
+  },
+  {
+   "desde": 12.5,
+   "hasta": 12.5,
+   "texto": "Todos murieron.Todos",
+   "zona": "abajo"
+  },
+  {
+   "desde": 13.0,
+   "hasta": 15.0,
+   "texto": "menos uno. Tu ganaste.",
+   "zona": "abajo"
+  },
+  {
+   "desde": 16.0,
+   "hasta": 17.5,
+   "texto": "Y por eso hoy te vamos a contar / la",
+   "zona": "abajo"
+  },
+  {
+   "desde": 18.0,
+   "hasta": 19.5,
+   "texto": "carrera que ganaste antes de / nacer",
+   "zona": "abajo"
+  },
+  {
+   "desde": 20.0,
+   "hasta": 21.0,
+   "texto": "y como los venciste a",
+   "zona": "abajo"
+  },
+  {
+   "desde": 21.5,
+   "hasta": 22.5,
+   "texto": "todos en cuestion de minutos.",
+   "zona": "abajo"
+  },
+  {
+   "desde": 23.5,
+   "hasta": 25.0,
+   "texto": "Todo empieza durante una / relacion sexual",
+   "zona": "abajo"
+  },
+  {
+   "desde": 26.0,
+   "hasta": 28.5,
+   "texto": "En ese instante, ese ejercito de / 300",
+   "zona": "abajo"
+  },
+  {
+   "desde": 29.0,
+   "hasta": 30.5,
+   "texto": "millones entra de golpe a la / vagina,",
+   "zona": "abajo"
+  },
+  {
+   "desde": 32.0,
+   "hasta": 32.0,
+   "texto": "pero apenas llega, comienza la / matanza.",
+   "zona": "abajo"
+  },
+  {
+   "desde": 32.5,
+   "hasta": 33.0,
+   "texto": "pero apenas llega,comienza la / matanza.",
+   "zona": "abajo"
+  },
+  {
+   "desde": 33.5,
+   "hasta": 33.5,
+   "texto": "pero apenas llega, comienza la / matanza.",
+   "zona": "abajo"
+  },
+  {
+   "desde": 34.5,
+   "hasta": 36.0,
+   "texto": "La vagina es un ambiente acido / yhostil.",
+   "zona": "abajo"
+  },
+  {
+   "desde": 37.0,
+   "hasta": 37.0,
+   "texto": "Hecho para defender el cuerpo / delos",
+   "zona": "abajo"
+  },
+  {
+   "desde": 37.5,
+   "hasta": 37.5,
+   "texto": "Hecho para defender el cuerpo",
+   "zona": "abajo"
+  },
+  {
+   "desde": 38.0,
+   "hasta": 38.0,
+   "texto": "Hecho para defender el cuerpo / delos",
+   "zona": "abajo"
+  },
+  {
+   "desde": 38.5,
+   "hasta": 38.5,
+   "texto": "Hecho para defenderel cuerpo / delos",
+   "zona": "abajo"
+  },
+  {
+   "desde": 39.0,
+   "hasta": 39.0,
+   "texto": "microbiosy millones de / espermatozoides",
+   "zona": "abajo"
+  },
+  {
+   "desde": 39.5,
+   "hasta": 40.5,
+   "texto": "microbios y millones de / espermatozoides",
+   "zona": "abajo"
+  },
+  {
+   "desde": 41.0,
+   "hasta": 42.5,
+   "texto": "mueren en apenas unos / minutos.",
+   "zona": "abajo"
+  },
+  {
+   "desde": 43.5,
+   "hasta": 44.0,
+   "texto": "Solo sobreviven los que quedan / protegidos",
+   "zona": "abajo"
+  },
+  {
+   "desde": 44.5,
+   "hasta": 44.5,
+   "texto": "Solo sobreviven los que guedan / protegidos",
+   "zona": "abajo"
+  },
+  {
+   "desde": 45.0,
+   "hasta": 45.0,
+   "texto": "Solo sobreviven los que quedan / protegidos",
+   "zona": "abajo"
+  },
+  {
+   "desde": 45.5,
+   "hasta": 47.0,
+   "texto": "dentro del fluido que los rodea.",
+   "zona": "abajo"
+  },
+  {
+   "desde": 48.5,
+   "hasta": 49.0,
+   "texto": "Los sobrevivientes encuentran / su primera",
+   "zona": "abajo"
+  },
+  {
+   "desde": 49.5,
+   "hasta": 49.5,
+   "texto": "Los sobrevivientes encuentran / suprimera",
+   "zona": "abajo"
+  },
+  {
+   "desde": 50.0,
+   "hasta": 50.5,
+   "texto": "Los sobrevivientes encuentran / su primera",
+   "zona": "abajo"
+  },
+  {
+   "desde": 51.0,
+   "hasta": 51.0,
+   "texto": "gran puerta,el",
+   "zona": "abajo"
+  },
+  {
+   "desde": 51.5,
+   "hasta": 52.0,
+   "texto": "gran puerta, el",
+   "zona": "abajo"
+  },
+  {
+   "desde": 52.5,
+   "hasta": 52.5,
+   "texto": "El cuellodel / cuello de lutero o cervix",
+   "zona": "centro"
+  },
+  {
+   "desde": 53.0,
+   "hasta": 53.0,
+   "texto": "El cuellodel / utero / cuello de lutero o cervix.",
+   "zona": "centro"
+  },
+  {
+   "desde": 53.5,
+   "hasta": 53.5,
+   "texto": "El cuellodel / utero,ocervix. / cuello de lutero o cervix.",
+   "zona": "centro"
+  },
+  {
+   "desde": 54.0,
+   "hasta": 54.5,
+   "texto": "El cuellodel / utero,o cervix. / Casi todo el mes esta",
+   "zona": "centro"
+  },
+  {
+   "desde": 55.0,
+   "hasta": 55.0,
+   "texto": "El cuellodel / utero,ocervix. / Casi todo el mes esta",
+   "zona": "centro"
+  },
+  {
+   "desde": 55.5,
+   "hasta": 55.5,
+   "texto": "El cuellodel / utero,ocervix. / Casi todo elmes esta",
+   "zona": "centro"
+  },
+  {
+   "desde": 56.0,
+   "hasta": 57.0,
+   "texto": "puerta permanece cerrada.",
+   "zona": "abajo"
+  },
+  {
+   "desde": 58.0,
+   "hasta": 58.5,
+   "texto": "Con un tapon de moco",
+   "zona": "abajo"
+  },
+  {
+   "desde": 59.0,
+   "hasta": 60.0,
+   "texto": "espeso,imposible de cruzar.",
+   "zona": "abajo"
+  },
+  {
+   "desde": 60.5,
+   "hasta": 60.5,
+   "texto": "espeso, imposible de cruzar.",
+   "zona": "abajo"
+  },
+  {
+   "desde": 61.5,
+   "hasta": 62.0,
+   "texto": "Pero hay unos pocos dias, justo / cuando la",
+   "zona": "abajo"
+  },
+  {
+   "desde": 62.5,
+   "hasta": 62.5,
+   "texto": "Pero hay unos pocos dias,justo / cuando la",
+   "zona": "abajo"
+  },
+  {
+   "desde": 63.0,
+   "hasta": 63.0,
+   "texto": "Pero hay unos pocos dias, justo / cuando la",
+   "zona": "abajo"
+  },
+  {
+   "desde": 63.5,
+   "hasta": 63.5,
+   "texto": "Pero hay unos pocos dias,justo / cuando la",
+   "zona": "abajo"
+  },
+  {
+   "desde": 64.0,
+   "hasta": 64.5,
+   "texto": "mujer obula,en que ese moco / se vuelve",
+   "zona": "abajo"
+  },
+  {
+   "desde": 65.0,
+   "hasta": 65.0,
+   "texto": "mujer obula, en que ese moco / se vuelve",
+   "zona": "abajo"
+  },
+  {
+   "desde": 65.5,
+   "hasta": 66.0,
+   "texto": "mujer obula,en que ese moco / se vuelve",
+   "zona": "abajo"
+  },
+  {
+   "desde": 66.5,
+   "hasta": 67.5,
+   "texto": "liquidoy resbaloso,abriendo el / paso.",
+   "zona": "abajo"
+  },
+  {
+   "desde": 68.0,
+   "hasta": 68.0,
+   "texto": "liquido y resbaloso,abriendo el / paso.",
+   "zona": "abajo"
+  },
+  {
+   "desde": 68.5,
+   "hasta": 68.5,
+   "texto": "liquidoy resbaloso,abriendo el / paso.",
+   "zona": "abajo"
+  },
+  {
+   "desde": 70.0,
+   "hasta": 70.0,
+   "texto": "Aun asi, muchos / espermatozoides quedan",
+   "zona": "abajo"
+  },
+  {
+   "desde": 70.5,
+   "hasta": 71.0,
+   "texto": "Aun asi,muchos / espermatozoides quedan",
+   "zona": "abajo"
+  },
+  {
+   "desde": 71.5,
+   "hasta": 71.5,
+   "texto": "Aun asi, muchos / espermatozoides quedan",
+   "zona": "abajo"
+  },
+  {
+   "desde": 72.0,
+   "hasta": 73.0,
+   "texto": "atrapados en sus laberintos",
+   "zona": "abajo"
+  },
+  {
+   "desde": 74.0,
+   "hasta": 74.0,
+   "texto": "ysolo los mas fuertes",
+   "zona": "abajo"
+  },
+  {
+   "desde": 74.5,
+   "hasta": 75.0,
+   "texto": "y solo los mas fuertes",
+   "zona": "abajo"
+  },
+  {
+   "desde": 75.5,
+   "hasta": 75.5,
+   "texto": "logren cruzar hacia lutero.",
+   "zona": "abajo"
+  },
+  {
+   "desde": 76.0,
+   "hasta": 76.0,
+   "texto": "logren cruzar hacia luterol",
+   "zona": "abajo"
+  },
+  {
+   "desde": 76.5,
+   "hasta": 77.0,
+   "texto": "logren cruzar hacia lutero.",
+   "zona": "abajo"
+  },
+  {
+   "desde": 78.0,
+   "hasta": 79.0,
+   "texto": "Una vez dentro,el lutero",
+   "zona": "abajo"
+  },
+  {
+   "desde": 79.5,
+   "hasta": 80.5,
+   "texto": "les da una ayuda inesperada.",
+   "zona": "abajo"
+  },
+  {
+   "desde": 81.0,
+   "hasta": 81.0,
+   "texto": "Sus paredes se contraen / suavemente,",
+   "zona": "abajo"
+  },
+  {
+   "desde": 81.5,
+   "hasta": 83.0,
+   "texto": "Sus paredes se contraen",
+   "zona": "abajo"
+  },
+  {
+   "desde": 84.0,
+   "hasta": 84.5,
+   "texto": "depujando a los",
+   "zona": "abajo"
+  },
+  {
+   "desde": 85.0,
+   "hasta": 86.0,
+   "texto": "espermatozoides hacia adelante.",
+   "zona": "abajo"
+  },
+  {
+   "desde": 87.0,
+   "hasta": 87.5,
+   "texto": "Pero al mismo tiempo",
+   "zona": "abajo"
+  },
+  {
+   "desde": 88.0,
+   "hasta": 88.5,
+   "texto": "aparece un nuevo enemigo.",
+   "zona": "abajo"
+  },
+  {
+   "desde": 89.5,
+   "hasta": 89.5,
+   "texto": "Eisistema inmunologico / dela mujer",
+   "zona": "abajo"
+  },
+  {
+   "desde": 90.0,
+   "hasta": 92.0,
+   "texto": "El sistema inmunologico / de lamujer",
+   "zona": "abajo"
+  },
+  {
+   "desde": 92.5,
+   "hasta": 92.5,
+   "texto": "El sistema inmunologico / de la mteconoce a los / espermatozoides.",
+   "zona": "abajo"
+  },
+  {
+   "desde": 93.0,
+   "hasta": 93.5,
+   "texto": "reconoce a los / espermatozoides.",
+   "zona": "abajo"
+  },
+  {
+   "desde": 94.5,
+   "hasta": 94.5,
+   "texto": "Los confunde con invasores y",
+   "zona": "abajo"
+  },
+  {
+   "desde": 95.0,
+   "hasta": 96.0,
+   "texto": "Los confunde con invasores y / manda a sus",
+   "zona": "abajo"
+  },
+  {
+   "desde": 96.5,
+   "hasta": 96.5,
+   "texto": "celulas de / defensa / Los confunde con invasores y / manda a sus",
+   "zona": "centro"
+  },
+  {
+   "desde": 97.0,
+   "hasta": 97.0,
+   "texto": "celulas de / defensa / celulas de defensa a",
+   "zona": "centro"
+  },
+  {
+   "desde": 97.5,
+   "hasta": 97.5,
+   "texto": "celulasde / defensa / celulas de defensa a",
+   "zona": "centro"
+  },
+  {
+   "desde": 98.0,
+   "hasta": 99.0,
+   "texto": "celulasde / defensa / destruira miles de ellos.",
+   "zona": "centro"
+  },
+  {
+   "desde": 99.5,
+   "hasta": 100.0,
+   "texto": "celulas de / defensa",
+   "zona": "centro"
+  },
+  {
+   "desde": 101.5,
+   "hasta": 103.0,
+   "texto": "De los millones que entraron, / ahora solo",
+   "zona": "abajo"
+  },
+  {
+   "desde": 103.5,
+   "hasta": 104.5,
+   "texto": "quedan unos cuantos miles.",
+   "zona": "abajo"
+  },
+  {
+   "desde": 105.5,
+   "hasta": 106.0,
+   "texto": "Yentonces llegan a una / bifurcacion.",
+   "zona": "abajo"
+  },
+  {
+   "desde": 106.5,
+   "hasta": 107.0,
+   "texto": "Bifurcacion / entonces llegan a una / bifurcacion.",
+   "zona": "centro"
+  },
+  {
+   "desde": 107.5,
+   "hasta": 108.0,
+   "texto": "Bifurcacion",
+   "zona": "arriba"
+  },
+  {
+   "desde": 108.5,
+   "hasta": 109.0,
+   "texto": "Bifurcacion / Arriba se abren las dos trompas / de",
+   "zona": "centro"
+  },
+  {
+   "desde": 109.5,
+   "hasta": 109.5,
+   "texto": "Arriba se abren las dos trompas / de",
+   "zona": "abajo"
+  },
+  {
+   "desde": 110.0,
+   "hasta": 111.0,
+   "texto": "falopio,pero solo una de",
+   "zona": "abajo"
+  },
+  {
+   "desde": 111.5,
+   "hasta": 112.5,
+   "texto": "ellas contiene elovulo.",
+   "zona": "abajo"
+  },
+  {
+   "desde": 113.5,
+   "hasta": 115.5,
+   "texto": "La mitad del ejercito,nada hacia / la",
+   "zona": "abajo"
+  },
+  {
+   "desde": 116.0,
+   "hasta": 116.5,
+   "texto": "trompa vacia y se pierde para / siempre.",
+   "zona": "abajo"
+  },
+  {
+   "desde": 117.0,
+   "hasta": 117.5,
+   "texto": "trompa vacia y se pierde para",
+   "zona": "abajo"
+  },
+  {
+   "desde": 118.5,
+   "hasta": 118.5,
+   "texto": "La otra mitad, toma por",
+   "zona": "abajo"
+  },
+  {
+   "desde": 119.0,
+   "hasta": 120.0,
+   "texto": "La otra mitad,toma por",
+   "zona": "abajo"
+  },
+  {
+   "desde": 120.5,
+   "hasta": 122.5,
+   "texto": "puro azar el camino correcto.",
+   "zona": "abajo"
+  },
+  {
+   "desde": 123.5,
+   "hasta": 124.0,
+   "texto": "Justo en ese tramo final,",
+   "zona": "abajo"
+  },
+  {
+   "desde": 125.0,
+   "hasta": 126.0,
+   "texto": "algo cambia dentro de ellos.",
+   "zona": "abajo"
+  },
+  {
+   "desde": 127.0,
+   "hasta": 128.5,
+   "texto": "Unas sustancias del aparato / reproductor",
+   "zona": "abajo"
+  },
+  {
+   "desde": 129.0,
+   "hasta": 130.0,
+   "texto": "femenino transforman la cabeza / del",
+   "zona": "abajo"
+  },
+  {
+   "desde": 130.5,
+   "hasta": 130.5,
+   "texto": "espermatozoide y lo vuelven / imperactivo.",
+   "zona": "abajo"
+  },
+  {
+   "desde": 131.0,
+   "hasta": 131.0,
+   "texto": "espermatozoidey lo vuelven / imperactivo.",
+   "zona": "abajo"
+  },
+  {
+   "desde": 131.5,
+   "hasta": 131.5,
+   "texto": "espermatozoide y lo vuelven / imperactivo.",
+   "zona": "abajo"
+  },
+  {
+   "desde": 132.0,
+   "hasta": 132.5,
+   "texto": "espermatozoidey lo vuelven / imperactivo.",
+   "zona": "abajo"
+  },
+  {
+   "desde": 133.5,
+   "hasta": 134.0,
+   "texto": "De pronto, nada con mas fuerza",
+   "zona": "abajo"
+  },
+  {
+   "desde": 134.5,
+   "hasta": 134.5,
+   "texto": "De pronto,nada con mas fuerza",
+   "zona": "abajo"
+  },
+  {
+   "desde": 135.0,
+   "hasta": 135.0,
+   "texto": "De pronto, nada con mas fuerza",
+   "zona": "abajo"
+  },
+  {
+   "desde": 135.5,
+   "hasta": 137.5,
+   "texto": "velocidad que nunca, como si / recibiera un",
+   "zona": "abajo"
+  },
+  {
+   "desde": 138.0,
+   "hasta": 139.0,
+   "texto": "ultimo impulso para la recta / final,",
+   "zona": "abajo"
+  },
+  {
+   "desde": 140.0,
+   "hasta": 140.0,
+   "texto": "CiTios AL",
+   "zona": "centro"
+  },
+  {
+   "desde": 140.5,
+   "hasta": 140.5,
+   "texto": "Cilios / Mientras tanto, unos diminutos / cilios",
+   "zona": "abajo"
+  },
+  {
+   "desde": 141.0,
+   "hasta": 142.5,
+   "texto": "Cilios / Mientras tanto,unos diminutos / cilios",
+   "zona": "abajo"
+  },
+  {
+   "desde": 143.0,
+   "hasta": 143.0,
+   "texto": "Cilios / mueven al ovulo lentamente y el",
+   "zona": "abajo"
+  },
+  {
+   "desde": 143.5,
+   "hasta": 145.0,
+   "texto": "ovulo / mueven al ovulo lentamente y el",
+   "zona": "centro"
+  },
+  {
+   "desde": 145.5,
+   "hasta": 145.5,
+   "texto": "ovulo / espermatozoide debe",
+   "zona": "centro"
+  },
+  {
+   "desde": 146.0,
+   "hasta": 146.0,
+   "texto": "espermatozoide debe",
+   "zona": "abajo"
+  },
+  {
+   "desde": 146.5,
+   "hasta": 148.0,
+   "texto": "alcanzarlo en esa corriente.",
+   "zona": "abajo"
+  },
+  {
+   "desde": 149.0,
+   "hasta": 151.5,
+   "texto": "Al final de toda esa odisea, de / los300",
+   "zona": "abajo"
+  },
+  {
+   "desde": 152.0,
+   "hasta": 152.0,
+   "texto": "millones que empezaron, solo / unas pocas",
+   "zona": "abajo"
+  },
+  {
+   "desde": 152.5,
+   "hasta": 153.0,
+   "texto": "millones que empezaron,solo",
+   "zona": "abajo"
+  },
+  {
+   "desde": 153.5,
+   "hasta": 153.5,
+   "texto": "millones que empezaron, solo",
+   "zona": "abajo"
+  },
+  {
+   "desde": 154.0,
+   "hasta": 154.0,
+   "texto": "millones que empezaron,solo",
+   "zona": "abajo"
+  },
+  {
+   "desde": 154.5,
+   "hasta": 155.5,
+   "texto": "docenas llegan hasta el ovulo.",
+   "zona": "abajo"
+  },
+  {
+   "desde": 156.5,
+   "hasta": 158.0,
+   "texto": "Y todavia les falta lo mas dificil.",
+   "zona": "abajo"
+  },
+  {
+   "desde": 159.0,
+   "hasta": 159.0,
+   "texto": "Elovulo esta rodeado por una / capa",
+   "zona": "abajo"
+  },
+  {
+   "desde": 159.5,
+   "hasta": 160.5,
+   "texto": "El ovulo esta rodeado por una / capa",
+   "zona": "abajo"
+  },
+  {
+   "desde": 161.0,
+   "hasta": 161.0,
+   "texto": "protectora llamada zona / pelucida,una",
+   "zona": "abajo"
+  },
+  {
+   "desde": 161.5,
+   "hasta": 163.5,
+   "texto": "zona pelucida / protectora llamada zona / pelucida,una",
+   "zona": "centro"
+  },
+  {
+   "desde": 164.0,
+   "hasta": 165.0,
+   "texto": "zona pelucida / muralla disenada para",
+   "zona": "centro"
+  },
+  {
+   "desde": 165.5,
+   "hasta": 167.0,
+   "texto": "dejar entrar aun no solo.",
+   "zona": "abajo"
+  },
+  {
+   "desde": 168.5,
+   "hasta": 170.5,
+   "texto": "Los espermatozoides le / empujen y le",
+   "zona": "abajo"
+  },
+  {
+   "desde": 171.0,
+   "hasta": 172.5,
+   "texto": "atacan con todas sus fuerzas, / hasta que",
+   "zona": "abajo"
+  },
+  {
+   "desde": 173.0,
+   "hasta": 174.5,
+   "texto": "uno,el primero en lograrlo,",
+   "zona": "abajo"
+  },
+  {
+   "desde": 175.5,
+   "hasta": 176.0,
+   "texto": "toca la membrana del ovulo.",
+   "zona": "abajo"
+  },
+  {
+   "desde": 177.5,
+   "hasta": 179.0,
+   "texto": "En ese instante ocurre la magia, / sns",
+   "zona": "abajo"
+  },
+  {
+   "desde": 179.5,
+   "hasta": 180.5,
+   "texto": "membranas se fusionan y el",
+   "zona": "abajo"
+  },
+  {
+   "desde": 181.0,
+   "hasta": 181.5,
+   "texto": "ovulolo atrae hacia su interior.",
+   "zona": "abajo"
+  },
+  {
+   "desde": 182.0,
+   "hasta": 182.0,
+   "texto": "bvulolo atrae hacia su interior.",
+   "zona": "abajo"
+  },
+  {
+   "desde": 183.5,
+   "hasta": 184.0,
+   "texto": "Al mismo tiempo,el ovulo se / blinda,",
+   "zona": "abajo"
+  },
+  {
+   "desde": 184.5,
+   "hasta": 185.0,
+   "texto": "Almismo tiempo,el ovulo se / blinda,",
+   "zona": "abajo"
+  },
+  {
+   "desde": 186.0,
+   "hasta": 188.0,
+   "texto": "cambia su superficie y libera / sustancias",
+   "zona": "abajo"
+  },
+  {
+   "desde": 188.5,
+   "hasta": 189.5,
+   "texto": "que repelen a todos los demas,",
+   "zona": "abajo"
+  },
+  {
+   "desde": 190.5,
+   "hasta": 191.5,
+   "texto": "volviendose impenetrable.",
+   "zona": "abajo"
+  },
+  {
+   "desde": 193.0,
+   "hasta": 195.0,
+   "texto": "La carrera ha terminado,hay un / ganador.",
+   "zona": "abajo"
+  },
+  {
+   "desde": 196.0,
+   "hasta": 197.0,
+   "texto": "Adentro,el material genetico del / padre",
+   "zona": "abajo"
+  },
+  {
+   "desde": 197.5,
+   "hasta": 197.5,
+   "texto": "Adentro,el material genetico del",
+   "zona": "abajo"
+  },
+  {
+   "desde": 198.0,
+   "hasta": 198.0,
+   "texto": "Adentro,el material genetico del / padre",
+   "zona": "abajo"
+  },
+  {
+   "desde": 198.5,
+   "hasta": 198.5,
+   "texto": "se organiza en23 cromosomas y",
+   "zona": "abajo"
+  },
+  {
+   "desde": 199.0,
+   "hasta": 199.0,
+   "texto": "se organiza en 23 cromosomas y",
+   "zona": "abajo"
+  },
+  {
+   "desde": 199.5,
+   "hasta": 199.5,
+   "texto": "se organiza en23 cromosomas y",
+   "zona": "abajo"
+  },
+  {
+   "desde": 200.5,
+   "hasta": 200.5,
+   "texto": "se organiza en23 cromosomas y",
+   "zona": "abajo"
+  },
+  {
+   "desde": 201.0,
+   "hasta": 201.0,
+   "texto": "se organiza en 23 cromosomas y",
+   "zona": "abajo"
+  },
+  {
+   "desde": 201.5,
+   "hasta": 201.5,
+   "texto": "se organiza en 23 cromosomas y / el dela",
+   "zona": "abajo"
+  },
+  {
+   "desde": 202.0,
+   "hasta": 202.0,
+   "texto": "madre, que estaba",
+   "zona": "abajo"
+  },
+  {
+   "desde": 202.5,
+   "hasta": 202.5,
+   "texto": "madre,que estaba",
+   "zona": "abajo"
+  },
+  {
+   "desde": 203.0,
+   "hasta": 204.0,
+   "texto": "esperando, hace lo mismo.",
+   "zona": "abajo"
+  },
+  {
+   "desde": 205.5,
+   "hasta": 206.5,
+   "texto": "Entonces unos finisimos / filamentos,",
+   "zona": "abajo"
+  },
+  {
+   "desde": 207.5,
+   "hasta": 209.5,
+   "texto": "llamados microtubulos,jalan",
+   "zona": "abajo"
+  },
+  {
+   "desde": 210.0,
+   "hasta": 210.0,
+   "texto": "a esos dos grupos y los unen.",
+   "zona": "abajo"
+  },
+  {
+   "desde": 210.5,
+   "hasta": 210.5,
+   "texto": "uaun so sodnh sop sosa e",
+   "zona": "abajo"
+  },
+  {
+   "desde": 211.0,
+   "hasta": 211.5,
+   "texto": "a esos dos grupos y los unen.",
+   "zona": "abajo"
+  },
+  {
+   "desde": 212.5,
+   "hasta": 212.5,
+   "texto": "23 / nosormas",
+   "zona": "arriba"
+  },
+  {
+   "desde": 213.0,
+   "hasta": 213.0,
+   "texto": "23 / cromosomas / delpadre",
+   "zona": "arriba"
+  },
+  {
+   "desde": 213.5,
+   "hasta": 213.5,
+   "texto": "23 / cromosomas / del padre",
+   "zona": "arriba"
+  },
+  {
+   "desde": 214.0,
+   "hasta": 214.0,
+   "texto": "23 / cromosomas / delpadre",
+   "zona": "arriba"
+  },
+  {
+   "desde": 214.5,
+   "hasta": 214.5,
+   "texto": "23 / omosomas / de lamadre",
+   "zona": "arriba"
+  },
+  {
+   "desde": 215.0,
+   "hasta": 215.0,
+   "texto": "23 / cromosomas / dela madre",
+   "zona": "arriba"
+  },
+  {
+   "desde": 215.5,
+   "hasta": 215.5,
+   "texto": "23 / cromosomas / de iamadre",
+   "zona": "arriba"
+  },
+  {
+   "desde": 216.5,
+   "hasta": 217.5,
+   "texto": "46 / Total",
+   "zona": "arriba"
+  },
+  {
+   "desde": 218.5,
+   "hasta": 218.5,
+   "texto": "En ese preciso segundo,nace / un codigo",
+   "zona": "abajo"
+  },
+  {
+   "desde": 219.0,
+   "hasta": 219.0,
+   "texto": "En ese preciso segundo, nace / un codigo",
+   "zona": "abajo"
+  },
+  {
+   "desde": 219.5,
+   "hasta": 220.0,
+   "texto": "En ese preciso segundo,nace / un codigo",
+   "zona": "abajo"
+  },
+  {
+   "desde": 220.5,
+   "hasta": 220.5,
+   "texto": "En ese preciso segundo, nace / un codigo",
+   "zona": "abajo"
+  },
+  {
+   "desde": 221.0,
+   "hasta": 221.0,
+   "texto": "genetico unico en todo el / universo, que",
+   "zona": "abajo"
+  },
+  {
+   "desde": 221.5,
+   "hasta": 222.0,
+   "texto": "universo, que",
+   "zona": "abajo"
+  },
+  {
+   "desde": 222.5,
+   "hasta": 224.0,
+   "texto": "genetico unico en todo el / universo,que",
+   "zona": "abajo"
+  },
+  {
+   "desde": 224.5,
+   "hasta": 225.0,
+   "texto": "desde ya define el sexo,el color / de los",
+   "zona": "abajo"
+  },
+  {
+   "desde": 225.5,
+   "hasta": 225.5,
+   "texto": "desde ya define el sexo, el color / de los",
+   "zona": "abajo"
+  },
+  {
+   "desde": 226.0,
+   "hasta": 226.0,
+   "texto": "desde ya define el sexo, el color / sop",
+   "zona": "abajo"
+  },
+  {
+   "desde": 226.5,
+   "hasta": 226.5,
+   "texto": "desde ya define el sexo,el color / soap",
+   "zona": "abajo"
+  },
+  {
+   "desde": 227.0,
+   "hasta": 227.0,
+   "texto": "desde ya define el sexo,el color / de los",
+   "zona": "abajo"
+  },
+  {
+   "desde": 227.5,
+   "hasta": 228.5,
+   "texto": "ojos, el color del cabello y / clentos de",
+   "zona": "abajo"
+  },
+  {
+   "desde": 229.0,
+   "hasta": 229.5,
+   "texto": "ojos, el color del cabello y / cientos de",
+   "zona": "abajo"
+  },
+  {
+   "desde": 230.0,
+   "hasta": 230.0,
+   "texto": "ojos, el color del cabello y",
+   "zona": "abajo"
+  },
+  {
+   "desde": 232.5,
+   "hasta": 232.5,
+   "texto": "que todavia no existe.",
+   "zona": "abajo"
+  },
+  {
+   "desde": 233.0,
+   "hasta": 233.5,
+   "texto": "Acaba de formarse el cigoto,",
+   "zona": "abajo"
+  },
+  {
+   "desde": 234.0,
+   "hasta": 234.0,
+   "texto": "Acaba de formarse el cigoto, / una sola",
+   "zona": "abajo"
+  },
+  {
+   "desde": 234.5,
+   "hasta": 235.5,
+   "texto": "Cigoto / Acaba de formarse el cigoto,",
+   "zona": "centro"
+  },
+  {
+   "desde": 236.0,
+   "hasta": 236.0,
+   "texto": "Cigoto / Acaba de formarse el cigoto, / una sola",
+   "zona": "centro"
+  },
+  {
+   "desde": 236.5,
+   "hasta": 237.5,
+   "texto": "Cigoto / celula que es el comienzo de un / ser",
+   "zona": "centro"
+  },
+  {
+   "desde": 238.0,
+   "hasta": 238.0,
+   "texto": "celula que es el comienzo de un / ser",
+   "zona": "abajo"
+  },
+  {
+   "desde": 238.5,
+   "hasta": 240.0,
+   "texto": "humano completo,y su",
+   "zona": "abajo"
+  },
+  {
+   "desde": 240.5,
+   "hasta": 241.5,
+   "texto": "viaje apenas empieza.",
+   "zona": "abajo"
+  },
+  {
+   "desde": 243.0,
+   "hasta": 244.0,
+   "texto": "Los hilios de la trompa lo barren / con",
+   "zona": "abajo"
+  },
+  {
+   "desde": 244.5,
+   "hasta": 245.0,
+   "texto": "suavidad hacia el utero,donde",
+   "zona": "abajo"
+  },
+  {
+   "desde": 245.5,
+   "hasta": 245.5,
+   "texto": "suavidad hacia el utero,donde / se anidara",
+   "zona": "abajo"
+  },
+  {
+   "desde": 246.0,
+   "hasta": 246.0,
+   "texto": "suavidad hacia el utero, donde / se anidara",
+   "zona": "abajo"
+  },
+  {
+   "desde": 246.5,
+   "hasta": 246.5,
+   "texto": "suavidad hacia el utero,donde / se anidara",
+   "zona": "abajo"
+  },
+  {
+   "desde": 247.0,
+   "hasta": 247.0,
+   "texto": "en sus paredes y crecera",
+   "zona": "abajo"
+  },
+  {
+   "desde": 247.5,
+   "hasta": 248.0,
+   "texto": "en sus paredes y crecera / durante los",
+   "zona": "abajo"
+  },
+  {
+   "desde": 248.5,
+   "hasta": 248.5,
+   "texto": "en sus paredes y crecera",
+   "zona": "abajo"
+  },
+  {
+   "desde": 249.0,
+   "hasta": 249.0,
+   "texto": "en sus paredes y crecera / durante los",
+   "zona": "abajo"
+  },
+  {
+   "desde": 249.5,
+   "hasta": 251.0,
+   "texto": "siguientes nueve meses,hasta",
+   "zona": "abajo"
+  },
+  {
+   "desde": 251.5,
+   "hasta": 252.5,
+   "texto": "convertirse en una nueva vida.",
+   "zona": "abajo"
+  },
+  {
+   "desde": 254.0,
+   "hasta": 254.5,
+   "texto": "Asi empezamos todos.",
+   "zona": "abajo"
+  },
+  {
+   "desde": 255.5,
+   "hasta": 257.5,
+   "texto": "Si te asombra pensar que tu / ganaste esta",
+   "zona": "abajo"
+  },
+  {
+   "desde": 258.0,
+   "hasta": 260.5,
+   "texto": "carrera entre 300 millones, / comparte este",
+   "zona": "abajo"
+  },
+  {
+   "desde": 261.5,
+   "hasta": 264.0,
+   "texto": "UNA PRODUCCION ORIGINAL / DIRIGIDO Y ANIMADO POR / Abraham Torres / ESCRITO POR / CESARMORALES",
+   "zona": "abajo"
+  },
+  {
+   "desde": 264.5,
+   "hasta": 264.5,
+   "texto": "PRODUCTOR EIECUTIVO",
+   "zona": "abajo"
+  },
+  {
+   "desde": 265.0,
+   "hasta": 265.5,
+   "texto": "SUPERVISION CREATIVA / LUISDANIELGARCIA / VOZ / FELIPERANGEL / PRODUCTOR EJECUTIVO / MARCOZUNO",
+   "zona": "abajo"
+  },
+  {
+   "desde": 266.0,
+   "hasta": 266.0,
+   "texto": "SUPERVISION CREATIVA / LUISDANIELGARCIA / FELIPERANGEL / PRODUCTOR EJECUTIVO / MARCOZUNO",
+   "zona": "abajo"
+  },
+  {
+   "desde": 266.5,
+   "hasta": 266.5,
+   "texto": "SUPERVISION CREATIVA / LUISDANIELGARCIA / VOZ / FELIPERANGEL / PRODUCTOR EJECUTIVO / MARCOZUNO",
+   "zona": "abajo"
+  },
+  {
+   "desde": 267.0,
+   "hasta": 267.0,
+   "texto": "SUPERVISION CREATIVA / LUIS DANIELGARCIA / VOZ / FELIPERANGEL / PRODUCTOR EJECUTIVO / MARCOZUNO",
+   "zona": "abajo"
+  }
+ ],
+ "primer_texto_s": 0.0,
+ "texto_gancho": "Asi es el viaje del / espermatozoide. / La fecundacion | Asies el viaje del / espermatozoide. / La fecundacion | Asi es el viaje del / espermatozoide. / La fecundacion | Asies el viaje del / espermatozoide. / La fecundacion",
+ "palabras_texto_gancho": 30,
+ "pct_tiempo_con_texto": 88,
+ "habla": {
+  "hay_voz": true,
+  "primera_palabra_s": 0.0,
+  "palabras": 647,
+  "palabras_por_seg": 2.42,
+  "palabras_por_seg_hablando": 3.0,
+  "palabras_primeros_3s": 8,
+  "frase_primeros_3s": "Así es el viaje del espermatozoide, la fecundación."
+ },
+ "volumen": {
+  "integrado_lufs": -20.7,
+  "por_segundo": [
+   -50.7,
+   -20.7,
+   -25.9,
+   -26.0,
+   -27.8,
+   -23.1,
+   -20.3,
+   -22.8,
+   -26.0,
+   -20.1,
+   -31.3,
+   -22.4,
+   -33.4,
+   -22.9,
+   -31.2,
+   -26.1,
+   -20.3,
+   -19.9,
+   -21.0,
+   -25.9,
+   -24.9,
+   -20.9,
+   -25.4,
+   -29.5,
+   -18.1,
+   -28.8,
+   -22.9,
+   -23.3,
+   -22.3,
+   -26.0,
+   -19.2,
+   -29.1,
+   -22.5,
+   -21.6,
+   -29.4,
+   -19.1,
+   -29.5,
+   -20.0,
+   -20.2,
+   -22.1,
+   -21.2,
+   -21.4,
+   -27.4,
+   -29.4,
+   -19.8,
+   -22.6,
+   -20.7,
+   -28.5,
+   -27.6,
+   -25.8,
+   -19.6,
+   -25.8,
+   -21.5,
+   -23.5,
+   -31.0,
+   -18.7,
+   -22.9,
+   -27.3,
+   -18.2,
+   -26.3,
+   -22.7,
+   -29.1,
+   -21.4,
+   -20.2,
+   -23.7,
+   -19.5,
+   -23.1,
+   -26.7,
+   -24.3,
+   -32.6,
+   -20.3,
+   -21.4,
+   -24.0,
+   -28.1,
+   -20.4,
+   -23.5,
+   -21.5,
+   -32.7,
+   -23.4,
+   -20.7,
+   -23.8,
+   -26.7,
+   -18.7,
+   -25.0,
+   -23.4,
+   -20.6,
+   -29.2,
+   -19.0,
+   -22.4,
+   -28.1,
+   -20.1,
+   -25.1,
+   -20.4,
+   -25.2,
+   -29.4,
+   -18.1,
+   -23.5,
+   -20.1,
+   -22.2,
+   -28.3,
+   -32.4,
+   -25.7,
+   -22.7,
+   -18.5,
+   -24.2,
+   -27.5,
+   -18.2,
+   -27.1,
+   -24.0,
+   -20.5,
+   -28.3,
+   -18.9,
+   -24.5,
+   -26.2,
+   -24.1,
+   -19.2,
+   -25.8,
+   -23.5,
+   -30.3,
+   -24.1,
+   -18.2,
+   -23.6,
+   -28.4,
+   -22.7,
+   -23.5,
+   -21.7,
+   -29.3,
+   -20.1,
+   -20.8,
+   -21.9,
+   -23.3,
+   -26.5,
+   -20.4,
+   -30.7,
+   -19.0,
+   -21.2,
+   -26.0,
+   -19.1,
+   -19.6,
+   -26.2,
+   -25.6,
+   -24.9,
+   -22.3,
+   -21.0,
+   -22.0,
+   -26.6,
+   -19.1,
+   -20.7,
+   -29.8,
+   -23.2,
+   -22.2,
+   -24.2,
+   -20.7,
+   -22.3,
+   -19.8,
+   -25.1,
+   -26.1,
+   -17.7,
+   -27.1,
+   -18.7,
+   -20.3,
+   -21.4,
+   -21.8,
+   -28.1,
+   -18.3,
+   -20.1,
+   -22.4,
+   -29.8,
+   -29.7,
+   -20.1,
+   -24.7,
+   -19.9,
+   -25.8,
+   -23.3,
+   -20.4,
+   -23.7,
+   -22.4,
+   -24.8,
+   -23.8,
+   -22.9,
+   -23.1,
+   -18.5,
+   -24.1,
+   -23.6,
+   -22.0,
+   -24.6,
+   -21.5,
+   -22.4,
+   -20.2,
+   -22.9,
+   -27.0,
+   -21.7,
+   -29.1,
+   -18.1,
+   -24.9,
+   -26.6,
+   -23.2,
+   -19.6,
+   -19.7,
+   -21.9,
+   -22.2,
+   -23.7,
+   -22.1,
+   -24.5,
+   -25.6,
+   -25.8,
+   -19.8,
+   -24.4,
+   -21.7,
+   -27.6,
+   -19.8,
+   -25.1,
+   -35.5,
+   -19.8,
+   -26.0,
+   -19.3,
+   -25.7,
+   -23.8,
+   -30.5,
+   -20.3,
+   -22.0,
+   -23.1,
+   -20.4,
+   -28.9,
+   -26.4,
+   -24.3,
+   -29.4,
+   -20.2,
+   -24.6,
+   -25.6,
+   -20.1,
+   -23.5,
+   -24.3,
+   -32.3,
+   -18.1,
+   -27.1,
+   -19.1,
+   -21.8,
+   -22.4,
+   -29.6,
+   -24.5,
+   -22.7,
+   -30.3,
+   -19.4,
+   -19.2,
+   -24.3,
+   -26.9,
+   -20.8,
+   -26.6,
+   -20.5,
+   -24.1,
+   -24.7,
+   -21.6,
+   -32.2,
+   -21.9,
+   -29.2,
+   -17.7,
+   -19.2,
+   -22.8,
+   -21.6,
+   -25.2,
+   -18.6,
+   -22.1,
+   -22.2,
+   -21.4,
+   -29.2,
+   -31.6,
+   -27.0
+  ],
+  "silencios": []
+ }
+}

@@ -1,0 +1,1184 @@
+{
+ "cortes": [
+  6.77,
+  13.05,
+  19.49,
+  26.26,
+  30.76,
+  35.7,
+  41.34,
+  45.81,
+  52.42,
+  58.06,
+  64.03,
+  72.54,
+  91.52
+ ],
+ "n_cortes": 13,
+ "primer_corte_s": 6.77,
+ "cortes_por_10s": 1.3,
+ "plano_medio_s": 7.14,
+ "plano_mas_largo_s": 18.98,
+ "texto_pantalla": [
+  {
+   "desde": 0.0,
+   "hasta": 0.0,
+   "texto": "cerdos / Perdidos / enamore",
+   "zona": "centro"
+  },
+  {
+   "desde": 0.5,
+   "hasta": 0.5,
+   "texto": "cerdos / Perdidos / de",
+   "zona": "centro"
+  },
+  {
+   "desde": 1.0,
+   "hasta": 1.0,
+   "texto": "cerdos / Perdidos / mejor",
+   "zona": "centro"
+  },
+  {
+   "desde": 1.5,
+   "hasta": 1.5,
+   "texto": "cerdos / Perdidos / amiga",
+   "zona": "centro"
+  },
+  {
+   "desde": 2.0,
+   "hasta": 2.0,
+   "texto": "cerdos / Perdidos / gay",
+   "zona": "centro"
+  },
+  {
+   "desde": 2.5,
+   "hasta": 2.5,
+   "texto": "Cerdos / Perdidos",
+   "zona": "arriba"
+  },
+  {
+   "desde": 3.0,
+   "hasta": 3.0,
+   "texto": "cerdos / Perdidos / Me",
+   "zona": "centro"
+  },
+  {
+   "desde": 3.5,
+   "hasta": 3.5,
+   "texto": "cerdos / Perdidos / pasar",
+   "zona": "centro"
+  },
+  {
+   "desde": 4.0,
+   "hasta": 4.0,
+   "texto": "cerdos / Perdidos / un",
+   "zona": "centro"
+  },
+  {
+   "desde": 4.5,
+   "hasta": 4.5,
+   "texto": "Cerdos / Perdidos / para",
+   "zona": "centro"
+  },
+  {
+   "desde": 5.0,
+   "hasta": 5.5,
+   "texto": "Cerdos / Perdidos / conquistarla",
+   "zona": "centro"
+  },
+  {
+   "desde": 6.0,
+   "hasta": 6.5,
+   "texto": "Cerdos / Perdidos",
+   "zona": "arriba"
+  },
+  {
+   "desde": 7.0,
+   "hasta": 7.0,
+   "texto": "Cerdos / Perdidos / Eres",
+   "zona": "centro"
+  },
+  {
+   "desde": 7.5,
+   "hasta": 7.5,
+   "texto": "Cerdos / Perdidos / hermoso",
+   "zona": "centro"
+  },
+  {
+   "desde": 8.0,
+   "hasta": 8.0,
+   "texto": "Cerdos / Perdidos / guey",
+   "zona": "centro"
+  },
+  {
+   "desde": 8.5,
+   "hasta": 8.5,
+   "texto": "cerdos / Perdidos",
+   "zona": "arriba"
+  },
+  {
+   "desde": 9.0,
+   "hasta": 9.0,
+   "texto": "cerdos / Perdidos / pareces",
+   "zona": "centro"
+  },
+  {
+   "desde": 9.5,
+   "hasta": 9.5,
+   "texto": "cerdos / Perdidos / muchisimo",
+   "zona": "centro"
+  },
+  {
+   "desde": 10.0,
+   "hasta": 10.0,
+   "texto": "cerdos / Perdidos / Mi",
+   "zona": "centro"
+  },
+  {
+   "desde": 10.5,
+   "hasta": 10.5,
+   "texto": "cerdos / Perdidos / amiga",
+   "zona": "centro"
+  },
+  {
+   "desde": 11.0,
+   "hasta": 11.0,
+   "texto": "cerdos / Perdidos / Sushi",
+   "zona": "centro"
+  },
+  {
+   "desde": 11.5,
+   "hasta": 11.5,
+   "texto": "cerdos / Perdidos / guey",
+   "zona": "centro"
+  },
+  {
+   "desde": 12.0,
+   "hasta": 13.5,
+   "texto": "cerdos / Perdidos",
+   "zona": "arriba"
+  },
+  {
+   "desde": 14.0,
+   "hasta": 14.0,
+   "texto": "cerdos / Perdidos / guey",
+   "zona": "centro"
+  },
+  {
+   "desde": 14.5,
+   "hasta": 16.0,
+   "texto": "cerdos / Perdidos",
+   "zona": "arriba"
+  },
+  {
+   "desde": 16.5,
+   "hasta": 16.5,
+   "texto": "cerdos / Perdidos / su",
+   "zona": "centro"
+  },
+  {
+   "desde": 17.0,
+   "hasta": 17.0,
+   "texto": "cerdos / Perdidos / hermano",
+   "zona": "centro"
+  },
+  {
+   "desde": 17.5,
+   "hasta": 17.5,
+   "texto": "cerdos / Perdidos / gemelo",
+   "zona": "centro"
+  },
+  {
+   "desde": 18.0,
+   "hasta": 18.0,
+   "texto": "cerdos / Perdidos / guey",
+   "zona": "centro"
+  },
+  {
+   "desde": 18.5,
+   "hasta": 19.0,
+   "texto": "cerdos / Perdidos",
+   "zona": "arriba"
+  },
+  {
+   "desde": 19.5,
+   "hasta": 19.5,
+   "texto": "cerdos / Perdidos / Sushi",
+   "zona": "centro"
+  },
+  {
+   "desde": 20.0,
+   "hasta": 20.0,
+   "texto": "cerdos / Perdidos / guey",
+   "zona": "centro"
+  },
+  {
+   "desde": 20.5,
+   "hasta": 20.5,
+   "texto": "cerdos / Perdidos / &Por",
+   "zona": "centro"
+  },
+  {
+   "desde": 21.0,
+   "hasta": 21.0,
+   "texto": "cerdos / Perdidos / me",
+   "zona": "centro"
+  },
+  {
+   "desde": 21.5,
+   "hasta": 21.5,
+   "texto": "cerdos / Perdidos / ocultaste",
+   "zona": "centro"
+  },
+  {
+   "desde": 22.0,
+   "hasta": 22.0,
+   "texto": "cerdos / Perdidos / tenias",
+   "zona": "centro"
+  },
+  {
+   "desde": 22.5,
+   "hasta": 22.5,
+   "texto": "cerdos / Perdidos / hermano",
+   "zona": "centro"
+  },
+  {
+   "desde": 23.0,
+   "hasta": 23.0,
+   "texto": "Cerdos / Perdidos / gemelo",
+   "zona": "centro"
+  },
+  {
+   "desde": 23.5,
+   "hasta": 23.5,
+   "texto": "cerdos / Perdidos / guey",
+   "zona": "centro"
+  },
+  {
+   "desde": 24.0,
+   "hasta": 24.0,
+   "texto": "Cerdos / Perdidos / Estoy",
+   "zona": "centro"
+  },
+  {
+   "desde": 24.5,
+   "hasta": 24.5,
+   "texto": "cerdos / Perdidos / saliendo",
+   "zona": "centro"
+  },
+  {
+   "desde": 25.0,
+   "hasta": 26.0,
+   "texto": "cerdos / Perdidos",
+   "zona": "arriba"
+  },
+  {
+   "desde": 26.5,
+   "hasta": 26.5,
+   "texto": "cerdos / Perdidos / Claro",
+   "zona": "centro"
+  },
+  {
+   "desde": 27.0,
+   "hasta": 27.0,
+   "texto": "Cerdos / Perdidos / guey",
+   "zona": "centro"
+  },
+  {
+   "desde": 27.5,
+   "hasta": 27.5,
+   "texto": "cerdos / Perdidos / Pero",
+   "zona": "centro"
+  },
+  {
+   "desde": 28.0,
+   "hasta": 28.0,
+   "texto": "Cerdos / Perdidos / vayas",
+   "zona": "centro"
+  },
+  {
+   "desde": 28.5,
+   "hasta": 28.5,
+   "texto": "Cerdos / Perdidos / jugar",
+   "zona": "centro"
+  },
+  {
+   "desde": 29.0,
+   "hasta": 29.0,
+   "texto": "Cerdos / Perdidos / sus",
+   "zona": "centro"
+  },
+  {
+   "desde": 29.5,
+   "hasta": 29.5,
+   "texto": "Cerdos / Perdidos / sentimientos",
+   "zona": "centro"
+  },
+  {
+   "desde": 30.0,
+   "hasta": 30.0,
+   "texto": "Cerdos / Perdidos / guey",
+   "zona": "centro"
+  },
+  {
+   "desde": 30.5,
+   "hasta": 30.5,
+   "texto": "Cerdos / Perdidos",
+   "zona": "arriba"
+  },
+  {
+   "desde": 31.0,
+   "hasta": 31.0,
+   "texto": "Cerdos / Perdidos / Claro",
+   "zona": "centro"
+  },
+  {
+   "desde": 31.5,
+   "hasta": 31.5,
+   "texto": "Cerdos / Perdidos / no",
+   "zona": "centro"
+  },
+  {
+   "desde": 32.0,
+   "hasta": 32.0,
+   "texto": "Cerdos / Perdidos",
+   "zona": "arriba"
+  },
+  {
+   "desde": 32.5,
+   "hasta": 32.5,
+   "texto": "Cerdos / Perdidos / YO",
+   "zona": "centro"
+  },
+  {
+   "desde": 33.0,
+   "hasta": 33.0,
+   "texto": "Cerdos / Perdidos / le",
+   "zona": "centro"
+  },
+  {
+   "desde": 33.5,
+   "hasta": 33.5,
+   "texto": "cerdos / Perdidos / dano",
+   "zona": "centro"
+  },
+  {
+   "desde": 34.0,
+   "hasta": 34.0,
+   "texto": "Cerdos / Perdidos / guey",
+   "zona": "centro"
+  },
+  {
+   "desde": 34.5,
+   "hasta": 35.0,
+   "texto": "Cerdos / Perdidos",
+   "zona": "arriba"
+  },
+  {
+   "desde": 35.5,
+   "hasta": 35.5,
+   "texto": "cerdos / Perdidos / Sushi",
+   "zona": "centro"
+  },
+  {
+   "desde": 36.0,
+   "hasta": 36.0,
+   "texto": "cerdos / Perdidos / jamas",
+   "zona": "centro"
+  },
+  {
+   "desde": 36.5,
+   "hasta": 36.5,
+   "texto": "cerdos / Perdidos / Dijo",
+   "zona": "centro"
+  },
+  {
+   "desde": 37.0,
+   "hasta": 37.0,
+   "texto": "cerdos / Perdidos / tenia",
+   "zona": "centro"
+  },
+  {
+   "desde": 37.5,
+   "hasta": 37.5,
+   "texto": "cerdos / Perdidos / hermano",
+   "zona": "centro"
+  },
+  {
+   "desde": 38.0,
+   "hasta": 38.0,
+   "texto": "Cerdos / Perdidos / identico",
+   "zona": "centro"
+  },
+  {
+   "desde": 38.5,
+   "hasta": 38.5,
+   "texto": "cerdos / Perdidos / guey",
+   "zona": "centro"
+  },
+  {
+   "desde": 39.0,
+   "hasta": 39.0,
+   "texto": "cerdos / Perdidos",
+   "zona": "arriba"
+  },
+  {
+   "desde": 39.5,
+   "hasta": 39.5,
+   "texto": "cerdos / Perdidos / Quiero",
+   "zona": "centro"
+  },
+  {
+   "desde": 40.0,
+   "hasta": 40.0,
+   "texto": "Cerdos / Perdidos / mas",
+   "zona": "centro"
+  },
+  {
+   "desde": 40.5,
+   "hasta": 40.5,
+   "texto": "Cerdos / Perdidos / guay",
+   "zona": "centro"
+  },
+  {
+   "desde": 41.0,
+   "hasta": 41.0,
+   "texto": "Cerdos / Perdidos",
+   "zona": "arriba"
+  },
+  {
+   "desde": 41.5,
+   "hasta": 41.5,
+   "texto": "Cerdos / Perdidos / Claro",
+   "zona": "centro"
+  },
+  {
+   "desde": 42.0,
+   "hasta": 42.0,
+   "texto": "Cerdos / Perdidos / guey",
+   "zona": "centro"
+  },
+  {
+   "desde": 42.5,
+   "hasta": 43.0,
+   "texto": "Cerdos / Perdidos",
+   "zona": "arriba"
+  },
+  {
+   "desde": 43.5,
+   "hasta": 43.5,
+   "texto": "Cerdos / Perdidos / veremos",
+   "zona": "centro"
+  },
+  {
+   "desde": 44.0,
+   "hasta": 44.0,
+   "texto": "Cerdos / Perdidos / todas",
+   "zona": "centro"
+  },
+  {
+   "desde": 44.5,
+   "hasta": 44.5,
+   "texto": "Cerdos / Perdidos / noches",
+   "zona": "centro"
+  },
+  {
+   "desde": 45.0,
+   "hasta": 45.0,
+   "texto": "Cerdos / Perdidos / guey",
+   "zona": "centro"
+  },
+  {
+   "desde": 45.5,
+   "hasta": 45.5,
+   "texto": "Cerdos / Perdidos",
+   "zona": "arriba"
+  },
+  {
+   "desde": 46.0,
+   "hasta": 46.0,
+   "texto": "cerdos / Perdidos / opesed",
+   "zona": "centro"
+  },
+  {
+   "desde": 46.5,
+   "hasta": 46.5,
+   "texto": "cerdos / Perdidos / pocos",
+   "zona": "centro"
+  },
+  {
+   "desde": 47.0,
+   "hasta": 48.5,
+   "texto": "cerdos / Perdidos",
+   "zona": "arriba"
+  },
+  {
+   "desde": 49.0,
+   "hasta": 49.0,
+   "texto": "cerdos / Perdidos / siento",
+   "zona": "centro"
+  },
+  {
+   "desde": 49.5,
+   "hasta": 49.5,
+   "texto": "cerdos / Perdidos / te",
+   "zona": "centro"
+  },
+  {
+   "desde": 50.0,
+   "hasta": 50.0,
+   "texto": "cerdos / Perdidos / conozco",
+   "zona": "centro"
+  },
+  {
+   "desde": 50.5,
+   "hasta": 50.5,
+   "texto": "cerdos / Perdidos",
+   "zona": "arriba"
+  },
+  {
+   "desde": 51.0,
+   "hasta": 51.0,
+   "texto": "cerdos / Perdidos / guey",
+   "zona": "centro"
+  },
+  {
+   "desde": 51.5,
+   "hasta": 52.0,
+   "texto": "cerdos / Perdidos",
+   "zona": "arriba"
+  },
+  {
+   "desde": 52.5,
+   "hasta": 53.0,
+   "texto": "Cerdos / Perdidos / exactamente",
+   "zona": "centro"
+  },
+  {
+   "desde": 53.5,
+   "hasta": 53.5,
+   "texto": "cerdos / Perdidos / quieres",
+   "zona": "centro"
+  },
+  {
+   "desde": 54.0,
+   "hasta": 54.0,
+   "texto": "Cerdos / Perdidos / decir",
+   "zona": "centro"
+  },
+  {
+   "desde": 54.5,
+   "hasta": 55.5,
+   "texto": "Cerdos / Perdidos",
+   "zona": "arriba"
+  },
+  {
+   "desde": 56.0,
+   "hasta": 56.0,
+   "texto": "cerdos / Perdidos / tambien",
+   "zona": "centro"
+  },
+  {
+   "desde": 56.5,
+   "hasta": 56.5,
+   "texto": "cerdos / Perdidos / pasa",
+   "zona": "centro"
+  },
+  {
+   "desde": 57.0,
+   "hasta": 57.0,
+   "texto": "cerdos / Perdidos / mismo",
+   "zona": "centro"
+  },
+  {
+   "desde": 57.5,
+   "hasta": 57.5,
+   "texto": "cerdos / Perdidos / guey",
+   "zona": "centro"
+  },
+  {
+   "desde": 58.0,
+   "hasta": 58.0,
+   "texto": "cerdos / Perdidos / ES",
+   "zona": "centro"
+  },
+  {
+   "desde": 58.5,
+   "hasta": 58.5,
+   "texto": "cerdos / Perdidos / hermano",
+   "zona": "centro"
+  },
+  {
+   "desde": 59.0,
+   "hasta": 59.0,
+   "texto": "cerdos / Perdidos / sushi",
+   "zona": "centro"
+  },
+  {
+   "desde": 59.5,
+   "hasta": 59.5,
+   "texto": "cerdos / Perdidos / guey",
+   "zona": "centro"
+  },
+  {
+   "desde": 60.0,
+   "hasta": 60.0,
+   "texto": "cerdos / Perdidos / mi",
+   "zona": "centro"
+  },
+  {
+   "desde": 60.5,
+   "hasta": 60.5,
+   "texto": "cerdos / Perdidos / prometido",
+   "zona": "centro"
+  },
+  {
+   "desde": 61.0,
+   "hasta": 61.0,
+   "texto": "cerdos / Perdidos / guey",
+   "zona": "centro"
+  },
+  {
+   "desde": 61.5,
+   "hasta": 61.5,
+   "texto": "Cerdos / Perdidos",
+   "zona": "arriba"
+  },
+  {
+   "desde": 62.0,
+   "hasta": 62.0,
+   "texto": "cerdos / Perdidos / Estoy",
+   "zona": "centro"
+  },
+  {
+   "desde": 62.5,
+   "hasta": 62.5,
+   "texto": "Cerdos / Perdidos / feliz",
+   "zona": "centro"
+  },
+  {
+   "desde": 63.0,
+   "hasta": 63.0,
+   "texto": "Cerdos / Perdidos / guey",
+   "zona": "centro"
+  },
+  {
+   "desde": 63.5,
+   "hasta": 63.5,
+   "texto": "cerdos / Perdidos",
+   "zona": "arriba"
+  },
+  {
+   "desde": 64.0,
+   "hasta": 64.0,
+   "texto": "cerdos / Perdidos / Dios",
+   "zona": "centro"
+  },
+  {
+   "desde": 64.5,
+   "hasta": 64.5,
+   "texto": "cerdos / Perdidos / mio",
+   "zona": "centro"
+  },
+  {
+   "desde": 65.0,
+   "hasta": 65.0,
+   "texto": "cerdos / Perdidos / guey",
+   "zona": "centro"
+  },
+  {
+   "desde": 65.5,
+   "hasta": 65.5,
+   "texto": "cerdos / Perdidos / ES",
+   "zona": "centro"
+  },
+  {
+   "desde": 66.0,
+   "hasta": 66.0,
+   "texto": "cerdos / Perdidos / igualito",
+   "zona": "centro"
+  },
+  {
+   "desde": 66.5,
+   "hasta": 66.5,
+   "texto": "cerdos / Perdidos / sushi",
+   "zona": "centro"
+  },
+  {
+   "desde": 67.0,
+   "hasta": 67.0,
+   "texto": "cerdos / Perdidos / guey",
+   "zona": "centro"
+  },
+  {
+   "desde": 67.5,
+   "hasta": 67.5,
+   "texto": "cerdos / Perdidos / Esto",
+   "zona": "centro"
+  },
+  {
+   "desde": 68.0,
+   "hasta": 68.0,
+   "texto": "cerdos / Perdidos / muy",
+   "zona": "centro"
+  },
+  {
+   "desde": 68.5,
+   "hasta": 68.5,
+   "texto": "cerdos / Perdidos / raro",
+   "zona": "centro"
+  },
+  {
+   "desde": 69.0,
+   "hasta": 69.0,
+   "texto": "cerdos / Perdidos",
+   "zona": "arriba"
+  },
+  {
+   "desde": 69.5,
+   "hasta": 69.5,
+   "texto": "cerdos / Perdidos / Sushi",
+   "zona": "centro"
+  },
+  {
+   "desde": 70.0,
+   "hasta": 70.0,
+   "texto": "cerdos / Perdidos / Nunca",
+   "zona": "centro"
+  },
+  {
+   "desde": 70.5,
+   "hasta": 70.5,
+   "texto": "cerdos / Perdidos / un",
+   "zona": "centro"
+  },
+  {
+   "desde": 71.0,
+   "hasta": 71.0,
+   "texto": "cerdos / Perdidos / hermano",
+   "zona": "centro"
+  },
+  {
+   "desde": 71.5,
+   "hasta": 71.5,
+   "texto": "cerdos / Perdidos / gemelo",
+   "zona": "centro"
+  },
+  {
+   "desde": 72.0,
+   "hasta": 72.0,
+   "texto": "cerdos / Perdidos",
+   "zona": "arriba"
+  },
+  {
+   "desde": 72.5,
+   "hasta": 72.5,
+   "texto": "Cerdos / Perdidos / YO",
+   "zona": "centro"
+  },
+  {
+   "desde": 73.0,
+   "hasta": 73.0,
+   "texto": "Cerdos / Perdidos / tambien",
+   "zona": "centro"
+  },
+  {
+   "desde": 73.5,
+   "hasta": 73.5,
+   "texto": "Cerdos / Perdidos",
+   "zona": "arriba"
+  },
+  {
+   "desde": 74.0,
+   "hasta": 74.0,
+   "texto": "cerdos / Perdidos / guey",
+   "zona": "centro"
+  },
+  {
+   "desde": 74.5,
+   "hasta": 74.5,
+   "texto": "cerdos / Perdidos / Pero",
+   "zona": "centro"
+  },
+  {
+   "desde": 75.0,
+   "hasta": 75.0,
+   "texto": "Cerdos / Perdidos / hable",
+   "zona": "centro"
+  },
+  {
+   "desde": 75.5,
+   "hasta": 75.5,
+   "texto": "Cerdos / Perdidos / sus",
+   "zona": "centro"
+  },
+  {
+   "desde": 76.0,
+   "hasta": 76.0,
+   "texto": "Cerdos / Perdidos / guey",
+   "zona": "centro"
+  },
+  {
+   "desde": 76.5,
+   "hasta": 76.5,
+   "texto": "cerdos / Perdidos",
+   "zona": "arriba"
+  },
+  {
+   "desde": 77.0,
+   "hasta": 77.0,
+   "texto": "cerdos / Perdidos / si",
+   "zona": "centro"
+  },
+  {
+   "desde": 77.5,
+   "hasta": 77.5,
+   "texto": "cerdos / Perdidos / un",
+   "zona": "centro"
+  },
+  {
+   "desde": 78.0,
+   "hasta": 78.0,
+   "texto": "cerdos / Perdidos / gemelo",
+   "zona": "centro"
+  },
+  {
+   "desde": 78.5,
+   "hasta": 78.5,
+   "texto": "Cerdos / Perdidos / wey",
+   "zona": "centro"
+  },
+  {
+   "desde": 79.0,
+   "hasta": 79.0,
+   "texto": "cerdos / Perdidos / anb",
+   "zona": "centro"
+  },
+  {
+   "desde": 79.5,
+   "hasta": 79.5,
+   "texto": "cerdos / Perdidos / Ilego",
+   "zona": "centro"
+  },
+  {
+   "desde": 80.0,
+   "hasta": 80.0,
+   "texto": "cerdos / Perdidos / ciudad",
+   "zona": "centro"
+  },
+  {
+   "desde": 80.5,
+   "hasta": 80.5,
+   "texto": "Cerdos / Perdidos / Guay",
+   "zona": "centro"
+  },
+  {
+   "desde": 81.0,
+   "hasta": 81.0,
+   "texto": "Cerdos / Perdidos / Me",
+   "zona": "centro"
+  },
+  {
+   "desde": 81.5,
+   "hasta": 81.5,
+   "texto": "Cerdos / Perdidos / parece",
+   "zona": "centro"
+  },
+  {
+   "desde": 82.0,
+   "hasta": 82.5,
+   "texto": "cerdos / Perdidos / sospechoso",
+   "zona": "centro"
+  },
+  {
+   "desde": 83.0,
+   "hasta": 83.0,
+   "texto": "cerdos / Perdidos / ap",
+   "zona": "centro"
+  },
+  {
+   "desde": 83.5,
+   "hasta": 83.5,
+   "texto": "cerdos / Perdidos / amiga",
+   "zona": "centro"
+  },
+  {
+   "desde": 84.0,
+   "hasta": 84.0,
+   "texto": "cerdos / Perdidos / Voy",
+   "zona": "centro"
+  },
+  {
+   "desde": 84.5,
+   "hasta": 85.0,
+   "texto": "Cerdos / Perdidos / investigarlo",
+   "zona": "centro"
+  },
+  {
+   "desde": 85.5,
+   "hasta": 85.5,
+   "texto": "cerdos / Perdidos / guey",
+   "zona": "centro"
+  },
+  {
+   "desde": 86.0,
+   "hasta": 86.5,
+   "texto": "Cerdos / Perdidos / asegurarme",
+   "zona": "centro"
+  },
+  {
+   "desde": 87.0,
+   "hasta": 87.0,
+   "texto": "cerdos / Perdidos / no",
+   "zona": "centro"
+  },
+  {
+   "desde": 87.5,
+   "hasta": 87.5,
+   "texto": "cerdos / Perdidos / mujeriego",
+   "zona": "centro"
+  },
+  {
+   "desde": 88.0,
+   "hasta": 88.0,
+   "texto": "cerdos / Perdidos / guey",
+   "zona": "centro"
+  },
+  {
+   "desde": 88.5,
+   "hasta": 88.5,
+   "texto": "cerdos / Perdidos / quiero",
+   "zona": "centro"
+  },
+  {
+   "desde": 89.0,
+   "hasta": 89.0,
+   "texto": "cerdos / Perdidos / vuelva",
+   "zona": "centro"
+  },
+  {
+   "desde": 89.5,
+   "hasta": 89.5,
+   "texto": "Cerdos / Perdidos / sufrir",
+   "zona": "centro"
+  },
+  {
+   "desde": 90.0,
+   "hasta": 90.0,
+   "texto": "cerdos / Perdidos / guey",
+   "zona": "centro"
+  },
+  {
+   "desde": 90.5,
+   "hasta": 90.5,
+   "texto": "cerdos / Perdidos / Dale",
+   "zona": "centro"
+  },
+  {
+   "desde": 91.0,
+   "hasta": 91.0,
+   "texto": "cerdos / Perdidos / Suscribete / suscribete",
+   "zona": "centro"
+  },
+  {
+   "desde": 91.5,
+   "hasta": 91.5,
+   "texto": "cerdos / Perdidos / Suscribete / &Por",
+   "zona": "centro"
+  },
+  {
+   "desde": 92.0,
+   "hasta": 92.0,
+   "texto": "cerdos / Perdidos / diablos",
+   "zona": "centro"
+  },
+  {
+   "desde": 92.5,
+   "hasta": 92.5,
+   "texto": "cerdos / Perdidos / hice",
+   "zona": "centro"
+  },
+  {
+   "desde": 93.0,
+   "hasta": 93.0,
+   "texto": "cerdos / Perdidos / esto",
+   "zona": "centro"
+  },
+  {
+   "desde": 93.5,
+   "hasta": 93.5,
+   "texto": "cerdos / Perdidos / guey",
+   "zona": "centro"
+  },
+  {
+   "desde": 94.0,
+   "hasta": 94.0,
+   "texto": "cerdos / Perdidos / si",
+   "zona": "centro"
+  },
+  {
+   "desde": 94.5,
+   "hasta": 94.5,
+   "texto": "cerdos / Perdidos / mejor",
+   "zona": "centro"
+  },
+  {
+   "desde": 95.0,
+   "hasta": 95.5,
+   "texto": "cerdos / Perdidos / descubre",
+   "zona": "centro"
+  },
+  {
+   "desde": 96.0,
+   "hasta": 96.0,
+   "texto": "cerdos / Perdidos / soy",
+   "zona": "centro"
+  },
+  {
+   "desde": 96.5,
+   "hasta": 96.5,
+   "texto": "cerdos / Perdidos / Suso",
+   "zona": "centro"
+  },
+  {
+   "desde": 97.0,
+   "hasta": 97.5,
+   "texto": "cerdos / Perdidos",
+   "zona": "arriba"
+  },
+  {
+   "desde": 98.0,
+   "hasta": 99.5,
+   "texto": "cerdos / Perdidos / saludosparaestecerdo / ~kingerrants~ / tempranisimoybronuncadejesdehacer / novelasss / 17h Responder",
+   "zona": "centro"
+  }
+ ],
+ "primer_texto_s": 0.0,
+ "texto_gancho": "cerdos / Perdidos / enamore | cerdos / Perdidos / de | cerdos / Perdidos / mejor | cerdos / Perdidos / amiga | cerdos / Perdidos / gay | Cerdos / Perdidos",
+ "palabras_texto_gancho": 17,
+ "pct_tiempo_con_texto": 100,
+ "habla": {
+  "hay_voz": true,
+  "primera_palabra_s": 0.43,
+  "palabras": 243,
+  "palabras_por_seg": 2.43,
+  "palabras_por_seg_hablando": 2.53,
+  "palabras_primeros_3s": 6,
+  "frase_primeros_3s": "de mi mejor amiga wey me"
+ },
+ "volumen": {
+  "integrado_lufs": -17.5,
+  "por_segundo": [
+   -47.9,
+   -18.2,
+   -22.6,
+   -18.6,
+   -16.8,
+   -17.5,
+   -32.1,
+   -16.7,
+   -25.3,
+   -17.5,
+   -16.9,
+   -18.5,
+   -29.3,
+   -19.2,
+   -17.9,
+   -19.9,
+   -20.8,
+   -14.8,
+   -18.4,
+   -21.5,
+   -22.5,
+   -17.7,
+   -17.2,
+   -18.3,
+   -17.2,
+   -19.4,
+   -20.4,
+   -19.1,
+   -17.9,
+   -19.4,
+   -22.9,
+   -18.0,
+   -30.0,
+   -15.8,
+   -24.5,
+   -32.9,
+   -17.0,
+   -17.3,
+   -20.7,
+   -27.9,
+   -18.4,
+   -22.0,
+   -20.6,
+   -19.9,
+   -16.0,
+   -17.5,
+   -17.1,
+   -20.6,
+   -25.4,
+   -17.3,
+   -17.6,
+   -25.1,
+   -28.1,
+   -17.3,
+   -17.1,
+   -24.3,
+   -17.1,
+   -14.7,
+   -16.5,
+   -19.3,
+   -18.7,
+   -25.6,
+   -17.4,
+   -22.0,
+   -18.6,
+   -18.5,
+   -17.0,
+   -18.4,
+   -16.7,
+   -22.5,
+   -17.1,
+   -16.9,
+   -23.7,
+   -16.5,
+   -20.4,
+   -16.6,
+   -17.2,
+   -16.6,
+   -18.1,
+   -19.2,
+   -18.0,
+   -22.5,
+   -17.4,
+   -17.5,
+   -17.2,
+   -18.1,
+   -18.0,
+   -18.5,
+   -18.0,
+   -18.3,
+   -17.7,
+   -17.8,
+   -16.5,
+   -19.1,
+   -18.5,
+   -16.5,
+   -16.8,
+   -27.2,
+   -16.5,
+   -24.3
+  ],
+  "silencios": [
+   {
+    "desde": 32.1,
+    "hasta": 32.7
+   },
+   {
+    "desde": 97.0,
+    "hasta": 97.4
+   }
+  ]
+ }
+}

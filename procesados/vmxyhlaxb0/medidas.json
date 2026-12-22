@@ -1,0 +1,1407 @@
+{
+ "cortes": [
+  5.63,
+  107.28,
+  110.45,
+  113.22,
+  115.12
+ ],
+ "n_cortes": 5,
+ "primer_corte_s": 5.63,
+ "cortes_por_10s": 0.42,
+ "plano_medio_s": 19.67,
+ "plano_mas_largo_s": 101.65,
+ "texto_pantalla": [
+  {
+   "desde": 0.5,
+   "hasta": 0.5,
+   "texto": "que",
+   "zona": "abajo"
+  },
+  {
+   "desde": 1.0,
+   "hasta": 1.0,
+   "texto": "crucero",
+   "zona": "abajo"
+  },
+  {
+   "desde": 1.5,
+   "hasta": 1.5,
+   "texto": "38-dias / de",
+   "zona": "centro"
+  },
+  {
+   "desde": 2.0,
+   "hasta": 2.0,
+   "texto": "99-dias",
+   "zona": "arriba"
+  },
+  {
+   "desde": 2.5,
+   "hasta": 2.5,
+   "texto": "129-dias / 129",
+   "zona": "centro"
+  },
+  {
+   "desde": 3.0,
+   "hasta": 3.5,
+   "texto": "129-dias / alrededor",
+   "zona": "centro"
+  },
+  {
+   "desde": 4.0,
+   "hasta": 4.0,
+   "texto": "mundo",
+   "zona": "abajo"
+  },
+  {
+   "desde": 4.5,
+   "hasta": 4.5,
+   "texto": "213S / por",
+   "zona": "centro"
+  },
+  {
+   "desde": 5.0,
+   "hasta": 5.0,
+   "texto": "7.342S / $15.000",
+   "zona": "centro"
+  },
+  {
+   "desde": 5.5,
+   "hasta": 5.5,
+   "texto": "$15.000",
+   "zona": "abajo"
+  },
+  {
+   "desde": 6.0,
+   "hasta": 6.0,
+   "texto": "15",
+   "zona": "arriba"
+  },
+  {
+   "desde": 7.0,
+   "hasta": 7.0,
+   "texto": "viaje",
+   "zona": "abajo"
+  },
+  {
+   "desde": 7.5,
+   "hasta": 7.5,
+   "texto": "Barcelona / comienza",
+   "zona": "centro"
+  },
+  {
+   "desde": 8.0,
+   "hasta": 8.0,
+   "texto": "Barcelona / Barcelona",
+   "zona": "centro"
+  },
+  {
+   "desde": 8.5,
+   "hasta": 8.5,
+   "texto": "Barcelona",
+   "zona": "arriba"
+  },
+  {
+   "desde": 9.0,
+   "hasta": 9.0,
+   "texto": "Barcelona / se",
+   "zona": "centro"
+  },
+  {
+   "desde": 9.5,
+   "hasta": 9.5,
+   "texto": "Barcelona / dirige",
+   "zona": "centro"
+  },
+  {
+   "desde": 10.0,
+   "hasta": 10.0,
+   "texto": "Barcelona / oeste",
+   "zona": "centro"
+  },
+  {
+   "desde": 10.5,
+   "hasta": 10.5,
+   "texto": "Barcelona / para",
+   "zona": "centro"
+  },
+  {
+   "desde": 11.0,
+   "hasta": 11.5,
+   "texto": "Barcelona / Casablanca / Casablanca",
+   "zona": "centro"
+  },
+  {
+   "desde": 12.0,
+   "hasta": 12.0,
+   "texto": "Barcelona / Casablanca",
+   "zona": "centro"
+  },
+  {
+   "desde": 12.5,
+   "hasta": 12.5,
+   "texto": "Barcelona / Casablanca / siguiente",
+   "zona": "centro"
+  },
+  {
+   "desde": 13.0,
+   "hasta": 13.0,
+   "texto": "Barcel / Casablanca / parada",
+   "zona": "centro"
+  },
+  {
+   "desde": 13.5,
+   "hasta": 13.5,
+   "texto": "Casablanca / Lisboa",
+   "zona": "centro"
+  },
+  {
+   "desde": 14.0,
+   "hasta": 14.0,
+   "texto": "Lisboa / Casablanca / Lisboa",
+   "zona": "centro"
+  },
+  {
+   "desde": 14.5,
+   "hasta": 14.5,
+   "texto": "Lisboa / Casablanca / Portugal",
+   "zona": "centro"
+  },
+  {
+   "desde": 15.0,
+   "hasta": 15.0,
+   "texto": "Lisboa / Casablanca",
+   "zona": "centro"
+  },
+  {
+   "desde": 15.5,
+   "hasta": 15.5,
+   "texto": "Lisboa / Casablanca / despues",
+   "zona": "centro"
+  },
+  {
+   "desde": 16.0,
+   "hasta": 16.0,
+   "texto": "Lisboa / Cas / continua",
+   "zona": "centro"
+  },
+  {
+   "desde": 16.5,
+   "hasta": 16.5,
+   "texto": "hasta",
+   "zona": "abajo"
+  },
+  {
+   "desde": 17.0,
+   "hasta": 17.0,
+   "texto": "Azores / Azores",
+   "zona": "centro"
+  },
+  {
+   "desde": 17.5,
+   "hasta": 18.0,
+   "texto": "Azores",
+   "zona": "centro"
+  },
+  {
+   "desde": 18.5,
+   "hasta": 18.5,
+   "texto": "Azores / cruza",
+   "zona": "centro"
+  },
+  {
+   "desde": 19.0,
+   "hasta": 19.0,
+   "texto": "Atlantico",
+   "zona": "abajo"
+  },
+  {
+   "desde": 19.5,
+   "hasta": 19.5,
+   "texto": "llegar",
+   "zona": "abajo"
+  },
+  {
+   "desde": 20.0,
+   "hasta": 20.0,
+   "texto": "isla",
+   "zona": "abajo"
+  },
+  {
+   "desde": 20.5,
+   "hasta": 21.0,
+   "texto": "Bermudas / Bermudas",
+   "zona": "centro"
+  },
+  {
+   "desde": 21.5,
+   "hasta": 21.5,
+   "texto": "Bermudas",
+   "zona": "centro"
+  },
+  {
+   "desde": 22.0,
+   "hasta": 22.0,
+   "texto": "Bermudas / ciudad",
+   "zona": "centro"
+  },
+  {
+   "desde": 22.5,
+   "hasta": 22.5,
+   "texto": "Be / costera",
+   "zona": "centro"
+  },
+  {
+   "desde": 23.0,
+   "hasta": 23.0,
+   "texto": "Miami / Miami",
+   "zona": "centro"
+  },
+  {
+   "desde": 23.5,
+   "hasta": 23.5,
+   "texto": "Miami",
+   "zona": "centro"
+  },
+  {
+   "desde": 24.0,
+   "hasta": 24.0,
+   "texto": "Miami / el",
+   "zona": "centro"
+  },
+  {
+   "desde": 24.5,
+   "hasta": 24.5,
+   "texto": "Miami / crucero",
+   "zona": "centro"
+  },
+  {
+   "desde": 25.0,
+   "hasta": 25.0,
+   "texto": "Miami",
+   "zona": "arriba"
+  },
+  {
+   "desde": 25.5,
+   "hasta": 25.5,
+   "texto": "Miami / navegando",
+   "zona": "centro"
+  },
+  {
+   "desde": 26.0,
+   "hasta": 26.0,
+   "texto": "Be / Miami / hasta",
+   "zona": "arriba"
+  },
+  {
+   "desde": 26.5,
+   "hasta": 26.5,
+   "texto": "Miami Be / isla",
+   "zona": "centro"
+  },
+  {
+   "desde": 27.0,
+   "hasta": 27.0,
+   "texto": "Puerto Rico / Puerto Rico",
+   "zona": "centro"
+  },
+  {
+   "desde": 27.5,
+   "hasta": 27.5,
+   "texto": "Puerto Rico / Curazao",
+   "zona": "centro"
+  },
+  {
+   "desde": 28.0,
+   "hasta": 28.0,
+   "texto": "Puerto Rico / Curazao / Curazao",
+   "zona": "centro"
+  },
+  {
+   "desde": 28.5,
+   "hasta": 28.5,
+   "texto": "Puerto Rico / Curazao",
+   "zona": "centro"
+  },
+  {
+   "desde": 29.0,
+   "hasta": 29.0,
+   "texto": "Puerto Rico / Curazao / viaje",
+   "zona": "centro"
+  },
+  {
+   "desde": 29.5,
+   "hasta": 29.5,
+   "texto": "Puerto R / Curazao / atraviesa",
+   "zona": "centro"
+  },
+  {
+   "desde": 30.0,
+   "hasta": 30.0,
+   "texto": "Curaz / Panama / canal de Panama",
+   "zona": "centro"
+  },
+  {
+   "desde": 30.5,
+   "hasta": 30.5,
+   "texto": "Panama / canal de Panama",
+   "zona": "centro"
+  },
+  {
+   "desde": 31.0,
+   "hasta": 31.5,
+   "texto": "Panama",
+   "zona": "centro"
+  },
+  {
+   "desde": 32.0,
+   "hasta": 32.0,
+   "texto": "Panama / llega",
+   "zona": "centro"
+  },
+  {
+   "desde": 32.5,
+   "hasta": 32.5,
+   "texto": "eweued / sucesivamente",
+   "zona": "centro"
+  },
+  {
+   "desde": 33.0,
+   "hasta": 33.0,
+   "texto": "Panama / sucesivamente",
+   "zona": "centro"
+  },
+  {
+   "desde": 33.5,
+   "hasta": 33.5,
+   "texto": "Panama / Manta",
+   "zona": "centro"
+  },
+  {
+   "desde": 34.0,
+   "hasta": 34.0,
+   "texto": "Panama / Manta / Manta",
+   "zona": "centro"
+  },
+  {
+   "desde": 34.5,
+   "hasta": 34.5,
+   "texto": "Cur / Panama / Manta / Peru / Peru",
+   "zona": "arriba"
+  },
+  {
+   "desde": 35.0,
+   "hasta": 35.0,
+   "texto": "Curazao / eweued / Manta / Peru / Chile / Chile",
+   "zona": "centro"
+  },
+  {
+   "desde": 35.5,
+   "hasta": 35.5,
+   "texto": "Puerto Rlco / Curazao / Panama / Manta / Peru / Chile",
+   "zona": "arriba"
+  },
+  {
+   "desde": 36.0,
+   "hasta": 36.0,
+   "texto": "Curazao / Panama / Manta / Peru / Chile / incluso",
+   "zona": "arriba"
+  },
+  {
+   "desde": 36.5,
+   "hasta": 36.5,
+   "texto": "Manta / Peru / Chile",
+   "zona": "centro"
+  },
+  {
+   "desde": 37.0,
+   "hasta": 37.0,
+   "texto": "Manta / isla de Pascua / legendaria",
+   "zona": "centro"
+  },
+  {
+   "desde": 37.5,
+   "hasta": 38.5,
+   "texto": "isla de Pascua / isla de Pascua",
+   "zona": "centro"
+  },
+  {
+   "desde": 39.0,
+   "hasta": 39.0,
+   "texto": "isla de Pascua / cruzaras",
+   "zona": "centro"
+  },
+  {
+   "desde": 39.5,
+   "hasta": 39.5,
+   "texto": "isla de Pascua",
+   "zona": "centro"
+  },
+  {
+   "desde": 40.0,
+   "hasta": 40.0,
+   "texto": "isla de Pascua / oceano Pacifico",
+   "zona": "centro"
+  },
+  {
+   "desde": 40.5,
+   "hasta": 40.5,
+   "texto": "isla de / oceano Pacifico",
+   "zona": "centro"
+  },
+  {
+   "desde": 41.5,
+   "hasta": 41.5,
+   "texto": "Pitcairn / de",
+   "zona": "centro"
+  },
+  {
+   "desde": 42.0,
+   "hasta": 42.5,
+   "texto": "Pitcairn / Pitcairn",
+   "zona": "centro"
+  },
+  {
+   "desde": 43.0,
+   "hasta": 43.0,
+   "texto": "Pitcairn",
+   "zona": "centro"
+  },
+  {
+   "desde": 43.5,
+   "hasta": 43.5,
+   "texto": "Pitcairn / despues",
+   "zona": "centro"
+  },
+  {
+   "desde": 44.0,
+   "hasta": 44.0,
+   "texto": "Pi / la",
+   "zona": "centro"
+  },
+  {
+   "desde": 44.5,
+   "hasta": 45.0,
+   "texto": "Polinesia Francesa / Polinesia Francesa",
+   "zona": "centro"
+  },
+  {
+   "desde": 45.5,
+   "hasta": 46.0,
+   "texto": "Polinesia Francesa",
+   "zona": "arriba"
+  },
+  {
+   "desde": 46.5,
+   "hasta": 46.5,
+   "texto": "Polinesia Francesa / luego",
+   "zona": "centro"
+  },
+  {
+   "desde": 47.0,
+   "hasta": 47.0,
+   "texto": "Polinesia Francesa / paises",
+   "zona": "centro"
+  },
+  {
+   "desde": 47.5,
+   "hasta": 47.5,
+   "texto": "Polinesia Fr / insulares",
+   "zona": "centro"
+  },
+  {
+   "desde": 48.0,
+   "hasta": 48.0,
+   "texto": "Polin / insulares",
+   "zona": "centro"
+  },
+  {
+   "desde": 48.5,
+   "hasta": 48.5,
+   "texto": "Samoa / Samoa",
+   "zona": "centro"
+  },
+  {
+   "desde": 49.0,
+   "hasta": 49.0,
+   "texto": "Samoa / Tonga",
+   "zona": "centro"
+  },
+  {
+   "desde": 49.5,
+   "hasta": 50.0,
+   "texto": "Samoa / Tonga / Tonga",
+   "zona": "centro"
+  },
+  {
+   "desde": 50.5,
+   "hasta": 50.5,
+   "texto": "Samoa / Tonga / capital",
+   "zona": "centro"
+  },
+  {
+   "desde": 51.0,
+   "hasta": 51.0,
+   "texto": "Samoa / Tonga / Wellington / Wellington",
+   "zona": "centro"
+  },
+  {
+   "desde": 51.5,
+   "hasta": 51.5,
+   "texto": "Samoa / Tonga / Weilingtorr Wellington",
+   "zona": "centro"
+  },
+  {
+   "desde": 52.0,
+   "hasta": 52.0,
+   "texto": "Samoa / Tonga / Wellington / Nueva Zelanda",
+   "zona": "centro"
+  },
+  {
+   "desde": 52.5,
+   "hasta": 52.5,
+   "texto": "Tonga / Wellington / NuevaZelanda",
+   "zona": "centro"
+  },
+  {
+   "desde": 53.0,
+   "hasta": 53.0,
+   "texto": "Tonga / Wellington",
+   "zona": "arriba"
+  },
+  {
+   "desde": 53.5,
+   "hasta": 53.5,
+   "texto": "Tonga / Wellington / destino",
+   "zona": "centro"
+  },
+  {
+   "desde": 54.0,
+   "hasta": 54.5,
+   "texto": "Tonga / Wellington",
+   "zona": "arriba"
+  },
+  {
+   "desde": 55.0,
+   "hasta": 55.0,
+   "texto": "To / Wellington / despues",
+   "zona": "centro"
+  },
+  {
+   "desde": 55.5,
+   "hasta": 55.5,
+   "texto": "Sidney / Wel / Sidney",
+   "zona": "centro"
+  },
+  {
+   "desde": 56.0,
+   "hasta": 56.0,
+   "texto": "Sidney / Australia",
+   "zona": "centro"
+  },
+  {
+   "desde": 56.5,
+   "hasta": 57.0,
+   "texto": "Sidney",
+   "zona": "centro"
+  },
+  {
+   "desde": 57.5,
+   "hasta": 57.5,
+   "texto": "Sidney / se",
+   "zona": "centro"
+  },
+  {
+   "desde": 58.0,
+   "hasta": 58.0,
+   "texto": "Sidney / hacia",
+   "zona": "abajo"
+  },
+  {
+   "desde": 58.5,
+   "hasta": 58.5,
+   "texto": "norte / Sidney",
+   "zona": "abajo"
+  },
+  {
+   "desde": 59.0,
+   "hasta": 59.0,
+   "texto": "llegar / Sidney",
+   "zona": "abajo"
+  },
+  {
+   "desde": 59.5,
+   "hasta": 59.5,
+   "texto": "Tokio / Tokio",
+   "zona": "centro"
+  },
+  {
+   "desde": 60.0,
+   "hasta": 60.0,
+   "texto": "Tokio / Japon",
+   "zona": "centro"
+  },
+  {
+   "desde": 60.5,
+   "hasta": 60.5,
+   "texto": "Tokio",
+   "zona": "arriba"
+  },
+  {
+   "desde": 61.0,
+   "hasta": 61.0,
+   "texto": "Tokio / luego",
+   "zona": "centro"
+  },
+  {
+   "desde": 61.5,
+   "hasta": 61.5,
+   "texto": "Tokio / pasas",
+   "zona": "centro"
+  },
+  {
+   "desde": 62.0,
+   "hasta": 62.5,
+   "texto": "Tokio / Shanghai / Shanghai",
+   "zona": "centro"
+  },
+  {
+   "desde": 63.0,
+   "hasta": 63.0,
+   "texto": "Tokio / Shanghai / China",
+   "zona": "centro"
+  },
+  {
+   "desde": 63.5,
+   "hasta": 63.5,
+   "texto": "Tokio / Shanghai",
+   "zona": "arriba"
+  },
+  {
+   "desde": 64.0,
+   "hasta": 64.0,
+   "texto": "Tokio / Shanghai / despues",
+   "zona": "centro"
+  },
+  {
+   "desde": 64.5,
+   "hasta": 64.5,
+   "texto": "Tokic / Shanghai / Hong Kong / Hong Kong",
+   "zona": "centro"
+  },
+  {
+   "desde": 65.0,
+   "hasta": 65.0,
+   "texto": "Toki / Shanghai / Hong Kong",
+   "zona": "arriba"
+  },
+  {
+   "desde": 65.5,
+   "hasta": 65.5,
+   "texto": "Shanghai / Hong Kong / baja",
+   "zona": "centro"
+  },
+  {
+   "desde": 66.0,
+   "hasta": 66.0,
+   "texto": "Shanghai / Hong Kong / hacia",
+   "zona": "centro"
+  },
+  {
+   "desde": 66.5,
+   "hasta": 66.5,
+   "texto": "Shanghai / Hong Kong / sur",
+   "zona": "centro"
+  },
+  {
+   "desde": 67.0,
+   "hasta": 67.0,
+   "texto": "sh / Hong Kong / Vietnam",
+   "zona": "arriba"
+  },
+  {
+   "desde": 67.5,
+   "hasta": 67.5,
+   "texto": "Hong Kong / Vietnam / Vietnam",
+   "zona": "centro"
+  },
+  {
+   "desde": 68.0,
+   "hasta": 68.0,
+   "texto": "Hong Kong / Vietnam",
+   "zona": "centro"
+  },
+  {
+   "desde": 68.5,
+   "hasta": 68.5,
+   "texto": "Hong Kong / Vietnam / luego",
+   "zona": "centro"
+  },
+  {
+   "desde": 69.0,
+   "hasta": 69.0,
+   "texto": "Hong Kong / vietnam / recorre",
+   "zona": "centro"
+  },
+  {
+   "desde": 69.5,
+   "hasta": 69.5,
+   "texto": "Hong Kong / vietnam / mar",
+   "zona": "centro"
+  },
+  {
+   "desde": 70.0,
+   "hasta": 70.0,
+   "texto": "Hong Kc / Vietnam / China",
+   "zona": "centro"
+  },
+  {
+   "desde": 70.5,
+   "hasta": 70.5,
+   "texto": "vietnam / meridional",
+   "zona": "centro"
+  },
+  {
+   "desde": 71.0,
+   "hasta": 71.0,
+   "texto": "Vietnam",
+   "zona": "arriba"
+  },
+  {
+   "desde": 71.5,
+   "hasta": 71.5,
+   "texto": "hacer",
+   "zona": "abajo"
+  },
+  {
+   "desde": 72.0,
+   "hasta": 72.0,
+   "texto": "Singapur / parada",
+   "zona": "centro"
+  },
+  {
+   "desde": 72.5,
+   "hasta": 72.5,
+   "texto": "singapur / singapur",
+   "zona": "centro"
+  },
+  {
+   "desde": 73.0,
+   "hasta": 73.5,
+   "texto": "singapur",
+   "zona": "centro"
+  },
+  {
+   "desde": 74.0,
+   "hasta": 74.0,
+   "texto": "Singapur / crucero",
+   "zona": "centro"
+  },
+  {
+   "desde": 74.5,
+   "hasta": 74.5,
+   "texto": "singapur / cruza",
+   "zona": "centro"
+  },
+  {
+   "desde": 75.0,
+   "hasta": 76.0,
+   "texto": "océano indico",
+   "zona": "abajo"
+  },
+  {
+   "desde": 76.5,
+   "hasta": 76.5,
+   "texto": "llegar",
+   "zona": "abajo"
+  },
+  {
+   "desde": 77.0,
+   "hasta": 77.0,
+   "texto": "Sri Lanka / Sri Lanka",
+   "zona": "centro"
+  },
+  {
+   "desde": 77.5,
+   "hasta": 77.5,
+   "texto": "Sri Lanka / Maldives / Sri Lanka",
+   "zona": "centro"
+  },
+  {
+   "desde": 78.0,
+   "hasta": 78.0,
+   "texto": "Sri Lanka / Maldives / Maldivas",
+   "zona": "centro"
+  },
+  {
+   "desde": 78.5,
+   "hasta": 79.0,
+   "texto": "Sri Lanka / Maldives",
+   "zona": "centro"
+  },
+  {
+   "desde": 79.5,
+   "hasta": 79.5,
+   "texto": "Sri Lank / Maldives / continua",
+   "zona": "centro"
+  },
+  {
+   "desde": 80.0,
+   "hasta": 80.0,
+   "texto": "Maldives / oeste",
+   "zona": "centro"
+  },
+  {
+   "desde": 80.5,
+   "hasta": 80.5,
+   "texto": "para",
+   "zona": "abajo"
+  },
+  {
+   "desde": 81.0,
+   "hasta": 81.0,
+   "texto": "al",
+   "zona": "abajo"
+  },
+  {
+   "desde": 81.5,
+   "hasta": 81.5,
+   "texto": "Aden / de",
+   "zona": "centro"
+  },
+  {
+   "desde": 82.0,
+   "hasta": 82.0,
+   "texto": "Aden / Aden",
+   "zona": "centro"
+  },
+  {
+   "desde": 82.5,
+   "hasta": 82.5,
+   "texto": "Aden / Yemen",
+   "zona": "centro"
+  },
+  {
+   "desde": 83.0,
+   "hasta": 83.0,
+   "texto": "Aden",
+   "zona": "centro"
+  },
+  {
+   "desde": 83.5,
+   "hasta": 83.5,
+   "texto": "Aden / despues",
+   "zona": "centro"
+  },
+  {
+   "desde": 84.0,
+   "hasta": 84.0,
+   "texto": "Aden",
+   "zona": "centro"
+  },
+  {
+   "desde": 84.5,
+   "hasta": 84.5,
+   "texto": "Yeda / Aden / Yeda",
+   "zona": "centro"
+  },
+  {
+   "desde": 85.0,
+   "hasta": 85.0,
+   "texto": "Yeda / Arabia Saudita Aden",
+   "zona": "centro"
+  },
+  {
+   "desde": 85.5,
+   "hasta": 85.5,
+   "texto": "Yeda / Arabia Saudita / Aden",
+   "zona": "centro"
+  },
+  {
+   "desde": 86.0,
+   "hasta": 86.0,
+   "texto": "Yeda / Aden",
+   "zona": "centro"
+  },
+  {
+   "desde": 86.5,
+   "hasta": 87.0,
+   "texto": "Yeda / crucero",
+   "zona": "centro"
+  },
+  {
+   "desde": 87.5,
+   "hasta": 87.5,
+   "texto": "Suez / atraviesa",
+   "zona": "centro"
+  },
+  {
+   "desde": 88.0,
+   "hasta": 88.0,
+   "texto": "Suez",
+   "zona": "centro"
+  },
+  {
+   "desde": 88.5,
+   "hasta": 88.5,
+   "texto": "Suez / Suez",
+   "zona": "centro"
+  },
+  {
+   "desde": 89.0,
+   "hasta": 89.0,
+   "texto": "Suez / dirigirse",
+   "zona": "centro"
+  },
+  {
+   "desde": 89.5,
+   "hasta": 89.5,
+   "texto": "Suez",
+   "zona": "centro"
+  },
+  {
+   "desde": 90.0,
+   "hasta": 90.0,
+   "texto": "Suez / mitica",
+   "zona": "centro"
+  },
+  {
+   "desde": 90.5,
+   "hasta": 90.5,
+   "texto": "Atenas / de",
+   "zona": "centro"
+  },
+  {
+   "desde": 91.0,
+   "hasta": 91.0,
+   "texto": "Atenas / Atenas",
+   "zona": "centro"
+  },
+  {
+   "desde": 91.5,
+   "hasta": 91.5,
+   "texto": "Atenas",
+   "zona": "centro"
+  },
+  {
+   "desde": 92.0,
+   "hasta": 92.0,
+   "texto": "Atenas / continua",
+   "zona": "centro"
+  },
+  {
+   "desde": 92.5,
+   "hasta": 92.5,
+   "texto": "Atenas / hasta",
+   "zona": "centro"
+  },
+  {
+   "desde": 93.0,
+   "hasta": 93.0,
+   "texto": "Atenas / ciudad",
+   "zona": "centro"
+  },
+  {
+   "desde": 93.5,
+   "hasta": 94.0,
+   "texto": "Napoles / Napoles",
+   "zona": "centro"
+  },
+  {
+   "desde": 94.5,
+   "hasta": 95.0,
+   "texto": "Napoles / Italia",
+   "zona": "centro"
+  },
+  {
+   "desde": 95.5,
+   "hasta": 95.5,
+   "texto": "Napoles / Marsella",
+   "zona": "centro"
+  },
+  {
+   "desde": 96.0,
+   "hasta": 96.0,
+   "texto": "Napoles",
+   "zona": "arriba"
+  },
+  {
+   "desde": 96.5,
+   "hasta": 96.5,
+   "texto": "Napoles / precisamente",
+   "zona": "centro"
+  },
+  {
+   "desde": 97.0,
+   "hasta": 97.0,
+   "texto": "Napoles",
+   "zona": "centro"
+  },
+  {
+   "desde": 97.5,
+   "hasta": 97.5,
+   "texto": "Napoles / penultima",
+   "zona": "centro"
+  },
+  {
+   "desde": 98.0,
+   "hasta": 98.0,
+   "texto": "Nap / parada",
+   "zona": "centro"
+  },
+  {
+   "desde": 98.5,
+   "hasta": 98.5,
+   "texto": "antes",
+   "zona": "abajo"
+  },
+  {
+   "desde": 99.0,
+   "hasta": 99.0,
+   "texto": "dirigirse",
+   "zona": "abajo"
+  },
+  {
+   "desde": 99.5,
+   "hasta": 99.5,
+   "texto": "Marsella / dirigirse",
+   "zona": "centro"
+  },
+  {
+   "desde": 100.0,
+   "hasta": 100.0,
+   "texto": "Marsella / al",
+   "zona": "centro"
+  },
+  {
+   "desde": 100.5,
+   "hasta": 100.5,
+   "texto": "Marsella / llegada",
+   "zona": "centro"
+  },
+  {
+   "desde": 101.0,
+   "hasta": 101.0,
+   "texto": "Marsella",
+   "zona": "arriba"
+  },
+  {
+   "desde": 101.5,
+   "hasta": 101.5,
+   "texto": "Marsella / que",
+   "zona": "centro"
+  },
+  {
+   "desde": 102.0,
+   "hasta": 102.0,
+   "texto": "Marsella / es",
+   "zona": "centro"
+  },
+  {
+   "desde": 102.5,
+   "hasta": 102.5,
+   "texto": "Marsella / lugar",
+   "zona": "centro"
+  },
+  {
+   "desde": 103.0,
+   "hasta": 103.5,
+   "texto": "Marsella / comenzo",
+   "zona": "centro"
+  },
+  {
+   "desde": 104.0,
+   "hasta": 104.0,
+   "texto": "Marsella / Barcelona / Barcelona",
+   "zona": "centro"
+  },
+  {
+   "desde": 104.5,
+   "hasta": 104.5,
+   "texto": "Marsella / Barcelona",
+   "zona": "centro"
+  },
+  {
+   "desde": 105.5,
+   "hasta": 105.5,
+   "texto": "imagina",
+   "zona": "abajo"
+  },
+  {
+   "desde": 106.0,
+   "hasta": 106.0,
+   "texto": "que",
+   "zona": "abajo"
+  },
+  {
+   "desde": 106.5,
+   "hasta": 106.5,
+   "texto": "al",
+   "zona": "abajo"
+  },
+  {
+   "desde": 107.0,
+   "hasta": 107.0,
+   "texto": "barco",
+   "zona": "abajo"
+  },
+  {
+   "desde": 107.5,
+   "hasta": 107.5,
+   "texto": "LHARAAAA / dejas",
+   "zona": "centro"
+  },
+  {
+   "desde": 108.0,
+   "hasta": 108.0,
+   "texto": "FARERAAAAI",
+   "zona": "centro"
+  },
+  {
+   "desde": 108.5,
+   "hasta": 108.5,
+   "texto": "HARAAYAI / presiones",
+   "zona": "centro"
+  },
+  {
+   "desde": 109.0,
+   "hasta": 109.0,
+   "texto": "AHARAAVAI / de",
+   "zona": "centro"
+  },
+  {
+   "desde": 109.5,
+   "hasta": 109.5,
+   "texto": "FHERAAAAI / cotidiana",
+   "zona": "centro"
+  },
+  {
+   "desde": 110.0,
+   "hasta": 110.0,
+   "texto": "cotidiana",
+   "zona": "abajo"
+  },
+  {
+   "desde": 110.5,
+   "hasta": 110.5,
+   "texto": "cada",
+   "zona": "abajo"
+  },
+  {
+   "desde": 111.0,
+   "hasta": 111.0,
+   "texto": "es",
+   "zona": "abajo"
+  },
+  {
+   "desde": 111.5,
+   "hasta": 111.5,
+   "texto": "paisaje",
+   "zona": "abajo"
+  },
+  {
+   "desde": 112.0,
+   "hasta": 112.5,
+   "texto": "maritimo",
+   "zona": "abajo"
+  },
+  {
+   "desde": 113.5,
+   "hasta": 113.5,
+   "texto": "cada",
+   "zona": "abajo"
+  },
+  {
+   "desde": 114.0,
+   "hasta": 114.0,
+   "texto": "es",
+   "zona": "abajo"
+  },
+  {
+   "desde": 114.5,
+   "hasta": 114.5,
+   "texto": "diferente",
+   "zona": "abajo"
+  },
+  {
+   "desde": 115.5,
+   "hasta": 115.5,
+   "texto": "una",
+   "zona": "abajo"
+  },
+  {
+   "desde": 116.0,
+   "hasta": 116.0,
+   "texto": "experiencia",
+   "zona": "abajo"
+  },
+  {
+   "desde": 116.5,
+   "hasta": 116.5,
+   "texto": "sumamente",
+   "zona": "abajo"
+  },
+  {
+   "desde": 117.0,
+   "hasta": 117.0,
+   "texto": "interesante",
+   "zona": "abajo"
+  }
+ ],
+ "primer_texto_s": 0.5,
+ "texto_gancho": "que | crucero | 38-dias / de | 99-dias | 129-dias / 129",
+ "palabras_texto_gancho": 7,
+ "pct_tiempo_con_texto": 97,
+ "habla": {
+  "hay_voz": true,
+  "primera_palabra_s": 0.0,
+  "palabras": 280,
+  "palabras_por_seg": 2.37,
+  "palabras_por_seg_hablando": 2.83,
+  "palabras_primeros_3s": 8,
+  "frase_primeros_3s": "¿Sabías que existe un crucero de 129 días"
+ },
+ "volumen": {
+  "integrado_lufs": -29.4,
+  "por_segundo": [
+   -54.3,
+   -27.8,
+   -27.8,
+   -28.9,
+   -30.9,
+   -28.3,
+   -34.0,
+   -25.6,
+   -32.4,
+   -26.9,
+   -29.8,
+   -33.2,
+   -33.5,
+   -28.5,
+   -30.6,
+   -34.6,
+   -27.5,
+   -33.1,
+   -30.8,
+   -29.4,
+   -29.5,
+   -30.0,
+   -30.4,
+   -36.4,
+   -32.0,
+   -29.1,
+   -30.2,
+   -31.3,
+   -35.7,
+   -27.9,
+   -30.7,
+   -32.8,
+   -27.9,
+   -29.4,
+   -29.1,
+   -31.2,
+   -27.4,
+   -29.1,
+   -41.3,
+   -30.2,
+   -29.3,
+   -29.2,
+   -35.4,
+   -33.2,
+   -29.1,
+   -36.7,
+   -30.9,
+   -29.0,
+   -28.6,
+   -33.6,
+   -34.8,
+   -28.0,
+   -30.4,
+   -31.0,
+   -36.3,
+   -30.2,
+   -34.1,
+   -31.9,
+   -27.7,
+   -30.4,
+   -35.7,
+   -30.6,
+   -31.8,
+   -36.4,
+   -28.2,
+   -34.0,
+   -29.3,
+   -30.6,
+   -30.6,
+   -28.7,
+   -30.1,
+   -32.2,
+   -29.6,
+   -36.3,
+   -28.4,
+   -28.5,
+   -32.2,
+   -29.9,
+   -35.4,
+   -29.9,
+   -29.9,
+   -30.4,
+   -32.3,
+   -31.6,
+   -29.9,
+   -32.9,
+   -35.8,
+   -28.1,
+   -29.9,
+   -29.7,
+   -29.7,
+   -35.6,
+   -27.5,
+   -29.3,
+   -32.3,
+   -35.0,
+   -28.0,
+   -30.1,
+   -30.6,
+   -31.5,
+   -32.5,
+   -37.6,
+   -28.8,
+   -32.9,
+   -33.5,
+   -29.4,
+   -31.5,
+   -33.9,
+   -32.8,
+   -34.0,
+   -36.3,
+   -31.1,
+   -33.8,
+   -34.9,
+   -34.1,
+   -33.5,
+   -32.3,
+   -36.5,
+   -40.3
+  ],
+  "silencios": [
+   {
+    "desde": 23.5,
+    "hasta": 23.9
+   },
+   {
+    "desde": 38.3,
+    "hasta": 39.1
+   },
+   {
+    "desde": 42.6,
+    "hasta": 43.1
+   },
+   {
+    "desde": 45.4,
+    "hasta": 45.9
+   }
+  ]
+ }
+}

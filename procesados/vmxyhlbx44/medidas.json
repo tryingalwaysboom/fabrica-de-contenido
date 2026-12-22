@@ -1,0 +1,990 @@
+{
+ "cortes": [
+  26.57,
+  29.03,
+  31.97,
+  35.57,
+  38.0,
+  39.98,
+  41.65,
+  44.77,
+  46.82,
+  55.27,
+  57.03,
+  59.2,
+  63.98,
+  65.7,
+  72.12,
+  76.0,
+  78.0,
+  81.25,
+  85.68,
+  88.33,
+  90.77
+ ],
+ "n_cortes": 21,
+ "primer_corte_s": 26.57,
+ "cortes_por_10s": 2.26,
+ "plano_medio_s": 4.23,
+ "plano_mas_largo_s": 26.57,
+ "texto_pantalla": [
+  {
+   "desde": 0.5,
+   "hasta": 0.5,
+   "texto": "06",
+   "zona": "abajo"
+  },
+  {
+   "desde": 1.0,
+   "hasta": 1.0,
+   "texto": "74%",
+   "zona": "arriba"
+  },
+  {
+   "desde": 1.5,
+   "hasta": 1.5,
+   "texto": "90% / la",
+   "zona": "centro"
+  },
+  {
+   "desde": 2.0,
+   "hasta": 2.0,
+   "texto": "90% / poblacion",
+   "zona": "centro"
+  },
+  {
+   "desde": 2.5,
+   "hasta": 2.5,
+   "texto": "90% / Argentina / Argentina",
+   "zona": "centro"
+  },
+  {
+   "desde": 3.0,
+   "hasta": 3.0,
+   "texto": "90% / Argentina",
+   "zona": "centro"
+  },
+  {
+   "desde": 3.5,
+   "hasta": 3.5,
+   "texto": "90% / concentra",
+   "zona": "centro"
+  },
+  {
+   "desde": 4.0,
+   "hasta": 4.0,
+   "texto": "90% / en",
+   "zona": "centro"
+  },
+  {
+   "desde": 4.5,
+   "hasta": 4.5,
+   "texto": "90% / pequena",
+   "zona": "centro"
+  },
+  {
+   "desde": 5.0,
+   "hasta": 5.0,
+   "texto": "90% / del",
+   "zona": "centro"
+  },
+  {
+   "desde": 5.5,
+   "hasta": 5.5,
+   "texto": "90% / este",
+   "zona": "centro"
+  },
+  {
+   "desde": 6.5,
+   "hasta": 6.5,
+   "texto": "mientras",
+   "zona": "abajo"
+  },
+  {
+   "desde": 7.0,
+   "hasta": 7.0,
+   "texto": "enorme",
+   "zona": "abajo"
+  },
+  {
+   "desde": 7.5,
+   "hasta": 7.5,
+   "texto": "parte",
+   "zona": "abajo"
+  },
+  {
+   "desde": 8.0,
+   "hasta": 8.0,
+   "texto": "restante",
+   "zona": "abajo"
+  },
+  {
+   "desde": 8.5,
+   "hasta": 8.5,
+   "texto": "casi",
+   "zona": "abajo"
+  },
+  {
+   "desde": 9.0,
+   "hasta": 9.5,
+   "texto": "deshabitada",
+   "zona": "abajo"
+  },
+  {
+   "desde": 11.0,
+   "hasta": 11.0,
+   "texto": "Argentina",
+   "zona": "abajo"
+  },
+  {
+   "desde": 11.5,
+   "hasta": 11.5,
+   "texto": "basicamente",
+   "zona": "abajo"
+  },
+  {
+   "desde": 12.0,
+   "hasta": 12.0,
+   "texto": "divide",
+   "zona": "abajo"
+  },
+  {
+   "desde": 13.0,
+   "hasta": 13.0,
+   "texto": "regiones",
+   "zona": "abajo"
+  },
+  {
+   "desde": 13.5,
+   "hasta": 13.5,
+   "texto": "principales",
+   "zona": "abajo"
+  },
+  {
+   "desde": 14.5,
+   "hasta": 15.0,
+   "texto": "El Norte / norte",
+   "zona": "centro"
+  },
+  {
+   "desde": 15.5,
+   "hasta": 15.5,
+   "texto": "El Norte / cordillera de LosAndes",
+   "zona": "centro"
+  },
+  {
+   "desde": 16.0,
+   "hasta": 16.5,
+   "texto": "El Norte / Los Andes / cordillera de LosAndes",
+   "zona": "centro"
+  },
+  {
+   "desde": 17.0,
+   "hasta": 17.0,
+   "texto": "El Norte / Los Andes",
+   "zona": "arriba"
+  },
+  {
+   "desde": 17.5,
+   "hasta": 17.5,
+   "texto": "El Norte / Los Andes / region",
+   "zona": "centro"
+  },
+  {
+   "desde": 18.0,
+   "hasta": 18.0,
+   "texto": "El Norte / Los Andes / las",
+   "zona": "centro"
+  },
+  {
+   "desde": 18.5,
+   "hasta": 18.5,
+   "texto": "El Norte / Los Andes / Pampas / Pampas",
+   "zona": "centro"
+  },
+  {
+   "desde": 19.0,
+   "hasta": 19.5,
+   "texto": "El Norte / Los Andes / Pampas / Patagonia / Patagonia",
+   "zona": "centro"
+  },
+  {
+   "desde": 20.0,
+   "hasta": 20.0,
+   "texto": "EI Norte / Los Andes / Pampas / Patagonia",
+   "zona": "arriba"
+  },
+  {
+   "desde": 20.5,
+   "hasta": 20.5,
+   "texto": "INorte / atagonia / oeste",
+   "zona": "centro"
+  },
+  {
+   "desde": 21.0,
+   "hasta": 21.0,
+   "texto": "esta",
+   "zona": "abajo"
+  },
+  {
+   "desde": 21.5,
+   "hasta": 21.5,
+   "texto": "ocupado",
+   "zona": "abajo"
+  },
+  {
+   "desde": 22.0,
+   "hasta": 22.5,
+   "texto": "por",
+   "zona": "abajo"
+  },
+  {
+   "desde": 23.0,
+   "hasta": 23.0,
+   "texto": "cordillera de LosAndes",
+   "zona": "abajo"
+  },
+  {
+   "desde": 23.5,
+   "hasta": 24.0,
+   "texto": "cordillera de Los Andes",
+   "zona": "abajo"
+  },
+  {
+   "desde": 25.5,
+   "hasta": 25.5,
+   "texto": "arida",
+   "zona": "abajo"
+  },
+  {
+   "desde": 26.5,
+   "hasta": 26.5,
+   "texto": "dificulta",
+   "zona": "abajo"
+  },
+  {
+   "desde": 28.0,
+   "hasta": 28.0,
+   "texto": "agricultura",
+   "zona": "abajo"
+  },
+  {
+   "desde": 29.0,
+   "hasta": 29.0,
+   "texto": "haciendo",
+   "zona": "abajo"
+  },
+  {
+   "desde": 29.5,
+   "hasta": 29.5,
+   "texto": "vivir",
+   "zona": "abajo"
+  },
+  {
+   "desde": 30.0,
+   "hasta": 30.0,
+   "texto": "alli",
+   "zona": "abajo"
+  },
+  {
+   "desde": 30.5,
+   "hasta": 30.5,
+   "texto": "sea",
+   "zona": "abajo"
+  },
+  {
+   "desde": 31.0,
+   "hasta": 31.0,
+   "texto": "imposible",
+   "zona": "abajo"
+  },
+  {
+   "desde": 32.0,
+   "hasta": 32.0,
+   "texto": "mientras",
+   "zona": "abajo"
+  },
+  {
+   "desde": 32.5,
+   "hasta": 32.5,
+   "texto": "El Norte / norte",
+   "zona": "centro"
+  },
+  {
+   "desde": 33.0,
+   "hasta": 33.5,
+   "texto": "El Norte / desertico",
+   "zona": "centro"
+  },
+  {
+   "desde": 34.0,
+   "hasta": 34.0,
+   "texto": "El Norte / con",
+   "zona": "centro"
+  },
+  {
+   "desde": 34.5,
+   "hasta": 34.5,
+   "texto": "El Norte / clima",
+   "zona": "centro"
+  },
+  {
+   "desde": 35.0,
+   "hasta": 35.0,
+   "texto": "El Norte",
+   "zona": "arriba"
+  },
+  {
+   "desde": 36.0,
+   "hasta": 36.0,
+   "texto": "es",
+   "zona": "abajo"
+  },
+  {
+   "desde": 36.5,
+   "hasta": 36.5,
+   "texto": "lugares",
+   "zona": "abajo"
+  },
+  {
+   "desde": 37.0,
+   "hasta": 37.5,
+   "texto": "calurosos",
+   "zona": "abajo"
+  },
+  {
+   "desde": 38.0,
+   "hasta": 38.0,
+   "texto": "Sudamerica",
+   "zona": "abajo"
+  },
+  {
+   "desde": 38.5,
+   "hasta": 38.5,
+   "texto": "durante",
+   "zona": "abajo"
+  },
+  {
+   "desde": 39.0,
+   "hasta": 39.0,
+   "texto": "verano",
+   "zona": "abajo"
+  },
+  {
+   "desde": 40.0,
+   "hasta": 40.0,
+   "texto": "la",
+   "zona": "abajo"
+  },
+  {
+   "desde": 40.5,
+   "hasta": 40.5,
+   "texto": "temporada",
+   "zona": "abajo"
+  },
+  {
+   "desde": 41.0,
+   "hasta": 41.0,
+   "texto": "lluvias",
+   "zona": "abajo"
+  },
+  {
+   "desde": 42.0,
+   "hasta": 42.0,
+   "texto": "fuertes",
+   "zona": "abajo"
+  },
+  {
+   "desde": 42.5,
+   "hasta": 43.0,
+   "texto": "precipitaciones",
+   "zona": "abajo"
+  },
+  {
+   "desde": 43.5,
+   "hasta": 43.5,
+   "texto": "provocan",
+   "zona": "abajo"
+  },
+  {
+   "desde": 44.0,
+   "hasta": 44.5,
+   "texto": "inundaciones",
+   "zona": "abajo"
+  },
+  {
+   "desde": 45.0,
+   "hasta": 45.5,
+   "texto": "dificultando",
+   "zona": "abajo"
+  },
+  {
+   "desde": 46.0,
+   "hasta": 46.0,
+   "texto": "cultivo",
+   "zona": "abajo"
+  },
+  {
+   "desde": 47.0,
+   "hasta": 47.0,
+   "texto": "Patagonia / la",
+   "zona": "centro"
+  },
+  {
+   "desde": 47.5,
+   "hasta": 47.5,
+   "texto": "Patagonia / Patagonia",
+   "zona": "centro"
+  },
+  {
+   "desde": 48.0,
+   "hasta": 48.0,
+   "texto": "Patagonia / enw",
+   "zona": "centro"
+  },
+  {
+   "desde": 48.5,
+   "hasta": 48.5,
+   "texto": "Patagonia",
+   "zona": "centro"
+  },
+  {
+   "desde": 49.0,
+   "hasta": 49.0,
+   "texto": "un",
+   "zona": "abajo"
+  },
+  {
+   "desde": 49.5,
+   "hasta": 49.5,
+   "texto": "climam.",
+   "zona": "abajo"
+  },
+  {
+   "desde": 50.0,
+   "hasta": 50.0,
+   "texto": "140 / 02 / seco",
+   "zona": "centro"
+  },
+  {
+   "desde": 50.5,
+   "hasta": 50.5,
+   "texto": "140 / 120 / 00 / -10 / debido",
+   "zona": "centro"
+  },
+  {
+   "desde": 51.0,
+   "hasta": 51.0,
+   "texto": "140 / 20 / su",
+   "zona": "centro"
+  },
+  {
+   "desde": 51.5,
+   "hasta": 51.5,
+   "texto": "140 hhhhhht / 00 / -10 / cercania",
+   "zona": "centro"
+  },
+  {
+   "desde": 52.0,
+   "hasta": 52.0,
+   "texto": "40 / Polo Sur",
+   "zona": "centro"
+  },
+  {
+   "desde": 52.5,
+   "hasta": 52.5,
+   "texto": "140 / 20 / Polo Sur",
+   "zona": "centro"
+  },
+  {
+   "desde": 53.0,
+   "hasta": 53.0,
+   "texto": "la",
+   "zona": "abajo"
+  },
+  {
+   "desde": 53.5,
+   "hasta": 53.5,
+   "texto": "tierra",
+   "zona": "abajo"
+  },
+  {
+   "desde": 54.0,
+   "hasta": 54.0,
+   "texto": "esta",
+   "zona": "abajo"
+  },
+  {
+   "desde": 54.5,
+   "hasta": 54.5,
+   "texto": "compuesta",
+   "zona": "abajo"
+  },
+  {
+   "desde": 55.0,
+   "hasta": 55.0,
+   "texto": "principalmente",
+   "zona": "abajo"
+  },
+  {
+   "desde": 55.5,
+   "hasta": 55.5,
+   "texto": "de",
+   "zona": "abajo"
+  },
+  {
+   "desde": 56.0,
+   "hasta": 56.0,
+   "texto": "grava",
+   "zona": "abajo"
+  },
+  {
+   "desde": 56.5,
+   "hasta": 56.5,
+   "texto": "piedras",
+   "zona": "abajo"
+  },
+  {
+   "desde": 57.5,
+   "hasta": 57.5,
+   "texto": "adecuada",
+   "zona": "abajo"
+  },
+  {
+   "desde": 58.0,
+   "hasta": 58.0,
+   "texto": "la",
+   "zona": "abajo"
+  },
+  {
+   "desde": 58.5,
+   "hasta": 58.5,
+   "texto": "cria",
+   "zona": "abajo"
+  },
+  {
+   "desde": 59.0,
+   "hasta": 59.0,
+   "texto": "ovejas",
+   "zona": "abajo"
+  },
+  {
+   "desde": 59.5,
+   "hasta": 59.5,
+   "texto": "lugar",
+   "zona": "abajo"
+  },
+  {
+   "desde": 60.0,
+   "hasta": 60.0,
+   "texto": "asentamiento",
+   "zona": "abajo"
+  },
+  {
+   "desde": 60.5,
+   "hasta": 60.5,
+   "texto": "humano",
+   "zona": "abajo"
+  },
+  {
+   "desde": 61.5,
+   "hasta": 61.5,
+   "texto": "solo",
+   "zona": "abajo"
+  },
+  {
+   "desde": 62.0,
+   "hasta": 62.0,
+   "texto": "Pampas / region",
+   "zona": "centro"
+  },
+  {
+   "desde": 62.5,
+   "hasta": 62.5,
+   "texto": "Pampas / Pampas",
+   "zona": "centro"
+  },
+  {
+   "desde": 63.0,
+   "hasta": 63.0,
+   "texto": "Pampas / en",
+   "zona": "centro"
+  },
+  {
+   "desde": 63.5,
+   "hasta": 63.5,
+   "texto": "Pampas / centro",
+   "zona": "centro"
+  },
+  {
+   "desde": 64.0,
+   "hasta": 64.0,
+   "texto": "una",
+   "zona": "abajo"
+  },
+  {
+   "desde": 64.5,
+   "hasta": 65.0,
+   "texto": "franja",
+   "zona": "abajo"
+  },
+  {
+   "desde": 66.0,
+   "hasta": 66.0,
+   "texto": "tierras",
+   "zona": "abajo"
+  },
+  {
+   "desde": 66.5,
+   "hasta": 66.5,
+   "texto": "fertiles",
+   "zona": "abajo"
+  },
+  {
+   "desde": 67.0,
+   "hasta": 67.0,
+   "texto": "un",
+   "zona": "abajo"
+  },
+  {
+   "desde": 67.5,
+   "hasta": 67.5,
+   "texto": "agradable",
+   "zona": "abajo"
+  },
+  {
+   "desde": 69.0,
+   "hasta": 69.0,
+   "texto": "grandes",
+   "zona": "abajo"
+  },
+  {
+   "desde": 69.5,
+   "hasta": 69.5,
+   "texto": "como",
+   "zona": "abajo"
+  },
+  {
+   "desde": 70.0,
+   "hasta": 70.0,
+   "texto": "Buenos / Buenos Aires",
+   "zona": "centro"
+  },
+  {
+   "desde": 70.5,
+   "hasta": 70.5,
+   "texto": "Buenos Aires / Buenos Aires",
+   "zona": "centro"
+  },
+  {
+   "desde": 71.0,
+   "hasta": 71.0,
+   "texto": "Ros / Buenos Aires",
+   "zona": "centro"
+  },
+  {
+   "desde": 71.5,
+   "hasta": 71.5,
+   "texto": "Rosario / Buenos Aires / Rosario",
+   "zona": "centro"
+  },
+  {
+   "desde": 72.5,
+   "hasta": 73.0,
+   "texto": "centros",
+   "zona": "abajo"
+  },
+  {
+   "desde": 73.5,
+   "hasta": 73.5,
+   "texto": "economicos",
+   "zona": "abajo"
+  },
+  {
+   "desde": 74.0,
+   "hasta": 74.5,
+   "texto": "industriales",
+   "zona": "abajo"
+  },
+  {
+   "desde": 75.0,
+   "hasta": 75.0,
+   "texto": "comerciales",
+   "zona": "abajo"
+  },
+  {
+   "desde": 76.5,
+   "hasta": 76.5,
+   "texto": "nfraestructura",
+   "zona": "abajo"
+  },
+  {
+   "desde": 78.0,
+   "hasta": 78.0,
+   "texto": "que",
+   "zona": "abajo"
+  },
+  {
+   "desde": 78.5,
+   "hasta": 78.5,
+   "texto": "atrae",
+   "zona": "abajo"
+  },
+  {
+   "desde": 79.0,
+   "hasta": 79.0,
+   "texto": "poblacion",
+   "zona": "abajo"
+  },
+  {
+   "desde": 79.5,
+   "hasta": 79.5,
+   "texto": "EUCES",
+   "zona": "centro"
+  },
+  {
+   "desde": 80.0,
+   "hasta": 80.0,
+   "texto": "HEUCES / concentrarse",
+   "zona": "centro"
+  },
+  {
+   "desde": 80.5,
+   "hasta": 80.5,
+   "texto": "HAUCES / aqui",
+   "zona": "centro"
+  },
+  {
+   "desde": 81.5,
+   "hasta": 82.0,
+   "texto": "resumen",
+   "zona": "abajo"
+  },
+  {
+   "desde": 82.5,
+   "hasta": 82.5,
+   "texto": "excepto",
+   "zona": "abajo"
+  },
+  {
+   "desde": 83.0,
+   "hasta": 83.0,
+   "texto": "Pampas",
+   "zona": "abajo"
+  },
+  {
+   "desde": 83.5,
+   "hasta": 83.5,
+   "texto": "sedwed -",
+   "zona": "abajo"
+  },
+  {
+   "desde": 84.0,
+   "hasta": 84.0,
+   "texto": "una",
+   "zona": "abajo"
+  },
+  {
+   "desde": 84.5,
+   "hasta": 84.5,
+   "texto": "llanura",
+   "zona": "abajo"
+  },
+  {
+   "desde": 85.0,
+   "hasta": 85.0,
+   "texto": "fertil",
+   "zona": "abajo"
+  },
+  {
+   "desde": 86.0,
+   "hasta": 86.0,
+   "texto": "demas",
+   "zona": "abajo"
+  },
+  {
+   "desde": 86.5,
+   "hasta": 86.5,
+   "texto": "regiones",
+   "zona": "abajo"
+  },
+  {
+   "desde": 87.0,
+   "hasta": 87.0,
+   "texto": "zonas",
+   "zona": "abajo"
+  },
+  {
+   "desde": 87.5,
+   "hasta": 87.5,
+   "texto": "montanosas",
+   "zona": "abajo"
+  },
+  {
+   "desde": 88.0,
+   "hasta": 88.0,
+   "texto": "MT",
+   "zona": "abajo"
+  },
+  {
+   "desde": 88.5,
+   "hasta": 89.0,
+   "texto": "semideserticas",
+   "zona": "abajo"
+  },
+  {
+   "desde": 90.0,
+   "hasta": 90.0,
+   "texto": "clima",
+   "zona": "abajo"
+  },
+  {
+   "desde": 90.5,
+   "hasta": 90.5,
+   "texto": "extremo",
+   "zona": "abajo"
+  },
+  {
+   "desde": 91.5,
+   "hasta": 91.5,
+   "texto": "casi",
+   "zona": "abajo"
+  },
+  {
+   "desde": 92.0,
+   "hasta": 92.0,
+   "texto": "vacias",
+   "zona": "abajo"
+  }
+ ],
+ "primer_texto_s": 0.5,
+ "texto_gancho": "06 | 74% | 90% / la | 90% / poblacion | 90% / Argentina / Argentina",
+ "palabras_texto_gancho": 9,
+ "pct_tiempo_con_texto": 83,
+ "habla": {
+  "hay_voz": true,
+  "primera_palabra_s": 0.0,
+  "palabras": 236,
+  "palabras_por_seg": 2.54,
+  "palabras_por_seg_hablando": 3.01,
+  "palabras_primeros_3s": 11,
+  "frase_primeros_3s": "¿Por qué el 90 % de la población de Argentina se"
+ },
+ "volumen": {
+  "integrado_lufs": -27.6,
+  "por_segundo": [
+   -53.2,
+   -26.9,
+   -25.1,
+   -27.6,
+   -26.6,
+   -29.5,
+   -30.2,
+   -26.2,
+   -26.2,
+   -26.9,
+   -32.2,
+   -25.6,
+   -27.6,
+   -30.3,
+   -30.7,
+   -29.3,
+   -28.6,
+   -31.5,
+   -27.9,
+   -31.9,
+   -33.0,
+   -27.4,
+   -28.2,
+   -28.6,
+   -28.8,
+   -30.2,
+   -30.3,
+   -27.4,
+   -33.6,
+   -26.9,
+   -27.8,
+   -34.3,
+   -24.8,
+   -29.1,
+   -28.2,
+   -33.6,
+   -25.6,
+   -27.4,
+   -28.5,
+   -38.8,
+   -26.8,
+   -31.1,
+   -27.8,
+   -28.4,
+   -29.9,
+   -29.4,
+   -31.2,
+   -24.9,
+   -28.8,
+   -27.3,
+   -27.0,
+   -28.1,
+   -32.3,
+   -28.8,
+   -28.7,
+   -27.3,
+   -29.7,
+   -28.5,
+   -27.6,
+   -28.3,
+   -30.6,
+   -31.2,
+   -27.7,
+   -31.1,
+   -25.9,
+   -30.8,
+   -28.3,
+   -29.0,
+   -30.4,
+   -26.4,
+   -30.3,
+   -31.4,
+   -27.3,
+   -30.5,
+   -28.6,
+   -32.7,
+   -30.6,
+   -29.8,
+   -28.3,
+   -29.8,
+   -31.7,
+   -32.8,
+   -30.0,
+   -31.0,
+   -27.6,
+   -32.1,
+   -27.4,
+   -29.0,
+   -29.6,
+   -30.4,
+   -31.1,
+   -29.8,
+   -37.0,
+   -43.4
+  ],
+  "silencios": [
+   {
+    "desde": 19.9,
+    "hasta": 20.4
+   },
+   {
+    "desde": 25.6,
+    "hasta": 26.2
+   },
+   {
+    "desde": 35.0,
+    "hasta": 35.5
+   },
+   {
+    "desde": 39.4,
+    "hasta": 40.1
+   }
+  ]
+ }
+}

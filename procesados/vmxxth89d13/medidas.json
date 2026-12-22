@@ -1,0 +1,1278 @@
+{
+ "cortes": [
+  2.17,
+  2.97,
+  4.87,
+  8.5,
+  12.37,
+  15.7,
+  16.33,
+  18.23,
+  21.8,
+  22.77,
+  23.5,
+  25.5,
+  26.83,
+  28.33,
+  28.93,
+  29.77,
+  30.93,
+  32.6,
+  33.6,
+  35.13,
+  38.33,
+  39.5,
+  41.67,
+  45.97,
+  49.57,
+  52.0,
+  52.83,
+  56.13,
+  57.37,
+  58.57,
+  60.6,
+  63.6,
+  64.87,
+  65.7,
+  66.4,
+  69.9,
+  71.13,
+  72.13,
+  73.5,
+  74.27,
+  77.8,
+  78.83,
+  80.03,
+  80.87,
+  82.2,
+  84.03,
+  85.27,
+  86.9,
+  89.1,
+  89.73,
+  90.43,
+  91.4,
+  92.4,
+  93.83,
+  95.53,
+  96.93,
+  100.17,
+  101.23,
+  102.27,
+  104.23,
+  105.17
+ ],
+ "n_cortes": 61,
+ "primer_corte_s": 2.17,
+ "cortes_por_10s": 5.65,
+ "plano_medio_s": 1.74,
+ "plano_mas_largo_s": 4.3,
+ "texto_pantalla": [
+  {
+   "desde": 0.0,
+   "hasta": 0.5,
+   "texto": "En este pueblo",
+   "zona": "abajo"
+  },
+  {
+   "desde": 1.0,
+   "hasta": 1.0,
+   "texto": "el agua nunca",
+   "zona": "abajo"
+  },
+  {
+   "desde": 1.5,
+   "hasta": 1.5,
+   "texto": "deja de entrar",
+   "zona": "abajo"
+  },
+  {
+   "desde": 2.0,
+   "hasta": 2.0,
+   "texto": "Vivimosen unpozo",
+   "zona": "abajo"
+  },
+  {
+   "desde": 2.5,
+   "hasta": 2.5,
+   "texto": "Vivimosen un pozo",
+   "zona": "abajo"
+  },
+  {
+   "desde": 3.0,
+   "hasta": 3.0,
+   "texto": "Y cada manana",
+   "zona": "abajo"
+  },
+  {
+   "desde": 3.5,
+   "hasta": 3.5,
+   "texto": "el agua sube",
+   "zona": "abajo"
+  },
+  {
+   "desde": 4.0,
+   "hasta": 4.5,
+   "texto": "un poquito mas",
+   "zona": "abajo"
+  },
+  {
+   "desde": 5.0,
+   "hasta": 5.5,
+   "texto": "todos sacamos",
+   "zona": "abajo"
+  },
+  {
+   "desde": 6.0,
+   "hasta": 6.0,
+   "texto": "Con baldes",
+   "zona": "abajo"
+  },
+  {
+   "desde": 6.5,
+   "hasta": 6.5,
+   "texto": "Por encima",
+   "zona": "abajo"
+  },
+  {
+   "desde": 7.0,
+   "hasta": 7.0,
+   "texto": "del paredon",
+   "zona": "abajo"
+  },
+  {
+   "desde": 7.5,
+   "hasta": 8.0,
+   "texto": "De dia y de noche",
+   "zona": "abajo"
+  },
+  {
+   "desde": 8.5,
+   "hasta": 8.5,
+   "texto": "El panadero",
+   "zona": "abajo"
+  },
+  {
+   "desde": 9.0,
+   "hasta": 9.0,
+   "texto": "saca agua",
+   "zona": "abajo"
+  },
+  {
+   "desde": 9.5,
+   "hasta": 9.5,
+   "texto": "mientras se cocina",
+   "zona": "abajo"
+  },
+  {
+   "desde": 10.0,
+   "hasta": 10.0,
+   "texto": "el pan",
+   "zona": "abajo"
+  },
+  {
+   "desde": 10.5,
+   "hasta": 10.5,
+   "texto": "Los bebes, con",
+   "zona": "abajo"
+  },
+  {
+   "desde": 11.0,
+   "hasta": 12.0,
+   "texto": "baldecitosdeplaya",
+   "zona": "abajo"
+  },
+  {
+   "desde": 12.5,
+   "hasta": 12.5,
+   "texto": "CU / con una taza",
+   "zona": "centro"
+  },
+  {
+   "desde": 13.0,
+   "hasta": 13.0,
+   "texto": "con una taza",
+   "zona": "abajo"
+  },
+  {
+   "desde": 13.5,
+   "hasta": 13.5,
+   "texto": "Y en los",
+   "zona": "abajo"
+  },
+  {
+   "desde": 14.0,
+   "hasta": 14.0,
+   "texto": "casamientos",
+   "zona": "abajo"
+  },
+  {
+   "desde": 14.5,
+   "hasta": 14.5,
+   "texto": "la novia",
+   "zona": "abajo"
+  },
+  {
+   "desde": 15.0,
+   "hasta": 15.0,
+   "texto": "no tira el ramo",
+   "zona": "abajo"
+  },
+  {
+   "desde": 15.5,
+   "hasta": 16.0,
+   "texto": "Tira un balde",
+   "zona": "abajo"
+  },
+  {
+   "desde": 16.5,
+   "hasta": 16.5,
+   "texto": "PUNTERI / Enlaescuela",
+   "zona": "centro"
+  },
+  {
+   "desde": 17.0,
+   "hasta": 17.0,
+   "texto": "PUNTERI / la primera materia",
+   "zona": "centro"
+  },
+  {
+   "desde": 17.5,
+   "hasta": 17.5,
+   "texto": "PUNTERI / es Punteria",
+   "zona": "centro"
+  },
+  {
+   "desde": 18.0,
+   "hasta": 18.0,
+   "texto": "208 / esPunteria",
+   "zona": "abajo"
+  },
+  {
+   "desde": 18.5,
+   "hasta": 18.5,
+   "texto": "02 / el agua",
+   "zona": "abajo"
+  },
+  {
+   "desde": 19.0,
+   "hasta": 19.0,
+   "texto": "02 / bien alto",
+   "zona": "abajo"
+  },
+  {
+   "desde": 19.5,
+   "hasta": 19.5,
+   "texto": "28 / bien lejos",
+   "zona": "abajo"
+  },
+  {
+   "desde": 20.0,
+   "hasta": 20.0,
+   "texto": "para que no vuelva",
+   "zona": "abajo"
+  },
+  {
+   "desde": 20.5,
+   "hasta": 20.5,
+   "texto": "BALDI / Elalcaldevende",
+   "zona": "centro"
+  },
+  {
+   "desde": 21.0,
+   "hasta": 21.0,
+   "texto": "Elalcaldevende",
+   "zona": "abajo"
+  },
+  {
+   "desde": 21.5,
+   "hasta": 21.5,
+   "texto": "BALDE / losbaldes",
+   "zona": "centro"
+  },
+  {
+   "desde": 22.0,
+   "hasta": 22.0,
+   "texto": "ALCALDE / El no saca nada",
+   "zona": "centro"
+  },
+  {
+   "desde": 22.5,
+   "hasta": 22.5,
+   "texto": "ES / ALCALDE / El no saca nada",
+   "zona": "centro"
+  },
+  {
+   "desde": 23.0,
+   "hasta": 23.0,
+   "texto": "ALCALDE / iMe lo gane!",
+   "zona": "centro"
+  },
+  {
+   "desde": 23.5,
+   "hasta": 23.5,
+   "texto": "LUNES / sowepnw son",
+   "zona": "centro"
+  },
+  {
+   "desde": 24.0,
+   "hasta": 24.0,
+   "texto": "LUNES / un tunes...",
+   "zona": "centro"
+  },
+  {
+   "desde": 24.5,
+   "hasta": 25.0,
+   "texto": "LUNES / y nadie nos avis6",
+   "zona": "centro"
+  },
+  {
+   "desde": 25.5,
+   "hasta": 25.5,
+   "texto": "LUNES / Llegamos",
+   "zona": "centro"
+  },
+  {
+   "desde": 26.0,
+   "hasta": 26.0,
+   "texto": "LUNES / por las rodillas",
+   "zona": "centro"
+  },
+  {
+   "desde": 26.5,
+   "hasta": 26.5,
+   "texto": "LUNES / por lasrodillas",
+   "zona": "centro"
+  },
+  {
+   "desde": 27.0,
+   "hasta": 27.0,
+   "texto": "Y en la puerta",
+   "zona": "abajo"
+  },
+  {
+   "desde": 27.5,
+   "hasta": 27.5,
+   "texto": "nos esperaba",
+   "zona": "abajo"
+  },
+  {
+   "desde": 28.0,
+   "hasta": 28.0,
+   "texto": "elalcalde...",
+   "zona": "abajo"
+  },
+  {
+   "desde": 28.5,
+   "hasta": 28.5,
+   "texto": "con tres baldes",
+   "zona": "abajo"
+  },
+  {
+   "desde": 29.0,
+   "hasta": 29.0,
+   "texto": "CUENTA / 3 BALDES / $ 27 / y la cuenta AL",
+   "zona": "centro"
+  },
+  {
+   "desde": 29.5,
+   "hasta": 29.5,
+   "texto": "3 BALDES CUENTA / $27 / y la cuenta",
+   "zona": "centro"
+  },
+  {
+   "desde": 30.0,
+   "hasta": 30.0,
+   "texto": "Mi balde tenia",
+   "zona": "abajo"
+  },
+  {
+   "desde": 30.5,
+   "hasta": 30.5,
+   "texto": "un agujero",
+   "zona": "abajo"
+  },
+  {
+   "desde": 31.0,
+   "hasta": 31.0,
+   "texto": "PUN VERIA / en la escuela",
+   "zona": "centro"
+  },
+  {
+   "desde": 31.5,
+   "hasta": 31.5,
+   "texto": "PUN ERIA / me dicen",
+   "zona": "centro"
+  },
+  {
+   "desde": 32.0,
+   "hasta": 32.0,
+   "texto": "PUN ERIA / elColador",
+   "zona": "centro"
+  },
+  {
+   "desde": 32.5,
+   "hasta": 32.5,
+   "texto": "Pero habia",
+   "zona": "abajo"
+  },
+  {
+   "desde": 33.0,
+   "hasta": 33.0,
+   "texto": "cosasraras",
+   "zona": "abajo"
+  },
+  {
+   "desde": 33.5,
+   "hasta": 33.5,
+   "texto": "El agua",
+   "zona": "abajo"
+  },
+  {
+   "desde": 34.0,
+   "hasta": 34.0,
+   "texto": "que entraba",
+   "zona": "abajo"
+  },
+  {
+   "desde": 34.5,
+   "hasta": 34.5,
+   "texto": "era tibia",
+   "zona": "abajo"
+  },
+  {
+   "desde": 35.0,
+   "hasta": 35.0,
+   "texto": "Ya veces",
+   "zona": "abajo"
+  },
+  {
+   "desde": 35.5,
+   "hasta": 35.5,
+   "texto": "traia cosas",
+   "zona": "abajo"
+  },
+  {
+   "desde": 36.0,
+   "hasta": 36.0,
+   "texto": "que no eran",
+   "zona": "abajo"
+  },
+  {
+   "desde": 36.5,
+   "hasta": 37.0,
+   "texto": "Una zapatilla",
+   "zona": "abajo"
+  },
+  {
+   "desde": 37.5,
+   "hasta": 37.5,
+   "texto": "Un barquito",
+   "zona": "abajo"
+  },
+  {
+   "desde": 38.0,
+   "hasta": 38.0,
+   "texto": "de papel",
+   "zona": "abajo"
+  },
+  {
+   "desde": 38.5,
+   "hasta": 38.5,
+   "texto": "BALDIS / Una pelota",
+   "zona": "centro"
+  },
+  {
+   "desde": 39.0,
+   "hasta": 39.0,
+   "texto": "BALDES / escrito",
+   "zona": "centro"
+  },
+  {
+   "desde": 39.5,
+   "hasta": 39.5,
+   "texto": "ALCALDE / UCIA / LUCiA",
+   "zona": "centro"
+  },
+  {
+   "desde": 40.0,
+   "hasta": 40.0,
+   "texto": "ALCALDE / LUCIA / LUCiA",
+   "zona": "centro"
+  },
+  {
+   "desde": 40.5,
+   "hasta": 40.5,
+   "texto": "no habia",
+   "zona": "abajo"
+  },
+  {
+   "desde": 41.0,
+   "hasta": 41.0,
+   "texto": "ninguna Lucia",
+   "zona": "abajo"
+  },
+  {
+   "desde": 41.5,
+   "hasta": 42.0,
+   "texto": "Ya la noche",
+   "zona": "abajo"
+  },
+  {
+   "desde": 42.5,
+   "hasta": 42.5,
+   "texto": "descansaban",
+   "zona": "abajo"
+  },
+  {
+   "desde": 43.0,
+   "hasta": 43.0,
+   "texto": "unratito",
+   "zona": "abajo"
+  },
+  {
+   "desde": 43.5,
+   "hasta": 43.5,
+   "texto": "delotrolado",
+   "zona": "abajo"
+  },
+  {
+   "desde": 44.0,
+   "hasta": 44.0,
+   "texto": "del paredon",
+   "zona": "abajo"
+  },
+  {
+   "desde": 44.5,
+   "hasta": 44.5,
+   "texto": "se escuchaba",
+   "zona": "abajo"
+  },
+  {
+   "desde": 45.0,
+   "hasta": 45.5,
+   "texto": "un ruido",
+   "zona": "abajo"
+  },
+  {
+   "desde": 46.0,
+   "hasta": 47.0,
+   "texto": "Splash",
+   "zona": "abajo"
+  },
+  {
+   "desde": 47.5,
+   "hasta": 47.5,
+   "texto": "Como si alguien",
+   "zona": "abajo"
+  },
+  {
+   "desde": 48.0,
+   "hasta": 48.0,
+   "texto": "allä",
+   "zona": "abajo"
+  },
+  {
+   "desde": 48.5,
+   "hasta": 48.5,
+   "texto": "estuviera",
+   "zona": "abajo"
+  },
+  {
+   "desde": 49.0,
+   "hasta": 49.0,
+   "texto": "tirando agua",
+   "zona": "abajo"
+  },
+  {
+   "desde": 49.5,
+   "hasta": 49.5,
+   "texto": "ES / Desde que llegaste",
+   "zona": "centro"
+  },
+  {
+   "desde": 50.0,
+   "hasta": 50.5,
+   "texto": "ALDES / ALCALDE / Desde que llegaste",
+   "zona": "centro"
+  },
+  {
+   "desde": 51.0,
+   "hasta": 51.0,
+   "texto": "ALCALDE / entra eldoble",
+   "zona": "centro"
+  },
+  {
+   "desde": 51.5,
+   "hasta": 51.5,
+   "texto": "ALDES 1t / ALCALDE / ienbe ap",
+   "zona": "centro"
+  },
+  {
+   "desde": 52.0,
+   "hasta": 52.5,
+   "texto": "era cierto",
+   "zona": "abajo"
+  },
+  {
+   "desde": 53.0,
+   "hasta": 53.0,
+   "texto": "masfuerte",
+   "zona": "abajo"
+  },
+  {
+   "desde": 53.5,
+   "hasta": 53.5,
+   "texto": "tirabamos...",
+   "zona": "abajo"
+  },
+  {
+   "desde": 54.0,
+   "hasta": 54.5,
+   "texto": "mas agua volvia",
+   "zona": "abajo"
+  },
+  {
+   "desde": 55.0,
+   "hasta": 55.0,
+   "texto": "Nadie sube",
+   "zona": "abajo"
+  },
+  {
+   "desde": 55.5,
+   "hasta": 55.5,
+   "texto": "al paredon",
+   "zona": "abajo"
+  },
+  {
+   "desde": 56.0,
+   "hasta": 56.0,
+   "texto": "Dicen",
+   "zona": "abajo"
+  },
+  {
+   "desde": 56.5,
+   "hasta": 56.5,
+   "texto": "que del otro lado",
+   "zona": "abajo"
+  },
+  {
+   "desde": 57.0,
+   "hasta": 57.0,
+   "texto": "esta el mar",
+   "zona": "abajo"
+  },
+  {
+   "desde": 57.5,
+   "hasta": 57.5,
+   "texto": "si lo miras",
+   "zona": "abajo"
+  },
+  {
+   "desde": 58.0,
+   "hasta": 58.0,
+   "texto": "te traga",
+   "zona": "abajo"
+  },
+  {
+   "desde": 58.5,
+   "hasta": 58.5,
+   "texto": "LUCIA / Peroyo",
+   "zona": "centro"
+  },
+  {
+   "desde": 59.0,
+   "hasta": 59.0,
+   "texto": "LUCIA / queria saber",
+   "zona": "centro"
+  },
+  {
+   "desde": 59.5,
+   "hasta": 59.5,
+   "texto": "LUCIA",
+   "zona": "centro"
+  },
+  {
+   "desde": 60.0,
+   "hasta": 60.0,
+   "texto": "LUCIA / esa pelota",
+   "zona": "centro"
+  },
+  {
+   "desde": 60.5,
+   "hasta": 60.5,
+   "texto": "Un domingo",
+   "zona": "abajo"
+  },
+  {
+   "desde": 61.0,
+   "hasta": 61.0,
+   "texto": "la abuela",
+   "zona": "abajo"
+  },
+  {
+   "desde": 61.5,
+   "hasta": 61.5,
+   "texto": "me sostuvo",
+   "zona": "abajo"
+  },
+  {
+   "desde": 62.0,
+   "hasta": 62.5,
+   "texto": "del panadero",
+   "zona": "abajo"
+  },
+  {
+   "desde": 63.0,
+   "hasta": 63.0,
+   "texto": "Y subi",
+   "zona": "abajo"
+  },
+  {
+   "desde": 63.5,
+   "hasta": 63.5,
+   "texto": "Del otro lado",
+   "zona": "abajo"
+  },
+  {
+   "desde": 64.0,
+   "hasta": 64.5,
+   "texto": "no habia mar",
+   "zona": "abajo"
+  },
+  {
+   "desde": 65.0,
+   "hasta": 65.0,
+   "texto": "Habia otro pueblo",
+   "zona": "abajo"
+  },
+  {
+   "desde": 65.5,
+   "hasta": 66.0,
+   "texto": "Igual al nuestro",
+   "zona": "abajo"
+  },
+  {
+   "desde": 66.5,
+   "hasta": 66.5,
+   "texto": "En otropozo",
+   "zona": "abajo"
+  },
+  {
+   "desde": 67.0,
+   "hasta": 67.0,
+   "texto": "Con el agua",
+   "zona": "abajo"
+  },
+  {
+   "desde": 67.5,
+   "hasta": 67.5,
+   "texto": "por las rodillas",
+   "zona": "abajo"
+  },
+  {
+   "desde": 68.0,
+   "hasta": 68.0,
+   "texto": "Y todala gente",
+   "zona": "abajo"
+  },
+  {
+   "desde": 68.5,
+   "hasta": 68.5,
+   "texto": "en fila",
+   "zona": "abajo"
+  },
+  {
+   "desde": 69.0,
+   "hasta": 69.0,
+   "texto": "sacando agua",
+   "zona": "abajo"
+  },
+  {
+   "desde": 69.5,
+   "hasta": 69.5,
+   "texto": "con baldes...",
+   "zona": "abajo"
+  },
+  {
+   "desde": 70.0,
+   "hasta": 70.0,
+   "texto": "tirandola",
+   "zona": "abajo"
+  },
+  {
+   "desde": 70.5,
+   "hasta": 70.5,
+   "texto": "para este lado",
+   "zona": "abajo"
+  },
+  {
+   "desde": 71.0,
+   "hasta": 71.0,
+   "texto": "BALDES / ALCALDE / Hasta tenian",
+   "zona": "centro"
+  },
+  {
+   "desde": 71.5,
+   "hasta": 71.5,
+   "texto": "BALDES / ALCALD / un alcalde",
+   "zona": "centro"
+  },
+  {
+   "desde": 72.0,
+   "hasta": 72.5,
+   "texto": "ALCALDE / Con galera",
+   "zona": "centro"
+  },
+  {
+   "desde": 73.0,
+   "hasta": 73.0,
+   "texto": "ALCALDE / Vendiendobaldes",
+   "zona": "centro"
+  },
+  {
+   "desde": 73.5,
+   "hasta": 74.0,
+   "texto": "Entonces entendi",
+   "zona": "abajo"
+  },
+  {
+   "desde": 74.5,
+   "hasta": 74.5,
+   "texto": "El agua no entraba",
+   "zona": "abajo"
+  },
+  {
+   "desde": 75.0,
+   "hasta": 75.0,
+   "texto": "Nos la tirabamos",
+   "zona": "abajo"
+  },
+  {
+   "desde": 75.5,
+   "hasta": 76.0,
+   "texto": "entrenosotros",
+   "zona": "abajo"
+  },
+  {
+   "desde": 76.5,
+   "hasta": 76.5,
+   "texto": "Ellosa nosotros",
+   "zona": "abajo"
+  },
+  {
+   "desde": 77.0,
+   "hasta": 77.5,
+   "texto": "Nosotrosa ellos",
+   "zona": "abajo"
+  },
+  {
+   "desde": 78.0,
+   "hasta": 78.5,
+   "texto": "Hace cien ahos",
+   "zona": "abajo"
+  },
+  {
+   "desde": 79.0,
+   "hasta": 79.0,
+   "texto": "y se lo grité",
+   "zona": "abajo"
+  },
+  {
+   "desde": 79.5,
+   "hasta": 79.5,
+   "texto": "sopot e",
+   "zona": "abajo"
+  },
+  {
+   "desde": 80.0,
+   "hasta": 80.5,
+   "texto": ";Dejen de tirar!",
+   "zona": "abajo"
+  },
+  {
+   "desde": 81.0,
+   "hasta": 81.0,
+   "texto": "iQue dejen",
+   "zona": "abajo"
+  },
+  {
+   "desde": 81.5,
+   "hasta": 81.5,
+   "texto": "ellos primero!",
+   "zona": "abajo"
+  },
+  {
+   "desde": 82.0,
+   "hasta": 82.0,
+   "texto": "Del otrolado",
+   "zona": "abajo"
+  },
+  {
+   "desde": 82.5,
+   "hasta": 82.5,
+   "texto": "Del otro lado",
+   "zona": "abajo"
+  },
+  {
+   "desde": 83.0,
+   "hasta": 83.0,
+   "texto": "dijeron",
+   "zona": "abajo"
+  },
+  {
+   "desde": 83.5,
+   "hasta": 83.5,
+   "texto": "lo mismo",
+   "zona": "abajo"
+  },
+  {
+   "desde": 84.0,
+   "hasta": 84.0,
+   "texto": "Al otro dia",
+   "zona": "abajo"
+  },
+  {
+   "desde": 84.5,
+   "hasta": 85.0,
+   "texto": "volvi a subir",
+   "zona": "abajo"
+  },
+  {
+   "desde": 85.5,
+   "hasta": 85.5,
+   "texto": "del otro lado",
+   "zona": "abajo"
+  },
+  {
+   "desde": 86.0,
+   "hasta": 86.0,
+   "texto": "una chica",
+   "zona": "abajo"
+  },
+  {
+   "desde": 86.5,
+   "hasta": 86.5,
+   "texto": "decolitas",
+   "zona": "abajo"
+  },
+  {
+   "desde": 87.0,
+   "hasta": 87.5,
+   "texto": "con una boina roja",
+   "zona": "abajo"
+  },
+  {
+   "desde": 88.0,
+   "hasta": 88.0,
+   "texto": "estaba por tirar",
+   "zona": "abajo"
+  },
+  {
+   "desde": 88.5,
+   "hasta": 88.5,
+   "texto": "subalde",
+   "zona": "abajo"
+  },
+  {
+   "desde": 89.0,
+   "hasta": 89.0,
+   "texto": "Me vio",
+   "zona": "abajo"
+  },
+  {
+   "desde": 89.5,
+   "hasta": 90.0,
+   "texto": "Yo bajé el mio",
+   "zona": "abajo"
+  },
+  {
+   "desde": 90.5,
+   "hasta": 90.5,
+   "texto": "Ella me mir6",
+   "zona": "abajo"
+  },
+  {
+   "desde": 91.0,
+   "hasta": 91.0,
+   "texto": "un rato largo...",
+   "zona": "abajo"
+  },
+  {
+   "desde": 91.5,
+   "hasta": 92.0,
+   "texto": "y baj6 el suyo",
+   "zona": "abajo"
+  },
+  {
+   "desde": 92.5,
+   "hasta": 92.5,
+   "texto": "7 por primera vez",
+   "zona": "abajo"
+  },
+  {
+   "desde": 93.0,
+   "hasta": 93.5,
+   "texto": "en cien anos",
+   "zona": "abajo"
+  },
+  {
+   "desde": 94.0,
+   "hasta": 94.0,
+   "texto": "nuestra calle",
+   "zona": "abajo"
+  },
+  {
+   "desde": 94.5,
+   "hasta": 95.0,
+   "texto": "un chorro menos",
+   "zona": "abajo"
+  },
+  {
+   "desde": 95.5,
+   "hasta": 96.0,
+   "texto": "Me grit6 su nombre",
+   "zona": "abajo"
+  },
+  {
+   "desde": 96.5,
+   "hasta": 96.5,
+   "texto": "Gela",
+   "zona": "abajo"
+  },
+  {
+   "desde": 97.0,
+   "hasta": 97.0,
+   "texto": "la abuela",
+   "zona": "abajo"
+  },
+  {
+   "desde": 97.5,
+   "hasta": 97.5,
+   "texto": "miraba",
+   "zona": "abajo"
+  },
+  {
+   "desde": 98.0,
+   "hasta": 98.0,
+   "texto": "con su taza",
+   "zona": "abajo"
+  },
+  {
+   "desde": 98.5,
+   "hasta": 99.0,
+   "texto": "de té vacia",
+   "zona": "abajo"
+  },
+  {
+   "desde": 99.5,
+   "hasta": 99.5,
+   "texto": "Y sonreia",
+   "zona": "abajo"
+  },
+  {
+   "desde": 100.0,
+   "hasta": 100.0,
+   "texto": "Ahora",
+   "zona": "abajo"
+  },
+  {
+   "desde": 100.5,
+   "hasta": 100.5,
+   "texto": "cada manana",
+   "zona": "abajo"
+  },
+  {
+   "desde": 101.0,
+   "hasta": 101.0,
+   "texto": "subimos los dos",
+   "zona": "abajo"
+  },
+  {
+   "desde": 101.5,
+   "hasta": 102.0,
+   "texto": "al paredon",
+   "zona": "abajo"
+  },
+  {
+   "desde": 102.5,
+   "hasta": 102.5,
+   "texto": "Contamos",
+   "zona": "abajo"
+  },
+  {
+   "desde": 103.0,
+   "hasta": 104.0,
+   "texto": "Tres, dos, uno...",
+   "zona": "abajo"
+  },
+  {
+   "desde": 104.5,
+   "hasta": 104.5,
+   "texto": "Y no tiramos nada",
+   "zona": "abajo"
+  },
+  {
+   "desde": 105.0,
+   "hasta": 105.0,
+   "texto": "Somos dos",
+   "zona": "abajo"
+  },
+  {
+   "desde": 105.5,
+   "hasta": 105.5,
+   "texto": "Somosdos",
+   "zona": "abajo"
+  },
+  {
+   "desde": 106.0,
+   "hasta": 106.0,
+   "texto": "Faltan nueve",
+   "zona": "abajo"
+  },
+  {
+   "desde": 106.5,
+   "hasta": 106.5,
+   "texto": "mil novecientos",
+   "zona": "abajo"
+  },
+  {
+   "desde": 107.0,
+   "hasta": 107.5,
+   "texto": "noventa y ocho",
+   "zona": "abajo"
+  }
+ ],
+ "primer_texto_s": 0.0,
+ "texto_gancho": "En este pueblo | el agua nunca | deja de entrar | Vivimosen unpozo | Vivimosen un pozo",
+ "palabras_texto_gancho": 14,
+ "pct_tiempo_con_texto": 100,
+ "habla": {
+  "hay_voz": true,
+  "primera_palabra_s": 0.0,
+  "palabras": 456,
+  "palabras_por_seg": 4.22,
+  "palabras_por_seg_hablando": 4.94,
+  "palabras_primeros_3s": 14,
+  "frase_primeros_3s": "En este pueblo, el agua nunca deja de entrar. Vivimos en un pozo y"
+ },
+ "volumen": {
+  "integrado_lufs": -15.1,
+  "por_segundo": [
+   -46.0,
+   -15.1,
+   -14.1,
+   -14.4,
+   -15.1,
+   -14.5,
+   -13.9,
+   -14.6,
+   -14.9,
+   -15.0,
+   -16.2,
+   -15.3,
+   -14.7,
+   -16.2,
+   -15.0,
+   -16.1,
+   -14.9,
+   -14.8,
+   -15.8,
+   -16.7,
+   -17.4,
+   -14.9,
+   -16.3,
+   -14.2,
+   -14.4,
+   -15.4,
+   -15.4,
+   -14.8,
+   -15.4,
+   -15.7,
+   -15.0,
+   -14.7,
+   -15.9,
+   -15.7,
+   -15.2,
+   -15.7,
+   -15.0,
+   -16.6,
+   -16.0,
+   -14.8,
+   -14.9,
+   -14.1,
+   -15.8,
+   -15.6,
+   -16.9,
+   -15.9,
+   -14.8,
+   -14.8,
+   -15.8,
+   -14.9,
+   -13.0,
+   -13.7,
+   -15.9,
+   -14.8,
+   -14.7,
+   -14.0,
+   -15.2,
+   -14.7,
+   -15.6,
+   -14.4,
+   -15.2,
+   -14.6,
+   -15.1,
+   -15.2,
+   -14.3,
+   -15.2,
+   -15.8,
+   -15.3,
+   -15.7,
+   -15.3,
+   -15.5,
+   -16.5,
+   -17.5,
+   -16.2,
+   -16.1,
+   -16.1,
+   -15.7,
+   -15.6,
+   -16.0,
+   -16.6,
+   -15.8,
+   -11.9,
+   -14.8,
+   -14.6,
+   -15.4,
+   -16.5,
+   -15.6,
+   -15.3,
+   -16.1,
+   -16.6,
+   -15.2,
+   -16.5,
+   -16.8,
+   -14.5,
+   -15.3,
+   -14.9,
+   -14.9,
+   -15.1,
+   -15.7,
+   -15.0,
+   -15.4,
+   -14.8,
+   -15.3,
+   -17.3,
+   -15.8,
+   -16.9,
+   -13.9,
+   -21.2
+  ],
+  "silencios": [
+   {
+    "desde": 107.6,
+    "hasta": 108.0
+   }
+  ]
+ }
+}

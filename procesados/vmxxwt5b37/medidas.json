@@ -1,0 +1,628 @@
+{
+ "cortes": [
+  5.01,
+  7.97,
+  22.09,
+  29.2,
+  34.03,
+  36.57,
+  42.71,
+  46.71,
+  49.75,
+  54.45,
+  58.12,
+  61.36,
+  66.83,
+  74.51,
+  76.01,
+  78.65,
+  81.41,
+  82.38,
+  86.35,
+  88.25,
+  92.93,
+  95.6,
+  97.53,
+  98.77,
+  101.2,
+  150.38
+ ],
+ "n_cortes": 26,
+ "primer_corte_s": 5.01,
+ "cortes_por_10s": 1.69,
+ "plano_medio_s": 5.7,
+ "plano_mas_largo_s": 49.18,
+ "texto_pantalla": [
+  {
+   "desde": 0.0,
+   "hasta": 7.0,
+   "texto": "Fallecio de cancer / con un error que / muchas mujeres",
+   "zona": "abajo"
+  },
+  {
+   "desde": 7.5,
+   "hasta": 7.5,
+   "texto": "Fallecio decancer / con un error que / muchas mujeres",
+   "zona": "abajo"
+  },
+  {
+   "desde": 8.0,
+   "hasta": 10.0,
+   "texto": "Fallecio de cancer / con un error que / muchas mujeres",
+   "zona": "abajo"
+  },
+  {
+   "desde": 10.5,
+   "hasta": 10.5,
+   "texto": "Fallecio de / con unerroreu / muchasmujeres",
+   "zona": "abajo"
+  },
+  {
+   "desde": 11.0,
+   "hasta": 11.0,
+   "texto": "Prim",
+   "zona": "abajo"
+  },
+  {
+   "desde": 11.5,
+   "hasta": 13.0,
+   "texto": "Primeros Auxilios",
+   "zona": "abajo"
+  },
+  {
+   "desde": 13.5,
+   "hasta": 13.5,
+   "texto": "PrimerCA",
+   "zona": "abajo"
+  },
+  {
+   "desde": 14.5,
+   "hasta": 15.0,
+   "texto": "Maria Medina",
+   "zona": "abajo"
+  },
+  {
+   "desde": 15.5,
+   "hasta": 15.5,
+   "texto": "Maria Medina / tenla44anos",
+   "zona": "abajo"
+  },
+  {
+   "desde": 16.0,
+   "hasta": 17.0,
+   "texto": "Maria Medina / tenla 44 anos",
+   "zona": "abajo"
+  },
+  {
+   "desde": 17.5,
+   "hasta": 17.5,
+   "texto": "Dejoa3hijos",
+   "zona": "centro"
+  },
+  {
+   "desde": 18.0,
+   "hasta": 18.5,
+   "texto": "Dej6 a 3 hijos",
+   "zona": "centro"
+  },
+  {
+   "desde": 19.0,
+   "hasta": 19.5,
+   "texto": "Dej6 a 3 hijos / que todavia",
+   "zona": "centro"
+  },
+  {
+   "desde": 20.0,
+   "hasta": 22.0,
+   "texto": "Dej6 a 3 hijos / que todavia / la necesitaban",
+   "zona": "centro"
+  },
+  {
+   "desde": 22.5,
+   "hasta": 22.5,
+   "texto": "Dej0 a 3 hijos / que todavia / la necesitaban",
+   "zona": "centro"
+  },
+  {
+   "desde": 23.0,
+   "hasta": 23.0,
+   "texto": "Dej6a3hijos / que todavia / la necesitaban",
+   "zona": "centro"
+  },
+  {
+   "desde": 29.0,
+   "hasta": 29.0,
+   "texto": "cuidai",
+   "zona": "centro"
+  },
+  {
+   "desde": 29.5,
+   "hasta": 30.5,
+   "texto": "Cuidarse era un lujo...",
+   "zona": "centro"
+  },
+  {
+   "desde": 31.0,
+   "hasta": 31.0,
+   "texto": "Cuidarse era un lujo... / aguantara costumbre",
+   "zona": "centro"
+  },
+  {
+   "desde": 31.5,
+   "hasta": 31.5,
+   "texto": "Cuidarse era un lujo... / aguantar era costumbre",
+   "zona": "centro"
+  },
+  {
+   "desde": 32.0,
+   "hasta": 32.0,
+   "texto": "Cuidarse era un Iujo... / aguantar era costumbre",
+   "zona": "centro"
+  },
+  {
+   "desde": 32.5,
+   "hasta": 33.5,
+   "texto": "Cuidarse era un lujo... / aguantar era costumbre",
+   "zona": "centro"
+  },
+  {
+   "desde": 34.0,
+   "hasta": 34.0,
+   "texto": "Alos 40 anos,le / tetectaron cancer",
+   "zona": "centro"
+  },
+  {
+   "desde": 34.5,
+   "hasta": 34.5,
+   "texto": "A los 40 anos, le / detectaron cancer",
+   "zona": "centro"
+  },
+  {
+   "desde": 35.0,
+   "hasta": 35.0,
+   "texto": "A los 40 anos,le / detectaron cancer",
+   "zona": "centro"
+  },
+  {
+   "desde": 35.5,
+   "hasta": 38.5,
+   "texto": "A los 40 anos, le / detectaron cancer",
+   "zona": "centro"
+  },
+  {
+   "desde": 39.0,
+   "hasta": 39.0,
+   "texto": "FAMIL",
+   "zona": "centro"
+  },
+  {
+   "desde": 39.5,
+   "hasta": 39.5,
+   "texto": "HA FANI / Primeros Auxilios",
+   "zona": "centro"
+  },
+  {
+   "desde": 40.0,
+   "hasta": 40.0,
+   "texto": "PrimerosAuxilios",
+   "zona": "abajo"
+  },
+  {
+   "desde": 40.5,
+   "hasta": 40.5,
+   "texto": "HES / FANLU / PrimerosAuxilios",
+   "zona": "centro"
+  },
+  {
+   "desde": 41.0,
+   "hasta": 41.0,
+   "texto": "RES / Primeros Auxilios",
+   "zona": "centro"
+  },
+  {
+   "desde": 41.5,
+   "hasta": 41.5,
+   "texto": "REE / Primeros Auxilios",
+   "zona": "centro"
+  },
+  {
+   "desde": 42.0,
+   "hasta": 42.0,
+   "texto": "Primeros Auxilios",
+   "zona": "abajo"
+  },
+  {
+   "desde": 42.5,
+   "hasta": 42.5,
+   "texto": "Primeros Auxilios / JARE",
+   "zona": "abajo"
+  },
+  {
+   "desde": 43.0,
+   "hasta": 43.0,
+   "texto": "Primeros Auxilios",
+   "zona": "abajo"
+  },
+  {
+   "desde": 43.5,
+   "hasta": 43.5,
+   "texto": "Auxilios",
+   "zona": "abajo"
+  },
+  {
+   "desde": 44.0,
+   "hasta": 44.0,
+   "texto": "Prime OstAuxilios",
+   "zona": "abajo"
+  },
+  {
+   "desde": 44.5,
+   "hasta": 44.5,
+   "texto": "JEMA FAMiLIARES / PrimerosAuxilios",
+   "zona": "centro"
+  },
+  {
+   "desde": 45.0,
+   "hasta": 45.0,
+   "texto": "DEMA FAMILIARES / Primeros Auxilios",
+   "zona": "centro"
+  },
+  {
+   "desde": 45.5,
+   "hasta": 45.5,
+   "texto": "DEM FAMILIARES / Primeros Auxilio",
+   "zona": "centro"
+  },
+  {
+   "desde": 46.0,
+   "hasta": 46.0,
+   "texto": "JARE",
+   "zona": "centro"
+  },
+  {
+   "desde": 58.5,
+   "hasta": 59.5,
+   "texto": "UINA",
+   "zona": "centro"
+  },
+  {
+   "desde": 67.0,
+   "hasta": 68.0,
+   "texto": "Cuando por fin fue al / doctor",
+   "zona": "centro"
+  },
+  {
+   "desde": 68.5,
+   "hasta": 69.0,
+   "texto": "Ya era tarde",
+   "zona": "centro"
+  },
+  {
+   "desde": 70.0,
+   "hasta": 73.5,
+   "texto": "El cancer ya habia / avanzado",
+   "zona": "centro"
+  },
+  {
+   "desde": 74.0,
+   "hasta": 79.5,
+   "texto": "El tiempo no / regreso",
+   "zona": "centro"
+  },
+  {
+   "desde": 80.0,
+   "hasta": 80.0,
+   "texto": "regreso",
+   "zona": "abajo"
+  },
+  {
+   "desde": 80.5,
+   "hasta": 80.5,
+   "texto": "Eltiempo no / regreso",
+   "zona": "centro"
+  },
+  {
+   "desde": 81.0,
+   "hasta": 81.0,
+   "texto": "tiempo no / egresu",
+   "zona": "centro"
+  },
+  {
+   "desde": 93.5,
+   "hasta": 96.0,
+   "texto": "Esto es para ti",
+   "zona": "abajo"
+  },
+  {
+   "desde": 96.5,
+   "hasta": 96.5,
+   "texto": "Esto es para ti / ACVOOR",
+   "zona": "abajo"
+  },
+  {
+   "desde": 97.0,
+   "hasta": 97.0,
+   "texto": "Esto es para ti / ALHAODA",
+   "zona": "abajo"
+  },
+  {
+   "desde": 97.5,
+   "hasta": 100.5,
+   "texto": "Esto es para ti",
+   "zona": "abajo"
+  },
+  {
+   "desde": 101.0,
+   "hasta": 101.0,
+   "texto": "ECuanto llevas / posponiendolo",
+   "zona": "centro"
+  },
+  {
+   "desde": 101.5,
+   "hasta": 109.5,
+   "texto": "&Cuanto llevas / posponiendolo?",
+   "zona": "centro"
+  },
+  {
+   "desde": 110.0,
+   "hasta": 111.0,
+   "texto": "No mueras por / tus hijos",
+   "zona": "centro"
+  },
+  {
+   "desde": 111.5,
+   "hasta": 111.5,
+   "texto": "ive para ellos",
+   "zona": "centro"
+  },
+  {
+   "desde": 112.0,
+   "hasta": 112.5,
+   "texto": "Vive para ellos",
+   "zona": "centro"
+  },
+  {
+   "desde": 113.0,
+   "hasta": 114.0,
+   "texto": "Hazte el chequeo",
+   "zona": "centro"
+  },
+  {
+   "desde": 114.5,
+   "hasta": 116.0,
+   "texto": "Agenda la cita",
+   "zona": "centro"
+  },
+  {
+   "desde": 116.5,
+   "hasta": 118.0,
+   "texto": "Revisate",
+   "zona": "centro"
+  },
+  {
+   "desde": 119.5,
+   "hasta": 119.5,
+   "texto": "6G",
+   "zona": "arriba"
+  },
+  {
+   "desde": 121.5,
+   "hasta": 121.5,
+   "texto": "CD",
+   "zona": "centro"
+  },
+  {
+   "desde": 122.5,
+   "hasta": 130.5,
+   "texto": "Cuidarte tambien / es amar",
+   "zona": "centro"
+  },
+  {
+   "desde": 135.0,
+   "hasta": 135.0,
+   "texto": "60",
+   "zona": "arriba"
+  },
+  {
+   "desde": 137.5,
+   "hasta": 150.0,
+   "texto": "Comparte",
+   "zona": "centro"
+  },
+  {
+   "desde": 151.0,
+   "hasta": 151.0,
+   "texto": "meric / prc",
+   "zona": "abajo"
+  },
+  {
+   "desde": 151.5,
+   "hasta": 154.0,
+   "texto": "No sustituye / recomendaciones / medicas o sanitarias / profesionales",
+   "zona": "centro"
+  }
+ ],
+ "primer_texto_s": 0.0,
+ "texto_gancho": "Fallecio de cancer / con un error que / muchas mujeres",
+ "palabras_texto_gancho": 9,
+ "pct_tiempo_con_texto": 70,
+ "habla": {
+  "hay_voz": true,
+  "primera_palabra_s": 0.0,
+  "palabras": 381,
+  "palabras_por_seg": 2.47,
+  "palabras_por_seg_hablando": 2.54,
+  "palabras_primeros_3s": 9,
+  "frase_primeros_3s": "falleció de cáncer con un error que muchas mujeres"
+ },
+ "volumen": {
+  "integrado_lufs": -14.8,
+  "por_segundo": [
+   -43.3,
+   -8.8,
+   -14.5,
+   -16.0,
+   -30.6,
+   -17.5,
+   -21.6,
+   -19.0,
+   -14.9,
+   -15.5,
+   -14.0,
+   -11.9,
+   -16.7,
+   -20.5,
+   -17.3,
+   -16.9,
+   -13.1,
+   -17.9,
+   -17.2,
+   -16.1,
+   -19.6,
+   -42.5,
+   -16.5,
+   -15.7,
+   -16.3,
+   -15.4,
+   -13.6,
+   -18.1,
+   -19.8,
+   -15.1,
+   -14.1,
+   -20.7,
+   -16.8,
+   -19.8,
+   -15.7,
+   -12.4,
+   -17.2,
+   -16.0,
+   -15.9,
+   -13.9,
+   -11.3,
+   -17.3,
+   -22.4,
+   -14.6,
+   -22.3,
+   -14.3,
+   -17.8,
+   -15.4,
+   -14.9,
+   -19.7,
+   -17.4,
+   -17.7,
+   -13.6,
+   -12.9,
+   -22.9,
+   -17.7,
+   -17.4,
+   -17.7,
+   -16.9,
+   -19.4,
+   -21.9,
+   -23.0,
+   -17.2,
+   -21.0,
+   -20.5,
+   -18.0,
+   -21.9,
+   -13.8,
+   -13.1,
+   -26.3,
+   -16.2,
+   -16.5,
+   -18.7,
+   -16.3,
+   -17.1,
+   -16.8,
+   -17.2,
+   -16.6,
+   -20.3,
+   -18.2,
+   -19.7,
+   -21.7,
+   -21.4,
+   -19.4,
+   -21.4,
+   -23.4,
+   -18.4,
+   -17.4,
+   -16.9,
+   -15.7,
+   -17.3,
+   -13.9,
+   -15.2,
+   -20.2,
+   -16.5,
+   -16.7,
+   -17.5,
+   -14.6,
+   -15.0,
+   -17.9,
+   -27.7,
+   -18.5,
+   -16.2,
+   -15.2,
+   -13.4,
+   -17.3,
+   -15.3,
+   -15.9,
+   -18.0,
+   -21.1,
+   -16.2,
+   -19.3,
+   -19.0,
+   -14.5,
+   -19.3,
+   -11.5,
+   -16.3,
+   -18.8,
+   -23.3,
+   -11.7,
+   -15.3,
+   -15.4,
+   -14.3,
+   -10.5,
+   -17.0,
+   -18.7,
+   -12.5,
+   -17.7,
+   -12.0,
+   -14.4,
+   -17.4,
+   -15.7,
+   -17.8,
+   -19.0,
+   -21.4,
+   -16.9,
+   -19.5,
+   -18.5,
+   -13.4,
+   -20.4,
+   -22.6,
+   -22.6,
+   -18.8,
+   -16.8,
+   -12.3,
+   -13.7,
+   -20.0,
+   -13.7,
+   -12.5,
+   -23.2,
+   -16.9,
+   -12.4,
+   -15.0,
+   -13.7,
+   -30.7
+  ],
+  "silencios": [
+   {
+    "desde": 21.1,
+    "hasta": 22.2
+   },
+   {
+    "desde": 154.3,
+    "hasta": 154.7
+   }
+  ]
+ }
+}

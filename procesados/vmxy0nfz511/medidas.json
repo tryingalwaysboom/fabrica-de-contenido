@@ -1,0 +1,1382 @@
+{
+ "cortes": [
+  14.97,
+  47.28,
+  50.8,
+  54.93,
+  61.28,
+  68.0,
+  73.45,
+  79.28,
+  83.53,
+  90.3,
+  104.85
+ ],
+ "n_cortes": 11,
+ "primer_corte_s": 14.97,
+ "cortes_por_10s": 0.99,
+ "plano_medio_s": 9.25,
+ "plano_mas_largo_s": 32.31,
+ "texto_pantalla": [
+  {
+   "desde": 0.0,
+   "hasta": 0.0,
+   "texto": "POR QUE / Date",
+   "zona": "centro"
+  },
+  {
+   "desde": 0.5,
+   "hasta": 0.5,
+   "texto": "POR QUE ESTE / CARACOL / Short Date",
+   "zona": "centro"
+  },
+  {
+   "desde": 1.0,
+   "hasta": 1.0,
+   "texto": "POR QUE ESTE / CARACOL SE SUBE / Date / Short",
+   "zona": "centro"
+  },
+  {
+   "desde": 1.5,
+   "hasta": 1.5,
+   "texto": "A LO MAS / Date",
+   "zona": "centro"
+  },
+  {
+   "desde": 2.0,
+   "hasta": 2.0,
+   "texto": "A LO MAS ALTO / Date- / Short",
+   "zona": "centro"
+  },
+  {
+   "desde": 2.5,
+   "hasta": 2.5,
+   "texto": "UN / Short",
+   "zona": "centro"
+  },
+  {
+   "desde": 3.0,
+   "hasta": 3.0,
+   "texto": "UN PAJARO LE / Short",
+   "zona": "centro"
+  },
+  {
+   "desde": 3.5,
+   "hasta": 3.5,
+   "texto": "UN PAJARO LE / ARRANQUEUN / Date- / Short",
+   "zona": "centro"
+  },
+  {
+   "desde": 4.0,
+   "hasta": 4.0,
+   "texto": "UN PAJARO LE / ARRANQUE UN / 2oro / Date\" / Short",
+   "zona": "centro"
+  },
+  {
+   "desde": 4.5,
+   "hasta": 5.0,
+   "texto": "MiRALO:",
+   "zona": "arriba"
+  },
+  {
+   "desde": 5.5,
+   "hasta": 5.5,
+   "texto": "MiRALO: SUS / OJOS",
+   "zona": "arriba"
+  },
+  {
+   "desde": 6.0,
+   "hasta": 6.5,
+   "texto": "HINCHADOS,",
+   "zona": "arriba"
+  },
+  {
+   "desde": 7.0,
+   "hasta": 7.0,
+   "texto": "HINCHADOS,CON / RAYAS",
+   "zona": "arriba"
+  },
+  {
+   "desde": 7.5,
+   "hasta": 8.0,
+   "texto": "HINCHADOS,CON / RAYAS VERDES,",
+   "zona": "arriba"
+  },
+  {
+   "desde": 8.5,
+   "hasta": 8.5,
+   "texto": "LATEN COMO",
+   "zona": "arriba"
+  },
+  {
+   "desde": 9.0,
+   "hasta": 9.5,
+   "texto": "LATEN COMO DOS / ORUGAS.",
+   "zona": "arriba"
+  },
+  {
+   "desde": 10.0,
+   "hasta": 10.0,
+   "texto": "ESO",
+   "zona": "arriba"
+  },
+  {
+   "desde": 10.5,
+   "hasta": 10.5,
+   "texto": "ESO QUE LATE / Date- / Short",
+   "zona": "centro"
+  },
+  {
+   "desde": 11.0,
+   "hasta": 11.0,
+   "texto": "ESO QUELATE NO / Date / Short",
+   "zona": "centro"
+  },
+  {
+   "desde": 11.5,
+   "hasta": 11.5,
+   "texto": ":oro / Short Date",
+   "zona": "centro"
+  },
+  {
+   "desde": 12.0,
+   "hasta": 12.0,
+   "texto": ":oro / Date / Short",
+   "zona": "centro"
+  },
+  {
+   "desde": 12.5,
+   "hasta": 12.5,
+   "texto": "OJO:ES UN / GUSANO / Date\"",
+   "zona": "centro"
+  },
+  {
+   "desde": 13.0,
+   "hasta": 13.0,
+   "texto": "OJO: ES UN / GUSANO QUELO / Short",
+   "zona": "centro"
+  },
+  {
+   "desde": 13.5,
+   "hasta": 13.5,
+   "texto": "MANEJA DESDE",
+   "zona": "arriba"
+  },
+  {
+   "desde": 14.0,
+   "hasta": 14.5,
+   "texto": "MANEJADESDE / DENTRO. / Short",
+   "zona": "centro"
+  },
+  {
+   "desde": 15.0,
+   "hasta": 15.0,
+   "texto": "TODOEMPIEZA / Short Date",
+   "zona": "centro"
+  },
+  {
+   "desde": 15.5,
+   "hasta": 15.5,
+   "texto": "TODOEMPIEZA / CON UNA / Short Date'",
+   "zona": "centro"
+  },
+  {
+   "desde": 16.0,
+   "hasta": 16.0,
+   "texto": "TODOEMPIEZA / CON UNA CACA DE / Date / Short",
+   "zona": "centro"
+  },
+  {
+   "desde": 16.5,
+   "hasta": 16.5,
+   "texto": "PAJARO LLENA / Date / Short",
+   "zona": "centro"
+  },
+  {
+   "desde": 17.0,
+   "hasta": 17.0,
+   "texto": "PAJARO LLENA DE / HUEVOS / Date\" / Short",
+   "zona": "centro"
+  },
+  {
+   "desde": 17.5,
+   "hasta": 17.5,
+   "texto": "PAJARO LLENA DE / HUEVOS DE ESTE / Date / Short",
+   "zona": "centro"
+  },
+  {
+   "desde": 18.0,
+   "hasta": 18.0,
+   "texto": "GUSANO. / Date / Short",
+   "zona": "centro"
+  },
+  {
+   "desde": 18.5,
+   "hasta": 18.5,
+   "texto": "EL / Short Date",
+   "zona": "centro"
+  },
+  {
+   "desde": 19.0,
+   "hasta": 19.0,
+   "texto": "EL CARACOL SE / Short Date'",
+   "zona": "centro"
+  },
+  {
+   "desde": 19.5,
+   "hasta": 19.5,
+   "texto": "ELCARACOL SE LA / COME, / Short Daté",
+   "zona": "centro"
+  },
+  {
+   "desde": 20.0,
+   "hasta": 20.0,
+   "texto": "EN SU / Date / Short",
+   "zona": "centro"
+  },
+  {
+   "desde": 20.5,
+   "hasta": 20.5,
+   "texto": "EN SU ESTOMAGO / Daté ANCHO DEL CUADRO / Short 10-4m",
+   "zona": "centro"
+  },
+  {
+   "desde": 21.0,
+   "hasta": 21.0,
+   "texto": "EN SU ESTOMAGO / SALE UNA LARVA / Daté ANCHO DEL CUADRO / 10- m / 8,1m",
+   "zona": "centro"
+  },
+  {
+   "desde": 21.5,
+   "hasta": 21.5,
+   "texto": "TAN / Date ANCHO DEL CUADRO / Short 10- m / 0,1mm",
+   "zona": "centro"
+  },
+  {
+   "desde": 22.0,
+   "hasta": 22.0,
+   "texto": "TAN PEQUENA / 1 MILIMETRO / Short Date",
+   "zona": "centro"
+  },
+  {
+   "desde": 22.5,
+   "hasta": 22.5,
+   "texto": "TAN PEQUENA / QUE CABRIAN / 1 MILIMETRO / Date",
+   "zona": "centro"
+  },
+  {
+   "desde": 23.0,
+   "hasta": 23.0,
+   "texto": "CUARENTA / 1 MILIMETRO / Short Date 40 / LARVAS",
+   "zona": "centro"
+  },
+  {
+   "desde": 23.5,
+   "hasta": 23.5,
+   "texto": "CUARENTA EN / 1 MILIMETRO / Date 40 / LARVAS",
+   "zona": "centro"
+  },
+  {
+   "desde": 24.0,
+   "hasta": 24.5,
+   "texto": "CUARENTAENUN / MILiMETRO. / 1 MILIMETRO / Date 40 / LARVAS",
+   "zona": "centro"
+  },
+  {
+   "desde": 25.0,
+   "hasta": 25.0,
+   "texto": "LLEGA / Short Dater",
+   "zona": "centro"
+  },
+  {
+   "desde": 25.5,
+   "hasta": 25.5,
+   "texto": "LLEGAA SU / HiGADO / HIGADO / Date' / Short",
+   "zona": "centro"
+  },
+  {
+   "desde": 26.0,
+   "hasta": 26.0,
+   "texto": "LLEGAA SU / HIGADO Y CRECE / HIGADO / Short Lates",
+   "zona": "centro"
+  },
+  {
+   "desde": 26.5,
+   "hasta": 26.5,
+   "texto": "COMO UN / HIGADO / Date' / Short",
+   "zona": "centro"
+  },
+  {
+   "desde": 27.0,
+   "hasta": 27.0,
+   "texto": "COMO UN ARBoL, / Date / Short",
+   "zona": "centro"
+  },
+  {
+   "desde": 27.5,
+   "hasta": 27.5,
+   "texto": "COmO Un ARBOl, / ECHANDO / Date\" / Short",
+   "zona": "centro"
+  },
+  {
+   "desde": 28.0,
+   "hasta": 28.0,
+   "texto": "COMO UN ARBOL, / ECHANDORAMAS / Short Date'",
+   "zona": "centro"
+  },
+  {
+   "desde": 28.5,
+   "hasta": 28.5,
+   "texto": "POR TODO / Date\" / Short",
+   "zona": "centro"
+  },
+  {
+   "desde": 29.0,
+   "hasta": 29.5,
+   "texto": "POR TODO SU / CUERPO. / Short Date",
+   "zona": "centro"
+  },
+  {
+   "desde": 30.0,
+   "hasta": 30.0,
+   "texto": "PUEDE PESAR / Short Date'",
+   "zona": "centro"
+  },
+  {
+   "desde": 30.5,
+   "hasta": 30.5,
+   "texto": "PUEDEPESARLA / QUINTA / 1/5GUSANO / Date' / Short",
+   "zona": "centro"
+  },
+  {
+   "desde": 31.0,
+   "hasta": 31.0,
+   "texto": "PUEDEPESARLA / QUINTAPARTE / 1/5GUSANO / Date / Short",
+   "zona": "centro"
+  },
+  {
+   "desde": 31.5,
+   "hasta": 32.0,
+   "texto": "DEL CARACOL: / 1/5GUSANO / Short",
+   "zona": "centro"
+  },
+  {
+   "desde": 32.5,
+   "hasta": 32.5,
+   "texto": "CARGARAS / Date / Short 0KG",
+   "zona": "centro"
+  },
+  {
+   "desde": 33.0,
+   "hasta": 33.0,
+   "texto": "CARGARAS POR / Date / Short OKG",
+   "zona": "centro"
+  },
+  {
+   "desde": 33.5,
+   "hasta": 33.5,
+   "texto": "CARGARAS POR / DENTRO A / Date / Short / θKG",
+   "zona": "centro"
+  },
+  {
+   "desde": 34.0,
+   "hasta": 34.0,
+   "texto": "CARGARAS POR / DENTROAUN / NINO / 14 / KG / UN NINO / Dateé / Short / +14 KG",
+   "zona": "centro"
+  },
+  {
+   "desde": 34.5,
+   "hasta": 34.5,
+   "texto": "DEQUINCE KILOS. / +15 / KG / UN NINO / Short Date",
+   "zona": "centro"
+  },
+  {
+   "desde": 35.0,
+   "hasta": 35.0,
+   "texto": "DEQUINCEKILOS. / +15 / KG / UN NINO / Short Date",
+   "zona": "centro"
+  },
+  {
+   "desde": 35.5,
+   "hasta": 35.5,
+   "texto": "EN / +15 / KG / UN NINO / Date / Short",
+   "zona": "centro"
+  },
+  {
+   "desde": 36.0,
+   "hasta": 36.0,
+   "texto": "EN LA PUNTA DE / Date\" / Short",
+   "zona": "centro"
+  },
+  {
+   "desde": 36.5,
+   "hasta": 36.5,
+   "texto": "ENLAPUNTADE / LASRAMAS / Date / Short",
+   "zona": "centro"
+  },
+  {
+   "desde": 37.0,
+   "hasta": 37.5,
+   "texto": "CRECEN SACOS, / Date / Short",
+   "zona": "centro"
+  },
+  {
+   "desde": 38.0,
+   "hasta": 38.0,
+   "texto": "CRECENSACOS, / CONHASTA / 96 CRIAS / EN UN SACO",
+   "zona": "arriba"
+  },
+  {
+   "desde": 38.5,
+   "hasta": 38.5,
+   "texto": "DOSCIENTAS / 232 CRIAS / EN UN SACO",
+   "zona": "arriba"
+  },
+  {
+   "desde": 39.0,
+   "hasta": 39.0,
+   "texto": "DOSCIENTAS / CINCUENTA / 250 CRIAS / EN UNSACO",
+   "zona": "arriba"
+  },
+  {
+   "desde": 39.5,
+   "hasta": 39.5,
+   "texto": "DOSCIENTAS / CINCUENTA CRIAS / 250 CRIAS / ENUNSACO",
+   "zona": "arriba"
+  },
+  {
+   "desde": 40.0,
+   "hasta": 40.5,
+   "texto": "CADA UNO. / 250 CRIAS / EN UNSACO",
+   "zona": "arriba"
+  },
+  {
+   "desde": 41.0,
+   "hasta": 41.0,
+   "texto": "UN SACO",
+   "zona": "arriba"
+  },
+  {
+   "desde": 41.5,
+   "hasta": 41.5,
+   "texto": "UN SACO MADURO",
+   "zona": "arriba"
+  },
+  {
+   "desde": 42.0,
+   "hasta": 42.0,
+   "texto": "UN SACO MADURO / SEMETE EN / Date / Short",
+   "zona": "centro"
+  },
+  {
+   "desde": 42.5,
+   "hasta": 42.5,
+   "texto": "EL TENTACULO / Short",
+   "zona": "centro"
+  },
+  {
+   "desde": 43.0,
+   "hasta": 43.0,
+   "texto": "EL TENTACULO / DEL OJO, / Short",
+   "zona": "centro"
+  },
+  {
+   "desde": 43.5,
+   "hasta": 43.5,
+   "texto": "EL TENTACULO / DEL OJO, LO / Short",
+   "zona": "centro"
+  },
+  {
+   "desde": 44.0,
+   "hasta": 44.0,
+   "texto": "INFLA,",
+   "zona": "arriba"
+  },
+  {
+   "desde": 44.5,
+   "hasta": 44.5,
+   "texto": "INFLA,LO PINTA",
+   "zona": "arriba"
+  },
+  {
+   "desde": 45.0,
+   "hasta": 45.0,
+   "texto": "INFLA, LO PINTA / DE RAYAS",
+   "zona": "arriba"
+  },
+  {
+   "desde": 45.5,
+   "hasta": 45.5,
+   "texto": "EMPIEZA",
+   "zona": "arriba"
+  },
+  {
+   "desde": 46.0,
+   "hasta": 46.0,
+   "texto": "EMPIEZAA",
+   "zona": "arriba"
+  },
+  {
+   "desde": 46.5,
+   "hasta": 46.5,
+   "texto": "EMPIEZAALATIR.",
+   "zona": "arriba"
+  },
+  {
+   "desde": 47.0,
+   "hasta": 47.0,
+   "texto": "PARA",
+   "zona": "arriba"
+  },
+  {
+   "desde": 47.5,
+   "hasta": 47.5,
+   "texto": "PARA UN PAJARO, / Date LO QUEVEELPAJARO / Short",
+   "zona": "centro"
+  },
+  {
+   "desde": 48.0,
+   "hasta": 48.0,
+   "texto": "PARA UN PAJARO, / ESO / Date LO QUE VE EL PAJARO / Short",
+   "zona": "centro"
+  },
+  {
+   "desde": 48.5,
+   "hasta": 48.5,
+   "texto": "ORUGA / Date UNA ORUGA / Short",
+   "zona": "centro"
+  },
+  {
+   "desde": 49.0,
+   "hasta": 49.0,
+   "texto": "ORUGA JUGOSA / Date' UNA ORUGA / Short",
+   "zona": "centro"
+  },
+  {
+   "desde": 49.5,
+   "hasta": 50.0,
+   "texto": "ORUGA JUGOSA / RETORCIENDOSE. / Daté UNA ORUGA / Short",
+   "zona": "centro"
+  },
+  {
+   "desde": 50.5,
+   "hasta": 50.5,
+   "texto": "PERO / Date UNA ORUGA / Short",
+   "zona": "centro"
+  },
+  {
+   "desde": 51.0,
+   "hasta": 51.0,
+   "texto": "PEROLOS / CARACOLES / Date / Short",
+   "zona": "centro"
+  },
+  {
+   "desde": 51.5,
+   "hasta": 51.5,
+   "texto": "PEROLOS / CARACOLES SE / Date / Short",
+   "zona": "centro"
+  },
+  {
+   "desde": 52.0,
+   "hasta": 52.0,
+   "texto": "EN / Short Date",
+   "zona": "centro"
+  },
+  {
+   "desde": 52.5,
+   "hasta": 52.5,
+   "texto": "EN LA SOMBRA, / Short",
+   "zona": "centro"
+  },
+  {
+   "desde": 53.0,
+   "hasta": 53.0,
+   "texto": "EN LA SOMBRA, / DONDE / Short",
+   "zona": "centro"
+  },
+  {
+   "desde": 53.5,
+   "hasta": 53.5,
+   "texto": "PAJARO / Short Date'",
+   "zona": "centro"
+  },
+  {
+   "desde": 54.0,
+   "hasta": 54.0,
+   "texto": "PAJARO MIRA. / Date' / Short",
+   "zona": "centro"
+  },
+  {
+   "desde": 54.5,
+   "hasta": 54.5,
+   "texto": "PAJARO MIRA. / Date'",
+   "zona": "centro"
+  },
+  {
+   "desde": 55.0,
+   "hasta": 55.0,
+   "texto": "POR ESO EL / GUSANO / Date / Short",
+   "zona": "centro"
+  },
+  {
+   "desde": 55.5,
+   "hasta": 55.5,
+   "texto": "PORESOEL / GUSANO TAMBIEN / Date",
+   "zona": "centro"
+  },
+  {
+   "desde": 56.0,
+   "hasta": 56.0,
+   "texto": "CONTROLA: / Dat",
+   "zona": "centro"
+  },
+  {
+   "desde": 56.5,
+   "hasta": 56.5,
+   "texto": "CONTROLA: / Date / Short",
+   "zona": "centro"
+  },
+  {
+   "desde": 57.0,
+   "hasta": 57.0,
+   "texto": "CONTROLA:LO / HACE / Date",
+   "zona": "centro"
+  },
+  {
+   "desde": 57.5,
+   "hasta": 57.5,
+   "texto": "CONTROLA:LO / HACE CAMINAR / Date",
+   "zona": "centro"
+  },
+  {
+   "desde": 58.0,
+   "hasta": 58.0,
+   "texto": "CONTROLA:LO / HACE CAMINAR / MAS, / Date / Short",
+   "zona": "centro"
+  },
+  {
+   "desde": 58.5,
+   "hasta": 58.5,
+   "texto": "SUBIR MAS / Date",
+   "zona": "centro"
+  },
+  {
+   "desde": 59.0,
+   "hasta": 59.0,
+   "texto": "SUBIR MAS ALTO / Short Date",
+   "zona": "centro"
+  },
+  {
+   "desde": 59.5,
+   "hasta": 59.5,
+   "texto": "SUBIR MAS ALTO Y / QUEDARSE / Date' / Short",
+   "zona": "centro"
+  },
+  {
+   "desde": 60.0,
+   "hasta": 60.0,
+   "texto": "PLENA / Date / Short",
+   "zona": "centro"
+  },
+  {
+   "desde": 60.5,
+   "hasta": 60.5,
+   "texto": "PLENA LUZ / Date- / Short",
+   "zona": "centro"
+  },
+  {
+   "desde": 61.0,
+   "hasta": 61.0,
+   "texto": "EN / Short Date",
+   "zona": "centro"
+  },
+  {
+   "desde": 61.5,
+   "hasta": 61.5,
+   "texto": "ENPOLONIA, / Estudio en Polonia · 2014 / WesotowskayWesotowski / JournalofZoology / Date'",
+   "zona": "centro"
+  },
+  {
+   "desde": 62.0,
+   "hasta": 62.0,
+   "texto": "EN POLONIA,MAS / DE / Estudio en Polonia · 2014 / WesotowskayWesotowski / JournalofZoology / INFECTADOS / QQQ / 12 / Date'",
+   "zona": "centro"
+  },
+  {
+   "desde": 62.5,
+   "hasta": 62.5,
+   "texto": "EN POLONIA,MAS / DELAMITAD / Estudio en Polonia · 2014 / WesotowskayWesotowski / Journal of Zoology / INFECTADOS / 46 / Date'",
+   "zona": "centro"
+  },
+  {
+   "desde": 63.0,
+   "hasta": 63.0,
+   "texto": "DELOS / INFECTADOS / EstudioenPolonia·2014 / WesotowskayWesotowski / JournalofZoology / INFECTADOS / 53 / Date'",
+   "zona": "centro"
+  },
+  {
+   "desde": 63.5,
+   "hasta": 63.5,
+   "texto": "DELOS / INFECTADOSSE / INFECTADOS / 53 / Date' / Short",
+   "zona": "centro"
+  },
+  {
+   "desde": 64.0,
+   "hasta": 64.0,
+   "texto": "AL / INFECTADOS / 53 / ALDESCUBIERTO / Date / Short",
+   "zona": "centro"
+  },
+  {
+   "desde": 64.5,
+   "hasta": 64.5,
+   "texto": "ALDESCUBIERTO; / INFECTADOS / 53 / ALDESCUBIERTO / Date",
+   "zona": "centro"
+  },
+  {
+   "desde": 65.0,
+   "hasta": 65.0,
+   "texto": "ALDESCUBIERTO; / Estudio en Polonia·2014 / WesotowskayWesotowski / JournalofZoology / INFECTADOS SANOS / 53 / ALDESCUBIERTO / Date / Short",
+   "zona": "centro"
+  },
+  {
+   "desde": 65.5,
+   "hasta": 65.5,
+   "texto": "ALDESCUBIERTO; / DE LOS SANOS, / Estudio en Polonia ·2014 / WesotowskayWesotowski / Journal of Zoology / INFECTADOS SANOS / 53 17 / AL'DESCUBIERTO / Date",
+   "zona": "centro"
+  },
+  {
+   "desde": 66.0,
+   "hasta": 66.0,
+   "texto": "SOLO / Estudio en Polonia ·2014 / Wesotowskay Wesotowski / Journalof Zoology / INFECTADOS SANOS / 53 26 / ALDESCUBIERTO / Date / Short",
+   "zona": "centro"
+  },
+  {
+   "desde": 66.5,
+   "hasta": 66.5,
+   "texto": "SOLO UNO DE / Estudio en Polonia ·2014 / Wesotowskay Wesotowski / Journalof Zoology / INFECTADOS SANOS / 53 28 / AL'DESCUBIERTO / Date",
+   "zona": "centro"
+  },
+  {
+   "desde": 67.0,
+   "hasta": 67.0,
+   "texto": "SOLO UNO DE / CADACUATRO. / Estudio enPolonia·2014 / Wesotowskay Wesotowski / Journalof Zoology / INFECTADOS SANOS / 53 28 / ALDESCUBIERTO 1DECADA4 / Date'",
+   "zona": "centro"
+  },
+  {
+   "desde": 67.5,
+   "hasta": 67.5,
+   "texto": "SOLO UNO DE / CADACUATRO. / Estudio enPolonia·2014 / WesotowskayWesotowski / JournalofZoology / INFECTADOS SANOS / 53 28 / ALDESCUBIERTO 1DECADA4 / Date",
+   "zona": "centro"
+  },
+  {
+   "desde": 68.0,
+   "hasta": 68.0,
+   "texto": "Y NO ES / POLONIA / Date / Short",
+   "zona": "centro"
+  },
+  {
+   "desde": 68.5,
+   "hasta": 68.5,
+   "texto": "Y NO ES COSA DE / EUROPA: / Date / Short",
+   "zona": "centro"
+  },
+  {
+   "desde": 69.0,
+   "hasta": 69.0,
+   "texto": "Y NO ES COSA DE / EUROPA: / POLONIA / Date / Short",
+   "zona": "centro"
+  },
+  {
+   "desde": 69.5,
+   "hasta": 69.5,
+   "texto": "ENARGENTINA / ARGENTINA / Date / Short",
+   "zona": "centro"
+  },
+  {
+   "desde": 70.0,
+   "hasta": 70.0,
+   "texto": "ENARGENTINA YA / ARGENTINA / Dateé / Short",
+   "zona": "centro"
+  },
+  {
+   "desde": 70.5,
+   "hasta": 70.5,
+   "texto": "ENARGENTINAYA / ENCONTRARON / ARGENTINA / Dateé / Short",
+   "zona": "centro"
+  },
+  {
+   "desde": 71.0,
+   "hasta": 71.0,
+   "texto": "UNPARIENTE / ARGENTINA / Date / Short",
+   "zona": "centro"
+  },
+  {
+   "desde": 71.5,
+   "hasta": 71.5,
+   "texto": "UN PARIENTE / SUYO, / ARGENTINA / Date / Short",
+   "zona": "centro"
+  },
+  {
+   "desde": 72.0,
+   "hasta": 72.0,
+   "texto": "UN PARIENTE / SUYO, CON RAYAS / ARGENTINA / Date / Short / RAYAS CAFES",
+   "zona": "centro"
+  },
+  {
+   "desde": 72.5,
+   "hasta": 72.5,
+   "texto": "CAFES. / ARGENTINA / Date / Short / RAYAS CAFES",
+   "zona": "centro"
+  },
+  {
+   "desde": 73.0,
+   "hasta": 73.0,
+   "texto": "CAFES. / ARGENTINA / Date / RAYAS CAFES",
+   "zona": "centro"
+  },
+  {
+   "desde": 73.5,
+   "hasta": 73.5,
+   "texto": "ADEMAS, / LATIDO DE LOS SACOS / Short Date",
+   "zona": "centro"
+  },
+  {
+   "desde": 74.0,
+   "hasta": 74.0,
+   "texto": "ADEMAS, A / LATIDO DE LOS SACOS / Date / Short",
+   "zona": "centro"
+  },
+  {
+   "desde": 74.5,
+   "hasta": 74.5,
+   "texto": "ADEMAS, A / OSCURAS / LATIDO DE LOS SACOS / Daté / Short",
+   "zona": "centro"
+  },
+  {
+   "desde": 75.0,
+   "hasta": 75.0,
+   "texto": "ADEMAS, A / OSCURAS LOS / SACOS / LATIDO DE LOS SACOS / Date",
+   "zona": "centro"
+  },
+  {
+   "desde": 75.5,
+   "hasta": 75.5,
+   "texto": "DEJAN DE / LATIDO DE LOS SACOS / Date",
+   "zona": "centro"
+  },
+  {
+   "desde": 76.0,
+   "hasta": 76.0,
+   "texto": "DEJANDELATIR: / LATIDO DE LOS SACOS / Daté",
+   "zona": "centro"
+  },
+  {
+   "desde": 76.5,
+   "hasta": 76.5,
+   "texto": "DEJAN DELATIR: / SOLO / LATIDO DE LOS SACOS / Date / Short",
+   "zona": "centro"
+  },
+  {
+   "desde": 77.0,
+   "hasta": 77.0,
+   "texto": "CUANDO / LATIDO DE LOS SACOS / Daté / Short",
+   "zona": "centro"
+  },
+  {
+   "desde": 77.5,
+   "hasta": 77.5,
+   "texto": "CUANDOUN / PAJARO / LATIDO DE LOS SACOS / Daté / Short",
+   "zona": "centro"
+  },
+  {
+   "desde": 78.0,
+   "hasta": 78.0,
+   "texto": "CUANDO UN / PAJARO LOS / PUEDE / LATIDO DE LOS SACOS / Daté / Short",
+   "zona": "centro"
+  },
+  {
+   "desde": 78.5,
+   "hasta": 78.5,
+   "texto": "VER. / LATIDO DE LOS SACOS / Date / Short",
+   "zona": "centro"
+  },
+  {
+   "desde": 79.0,
+   "hasta": 79.0,
+   "texto": "LLEGA / LATIDO DE LOS SACOS / Date / Short",
+   "zona": "centro"
+  },
+  {
+   "desde": 79.5,
+   "hasta": 79.5,
+   "texto": "LLEGA UN / CARBONERO, / Date / Short",
+   "zona": "centro"
+  },
+  {
+   "desde": 80.0,
+   "hasta": 80.0,
+   "texto": "LLEGA UN / CARBONERO, / Short Date-",
+   "zona": "centro"
+  },
+  {
+   "desde": 80.5,
+   "hasta": 80.5,
+   "texto": "ORUGA / Short Date",
+   "zona": "centro"
+  },
+  {
+   "desde": 81.0,
+   "hasta": 81.0,
+   "texto": "ORUGA Y, / Short Date\"",
+   "zona": "centro"
+  },
+  {
+   "desde": 81.5,
+   "hasta": 82.0,
+   "texto": "ORUGA YDE UN / PICOTAZO, / Date' / Short",
+   "zona": "centro"
+  },
+  {
+   "desde": 82.5,
+   "hasta": 82.5,
+   "texto": "LAARRANCA. / Date' / Short",
+   "zona": "centro"
+  },
+  {
+   "desde": 83.0,
+   "hasta": 83.0,
+   "texto": "LA ARRANCA. / Date` / Short",
+   "zona": "centro"
+  },
+  {
+   "desde": 83.5,
+   "hasta": 83.5,
+   "texto": "DENTRO / Short Date",
+   "zona": "centro"
+  },
+  {
+   "desde": 84.0,
+   "hasta": 84.0,
+   "texto": "DENTRO DEL / PAJARO, / Short Date",
+   "zona": "centro"
+  },
+  {
+   "desde": 84.5,
+   "hasta": 84.5,
+   "texto": "DENTRODEL / PAJARO, LAS / CRiAS / Short Date",
+   "zona": "arriba"
+  },
+  {
+   "desde": 85.0,
+   "hasta": 85.0,
+   "texto": "SE AGARRAN / Short Date",
+   "zona": "centro"
+  },
+  {
+   "desde": 85.5,
+   "hasta": 85.5,
+   "texto": "SE AGARRAN CON / DOS / Short Date",
+   "zona": "centro"
+  },
+  {
+   "desde": 86.0,
+   "hasta": 86.0,
+   "texto": "SE AGARRAN CON / DOSVENTOSAS, / 2VENTOSAS / Short Date",
+   "zona": "centro"
+  },
+  {
+   "desde": 86.5,
+   "hasta": 86.5,
+   "texto": "SE AGARRAN CON / DOSVENTOSAS, / 2VENTOSAS / Short Dates",
+   "zona": "centro"
+  },
+  {
+   "desde": 87.0,
+   "hasta": 87.0,
+   "texto": "EN UNAS DOS / DIAS / 2VENTOSAS / Date / Short",
+   "zona": "centro"
+  },
+  {
+   "desde": 87.5,
+   "hasta": 87.5,
+   "texto": "ENUNASDOS / SEMANAS / DIAS / 2VENTOSAS / Date / Short",
+   "zona": "centro"
+  },
+  {
+   "desde": 88.0,
+   "hasta": 88.0,
+   "texto": "ENUNASDOS / SEMANAS YA / PONEN / 12 / DIAS / 2VENTOSAS / Date / Short",
+   "zona": "centro"
+  },
+  {
+   "desde": 88.5,
+   "hasta": 88.5,
+   "texto": "HUEVOS QUE / 14 / DIAS / 2VENTOSAS / Short Date",
+   "zona": "centro"
+  },
+  {
+   "desde": 89.0,
+   "hasta": 89.0,
+   "texto": "HUEVOS QUE / SALEN EN / 14 / DIAS / 2VENTOSAS / Date / Short",
+   "zona": "centro"
+  },
+  {
+   "desde": 89.5,
+   "hasta": 89.5,
+   "texto": "HUEVOS QUE / SALEN EN SU / CACA. / 14 / DIAS / 2VENTOSAS / Short",
+   "zona": "centro"
+  },
+  {
+   "desde": 90.0,
+   "hasta": 90.0,
+   "texto": "PERO / 14 / DIAS / 2VENTOSAS / Short Date",
+   "zona": "centro"
+  },
+  {
+   "desde": 90.5,
+   "hasta": 90.5,
+   "texto": "PERO LO MAS / Short",
+   "zona": "centro"
+  },
+  {
+   "desde": 91.0,
+   "hasta": 91.0,
+   "texto": "PERO LO MAS / CRUELLE",
+   "zona": "arriba"
+  },
+  {
+   "desde": 91.5,
+   "hasta": 91.5,
+   "texto": "AL",
+   "zona": "arriba"
+  },
+  {
+   "desde": 92.0,
+   "hasta": 92.5,
+   "texto": "ALCARACOL:",
+   "zona": "arriba"
+  },
+  {
+   "desde": 93.0,
+   "hasta": 93.0,
+   "texto": "AL CARACOL:NO / SELO / Sho",
+   "zona": "centro"
+  },
+  {
+   "desde": 93.5,
+   "hasta": 93.5,
+   "texto": "AL CARACOL:NO / SELO COMEN.",
+   "zona": "arriba"
+  },
+  {
+   "desde": 94.0,
+   "hasta": 94.5,
+   "texto": "SOBREVIVE,",
+   "zona": "arriba"
+  },
+  {
+   "desde": 95.0,
+   "hasta": 95.0,
+   "texto": "SOBREVIVE, / DENTRO / SHort",
+   "zona": "centro"
+  },
+  {
+   "desde": 95.5,
+   "hasta": 95.5,
+   "texto": "SOBREVIVE,Y / DENTRO DE EL / SHort",
+   "zona": "centro"
+  },
+  {
+   "desde": 96.0,
+   "hasta": 96.0,
+   "texto": "SACO / Short Date",
+   "zona": "centro"
+  },
+  {
+   "desde": 96.5,
+   "hasta": 96.5,
+   "texto": "SACO YA / Daté / Short",
+   "zona": "centro"
+  },
+  {
+   "desde": 97.0,
+   "hasta": 97.0,
+   "texto": "SACO YA ESTA / SUBIENDO / Daté / Short",
+   "zona": "centro"
+  },
+  {
+   "desde": 97.5,
+   "hasta": 97.5,
+   "texto": "SACO YAESTA / SUBIENDO PARA / Short Date",
+   "zona": "centro"
+  },
+  {
+   "desde": 98.0,
+   "hasta": 98.0,
+   "texto": "OCUPARELLUGAR / Short Date",
+   "zona": "centro"
+  },
+  {
+   "desde": 98.5,
+   "hasta": 98.5,
+   "texto": "OCUPARELLUGAR / DELQUE SE / Date / Short",
+   "zona": "centro"
+  },
+  {
+   "desde": 99.0,
+   "hasta": 99.5,
+   "texto": "LLEVARON / Date' / Short",
+   "zona": "centro"
+  },
+  {
+   "desde": 100.0,
+   "hasta": 100.0,
+   "texto": "PUEDEVIVIR / Short Date'",
+   "zona": "centro"
+  },
+  {
+   "desde": 100.5,
+   "hasta": 100.5,
+   "texto": "PUEDE VIVIR ASI / MESES / Date\" / Short",
+   "zona": "centro"
+  },
+  {
+   "desde": 101.0,
+   "hasta": 101.0,
+   "texto": "PUEDE VIVIR ASI / UN ANO / 12 / MESES / Short Date-",
+   "zona": "centro"
+  },
+  {
+   "desde": 101.5,
+   "hasta": 101.5,
+   "texto": "MAS: / 12+ / MESES / Short Date-",
+   "zona": "centro"
+  },
+  {
+   "desde": 102.0,
+   "hasta": 102.0,
+   "texto": "MAS:CONVERTIDO / 12+ / MESES / Short Date-",
+   "zona": "centro"
+  },
+  {
+   "desde": 102.5,
+   "hasta": 102.5,
+   "texto": "MAS:CONVERTIDO / ENUN / Short Date-",
+   "zona": "centro"
+  },
+  {
+   "desde": 103.0,
+   "hasta": 103.0,
+   "texto": "MAS: CONVERTIDO / EN UN CEBO QUE / Short",
+   "zona": "centro"
+  },
+  {
+   "desde": 103.5,
+   "hasta": 103.5,
+   "texto": "SERELLENA / ort",
+   "zona": "centro"
+  },
+  {
+   "desde": 104.0,
+   "hasta": 104.0,
+   "texto": "SERELLENA SOLO. / Shor",
+   "zona": "centro"
+  },
+  {
+   "desde": 104.5,
+   "hasta": 104.5,
+   "texto": "SERELLENA SOLO. / Short",
+   "zona": "centro"
+  },
+  {
+   "desde": 105.0,
+   "hasta": 105.0,
+   "texto": "Y AHORA MISMO, / Short Date- / Date' / Short",
+   "zona": "centro"
+  },
+  {
+   "desde": 105.5,
+   "hasta": 105.5,
+   "texto": "Y AHORA MISMO, / EN ALGUN / Date' / Short un / Date' / Short",
+   "zona": "centro"
+  },
+  {
+   "desde": 106.0,
+   "hasta": 106.0,
+   "texto": "PANTANO, / Date'- / Short / Date / Short",
+   "zona": "centro"
+  },
+  {
+   "desde": 106.5,
+   "hasta": 106.5,
+   "texto": "PANTANO, / Da / un ort / Short",
+   "zona": "centro"
+  },
+  {
+   "desde": 107.0,
+   "hasta": 107.0,
+   "texto": "PANTANO,OTRO / CARACOL / Short Date",
+   "zona": "centro"
+  },
+  {
+   "desde": 107.5,
+   "hasta": 107.5,
+   "texto": "PANTANO,OTRO / CARACOL / EMPIEZA / EEE / Date' / Short",
+   "zona": "centro"
+  },
+  {
+   "desde": 108.0,
+   "hasta": 108.0,
+   "texto": "SUBIR, / Short Date\"",
+   "zona": "centro"
+  },
+  {
+   "desde": 108.5,
+   "hasta": 108.5,
+   "texto": "SUBIR, / Date",
+   "zona": "centro"
+  },
+  {
+   "desde": 109.0,
+   "hasta": 109.0,
+   "texto": "SUBIR,Y NADIE / Short Date\"",
+   "zona": "centro"
+  },
+  {
+   "desde": 109.5,
+   "hasta": 110.5,
+   "texto": "SUBIR,YNADIE / SE PREGUNTA: / Daté / Short",
+   "zona": "centro"
+  }
+ ],
+ "primer_texto_s": 0.0,
+ "texto_gancho": "POR QUE / Date | POR QUE ESTE / CARACOL / Short Date | POR QUE ESTE / CARACOL SE SUBE / Date / Short | A LO MAS / Date | A LO MAS ALTO / Date- / Short | UN / Short",
+ "palabras_texto_gancho": 29,
+ "pct_tiempo_con_texto": 100,
+ "habla": {
+  "hay_voz": true,
+  "primera_palabra_s": 0.0,
+  "palabras": 338,
+  "palabras_por_seg": 3.05,
+  "palabras_por_seg_hablando": 3.58,
+  "palabras_primeros_3s": 14,
+  "frase_primeros_3s": "¿Por qué este caracol se sube a lo más alto para que un pájaro"
+ },
+ "volumen": {
+  "integrado_lufs": -20.6,
+  "por_segundo": [
+   -51.5,
+   -18.0,
+   -19.5,
+   -20.6,
+   -24.5,
+   -25.0,
+   -20.9,
+   -21.2,
+   -21.9,
+   -22.2,
+   -23.5,
+   -19.9,
+   -22.5,
+   -20.3,
+   -24.4,
+   -18.9,
+   -20.3,
+   -19.5,
+   -24.5,
+   -20.4,
+   -20.1,
+   -19.6,
+   -21.1,
+   -19.1,
+   -22.4,
+   -20.6,
+   -19.3,
+   -21.5,
+   -20.0,
+   -26.2,
+   -19.9,
+   -21.4,
+   -22.5,
+   -19.4,
+   -19.4,
+   -26.2,
+   -19.0,
+   -22.3,
+   -20.3,
+   -20.7,
+   -23.2,
+   -19.1,
+   -19.9,
+   -21.9,
+   -20.3,
+   -20.7,
+   -23.2,
+   -22.1,
+   -19.7,
+   -20.8,
+   -26.3,
+   -20.5,
+   -21.1,
+   -20.2,
+   -25.0,
+   -19.9,
+   -22.0,
+   -20.9,
+   -20.0,
+   -21.0,
+   -22.8,
+   -21.7,
+   -19.1,
+   -20.6,
+   -22.0,
+   -23.5,
+   -20.4,
+   -24.0,
+   -19.4,
+   -22.4,
+   -19.1,
+   -20.6,
+   -22.2,
+   -23.0,
+   -21.4,
+   -20.6,
+   -22.3,
+   -19.2,
+   -22.7,
+   -20.9,
+   -19.3,
+   -18.8,
+   -22.3,
+   -23.3,
+   -20.4,
+   -19.8,
+   -23.0,
+   -19.4,
+   -19.9,
+   -22.8,
+   -22.0,
+   -21.0,
+   -25.5,
+   -24.0,
+   -21.1,
+   -19.5,
+   -19.9,
+   -20.1,
+   -20.7,
+   -25.8,
+   -18.8,
+   -22.3,
+   -20.5,
+   -20.4,
+   -26.6,
+   -20.4,
+   -21.9,
+   -20.4,
+   -24.8,
+   -21.3,
+   -27.3
+  ],
+  "silencios": []
+ }
+}

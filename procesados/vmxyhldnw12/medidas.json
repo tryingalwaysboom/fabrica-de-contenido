@@ -1,0 +1,2541 @@
+{
+ "cortes": [
+  8.4,
+  14.97,
+  29.47
+ ],
+ "n_cortes": 3,
+ "primer_corte_s": 8.4,
+ "cortes_por_10s": 0.13,
+ "plano_medio_s": 58.5,
+ "plano_mas_largo_s": 204.53,
+ "texto_pantalla": [
+  {
+   "desde": 0.0,
+   "hasta": 0.0,
+   "texto": "El toro",
+   "zona": "arriba"
+  },
+  {
+   "desde": 0.5,
+   "hasta": 0.5,
+   "texto": "El toro negro / RANCHOSAN",
+   "zona": "centro"
+  },
+  {
+   "desde": 1.0,
+   "hasta": 1.0,
+   "texto": "El toro negro que / Diego",
+   "zona": "arriba"
+  },
+  {
+   "desde": 1.5,
+   "hasta": 1.5,
+   "texto": "El toro negro que / Diego compro",
+   "zona": "arriba"
+  },
+  {
+   "desde": 2.0,
+   "hasta": 2.0,
+   "texto": "por un dolar",
+   "zona": "arriba"
+  },
+  {
+   "desde": 2.5,
+   "hasta": 2.5,
+   "texto": "por un dolar mto",
+   "zona": "arriba"
+  },
+  {
+   "desde": 3.0,
+   "hasta": 3.0,
+   "texto": "por un dolar mato a / la",
+   "zona": "arriba"
+  },
+  {
+   "desde": 3.5,
+   "hasta": 3.5,
+   "texto": "primera",
+   "zona": "arriba"
+  },
+  {
+   "desde": 4.0,
+   "hasta": 4.0,
+   "texto": "primera vaca la",
+   "zona": "arriba"
+  },
+  {
+   "desde": 4.5,
+   "hasta": 4.5,
+   "texto": "primera vaca / misma",
+   "zona": "arriba"
+  },
+  {
+   "desde": 5.0,
+   "hasta": 5.0,
+   "texto": "que",
+   "zona": "arriba"
+  },
+  {
+   "desde": 5.5,
+   "hasta": 6.0,
+   "texto": "que llego al rancho.",
+   "zona": "arriba"
+  },
+  {
+   "desde": 7.0,
+   "hasta": 8.0,
+   "texto": "Y no fue la ultima.",
+   "zona": "arriba"
+  },
+  {
+   "desde": 8.5,
+   "hasta": 8.5,
+   "texto": "Cada manana",
+   "zona": "arriba"
+  },
+  {
+   "desde": 9.0,
+   "hasta": 9.5,
+   "texto": "Cada manana / aparecia",
+   "zona": "arriba"
+  },
+  {
+   "desde": 10.0,
+   "hasta": 10.0,
+   "texto": "Cada manana / aparec otra",
+   "zona": "arriba"
+  },
+  {
+   "desde": 10.5,
+   "hasta": 10.5,
+   "texto": "seca",
+   "zona": "arriba"
+  },
+  {
+   "desde": 11.0,
+   "hasta": 11.5,
+   "texto": "seca en el corral.",
+   "zona": "arriba"
+  },
+  {
+   "desde": 12.0,
+   "hasta": 12.0,
+   "texto": "Luego",
+   "zona": "arriba"
+  },
+  {
+   "desde": 12.5,
+   "hasta": 12.5,
+   "texto": "Luego dos.",
+   "zona": "arriba"
+  },
+  {
+   "desde": 13.0,
+   "hasta": 13.0,
+   "texto": "Luego",
+   "zona": "arriba"
+  },
+  {
+   "desde": 13.5,
+   "hasta": 14.5,
+   "texto": "Luego cinco.",
+   "zona": "arriba"
+  },
+  {
+   "desde": 15.0,
+   "hasta": 15.0,
+   "texto": "Don Anselmo",
+   "zona": "arriba"
+  },
+  {
+   "desde": 15.5,
+   "hasta": 15.5,
+   "texto": "Don Anselmo cambi6",
+   "zona": "arriba"
+  },
+  {
+   "desde": 16.0,
+   "hasta": 16.5,
+   "texto": "candados,",
+   "zona": "arriba"
+  },
+  {
+   "desde": 17.0,
+   "hasta": 17.0,
+   "texto": "candados, reforzo / 90",
+   "zona": "arriba"
+  },
+  {
+   "desde": 17.5,
+   "hasta": 18.0,
+   "texto": "candados, reforzo la / cerca",
+   "zona": "arriba"
+  },
+  {
+   "desde": 18.5,
+   "hasta": 18.5,
+   "texto": "se quedo",
+   "zona": "arriba"
+  },
+  {
+   "desde": 19.0,
+   "hasta": 19.0,
+   "texto": "se quedo despierto",
+   "zona": "arriba"
+  },
+  {
+   "desde": 19.5,
+   "hasta": 19.5,
+   "texto": "se qued6 despierto / noches",
+   "zona": "arriba"
+  },
+  {
+   "desde": 20.0,
+   "hasta": 20.0,
+   "texto": "enteras",
+   "zona": "arriba"
+  },
+  {
+   "desde": 20.5,
+   "hasta": 20.5,
+   "texto": "enteras con la",
+   "zona": "arriba"
+  },
+  {
+   "desde": 21.0,
+   "hasta": 21.5,
+   "texto": "enteras con la / escopeta.",
+   "zona": "arriba"
+  },
+  {
+   "desde": 22.0,
+   "hasta": 22.0,
+   "texto": "EI",
+   "zona": "arriba"
+  },
+  {
+   "desde": 22.5,
+   "hasta": 22.5,
+   "texto": "El toro nunca",
+   "zona": "arriba"
+  },
+  {
+   "desde": 23.0,
+   "hasta": 23.0,
+   "texto": "El toro nunca se / movia",
+   "zona": "arriba"
+  },
+  {
+   "desde": 23.5,
+   "hasta": 23.5,
+   "texto": "El toro nunca se / ovia cuando",
+   "zona": "arriba"
+  },
+  {
+   "desde": 24.0,
+   "hasta": 24.5,
+   "texto": "él estaba.",
+   "zona": "arriba"
+  },
+  {
+   "desde": 25.0,
+   "hasta": 25.0,
+   "texto": "Pero en",
+   "zona": "arriba"
+  },
+  {
+   "desde": 25.5,
+   "hasta": 25.5,
+   "texto": "Pero en cuanto el",
+   "zona": "arriba"
+  },
+  {
+   "desde": 26.0,
+   "hasta": 26.5,
+   "texto": "parpadeaba,",
+   "zona": "arriba"
+  },
+  {
+   "desde": 27.0,
+   "hasta": 27.0,
+   "texto": "parpadeaba, se",
+   "zona": "arriba"
+  },
+  {
+   "desde": 27.5,
+   "hasta": 27.5,
+   "texto": "parpadeaba, se / escuchaban",
+   "zona": "arriba"
+  },
+  {
+   "desde": 28.0,
+   "hasta": 29.0,
+   "texto": "gritos.",
+   "zona": "arriba"
+  },
+  {
+   "desde": 29.5,
+   "hasta": 29.5,
+   "texto": "En dos",
+   "zona": "arriba"
+  },
+  {
+   "desde": 30.0,
+   "hasta": 30.0,
+   "texto": "En dos semanas,",
+   "zona": "arriba"
+  },
+  {
+   "desde": 30.5,
+   "hasta": 30.5,
+   "texto": "En dos sen",
+   "zona": "arriba"
+  },
+  {
+   "desde": 31.0,
+   "hasta": 31.0,
+   "texto": "En dos s / cuarenta",
+   "zona": "arriba"
+  },
+  {
+   "desde": 31.5,
+   "hasta": 31.5,
+   "texto": "reses",
+   "zona": "arriba"
+  },
+  {
+   "desde": 32.0,
+   "hasta": 32.0,
+   "texto": "reses solo",
+   "zona": "arriba"
+  },
+  {
+   "desde": 32.5,
+   "hasta": 32.5,
+   "texto": "reses sol quedaban",
+   "zona": "arriba"
+  },
+  {
+   "desde": 33.0,
+   "hasta": 33.5,
+   "texto": "reses s / nueve.",
+   "zona": "arriba"
+  },
+  {
+   "desde": 34.0,
+   "hasta": 34.0,
+   "texto": "RANCHO SAN ANSELMO",
+   "zona": "centro"
+  },
+  {
+   "desde": 34.5,
+   "hasta": 34.5,
+   "texto": "Diego / RANCHO SAN ANSELMO",
+   "zona": "arriba"
+  },
+  {
+   "desde": 35.0,
+   "hasta": 35.0,
+   "texto": "Diego ng podia / RANCHO SAN ANSELMO",
+   "zona": "arriba"
+  },
+  {
+   "desde": 35.5,
+   "hasta": 35.5,
+   "texto": "Diego no / RANCHO SAN ANSELMO",
+   "zona": "arriba"
+  },
+  {
+   "desde": 36.0,
+   "hasta": 36.0,
+   "texto": "abuelo / RANCHO SAN ANSELI",
+   "zona": "arriba"
+  },
+  {
+   "desde": 36.5,
+   "hasta": 37.0,
+   "texto": "abuelo cara.",
+   "zona": "arriba"
+  },
+  {
+   "desde": 37.5,
+   "hasta": 37.5,
+   "texto": "Lloraba",
+   "zona": "arriba"
+  },
+  {
+   "desde": 38.0,
+   "hasta": 38.0,
+   "texto": "Lloraba de rabia / 99",
+   "zona": "arriba"
+  },
+  {
+   "desde": 38.5,
+   "hasta": 39.0,
+   "texto": "granero,",
+   "zona": "arriba"
+  },
+  {
+   "desde": 39.5,
+   "hasta": 39.5,
+   "texto": "granero, donde creia",
+   "zona": "arriba"
+  },
+  {
+   "desde": 40.0,
+   "hasta": 40.0,
+   "texto": "granero donde creia / que",
+   "zona": "arriba"
+  },
+  {
+   "desde": 40.5,
+   "hasta": 40.5,
+   "texto": "10",
+   "zona": "arriba"
+  },
+  {
+   "desde": 41.0,
+   "hasta": 41.5,
+   "texto": "lo veia.",
+   "zona": "arriba"
+  },
+  {
+   "desde": 42.0,
+   "hasta": 42.0,
+   "texto": "Un",
+   "zona": "arriba"
+  },
+  {
+   "desde": 42.5,
+   "hasta": 42.5,
+   "texto": "Un domingo al",
+   "zona": "arriba"
+  },
+  {
+   "desde": 43.0,
+   "hasta": 43.5,
+   "texto": "Un domingo all / atardecer,",
+   "zona": "arriba"
+  },
+  {
+   "desde": 44.0,
+   "hasta": 44.0,
+   "texto": "troca",
+   "zona": "arriba"
+  },
+  {
+   "desde": 44.5,
+   "hasta": 44.5,
+   "texto": "troca negra",
+   "zona": "arriba"
+  },
+  {
+   "desde": 45.0,
+   "hasta": 45.0,
+   "texto": "troca negra se / detuvo",
+   "zona": "arriba"
+  },
+  {
+   "desde": 45.5,
+   "hasta": 45.5,
+   "texto": "al / RANCI",
+   "zona": "arriba"
+  },
+  {
+   "desde": 46.0,
+   "hasta": 46.0,
+   "texto": "al porton. / RANCHO",
+   "zona": "arriba"
+  },
+  {
+   "desde": 46.5,
+   "hasta": 46.5,
+   "texto": "al porton. / RANCHOS",
+   "zona": "arriba"
+  },
+  {
+   "desde": 47.0,
+   "hasta": 47.0,
+   "texto": "Baj6 / RANCHO S",
+   "zona": "arriba"
+  },
+  {
+   "desde": 47.5,
+   "hasta": 47.5,
+   "texto": "Bajo el forastero / RANCHO S",
+   "zona": "arriba"
+  },
+  {
+   "desde": 48.0,
+   "hasta": 48.0,
+   "texto": "Bajo el forastero de / traje / RANCHO",
+   "zona": "arriba"
+  },
+  {
+   "desde": 48.5,
+   "hasta": 48.5,
+   "texto": "negro, / RANCHO",
+   "zona": "arriba"
+  },
+  {
+   "desde": 49.0,
+   "hasta": 49.0,
+   "texto": "negro, con / RANCHO",
+   "zona": "arriba"
+  },
+  {
+   "desde": 49.5,
+   "hasta": 49.5,
+   "texto": "negro,con el / sombrero / RANCH",
+   "zona": "arriba"
+  },
+  {
+   "desde": 50.0,
+   "hasta": 50.0,
+   "texto": "negro,con el / sombrero texano / RANC",
+   "zona": "arriba"
+  },
+  {
+   "desde": 50.5,
+   "hasta": 50.5,
+   "texto": "y la sonrisa / RAND",
+   "zona": "arriba"
+  },
+  {
+   "desde": 51.0,
+   "hasta": 51.0,
+   "texto": "y la sonrisa / RANI",
+   "zona": "arriba"
+  },
+  {
+   "desde": 51.5,
+   "hasta": 51.5,
+   "texto": "y la sonrisa de / siempre. / RANCHO",
+   "zona": "arriba"
+  },
+  {
+   "desde": 52.0,
+   "hasta": 52.0,
+   "texto": "y la sonrisa de / siempre. / RANCHO SAN ANSELMO",
+   "zona": "arriba"
+  },
+  {
+   "desde": 52.5,
+   "hasta": 52.5,
+   "texto": "Don / RANCHO SAN ANSELMO",
+   "zona": "arriba"
+  },
+  {
+   "desde": 53.0,
+   "hasta": 53.0,
+   "texto": "Don Anselmo / RANCHO SAN ANSELMO",
+   "zona": "arriba"
+  },
+  {
+   "desde": 53.5,
+   "hasta": 53.5,
+   "texto": "Don Anselmo salio a / recibirlo / RANCHO SAN ANSELMO",
+   "zona": "arriba"
+  },
+  {
+   "desde": 54.0,
+   "hasta": 54.0,
+   "texto": "con / RANCHO SAN ANSELMO",
+   "zona": "arriba"
+  },
+  {
+   "desde": 54.5,
+   "hasta": 54.5,
+   "texto": "con elmachete / NCHO SAN ANSELMO",
+   "zona": "arriba"
+  },
+  {
+   "desde": 55.0,
+   "hasta": 55.0,
+   "texto": "con el machetelen la / mano. / CHO SAN ANSELMO",
+   "zona": "arriba"
+  },
+  {
+   "desde": 55.5,
+   "hasta": 55.5,
+   "texto": "con el machete en la / mano. / IO SAN ANSELMO",
+   "zona": "arriba"
+  },
+  {
+   "desde": 56.0,
+   "hasta": 56.0,
+   "texto": "《Sabia / J SAN ANSELMO",
+   "zona": "arriba"
+  },
+  {
+   "desde": 56.5,
+   "hasta": 56.5,
+   "texto": "《Sabia / ISAN ANSELMO",
+   "zona": "arriba"
+  },
+  {
+   "desde": 57.0,
+   "hasta": 57.0,
+   "texto": "《Sabia que ibas a / O SAN ANSELMO",
+   "zona": "arriba"
+  },
+  {
+   "desde": 57.5,
+   "hasta": 58.0,
+   "texto": "《Sabia que ibas a / venir.》 / RANCHO SAN ANSELMO",
+   "zona": "arriba"
+  },
+  {
+   "desde": 58.5,
+   "hasta": 59.0,
+   "texto": "《Anselmo, / RANCHO SAN ANSELMO",
+   "zona": "arriba"
+  },
+  {
+   "desde": 59.5,
+   "hasta": 59.5,
+   "texto": "《Anselmo, / Anselmo》, / RANCHO SAN ANSELMO",
+   "zona": "arriba"
+  },
+  {
+   "desde": 60.0,
+   "hasta": 60.0,
+   "texto": "《Anselmo, / Anselmo》, / SAN ANSEL",
+   "zona": "arriba"
+  },
+  {
+   "desde": 60.5,
+   "hasta": 60.5,
+   "texto": "RANCHO SAN ANSELMO",
+   "zona": "centro"
+  },
+  {
+   "desde": 61.0,
+   "hasta": 61.0,
+   "texto": "Luzbel, / RANCHO SAN ANSELM",
+   "zona": "arriba"
+  },
+  {
+   "desde": 61.5,
+   "hasta": 61.5,
+   "texto": "Luzbel,abriendo / RANCHO SAN ANSELMO",
+   "zona": "arriba"
+  },
+  {
+   "desde": 62.0,
+   "hasta": 62.0,
+   "texto": "Luzbel,labriendo los / brazos. / RANCHO SAN ANSELMO",
+   "zona": "arriba"
+  },
+  {
+   "desde": 62.5,
+   "hasta": 62.5,
+   "texto": "Luzbel,labriendo los / brazos. / RANCHD SAN ANSELMO",
+   "zona": "arriba"
+  },
+  {
+   "desde": 63.0,
+   "hasta": 63.0,
+   "texto": "《Mira / RANCHO SAN ANSELMO",
+   "zona": "arriba"
+  },
+  {
+   "desde": 63.5,
+   "hasta": 63.5,
+   "texto": "《Mira como tienes",
+   "zona": "arriba"
+  },
+  {
+   "desde": 64.0,
+   "hasta": 64.0,
+   "texto": "《Mira como tienes tu / rancho.",
+   "zona": "arriba"
+  },
+  {
+   "desde": 64.5,
+   "hasta": 64.5,
+   "texto": "《Mira como tienes tu / rancho. / RANE",
+   "zona": "arriba"
+  },
+  {
+   "desde": 65.0,
+   "hasta": 65.0,
+   "texto": "El ganado",
+   "zona": "arriba"
+  },
+  {
+   "desde": 65.5,
+   "hasta": 66.0,
+   "texto": "El ganado muerto,",
+   "zona": "arriba"
+  },
+  {
+   "desde": 66.5,
+   "hasta": 66.5,
+   "texto": "El ganado muerto,el / granero",
+   "zona": "arriba"
+  },
+  {
+   "desde": 67.0,
+   "hasta": 67.5,
+   "texto": "vacio,",
+   "zona": "arriba"
+  },
+  {
+   "desde": 68.0,
+   "hasta": 68.0,
+   "texto": "vacio, la tierra",
+   "zona": "arriba"
+  },
+  {
+   "desde": 68.5,
+   "hasta": 69.0,
+   "texto": "vacio, la tierra rajada.",
+   "zona": "arriba"
+  },
+  {
+   "desde": 69.5,
+   "hasta": 69.5,
+   "texto": "Yo / OG",
+   "zona": "arriba"
+  },
+  {
+   "desde": 70.0,
+   "hasta": 70.0,
+   "texto": "Yo puedo arreglarlo / RANCHO SAN AI",
+   "zona": "arriba"
+  },
+  {
+   "desde": 70.5,
+   "hasta": 70.5,
+   "texto": "Yo puedo arreglarlo / todo. / RANCHO SAN ANSEI",
+   "zona": "arriba"
+  },
+  {
+   "desde": 71.0,
+   "hasta": 71.0,
+   "texto": "Yo puedo arreglarlo / todo. / RANCHO SAN ANSEL",
+   "zona": "arriba"
+  },
+  {
+   "desde": 71.5,
+   "hasta": 71.5,
+   "texto": "Manana / RANCHO SAN ANSEL",
+   "zona": "arriba"
+  },
+  {
+   "desde": 72.0,
+   "hasta": 72.0,
+   "texto": "Manana amanecerias / RANCHO SAN ANSELMO",
+   "zona": "centro"
+  },
+  {
+   "desde": 72.5,
+   "hasta": 72.5,
+   "texto": "Manana amanecerias / con",
+   "zona": "arriba"
+  },
+  {
+   "desde": 73.0,
+   "hasta": 73.5,
+   "texto": "reses,",
+   "zona": "arriba"
+  },
+  {
+   "desde": 74.0,
+   "hasta": 74.0,
+   "texto": "reses,los graneros",
+   "zona": "arriba"
+  },
+  {
+   "desde": 74.5,
+   "hasta": 75.0,
+   "texto": "reses,los graneros / llenos",
+   "zona": "arriba"
+  },
+  {
+   "desde": 75.5,
+   "hasta": 75.5,
+   "texto": "oro",
+   "zona": "arriba"
+  },
+  {
+   "desde": 76.0,
+   "hasta": 76.0,
+   "texto": "oro en el pozo.》",
+   "zona": "arriba"
+  },
+  {
+   "desde": 76.5,
+   "hasta": 76.5,
+   "texto": "oro en el pozo.》 / RANCHO SAN ANSELMO",
+   "zona": "arriba"
+  },
+  {
+   "desde": 77.0,
+   "hasta": 77.0,
+   "texto": "《EY / RANCHO SAN ANSELMO",
+   "zona": "arriba"
+  },
+  {
+   "desde": 77.5,
+   "hasta": 77.5,
+   "texto": "《Y que quieres / CHO SAN ANSELMO",
+   "zona": "arriba"
+  },
+  {
+   "desde": 78.0,
+   "hasta": 78.0,
+   "texto": "《Y que quieres a / cambio?》 / ANCHO SAN ANSELMO",
+   "zona": "arriba"
+  },
+  {
+   "desde": 78.5,
+   "hasta": 78.5,
+   "texto": "《Y que quieres a / cambio?》 / RANCHO SAN AN",
+   "zona": "arriba"
+  },
+  {
+   "desde": 79.0,
+   "hasta": 79.0,
+   "texto": "《Lo de siempre. / RAND",
+   "zona": "arriba"
+  },
+  {
+   "desde": 79.5,
+   "hasta": 79.5,
+   "texto": "《Lo de siempre. / RAI",
+   "zona": "arriba"
+  },
+  {
+   "desde": 80.0,
+   "hasta": 80.5,
+   "texto": "Arrodillate",
+   "zona": "arriba"
+  },
+  {
+   "desde": 81.0,
+   "hasta": 81.0,
+   "texto": "Arrodillate efrentea",
+   "zona": "arriba"
+  },
+  {
+   "desde": 81.5,
+   "hasta": 81.5,
+   "texto": "Arrodillate frente a / mi.",
+   "zona": "arriba"
+  },
+  {
+   "desde": 82.0,
+   "hasta": 82.0,
+   "texto": "Una / QO",
+   "zona": "centro"
+  },
+  {
+   "desde": 82.5,
+   "hasta": 82.5,
+   "texto": "Una sola",
+   "zona": "arriba"
+  },
+  {
+   "desde": 83.0,
+   "hasta": 83.0,
+   "texto": "Una sola vez.》 / RANCI",
+   "zona": "arriba"
+  },
+  {
+   "desde": 83.5,
+   "hasta": 83.5,
+   "texto": "RANCHO SAN ANSEL",
+   "zona": "arriba"
+  },
+  {
+   "desde": 84.0,
+   "hasta": 84.0,
+   "texto": "Don Anselmo / RANCHO SAN ANSELMO",
+   "zona": "arriba"
+  },
+  {
+   "desde": 84.5,
+   "hasta": 84.5,
+   "texto": "RANDonAAseLme escupio",
+   "zona": "arriba"
+  },
+  {
+   "desde": 85.0,
+   "hasta": 85.0,
+   "texto": "escupio / en",
+   "zona": "arriba"
+  },
+  {
+   "desde": 85.5,
+   "hasta": 85.5,
+   "texto": "RANCHO SAN ANSELMO / tierra.",
+   "zona": "arriba"
+  },
+  {
+   "desde": 86.0,
+   "hasta": 86.0,
+   "texto": "ANCHO SAN ANSELMO / tierra.",
+   "zona": "arriba"
+  },
+  {
+   "desde": 86.5,
+   "hasta": 86.5,
+   "texto": "NCHO SAMELMO",
+   "zona": "arriba"
+  },
+  {
+   "desde": 87.0,
+   "hasta": 87.0,
+   "texto": "《Me lo has pedido / CHO SAN ANSELMO",
+   "zona": "arriba"
+  },
+  {
+   "desde": 87.5,
+   "hasta": 87.5,
+   "texto": "《Me lo has pedido / desde que / HO SAN ANSELMO",
+   "zona": "arriba"
+  },
+  {
+   "desde": 88.0,
+   "hasta": 88.0,
+   "texto": "tenia la edad / O SAN ANSELMO",
+   "zona": "arriba"
+  },
+  {
+   "desde": 88.5,
+   "hasta": 89.0,
+   "texto": "tenia laedad de / Mateo. / O SAN ANSELMO",
+   "zona": "arriba"
+  },
+  {
+   "desde": 89.5,
+   "hasta": 90.0,
+   "texto": "la respuesta / D SAN ANSELMO",
+   "zona": "arriba"
+  },
+  {
+   "desde": 90.5,
+   "hasta": 90.5,
+   "texto": "Y la respuesta sigue / siendo / SAN ANSELMO",
+   "zona": "arriba"
+  },
+  {
+   "desde": 91.0,
+   "hasta": 91.0,
+   "texto": "misma.》 / SAN ANSELMO",
+   "zona": "arriba"
+  },
+  {
+   "desde": 91.5,
+   "hasta": 91.5,
+   "texto": "misma.> / CHO SAN ANSELMO",
+   "zona": "arriba"
+  },
+  {
+   "desde": 92.0,
+   "hasta": 92.0,
+   "texto": "misma.> / RANCHO SAN ANSELMO",
+   "zona": "arriba"
+  },
+  {
+   "desde": 92.5,
+   "hasta": 92.5,
+   "texto": "La sonrisa / RANCHO SAN AN",
+   "zona": "arriba"
+  },
+  {
+   "desde": 93.0,
+   "hasta": 93.0,
+   "texto": "La sonrisa de Luzbel / RANCI",
+   "zona": "arriba"
+  },
+  {
+   "desde": 93.5,
+   "hasta": 93.5,
+   "texto": "La sonrisa de Luzbel / QC·",
+   "zona": "centro"
+  },
+  {
+   "desde": 94.0,
+   "hasta": 94.0,
+   "texto": "desapareci6. / RANC",
+   "zona": "arriba"
+  },
+  {
+   "desde": 94.5,
+   "hasta": 95.0,
+   "texto": "desaparecio. / RANCHO SAN ANSELMO",
+   "zona": "arriba"
+  },
+  {
+   "desde": 95.5,
+   "hasta": 95.5,
+   "texto": "Se levanto / RANCHO SAN ANSELMO",
+   "zona": "arriba"
+  },
+  {
+   "desde": 96.0,
+   "hasta": 96.0,
+   "texto": "Se levanto un viento / RANCHO SAN ANSELMO",
+   "zona": "arriba"
+  },
+  {
+   "desde": 96.5,
+   "hasta": 96.5,
+   "texto": "Se levanto un viento / helado",
+   "zona": "arriba"
+  },
+  {
+   "desde": 97.0,
+   "hasta": 97.0,
+   "texto": "que tumbo",
+   "zona": "arriba"
+  },
+  {
+   "desde": 97.5,
+   "hasta": 97.5,
+   "texto": "que tumbo las sillas",
+   "zona": "arriba"
+  },
+  {
+   "desde": 98.0,
+   "hasta": 98.5,
+   "texto": "portal.",
+   "zona": "arriba"
+  },
+  {
+   "desde": 99.0,
+   "hasta": 99.0,
+   "texto": "portal. / ANSELMO",
+   "zona": "arriba"
+  },
+  {
+   "desde": 99.5,
+   "hasta": 99.5,
+   "texto": "Don Anselmo / ANCHO SAN ANSELMO",
+   "zona": "arriba"
+  },
+  {
+   "desde": 100.0,
+   "hasta": 100.0,
+   "texto": "Don Anselmo sintio / RANCHO SAN ANSELMO",
+   "zona": "arriba"
+  },
+  {
+   "desde": 100.5,
+   "hasta": 100.5,
+   "texto": "Don Anselmo sintio / un peso / RANCHO SAN ANSELMO",
+   "zona": "arriba"
+  },
+  {
+   "desde": 101.0,
+   "hasta": 101.0,
+   "texto": "enorme / RANCHO SAN ANSELMO",
+   "zona": "arriba"
+  },
+  {
+   "desde": 101.5,
+   "hasta": 101.5,
+   "texto": "enorme sobre / RANCHO SAN ANSELMO",
+   "zona": "arriba"
+  },
+  {
+   "desde": 102.0,
+   "hasta": 102.5,
+   "texto": "enorme sobre los / hombros, / RANCHO SAN ANSELMO",
+   "zona": "arriba"
+  },
+  {
+   "desde": 103.0,
+   "hasta": 103.0,
+   "texto": "si una mano / RANCHO SAN ANSELMO",
+   "zona": "arriba"
+  },
+  {
+   "desde": 103.5,
+   "hasta": 103.5,
+   "texto": "si una mano invisible / RANCHO SAN ANSELMO",
+   "zona": "arriba"
+  },
+  {
+   "desde": 104.0,
+   "hasta": 104.0,
+   "texto": "si una mano invisible / lo / RANCHO SAN ANSELMO",
+   "zona": "arriba"
+  },
+  {
+   "desde": 104.5,
+   "hasta": 104.5,
+   "texto": "empujara / RANCHO SAN ANSELMO",
+   "zona": "arriba"
+  },
+  {
+   "desde": 105.0,
+   "hasta": 105.0,
+   "texto": "empujara hacia el / RANCHO SAN ANS Suelo.",
+   "zona": "arriba"
+  },
+  {
+   "desde": 105.5,
+   "hasta": 105.5,
+   "texto": "empujara hacia e / RANCHO SAN ANSI / suelo.",
+   "zona": "arriba"
+  },
+  {
+   "desde": 106.0,
+   "hasta": 106.0,
+   "texto": "ANCHO SAN ANSELMO / Le",
+   "zona": "arriba"
+  },
+  {
+   "desde": 106.5,
+   "hasta": 106.5,
+   "texto": "ICHO SAN ANSELMO / Le temblaron",
+   "zona": "arriba"
+  },
+  {
+   "desde": 107.0,
+   "hasta": 107.5,
+   "texto": "CHO SAN ANSELMO / Le temblaron las / piernas.",
+   "zona": "arriba"
+  },
+  {
+   "desde": 108.0,
+   "hasta": 108.0,
+   "texto": "NCHO SAN ANSELMO / Se le doblaron",
+   "zona": "arriba"
+  },
+  {
+   "desde": 108.5,
+   "hasta": 108.5,
+   "texto": "ANCHO SAN ANSELMI / Se le doblaron",
+   "zona": "arriba"
+  },
+  {
+   "desde": 109.0,
+   "hasta": 109.0,
+   "texto": "NCHO sAN Se le doblaron las / rodillas.",
+   "zona": "arriba"
+  },
+  {
+   "desde": 109.5,
+   "hasta": 109.5,
+   "texto": "Se le doblaron las / rodillas. / ELMO",
+   "zona": "arriba"
+  },
+  {
+   "desde": 110.0,
+   "hasta": 110.0,
+   "texto": "Dona",
+   "zona": "arriba"
+  },
+  {
+   "desde": 110.5,
+   "hasta": 110.5,
+   "texto": "Dona Justina",
+   "zona": "arriba"
+  },
+  {
+   "desde": 111.0,
+   "hasta": 111.0,
+   "texto": "Dona Justina grito",
+   "zona": "arriba"
+  },
+  {
+   "desde": 111.5,
+   "hasta": 111.5,
+   "texto": "Dona Justina grito / desde",
+   "zona": "arriba"
+  },
+  {
+   "desde": 112.0,
+   "hasta": 112.5,
+   "texto": "puerta.",
+   "zona": "arriba"
+  },
+  {
+   "desde": 113.0,
+   "hasta": 113.0,
+   "texto": "EI",
+   "zona": "arriba"
+  },
+  {
+   "desde": 113.5,
+   "hasta": 113.5,
+   "texto": "El viejo estaba",
+   "zona": "arriba"
+  },
+  {
+   "desde": 114.0,
+   "hasta": 114.0,
+   "texto": "El viejo estaba a",
+   "zona": "arriba"
+  },
+  {
+   "desde": 114.5,
+   "hasta": 114.5,
+   "texto": "El viejo estaba a / centimetros",
+   "zona": "arriba"
+  },
+  {
+   "desde": 115.0,
+   "hasta": 115.0,
+   "texto": "de tocar",
+   "zona": "arriba"
+  },
+  {
+   "desde": 115.5,
+   "hasta": 115.5,
+   "texto": "de tocar la tierra",
+   "zona": "arriba"
+  },
+  {
+   "desde": 116.0,
+   "hasta": 116.0,
+   "texto": "de tocar la tierra con / las",
+   "zona": "arriba"
+  },
+  {
+   "desde": 116.5,
+   "hasta": 116.5,
+   "texto": "rodillas.",
+   "zona": "arriba"
+  },
+  {
+   "desde": 117.0,
+   "hasta": 117.0,
+   "texto": "IO SAN ANSELMO / rodillas.",
+   "zona": "arriba"
+  },
+  {
+   "desde": 117.5,
+   "hasta": 117.5,
+   "texto": "SANA SELMO / Apreto",
+   "zona": "arriba"
+  },
+  {
+   "desde": 118.0,
+   "hasta": 118.0,
+   "texto": "SAN ANSELMO / Apreto los dientes,",
+   "zona": "arriba"
+  },
+  {
+   "desde": 118.5,
+   "hasta": 118.5,
+   "texto": "Apreto los dientes,",
+   "zona": "arriba"
+  },
+  {
+   "desde": 119.0,
+   "hasta": 119.0,
+   "texto": "Apreto los dientes, / clavo",
+   "zona": "arriba"
+  },
+  {
+   "desde": 119.5,
+   "hasta": 119.5,
+   "texto": "machete",
+   "zona": "arriba"
+  },
+  {
+   "desde": 120.0,
+   "hasta": 120.0,
+   "texto": "CHO SAN ANSELMO / machetelen el suelo",
+   "zona": "arriba"
+  },
+  {
+   "desde": 120.5,
+   "hasta": 120.5,
+   "texto": "machete en el suelo",
+   "zona": "arriba"
+  },
+  {
+   "desde": 121.0,
+   "hasta": 121.0,
+   "texto": "NCHO SAN ANSELMO / apoyo",
+   "zona": "arriba"
+  },
+  {
+   "desde": 121.5,
+   "hasta": 121.5,
+   "texto": "RANCHO SAN apsyo en el con",
+   "zona": "arriba"
+  },
+  {
+   "desde": 122.0,
+   "hasta": 122.0,
+   "texto": "RANCHo SANapoyo en el con / todas",
+   "zona": "arriba"
+  },
+  {
+   "desde": 122.5,
+   "hasta": 123.5,
+   "texto": "fuerzas. / RANCHO SAN ANSELMO",
+   "zona": "arriba"
+  },
+  {
+   "desde": 124.0,
+   "hasta": 124.5,
+   "texto": "Despacio, / RANCHO SAN ANSELMO",
+   "zona": "arriba"
+  },
+  {
+   "desde": 125.0,
+   "hasta": 125.5,
+   "texto": "Despacio, temblando, / RANCHO SAN ANSELMO",
+   "zona": "arriba"
+  },
+  {
+   "desde": 126.0,
+   "hasta": 126.0,
+   "texto": "Despacio,temblando / se / RANCHO SAN ANSELMO",
+   "zona": "arriba"
+  },
+  {
+   "desde": 126.5,
+   "hasta": 127.0,
+   "texto": "levantando / RANCHO SAN ANSELMO",
+   "zona": "arriba"
+  },
+  {
+   "desde": 127.5,
+   "hasta": 127.5,
+   "texto": "levantando hasta / quedar / RANCHO SAN ANSELMO",
+   "zona": "arriba"
+  },
+  {
+   "desde": 128.0,
+   "hasta": 128.0,
+   "texto": "derecho / RANCHO SAN ANSELMO",
+   "zona": "arriba"
+  },
+  {
+   "desde": 128.5,
+   "hasta": 128.5,
+   "texto": "derecholotra / RANCHO SAN ANSELMO",
+   "zona": "arriba"
+  },
+  {
+   "desde": 129.0,
+   "hasta": 129.0,
+   "texto": "derecho otra vez. / RANCHO SAN ANSELMO",
+   "zona": "arriba"
+  },
+  {
+   "desde": 129.5,
+   "hasta": 129.5,
+   "texto": "RANCHO SAN ANSELMO",
+   "zona": "arriba"
+  },
+  {
+   "desde": 130.0,
+   "hasta": 130.0,
+   "texto": "Luzbel / RANCHO SAN ANSEL",
+   "zona": "arriba"
+  },
+  {
+   "desde": 130.5,
+   "hasta": 130.5,
+   "texto": "Luzbel lo / RANCHO",
+   "zona": "arriba"
+  },
+  {
+   "desde": 131.0,
+   "hasta": 131.0,
+   "texto": "Luzbel lo miro con",
+   "zona": "arriba"
+  },
+  {
+   "desde": 131.5,
+   "hasta": 132.0,
+   "texto": "Luzbel lo miro con / odio.",
+   "zona": "arriba"
+  },
+  {
+   "desde": 132.5,
+   "hasta": 132.5,
+   "texto": "《Muy bien, / RA",
+   "zona": "arriba"
+  },
+  {
+   "desde": 133.0,
+   "hasta": 133.5,
+   "texto": "《Muy bien,viejo. / RA",
+   "zona": "arriba"
+  },
+  {
+   "desde": 134.0,
+   "hasta": 135.0,
+   "texto": "Tu no te arrodillas...",
+   "zona": "arriba"
+  },
+  {
+   "desde": 135.5,
+   "hasta": 135.5,
+   "texto": "alguien",
+   "zona": "arriba"
+  },
+  {
+   "desde": 136.0,
+   "hasta": 136.0,
+   "texto": "alguien de tu sangre",
+   "zona": "arriba"
+  },
+  {
+   "desde": 136.5,
+   "hasta": 136.5,
+   "texto": "alguien de tu sangre / RANCI",
+   "zona": "arriba"
+  },
+  {
+   "desde": 137.0,
+   "hasta": 137.0,
+   "texto": "vaa / RANCHO SAN ANSELM",
+   "zona": "arriba"
+  },
+  {
+   "desde": 137.5,
+   "hasta": 137.5,
+   "texto": "va a hacer.》 / RANCHO SAN ANSELMO",
+   "zona": "arriba"
+  },
+  {
+   "desde": 138.0,
+   "hasta": 138.0,
+   "texto": "va a hacer.> / SAN ANSELMO",
+   "zona": "arriba"
+  },
+  {
+   "desde": 138.5,
+   "hasta": 138.5,
+   "texto": "Ymiro hacia",
+   "zona": "arriba"
+  },
+  {
+   "desde": 139.0,
+   "hasta": 139.0,
+   "texto": "miro hacia la / ventana",
+   "zona": "arriba"
+  },
+  {
+   "desde": 139.5,
+   "hasta": 139.5,
+   "texto": "miro hacia la / ventana donde",
+   "zona": "arriba"
+  },
+  {
+   "desde": 140.0,
+   "hasta": 140.0,
+   "texto": "estaba",
+   "zona": "arriba"
+  },
+  {
+   "desde": 140.5,
+   "hasta": 141.0,
+   "texto": "estaba Mateo.",
+   "zona": "arriba"
+  },
+  {
+   "desde": 141.5,
+   "hasta": 141.5,
+   "texto": "Esa",
+   "zona": "arriba"
+  },
+  {
+   "desde": 142.0,
+   "hasta": 142.0,
+   "texto": "Esa misma",
+   "zona": "arriba"
+  },
+  {
+   "desde": 142.5,
+   "hasta": 142.5,
+   "texto": "Esa misma noche,",
+   "zona": "arriba"
+  },
+  {
+   "desde": 143.0,
+   "hasta": 143.0,
+   "texto": "Esa misma noche, / don Anselmo",
+   "zona": "arriba"
+  },
+  {
+   "desde": 143.5,
+   "hasta": 143.5,
+   "texto": "fuea",
+   "zona": "arriba"
+  },
+  {
+   "desde": 144.0,
+   "hasta": 144.0,
+   "texto": "fue a ver a don Cleto, / 00",
+   "zona": "arriba"
+  },
+  {
+   "desde": 144.5,
+   "hasta": 144.5,
+   "texto": "fue a ver a don Cleto,",
+   "zona": "arriba"
+  },
+  {
+   "desde": 145.0,
+   "hasta": 145.0,
+   "texto": "herrero",
+   "zona": "arriba"
+  },
+  {
+   "desde": 145.5,
+   "hasta": 145.5,
+   "texto": "herreroviejo",
+   "zona": "arriba"
+  },
+  {
+   "desde": 146.0,
+   "hasta": 146.0,
+   "texto": "herrero viejo del / rancho",
+   "zona": "arriba"
+  },
+  {
+   "desde": 146.5,
+   "hasta": 146.5,
+   "texto": "vecino. / 00",
+   "zona": "arriba"
+  },
+  {
+   "desde": 147.0,
+   "hasta": 147.0,
+   "texto": "vecino.",
+   "zona": "arriba"
+  },
+  {
+   "desde": 147.5,
+   "hasta": 147.5,
+   "texto": "《Necesito",
+   "zona": "arriba"
+  },
+  {
+   "desde": 148.0,
+   "hasta": 148.0,
+   "texto": "《Necesito un",
+   "zona": "arriba"
+  },
+  {
+   "desde": 148.5,
+   "hasta": 149.0,
+   "texto": "marcar》,",
+   "zona": "arriba"
+  },
+  {
+   "desde": 149.5,
+   "hasta": 150.0,
+   "texto": "marcar>, le dijo.",
+   "zona": "arriba"
+  },
+  {
+   "desde": 150.5,
+   "hasta": 150.5,
+   "texto": "《Pero no con",
+   "zona": "arriba"
+  },
+  {
+   "desde": 151.0,
+   "hasta": 151.5,
+   "texto": "《Pero no con mi / marca.",
+   "zona": "arriba"
+  },
+  {
+   "desde": 152.0,
+   "hasta": 152.5,
+   "texto": "Con una cruz.",
+   "zona": "arriba"
+  },
+  {
+   "desde": 153.0,
+   "hasta": 153.0,
+   "texto": "Y hecho",
+   "zona": "arriba"
+  },
+  {
+   "desde": 153.5,
+   "hasta": 153.5,
+   "texto": "Y hecho con los",
+   "zona": "arriba"
+  },
+  {
+   "desde": 154.0,
+   "hasta": 154.0,
+   "texto": "Yhecho con los / clavos de",
+   "zona": "arriba"
+  },
+  {
+   "desde": 154.5,
+   "hasta": 154.5,
+   "texto": "la cruz vieja",
+   "zona": "arriba"
+  },
+  {
+   "desde": 155.0,
+   "hasta": 156.0,
+   "texto": "la cruz vieja del / panteon.>",
+   "zona": "arriba"
+  },
+  {
+   "desde": 156.5,
+   "hasta": 156.5,
+   "texto": "EI",
+   "zona": "arriba"
+  },
+  {
+   "desde": 157.0,
+   "hasta": 157.0,
+   "texto": "El herrero",
+   "zona": "arriba"
+  },
+  {
+   "desde": 157.5,
+   "hasta": 158.0,
+   "texto": "El herrero lo miro / asustado,",
+   "zona": "arriba"
+  },
+  {
+   "desde": 158.5,
+   "hasta": 158.5,
+   "texto": "pero no pregunto",
+   "zona": "arriba"
+  },
+  {
+   "desde": 159.0,
+   "hasta": 159.5,
+   "texto": "pero no pregunto / nada.",
+   "zona": "arriba"
+  },
+  {
+   "desde": 160.0,
+   "hasta": 160.0,
+   "texto": "Prendio",
+   "zona": "arriba"
+  },
+  {
+   "desde": 160.5,
+   "hasta": 161.0,
+   "texto": "Prendio la fragua.",
+   "zona": "arriba"
+  },
+  {
+   "desde": 162.0,
+   "hasta": 162.5,
+   "texto": "Mientras tanto,",
+   "zona": "arriba"
+  },
+  {
+   "desde": 163.0,
+   "hasta": 163.0,
+   "texto": "Mientras tanto, dona / Justina",
+   "zona": "arriba"
+  },
+  {
+   "desde": 164.0,
+   "hasta": 164.0,
+   "texto": "rezaba sobre",
+   "zona": "arriba"
+  },
+  {
+   "desde": 164.5,
+   "hasta": 164.5,
+   "texto": "rezaba sobre una / reata",
+   "zona": "arriba"
+  },
+  {
+   "desde": 165.0,
+   "hasta": 165.0,
+   "texto": "rezaba sobre una / reata nueva,",
+   "zona": "arriba"
+  },
+  {
+   "desde": 165.5,
+   "hasta": 166.0,
+   "texto": "mojandola",
+   "zona": "arriba"
+  },
+  {
+   "desde": 166.5,
+   "hasta": 167.0,
+   "texto": "mojandola en agua / bendita,",
+   "zona": "arriba"
+  },
+  {
+   "desde": 167.5,
+   "hasta": 167.5,
+   "texto": "nudo",
+   "zona": "arriba"
+  },
+  {
+   "desde": 168.0,
+   "hasta": 168.5,
+   "texto": "nudo por nudo.",
+   "zona": "arriba"
+  },
+  {
+   "desde": 169.0,
+   "hasta": 169.0,
+   "texto": "《Tres",
+   "zona": "arriba"
+  },
+  {
+   "desde": 169.5,
+   "hasta": 169.5,
+   "texto": "《Tres rosarios",
+   "zona": "arriba"
+  },
+  {
+   "desde": 170.0,
+   "hasta": 170.0,
+   "texto": "《Tres rosarios por",
+   "zona": "arriba"
+  },
+  {
+   "desde": 170.5,
+   "hasta": 170.5,
+   "texto": "vuelta》,",
+   "zona": "arriba"
+  },
+  {
+   "desde": 171.0,
+   "hasta": 171.0,
+   "texto": "vuelta》,le",
+   "zona": "arriba"
+  },
+  {
+   "desde": 171.5,
+   "hasta": 171.5,
+   "texto": "vuelta》,le habia / dicho",
+   "zona": "arriba"
+  },
+  {
+   "desde": 172.0,
+   "hasta": 172.5,
+   "texto": "Anselmo.",
+   "zona": "arriba"
+  },
+  {
+   "desde": 173.0,
+   "hasta": 173.0,
+   "texto": "《Si no,",
+   "zona": "arriba"
+  },
+  {
+   "desde": 173.5,
+   "hasta": 173.5,
+   "texto": "《Si no, no",
+   "zona": "arriba"
+  },
+  {
+   "desde": 174.0,
+   "hasta": 175.0,
+   "texto": "aguantar.>",
+   "zona": "arriba"
+  },
+  {
+   "desde": 175.5,
+   "hasta": 175.5,
+   "texto": "Pero esa",
+   "zona": "arriba"
+  },
+  {
+   "desde": 176.0,
+   "hasta": 176.0,
+   "texto": "Pero esa noche,",
+   "zona": "arriba"
+  },
+  {
+   "desde": 176.5,
+   "hasta": 176.5,
+   "texto": "Pero esa noche, / mientras",
+   "zona": "arriba"
+  },
+  {
+   "desde": 177.0,
+   "hasta": 177.0,
+   "texto": "abuelo",
+   "zona": "arriba"
+  },
+  {
+   "desde": 177.5,
+   "hasta": 177.5,
+   "texto": "abuelo estaba en",
+   "zona": "arriba"
+  },
+  {
+   "desde": 178.0,
+   "hasta": 178.0,
+   "texto": "abuelo estaba en la / herreria,",
+   "zona": "arriba"
+  },
+  {
+   "desde": 179.0,
+   "hasta": 179.0,
+   "texto": "I toro",
+   "zona": "arriba"
+  },
+  {
+   "desde": 179.5,
+   "hasta": 179.5,
+   "texto": "el toro rompi6",
+   "zona": "arriba"
+  },
+  {
+   "desde": 180.0,
+   "hasta": 180.0,
+   "texto": "el tororompio la / cerca.",
+   "zona": "arriba"
+  },
+  {
+   "desde": 181.0,
+   "hasta": 181.0,
+   "texto": "Mateo",
+   "zona": "arriba"
+  },
+  {
+   "desde": 181.5,
+   "hasta": 181.5,
+   "texto": "Mateo despert6",
+   "zona": "arriba"
+  },
+  {
+   "desde": 182.0,
+   "hasta": 182.0,
+   "texto": "Mateo desperto con / el",
+   "zona": "arriba"
+  },
+  {
+   "desde": 182.5,
+   "hasta": 182.5,
+   "texto": "Mateo desperto con / temblor",
+   "zona": "arriba"
+  },
+  {
+   "desde": 183.0,
+   "hasta": 183.5,
+   "texto": "de la tierra.",
+   "zona": "arriba"
+  },
+  {
+   "desde": 184.0,
+   "hasta": 184.0,
+   "texto": "Corrio / 00.",
+   "zona": "arriba"
+  },
+  {
+   "desde": 184.5,
+   "hasta": 184.5,
+   "texto": "Corri6 afuera",
+   "zona": "arriba"
+  },
+  {
+   "desde": 185.0,
+   "hasta": 185.0,
+   "texto": "Corrio afuera y lo",
+   "zona": "arriba"
+  },
+  {
+   "desde": 185.5,
+   "hasta": 185.5,
+   "texto": "medio",
+   "zona": "arriba"
+  },
+  {
+   "desde": 186.0,
+   "hasta": 186.5,
+   "texto": "medio del potrero,",
+   "zona": "arriba"
+  },
+  {
+   "desde": 187.0,
+   "hasta": 187.5,
+   "texto": "medio del potrero, / negro",
+   "zona": "arriba"
+  },
+  {
+   "desde": 188.0,
+   "hasta": 188.0,
+   "texto": "contra lal luna,",
+   "zona": "arriba"
+  },
+  {
+   "desde": 188.5,
+   "hasta": 188.5,
+   "texto": "contra la luna,",
+   "zona": "arriba"
+  },
+  {
+   "desde": 189.0,
+   "hasta": 189.0,
+   "texto": "sontra la luna, / rascando",
+   "zona": "arriba"
+  },
+  {
+   "desde": 189.5,
+   "hasta": 189.5,
+   "texto": "suelo",
+   "zona": "arriba"
+  },
+  {
+   "desde": 190.0,
+   "hasta": 190.5,
+   "texto": "suelo con la pata.",
+   "zona": "arriba"
+  },
+  {
+   "desde": 191.0,
+   "hasta": 191.0,
+   "texto": "Lucas",
+   "zona": "arriba"
+  },
+  {
+   "desde": 191.5,
+   "hasta": 191.5,
+   "texto": "Lucas grito",
+   "zona": "arriba"
+  },
+  {
+   "desde": 192.0,
+   "hasta": 192.0,
+   "texto": "Lucas grito desde",
+   "zona": "arriba"
+  },
+  {
+   "desde": 192.5,
+   "hasta": 192.5,
+   "texto": "Lucas grito desde la / asa",
+   "zona": "arriba"
+  },
+  {
+   "desde": 193.0,
+   "hasta": 193.5,
+   "texto": "se metiera.",
+   "zona": "arriba"
+  },
+  {
+   "desde": 194.0,
+   "hasta": 194.0,
+   "texto": "Diego",
+   "zona": "arriba"
+  },
+  {
+   "desde": 194.5,
+   "hasta": 194.5,
+   "texto": "Diego salio con",
+   "zona": "arriba"
+  },
+  {
+   "desde": 195.0,
+   "hasta": 195.5,
+   "texto": "Diego salio con una / lampara.",
+   "zona": "arriba"
+  },
+  {
+   "desde": 196.0,
+   "hasta": 196.0,
+   "texto": "El toro",
+   "zona": "arriba"
+  },
+  {
+   "desde": 196.5,
+   "hasta": 196.5,
+   "texto": "El torolembisti6.",
+   "zona": "arriba"
+  },
+  {
+   "desde": 197.0,
+   "hasta": 197.0,
+   "texto": "El toro embistio.",
+   "zona": "arriba"
+  },
+  {
+   "desde": 197.5,
+   "hasta": 197.5,
+   "texto": "El toroembisti6.",
+   "zona": "arriba"
+  },
+  {
+   "desde": 198.0,
+   "hasta": 198.0,
+   "texto": "Mateo",
+   "zona": "arriba"
+  },
+  {
+   "desde": 198.5,
+   "hasta": 198.5,
+   "texto": "Mateo corri6",
+   "zona": "arriba"
+  },
+  {
+   "desde": 199.0,
+   "hasta": 199.5,
+   "texto": "mezquites,",
+   "zona": "arriba"
+  },
+  {
+   "desde": 200.0,
+   "hasta": 200.0,
+   "texto": "mezquites, pero el",
+   "zona": "arriba"
+  },
+  {
+   "desde": 200.5,
+   "hasta": 200.5,
+   "texto": "mezquites, pero el / nimal",
+   "zona": "arriba"
+  },
+  {
+   "desde": 201.0,
+   "hasta": 201.0,
+   "texto": "mas",
+   "zona": "arriba"
+  },
+  {
+   "desde": 201.5,
+   "hasta": 201.5,
+   "texto": "mas rapido.",
+   "zona": "arriba"
+  },
+  {
+   "desde": 202.0,
+   "hasta": 202.0,
+   "texto": "Lo",
+   "zona": "arriba"
+  },
+  {
+   "desde": 202.5,
+   "hasta": 203.0,
+   "texto": "Lo alcanzo,",
+   "zona": "arriba"
+  },
+  {
+   "desde": 203.5,
+   "hasta": 203.5,
+   "texto": "Lo alcanzo, lo tumb6",
+   "zona": "arriba"
+  },
+  {
+   "desde": 204.0,
+   "hasta": 204.0,
+   "texto": "Lo alranzo, lo tumb6",
+   "zona": "arriba"
+  },
+  {
+   "desde": 204.5,
+   "hasta": 204.5,
+   "texto": "arrastro",
+   "zona": "arriba"
+  },
+  {
+   "desde": 205.0,
+   "hasta": 205.0,
+   "texto": "arrastro por la",
+   "zona": "arriba"
+  },
+  {
+   "desde": 205.5,
+   "hasta": 205.5,
+   "texto": "arrastro por la tierra,",
+   "zona": "arriba"
+  },
+  {
+   "desde": 206.0,
+   "hasta": 206.0,
+   "texto": "enganchado",
+   "zona": "arriba"
+  },
+  {
+   "desde": 206.5,
+   "hasta": 206.5,
+   "texto": "enganchado de la",
+   "zona": "arriba"
+  },
+  {
+   "desde": 207.0,
+   "hasta": 207.0,
+   "texto": "enganchado de la / amisa con",
+   "zona": "arriba"
+  },
+  {
+   "desde": 207.5,
+   "hasta": 208.0,
+   "texto": "cuerno.",
+   "zona": "arriba"
+  },
+  {
+   "desde": 208.5,
+   "hasta": 208.5,
+   "texto": "Cuando",
+   "zona": "arriba"
+  },
+  {
+   "desde": 209.0,
+   "hasta": 209.0,
+   "texto": "Cuando don Anselmo",
+   "zona": "arriba"
+  },
+  {
+   "desde": 209.5,
+   "hasta": 209.5,
+   "texto": "Cuando don Anselmo / regreso",
+   "zona": "arriba"
+  },
+  {
+   "desde": 210.0,
+   "hasta": 210.0,
+   "texto": "el",
+   "zona": "arriba"
+  },
+  {
+   "desde": 210.5,
+   "hasta": 210.5,
+   "texto": "el fierro todvl",
+   "zona": "arriba"
+  },
+  {
+   "desde": 211.0,
+   "hasta": 211.5,
+   "texto": "el fierro todavia / caliente,",
+   "zona": "arriba"
+  },
+  {
+   "desde": 212.0,
+   "hasta": 212.0,
+   "texto": "fierro todavia / caliente, en",
+   "zona": "arriba"
+  },
+  {
+   "desde": 212.5,
+   "hasta": 212.5,
+   "texto": "el potrero",
+   "zona": "arriba"
+  },
+  {
+   "desde": 213.0,
+   "hasta": 213.0,
+   "texto": "el potrero solo",
+   "zona": "arriba"
+  },
+  {
+   "desde": 213.5,
+   "hasta": 214.0,
+   "texto": "el potrero solo estaba / Diego,",
+   "zona": "arriba"
+  },
+  {
+   "desde": 214.5,
+   "hasta": 215.0,
+   "texto": "de rodillas,",
+   "zona": "arriba"
+  },
+  {
+   "desde": 215.5,
+   "hasta": 216.0,
+   "texto": "de rodillas, llorando,",
+   "zona": "arriba"
+  },
+  {
+   "desde": 216.5,
+   "hasta": 216.5,
+   "texto": "de rodillas, llorando, / con el",
+   "zona": "arriba"
+  },
+  {
+   "desde": 217.0,
+   "hasta": 217.0,
+   "texto": "sombrero",
+   "zona": "arriba"
+  },
+  {
+   "desde": 217.5,
+   "hasta": 217.5,
+   "texto": "sombrero de Mateo",
+   "zona": "arriba"
+  },
+  {
+   "desde": 218.0,
+   "hasta": 219.0,
+   "texto": "manos.",
+   "zona": "arriba"
+  },
+  {
+   "desde": 219.5,
+   "hasta": 220.0,
+   "texto": "《Se lo llevo,",
+   "zona": "arriba"
+  },
+  {
+   "desde": 220.5,
+   "hasta": 221.0,
+   "texto": "《Se lollevo,abuelo》,",
+   "zona": "arriba"
+  },
+  {
+   "desde": 221.5,
+   "hasta": 222.0,
+   "texto": "《Se lollevo,abuelo》， / dijo.",
+   "zona": "arriba"
+  },
+  {
+   "desde": 222.5,
+   "hasta": 222.5,
+   "texto": "《Se lo llevo",
+   "zona": "arriba"
+  },
+  {
+   "desde": 223.0,
+   "hasta": 223.5,
+   "texto": "《Se lo llevo para / alla.》",
+   "zona": "arriba"
+  },
+  {
+   "desde": 224.0,
+   "hasta": 224.0,
+   "texto": "Senalo",
+   "zona": "arriba"
+  },
+  {
+   "desde": 224.5,
+   "hasta": 224.5,
+   "texto": "Senalo hacia el",
+   "zona": "arriba"
+  },
+  {
+   "desde": 225.0,
+   "hasta": 225.5,
+   "texto": "Senalo hacia el corral / viejo,",
+   "zona": "arriba"
+  },
+  {
+   "desde": 226.0,
+   "hasta": 227.0,
+   "texto": "abandonado.",
+   "zona": "arriba"
+  },
+  {
+   "desde": 227.5,
+   "hasta": 227.5,
+   "texto": "El mismo",
+   "zona": "arriba"
+  },
+  {
+   "desde": 228.0,
+   "hasta": 228.0,
+   "texto": "El mismo corral",
+   "zona": "arriba"
+  },
+  {
+   "desde": 228.5,
+   "hasta": 228.5,
+   "texto": "El mismo corral / donde,",
+   "zona": "arriba"
+  },
+  {
+   "desde": 229.0,
+   "hasta": 229.0,
+   "texto": "Elmismo corral / donde,",
+   "zona": "arriba"
+  },
+  {
+   "desde": 229.5,
+   "hasta": 229.5,
+   "texto": "diez",
+   "zona": "arriba"
+  },
+  {
+   "desde": 230.0,
+   "hasta": 230.5,
+   "texto": "diez anos,",
+   "zona": "arriba"
+  },
+  {
+   "desde": 231.0,
+   "hasta": 231.0,
+   "texto": "diez anos, / encontraron",
+   "zona": "arriba"
+  },
+  {
+   "desde": 231.5,
+   "hasta": 231.5,
+   "texto": "diez anos, / contraron muerto",
+   "zona": "arriba"
+  },
+  {
+   "desde": 232.0,
+   "hasta": 232.5,
+   "texto": "Alfonso,",
+   "zona": "arriba"
+  },
+  {
+   "desde": 233.0,
+   "hasta": 233.0,
+   "texto": "Alfonso,lel",
+   "zona": "arriba"
+  },
+  {
+   "desde": 233.5,
+   "hasta": 233.5,
+   "texto": "Alfonso, el padre de",
+   "zona": "arriba"
+  }
+ ],
+ "primer_texto_s": 0.0,
+ "texto_gancho": "El toro | El toro negro / RANCHOSAN | El toro negro que / Diego | El toro negro que / Diego compro | por un dolar | por un dolar mto",
+ "palabras_texto_gancho": 24,
+ "pct_tiempo_con_texto": 99,
+ "habla": {
+  "hay_voz": true,
+  "primera_palabra_s": 0.0,
+  "palabras": 578,
+  "palabras_por_seg": 2.47,
+  "palabras_por_seg_hablando": 3.26,
+  "palabras_primeros_3s": 10,
+  "frase_primeros_3s": "El toro negro que Diego compró por un dólar mató"
+ },
+ "volumen": {
+  "integrado_lufs": -10.9,
+  "por_segundo": [
+   -42.1,
+   -10.7,
+   -10.4,
+   -9.1,
+   -10.1,
+   -11.4,
+   -19.0,
+   -12.4,
+   -15.0,
+   -11.2,
+   -11.2,
+   -17.6,
+   -15.0,
+   -14.8,
+   -21.2,
+   -10.1,
+   -13.7,
+   -13.0,
+   -12.7,
+   -10.0,
+   -12.7,
+   -23.2,
+   -13.1,
+   -10.8,
+   -17.9,
+   -12.2,
+   -10.5,
+   -13.7,
+   -11.9,
+   -12.6,
+   -14.3,
+   -10.5,
+   -13.4,
+   -21.3,
+   -19.0,
+   -10.2,
+   -17.2,
+   -19.7,
+   -9.6,
+   -14.1,
+   -13.3,
+   -26.5,
+   -11.8,
+   -14.6,
+   -9.7,
+   -11.8,
+   -25.5,
+   -12.3,
+   -13.6,
+   -14.4,
+   -13.2,
+   -16.2,
+   -21.3,
+   -9.6,
+   -10.8,
+   -21.0,
+   -14.2,
+   -14.6,
+   -17.0,
+   -8.2,
+   -11.6,
+   -12.0,
+   -20.8,
+   -9.3,
+   -13.1,
+   -11.9,
+   -10.4,
+   -10.5,
+   -10.3,
+   -15.8,
+   -9.7,
+   -14.5,
+   -11.0,
+   -12.5,
+   -10.5,
+   -11.2,
+   -20.0,
+   -14.4,
+   -20.1,
+   -11.6,
+   -10.9,
+   -18.1,
+   -9.8,
+   -25.3,
+   -12.1,
+   -16.6,
+   -21.3,
+   -9.7,
+   -10.5,
+   -15.8,
+   -10.0,
+   -15.8,
+   -16.9,
+   -11.2,
+   -18.9,
+   -15.3,
+   -8.5,
+   -11.1,
+   -18.2,
+   -16.1,
+   -11.0,
+   -10.8,
+   -17.6,
+   -8.5,
+   -10.7,
+   -20.7,
+   -16.5,
+   -18.7,
+   -10.0,
+   -18.2,
+   -15.7,
+   -10.6,
+   -19.3,
+   -12.9,
+   -10.7,
+   -10.3,
+   -14.9,
+   -16.8,
+   -12.8,
+   -10.6,
+   -11.0,
+   -9.6,
+   -14.4,
+   -23.6,
+   -17.8,
+   -13.5,
+   -15.5,
+   -14.0,
+   -14.8,
+   -24.1,
+   -11.6,
+   -17.8,
+   -15.4,
+   -17.2,
+   -11.6,
+   -17.5,
+   -10.9,
+   -12.2,
+   -11.8,
+   -12.7,
+   -16.7,
+   -23.7,
+   -10.7,
+   -9.3,
+   -15.4,
+   -9.6,
+   -13.9,
+   -16.6,
+   -8.0,
+   -17.8,
+   -16.2,
+   -16.9,
+   -14.7,
+   -12.6,
+   -9.7,
+   -16.6,
+   -23.9,
+   -9.9,
+   -15.7,
+   -17.3,
+   -13.1,
+   -24.2,
+   -13.7,
+   -10.6,
+   -10.4,
+   -17.7,
+   -10.6,
+   -13.5,
+   -22.7,
+   -12.4,
+   -11.2,
+   -14.3,
+   -15.4,
+   -11.1,
+   -16.4,
+   -19.3,
+   -14.2,
+   -9.9,
+   -15.7,
+   -11.5,
+   -16.0,
+   -9.6,
+   -9.4,
+   -20.8,
+   -10.1,
+   -7.2,
+   -14.4,
+   -11.4,
+   -15.3,
+   -9.7,
+   -17.6,
+   -12.6,
+   -10.2,
+   -17.4,
+   -9.1,
+   -19.1,
+   -11.0,
+   -17.5,
+   -7.9,
+   -12.2,
+   -9.9,
+   -14.7,
+   -13.2,
+   -13.2,
+   -10.7,
+   -9.7,
+   -9.9,
+   -12.8,
+   -17.1,
+   -8.5,
+   -11.1,
+   -11.2,
+   -11.9,
+   -11.1,
+   -17.2,
+   -17.9,
+   -19.2,
+   -10.4,
+   -22.0,
+   -19.9,
+   -11.3,
+   -17.6,
+   -10.8,
+   -16.9,
+   -10.6,
+   -15.3,
+   -14.3,
+   -14.3,
+   -10.5,
+   -14.2,
+   -15.6,
+   -11.6,
+   -15.7,
+   -15.4
+  ],
+  "silencios": []
+ }
+}

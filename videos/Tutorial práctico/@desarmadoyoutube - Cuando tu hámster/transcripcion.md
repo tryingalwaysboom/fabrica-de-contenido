@@ -1,0 +1,62 @@
+# Audio
+Música: sonido original – Desarmado
+
+Descripción: Cuando tu hámster muerde los barrotes, NO es por sus dientes 🐹 Está buscando por dónde escarbar: en el campo vive bajo tierra, y en una jaula con dos dedos de cama, los barrotes son lo único que parece una salida. 🛠️ Construimos la casa de un hámster desde cero, problema por problema: la rueda → la cama → la jaula → la rueda grande → uno por jaula → el escondite → el piso hondo. 🕳️ Los hámsters dorados silvestres cavan un túnel casi vertical de 36 a 106 cm (65 en promedio) hasta su nido y su despensa (Gattermann y otros, Journal of Zoology, 2001). 🔬 Con 10 cm de cama mordían la reja más que los demás; con 80 cm, nunca (Hauzenberger, Gebhardt-Henrich y Steiger, Applied Animal Behaviour Science, 2006). 🎡 Para un hámster sirio, rueda de unos 30 cm y de superficie lisa; en una rueda llegan a correr hasta 9 km en una noche (Beaulieu y Reebs, Laboratory Animals, 2009). ⚠️ La cama, de papel o de un material sin polvo: las guías piden evitar el aserrín. Y los palitos para roer sí le hacen falta, porque sus dientes crecen toda la vida: solo que no son la razón de que muerda la reja. ¿Tu hámster también muerde los barrotes? 👇 📚 Fuentes • Hauzenberger, Gebhardt-Henrich y Steiger (2006). The influence of bedding depth on behaviour in golden hamsters. Applied Animal Behaviour Science 100: 280-294. • Gattermann y otros (2001). Notes on the current distribution and the ecology of wild golden hamsters. Journal of Zoology 254: 359-365. • Wood Green (Reino Unido), Caring for hamsters: siempre solos, rueda de 12 pulgadas, 100 × 50 cm, cama honda, sin aserrín. • Beaulieu y Reebs (2009), Laboratory Animals: hasta 9 km por noche en la rueda. #hamster #hamsters #mascotas #bienestaranimal #comofunciona #construccion
+
+- **0s** Si metes a tu hamster en una caja con una puertita, ya tiene casa.
+- **3.9s** Pero en cuanto oscurece, se despierta con ganas de correr
+- **6.6s** y da vueltas y vueltas pegado a la pared toda la noche.
+- **10.7s** Les sobra energía.
+- **12s** En una rueda, un hamster llega a correr kilómetros en una sola noche.
+- **16.2s** Así que le pones una rueda para que corra todo lo que quiera.
+- **19.4s** Esa es la rueda.
+- **20.8s** Pero el piso de la caja es liso.
+- **22.7s** La pipí se queda en un charquito, el olor no se va y él duerme encima.
+- **27.2s** Entonces le echas una capa de papel triturado.
+- **29.5s** Se chupa la humedad y con él se arma su nido.
+- **32.7s** Esa es la cama.
+- **34s** Pero en la caja casi no entra el aire y tú casi no lo ves.
+- **37.5s** Lo cambias a una jaula de barrotes.
+- **39.5s** Entra el aire y lo ves correr desde afuera.
+- **42s** Esa es la jaula.
+- **43.3s** Pero la rueda es chica y corre con la espalda doblada como una letra C,
+- **47.2s** noche tras noche.
+- **48.6s** Lo arreglas con una rueda grande, de unos 30 centímetros,
+- **51.6s** donde corre con la espalda derecha.
+- **53.3s** Esa es la rueda grande.
+- **54.8s** Pero se ve tan solito que le consigues un compañero.
+- **57.4s** A la mañana siguiente, uno persigue al otro y lo muerde.
+- **60.9s** El hamster dorado vive solo desde que deja a su mamá y defiende su casa.
+- **65s** Así que uno por jaula.
+- **66.9s** Pero en tu casa también vive un gato.
+- **69s** Se trepa a la jaula y mete la pata entre los barrotes.
+- **72s** Tu hamster expresa y no tiene dónde meterse.
+- **74.9s** ¿La solución?
+- **75.8s** Una casita cerrada, con una entrada chica,
+- **78.1s** y la jaula en un cuarto donde el gato no entre.
+- **81s** Ese es el escondite.
+- **82.6s** Ahora sí, tiene todo.
+- **84.3s** Hasta que llega la noche.
+- **85.4s** Clac, clac, clac.
+- **87.4s** Muerde los barrotes por horas y no te deja dormir.
+- **90.5s** Piensas que son los dientes que le crecen toda la vida
+- **92.9s** y le compras palitos para morder.
+- **95.1s** Y sigue mordiendo.
+- **96.6s** Porque en el campo, el hamster vive bajo tierra.
+- **99.2s** Caba un túnel hacia abajo, de más de medio metro,
+- **101.9s** hasta su nido y su despensa.
+- **103.8s** Y aquí tiene dos dedos de cama.
+- **105.8s** Escarva y se topa con el piso.
+- **107.9s** Los barrotes son lo único que parece una salida.
+- **110.7s** En un estudio,
+- **111.6s** los hamsters con 10 centímetros de cama
+- **113.5s** eran los que más mordían la reja.
+- **115.6s** Con 80, no la mordió ninguno.
+- **117.7s** Así que le das una base onda y la llenas de cama hasta arriba.
+- **121.2s** Elcaba sus túneles y deja los barrotes en paz.
+- **124.1s** Ese es el piso hondo.
+- **125.7s** Por eso, cuando tu hamster muerde los barrotes,
+- **128.1s** no es por sus dientes.
+- **129.4s** Está buscando por dónde escarbar.
+- **131.5s** Si el tuyo lo hace, más que palitos, dale más cama.
+- **134.8s** Y así, falla por falla, tu hamster ya tiene casa.

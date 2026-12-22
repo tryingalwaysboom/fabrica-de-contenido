@@ -8,6 +8,12 @@ Explicador animado de 220 s de @datoscuriososx2027 que cuenta paso a paso qué s
 - Duración: 220 s
 - Enlace: https://vm.tiktok.com/YGWntKvUn/
 
+## Medido (exacto)
+- Cortes: 31 (1.41 cada 10 s), primero a los 6.53 s, plano medio 6.88 s
+- Texto en pantalla: primero a los 0 s, 100% del vídeo; gancho: «Datos Curiosos / Cuando duermes a | Datos Curiosos / tu perro, casi | Datos Curiosos / siempre se le | Datos Curiosos / quedan los ojos»
+- Habla: primera palabra a los 0 s, 3.83 palabras/s; 3 primeros s: «Cuando duermes a tu perro, casi siempre se le quedan los ojos»
+- Volumen: -21.2 LUFS, 54 silencios
+
 ## Gancho 0-10.5s · 8/10
 - Técnica: Mito negado sobre tu mascota + detalle visible inquietante (ojos abiertos)
 - Se ve: 0.0-3.9s: cara de perro animada en primer plano sobre la colchoneta azul de cuadros, con los párpados a medio cerrar y la mirada fija; la cámara se acerca un poco. 4.2-5.4s: una mano con manga roja pasa por delante de sus ojos y el perro no reacciona. 5.7-6.3s: dos líneas discontinuas amarillas salen de sus ojos hacia arriba. 6.6-10.5s: corte al perro tumbado en la camilla de una consulta, con una nube negra con rayo encima (6.9-9.0s) que se convierte en una nube rosa con 'zzz' (9.3-10.5s).

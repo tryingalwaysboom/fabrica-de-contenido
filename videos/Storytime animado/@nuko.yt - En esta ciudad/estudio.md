@@ -8,6 +8,12 @@ Storytime de ficción animada en Roblox (93 s) en primera persona: una ciudad co
 - Duración: 93 s
 - Enlace: https://vm.tiktok.com/YGWaDdfEj/
 
+## Medido (exacto)
+- Cortes: 43 (4.62 cada 10 s), primero a los 3.73 s, plano medio 2.11 s
+- Texto en pantalla: primero a los 0 s, 89% del vídeo; gancho: «esta | ciudad | el | despierta | todos»
+- Habla: primera palabra a los 0 s, 3.37 palabras/s; 3 primeros s: «En esta ciudad, si el gigante despierta, todos caemos.»
+- Volumen: -15.1 LUFS, 0 silencios
+
 ## Gancho 0-3.6s · 8/10
 - Técnica: 'En esta ciudad, si [X], todos [consecuencia]' con el mundo imposible visible en el fotograma 0
 - Se ve: 0.0s: plano aéreo de un gigante de bloques dormido boca arriba sobre un prado, con una ciudad entera construida sobre su pecho, barriga y brazos y un pie en primer plano; la cámara baja y avanza sobre el cuerpo (0.0-3.3s) hasta que la ciudad de la barriga llena el encuadre. Se entiende sin audio en el fotograma 0.

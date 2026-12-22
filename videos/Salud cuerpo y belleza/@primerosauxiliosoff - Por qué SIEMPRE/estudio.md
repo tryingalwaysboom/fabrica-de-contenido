@@ -8,6 +8,12 @@ Explicador de salud íntima de 88 s: por qué las mujeres deben orinar después 
 - Duración: 88 s
 - Enlace: https://vm.tiktok.com/YGWaDd5hA/
 
+## Medido (exacto)
+- Cortes: 12 (1.36 cada 10 s), primero a los 13.15 s, plano medio 6.77 s
+- Texto en pantalla: primero a los 0 s, 78% del vídeo; gancho: «por que siempre / debes orinar despues / de tener intimidad | Por quesiempre / debes orinar despues / de tenerintimidad»
+- Habla: primera palabra a los 0 s, 2.48 palabras/s; 3 primeros s: «¿Por qué siempre debes orinar después de tener sexo?»
+- Volumen: -12.9 LUFS, 1 silencios
+
 ## Gancho 0-13.0s · 8/10
 - Técnica: Pregunta-título en segunda persona + imagen tabú en 3D en el fotograma 0
 - Se ve: Fotograma 0: animación 3D de una mujer sentada en el váter con el cuerpo semitransparente (huesos, intestinos y vejiga visibles), unas bragas moradas de encaje bajadas a la altura de las rodillas y la taza llena de agua azul luminosa. La cámara se acerca despacio de los pies a la pelvis (0-9.3s) y desde 9.6s se ve el chorro de orina como una línea brillante que cae al agua (9.6-12.9s).

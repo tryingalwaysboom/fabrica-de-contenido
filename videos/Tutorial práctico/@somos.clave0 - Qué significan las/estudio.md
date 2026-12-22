@@ -8,6 +8,12 @@ Explicador animado de 90 s sobre qué significan 8 testigos del tablero del coch
 - Duración: 90 s
 - Enlace: https://vm.tiktok.com/YGWntKc16/
 
+## Medido (exacto)
+- Cortes: 0 (0 cada 10 s), primero a los None s, plano medio 90 s
+- Texto en pantalla: primero a los 0 s, 100% del vídeo; gancho: «Vas manejando / 60 120 / km/h180 | y de repente / 60 120 / km/h180 | y de repente / se / 60 120 / km/h180 | esta / 60 120 / km/h180 | esta luz roja. / 60 120 / km/h180»
+- Habla: primera palabra a los 0 s, 3.74 palabras/s; 3 primeros s: «Vas manejando y de repente se prende esta luz roja.»
+- Volumen: -23.5 LUFS, 4 silencios
+
 ## Gancho 0-6.3s · 8/10
 - Técnica: Dilema en segunda persona + reto de conocimiento
 - Se ve: Tablero del coche con el testigo rojo de temperatura parpadeando dentro de un círculo, carretera que avanza y robot mascota abajo; a los 3,3 s aparecen dos flechas: 'ORILLARSE' (verde, curva) y 'SEGUIR' (amarilla, recta), y a los 6,3 s tres signos '?'.

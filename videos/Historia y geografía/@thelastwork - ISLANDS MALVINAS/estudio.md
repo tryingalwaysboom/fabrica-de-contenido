@@ -8,6 +8,12 @@ Explicador de geopolítica de 61 s sobre un mapa satelital animado: las Malvinas
 - Duración: 61 s
 - Enlace: https://vm.tiktok.com/YGWaDdaeH/
 
+## Medido (exacto)
+- Cortes: 0 (0 cada 10 s), primero a los None s, plano medio 61 s
+- Texto en pantalla: primero a los 0 s, 89% del vídeo; gancho: «LAS | FalklandIslands / MALVINAS | FalklandIslands | 480 KM FalklandIslands / 480KM | 480KM / 480KM»
+- Habla: primera palabra a los 0 s, 3.02 palabras/s; 3 primeros s: «Las malvinas están a 480 kilómetros de Argentina,»
+- Volumen: -15.8 LUFS, 0 silencios
+
 ## Gancho 0-6.8s · 7/10
 - Técnica: Contradicción geográfica medida en pantalla + pregunta '¿cómo es posible?'
 - Se ve: 0.0s: mapa de Sudamérica con la silueta de Argentina rellena con la bandera ondeando. 0.3-0.6s: zoom al sur, aparece la etiqueta 'Falkland Islands' sobre las islas. 0.9-3.9s: una línea discontinua verde-amarilla une la costa con las islas y aparece '480 KM'. 4.2-5.7s: aparece una bandera británica sobre las islas, que crece en 5.1-5.4s. 6.0-6.6s: plano fijo con '¿CÓMO ES POSIBLE ESTE SUCESO?'.

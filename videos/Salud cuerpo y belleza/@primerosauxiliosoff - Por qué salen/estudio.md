@@ -8,6 +8,12 @@ Explicador de salud de casi 4 minutos sobre cómo se forman las piedras en la ve
 - Duración: 238 s
 - Enlace: https://vm.tiktok.com/YGWaDd5HB/
 
+## Medido (exacto)
+- Cortes: 58 (2.44 cada 10 s), primero a los 1 s, plano medio 4.03 s
+- Texto en pantalla: primero a los 0 s, 100% del vídeo; gancho: «EPOR QUE SALEN / PIEDRASENLA / VESiCULA? | iPor que salen piedras / en la vesicula? | EPor que salen piedras / en la vesicula?»
+- Habla: primera palabra a los 0.85 s, 2.35 palabras/s; 3 primeros s: «por favor escucha esto las»
+- Volumen: -12.4 LUFS, 3 silencios
+
 ## Gancho 0-5.4s · 7/10
 - Técnica: Prueba física impactante + pregunta-titular + 'Por favor, escucha esto'
 - Se ve: 0.0-0.6s: un cirujano con mascarilla y gafas sostiene con unas pinzas una piedra verdosa, con un círculo superpuesto lleno de piedras verdes; 0.9-5.4s: corte a un recipiente transparente lleno de decenas de piedras amarillas y una masa gris, con zoom de entrada lento, viñeta oscura y una mano con guante encima.

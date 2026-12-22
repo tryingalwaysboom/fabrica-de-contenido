@@ -8,6 +8,12 @@ Mininovela animada en 3D, con estética tipo Pixar, de @frutiloquitas ('parte 1'
 - Duración: 72 s
 - Enlace: https://vm.tiktok.com/YGWaDd5KM/
 
+## Medido (exacto)
+- Cortes: 0 (0 cada 10 s), primero a los None s, plano medio 72 s
+- Texto en pantalla: primero a los 0 s, 85% del vídeo; gancho: «ULTIMA HORA ENVIVO / AGUA 10 anos sin champu / LIMITAD / atencion | ULTIMA HORA ENVIVO / AGUA 10 anos sin champu / LIMITADA / raza | ULTIMA HORA ENVIVO / AGUA 10 anos sin champu | ULTIMA HORA ENVIVO / AGUA 10 anos sin champu / van | ULTIMA HORA ENVIVO / AGUA 10 anos sin champu / anios | ULTIMA HORA ENVIVO / AGUA 10 anos sin champu»
+- Habla: primera palabra a los 0 s, 3.55 palabras/s; 3 primeros s: «Atención, Raza, ya van 10 años desde que se»
+- Volumen: -15.5 LUFS, 1 silencios
+
 ## Gancho 0-6s · 7/10
 - Técnica: Premisa distópica absurda en forma de noticiero ('mundo donde X se extinguió')
 - Se ve: Plano general en contrapicado de una multitud de chicas con el pelo enorme y sucio que caminan hacia cámara por una avenida descuidada. En el centro, la protagonista de piel morada lleva animalitos en la cabeza. Detrás, una pantalla gigante de noticias con una presentadora y un icono de champú tachado, una bandera de México y un cartel lateral de 'AGUA LIMITADA'.

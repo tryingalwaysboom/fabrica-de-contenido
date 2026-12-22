@@ -8,6 +8,12 @@ Explicador animado en 3D (@ampliatum) que responde '¿Por qué el feo de tu grup
 - Duración: 49 s
 - Enlace: https://vm.tiktok.com/YGWntKvHR/
 
+## Medido (exacto)
+- Cortes: 14 (2.86 cada 10 s), primero a los 4.9 s, plano medio 3.27 s
+- Texto en pantalla: primero a los 0 s, 100% del vídeo; gancho: «Por que | de | de tu grupo | liga mas | liga mas que tu? | Todos dicen»
+- Habla: primera palabra a los 0 s, 3.95 palabras/s; 3 primeros s: «¿Por qué el feo de tu grupo liga más que tú? Todos dicen que tú»
+- Volumen: -14.4 LUFS, 0 silencios
+
 ## Gancho 0-5.4s · 8/10
 - Técnica: Pregunta paradójica en segunda persona + contraste visual feo con mensajes / guapo con 0 mensajes
 - Se ve: 0.0-0.3s: plano general de dos chicos ante una multitud de camisetas amarillas en una ciudad nocturna morada; 0.6-1.8s: corte al 'feo' (gafas redondas, dientes de conejo, lunar, camiseta morada) con el móvil lleno y una nube de burbujas de mensaje rosas; 2.1-4.5s: el 'guapo' (camiseta gris) mira su móvil, cada vez más cerca y en contrapicado; 4.8-5.1s: primer plano de su móvil con '0 mensajes'.

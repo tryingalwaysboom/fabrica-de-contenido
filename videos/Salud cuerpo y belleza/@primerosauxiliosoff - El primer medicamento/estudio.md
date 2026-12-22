@@ -8,6 +8,12 @@ Noticia científica de 126 s: el primer medicamento para regenerar dientes (de T
 - Duración: 126 s
 - Enlace: https://vm.tiktok.com/YGWntK7ry/
 
+## Medido (exacto)
+- Cortes: 18 (1.43 cada 10 s), primero a los 6.04 s, plano medio 6.63 s
+- Texto en pantalla: primero a los 0 s, 77% del vídeo; gancho: «IMAGEN / GENERADAPORIA / El primer medicamento / para regenerar dientes / entra a fase clinica / enhumanos»
+- Habla: primera palabra a los 0 s, 2.32 palabras/s; 3 primeros s: «El primer medicamento para regenerar dientes entra»
+- Volumen: -12.7 LUFS, 1 silencios
+
 ## Gancho 0-16s · 8/10
 - Técnica: Titular de noticia + la promesa demostrada en animación en 3 s + 'Imagina…' dramatizado en segunda persona
 - Se ve: 0.0s: primer plano 3D de una encía con un hueco entre dos dientes; el hueco se abre (0.3-1.5s), brilla en verde fosforito (1.8-3.0s) y de él sale un diente blanco nuevo (3.3-4.5s); a 4.8s, otro ángulo con el diente ya completo. A 6.0s, corte a una actriz frente al espejo del baño con el cepillo, que se toca la boca, se asusta y enseña el hueco de un diente perdido (8.1-10.5s); a 10.8s se toma una pastilla con un vaso de agua y se queda esperando, preocupada (10.8-15.9s).

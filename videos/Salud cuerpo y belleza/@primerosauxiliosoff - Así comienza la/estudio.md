@@ -8,6 +8,12 @@ Explicador de salud de 150 s sobre cómo empieza la diabetes años antes del dia
 - Duración: 150 s
 - Enlace: https://vm.tiktok.com/YGWntKceF/
 
+## Medido (exacto)
+- Cortes: 26 (1.73 cada 10 s), primero a los 5.79 s, plano medio 5.56 s
+- Texto en pantalla: primero a los 0 s, 51% del vídeo; gancho: «Asi comienza / la diabetes anos / antes de que te dé»
+- Habla: primera palabra a los 0.11 s, 3.15 palabras/s; 3 primeros s: «Así comienza la diabetes años antes de que te dé.»
+- Volumen: -21.3 LUFS, 2 silencios
+
 ## Gancho 0-5.6s · 8/10
 - Técnica: Señal física visible en el cuerpo + promesa de detección temprana en segunda persona
 - Se ve: 0.0-1.5s: primer plano en contrapicado de un joven que levanta la barbilla y enseña el cuello oscurecido y rugoso, con una mano que lo señala; 1.8-2.7s: viñeta oscura que deja solo el cuello iluminado; 3.0s: destello rojo y corte a un primerísimo plano de un cuello con varios acrocordones (verrugas pequeñas) que un dedo toca (3.0-5.4s).

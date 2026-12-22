@@ -8,6 +8,12 @@ Consejo de pareja animado en 2D (@amorxia1.0): qué hacer si tu novia te pide qu
 - Duración: 79 s
 - Enlace: https://vm.tiktok.com/YGWntK78H/
 
+## Medido (exacto)
+- Cortes: 11 (1.39 cada 10 s), primero a los 2.2 s, plano medio 6.58 s
+- Texto en pantalla: primero a los 0 s, 100% del vídeo; gancho: «Si tu | Si tu novia te pide / Deja de hablarle / a tu amiga. | dejes / Deja de hablarle / a tu amiga. | dejes de hablarle / Deja de hablarle / a tu amiga. | mejor amiga, / LLA / Deja de hablarle / a tu amiga. | mejor amiga, / ELLAOYO! / Deja de hablarle / a tu amiga.»
+- Habla: primera palabra a los 0 s, 3.82 palabras/s; 3 primeros s: «Si tu novia te pide que dejes de hablarle a tu mejor amiga, no»
+- Volumen: -18 LUFS, 6 silencios
+
 ## Gancho 0-8s · 8/10
 - Técnica: Situación condicional en 2ª persona + doble prohibición + 'Haz esto'
 - Se ve: 0.0-1.8s: chico con chaqueta azul y móvil con globo rojo de notificación '1', frente a una chica de brazos cruzados y ceño fruncido en un salón (cuadro, lámpara). Ella dice el bocadillo 'Deja de hablarle a tu amiga.'. 2.1s: destello blanco y entra en rojo '¡ELLA O YO!', y el chico pone cara de pánico con una gota de sudor. 3.0s: corte al chico solo junto a un móvil gigante con el chat 'Mejor amiga' y '¿Nos vemos el sábado?', con la etiqueta 'NO CORTES DE GOLPE'. 3.6s: el chat se marca 'BLOQUEADA'. 4.2-4.5s: una señal roja de prohibido tapa 'BLOQUEADA'. 4.8s: corte: el chico señala a la chica con el bocadillo '¡Estás loca!' y la etiqueta 'NI LE DIGAS LOCA'. 6.3s: señal de prohibido sobre la cara del chico. 7.2-7.8s: corte a fondo morado, primer plano del chico sonriente con una bombilla encendida y 'HAZ ESTO' en amarillo.

@@ -8,6 +8,12 @@ Explicador animado en 3D (maniquíes de costura con brasieres en un probador ros
 - Duración: 81 s
 - Enlace: https://vm.tiktok.com/YGWntKv9M/
 
+## Medido (exacto)
+- Cortes: 4 (0.49 cada 10 s), primero a los 21.53 s, plano medio 16.2 s
+- Texto en pantalla: primero a los 0 s, 100% del vídeo; gancho: «Si un | Siun lado de | Si un lado de tu / brasier | siempre | siempre te queda | siempre queda / mas suelto,»
+- Habla: primera palabra a los 0 s, 3.24 palabras/s; 3 primeros s: «Si un lado de tu brasier siempre te queda más suelto,»
+- Volumen: -22.9 LUFS, 9 silencios
+
 ## Gancho 0-5s · 7/10
 - Técnica: Problema cotidiano en 2ª persona + 'no es lo que crees'
 - Se ve: Plano general de una fila de maniquíes con brasieres (morado y rosa en primer término a los lados) que empuja en 1,5 s hasta el maniquí central con brasier rosa; a los 2,7-3,3 s el tirante izquierdo (lado izquierdo de la pantalla) se descuelga y la copa se abre, demostrando el problema justo cuando la voz dice 'suelto'; a los 3,6-4,5 s el brasier sube y aparece un contorno discontinuo sobre la copa floja.

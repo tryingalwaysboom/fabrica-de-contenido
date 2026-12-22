@@ -8,6 +8,12 @@ Explicador médico de 60 s en animación 3D realista sobre qué pasa cuando una 
 - Duración: 60 s
 - Enlace: https://vm.tiktok.com/YGWntKcQy/
 
+## Medido (exacto)
+- Cortes: 14 (2.33 cada 10 s), primero a los 2.05 s, plano medio 4 s
+- Texto en pantalla: primero a los 0 s, 100% del vídeo; gancho: «Cuando / SAPIENS | 3001 / 30 / un medico / SAPIENS | una inyecci6n / SAPIENS | aveces / SAPIENS | puede / SAPIENS»
+- Habla: primera palabra a los 0 s, 3.59 palabras/s; 3 primeros s: «Cuando un médico te pone una inyección, a veces puede empujar»
+- Volumen: -26.5 LUFS, 0 silencios
+
 ## Gancho 0-4.8s · 8/10
 - Técnica: Situación médica cotidiana en segunda persona + 'accidentalmente' + render 3D que enseña el interior
 - Se ve: 0.0s: primer plano realista de una jeringa con mano que pincha el pliegue del codo; la piel es semitransparente y deja ver las venas azules debajo. 2.1s: corte a la vista anatómica del antebrazo sin piel (músculos rojos, vena azul, arterias rojas) con la aguja entrando en diagonal; zoom de entrada hasta que la punta toca la vena (3.0-4.5s).

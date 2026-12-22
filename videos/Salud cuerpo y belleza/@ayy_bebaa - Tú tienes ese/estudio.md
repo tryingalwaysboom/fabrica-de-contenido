@@ -8,6 +8,12 @@ Explicador anatómico animado de @ayy_bebaa (94 s) sobre los 'hip dips': desmont
 - Duración: 94 s
 - Enlace: https://vm.tiktok.com/YGWaDdmaC/
 
+## Medido (exacto)
+- Cortes: 4 (0.43 cada 10 s), primero a los 39.88 s, plano medio 18.8 s
+- Texto en pantalla: primero a los 0 s, 99% del vídeo; gancho: «Ese hundidito | Ese hundidito en | Ese hundidito en tu / cadera | se | se quita | sequitacon / sentadillas.»
+- Habla: primera palabra a los 0 s, 3.27 palabras/s; 3 primeros s: «Ese hundidito en tu cadera no se quita con sentadillas.»
+- Volumen: -22.3 LUFS, 5 silencios
+
 ## Gancho 0-6.9s · 8/10
 - Técnica: Inseguridad corporal concreta + mito negado
 - Se ve: Primer plano lateral de una cadera en leggings rosas sobre fondo turquesa con rayos; una mano con uñas pintadas pellizca/señala el hundido (0.0-1.5s), estallido de destellos de colores en 0.6s y 1.8s, cambio a plano trasero (2.1-3.3s) y contadores gigantes '100' (3.9-4.5s) y '1.000' (5.1-5.7s) sobre los glúteos; en 6.0-6.9s una línea amarilla resalta la curva y aparece un punto blanco que inicia el zoom de rayos X.

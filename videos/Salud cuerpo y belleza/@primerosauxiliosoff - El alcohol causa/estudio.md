@@ -8,6 +8,12 @@ Explicador de salud de 197 s en el que un paramédico con chaleco rojo 'PARAMEDI
 - Duración: 197 s
 - Enlace: https://vm.tiktok.com/YGWntK7Ad/
 
+## Medido (exacto)
+- Cortes: 18 (0.91 cada 10 s), primero a los 3.63 s, plano medio 10.37 s
+- Texto en pantalla: primero a los 0 s, 87% del vídeo; gancho: «El alcohol causa 7 tipos / de cancer. Tu familia / debe saberlo»
+- Habla: primera palabra a los 0 s, 2.55 palabras/s; 3 primeros s: «El alcohol causa siete tipos de cáncer,»
+- Volumen: -15.2 LUFS, 1 silencios
+
 ## Gancho 0-9.6s · 8/10
 - Técnica: Imagen médica impactante + cifra + destinatario ('tu familia') + mito negado ('si crees que una copita de vino es buena… esto no te va a gustar')
 - Se ve: 0.0-3.3s: primer plano real de una lengua con una lesión blanquecina y abultada (cáncer de boca) sujetada con guantes blancos. 3.6-6.0s: corte a un joven con bata de hospital en una cama, cabizbajo, con monitores detrás. 6.3s: corte al paramédico con gafas, chaleco rojo 'PARAMEDICO' y radio verde fosforito sobre fondo azul, gesticulando. El rótulo se mantiene fijo arriba hasta que se desvanece en 9.3-9.6s.

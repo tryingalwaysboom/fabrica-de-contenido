@@ -8,6 +8,12 @@ Explicador de 60 s en animación 3D realista sobre dos reacciones del cuerpo que
 - Duración: 60 s
 - Enlace: https://vm.tiktok.com/YGWntKvWu/
 
+## Medido (exacto)
+- Cortes: 14 (2.33 cada 10 s), primero a los 4.64 s, plano medio 4 s
+- Texto en pantalla: primero a los 0 s, 100% del vídeo; gancho: «Cuando / APIENS | agua / APIENS | pormal / APIENS | camino / APIENS | camino / SAPIENS | es la primera / SAPIENS»
+- Habla: primera palabra a los 0 s, 3.55 palabras/s; 3 primeros s: «Cuando tomas agua y se va por mal camino, toser es la»
+- Volumen: -22.8 LUFS, 0 silencios
+
 ## Gancho 0-4.2s · 7/10
 - Técnica: Experiencia corporal universal en segunda persona, mostrada en imagen
 - Se ve: 0.0-2.1s: primerísimo plano de perfil de unos labios bebiendo de una botella de plástico sobre fondo azul; a partir de 1.2s se forman burbujas y salpicaduras dentro de la botella (el agua 'se va mal'). 2.4-3.0s: la boca se separa de la botella. 3.3-4.2s: el plano se abre a la cara de una mujer de perfil que frunce el ceño y entreabre la boca, como a punto de toser.

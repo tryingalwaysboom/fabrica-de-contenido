@@ -5,13 +5,13 @@ Animación 3D de @soyundato que convierte un truco del cuerpo (el efecto Kohnsta
 - Formato: experimento guiado en segunda persona con animación 3D y explicador
 - Emoción: asombro por algo que sientes en tu propio cuerpo
 - Disparadores: curiosidad, prueba en el propio cuerpo, asombro, reto a otros
-- Duración: 66.0 s
+- Duración: 66 s
 - Enlace: https://vm.tiktok.com/YGWntK3j5/
 
 ## Medido (exacto)
-- Cortes: 0 (0.0 cada 10 s), primero a los None s, plano medio 66.0 s
-- Texto en pantalla: primero a los 0.0 s, 93% del vídeo; gancho: «Si empujas | Si empujas / una | treinta segundos, / 20 | treinta segundos, / 29 | tu brazo / 30»
-- Habla: primera palabra a los 0.0 s, 3.33 palabras/s; 3 primeros s: «Si empujas una pared 30 segundos, tu brazo»
+- Cortes: 0 (0 cada 10 s), primero a los None s, plano medio 66 s
+- Texto en pantalla: primero a los 0 s, 93% del vídeo; gancho: «Si empujas | Si empujas / una | treinta segundos, / 20 | treinta segundos, / 29 | tu brazo / 30»
+- Habla: primera palabra a los 0 s, 3.33 palabras/s; 3 primeros s: «Si empujas una pared 30 segundos, tu brazo»
 - Volumen: -17.3 LUFS, 7 silencios
 
 ## Gancho 0-4.5s · 9/10

@@ -8,6 +8,12 @@ Storytime animado en formato serie: Nacho, 29 años y 11 días sin ducharse, rec
 - Duración: 30 s
 - Enlace: https://vt.tiktok.com/ZSGnv1Re6/
 
+## Medido (exacto)
+- Cortes: 14 (4.67 cada 10 s), primero a los 3.47 s, plano medio 2 s
+- Texto en pantalla: primero a los 0 s, 100% del vídeo; gancho: «DIAO / ESTE | DIAO / ESTE ES NACHO. | DIAO / BAJA LA / BASURA / -MAMA / RANGO / DIAMANTE / 29 / PIZZA / PIZZA PIZZA | DIAO / BAJA LA / BASURA / -MAMA / DIAS SIN DUCHA / 11 / IHNIE / 29ANOS, / PIZZA / PIZZA / PIZZA | DIAO / BAJA LA / BASURA / -MAMA / DIAS SIN DUCHA / 11 / IHNIE / 11-DIASSIN / PIZZA / PIZZA / PIZZA»
+- Habla: primera palabra a los 0 s, 3.91 palabras/s; 3 primeros s: «Este es Nacho, 29 años, 11 días sin ducharse,»
+- Volumen: -11.6 LUFS, 0 silencios
+
 ## Gancho 0-5s · 8/10
 - Técnica: Personaje extremo + dato numérico chocante
 - Se ve: Primer plano de Nacho con granos, moscas, dientes podridos y nube verde de aliento; a los 1,2 s plano abierto de la habitación llena de cajas de pizza, con el cartel 'DÍAS SIN DUCHA 11' que entra de golpe. Etiqueta 'DÍA 0' arriba a la izquierda desde el primer fotograma.

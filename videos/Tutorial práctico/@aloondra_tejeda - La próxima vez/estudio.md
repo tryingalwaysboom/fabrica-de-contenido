@@ -8,6 +8,12 @@ Tutorial animado en segunda persona para decorar la cartulina de una exposición
 - Duración: 65 s
 - Enlace: https://vm.tiktok.com/YGWntKcBN/
 
+## Medido (exacto)
+- Cortes: 23 (3.54 cada 10 s), primero a los 0.47 s, plano medio 2.71 s
+- Texto en pantalla: primero a los 0 s, 100% del vídeo; gancho: «Sacas ESTA / LUNES / ARTES / OL / loondra_ | Sacastu cartulina, / @aloondra_tejedaa | Sacastu cartulina, / @aloondra_tejedad | escribes / @aloondra_tejedaa | escribes el titulo / MAR. / @aloondra_tejedaa | escribes el titulo con / @aloondra_teieda / MARIP»
+- Habla: primera palabra a los 0 s, 2.93 palabras/s; 3 primeros s: «Sacas tu cartulina, escribes el título con letras»
+- Volumen: -18 LUFS, 0 silencios
+
 ## Gancho 0-12.9s · 7/10
 - Técnica: Error universal en segunda persona + presión de plazo
 - Se ve: Dos niñas animadas levantan una cartulina enrollada (0.0s); la cartulina se desenrolla sobre fondo cuadriculado rosa (0.6-1.2s), primer plano del plumón escribiendo 'MAR' (1.5-2.1s), las niñas guiñando sentadas con 'MARIPOS' en la mesa (2.4-4.5s), el plumón llega al borde 'RIPOSA'→'POSA' (4.8-5.7s), corte a la niña con boca abierta y ojos de susto (6.0s), la 'S' apretada en el borde (7.2-9.3s), la amiga se ríe llorando con la cartulina 'MARIPOSA' (9.9s), calendario con 'JUEVES EXPOSICIÓN' marcado (11.1s) y las dos con cara de pánico (11.7-12.9s).

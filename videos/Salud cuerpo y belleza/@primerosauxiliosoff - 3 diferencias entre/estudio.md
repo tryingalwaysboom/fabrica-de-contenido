@@ -8,6 +8,12 @@ Explicador de educación sexual de 114 s, '3 diferencias entre el orgasmo del ho
 - Duración: 114 s
 - Enlace: https://vm.tiktok.com/YGWntK788/
 
+## Medido (exacto)
+- Cortes: 8 (0.7 cada 10 s), primero a los 4.87 s, plano medio 12.67 s
+- Texto en pantalla: primero a los 0 s, 54% del vídeo; gancho: «3 Diferencias entre el / orgasmo del hombre y / la mujer»
+- Habla: primera palabra a los 0 s, 3.34 palabras/s; 3 primeros s: «Tres diferencias entre el orgasmo del hombre y la mujer.»
+- Volumen: -15.4 LUFS, 0 silencios
+
 ## Gancho 0-9.3s · 7/10
 - Técnica: Comparación hombre/mujer en pantalla partida + secreto de pareja ('y su pareja ni siquiera lo sabe')
 - Se ve: 0.0-2.7s: pantalla partida por una línea vertical amarilla; a la izquierda una mujer tumbada con el cerebro holográfico azul brillando sobre la cabeza, a la derecha un hombre con un corazón holográfico en el pecho que late en rojo (1.5-1.8s); los dos con cara de placer. 3.0-4.5s: zoom de golpe a las caras, cabezas hacia atrás y bocas abiertas, el cerebro de ella brilla al máximo. 4.8-9.3s: corte a la pareja acostada con luz cálida: él duerme plácido y ella, despierta a su lado, mira al vacío con el ceño fruncido; en 7.2s plano más cerrado de él dormido.

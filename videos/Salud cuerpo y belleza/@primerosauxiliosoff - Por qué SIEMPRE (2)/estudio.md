@@ -8,6 +8,12 @@ Explicador de salud íntima de 80 s de @primerosauxiliosoff: por qué la mujer d
 - Duración: 80 s
 - Enlace: https://vm.tiktok.com/YGWntKvbH/
 
+## Medido (exacto)
+- Cortes: 13 (1.62 cada 10 s), primero a los 11.79 s, plano medio 5.71 s
+- Texto en pantalla: primero a los 0 s, 100% del vídeo; gancho: «CONTEMIDO / GENER DOPORIA / Por qué siempre / debes orinar despues / de tener sexo | CONTENIDO / GENE ADOPORI / Por qué siempre / debes orinar despues / de tener sexo | CON ENIDO / GEN ERADOPORIA / Por que siempre / debes orinar despues / de tener sexo | CO / GE ERADO PORIA / Por que siempre / debes orinar despues / de tener sexo | CONTENIDO / ENERADOPORIA / Por que siempre / debes orinar despues / de tener sexo | GENERADOPORIA / Por que siempre / debes orinar despues / de tener sexo»
+- Habla: primera palabra a los 0 s, 2.88 palabras/s; 3 primeros s: «¿Por qué siempre debes orinar después de tener sexo?»
+- Volumen: -12.6 LUFS, 0 silencios
+
 ## Gancho 0-11.4s · 8/10
 - Técnica: Pregunta tabú sobre tu cuerpo dicha y escrita + rayos X íntimos
 - Se ve: 0.0s: render 3D de una mujer sentada en un inodoro transparente que brilla en azul, con el cuerpo en semitransparencia de rayos X (huesos, intestinos) y una braga de encaje roja bajada a las rodillas; la cámara se acerca lentamente a la pelvis (0-11.4s) y desde 4.2s la vejiga se ilumina en amarillo-naranja. Un solo plano continuo de 11,4 s.

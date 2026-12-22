@@ -8,6 +8,12 @@ Explicador de 61 s en segunda persona sobre qué se siente al llevar brackets du
 - Duración: 61 s
 - Enlace: https://vm.tiktok.com/YGWaDdfHw/
 
+## Medido (exacto)
+- Cortes: 21 (3.44 cada 10 s), primero a los 0.43 s, plano medio 2.77 s
+- Texto en pantalla: primero a los 0 s, 98% del vídeo; gancho: «Dia 1 | Dia 7 | Dia 99 | Dia 1»
+- Habla: primera palabra a los 0 s, 3.52 palabras/s; 3 primeros s: «¿Qué pasa realmente cuando te ponen brackets? 1.»
+- Volumen: -12.5 LUFS, 0 silencios
+
 ## Gancho 0-2.7s · 8/10
 - Técnica: Avance del resultado final (brackets que explotan) + pregunta dicha en segunda persona
 - Se ve: Montaje relámpago del antes y el después antes de decir nada: 0.0s esqueleto de frente con un dedo en la boca y brackets; 0.3-0.6s primer plano de los dientes con brackets; 0.9-1.2s perfil con el dedo en la mandíbula; 1.5-2.1s de frente con ojos saltones y la boca abierta, los brackets salen volando en pedazos y aparecen dientes blancos que brillan; 2.4s destello blanco y zoom; 2.7s vuelve al principio ('Día 1').

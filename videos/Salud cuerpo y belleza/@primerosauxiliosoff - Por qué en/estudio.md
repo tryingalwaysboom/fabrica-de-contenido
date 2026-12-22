@@ -8,6 +8,12 @@ Explicador animado de 76 s que responde por qué él se despierta con ganas de i
 - Duración: 76 s
 - Enlace: https://vm.tiktok.com/YGWaDdPAF
 
+## Medido (exacto)
+- Cortes: 0 (0 cada 10 s), primero a los None s, plano medio 76 s
+- Texto en pantalla: primero a los 0 s, 100% del vídeo; gancho: «Por que en la manana él / despierta con ganas / de intimidad y ella no | Por que en la manana él / despierta con ganas / de intimidad y ella no / NN | Por que en la manana él / despierta con ganas / de intimidad y ella no»
+- Habla: primera palabra a los 0 s, 4.13 palabras/s; 3 primeros s: «¿Por qué en la mañana él despierta con ganas de intimidad y ella»
+- Volumen: -14.9 LUFS, 0 silencios
+
 ## Gancho 0-3.8s · 8/10
 - Técnica: Pregunta tabú de pareja dicha y escrita + contraste visible (él despierto/ella roncando) + emojis pícaros
 - Se ve: 0.0s: plano cenital de una pareja dibujada en la cama; ella duerme con la boca abierta y 'zZ' (ronca), él ya está despierto, sonriente y con el brazo sobre el hombro de ella. Los emojis aparecen con pop uno a uno a la derecha de él: 😈 (0.6s), 🍆 (1.5-1.8s) y 🔥 (2.7s). En 3.3s el título desaparece y el encuadre se abre un poco.

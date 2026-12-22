@@ -8,6 +8,12 @@ Explicador animado (sin personajes, solo objetos en un dormitorio nocturno) que 
 - Duración: 69 s
 - Enlace: https://vm.tiktok.com/YGWaDdfMc/
 
+## Medido (exacto)
+- Cortes: 0 (0 cada 10 s), primero a los None s, plano medio 69 s
+- Texto en pantalla: primero a los 0 s, 99% del vídeo; gancho: «:Dormir | Dormir con | Dormir con brasier / hace / 00 | Dormir con brasier / hace dano? | Te dijeron»
+- Habla: primera palabra a los 0 s, 3.48 palabras/s; 3 primeros s: «¿Dormir con brasier hace daño? Te dijeron»
+- Volumen: -23.3 LUFS, 5 silencios
+
 ## Gancho 0-11.6s · 7/10
 - Técnica: Pregunta de miedo + doble mito opuesto + 'Ninguna'
 - Se ve: 0.0-0.9s: un brasier rosa cae en una habitación nocturna estrellada y aterriza sobre la almohada de una cama; en 1.5s todo el plano se tiñe de rojo y las copas brillan en rojo al decir 'daño?'; 5.7-6.9s vuelve el brillo rojo en 'cáncer.'; 7.0s la cámara se desplaza a un maniquí de costura con cinta métrica para 'se te cae el pecho'.

@@ -8,6 +8,12 @@ Animación 2D plana que baja por el océano con un contador de profundidad y pre
 - Duración: 107 s
 - Enlace: https://vm.tiktok.com/YGWaDd55x/
 
+## Medido (exacto)
+- Cortes: 13 (1.21 cada 10 s), primero a los 10 s, plano medio 7.64 s
+- Texto en pantalla: primero a los 0 s, 100% del vídeo; gancho: «EPOR QUE / PROFUNDIDAD / 0165 / Date / Short | EPOR QUELOS / CALAMARES / PROFUNDIDAD / 0443 / Date / Short | POR QUELOS / CALAMARES SON / MAS / PROFUNDIDAD / 0854 / Date / Short | GRANDES / PROFUNDIDAD / 0923 / Date | GRANDESCUANTO / PROFUNDIDAD / 0937 / Date / Short | GRANDESCUANTO / MAS PROFUNDO / PROFUNDIDAD / 0940 / Daté / Short»
+- Habla: primera palabra a los 0 s, 3.45 palabras/s; 3 primeros s: «¿Por qué los calamares son más grandes cuanto más profundo bajas?»
+- Volumen: -20.9 LUFS, 0 silencios
+
 ## Gancho 0-10s · 7/10
 - Técnica: Pregunta-patrón + contraste de escala con objetos cotidianos
 - Se ve: Calamarcitos rojos cayendo en agua azul con contador 'PROFUNDIDAD' que sube de 0129 a 0948 m; a los 0,9 s un calamar enorme ocupa la pantalla con su ojo amarillo; a los 3,9 s una mano azul con un calamar de '7 cm'; a los 6,6 s un calamar de '13 m' junto a un autobús de '12 m'

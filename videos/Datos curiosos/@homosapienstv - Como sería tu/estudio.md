@@ -8,6 +8,12 @@ Explicador especulativo de 62 s en segunda persona: '¿Cómo se vería tu cuerpo
 - Duración: 62 s
 - Enlace: https://vm.tiktok.com/YGWntK7UU/
 
+## Medido (exacto)
+- Cortes: 33 (5.32 cada 10 s), primero a los 0.67 s, plano medio 1.82 s
+- Texto en pantalla: primero a los 0 s, 100% del vídeo; gancho: «se veria | tu cuerpo | si evolucionara | para vivir | bajo el agua»
+- Habla: primera palabra a los 0 s, 2.95 palabras/s; 3 primeros s: «¿Cómo se vería tu cuerpo si evolucionara para vivir bajo el agua?»
+- Volumen: -12.8 LUFS, 0 silencios
+
 ## Gancho 0-3.2s · 8/10
 - Técnica: Pregunta hipotética sobre tu cuerpo + spoiler visual del monstruo final
 - Se ve: Cinco planos en 3 s que enseñan el resultado antes de explicarlo: 0.0-0.3s una mujer de cuerpo transparente con el esqueleto amarillo visible nada de lado; 0.6-0.9s primer plano de una calavera de ojos saltones con el cuello abierto en branquias; 1.2-1.5s cabeza calva gris con mechones de pelo flotando; 1.8-2.1s la criatura gris con las manos palmeadas levantadas hacia cámara; 2.4-3.0s zoom de entrada a la criatura de ojos negros enormes con la boca abierta en un grito.

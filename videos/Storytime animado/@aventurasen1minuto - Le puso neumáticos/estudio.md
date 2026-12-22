@@ -8,6 +8,12 @@ Cuento animado en 3D (estilo muñecos de cabeza redonda) narrado en off: un ferr
 - Duración: 72 s
 - Enlace: https://vm.tiktok.com/YGWaDdP2R/
 
+## Medido (exacto)
+- Cortes: 0 (0 cada 10 s), primero a los None s, plano medio 72 s
+- Texto en pantalla: primero a los 0 s, 97% del vídeo; gancho: «Quito | De | Tren | Puso | Neumaticos»
+- Habla: primera palabra a los 0 s, 4.75 palabras/s; 3 primeros s: «Le quitó las ruedas de acero a un tren. Le puso neumáticos de goma y le»
+- Volumen: -14.5 LUFS, 0 silencios
+
 ## Gancho 0-7.8s · 6/10
 - Técnica: Premisa absurda en acción desde el fotograma 0 + chiste negro de respuesta
 - Se ve: Desde el fotograma 0 el protagonista (gorra gris, chaleco naranja, gota de sudor) arranca una rueda de acero de un tren rojo y la hace rodar (0.0-2.7s, cámara que le sigue y le acerca la cara); en 1.8-2.1s ya hay neumáticos de goma bajo el vagón. En 3.3s aparece el jefe (uniforme y gorra verdes); en 5.4-6.3s el jefe, de espaldas, mira los neumáticos y en 6.6-7.5s se quita la gorra con cara de pésame; 7.8s cortinilla con un poste oscuro.

@@ -8,6 +8,12 @@ Hipotético en segunda persona de 67 s: '¿Qué pasa si nadas en el río más pe
 - Duración: 67 s
 - Enlace: https://vm.tiktok.com/YGWaDdyQx/
 
+## Medido (exacto)
+- Cortes: 21 (3.13 cada 10 s), primero a los 0.6 s, plano medio 3.05 s
+- Texto en pantalla: primero a los 0 s, 99% del vídeo; gancho: «iQue pasa si | nadasen elrio | nadasen el rio | maspeligroso | del mundo? | "El rio Congo"»
+- Habla: primera palabra a los 0 s, 3.38 palabras/s; 3 primeros s: «¿Qué pasa si nada es en el río más peligroso del mundo? El río Congo.»
+- Volumen: -22.2 LUFS, 0 silencios
+
 ## Gancho 0-3.6s · 9/10
 - Técnica: Pregunta hipotética en segunda persona + el 'tú' entrando al peligro en el fotograma 0
 - Se ve: 0.0-0.9s: un buzo con traje amarillo translúcido y botella de aire salta desde una canoa de madera a un río marrón rodeado de selva; salpicadura a 0.6-0.9s. Corte a 1.2s: el mismo buzo bajo el agua, entre raíces sumergidas y burbujas, ya dentro del río (1.2-3.3s).

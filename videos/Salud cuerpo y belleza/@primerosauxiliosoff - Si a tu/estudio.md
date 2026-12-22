@@ -8,6 +8,12 @@ Un paramédico uniformado (rótulo 'Carlos Guerrero PARAMÉDICO') desmiente que 
 - Duración: 114 s
 - Enlace: https://vm.tiktok.com/YGWaDdmpS/
 
+## Medido (exacto)
+- Cortes: 19 (1.67 cada 10 s), primero a los 7.2 s, plano medio 5.7 s
+- Texto en pantalla: primero a los 0 s, 93% del vídeo; gancho: «Si a tu hijo le sangra la nariz / no dejes que eche la cabeza / para atras»
+- Habla: primera palabra a los 0 s, 2.67 palabras/s; 3 primeros s: «Si a tu hijo le sangra la nariz, no»
+- Volumen: -13.9 LUFS, 0 silencios
+
 ## Gancho 0-6.9s · 8/10
 - Técnica: Mito negado en segunda persona dirigido a padres + el error representado en imagen
 - Se ve: 0.0-4.2s: un niño con camisa blanca de uniforme en un patio escolar se tapa la nariz con un pañuelo y va echando la cabeza hacia atrás, con un acercamiento progresivo (enseña el error que se va a prohibir). 4.5-4.8s: el perfil del niño se funde con una sección anatómica de cabeza y cuello; 5.1-6.9s: corte sagital 3D con viñeta roja donde la sangre baja desde la nariz por la garganta.

@@ -8,6 +8,12 @@ Fábula animada en Roblox de 153 s, narrada por Gelo (traje y sombrero rojos, ga
 - Duración: 153 s
 - Enlace: https://vm.tiktok.com/YGWaDdPrt/
 
+## Medido (exacto)
+- Cortes: 104 (6.8 cada 10 s), primero a los 2.8 s, plano medio 1.46 s
+- Texto en pantalla: primero a los 0 s, 100% del vídeo; gancho: «En este pueblo | mas rapidas | cuanto | mas viejas son»
+- Habla: primera palabra a los 0 s, 4.67 palabras/s; 3 primeros s: «En este pueblo las bicis son más rápidas cuanto más viejas son, esta abuela»
+- Volumen: -15.3 LUFS, 0 silencios
+
 ## Gancho 0-9.3s · 7/10
 - Técnica: Premisa absurda 'En este pueblo [regla imposible]' demostrada con gags visuales
 - Se ve: 0.0-1.5s: calle del pueblo; una abuela de lila con casco pasa a toda velocidad en una bici oxidada y hace volar hojas, mientras un chico de casco azul pedalea despacio al fondo. 1.8-2.4s: primer plano de la rueda oxidada. 2.7-3.9s: la abuela sonriente de frente con gafas y cesta de flores. 4.2-5.1s: placa '1946' en el cuadro. 5.4-6.0s: a dos vecinos de espaldas se les vuelan los sombreros ('Pasa volando'). 6.3-7.2s: el chico de la bici nueva con cara de esfuerzo. 7.5-8.1s: sale de su casa y su madre le despide. 8.4-9.3s: un caracol le adelanta.

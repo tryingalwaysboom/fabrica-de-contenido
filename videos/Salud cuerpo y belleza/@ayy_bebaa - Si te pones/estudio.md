@@ -8,6 +8,12 @@ Explicador animado en 2D (sin personas reales, solo ojos, folículos y objetos i
 - Duración: 101 s
 - Enlace: https://vm.tiktok.com/YGWntKnSD/
 
+## Medido (exacto)
+- Cortes: 7 (0.69 cada 10 s), primero a los 32.33 s, plano medio 12.62 s
+- Texto en pantalla: primero a los 0 s, 99% del vídeo; gancho: «Te pones | Te pones extensiones | tener | tener mas | tener mas pestanas,»
+- Habla: primera palabra a los 0 s, 3.15 palabras/s; 3 primeros s: «Te pones extensiones para tener más pestañas y»
+- Volumen: -24.1 LUFS, 6 silencios
+
 ## Gancho 0-5.1s · 8/10
 - Técnica: Paradoja de consecuencia inversa en 2.ª persona, demostrada en imagen
 - Se ve: Primer plano frontal de un ojo marrón ilustrado; de 0.0 a 3.3 s las pestañas crecen y se vuelven más largas y densas; de 3.6 a 5.1 s las pestañas postizas caen como lluvia por delante del ojo y se queda con pocas.

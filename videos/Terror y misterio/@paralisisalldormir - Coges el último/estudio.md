@@ -8,6 +8,12 @@ Relato de terror animado en 3D low-poly y en segunda persona, de 118 s: coges el
 - Duración: 118 s
 - Enlace: https://vm.tiktok.com/YGWaDdmR9/
 
+## Medido (exacto)
+- Cortes: 3 (0.25 cada 10 s), primero a los 18.73 s, plano medio 29.5 s
+- Texto en pantalla: primero a los 0 s, 100% del vídeo; gancho: «Coges / @PARALISISALDORMIR | Coges el ultimo / @PARALISISALDORMIR | Coges el ultimo taxi / del / @PARALISISALDORMIR | aeropuerto... / @PARALISISALDORMIR | aeropuerto..y el / taximetro / 06:02 / TARIFA2 / @PARALISISALDORMIR»
+- Habla: primera palabra a los 0 s, 3.68 palabras/s; 3 primeros s: «Coges el último taxi del aeropuerto y el taxímetro»
+- Volumen: -21.2 LUFS, 5 silencios
+
 ## Gancho 0-12.6s · 8/10
 - Técnica: Flash-forward en segunda persona con regla prohibida + cuenta atrás visible
 - Se ve: 0.0-0.9s: carretera de noche, un taxi se acerca con los faros encendidos y pasa junto a la cámara. 1.2s: una criatura blanca y esquelética, a cuatro patas y con brazos larguísimos, cruza en primer plano; 1.5-2.4s se aleja corriendo por el asfalto detrás del taxi. 2.7-6.0s: primer plano del retrovisor con los ojos del taxista y un taxímetro digital rojo que marca 27:30 y baja segundo a segundo (27:29, 27:28, 27:27). 6.3-10.8s: interior desde el asiento trasero, el taxista al volante. 11.1-12.6s: por la ventanilla izquierda se ve la criatura con cara de calavera corriendo a la altura del coche.

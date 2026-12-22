@@ -8,6 +8,12 @@ Recorrido en 3D, en primera persona, de un cuarto de 5x6 m en obra negra que se 
 - Duración: 61 s
 - Enlace: https://vm.tiktok.com/YGWaDdy5H/
 
+## Medido (exacto)
+- Cortes: 1 (0.16 cada 10 s), primero a los 18.67 s, plano medio 30.5 s
+- Texto en pantalla: primero a los 0.5 s, 79% del vídeo; gancho: «CUART05x6m / PARA DOS | CUART0 5 x 6 m / PARA DOS»
+- Habla: primera palabra a los 0 s, 4.58 palabras/s; 3 primeros s: «Un cuarto de cinco por seis alcanza para una pareja, si se»
+- Volumen: -23.1 LUFS, 13 silencios
+
 ## Gancho 0-3.3s · 6/10
 - Técnica: Medida concreta + promesa + entrada en primera persona
 - Se ve: Plano exterior de una casita blanca de un solo cuarto con tinaco sobre pasto; la cámara avanza sin corte hacia la puerta, que se abre (0.6-0.9s), y entra (1.5s) a un interior ya terminado: refrigerador en primer plano, baño al fondo, cama y clóset de madera, techo de madera y piso pulido (2.4-3.3s).

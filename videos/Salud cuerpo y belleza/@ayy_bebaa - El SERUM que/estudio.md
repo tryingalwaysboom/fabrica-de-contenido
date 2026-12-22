@@ -8,6 +8,12 @@ Explicador animado de 100 s que avisa de que un sérum de pestañas puede oscure
 - Duración: 100 s
 - Enlace: https://vm.tiktok.com/YGWntKnYd/
 
+## Medido (exacto)
+- Cortes: 14 (1.4 cada 10 s), primero a los 6.05 s, plano medio 6.67 s
+- Texto en pantalla: primero a los 0 s, 98% del vídeo; gancho: «Ese | Ese serum que | Ese serum que te / alarga las | pestanas | pestanas puede | pestanas puede / cambiarte»
+- Habla: primera palabra a los 0 s, 3.06 palabras/s; 3 primeros s: «Ese serum que te alarga las pestañas puede cambiarte»
+- Volumen: -23 LUFS, 17 silencios
+
 ## Gancho 0-4.6s · 8/10
 - Técnica: Advertencia sobre producto cotidiano + demostración visual instantánea
 - Se ve: Primer plano ilustrado de un ojo verde: un aplicador de sérum pasa por la línea de pestañas (0.0s), las pestañas crecen de golpe (0.3-0.6s) y el iris pasa de verde a marrón desde el centro mientras se dice la frase (0.9-3.0s); a los 3.0s el ojo ya es marrón del todo.

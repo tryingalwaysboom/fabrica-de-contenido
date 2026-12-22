@@ -8,6 +8,12 @@ Explicador animado de 79 s de @primerosauxiliosoff sobre '4 hábitos que muchas 
 - Duración: 79 s
 - Enlace: https://vm.tiktok.com/YGWntKny1/
 
+## Medido (exacto)
+- Cortes: 6 (0.76 cada 10 s), primero a los 4.42 s, plano medio 11.29 s
+- Texto en pantalla: primero a los 0 s, 93% del vídeo; gancho: «4 habitos que muchas / mujeres hacen y aumentan / el riesgo de cancer | 4 habitos que muchas / mujeres haceny aumentan / el riesgo de cancer | 4habitos que muchas / mujeres hacen y aumentan / elriesgo decancer | 4 habitos que muchas / mujeres hacen y aumentan / el riesgo de cancer | 4habitos que muchas / mujeres hacen y aumentan / el riesgo de cancer»
+- Habla: primera palabra a los 0 s, 3.8 palabras/s; 3 primeros s: «¿Sabías que hay cuatro hábitos que muchas mujeres hacen y aumentan»
+- Volumen: -14.3 LUFS, 1 silencios
+
 ## Gancho 0-4.5s · 8/10
 - Técnica: Titular-lista con público nombrado + imagen de daño en el cuerpo
 - Se ve: 0.0-2.1s: mano femenina con uñas pintadas de rojo sobre fondo morado (luz de lámpara), con lesiones oscuras en la palma y los dedos que crecen mientras la cámara se acerca. 2.4s: fundido a un tejido de células rosas; 2.7-4.2s las células se oscurecen una a una hasta que todo el plano queda granate con núcleos rojos. 4.5s: fundido a la protagonista animada (pelo castaño, blusa roja, aros dorados) que saluda sonriendo con la mano.

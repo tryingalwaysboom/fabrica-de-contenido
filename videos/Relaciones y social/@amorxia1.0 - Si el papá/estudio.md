@@ -8,6 +8,12 @@ Animación 2D en segunda persona que enseña qué hacer si el padre de tu novia 
 - Duración: 97 s
 - Enlace: https://vm.tiktok.com/YGWntKnyP/
 
+## Medido (exacto)
+- Cortes: 16 (1.65 cada 10 s), primero a los 0.23 s, plano medio 5.71 s
+- Texto en pantalla: primero a los 0 s, 100% del vídeo; gancho: «Si el | Siel papa de tu | te dice | te dice en la cara: | 《Mi hija merece / Mi hija merece / algo mejor que tu.»
+- Habla: primera palabra a los 0 s, 4.11 palabras/s; 3 primeros s: «Si el papá de tu novia te dice en la cara, mi hija merece»
+- Volumen: -18.6 LUFS, 7 silencios
+
 ## Gancho 0-8.7s · 8/10
 - Técnica: Frase hiriente literal + dos prohibiciones + promesa 'Haz esto'
 - Se ve: 0.0-4.2s: plano medio de la mesa familiar, el novio (chaqueta azul) a la izquierda y el padre calvo con gafas y cejas fruncidas a la derecha; a 0.3s el padre golpea la mesa (rayitas de impacto junto al vaso). Entre 1.2 y 2.4s la cámara se aleja ligeramente. A 2.4s aparece el bocadillo del padre «Mi hija merece algo mejor que tú.»; a 3.9s el novio abre la boca con gota de sudor y entra en rosa abajo «¿MEJOR QUE TÚ?». 4.5-7.2s: corte al novio solo de pie en el salón, enfadado con humo en la cabeza y señalando; a 5.1s aparece una señal de prohibido roja sobre su cara con «NO CONTESTES CON RABIA»; a 6.0s el novio con ojos cerrados y cabeza gacha, otra señal de prohibido con «NI AGACHES LA CABEZA». 7.5s: fundido a fondo morado, el novio sonriente con el puño arriba, una bombilla encendida sobre la cabeza y «HAZ ESTO» en grande amarillo.

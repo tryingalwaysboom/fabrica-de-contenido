@@ -8,6 +8,12 @@ Storytime animado en 3D estilo Roblox, de 64 s, en el que Thevan, un niño al qu
 - Duración: 64 s
 - Enlace: https://vm.tiktok.com/YGWntKWc3/
 
+## Medido (exacto)
+- Cortes: 29 (4.53 cada 10 s), primero a los 2.62 s, plano medio 2.13 s
+- Texto en pantalla: primero a los 0 s, 95% del vídeo; gancho: «en | pueblo | sopo, | dejan | salir | menos»
+- Habla: primera palabra a los 0 s, 3.95 palabras/s; 3 primeros s: «En este pueblo, a todos los dejan salir. Menos a»
+- Volumen: -14.8 LUFS, 2 silencios
+
 ## Gancho 0-3.6s · 6/10
 - Técnica: Contraste 'todos menos yo' con corte a la cara triste
 - Se ve: 0.0-2.4s: cámara que avanza por la calle de un pueblo animado (ayuntamiento con cúpula, fuente, niños corriendo y una pelota roja que bota); un niño de camiseta azul entra por la derecha (2.1-2.4s). Corte a 2.7s: Thevan (casco negro, cara blanca) asomado a una ventana con flores, con cejas tristes, mirando hacia fuera.

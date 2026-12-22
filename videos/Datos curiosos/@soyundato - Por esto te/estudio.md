@@ -5,13 +5,13 @@ Animación 3D de @soyundato que explica por qué tu perro duerme contigo: te eli
 - Formato: explicador científico de mascotas en segunda persona con animación 3D
 - Emoción: ternura y orgullo de dueño ('me elige a mí')
 - Disparadores: ternura, identificación, halago, validación científica
-- Duración: 56.0 s
+- Duración: 56 s
 - Enlace: https://vm.tiktok.com/YGWntKvEE/
 
 ## Medido (exacto)
-- Cortes: 7 (1.25 cada 10 s), primero a los 5.8 s, plano medio 7.0 s
-- Texto en pantalla: primero a los 0.0 s, 96% del vídeo; gancho: «Tu perro | podria | en | en cualquier / SOFA | de / SOFA / ALFOMBRA | de la casa, / SOFA / SU CAMITA / ALFOMBRA»
-- Habla: primera palabra a los 0.0 s, 3.6 palabras/s; 3 primeros s: «Tu perro podría dormir en cualquier rincón de la casa.»
+- Cortes: 7 (1.25 cada 10 s), primero a los 5.8 s, plano medio 7 s
+- Texto en pantalla: primero a los 0 s, 96% del vídeo; gancho: «Tu perro | podria | en | en cualquier / SOFA | de / SOFA / ALFOMBRA | de la casa, / SOFA / SU CAMITA / ALFOMBRA»
+- Habla: primera palabra a los 0 s, 3.6 palabras/s; 3 primeros s: «Tu perro podría dormir en cualquier rincón de la casa.»
 - Volumen: -17.7 LUFS, 0 silencios
 
 ## Gancho 0-5.7s · 9/10

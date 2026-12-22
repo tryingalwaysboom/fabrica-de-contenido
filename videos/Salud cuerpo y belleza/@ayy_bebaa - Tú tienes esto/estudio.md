@@ -8,6 +8,12 @@ Explicador animado de anatomía femenina (93 s) que desmiente un error común: l
 - Duración: 93 s
 - Enlace: https://vm.tiktok.com/YGWaDdanD/
 
+## Medido (exacto)
+- Cortes: 2 (0.22 cada 10 s), primero a los 42.28 s, plano medio 31 s
+- Texto en pantalla: primero a los 0 s, 99% del vídeo; gancho: «Esas | Esas bolitas | sas bolitas que / tienes | alrededor | alrededor del pezon»
+- Habla: primera palabra a los 0 s, 2.98 palabras/s; 3 primeros s: «Esas bolitas que tienes alrededor del pezón no»
+- Volumen: -22.5 LUFS, 6 silencios
+
 ## Gancho 0-6.3s · 8/10
 - Técnica: Mito desmentido sobre el propio cuerpo + prohibición ('no debes') con zoom macro desde lo cotidiano (brasier) a lo íntimo
 - Se ve: 0.0s: maniquí de costura con un brasier rosa de flores frente a un espejo de tocador con bombillas, esmaltes y perfume. 0.3-1.5s: zoom continuo hacia la copa del brasier hasta llenar la pantalla con el estampado de flores y la malla hexagonal. 1.8s: a través de la malla se ve piel. 2.1-3.3s: macro de la areola con bultitos y uno con brillo rojo (como granito inflamado). 3.6-4.5s: el brillo rojo desaparece y quedan solo las bolitas. 4.8-6.0s: entran dos dedos con uñas rosas que pellizcan una bolita (5.4s, un anillo rosa la rodea al apretar).

@@ -8,6 +8,12 @@ Telenovela animada en 3D con personajes de Peppa Pig: Suzy (la oveja) llora mien
 - Duración: 100 s
 - Enlace: https://vm.tiktok.com/YGWntKc3N/
 
+## Medido (exacto)
+- Cortes: 13 (1.3 cada 10 s), primero a los 6.77 s, plano medio 7.14 s
+- Texto en pantalla: primero a los 0 s, 100% del vídeo; gancho: «cerdos / Perdidos / enamore | cerdos / Perdidos / de | cerdos / Perdidos / mejor | cerdos / Perdidos / amiga | cerdos / Perdidos / gay | Cerdos / Perdidos»
+- Habla: primera palabra a los 0.43 s, 2.53 palabras/s; 3 primeros s: «de mi mejor amiga wey me»
+- Volumen: -17.5 LUFS, 2 silencios
+
 ## Gancho 0-6.6s · 8/10
 - Técnica: Confesión prohibida + transformación en marcha (in media res)
 - Se ve: Primer fotograma: Suzy de espaldas, sentada en un taburete ante un tocador con bombillas y lleno de fotos de Peppa, cortándose una melena negra con tijeras; en el espejo se ve su cara llorando con lágrimas. Hay mechones en la mesa y en el suelo, y ropa de hombre doblada (camiseta azul, bermudas, zapatillas). Plano fijo que se cierra poco a poco hasta el primer plano del reflejo (4.8-6.6s).

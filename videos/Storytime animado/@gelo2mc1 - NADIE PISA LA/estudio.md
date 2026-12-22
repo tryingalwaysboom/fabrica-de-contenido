@@ -8,6 +8,12 @@ Fábula animada en Roblox de 117 s, narrada por Gelo (traje y sombrero rojos, ga
 - Duración: 116 s
 - Enlace: https://vm.tiktok.com/YGWntKvqu/
 
+## Medido (exacto)
+- Cortes: 68 (5.86 cada 10 s), primero a los 2 s, plano medio 1.68 s
+- Texto en pantalla: primero a los 0 s, 100% del vídeo; gancho: «En este pueblo | nadie pisa | la calle | A un chico | la pelota»
+- Habla: primera palabra a los 0 s, 4.5 palabras/s; 3 primeros s: «En este pueblo nadie pisa la calle. Aún chico se le cayó la pelota.»
+- Volumen: -15.1 LUFS, 0 silencios
+
 ## Gancho 0-6.3s · 7/10
 - Técnica: Premisa absurda 'En este pueblo nadie [X]' con la consecuencia visible en el fotograma 0
 - Se ve: 0.0-0.9s: un hombre con sombrero marrón que lee un periódico camina por la calzada y se hunde en el asfalto hasta que solo queda su sombrero. 1.2-1.8s: calle larga con puentecitos de madera, una pelota roja en medio y el sombrero sobre el asfalto. 2.1-3.3s: un chico de gorra verde y su madre en la acera; se le cae la pelota. 3.6-6.0s: la pelota roja y blanca se hunde despacio en el asfalto hasta desaparecer con una burbuja ('¡Blup!').

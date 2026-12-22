@@ -8,6 +8,12 @@ Explicador de salud de 113 s de @primerosauxiliosoff sobre la queratosis pilar: 
 - Duración: 113 s
 - Enlace: https://vm.tiktok.com/YGWaDda9Y/
 
+## Medido (exacto)
+- Cortes: 19 (1.68 cada 10 s), primero a los 8 s, plano medio 5.65 s
+- Texto en pantalla: primero a los 0 s, 77% del vídeo; gancho: «IMAGEN / GENERADAPORIA / PIELDEGALLOEN / BRAZOSYPIERNAS / NOESACNE. / ESTOESLO QUETIENE TU HIJO. | IMAGEN / GENERADAPORIA / PIELDEGALLOEN / BRAZOSYPIERNAS / NOESACNE. / ESTO ESLO QUE TIENE TU HIJO. | IMAGEN / GENERADAPORIA / PIELDEGALLOEN / BRAZOSYPIERNAS / NOESACNE. / ESTOESLOQUETIENETUHIJO. | IMAGEN / GENERADAPORIA / PIELDEGALLOEN / BRAZOSYPIERNAS / NOESACNE. / ESTOESLO QUETIENETUHIJO. | IMAGEN / GENERADAPORIA / PIELDEGALLOEN / BRAZOSYPIERNAS / NOESACNE. / ESTOESLOQUETIENETUHIJO.»
+- Habla: primera palabra a los 0 s, 2.81 palabras/s; 3 primeros s: «Mira bien tu piel, esos cuntitos ásperos como»
+- Volumen: -15.2 LUFS, 1 silencios
+
 ## Gancho 0-6s · 8/10
 - Técnica: Mito negado sobre tu piel + destinatario concreto ('tu hijo'), demostrado en imagen
 - Se ve: Fotograma 0: primer plano de un brazo con la piel enrojecida y llena de granitos, sobre una camiseta blanca de canalé, con un degradado oscuro abajo para el titular. 6.0s: corte a una mano que rasca el brazo.

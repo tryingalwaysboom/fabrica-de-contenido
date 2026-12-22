@@ -8,6 +8,12 @@ Historia animada estilo Roblox en la que Tevan, el único sin pareja de un puebl
 - Duración: 53 s
 - Enlace: https://vm.tiktok.com/YGWntKcQ7/
 
+## Medido (exacto)
+- Cortes: 18 (3.4 cada 10 s), primero a los 5.07 s, plano medio 2.79 s
+- Texto en pantalla: primero a los 0 s, 94% del vídeo; gancho: «este | pueblo | tienen | pareja | menos»
+- Habla: primera palabra a los 0 s, 3.96 palabras/s; 3 primeros s: «En este pueblo, todos tienen pareja, menos yo.»
+- Volumen: -12.8 LUFS, 0 silencios
+
 ## Gancho 0-3.3s · 6/10
 - Técnica: Contraste 'todos menos yo' + zoom al protagonista solo
 - Se ve: Plano general nocturno de la plaza del pueblo (ayuntamiento, fuente, luna llena) llena de personajes en pareja; Tevan (cara blanca, camiseta negra, pantalón blanco) solo en el centro. La cámara se acerca lentamente a él y a los 3.0-3.3s su cara pasa a triste. A los 3.6s corte a contrapicado de Tevan haciendo un baile con el texto '¡HUSS!'.

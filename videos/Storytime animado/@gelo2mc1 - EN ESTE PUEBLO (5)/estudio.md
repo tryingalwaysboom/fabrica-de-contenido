@@ -8,6 +8,12 @@ Fábula animada en Roblox de 123 s: en un pueblo donde cada escalón te hace un 
 - Duración: 123 s
 - Enlace: https://vm.tiktok.com/YGWaDdaj7/
 
+## Medido (exacto)
+- Cortes: 76 (6.18 cada 10 s), primero a los 5.33 s, plano medio 1.6 s
+- Texto en pantalla: primero a los 0 s, 100% del vídeo; gancho: «405 10 / ANOS / ANOS / ANOS / En este pueblo | 13 / ANOS 12 / ANOS / AAOS 10 / ANOS / ALLOS / ANOS / En este pueblo | 15 / ANOS 14 / ANOS 13 / ANGS 10 / ANOS / ANOS / LNOS / te hace un ano | VOS 17 / ANOS 16 / AHO / 14 / 05 13 / RNOS 12 / ANOS / ANOS 10 / mas grande | 19 / ANOS / 16 / NOS 15 / ANOS / ANO / Un nene | 21 / ANOS 21 / ANU / 18 / 17 / ANOS 16 / ANOS / sube corriendo»
+- Habla: primera palabra a los 0 s, 4.82 palabras/s; 3 primeros s: «En este pueblo, cada escalón te hace un año más grande. Un nene sube corriendo»
+- Volumen: -15.2 LUFS, 0 silencios
+
 ## Gancho 0-5.1s · 8/10
 - Técnica: Regla mágica demostrada en movimiento desde el fotograma 0 (transformación visible + carteles de edad)
 - Se ve: 0.0-3.9s: un niño de gorra verde sube corriendo la escalera exterior de su casa; en la pared, carteles amarillos numerados ('8 AÑOS', '9', '10'… hasta '25') y a cada escalón crece, cambia la gorra verde por una de policía azul y le sale bigote. 3.9-5.1s: llega arriba como adulto con bigote junto a la puerta azul y saluda.

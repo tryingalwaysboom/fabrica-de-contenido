@@ -8,6 +8,12 @@ Explicador de 60 s de @homosapienstv en render 3D hiperrealista: cómo funcionan
 - Duración: 60 s
 - Enlace: https://vm.tiktok.com/YGWntKnPS/
 
+## Medido (exacto)
+- Cortes: 4 (0.67 cada 10 s), primero a los 7.73 s, plano medio 12 s
+- Texto en pantalla: primero a los 0 s, 100% del vídeo; gancho: «funcionan / SAPIENS | losparches / SAPIENS | granos? / SAPIENS | colocas / SAPIENS»
+- Habla: primera palabra a los 0 s, 3.27 palabras/s; 3 primeros s: «¿Cómo funcionan los parches para granos? Cuando colocas un»
+- Volumen: -18.7 LUFS, 0 silencios
+
 ## Gancho 0-2.3s · 7/10
 - Técnica: Pregunta sobre un producto que el espectador usa + el gesto de usarlo en el fotograma 0
 - Se ve: 0.0s: perfil de una chica en render 3D sobre fondo azul, con un grano rojo en la mejilla y un dedo que aprieta encima un parche transparente redondo; el grano blanco se ve a través del parche (0.3-2.1s). En 2.4s corte a un macro de piel con el dedo colocando el parche sobre un grano con pus amarillo.

@@ -8,6 +8,12 @@ Fábula animada en Roblox de 108 s narrada por un niño de traje y sombrero rojo
 - Duración: 108 s
 - Enlace: https://vm.tiktok.com/YGWntK7Fp/
 
+## Medido (exacto)
+- Cortes: 61 (5.65 cada 10 s), primero a los 2.17 s, plano medio 1.74 s
+- Texto en pantalla: primero a los 0 s, 100% del vídeo; gancho: «En este pueblo | el agua nunca | deja de entrar | Vivimosen unpozo | Vivimosen un pozo»
+- Habla: primera palabra a los 0 s, 4.94 palabras/s; 3 primeros s: «En este pueblo, el agua nunca deja de entrar. Vivimos en un pozo y»
+- Volumen: -15.1 LUFS, 1 silencios
+
 ## Gancho 0-4.5s · 6/10
 - Técnica: Premisa absurda colectiva ('En este pueblo [regla imposible]') visible en el fotograma 0
 - Se ve: 0.0-1.8s: calle inundada hasta las rodillas, el protagonista de traje rojo y gafas amarillas y una abuela con una taza en primer término, al fondo un paredón gris altísimo con una fila de gente lanzando chorros de agua por encima. 2.1-2.7s: plano cenital que se aleja y muestra el pueblo entero encerrado entre muros y lleno de agua. 3.0-4.5s: una puerta roja con patitos de goma flotando y el agua subiendo.

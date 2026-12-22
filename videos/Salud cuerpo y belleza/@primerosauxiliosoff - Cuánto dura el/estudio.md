@@ -8,6 +8,12 @@ Explicador animado de 73 s que responde '¿Cuánto dura el sexo de verdad?' con 
 - Duración: 73 s
 - Enlace: https://vm.tiktok.com/YGWntK7w4/
 
+## Medido (exacto)
+- Cortes: 3 (0.41 cada 10 s), primero a los 47.96 s, plano medio 18.25 s
+- Texto en pantalla: primero a los 0 s, 95% del vídeo; gancho: «iCuanto dura / el sexo de verdad? | iCuanto dura / el sexo deverdad? | Cuanto dura / el sexo de verdad? | Cuanto dura / el sexo deverdad? | 00 | Mucho»
+- Habla: primera palabra a los 0 s, 3.72 palabras/s; 3 primeros s: «¿Cuánto dura el sexo de verdad? Mucho menos de»
+- Volumen: -11.7 LUFS, 1 silencios
+
 ## Gancho 0-4.5s · 8/10
 - Técnica: Pregunta tabú en segunda persona + pique a 'tus amigos' + objeto-símbolo (cronómetro) en el fotograma 0
 - Se ve: 0.0-0.6s: plano cerrado de un cronómetro rojo sobre una mesilla junto a la cama; una mano (manga naranja) aprieta el botón y la aguja gira. 0.9-1.8s: la cámara se desplaza a la izquierda y aparece una pareja dibujada asomando la cabeza bajo una colcha amarilla, sonriendo, con el cronómetro al borde derecho. 2.1-3.0s: el título se desvanece y la escena se oscurece levemente. 3.3s: fundido a un chico con sudadera verde, ojos cerrados y puño en alto, con un bocadillo que contiene un cronómetro (gesto de presumir); 4.2s: el chico abre mucho los ojos y la boca ('¡oh!').

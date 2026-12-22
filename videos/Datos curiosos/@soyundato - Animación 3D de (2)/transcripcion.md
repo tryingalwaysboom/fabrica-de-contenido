@@ -1,0 +1,43 @@
+# Audio
+Música: sonido original - Un Dato – Un Dato
+
+- **0s** Si te entierran vivo, todavía puedes salir de ahí.
+- **3.2s** Pero no a puñetazos como en las películas.
+- **5.9s** Y el tiempo corre.
+- **7.1s** Sólo tienes el aire que cabe en el ataúd.
+- **9.7s** Lo primero, no grites.
+- **11.6s** Ese aire te da para unas pocas horas.
+- **13.9s** Y cuanto más te desesperas, más rápido respiras y antes se
+- **17.7s** acaba.
+- **18.4s** Y ni se te ocurra prender un encendedor.
+- **20.8s** La llama se come el oxígeno que necesitas tú.
+- **23.8s** Ahora quítate la camiseta.
+- **25.6s** Mete la cabeza adentro y hazle un nudo arriba.
+- **28.3s** Así tienes una bolsa.
+- **29.6s** Cuando entre la tierra, no se te meterá en la nariz ni en la boca.
+- **33.7s** Toca romper la tapa.
+- **35.2s** Y aquí es donde mienten las películas.
+- **38s** En la tele, un robot le dio 600 puñetazos a un ataúd de
+- **41.8s** pino y solo consiguió rajarlo.
+- **44.1s** Ahí dentro no tienes espacio para tomar impulso.
+- **47s** Tu puño solo recorre unos centímetros.
+- **49.6s** Así que usa las piernas, que tienen más fuerza.
+- **52.7s** Dobla las rodillas y patea la tapa por el centro,
+- **55.6s** que es lo más débil.
+- **57.1s** Cuando se parta, entrará la tierra.
+- **59.1s** Empújala hacia los pies y deja libre el hueco de la cabeza.
+- **62.9s** En esa misma prueba, uno salió con 60 centímetros de tierra encima.
+- **67.6s** Pero con casi dos metros, la tierra llenó el ataúd tan rápido
+- **71.4s** que nadie habría podido salir.
+- **73.6s** Así que reza para que quien te enterró,
+- **75.9s** tuviera prisa y cavara poco.
+- **78.1s** Si tuvo prisa, siéntate.
+- **79.9s** Estira los brazos hacia arriba y empuja.
+- **82.5s** La tierra recién echada todavía está suelta.
+- **85.4s** Sube poco a poco, como si nadaras hacia arriba,
+- **88.1s** hasta que tu mano salga a la superficie.
+- **90.7s** Así que lo que te saca de un ataúd
+- **93s** no son los puñetazos de las películas.
+- **95.3s** Es no perder la calma.
+- **97.5s** Ahora ya sabes qué hacer.
+- **99.4s** Sígueme para más datos así.

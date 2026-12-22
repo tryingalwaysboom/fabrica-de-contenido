@@ -8,6 +8,12 @@ Prueba de mordida de 61 s hecha con animales realistas generados por IA: siete a
 - Duración: 61 s
 - Enlace: https://vm.tiktok.com/YGWntKcms/
 
+## Medido (exacto)
+- Cortes: 2 (0.33 cada 10 s), primero a los 2.92 s, plano medio 20.33 s
+- Texto en pantalla: primero a los 0 s, 98% del vídeo; gancho: «Qué animal puede / romperte una pierna de un / mordisco?»
+- Habla: primera palabra a los 0 s, 3.14 palabras/s; 3 primeros s: «¿Qué animal puede romperte una pierna de un solo mordisco? Un»
+- Volumen: -20.5 LUFS, 0 silencios
+
 ## Gancho 0-3.0s · 8/10
 - Técnica: Pregunta de '¿quién gana?' en segunda persona + imagen imposible de un animal mordiendo una pierna en el fotograma 0
 - Se ve: 0.0s: un oso pardo realista acerca el hocico a una pierna sintética translúcida (hueso visible dentro, pie incluido) atornillada en horizontal a un soporte metálico negro, sobre fondo azul de estudio; de 1.2 a 2.7s el oso baja la cabeza y muerde la pierna. Arriba, un cuadro blanco con la pregunta fija.

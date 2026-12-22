@@ -8,6 +8,12 @@ Animación 2D/3D que explica por qué no hay que seguir echando gasolina cuando 
 - Duración: 65 s
 - Enlace: https://vm.tiktok.com/YGWaDdaSh/
 
+## Medido (exacto)
+- Cortes: 5 (0.77 cada 10 s), primero a los 4.45 s, plano medio 10.83 s
+- Texto en pantalla: primero a los 0 s, 100% del vídeo; gancho: «@importacrew / Sigues | @importacrew / Sigues echando | @importacrew / Sigues echando / gasolina | @importacrew / cuando salta | @importacrew / cuando salta la / pistola,»
+- Habla: primera palabra a los 0 s, 3.66 palabras/s; 3 primeros s: «¿Sigues echando gasolina cuando salta la pistola para llenarlo»
+- Volumen: -21.1 LUFS, 10 silencios
+
 ## Gancho 0-10s · 9/10
 - Técnica: '¿Sigues haciendo [error común]?' + doble pérdida de dinero
 - Se ve: Coche rojo con la pistola verde metida; zoom al tapón; a los 3.6s la gasolina rebosa y salpica en burbujas naranjas; a los 4.5s surtidor con 'Total 50,00 €' que sube a 50,62 € y una pieza que se agrieta en rojo con monedas de euro cayendo (7.8-9.3s).

@@ -8,6 +8,12 @@ Explicador de 60 s en animación 3D hiperrealista que niega que el color del pun
 - Duración: 60 s
 - Enlace: https://vm.tiktok.com/YGWntKWH7/
 
+## Medido (exacto)
+- Cortes: 1 (0.17 cada 10 s), primero a los 5.77 s, plano medio 30 s
+- Texto en pantalla: primero a los 0 s, 100% del vídeo; gancho: «Cuando | un punto / SAPIENS | negro / SAPIENS | ese color / SAPIENS | oscuro / SAPIENS | no significa / SAPIENS»
+- Habla: primera palabra a los 0 s, 3.68 palabras/s; 3 primeros s: «Cuando te sale un punto negro, ese color oscuro no significa que»
+- Volumen: -25.6 LUFS, 0 silencios
+
 ## Gancho 0-4.5s · 8/10
 - Técnica: Extracción 'satisfactoria' en el fotograma 0 + mito negado en segunda persona
 - Se ve: Fotograma 0: primer plano 3D de piel con vello y un punto negro inflamado agarrado por unas pinzas metálicas sobre fondo azul. Las pinzas tiran (0.3-1.8s), el tapón negro sale y detrás asoma una masa amarillenta (2.1s) que se alarga y se enrosca como un gusano (2.4-4.2s), dejando el poro abierto y enrojecido (3.9-4.2s). Corte a corte transversal del poro en 4.5s.

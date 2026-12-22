@@ -8,6 +8,12 @@ Relato de terror animado en 3D low-poly y en segunda persona, de 116 s: en la ú
 - Duración: 116 s
 - Enlace: https://vm.tiktok.com/YGWaDdfbD/
 
+## Medido (exacto)
+- Cortes: 3 (0.26 cada 10 s), primero a los 7.27 s, plano medio 29 s
+- Texto en pantalla: primero a los 0 s, 100% del vídeo; gancho: «La telecabina / @PARALISISALDORMIR | La telecabina se / @PARALISISALDORMIR | La telecabina se para / @PARALISISALDORMIR | de la / @PARASISALDORMIR | de la montana... / @PARALISISALDORMIR»
+- Habla: primera palabra a los 0 s, 3.92 palabras/s; 3 primeros s: «La telecabina se para a mitad de la montaña y por»
+- Volumen: -20.2 LUFS, 13 silencios
+
 ## Gancho 0-13.2s · 8/10
 - Técnica: Monstruo en el fotograma 0 + regla prohibida en segunda persona
 - Se ve: 0.0-2.7s: desde el fotograma 0, primer plano de una criatura blanca y esquelética, con brazos larguísimos y ojos negros, corriendo a cuatro patas por el cable de una telecabina sobre un bosque nevado de noche; se ven cabinas rojas y un pilón. 3.0-6.9s: la criatura pasa por encima de una cabina roja y, en plano aéreo, avanza por el cable hacia la cabina en primer término. 7.2-11.7s: dentro de la cabina, un chico con barba y plumífero naranja (Dani) sentado junto a un interfono con luz verde. 12.0-13.2s: la ventanilla inclinada de la cabina en primer plano.

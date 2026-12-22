@@ -8,6 +8,12 @@ Tutorial de cálculo de materiales en animación 3D: un cuarto de 4x4 de block s
 - Duración: 66 s
 - Enlace: https://vm.tiktok.com/YGWntKvyq/
 
+## Medido (exacto)
+- Cortes: 0 (0 cada 10 s), primero a los None s, plano medio 66 s
+- Texto en pantalla: primero a los 0 s, 100% del vídeo; gancho: «CUANTO MATERIAL / LLEVAUNCUARTO4X4? | CUANTO MATERIAL / LLEVA UNCUARTO4X4? | &CUANTO MATERIAL / LLEVAUNCUARTO4X4?»
+- Habla: primera palabra a los 0 s, 4.17 palabras/s; 3 primeros s: «Para construir un cuarto de 4x4, se llevan estos»
+- Volumen: -15.3 LUFS, 11 silencios
+
 ## Gancho 0-4.5s · 7/10
 - Técnica: Pregunta-promesa + construcción en timelapse 3D + contador numérico
 - Se ve: Solar vacío de tierra con un cuadrado amarillo marcado (0.0s). Desde 0.3s los muros de block se levantan solos en timelapse dentro del cuadrado hasta formar el cuarto con puerta y ventana (3.6s); entre 3.9 y 4.5s un contador sube '387 BLOCKS' → '419 BLOCKS' → '420 BLOCKS' mientras la cámara se acerca a la esquina.

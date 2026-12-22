@@ -8,6 +8,12 @@ Explicador de 67 s en animación 3D hiperrealista sobre por qué un lavado nasal
 - Duración: 67 s
 - Enlace: https://vm.tiktok.com/YGWntK77o/
 
+## Medido (exacto)
+- Cortes: 11 (1.64 cada 10 s), primero a los 3.62 s, plano medio 5.58 s
+- Texto en pantalla: primero a los 0 s, 100% del vídeo; gancho: «CONTENIDO / GENERADOPOR / Asifunciona / unlavado nasal, / por eso te mejoras en segundos | CONTENIDO / GENERADOPOR / Asifunciona / un lavado nasal, / por eso te mejoras en segundos | CONTENIDO / GENERADOPOR / Asifunciona / unlavadonasal, / por eso te mejoras en segundos | CONTENIDO / GENERADOPOR / Asi funciona / unlavadonasal, / por eso te mejoras en segundos | CONTENIDO / GENERADOPOR / Asi funciona / un lavadonasal, / por eso te mejoras en segundos»
+- Habla: primera palabra a los 0 s, 3.08 palabras/s; 3 primeros s: «Así funciona un lavado nasal, por eso te mejoras»
+- Volumen: -17.4 LUFS, 0 silencios
+
 ## Gancho 0-3.3s · 7/10
 - Técnica: Resultado visible y asqueroso-satisfactorio en el fotograma 0 + promesa de alivio rápido
 - Se ve: Fotograma 0: corte sagital 3D de una cabeza con los senos llenos de moco verde-amarillento y un chorro de agua que entra por la nariz; 0.3-3.3s el agua barre el moco, que cae por la garganta y gotea por la nariz y la barbilla sobre fondo negro.

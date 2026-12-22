@@ -3,9 +3,9 @@ Música: original sound - Un Dato – Un Dato
 
 Descripción: Por esto te elige a ti cada noche #perros #dachshund #pets #teckel
 
-- **0.0s** Tu perro podría dormir en cualquier rincón de la casa.
+- **0s** Tu perro podría dormir en cualquier rincón de la casa.
 - **3.1s** Y aún así, cada noche te elige a ti.
-- **6.0s** No es por la cama.
+- **6s** No es por la cama.
 - **7.3s** Dormido, un perro está indefenso.
 - **9.5s** Y para cerrar los ojos, busca a quien más lo protege.
 - **12.8s** Pero lo más bonito pasa cuando tú ya te dormiste.

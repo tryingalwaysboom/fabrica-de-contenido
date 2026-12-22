@@ -8,6 +8,12 @@ Explicador animado en 2D de @dateunshortxtra que responde por qué no comemos kr
 - Duración: 101 s
 - Enlace: https://vm.tiktok.com/YGWntKv2p/
 
+## Medido (exacto)
+- Cortes: 10 (0.99 cada 10 s), primero a los 8.37 s, plano medio 9.18 s
+- Texto en pantalla: primero a los 0 s, 100% del vídeo; gancho: «POR QUE NO / Short Date'` | POR QUE NO / COMEMOS / Date / Shor | POR QUE NO / COMEMOSKRILL | ANIMAL | ANIMAL MAS / Date' / Sho | ANIMALMAS / ABUNDANTE / Date` / hort»
+- Habla: primera palabra a los 0 s, 3.82 palabras/s; 3 primeros s: «¿Por qué no comemos krill, el animal más abundante del»
+- Volumen: -20.5 LUFS, 0 silencios
+
 ## Gancho 0-12s · 7/10
 - Técnica: Pregunta '¿por qué no…?' + dato de escala + contradicción cotidiana
 - Se ve: Ballena azul con la boca abierta llena de krill rojo en un mar lleno de krill (0-3.6s); corte a una balanza amarilla con un montón de krill en un plato y la humanidad en el otro, equilibrada '≈ LO MISMO' (3.9-8.1s); corte a estanterías de supermercado con latas de atún, sardina, salmón y un hueco vacío señalado con 'KRILL' y '00' (8.4-11.7s).

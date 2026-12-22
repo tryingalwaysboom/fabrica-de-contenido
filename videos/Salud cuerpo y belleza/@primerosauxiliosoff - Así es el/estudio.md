@@ -8,6 +8,12 @@ Explicador animado en 3D de 4:27 min que cuenta la fecundación como una carrera
 - Duración: 267 s
 - Enlace: https://vm.tiktok.com/YGWaDdPCL/
 
+## Medido (exacto)
+- Cortes: 11 (0.41 cada 10 s), primero a los 23.6 s, plano medio 22.25 s
+- Texto en pantalla: primero a los 0 s, 88% del vídeo; gancho: «Asi es el viaje del / espermatozoide. / La fecundacion | Asies el viaje del / espermatozoide. / La fecundacion | Asi es el viaje del / espermatozoide. / La fecundacion | Asies el viaje del / espermatozoide. / La fecundacion»
+- Habla: primera palabra a los 0 s, 3 palabras/s; 3 primeros s: «Así es el viaje del espermatozoide, la fecundación.»
+- Volumen: -20.7 LUFS, 0 silencios
+
 ## Gancho 0-16s · 8/10
 - Técnica: Título-tema + giro a segunda persona ('Tú ganaste') con el resultado de la carrera enseñado en el fotograma 0
 - Se ve: 0.0s: túnel rosado en 3D con decenas de espermatozoides desenfocados nadando hacia un óvulo pequeño en el centro; en 2.4-3.3s un espermatozoide llega y toca el óvulo (se enseña el final en el primer plano); 3.6s corte a un primer plano de espermatozoides que pasan junto a la cámara; 6.0-16s un espermatozoide en primer plano en el centro de un túnel mientras los demás caen y se quedan atrás.

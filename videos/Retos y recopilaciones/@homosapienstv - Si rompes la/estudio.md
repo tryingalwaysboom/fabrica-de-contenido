@@ -8,6 +8,12 @@ Recopilación narrada de 183 s sobre un concurso de la tele alemana (en el decor
 - Duración: 183 s
 - Enlace: https://vm.tiktok.com/YGWaDdPLA/
 
+## Medido (exacto)
+- Cortes: 40 (2.19 cada 10 s), primero a los 7.71 s, plano medio 4.46 s
+- Texto en pantalla: primero a los 0 s, 28% del vídeo; gancho: «EL primero | El primero que / rompa | rompa lapared El primero que / GANA | El primero que / rompa la pared / GANA / $3,500,000»
+- Habla: primera palabra a los 0 s, 3.49 palabras/s; 3 primeros s: «El primero que rompa esta pared ganará 3 .5 millones»
+- Volumen: -9.5 LUFS, 0 silencios
+
 ## Gancho 0-16.3s · 8/10
 - Técnica: Premio enorme en el fotograma 0 + 'historia real' + ruina anunciada
 - Se ve: 0.0s: plano cenital de un hombre calvo con gafas protectoras arrancando trozos de una pared verde de espuma, con escombros verdes en el suelo. 1.2s: corte a otro plano cenital (Ben, junto a una cortina roja) y aparece abajo en verde fosforito y grande 'GANA $3,500,000'. 3.9s: plano a ras de suelo de los dos concursantes golpeando sus paredes a la vez. 7.8-9.3s: primer plano de Ben metiendo el cuerpo en el agujero. 9.9-11.1s: cajas de regalo rosas llenas de billetes con lazos rojos. 11.4-14.4s: foto de dos hombres con la cara pixelada que sostienen un panel lleno de billetes de 500 €. 15.0-16.2s: coche de policía de noche con las luces encendidas.

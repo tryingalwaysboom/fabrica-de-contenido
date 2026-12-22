@@ -8,6 +8,12 @@ Cuento animado en 3D estilo Roblox, de 117 s: en un pueblo donde nadie puede cam
 - Duración: 117 s
 - Enlace: https://vm.tiktok.com/YGWntKWam/
 
+## Medido (exacto)
+- Cortes: 58 (4.96 cada 10 s), primero a los 2.07 s, plano medio 1.98 s
+- Texto en pantalla: primero a los 0 s, 99% del vídeo; gancho: «En este pueblo | pand apeu | caminar derecho | Las veredas | tienen dibujos»
+- Habla: primera palabra a los 0 s, 4.38 palabras/s; 3 primeros s: «En este pueblo nadie puede caminar derecho, las veredas tienen dibujos de»
+- Volumen: -15.1 LUFS, 0 silencios
+
 ## Gancho 0-3.3s · 7/10
 - Técnica: Regla absurda del pueblo enseñada en imagen + pregunta implícita '¿por qué?'
 - Se ve: 0.0-1.8s: Gelo (traje rojo, sombrero rojo, gafas amarillas) camina en zigzag por una acera con flechas blancas pintadas en zigzag, entre postes dorados unidos por cordones azules y casas de colores; detrás le siguen otros vecinos. 2.1-3.3s: picado de una vecina de rosa que sigue las flechas.

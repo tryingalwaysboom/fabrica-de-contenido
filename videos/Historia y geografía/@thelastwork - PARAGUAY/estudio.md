@@ -8,6 +8,12 @@ Explicador geográfico de 61 s sobre Paraguay contado sobre un mapa satelital an
 - Duración: 61 s
 - Enlace: https://vm.tiktok.com/YGWaDdyPg/
 
+## Medido (exacto)
+- Cortes: 0 (0 cada 10 s), primero a los None s, plano medio 61 s
+- Texto en pantalla: primero a los 0 s, 100% del vídeo; gancho: «Paraguay / PARAGUAY | Paraguay / ESCONDIDO / Tiles ;Esri;Source:Esri,i-cubed,USDA,USGS, AEX | Paraguay / ES / Tiles ;Esri;Source:Esri,i-cubed,USDA,USGS,AEX | Paraguay / Tiles ;Esri; Source: Esri,i-cubed, USDA, USGS,AE | SouthAmerica / Paraguay / SUDAMERICANO / Tiles ;Esri;Source:Esri,i-cubed,USDA,USGS,AEX»
+- Habla: primera palabra a los 0 s, 3.55 palabras/s; 3 primeros s: «Paraguay está tan escondido que es el país sudamericano que»
+- Volumen: -20.1 LUFS, 0 silencios
+
 ## Gancho 0-4.6s · 6/10
 - Técnica: Afirmación exagerada sobre un país + zoom desde el mapamundi
 - Se ve: 0.0s: mapa del mundo con Paraguay marcado en rojo diminuto; zooms sucesivos hasta que la silueta roja llena la pantalla (1.2-1.8s), velo morado sobre Sudamérica con etiqueta 'South America' (2.1-2.7s), vuelta al continente y, en 3.6-4.2s, un emoji pensativo (🤔) aparece sobre la silueta de Paraguay.

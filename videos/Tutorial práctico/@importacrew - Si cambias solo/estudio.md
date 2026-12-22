@@ -8,6 +8,12 @@ Animación 2D que explica dónde poner los neumáticos nuevos si solo cambias do
 - Duración: 42 s
 - Enlace: https://vm.tiktok.com/YGWntKWRD/
 
+## Medido (exacto)
+- Cortes: 3 (0.71 cada 10 s), primero a los 10.45 s, plano medio 10.5 s
+- Texto en pantalla: primero a los 0 s, 100% del vídeo; gancho: «@importacrew / Si compras | @importacrew / Si compras solo / R16 91V | @importacrew / Si compras solo dos / neumaticos / 205/55R16 / 205/55R16 | @importacrew / Si compras solo dos / neumaticos | @importacrew / nuevos, | @importacrew / nuevos, / probablemente»
+- Habla: primera palabra a los 0 s, 3.6 palabras/s; 3 primeros s: «Si compras solo dos neumáticos nuevos, probablemente»
+- Volumen: -21 LUFS, 9 silencios
+
 ## Gancho 0-6.9s · 7/10
 - Técnica: Error típico en segunda persona + dilema de dos opciones
 - Se ve: Fotograma 0: un neumático nuevo enorme rueda hacia cámara delante de un coche rojo en un taller oscuro; a los 1.2s se ven dos neumáticos con franja azul y amarilla junto al coche; a los 5.1s flecha amarilla y círculo luminoso sobre la rueda delantera y a los 6.0s sobre la trasera.

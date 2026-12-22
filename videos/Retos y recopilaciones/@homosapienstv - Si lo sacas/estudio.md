@@ -8,6 +8,12 @@ Recopilación de 93 s de concursos reales en centros comerciales y ferias donde 
 - Duración: 93 s
 - Enlace: https://vm.tiktok.com/YGWaDdyvb/
 
+## Medido (exacto)
+- Cortes: 24 (2.58 cada 10 s), primero a los 4.47 s, plano medio 3.72 s
+- Texto en pantalla: primero a los 0 s, 94% del vídeo; gancho: «ESE LINGOTE | ESELINGOTEDE ORO / Hmnt | ESELINGOTE DE ORO / cuesta | ESE LINGOTEDE ORO / cuesta casi / $700.000 | ESELINGOTE DE ORO / cuesta casi / $700.000 | ESE LINGOTE DEORO / cuesta casi / $700.000»
+- Habla: primera palabra a los 0 s, 3.63 palabras/s; 3 primeros s: «Ese lingote de oro cuesta casi $700 .000 dólares.»
+- Volumen: -20.1 LUFS, 0 silencios
+
 ## Gancho 0-10.8s · 8/10
 - Técnica: Precio enorme + regla 'si lo sacas te lo quedas' + victoria enseñada antes de explicar
 - Se ve: 0.0s: un hombre mete el brazo en una vitrina sobre un pedestal rojo en un centro comercial lleno de gente, con un círculo rojo dibujado alrededor de su mano y del lingote. 3.0s: barrido borroso a un plano cenital de la vitrina con una pirámide de lingotes. 4.8-5.4s: plano subjetivo de una mano que se acerca al lingote. 5.7-10.8s: un hombre con sudadera blanca y mascarilla saca el lingote, sale corriendo y lo levanta sobre la cabeza celebrando.

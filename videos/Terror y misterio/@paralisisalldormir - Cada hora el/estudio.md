@@ -8,6 +8,12 @@ Relato de terror animado en 3D low-poly y en segunda persona, de 107 s: seis des
 - Duración: 107 s
 - Enlace: https://vm.tiktok.com/YGWaDd5LS/
 
+## Medido (exacto)
+- Cortes: 6 (0.56 cada 10 s), primero a los 19.03 s, plano medio 15.29 s
+- Texto en pantalla: primero a los 0 s, 100% del vídeo; gancho: «Cada hora, / @PARALISISALDORMIR | Cada hora, el / @PARALISISALDORMIR | Cada hora, el agua de / esta / @PARALISISALDORMIR | piscina / @PARALISISALDORMIR | piscina se traga / @PARALISISALDORMIR | piscina se traga a / alguien. / @PARALISISALDORMIR»
+- Habla: primera palabra a los 0 s, 4.05 palabras/s; 3 primeros s: «Cada hora el agua de esta piscina se traga a alguien,»
+- Volumen: -21.2 LUFS, 1 silencios
+
 ## Gancho 0-3.3s · 7/10
 - Técnica: Premisa letal dicha y demostrada en 3 segundos
 - Se ve: 0.0-1.2s: piscina cubierta de noche, con corcheras y banderines; varias personas de pie en los poyetes numerados levantan cuadernos con números. 1.5-1.8s: acercamiento al hombre del poyete 1, que levanta un cuaderno con un '5'. 2.1-2.4s: la luz baja y el hombre se vuelve una silueta. 2.7-3.3s: desaparece en un chapoteo de burbujas con ondas en el agua; su cuaderno '5' queda flotando junto al poyete vacío.

@@ -8,6 +8,12 @@ Explicador de 60 s sobre por qué Chile es tan largo y estrecho: medidas (más d
 - Duración: 60 s
 - Enlace: https://vm.tiktok.com/YGWaDdfLK/
 
+## Medido (exacto)
+- Cortes: 2 (0.33 cada 10 s), primero a los 12.93 s, plano medio 20 s
+- Texto en pantalla: primero a los 0 s, 100% del vídeo; gancho: «Subscribe | ES / Subscribe | Ml / Subscribe | LARGO / Subscribe | Subscribe | ANGOSTO / DSubscribe»
+- Habla: primera palabra a los 0 s, 3.26 palabras/s; 3 primeros s: «Chile es un país muy largo, pero también muy angosto.»
+- Volumen: -11.2 LUFS, 0 silencios
+
 ## Gancho 0-3.2s · 5/10
 - Técnica: Rasgo visible de un país famoso + flecha que lo mide
 - Se ve: 0.0s: mapa de Sudamérica con el anciano dibujado abajo a la izquierda y un botón rojo 'Subscribe' con un cursor; una flecha discontinua roja y blanca sube desde el extremo sur por la costa del Pacífico mientras Chile se pinta de rojo (0.3-1.8s); zoom de entrada hasta que la franja roja llena el ancho y aparece una flecha celeste horizontal que marca su anchura (2.4-3.3s).

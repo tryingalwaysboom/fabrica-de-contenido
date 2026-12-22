@@ -8,6 +8,12 @@ Guía de primeros auxilios de 5 minutos (306 s) sobre la picadura de garrapata: 
 - Duración: 306 s
 - Enlace: https://vm.tiktok.com/YGWaDdact/
 
+## Medido (exacto)
+- Cortes: 24 (0.78 cada 10 s), primero a los 6.54 s, plano medio 12.24 s
+- Texto en pantalla: primero a los 0 s, 89% del vídeo; gancho: «&Como sobrevivir / ala PICADURA de / una GARRAPATA? | &Como sobrevivir / a la PICADURA de / Una GARRAPATA? | Como sobrevivir / ala PICADURA de / Una GARRAPATA?»
+- Habla: primera palabra a los 0.18 s, 3.04 palabras/s; 3 primeros s: «¿Cómo sobrevivir a la picadura de una garrapata?»
+- Volumen: -16.1 LUFS, 33 silencios
+
 ## Gancho 0-6.6s · 8/10
 - Técnica: Pregunta de supervivencia + error típico tachado + envío al grupo familiar
 - Se ve: 0.0s: macro de una garrapata clavada en la piel. 1.5s: corte a una erupción en diana roja. 3.3s: garrapata pellizcada entre dos dedos; a los 4.2s aparece encima una señal roja de prohibido y entre 4.5 y 6.3s parpadea en rojo pequeño 'Envía esto'. 6.6s: entra el presentador recortado sobre la misma imagen.

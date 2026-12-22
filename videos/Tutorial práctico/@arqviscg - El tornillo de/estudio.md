@@ -8,6 +8,12 @@ Explicación animada en 3D (cuenta @arqviscg, voz de 'Arqui Victor') sobre dónd
 - Duración: 92 s
 - Enlace: https://vm.tiktok.com/YGWntKnxs/
 
+## Medido (exacto)
+- Cortes: 0 (0 cada 10 s), primero a los None s, plano medio 92 s
+- Texto en pantalla: primero a los 0 s, 100% del vídeo; gancho: «:Donde | Donde se atornilla | Donde se atornilla / lamina | de tu techo: | de tu techo: arriba, / ARRIBA?»
+- Habla: primera palabra a los 0 s, 3.62 palabras/s; 3 primeros s: «¿Dónde se atornilla la lámina de tu techo? Arriba,»
+- Volumen: -21.2 LUFS, 14 silencios
+
 ## Gancho 0-14s · 7/10
 - Técnica: Dilema binario en segunda persona + 'la mayoría dice X' + giro contrario
 - Se ve: 0.0s: primerísimo plano de un tornillo gigante con arandela sobre una lámina verde acanalada bajo la lluvia; abajo, una cubeta azul recoge una gotera. La cámara se lanza hacia el techo (0.3-1.2s) y queda en una vista a ras de lámina con el tornillo flotando. 2.7-4.5s: aparece la etiqueta amarilla '¿ARRIBA?' y se resalta en amarillo el lomo; 4.2-5.7s entra un segundo tornillo con '¿ABAJO?' y se resalta el canal. 6.6s: '¿ARRIBA?' pasa a 'ARRIBA ✓' en verde y los tornillos se multiplican en el lomo. 9.3-10.5s: el agua corre en azul por el canal alrededor del tornillo de abajo. 11.4s: etiqueta 'LÁMINA R-101' con el perfil delineado en amarillo; 12.9s: giro, 'ARRIBA ✗' en rojo y 'ABAJO ✓' en verde.

@@ -8,6 +8,12 @@ Animación 3D estilizada de dos coches en carretera al atardecer que responde qu
 - Duración: 60 s
 - Enlace: https://vm.tiktok.com/YGWaDdfck/
 
+## Medido (exacto)
+- Cortes: 2 (0.33 cada 10 s), primero a los 8.25 s, plano medio 20 s
+- Texto en pantalla: primero a los 0 s, 100% del vídeo; gancho: «@importacrew / Qué gasta | @importacrew / Que gasta mas / gasolina: | @importacrew / Que gasta mas / gasolina:bajar | @importacrew / las ventanillas»
+- Habla: primera palabra a los 0 s, 3.52 palabras/s; 3 primeros s: «¿Qué gasta más gasolina? Bajar las ventanillas o»
+- Volumen: -21.1 LUFS, 14 silencios
+
 ## Gancho 0-5.3s · 7/10
 - Técnica: Dilema A vs B cotidiano
 - Se ve: Primer plano de la rueda de un coche rojo con estelas de viento que se abre a dos coches en paralelo: el rojo con las ventanillas bajadas y papeles volando dentro, el azul cerrado; sobre cada uno un indicador de gasolina (rojo y azul)

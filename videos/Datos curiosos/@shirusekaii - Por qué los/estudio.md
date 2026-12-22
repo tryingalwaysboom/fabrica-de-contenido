@@ -8,6 +8,12 @@ Explicador animado de divulgación en segunda persona en el que tú eres un perr
 - Duración: 127 s
 - Enlace: https://vm.tiktok.com/YGWntK7EW/
 
+## Medido (exacto)
+- Cortes: 0 (0 cada 10 s), primero a los None s, plano medio 127 s
+- Texto en pantalla: primero a los 0 s, 93% del vídeo; gancho: «Cavas | agujero | pradera, | saltas»
+- Habla: primera palabra a los 0 s, 3.29 palabras/s; 3 primeros s: «Cabas un agujero en la pradera, saltas adentro y»
+- Volumen: -16.8 LUFS, 1 silencios
+
 ## Gancho 0-4.5s · 6/10
 - Técnica: Simulación en segunda persona + 'Pero' de amenaza a los 4.5 s
 - Se ve: En 0.0s unas briznas de hierba en primer plano se apartan (cortinilla) y aparece un corte transversal del suelo: un perrito de la pradera con pañuelo rojo escarba un agujero con tierra saltando (0.0-1.2s), salta adentro (1.5s) y queda de pie dentro de la madriguera mirando a cámara (1.8-4.5s). Plano fijo, sin cortes.

@@ -8,6 +8,12 @@ Historia real de 94 s contada sobre un mapa satelital animado: Ed Stafford camin
 - Duración: 94 s
 - Enlace: https://vm.tiktok.com/YGWaDdPAP/
 
+## Medido (exacto)
+- Cortes: 0 (0 cada 10 s), primero a los None s, plano medio 94 s
+- Texto en pantalla: primero a los 0.5 s, 85% del vídeo; gancho: «CAMINO | Walked / DURANTE | Walkedfor / 2yea. / DOS | Walkedfor / 2 years | Walkedfor / 2 years / CONVERTIRSE»
+- Habla: primera palabra a los 0 s, 3.44 palabras/s; 3 primeros s: «Este hombre caminó durante más de dos años para convertirse en»
+- Volumen: -11.3 LUFS, 0 silencios
+
 ## Gancho 0-9.6s · 6/10
 - Técnica: Hazaña única con superlativo ('la única persona en la historia') + regla de restricción
 - Se ve: 0.0-0.3s: mapa satelital del norte de Sudamérica con el narrador dibujado abajo a la izquierda y una barra blanca de subtítulo. 0.6-0.9s: zoom a la selva y aparece la foto de Ed en un marco octogonal. 1.2-4.2s: rótulo rojo 'Walked for 2 years' sobre su foto y una línea blanca serpenteante que sube. 4.8-7.8s: el río se dibuja en azul con 'AMAZON RIVER' en letras grandes y un marcador de mochilero. 8.4-9.3s: tres círculos rojos con un coche, una avioneta y un barco (sin transporte).

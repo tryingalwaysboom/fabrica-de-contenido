@@ -8,6 +8,12 @@ Tutorial animado en 3D (casa de ladrillo en un descampado) que enseña una fórm
 - Duración: 67 s
 - Enlace: https://vm.tiktok.com/YGWntKt3u/
 
+## Medido (exacto)
+- Cortes: 0 (0 cada 10 s), primero a los None s, plano medio 67 s
+- Texto en pantalla: primero a los 0 s, 99% del vídeo; gancho: «as | Vas a construir | cvas a construir tl / losa | sabes | abes cuantas | no sab cuantas / varillas»
+- Habla: primera palabra a los 0 s, 3.06 palabras/s; 3 primeros s: «¿Vas a construir tu loza y no sabes cuántas varillas tienes»
+- Volumen: -21.1 LUFS, 16 silencios
+
 ## Gancho 0-8s · 7/10
 - Técnica: Pregunta de dolor en segunda persona + caos visual que se ordena (promesa de fórmula)
 - Se ve: 0.0-4.2s: varillas cayendo en desorden sobre el techo de una casita de ladrillo hasta formar un amasijo enredado. 6.0-7.8s: al decir 'la fórmula', las varillas se ordenan solas en una parrilla perfecta con un brillo dorado que barre el techo.

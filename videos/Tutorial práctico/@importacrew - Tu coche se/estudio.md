@@ -8,6 +8,12 @@ Explicador animado en 2D de un coche rojo que contradice la creencia de que un c
 - Duración: 57 s
 - Enlace: https://vm.tiktok.com/YGWntKvPb/
 
+## Medido (exacto)
+- Cortes: 4 (0.7 cada 10 s), primero a los 3.93 s, plano medio 11.4 s
+- Texto en pantalla: primero a los 0 s, 100% del vídeo; gancho: «@importacrew / Sabias / 2026ICW | @importacrew / Sabias que un coche / 2026ICW | @importacrew / Sabias que un coche / parado / 2026ICW | @importacrew / estropea / dia 8 / 2026ICW | @importacrew / estropea mas / dia 26 / 2026ICW | @importacrew / estropea mas que / uno / 2026ICW»
+- Habla: primera palabra a los 0 s, 3.62 palabras/s; 3 primeros s: «¿Sabías que un coche parado se estropea más que uno que se»
+- Volumen: -21.1 LUFS, 11 silencios
+
 ## Gancho 0-8.6s · 8/10
 - Técnica: Mito contradicho + comparación lado a lado
 - Se ve: Coche rojo de frente con faros encendidos rodando por una carretera al atardecer; en cuanto se dice 'parado' se detiene y un contador 'día 5 → 15 → 26 → 30' lo va cubriendo de polvo y apagando, mientras otro coche igual pasa limpio por la carretera. Corte al garaje: el coche limpio se oscurece y se encienden tres círculos rojos (rueda, batería, freno).

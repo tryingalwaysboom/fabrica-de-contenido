@@ -8,6 +8,12 @@ Explicador de 70 s sobre 'el único país en la Tierra que deja entrar sin visa 
 - Duración: 70 s
 - Enlace: https://vm.tiktok.com/YGWntKv5c/
 
+## Medido (exacto)
+- Cortes: 0 (0 cada 10 s), primero a los None s, plano medio 70 s
+- Texto en pantalla: primero a los 0 s, 91% del vídeo; gancho: «SOLO | PAiS | TIERRA | DEJA | SIN | VISA»
+- Habla: primera palabra a los 0 s, 3.84 palabras/s; 3 primeros s: «Sólo hay un país en la tierra que deja entrar sin visa a todos»
+- Volumen: -16.4 LUFS, 0 silencios
+
 ## Gancho 0-4.8s · 7/10
 - Técnica: Superlativo único + respuesta oculta
 - Se ve: 0.0s: mapa del Pacífico Norte; aparece una silueta de país sin nombre en mitad del océano y la cámara se acerca (0.3-0.9s). Pasaportes rojos vuelan hacia ella con un círculo blanco que pulsa (1.2-2.1s) y un icono 'VISA' con check verde que una línea roja tacha (2.4-4.5s).

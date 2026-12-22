@@ -8,6 +8,12 @@ Simulación hipotética de 61 s, '¿Qué pasaría si solo le dieras carne cruda 
 - Duración: 61 s
 - Enlace: https://vm.tiktok.com/YGWntKcwJ/
 
+## Medido (exacto)
+- Cortes: 23 (3.77 cada 10 s), primero a los 0.53 s, plano medio 2.54 s
+- Texto en pantalla: primero a los 0 s, 82% del vídeo; gancho: «iQue pasaria | si solo | carne cruda | a tu perro?»
+- Habla: primera palabra a los 0 s, 3.2 palabras/s; 3 primeros s: «¿Qué pasaría si solo le dieras carne cruda a tu perro?»
+- Volumen: -16.9 LUFS, 0 silencios
+
 ## Gancho 0-3.3s · 8/10
 - Técnica: Pregunta hipotética '¿Qué pasaría si…?' en 2ª persona + imagen anatómica impactante
 - Se ve: 0.0s: primer plano de un cráneo de perro dentro de un cuerpo de vidrio transparente mordiendo un chuletón crudo enorme; 0.6s el perro de vidrio corre con un brillo blanco; 1.2s olfatea un chuletón en un cuenco metálico; 1.5s primer plano arrancando carne; 2.1-3.0s el perro sentado mira a cámara y se le 'rellenan' los músculos rojos dentro del vidrio. Cinco planos en 3 s.

@@ -8,6 +8,12 @@ Explicador de 62 s en animación 3D hiperrealista de @homosapienstv: primero qu�
 - Duración: 62 s
 - Enlace: https://vm.tiktok.com/YGWntKvx9/
 
+## Medido (exacto)
+- Cortes: 13 (2.1 cada 10 s), primero a los 5.97 s, plano medio 4.43 s
+- Texto en pantalla: primero a los 0 s, 100% del vídeo; gancho: «PIENS / cortas | PIENS / un quiste | RIENS | ENS / por la mitad | ENS / probablemente | APIENS / encontrarias»
+- Habla: primera palabra a los 0 s, 3.84 palabras/s; 3 primeros s: «Si cortas un quiste pilonidal por la mitad, probablemente encontrarías»
+- Volumen: -22.8 LUFS, 0 silencios
+
 ## Gancho 0-5.9s · 9/10
 - Técnica: Corte en el fotograma 0 que revela el interior (¿qué hay dentro?)
 - Se ve: 0.0s: primer plano de piel con un bulto rojo e hinchado sobre fondo azul; una espátula/bisturí ya está entrando por la mitad del bulto. 1.5-2.4s: la tapa del quiste se levanta y cae y aparece dentro una bola oscura de pelo enrollado. 2.7-5.7s: unas pinzas sacan la bola de pelo entera y la sostienen junto al hueco rojo vacío.

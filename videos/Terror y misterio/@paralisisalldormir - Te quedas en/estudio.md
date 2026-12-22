@@ -8,6 +8,12 @@ Capítulo de una historia de terror interactiva en 3D de @paralisisalldormir, en
 - Duración: 117 s
 - Enlace: https://vm.tiktok.com/YGWntKW6H/
 
+## Medido (exacto)
+- Cortes: 3 (0.26 cada 10 s), primero a los 9.8 s, plano medio 29.25 s
+- Texto en pantalla: primero a los 0 s, 100% del vídeo; gancho: «Gano / Subes a / tu casa / Te quedas / en el taxi / @PARALISISALDORMIR | Gano la B: / Subes a / tu casa / Te quedas / en el taxi / OPARALISISALDORMIR | Gano la B:te quedas / OPARALISISALDORMIR | el taxi. / OPARALISISALDORMIR | taxi. / OPARALISISALDORMIR | en / OPARALISISALDORMIR»
+- Habla: primera palabra a los 0 s, 3.89 palabras/s; 3 primeros s: «Ganó la B, te quedas en el taxi y en tu»
+- Volumen: -21.1 LUFS, 3 silencios
+
 ## Gancho 0-6.3s · 8/10
 - Técnica: Resultado de la votación + amenaza en tu casa a los 3 s
 - Se ve: 0.0-0.6s: tarjetas del capítulo anterior, 'A: Subes a tu casa' y 'B: Te quedas en el taxi', con la B marcada en rojo. 0.9-3.3s: corte a un balcón iluminado de noche; dentro, una figura con dedos larguísimos apoya la mano en el cristal; la puerta se abre. 3.6-6.3s: la figura sale, se encarama a la barandilla, salta desde un segundo piso y cae a cuatro patas junto al portal, con garras.

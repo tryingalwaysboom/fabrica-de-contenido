@@ -8,6 +8,12 @@ Fábula animada en Minecraft, narrada en primera persona, sobre un pueblo que vi
 - Duración: 160 s
 - Enlace: https://vm.tiktok.com/YGWaDd5W7/
 
+## Medido (exacto)
+- Cortes: 58 (3.62 cada 10 s), primero a los 3.8 s, plano medio 2.71 s
+- Texto en pantalla: primero a los 0 s, 94% del vídeo; gancho: «este | nadie | deja | correr | detras | nosotros»
+- Habla: primera palabra a los 0 s, 4.33 palabras/s; 3 primeros s: «En este pueblo nadie deja de correr, porque detrás de nosotros viene»
+- Volumen: -11.3 LUFS, 0 silencios
+
 ## Gancho 0-4.5s · 8/10
 - Técnica: Premisa absurda de mundo con amenaza visible ('En este pueblo nadie…')
 - Se ve: 0.0-1.5s: plano frontal de cinco personajes caminando hacia cámara con un muro de piedra gris que llena todo el fondo; 1.8s corte a la base del muro con gente corriendo delante; 3.9s plano aéreo que revela que el muro es un cilindro gigante, más alto que las montañas, con una multitud huyendo por un camino.

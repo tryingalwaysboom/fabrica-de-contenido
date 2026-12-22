@@ -8,6 +8,12 @@ Explicador animado de 1:45 min que responde por qué la ciencia quiere revivir a
 - Duración: 105 s
 - Enlace: https://vm.tiktok.com/YGWntKc9j/
 
+## Medido (exacto)
+- Cortes: 12 (1.14 cada 10 s), primero a los 12.73 s, plano medio 8.08 s
+- Texto en pantalla: primero a los 0 s, 100% del vídeo; gancho: «POR QUE / Date / Sirort | POR QUE LOS / CIENTIFICOS / Short Date | QUIEREN / Date / Short | QUIERENREVIVIR / AL / Date / Short | QUIEREN REVIVIR / ALMAMUT, / Daté / Short | QUIERENREVIVIR / AL MAMUT, PERO / Short Dateé»
+- Habla: primera palabra a los 0 s, 3.33 palabras/s; 3 primeros s: «¿Por qué los científicos quieren revivir al mamut pero nadie»
+- Volumen: -20.7 LUFS, 0 silencios
+
 ## Gancho 0-12.9s · 8/10
 - Técnica: Pregunta 'por qué A sí y B no' con dos casi gemelos + giro 'ni siquiera son de la misma familia'
 - Se ve: Mamut azul y mastodonte rojo enfrentados sobre la nieve en fondo estrellado; a los 0.6s un destello de choque entre ambos, a los 1.8s un visor de cámara enmarca al mamut, a los 3.9-5.1s una X roja tacha al mastodonte; a los 5.7s un '=' amarillo y un personaje pequeño señalando 'TROMPA' y 'COLMILLOS'; a los 11.4s el '=' se tacha en rojo y aparecen 'ELEFÁNTIDOS' y 'MAMÚTIDOS'

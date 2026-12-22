@@ -8,6 +8,12 @@ Aviso de primeros auxilios de 90 s: una presentadora con polo negro de uniforme,
 - Duración: 90 s
 - Enlace: https://vm.tiktok.com/YGWaDdfSk/
 
+## Medido (exacto)
+- Cortes: 17 (1.89 cada 10 s), primero a los 1.5 s, plano medio 5 s
+- Texto en pantalla: primero a los 0 s, 54% del vídeo; gancho: «NINOPERDIOLAVISTA / PORERRORQUETODOS / COMETEMOS | UN NINO PERDIOLAVISTA / PORUNERROR / QUE TODOS COMETEMOS»
+- Habla: primera palabra a los 1.58 s, 2.6 palabras/s; 3 primeros s: «Un niño de dos años perdió»
+- Volumen: -15.4 LUFS, 1 silencios
+
 ## Gancho 0-7.2s · 8/10
 - Técnica: Tragedia infantil + 'error que todos cometemos'
 - Se ve: 0.0-1.2s: primerísimo plano pixelado de un niño pequeño rubio con camiseta verde que sonríe, sin voz. 1.5s: corte a la cara difuminada de un niño rubio con un ojo verde brillante y, arriba a la derecha, un círculo azul con la presentadora hablando. 4.2-6.9s: viñeta oscura que se cierra sobre ese ojo, como un foco.

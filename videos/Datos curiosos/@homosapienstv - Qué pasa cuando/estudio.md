@@ -8,6 +8,12 @@ Explicador de 61 s de @homosapienstv que abre con 'Si quieres clonar a tu perro 
 - Duración: 61 s
 - Enlace: https://vm.tiktok.com/YGWntKv6w/
 
+## Medido (exacto)
+- Cortes: 28 (4.59 cada 10 s), primero a los 3 s, plano medio 2.1 s
+- Texto en pantalla: primero a los 0 s, 100% del vídeo; gancho: «Si quieres / SA | a tu perro / SARIENS | antes / SAPIENS | muera / SAPIENS | es posible / SAPIENS»
+- Habla: primera palabra a los 0 s, 3.19 palabras/s; 3 primeros s: «Si quieres clonar a tu perro antes de que muera, es posible.»
+- Volumen: -12.5 LUFS, 0 silencios
+
 ## Gancho 0-2.9s · 8/10
 - Técnica: Deseo emocional condicional en segunda persona ('Si quieres… antes de que muera, es posible') + imagen chocante en el fotograma 0
 - Se ve: 0.0s: primer plano de un perro marrón con la boca abierta sobre fondo azul; una mano con guante azul le clava una jeringa en una zona rapada de la frente. 0.3-0.9s: los ojos del perro se ponen en blanco y luego se vuelven blancos y opacos, y le cae baba; así se queda hasta 2.7s. Corte a 3.0s.

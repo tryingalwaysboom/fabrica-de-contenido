@@ -8,6 +8,12 @@ Fábula distópica animada en Roblox de 125 s: en un pueblo al pie de un muro in
 - Duración: 125 s
 - Enlace: https://vm.tiktok.com/YGWntKv1h/
 
+## Medido (exacto)
+- Cortes: 89 (7.12 cada 10 s), primero a los 1.97 s, plano medio 1.39 s
+- Texto en pantalla: primero a los 0 s, 100% del vídeo; gancho: «ARRIBA DEL MURO: NUNCA MAS / SE TRABAJA / En este pueblo | ARRIBA DEL MURO: NUNCA MAS / SE TRABAJA / el primero | ARRIBA DEL MURO: NUNCA MAS / SE TRABAJA / que llega | ARRIBA DEL MURO: NUNCA MAS / SE TRABAJA / del muro... nunca | mas trabaja»
+- Habla: primera palabra a los 0 s, 5.12 palabras/s; 3 primeros s: «En este pueblo, el primero que llega arriba del muro nunca más trabaja, y ahora»
+- Volumen: -15.2 LUFS, 0 silencios
+
 ## Gancho 0-6.3s · 7/10
 - Técnica: In media res con promesa absurda y vértigo ('ahora mismo voy por la mitad')
 - Se ve: 0.0-1.8s: Gelo (traje y sombrero rojos, gafas amarillas) colgado de un muro de piedra enorme bajo un cartel rojo con flecha hacia arriba 'ARRIBA DEL MURO: NUNCA MÁS SE TRABAJA'; abajo se ve el pueblo diminuto. 2.1-2.4s: contrapicado de Gelo trepando. 2.7-4.2s: cenital desde arriba, Gelo pequeño sobre el muro y el pueblo muy lejos. 4.5-6.3s: el muro visto desde abajo, sin fin, perdiéndose en las nubes.

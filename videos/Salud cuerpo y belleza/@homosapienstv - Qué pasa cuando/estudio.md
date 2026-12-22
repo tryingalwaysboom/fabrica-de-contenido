@@ -8,6 +8,12 @@ Explicador 3D hiperrealista de 63 s sobre quemaduras: primero el injerto de piel
 - Duración: 63 s
 - Enlace: https://vm.tiktok.com/YGWaDda4o/
 
+## Medido (exacto)
+- Cortes: 12 (1.9 cada 10 s), primero a los 4.7 s, plano medio 4.85 s
+- Texto en pantalla: primero a los 0 s, 100% del vídeo; gancho: «Sisufres / SAPIENS | quemadura / SAPIENS | muy grave / SAPIENS | un medico / SAPIENS | retirara / SAPIENS | toda / SAPIENS»
+- Habla: primera palabra a los 0 s, 3.4 palabras/s; 3 primeros s: «Si sufres una quemadura muy grave, un médico retirará toda la piel»
+- Volumen: -16.5 LUFS, 0 silencios
+
 ## Gancho 0-4.5s · 8/10
 - Técnica: Lesión gráfica en el fotograma 0 + 'Si sufres…' en segunda persona
 - Se ve: 0.0s: primer plano de un hombro con una quemadura en carne viva, roja y amarillenta, mientras una mano con guante azul la frota con una esponja amarilla; la cámara se aleja (0.6-1.2s) hasta ver el hombro entero de un torso masculino sobre fondo azul; en 1.5s entra un dermatomo metálico que arranca la costra (1.8-4.5s) y debajo aparece piel rosada limpia.

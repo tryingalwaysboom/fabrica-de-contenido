@@ -8,6 +8,12 @@ Vídeo animado en 2D (86 s) que enseña qué hacer si el papá de tu novia te de
 - Duración: 86 s
 - Enlace: https://vm.tiktok.com/YGWntKnsd/
 
+## Medido (exacto)
+- Cortes: 16 (1.86 cada 10 s), primero a los 3.37 s, plano medio 5.06 s
+- Texto en pantalla: primero a los 0 s, 100% del vídeo; gancho: «Si le | Si le extiendes la | papa / 0-0 | al papa de tu novia | papa de tu novia y / TEIGNORA / HC | te deja / TEIGNORA»
+- Habla: primera palabra a los 0 s, 3.75 palabras/s; 3 primeros s: «Si le extiendes la mano al papá de tu novia y él te deja con»
+- Volumen: -18.2 LUFS, 7 silencios
+
 ## Gancho 0-8.7s · 7/10
 - Técnica: Situación temida en segunda persona + 'no hagas A ni B, haz esto'
 - Se ve: 0-2.0s: en una sala, el chico de chaqueta azul extiende la mano (círculo amarillo pulsante sobre ella) al papá, que está sentado en un sillón amarillo con la familia detrás. 2.1s: reencuadre sobre el papá, serio, que no la coge. 3.3s: fundido a la familia mirando y el chico con cara de susto y gota de sudor. 4.2-7.5s: el chico solo junto a una puerta; tachado con una señal roja de prohibido sobre la cara al bajar la mano avergonzado y al reclamar. 7.8-8.7s: fondo morado, 'HAZ ESTO' gigante y bombilla encendida sobre la cabeza.

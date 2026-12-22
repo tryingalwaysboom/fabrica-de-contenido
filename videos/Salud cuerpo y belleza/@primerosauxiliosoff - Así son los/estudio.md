@@ -8,6 +8,12 @@ Una paramédica de uniforme ('LAURA TORRES / PRIMEROS AUXILIOS') explica a los h
 - Duración: 162 s
 - Enlace: https://vm.tiktok.com/YGWntKvCc/
 
+## Medido (exacto)
+- Cortes: 8 (0.49 cada 10 s), primero a los 5.93 s, plano medio 18 s
+- Texto en pantalla: primero a los 0 s, 54% del vídeo; gancho: «ASiSON LOS4DiAS / DE LA MENSTRUACION | ASi SON LOS 4DiAS / DE LA MENSTRUACION | ASi SON LOS 4 DiAS / DE LA MENSTRUACION»
+- Habla: primera palabra a los 0 s, 2.61 palabras/s; 3 primeros s: «Así son los cuatro días de la menstruación,»
+- Volumen: -10.2 LUFS, 0 silencios
+
 ## Gancho 0-8.9s · 8/10
 - Técnica: Imagen interna explícita del cuerpo + titular de lista numerada + llamada a un grupo ('Todos los hombres tienen que saber esto')
 - Se ve: 0.0-5.7s: animación 3D en primerísimo plano del interior del útero; el revestimiento se desprende en tiras rojas y la sangre baja por el cuello uterino, con un zoom de salida lento que va descubriendo la forma del útero sobre fondo negro (4.2-5.7s). 6.0s: corte a la paramédica en plano medio (gafas negras, polo azul marino, cinturón táctico azul) sobre un fondo azul con la estrella de la vida y degradado rojo abajo. Gesticula con las manos abiertas. 9.0s: inserto de una mujer de espaldas con una mancha de sangre en un pantalón claro.

@@ -8,6 +8,12 @@ Explicador de 76 s sobre Uruguay hecho sobre un mapa satelital animado con stick
 - Duración: 76 s
 - Enlace: https://vm.tiktok.com/YGWntK7KK/
 
+## Medido (exacto)
+- Cortes: 0 (0 cada 10 s), primero a los None s, plano medio 76 s
+- Texto en pantalla: primero a los 0 s, 85% del vídeo; gancho: «Uruguay / uruguay | Uruguay / es | Uruguay / tranqui | legallizo | legalizo»
+- Habla: primera palabra a los 0 s, 3.16 palabras/s; 3 primeros s: «Uruguay es muy tranqui. Legalizó todo y se volvió»
+- Volumen: -7.1 LUFS, 0 silencios
+
 ## Gancho 0-5.6s · 6/10
 - Técnica: Afirmación exagerada y coloquial sobre un país ('legalizó todo') + superlativo
 - Se ve: 0.0-0.9s: mapa satelital girado (la cordillera abajo y el Atlántico a la derecha) con Uruguay resaltado en verde y etiqueta 'Uruguay'. 1.2-1.5s: zoom rápido hasta Uruguay en verde brillante con borde luminoso. 1.8-2.7s: sticker 3D de un documento con mazo de juez encima del país ('legalizó', 'todo'). 3.6-4.8s: emojis que cambian sobre el país (cara enamorada, sonriente, ojos abiertos, enamorada) en 'país más feliz de Sudamérica'.

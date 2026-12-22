@@ -8,6 +8,12 @@ Cuento de terror animado en 3D estilo Roblox, de 174 s, narrado en primera perso
 - Duración: 174 s
 - Enlace: https://vm.tiktok.com/YGWntK7mA/
 
+## Medido (exacto)
+- Cortes: 138 (7.93 cada 10 s), primero a los 0.63 s, plano medio 1.25 s
+- Texto en pantalla: primero a los 0 s, 100% del vídeo; gancho: «En este pueblo | todos son | ciegos | Menos yo | Por eso soy»
+- Habla: primera palabra a los 0 s, 4.84 palabras/s; 3 primeros s: «En este pueblo todos son ciegos, menos yo. Por eso soy el único»
+- Volumen: -15.2 LUFS, 0 silencios
+
 ## Gancho 0-4.7s · 8/10
 - Técnica: 'En [lugar] todos [X]. Menos yo.' + monstruo visible desde el fotograma 0
 - Se ve: 0.0-0.3s: el protagonista (traje rojo, sombrero rojo, lentes amarillos redondos) agarrado a una soga frente a una casa; detrás, en la puerta, ya se ve la cabeza gris llena de ojos del monstruo. 0.6-1.5s: plano del ayuntamiento con reloj y el monstruo, altísimo y delgado de traje oscuro, caminando junto a un vecino rubio con bastón blanco. 1.8-2.1s: corte a primer plano de la cara inexpresiva del protagonista en 'Menos yo'. 2.4-3.3s: plano bajo de bastones blancos y piernas. 3.6-4.5s: contrapicado del monstruo entero de pie en la calle ('un monstruo').

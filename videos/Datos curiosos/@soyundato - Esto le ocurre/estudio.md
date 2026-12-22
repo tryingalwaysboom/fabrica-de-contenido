@@ -5,14 +5,14 @@ Animación 3D de @soyundato que reinterpreta la mirada del perro mientras comes:
 - Formato: explicador científico de mascotas en segunda persona con animación 3D
 - Emoción: ternura y reconocimiento ('mi perro hace eso')
 - Disparadores: identificación, ternura, corrección de una creencia, validación científica
-- Duración: 58.0 s
+- Duración: 58 s
 - Enlace: https://vm.tiktok.com/YGWntK7Xm/
 
 ## Medido (exacto)
-- Cortes: 0 (0.0 cada 10 s), primero a los None s, plano medio 58.0 s
-- Texto en pantalla: primero a los 0.0 s, 95% del vídeo; gancho: «Cuandote | comer | ytu perro | te mira / REC | te mira asi, / REC»
-- Habla: primera palabra a los 0.0 s, 3.86 palabras/s; 3 primeros s: «Cuando te sientas a comer y tu perro te mira así,»
-- Volumen: -17.0 LUFS, 1 silencios
+- Cortes: 0 (0 cada 10 s), primero a los None s, plano medio 58 s
+- Texto en pantalla: primero a los 0 s, 95% del vídeo; gancho: «Cuandote | comer | ytu perro | te mira / REC | te mira asi, / REC»
+- Habla: primera palabra a los 0 s, 3.86 palabras/s; 3 primeros s: «Cuando te sientas a comer y tu perro te mira así,»
+- Volumen: -17 LUFS, 1 silencios
 
 ## Gancho 0-4.5s · 9/10
 - Técnica: escena cotidiana del espectador + corrección de lo que cree

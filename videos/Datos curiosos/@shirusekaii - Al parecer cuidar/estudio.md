@@ -8,6 +8,12 @@ Animación 3D que explica, como si fuera la guía de una tienda de mascotas, có
 - Duración: 138 s
 - Enlace: https://vm.tiktok.com/YGWaDdPxJ/
 
+## Medido (exacto)
+- Cortes: 3 (0.22 cada 10 s), primero a los 81.87 s, plano medio 34.5 s
+- Texto en pantalla: primero a los 0 s, 95% del vídeo; gancho: «le | humano | plato | croquetas | plato»
+- Habla: primera palabra a los 0 s, 3.58 palabras/s; 3 primeros s: «Si le das a tu humano un plato de croquetas y un plato de»
+- Volumen: -16.6 LUFS, 1 silencios
+
 ## Gancho 0-4.8s · 8/10
 - Técnica: Inversión de roles: el humano es la mascota
 - Se ve: Desde el fotograma 0, una mano gigante morada con manga naranja deja un cuenco de croquetas y otro de agua delante de un humano diminuto dentro de un terrario; a los 3,6 s la cámara se aleja y el humano queda solo entre los cuencos

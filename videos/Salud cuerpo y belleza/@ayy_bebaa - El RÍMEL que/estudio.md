@@ -8,6 +8,12 @@ Explicador animado de belleza (ilustración 2D de un ojo en primer plano, voz en
 - Duración: 60 s
 - Enlace: https://vm.tiktok.com/YGWntK7bb/
 
+## Medido (exacto)
+- Cortes: 6 (1 cada 10 s), primero a los 5.17 s, plano medio 8.57 s
+- Texto en pantalla: primero a los 0 s, 99% del vídeo; gancho: «EI rimel | El rimel que | El rimel que no se | corre | corre ni llorando | corre ni llorando es»
+- Habla: primera palabra a los 0 s, 3.16 palabras/s; 3 primeros s: «El rimel que no se te corre ni llorando es el que»
+- Volumen: -21.8 LUFS, 3 silencios
+
 ## Gancho 0-4.8s · 8/10
 - Técnica: Mito contrario con villano inesperado demostrado en imagen
 - Se ve: 0.0-1.2s: primer plano de un ojo ilustrado con iris ámbar; un cepillo de rímel negro pasa por las pestañas y las vuelve de marrón a negro. 1.5-2.7s: el plano se abre, caen lágrimas del ojo y el rímel no se corre. 3.0-4.8s: el ojo se cierra, entra un disco de algodón que frota y, al retirarse (4.5s), se lleva un mechón de pestañas negras pegadas; 4.8s primer plano del algodón con las pestañas arrancadas.

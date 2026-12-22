@@ -8,6 +8,12 @@ Fábula animada en Roblox de 115 s: en un pueblo donde solo hay niños, un bebé
 - Duración: 115 s
 - Enlace: https://vm.tiktok.com/YGWaDd5HC/
 
+## Medido (exacto)
+- Cortes: 62 (5.39 cada 10 s), primero a los 0.67 s, plano medio 1.83 s
+- Texto en pantalla: primero a los 0 s, 99% del vídeo; gancho: «En este pueblo | solo hay ninos | El chofer | del autobus | maneja parado»
+- Habla: primera palabra a los 0 s, 4.58 palabras/s; 3 primeros s: «En este pueblo, sólo hay niños. El chofer del autobús maneja parado»
+- Volumen: -15.1 LUFS, 0 silencios
+
 ## Gancho 0-4.0s · 7/10
 - Técnica: Premisa absurda colectiva ('En este pueblo solo hay [X]') visible en el fotograma 0
 - Se ve: 0.0-0.3s: un niño con gorra de chofer conduce un autobús escolar amarillo. 0.6-1.5s: plaza del pueblo con fuente y ayuntamiento, solo niños corriendo y jugando. 1.8-3.9s: el niño chofer de pie sobre el asiento para llegar al volante, riéndose.

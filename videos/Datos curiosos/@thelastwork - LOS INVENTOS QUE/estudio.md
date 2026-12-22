@@ -8,6 +8,12 @@ Lista narrada de 57 s con cuatro 'inventos antiguos que no llegaron a populariza
 - Duración: 57 s
 - Enlace: https://vm.tiktok.com/YGWntKcoV/
 
+## Medido (exacto)
+- Cortes: 4 (0.7 cada 10 s), primero a los 30.57 s, plano medio 11.4 s
+- Texto en pantalla: primero a los 0 s, 100% del vídeo; gancho: «INVENTOSANTIGUOS / @THELASTWORK | QUE NO LLEGARON / @THELASTWORK | QUENO LLEGARON / @THELASTWORK | APOPULARIZARSE. / @THELASTWORK»
+- Habla: primera palabra a los 0 s, 2.92 palabras/s; 3 primeros s: «Inventos antiguos que no llegaron a popularizarse,»
+- Volumen: -14.1 LUFS, 0 silencios
+
 ## Gancho 0-3.0s · 6/10
 - Técnica: Resultado absurdo adelantado + pantalla partida con vídeo satisfactorio
 - Se ve: 0.0-2.7s: metraje en blanco y negro de un hombre que camina leyendo el periódico hacia un coche antiguo con una plancha negra delante; la plancha lo recoge y queda tumbado dentro (2.1-2.7s), es decir, el invento más espectacular (el parachoques, que no se explica hasta 40.5s) se enseña funcionando en el primer segundo. Abajo, desde el fotograma 0, una mano corta con un cúter una pastilla de jabón verde-azul en cuadraditos que se desmoronan. En 3.0s, transición de zoom borroso giratorio.

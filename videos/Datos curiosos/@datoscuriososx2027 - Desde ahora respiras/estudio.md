@@ -8,6 +8,12 @@ Explicador animado de 74 s de @datoscuriososx2027 que le 'apaga el piloto autom�
 - Duración: 74 s
 - Enlace: https://vm.tiktok.com/YGWntK7gx/
 
+## Medido (exacto)
+- Cortes: 5 (0.68 cada 10 s), primero a los 22.77 s, plano medio 12.33 s
+- Texto en pantalla: primero a los 0 s, 100% del vídeo; gancho: «Datos Curiosos / Desde ahora, tu / ESPIRAR AUT | Datos Curiosos / RESPIRAR AUTO / Desde ahora, tu / LENGUA | Datos Curiosos / RESPIRAR AUTO / respiracion es / LENGUA / TRAGAR | Datos Curiosos / RESPIRAR AUTO / respiraci6n es / LENGUA / TRAGAR | Datos Curiosos / RESPIRAR MANUAL / PARPAD manual. / LENGUA / TRAGAR»
+- Habla: primera palabra a los 0 s, 3.41 palabras/s; 3 primeros s: «Desde ahora, tu respiración es manual,»
+- Volumen: -21.1 LUFS, 21 silencios
+
 ## Gancho 0-7.8s · 9/10
 - Técnica: Orden-maldición en segunda persona + interruptor AUTO→MANUAL
 - Se ve: 0.0-0.6s: pulmones animados sobre caja torácica, entra desde abajo un panel tipo app con las filas RESPIRAR, PARPADEAR, LENGUA, TRAGAR (todas en verde, AUTO). 0.9-2.1s: el interruptor de RESPIRAR, en verde a la izquierda. 2.4s: el interruptor salta a la derecha, se pone rojo y la etiqueta cambia a MANUAL con un destello rojo en toda la pantalla, sincronizado con la palabra 'manual.' en amarillo. Hasta 7.8s se queda en MANUAL mientras la tráquea 'sopla' aire.

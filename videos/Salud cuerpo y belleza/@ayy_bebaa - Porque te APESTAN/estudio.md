@@ -8,6 +8,12 @@ Explicador animado de 87 s en segunda persona en el que una chica dibujada (que 
 - Duración: 87 s
 - Enlace: https://vm.tiktok.com/YGWntK7Pp/
 
+## Medido (exacto)
+- Cortes: 0 (0 cada 10 s), primero a los None s, plano medio 87 s
+- Texto en pantalla: primero a los 0 s, 96% del vídeo; gancho: «Quitate | Quitate un arete | Quitate un arete y | Quitate un arete y / huelelo.»
+- Habla: primera palabra a los 0 s, 3.32 palabras/s; 3 primeros s: «Quítate un arete y huélelo.»
+- Volumen: -22 LUFS, 8 silencios
+
 ## Gancho 0-9.6s · 8/10
 - Técnica: Orden física al espectador + pregunta de asco cotidiano
 - Se ve: 0.0s primer plano de la chica tocándose el arete de perla; 0.3-0.6s zoom brusco al arete en macro con una masa de pasta blanca-amarilla pegada al palito y a la tuerquita dorada; 1.2-4.5s plano medio en el baño (azulejos verdes) oliendo el arete con una nube verde de olor, cierra los ojos y pone cara de asco y sorpresa; 6.3-9.3s macro del palito con la pasta, ondas verdes de olor y gotas de ducha cayendo sobre él.

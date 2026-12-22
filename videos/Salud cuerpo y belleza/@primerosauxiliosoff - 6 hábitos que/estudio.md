@@ -8,6 +8,12 @@ Lista de 177 s con 6 hábitos cotidianos que, según el vídeo, 'están alimenta
 - Duración: 177 s
 - Enlace: https://vm.tiktok.com/YGWntKvKm/
 
+## Medido (exacto)
+- Cortes: 21 (1.19 cada 10 s), primero a los 2.4 s, plano medio 8.05 s
+- Texto en pantalla: primero a los 0 s, 70% del vídeo; gancho: «RADAPORIA / 6 habitos que estan / alimentandoelcancer / y nadie te lo dijo | BENERADAPORIA / 6 habitos que estan / alimentandoelcancer / y nadie te lo dijo | IMAGEN / GENERADAPORIA / 6 habitos que estan / alimentando el cancer / y nadie te lo dijo | IMAGEN / GENERADAPORIA / 6 habitos que estan / alimentandoelcancer / y nadie te lo dijo | IMAGEN / GENERADAPORIA / 6 habitos que estan / alimentando el cancer / y nadie te lo dijo | EN / ERADAPORIA / 6 habitos que estan / alimentandoelcancer / y nadie te lo dijo»
+- Habla: primera palabra a los 0 s, 3.05 palabras/s; 3 primeros s: «Seis hábitos que están alimentando el cáncer y nadie»
+- Volumen: -15.8 LUFS, 2 silencios
+
 ## Gancho 0-10.2s · 8/10
 - Técnica: Titular de miedo + 'nadie te lo dijo' sobre hábitos propios visibles
 - Se ve: 0.0s: primer plano de un hombre poniéndose desodorante de barra en la axila; 0.9s aparece un círculo rojo sobre la axila. 2.4s: corte a la cocina, el mismo hombre saca un táper humeante del microondas; 3.6s: primer plano del táper con vapor y 4.2-4.8s la imagen se tiñe de rojo. 5.1s: corte al presentador de traje y corbata en un plató azul de noticiero, sonriendo y gesticulando.

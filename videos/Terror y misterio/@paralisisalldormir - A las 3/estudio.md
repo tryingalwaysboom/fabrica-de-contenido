@@ -8,6 +8,12 @@ Relato de terror animado en 3D low-poly y en segunda persona, de 108 s: a las 3 
 - Duración: 108 s
 - Enlace: https://vm.tiktok.com/YGWaDdyyU/
 
+## Medido (exacto)
+- Cortes: 0 (0 cada 10 s), primero a los None s, plano medio 108 s
+- Texto en pantalla: primero a los 0 s, 100% del vídeo; gancho: «A las / ALERTADE / EMERGENCIA / Alertaextrema·ahora / NOHAGAS / NINGUN / RUIDO / @RARALISISALDORMIR | A las tres de la / manana, / @PARALISISALDORMIR | @PARALISISALDORMIR | tu movil empieza / @PARALISISALDORMIR | tu movil empieza a / pitar / @PARALISISALDORMIR | todo / @PARALISISALDORMIR»
+- Habla: primera palabra a los 0 s, 3.79 palabras/s; 3 primeros s: «A las tres de la mañana, tu móvil empieza a apitar a todo volumen.»
+- Volumen: -21.2 LUFS, 1 silencios
+
 ## Gancho 0-10.2s · 8/10
 - Técnica: Paradoja en el fotograma 0: una alarma a todo volumen que ordena silencio
 - Se ve: 0.0s: primer plano de una pantalla de móvil roja con un triángulo de peligro: '03:00', 'ALERTA DE EMERGENCIA', 'Alerta extrema · ahora', 'NO HAGAS NINGÚN RUIDO', botón 'OK'. 0.3-5.1s: dormitorio a oscuras; el móvil sobre la mesilla emite anillos rojos concéntricos que se expanden por la habitación mientras alguien duerme en la cama. 5.4-9.0s: acercamiento a la alerta. 9.3-10.2s: una mano lo apaga de un manotazo.

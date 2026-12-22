@@ -8,6 +8,12 @@ Thriller animado en Roblox de 113 s: en un pueblo donde perdonar de verdad borra
 - Duración: 113 s
 - Enlace: https://vm.tiktok.com/YGWntKn54/
 
+## Medido (exacto)
+- Cortes: 92 (8.14 cada 10 s), primero a los 1.93 s, plano medio 1.22 s
+- Texto en pantalla: primero a los 0 s, 99% del vídeo; gancho: «En este pueblo | 0.0 / si perdonas | a alguien | HELADO / teolvidas | HELADO / que tehizo»
+- Habla: primera palabra a los 0 s, 5 palabras/s; 3 primeros s: «En este pueblo, si perdonas a alguien de verdad, te olvidas de lo que te hizo para»
+- Volumen: -15.1 LUFS, 0 silencios
+
 ## Gancho 0-5.4s · 7/10
 - Técnica: Regla mágica del mundo ('En este pueblo, si [acción], [consecuencia]') con metáfora visual (estrella que se lleva el recuerdo)
 - Se ve: 0.0-1.5s: heladería rosa con suelo de cuadros; una niña de jersey morado choca con un chico de gorra verde y hay un helado tirado en el suelo. 1.5-3.3s: sobre la cabeza del chico aparece una estrella dorada que se lleva una bola de helado en su estela; él sonríe. 3.6-4.5s: primer plano de la niña con mejillas rojas, boca en zigzag y gota de sudor (culpa).

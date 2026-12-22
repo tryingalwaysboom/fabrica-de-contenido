@@ -8,6 +8,12 @@ Explicador de 61 s, en animación 3D hiperrealista, de cómo es por dentro una o
 - Duración: 61 s
 - Enlace: https://vm.tiktok.com/YGWntKW52/
 
+## Medido (exacto)
+- Cortes: 8 (1.31 cada 10 s), primero a los 2.8 s, plano medio 6.78 s
+- Texto en pantalla: primero a los 0 s, 100% del vídeo; gancho: «Como / SAPIENS | operacion / SAPIENS | SAPIENS | con laser / SAPIENS | en realidad / SAPIENS»
+- Habla: primera palabra a los 0 s, 3.26 palabras/s; 3 primeros s: «¿Cómo es una operación de ojo con láser en realidad? Primero»
+- Volumen: -21 LUFS, 0 silencios
+
 ## Gancho 0-2.7s · 8/10
 - Técnica: Pregunta '¿Cómo es X en realidad?' + avance del momento más impactante
 - Se ve: 0.0-1.5s: primer plano lateral de un ojo verde-avellana sujeto con un separador metálico mientras un rayo láser azul recorre el borde de la córnea con un destello; 1.8-2.4s: corte a un plano más cercano en el que unas pinzas levantan una lámina transparente de la córnea (la 'tapita'). Lo más impactante del vídeo se enseña antes de explicarlo.

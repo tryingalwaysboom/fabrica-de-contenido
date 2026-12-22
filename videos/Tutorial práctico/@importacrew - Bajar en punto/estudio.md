@@ -8,6 +8,12 @@ Animación 2D estilo ilustración que desmonta el mito de bajar cuestas en punto
 - Duración: 62 s
 - Enlace: https://vm.tiktok.com/YGWntKWsC/
 
+## Medido (exacto)
+- Cortes: 4 (0.65 cada 10 s), primero a los 7.53 s, plano medio 12.4 s
+- Texto en pantalla: primero a los 0 s, 100% del vídeo; gancho: «@importacrew / Si bajas | @importacrew / Si bajas las cuestas | @importacrew / Si bajas las cuestas / en | @importacrew / muerto | @importacrew / muerto para ahorrar,»
+- Habla: primera palabra a los 0 s, 3.37 palabras/s; 3 primeros s: «Si bajas las cuestas en punto muerto para ahorrar, estás»
+- Volumen: -21.1 LUFS, 13 silencios
+
 ## Gancho 0-7.2s · 8/10
 - Técnica: Mito desmentido en segunda persona + doble consecuencia (dinero y peligro)
 - Se ve: Coche rojo bajando una cuesta con atardecer morado; a los 2,1s se vuelve transparente (rayos X) y muestra motor y depósito con chip '0,6 litros/hora'; a los 5,7-7,2s zoom a la rueda con el disco al rojo

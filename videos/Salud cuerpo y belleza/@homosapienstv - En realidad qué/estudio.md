@@ -8,6 +8,12 @@ Explicador de 60 s en animación 3D hiperrealista de @homosapienstv que responde
 - Duración: 60 s
 - Enlace: https://vm.tiktok.com/YGWntKWj6/
 
+## Medido (exacto)
+- Cortes: 15 (2.5 cada 10 s), primero a los 3.17 s, plano medio 3.75 s
+- Texto en pantalla: primero a los 0 s, 98% del vídeo; gancho: «Quéson / SAPIENS | laslaganas / SAPIENS | que aparecen / SAPIENS | entusojos / SAPIENS | despiertas? / PIENS | despiertas? / SAPIENS»
+- Habla: primera palabra a los 0 s, 3.52 palabras/s; 3 primeros s: «¿Qué son las lagañas que aparecen en tus ojos cuando despiertas?»
+- Volumen: -21 LUFS, 0 silencios
+
 ## Gancho 0-3.2s · 8/10
 - Técnica: Pregunta universal en segunda persona + raspado asqueroso-satisfactorio en el fotograma 0
 - Se ve: 0.0s: primer plano 3D del lagrimal de un ojo marrón abierto, con un montón de costras amarillentas y granulosas; una espátula metálica de dentista entra y las va raspando y levantando (0.0-3.0s), dejando caer migas por la mejilla. Fondo azul cielo, subtítulo blanco centrado.

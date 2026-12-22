@@ -8,6 +8,12 @@ Una mujer con uniforme oscuro y parche de México limpia una tumba en un panteó
 - Duración: 154 s
 - Enlace: https://vm.tiktok.com/YGWntKnpX/
 
+## Medido (exacto)
+- Cortes: 26 (1.69 cada 10 s), primero a los 5.01 s, plano medio 5.7 s
+- Texto en pantalla: primero a los 0 s, 70% del vídeo; gancho: «Fallecio de cancer / con un error que / muchas mujeres»
+- Habla: primera palabra a los 0 s, 2.54 palabras/s; 3 primeros s: «falleció de cáncer con un error que muchas mujeres»
+- Volumen: -14.8 LUFS, 2 silencios
+
 ## Gancho 0-4.5s (el texto del gancho sigue en pantalla hasta 10.8s) · 8/10
 - Técnica: Muerte evitable + 'error que muchas mujeres cometen' sobre una tumba
 - Se ve: Plano cenital de una tumba de cemento con una lápida en forma de libro abierto, a pleno sol; desde arriba a la izquierda una mano lanza agua con una cubeta roja (0.3-0.9s y 2.4-3.3s) que salpica sobre la losa. Al lado se ven una botella verde y bolsas negras. A los 5.1s corta a un plano abierto: la mujer de uniforme y gafas de sol camina por el panteón con un garrafón de agua y la cubeta roja.

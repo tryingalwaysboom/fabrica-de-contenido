@@ -8,6 +8,12 @@ Animación 3D de 49 s que muestra cómo los faros de algunos Mercedes proyectan 
 - Duración: 49 s
 - Enlace: https://vm.tiktok.com/YGWntKcnY/
 
+## Medido (exacto)
+- Cortes: 2 (0.41 cada 10 s), primero a los 29.88 s, plano medio 16.33 s
+- Texto en pantalla: primero a los 0 s, 100% del vídeo; gancho: «@importacrew / Sabias | @importacrew / Sabias que los faros | @importacrew / algunos | @importacrew / algunos Mercedes | @importacrew / algunos Mercedes / pueden | @importacrew / algunos Mercedes / pueden pintar»
+- Habla: primera palabra a los 0 s, 4.02 palabras/s; 3 primeros s: «¿Sabías que los faros de algunos Mercedes pueden pintar señales»
+- Volumen: -13.6 LUFS, 9 silencios
+
 ## Gancho 0-4.8s · 6/10
 - Técnica: '¿Sabías que...?' + demostración visual inmediata
 - Se ve: Fotograma 0: asfalto en primer plano con un trazo de luz blanca y unos faros que se acercan de frente en la noche; a los 0.9s primer plano del frontal del coche; a los 1.2-4.5s cámara detrás del coche mientras un triángulo de aviso con '!' aparece proyectado en el carril

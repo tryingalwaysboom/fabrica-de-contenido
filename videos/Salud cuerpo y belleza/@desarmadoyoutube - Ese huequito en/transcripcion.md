@@ -1,0 +1,68 @@
+# Audio
+Música: sonido original - Desarmado – Desarmado
+
+Descripción: Ese huequito en la cabeza de tu bebé NO es una falla 👶 Se llama fontanela: los huesos de su cráneo todavía no se unen. Así la cabeza cabe al nacer, y después el cerebro tiene espacio para crecer: en su primer año llega al doble (Knickmeyer et al., 2008). 🍼 Su mudanza, falla por falla: la panza → el cordón → el líquido amniótico → la salida → el primer respiro → el pecho de mamá → la leche → el pañal → la cuna. 🫁 Antes de nacer ya practica: mueve el pecho, le da hipo y se traga el líquido. 👶 La cabeza alargada es común en los partos vaginales. Por cesárea suele salir redonda. 🛏️ Para dormir: boca arriba, en un colchón firme y plano, sin almohadas, cobijas ni peluches, en el cuarto de sus papás (Academia Americana de Pediatría). 💧 Sin agua antes de los 6 meses y sin miel antes del año. ⚠️ Este video no reemplaza a su pediatra. Llévalo al médico si la fontanela se ve hundida o muy abultada, o si tiene fiebre de 38 °C o más antes de los 3 meses. ¿Tú ya sabías para qué sirve ese huequito? 👇 #bebe #reciennacido #mama  #embarazo #curiosidades
+
+- **0s** Si a tu bebé lo metes en una bolsa de agua tibia, dentro de una panza, ya tiene casa.
+- **4.9s** Pero ahí adentro no hay aire, y sus pulmones están llenos de líquido.
+- **9s** Así que lo conectas con una manguera a la placenta.
+- **11.6s** Por ahí le llegan el oxígeno y la comida, desde la sangre de su mamá.
+- **15.3s** Ese es el cordón.
+- **16.7s** Y como todavía no respira, practica.
+- **19.2s** Mueve el pecho como si respirara, le da hipo, se trague el agua,
+- **23.1s** la hace pipí y se la vuelve a tragar.
+- **25.4s** Es su piscina, su vaso y su baño, todo en uno.
+- **28.5s** Ese es el líquido amniótico.
+- **30.8s** Ahora sí, tiene todo.
+- **32.7s** Hasta que pasan nueve meses y ya no cabe ni doblado.
+- **35.8s** Toca mudarse, y la salida es muy angosta.
+- **38.9s** Pero los huesos de su cabeza todavía no están pegados.
+- **41.7s** Así que se encima un poquito y pasan.
+- **44.2s** Sale con la cabeza en forma de cono, y arriba trae un huequito blandito.
+- **48.3s** El cono se le quita en unos días.
+- **50.2s** El huequito, no.
+- **51.8s** Afuera ya no hay agua, y le van a cortar la manguera.
+- **54.4s** Le toca respirar solo, con unos pulmones que nunca han probado el aire.
+- **59s** Siente el frío, y en unos 10 segundos jala aire por primera vez.
+- **63.3s** Los pulmones se inflan, y su cuerpo absorbe el líquido que quedaba.
+- **67.1s** Hasta en su corazón se empieza a cerrar una puertita que ya no necesita.
+- **70.8s** Y llora con todas sus fuerzas.
+- **73.1s** Ese es su primer respiro.
+- **75.2s** Lo malo es que viene de un lugar a 37 grados.
+- **78.3s** Sale empapado y casi no sabe temblar.
+- **81.1s** Así que lo secas y lo acuestas en el pecho de su mamá.
+- **83.7s** Con una cobija encima.
+- **85.2s** Y se calma, porque esa voz ya la conoce.
+- **88.2s** La oía desde adentro.
+- **89.7s** A las 2 horas quiere leche.
+- **91.3s** Y 2 horas después, otra vez.
+- **93.3s** También de madrugada.
+- **94.6s** Es que su estómago es muy chiquito.
+- **96.5s** Y por ahora solo le toca leche.
+- **98.4s** Nada de agua y nada de miel.
+- **100.6s** Luego le revisas el pañal.
+- **102.3s** Y hay una popó negra y pegajosa, como alquitrán.
+- **105.4s** Tranquilo, son las obras de su casa anterior.
+- **108s** Lo que se trago allá adentro.
+- **109.5s** En la noche le armas una cama preciosa.
+- **111.7s** Con almohada, cobija y 12 peluches.
+- **114.8s** Y todo eso le estorba.
+- **116.5s** Porque todavía no sabe quitarse nada de la cara.
+- **119.2s** Así que sacas todo, hasta el oso.
+- **121.4s** Queda un colchón firme y plano.
+- **123.5s** Y él boca arriba, junto a tu cama.
+- **125.7s** Esa es la cuna.
+- **127.1s** Por fin duerme.
+- **128.5s** Y el huequito de su cabeza.
+- **130.3s** Ahí sigue.
+- **131.1s** Parece que alguien la dejó sin terminar.
+- **133.2s** Es que su cerebro crece tan rápido que en un año llega al doble.
+- **137s** Y con el cráneo ya cerrado no tendría espacio.
+- **139.5s** Por eso se cierra poco a poco.
+- **141.2s** Y puede tardar un año y medio.
+- **143.6s** Si lo ves latir, tranquilo.
+- **145.4s** Es su corazón.
+- **146.4s** Si lo ves hundido o muy abultado, llévalo al médico.
+- **149.5s** Ese huequito no es una falla.
+- **151.6s** Es la casa de su cerebro, que todavía está en construcción.
+- **155.2s** Y así, falla por falla, tu bebé ya llegó al mundo.

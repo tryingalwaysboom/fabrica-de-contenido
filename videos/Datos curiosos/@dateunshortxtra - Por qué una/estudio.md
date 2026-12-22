@@ -8,6 +8,12 @@ Explicación animada en 2D de los 34 casos documentados en 20 años en que una o
 - Duración: 115 s
 - Enlace: https://vm.tiktok.com/YGWaDdffv/
 
+## Medido (exacto)
+- Cortes: 13 (1.13 cada 10 s), primero a los 20.48 s, plano medio 8.21 s
+- Texto en pantalla: primero a los 0 s, 100% del vídeo; gancho: «POR QUE / Short Date' | POR QUEUNA / ORCA / Daté | POR QUE UNA / ORCA SALVAJE / Date / Short | NADARIA / Short | NADARIA HASTA / TU / Short | NADARiA HASTA / TUBOTEPARA / Date»
+- Habla: primera palabra a los 0 s, 3.67 palabras/s; 3 primeros s: «¿Por qué una orca salvaje nadaría hasta tu bote para dejarte»
+- Volumen: -20.8 LUFS, 0 silencios
+
 ## Gancho 0-10.7s · 8/10
 - Técnica: Pregunta '¿por qué…?' en segunda persona con imagen imposible
 - Se ve: Orca en primer plano con una foca en la boca bajo un bote rojo con un hombre con chaleco; a los 4.2s la foca aparece flotando junto al bote y a los 8.1s una línea punteada une el ojo de la orca con el hombre ('MIRÁNDOTE').

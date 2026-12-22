@@ -8,6 +8,12 @@ Cuento de terror animado en 3D estilo Roblox, de 162 s: en un pueblo donde 'uno 
 - Duración: 162 s
 - Enlace: https://vm.tiktok.com/YGWntK3Jo/
 
+## Medido (exacto)
+- Cortes: 117 (7.22 cada 10 s), primero a los 1.17 s, plano medio 1.37 s
+- Texto en pantalla: primero a los 0.5 s, 99% del vídeo; gancho: «En este pueblo | uno de nosotros | no es humano | Cada noche»
+- Habla: primera palabra a los 0 s, 4.64 palabras/s; 3 primeros s: «En este pueblo, uno de nosotros no es humano. Cada noche eso»
+- Volumen: -15.2 LUFS, 0 silencios
+
 ## Gancho 0-4.1s · 8/10
 - Técnica: Regla de pueblo + '¿quién de nosotros es el monstruo?' con el culpable a la vista
 - Se ve: 0.0-0.9s: una criatura negra y brillante hecha de bolas (como un globo deforme) entre vecinos de Roblox en una calle; Gelo, de traje rojo, sombrero rojo y gafas amarillas, levanta los brazos detrás. Corte a 1.2-2.1s: primer plano de Gelo, sonriente, rodeado de vecinos, justo cuando se dice 'uno de nosotros no es humano'. 2.4-3.9s: travelling por una calle nocturna vacía ('Cada noche eso se lleva a alguien').

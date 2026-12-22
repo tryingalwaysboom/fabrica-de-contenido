@@ -8,6 +8,12 @@ Tutorial animado en segunda persona que enseña a hacer un tríptico escolar bon
 - Duración: 65 s
 - Enlace: https://vm.tiktok.com/YGWntK7hf/
 
+## Medido (exacto)
+- Cortes: 22 (3.38 cada 10 s), primero a los 0.87 s, plano medio 2.83 s
+- Texto en pantalla: primero a los 0.5 s, 98% del vídeo; gancho: «Te dejan detarea | TAREA: / Un TRiPTICO / aloondra_tejedaa / un triptico, | TAREA: / Un TRiPTICO / @aioondra_tejedaa / un triptico, | seiqop / eiedda | ondrdtejedao»
+- Habla: primera palabra a los 0 s, 3.13 palabras/s; 3 primeros s: «Te dejan de tarea un triptico. Doblas tu hoja en tres»
+- Volumen: -19 LUFS, 0 silencios
+
 ## Gancho 0-6s · 7/10
 - Técnica: Error común reconocible + 'te pasa a ti' en segunda persona
 - Se ve: 0.0-0.6s: aula animada con dos alumnas de cara sorprendida y una hoja volando; 0.9-1.8s: la maestra sonriente con la mano levantada delante de una pizarra con 'TAREA: un TRÍPTICO'; 2.1-4.5s: vista cenital de una hoja que se dobla en tres y el último pliegue queda torcido, resaltado en rosa con línea discontinua; 4.8-5.7s: una niña con la hoja torcida en la mano y cara de susto, la otra se ríe con lágrimas.

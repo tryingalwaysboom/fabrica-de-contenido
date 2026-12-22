@@ -8,6 +8,12 @@ Cuento fantástico animado en 3D estilo Roblox, de 137 s: en un pueblo donde 'cu
 - Duración: 137 s
 - Enlace: https://vm.tiktok.com/YGWntKnnr/
 
+## Medido (exacto)
+- Cortes: 71 (5.18 cada 10 s), primero a los 1.43 s, plano medio 1.9 s
+- Texto en pantalla: primero a los 0 s, 100% del vídeo; gancho: «En este pueblo | cuando | te mueres | te conviertes | que te mato»
+- Habla: primera palabra a los 0 s, 5.03 palabras/s; 3 primeros s: «En este pueblo, cuando te mueres te conviertes en lo que te mató y yo soy»
+- Volumen: -15.2 LUFS, 0 silencios
+
 ## Gancho 0-4.8s · 7/10
 - Técnica: Regla del mundo + 'yo soy la excepción'
 - Se ve: 0.0-1.2s: Gelo (traje rojo, sombrero rojo, gafas amarillas) en el paseo junto al lago; un horno de pan al fondo y un chico azul que bucea en el agua. 1.5-2.4s: primer plano de un chico de piel azul con branquias rosas que sonríe asomado al borde del muelle. 2.7-3.9s: Gelo en un pantalán, junto a un cartel 'NO PASAR'. 4.2-4.8s: Gelo camina de espaldas por el pantalán hacia las boyas.

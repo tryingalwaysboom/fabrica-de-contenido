@@ -8,6 +8,12 @@ Parodia animada en 3D de Peppa Pig con doblaje en jerga mexicana: Papá Cerdo, c
 - Duración: 96 s
 - Enlace: https://vm.tiktok.com/YGWntKvHV/
 
+## Medido (exacto)
+- Cortes: 15 (1.56 cada 10 s), primero a los 9.78 s, plano medio 6 s
+- Texto en pantalla: primero a los 0 s, 100% del vídeo; gancho: «Cerdos / Perdidos | Cerdos / Perdidos / culeros | cerdos / Perdidos / La | Cerdos / Perdidos / derecha | cerdos / Perdidos / tuya | Cerdos / Perdidos / George»
+- Habla: primera palabra a los 0 s, 3.68 palabras/s; 3 primeros s: «A ver culeros, la mitad derecha es tuya George y»
+- Volumen: -17.6 LUFS, 5 silencios
+
 ## Gancho 0-9.7s · 7/10
 - Técnica: Personaje infantil icónico + voz adulta malhablada + premisa de reto con plazo
 - Se ve: Plano general fijo: Papá Cerdo en versión casi realista (traje negro, corbata, gafas redondas, cuerpo humano) entre Peppa y George sobre una tierra agrietada y seca con una grieta que la parte por la mitad. Señala a George (1.2-2.7s) y luego a Peppa (3.0-4.5s) con la mano mientras habla.

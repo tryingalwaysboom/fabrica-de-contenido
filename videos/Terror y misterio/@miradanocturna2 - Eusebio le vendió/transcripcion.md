@@ -1,0 +1,55 @@
+# Audio
+Música: sonido original – Mirada Nocturna
+
+Descripción: Eusebio le vendió su alma al diablo por una mula cargada de monedas pero la saca más grande tocó desde adentro. #historiasdeterror #miedo  #parati #creepy #rancho 
+
+- **0s** Dicen que al diablo se le puede comprar una fortuna, pero jamás se le puede devolver.
+- **6.6s** En la comarca de Sangregorio todos conocen la regla del Cruce de Caminos.
+- **11.6s** Si llegas de noche, jamás te sientes sobre la piedra del trato.
+- **16.6s** Eusebio Rangel nunca escuchó esa regla con atención.
+- **20.6s** Lo que sí escuchaba todos los días era la voz de su vecino laureano,
+- **25.1s** que presumía su granero lleno, su rancho grande y sus pozos de agua clara.
+- **30.7s** Cada vez que laureano pasaba frente a la cerca, Eusebio sentía un hueco en el estómago,
+- **36.1s** como si le hubieran robado algo.
+- **38.6s** Ese año el maíz se secó otra vez.
+- **42.1s** Las matas quedaron amarillas y las mazorcas vacías.
+- **46.6s** Eusebio se quedó mirando el campo perdido hasta que el sol se hundió detrás de las lomas.
+- **52.1s** Josefina, su mujer, lo vio salir de la casa sin decir nada.
+- **56.9s** Sabía que su marido caminaba cuando estaba derrotado.
+- **60.7s** No vayas al cruce, le dijo desde la puerta.
+- **64.2s** Esa piedra tiene dueño.
+- **66.7s** Eusebio no contestó.
+- **68.8s** Caminó por el camino de tierra con los puños cerrados.
+- **72.6s** El cruce estaba vacío.
+- **74.8s** Sólo había una piedra grande, lisa, con las orillas gastadas por las manos de muchos hombres.
+- **81.8s** Eusebio se sentó sobre ella sin pensarlo.
+- **85s** Daría mi alma por dejar de ser pobre, dijo en voz alta.
+- **89.6s** ¿Y cuánto crees que vale?
+- **91.6s** La voz venía del otro lado de la piedra, donde un momento antes no había nadie.
+- **97.1s** Un hombre de traje oscuro estaba sentado con las piernas cruzadas.
+- **101.4s** Sus zapatos brillaban como si acabaran de salir de la caja.
+- **105.3s** Sus manos eran tan finas que parecían de otro cuerpo.
+- **109.4s** Depende de lo que usted me pueda dar, respondió Eusebio con el corazón golpeándole el pecho.
+- **115.4s** Siete años de riqueza, todo lo que siempre es dar a fruto.
+- **119.8s** Tus animales se multiplicarán, el dinero llegará sin que lo pidas.
+- **124.8s** Sacó un libro de tapa negra, las hojas olían a tierra mojada.
+- **129.7s** Al terminar los siete años vendré por lo que me pertenece.
+- **133.3s** No habrá prórroga ni devolución.
+- **136.2s** Eusebio pensó en el granero de Laureano, en su rancho y en las noches de hambre.
+- **141.8s** Asintió.
+- **143.2s** El visitante le hizo poner el pulgar sobre una página.
+- **146.6s** La tinta salió oscura, casi roja.
+- **150.2s** Hay una condición, dijo, cerrando el libro.
+- **153.6s** Si alguien demuestra que vengo a cobrar algo que no me pertenece,
+- **157.7s** pierdo mi derecho sobre ti.
+- **160s** Eusebio no le prestó atención.
+- **162.2s** Ya estaba viendo su fortuna.
+- **164.6s** Cuando llegó a su casa, había una mula desconocida amarrada en el patio.
+- **169.3s** Sobre el lomo llevaba dos sacas grandes, llenas de monedas.
+- **173.9s** Las monedas sonaban como lluvias sobre el techo de lámina.
+- **177.5s** Josefina salió de la cocina con la lámpara en alto.
+- **180.4s** ¿De dónde sacaste eso?
+- **182.4s** Eusebio no contestó.
+- **184.4s** Miraba la saca más grande.
+- **186.8s** Estaba quieta, pero por dentro alguien tocó la tela tres veces.
+- **192s** Despacio como pidiendo salud.

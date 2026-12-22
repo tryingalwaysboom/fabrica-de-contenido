@@ -1,0 +1,84 @@
+# Audio
+Música: sonido original - Empty – Empty
+
+Descripción: Lo que de verdad escondía el Área 51, según documentos de la propia CIA 🛸 #latinosenusa #curiosidadesenespañol #historiasreales #area51 #truestory
+
+- **0s** ¿Sabías que durante casi 60 años Estados Unidos negó que existiera el área 51?
+- **4.6s** Una base en mitad del desierto, con guardias armados y letreros que avisan que pueden disparar.
+- **8.9s** Todo el mundo creía que ahí escondían extraterrestres.
+- **11.3s** La verdad, es todavía más interesante.
+- **13.3s** Todo empezó en 1955, en plena guerra fría.
+- **16.5s** Estados Unidos no sabía qué tenía la unión soviética detrás de sus fronteras.
+- **20.1s** ¿Cuántas bombas? ¿Cuántos aviones? ¿Dónde?
+- **22.5s** Y todavía no existían los satélites espía.
+- **24.4s** Así que la CIA encargó algo nuevo.
+- **26.2s** Un avión espía que volara tan alto que nadie lo pudiera alcanzar.
+- **29.3s** Se llamó IUTU, volaba a 21 kilómetros de altura, más del doble que un avión de pasajeros.
+- **34.2s** Pero un avión así no se podía probar en cualquier aeropuerto.
+- **36.6s** Necesitaban un lugar escondido, lejos de todo, donde nadie mirara.
+- **40.2s** En abril de 1955, un piloto de Lockheed llevó en avioneta el ingeniero Kelly Johnson sobre el desierto de Nevada.
+- **46.2s** Y desde el aire, vieron un lago seco, blanco y plano como una mesa.
+- **49.9s** Grum Lake, era perfecto.
+- **51.7s** Una pista natural, rodeada de montañas a 130 kilómetros de Las Vegas.
+- **55.6s** Además, estaba junto al campo donde Estados Unidos probaba bombas atómicas.
+- **59.3s** Nadie se acercaba ahí.
+- **60.5s** En los mapas del gobierno, ese pedazo de desierto tenía un número, 51.
+- **64.4s** Para convencer a los trabajadores de ir a vivir ahí, Kelly Johnson le puso un nombre, rancho paraíso.
+- **68.9s** Él mismo admitió después que fue una trampa.
+- **70.8s** No había nada más que polvo, calor y unas barracas.
+- **73.6s** En unos meses construyeron la pista, los hangares y las casas.
+- **76.6s** Y en agosto de 1955, el IUTU despegó por primera vez.
+- **80.7s** Y entonces empezó algo que nadie esperaba.
+- **83.2s** Pilotos de aerolíneas comenzaron a reportar algo extraño en el cielo.
+- **86.4s** Un objeto plateado, muy por encima de ellos.
+- **88.7s** A una altura imposible.
+- **90s** Al atardecer, cuando abajo ya estaba oscuro, el sol seguía brillando en sus alas.
+- **94s** Desde abajo, parecía una luz flotando sola en el cielo.
+- **96.8s** Llovieron los reportes de ovnis.
+- **98.5s** La Fuerza Aérea los investigaba y sabía perfectamente qué eran, pero no lo podía decir.
+- **102.6s** Así que respondía que eran fenómenos naturales o cristales de hielo.
+- **106.1s** Años después, la propia CIA reconoció que más de la mitad de los reportes de ovnis de esa época eran sus aviones espía.
+- **111.8s** El misterio que hizo famosa al área 51, nació de sus propios secretos.
+- **115.9s** En 1960, la Unión Soviética derribó un IUTU sobre su territorio.
+- **119.7s** Su piloto, Francis Gary Powers, cayó prisionero.
+- **122.2s** Estados Unidos necesitaba algo más rápido.
+- **124.6s** Y en el área 51 nació el A-12, un avión negro, más rápido que una bala de rifle.
+- **129.5s** A tres veces la velocidad del sonido, su piel se calentaba tanto que el aluminio no aguantaba.
+- **134s** Tenía que ser de titanio.
+- **135.2s** Y el país que más titanio tenía era la Unión Soviética.
+- **137.9s** Según cuentan, la CIA creó empresas falsas en otros países y se lo compró a su propio enemigo.
+- **142.6s** Los soviéticos vendieron el metal del avión que los iba a espiar.
+- **145.3s** El área 51 guardaba otro secreto, aviones del enemigo.
+- **148.5s** En 1968 llegó un casa soviético, un MiG-21, que había escapado a Israel.
+- **153s** Los pilotos estadounidenses volaban contra él para aprender a vencerlo.
+- **156.2s** Después llegaron los aviones invisibles al radar.
+- **158.6s** Con forma de diamante, volaban de noche, cuando no pasaban satélites soviéticos por encima.
+- **162.6s** Y de día se escondían en los hangares.
+- **164.4s** Mientras tanto, oficialmente, el área 51 no existía.
+- **167.7s** En los mapas oficiales, ese pedazo de desierto aparecía vacío.
+- **170.8s** Los trabajadores salían cada mañana de Las Vegas en aviones blancos sin nombre, con una franja roja.
+- **175.3s** Ni a su familia le podían decir dónde trabajaban.
+- **177.5s** En los cerros, guardias vestidos de camuflaje vigilaban desde camionetas blancas.
+- **181.1s** Y los letreros lo decían claro.
+- **182.6s** Prohibido pasar, se autoriza el uso de fuerza letal.
+- **185.2s** En 1989, un hombre llamado Bob Lazar salió en la televisión de Las Vegas, con la cara oculta.
+- **190.3s** Dijo que había trabajado en una base escondida junto al área 51, estudiando naves extraterrestres.
+- **195.1s** Nunca pudo probarlo, y muchos de sus datos no cuadraron.
+- **197.6s** Pero desde ese día, todo el mundo quiso ir a ver.
+- **200s** Y la carretera que pasa cerca se rebautizó como la carretera extraterrestre.
+- **203.8s** En 1994, unos trabajadores demandaron al gobierno.
+- **206.9s** Decían que en la base quemaban basura tóxica en fosas abiertas.
+- **209.9s** Para no revelar nada en el juicio, el presidente Clinton firmó una orden especial que mantenía la base en secreto.
+- **214.8s** Y cada año la volvía a firmar.
+- **216.4s** Hasta que en agosto de 2013, por una petición de documentos, la CIA publicó la historia de sus aviones espía.
+- **221.6s** Más de 400 páginas.
+- **223.4s** Y ahí, por primera vez, un documento oficial escribió su nombre, área 51.
+- **227.8s** Casi 60 años después de abrirla, sin extraterrestres, sin naves, solo aviones espía.
+- **232.8s** En 2019, más de 2 millones de personas se apuntaron en Facebook para saltar la base.
+- **237.3s** ¡No pueden detenernos a todos! decían.
+- **239.4s** Llegó el día, y frente a la reja se presentaron unas 75 personas.
+- **243.2s** Hoy el área 51 sigue ahí y sigue creciendo.
+- **245.8s** Nadie sabe qué se prueba ahí ahora.
+- **247.6s** Lo que sí sabemos es que, cuando la gente miraba al cielo buscando extraterrestres,
+- **251.5s** en realidad estaba viendo los secretos de la Guerra Fría.
+- **254s** ¿Y quién sabe qué estaremos viendo hoy?

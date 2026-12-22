@@ -1,0 +1,92 @@
+# Audio
+Música: sonido original – Empty
+
+Descripción: Esperó 23 años por los brazos de otra persona y hoy sigue peleando por no perderlos #armtransplant #truestory #latinosenusa #historiasreales 
+
+- **0s** A este hombre le pusieron los dos brazos de otra persona, desde los hombros. Nadie en el
+- **4.1s** mundo lo había logrado antes. Esperó 23 años y la llamada llegó justo el aniversario de
+- **9s** su accidente, pero lo que le está pasando ahora casi nadie lo sabe.
+- **12.2s** Se llama Felix y es de Islandia. En enero de 1998 tiene 26 años. Es electricista
+- **17.8s** y tiene dos hijas, una de cuatro años y una bebé de tres meses.
+- **21.4s** Ese día sube reparar una línea de alta tensión, la que tenía que arreglar está
+- **24.7s** apagada, pero estira la mano y toca otra que no lo está. 11 mil voltios le atraviesan
+- **29.4s** los brazos, cae ocho metros, se rompe la espalda y el cuello y sus brazos se prenden en llamas.
+- **34.4s** Lo duermen en el hospital y pasan tres meses. Cuando despierta ya no tiene brazos y le hacen
+- **39.4s** cincuenta y cuatro operaciones. Lo que sigue es casi peor, no puede abrazar a sus hijas,
+- **43.9s** no puede rascarse la cara ni llevarse un vaso a la boca. Cuando pierdes las manos no tocas
+- **48.4s** nada y nadie te toca, contaría después. Es como vivir en una burbuja. Su relación
+- **52.6s** se termina y para no sentir nada se hunde en las adicciones, hasta que necesita un hígado
+- **57.1s** nuevo para seguir vivo, pero por su adicción no se lo pueden poner, así que lo deja todo
+- **61.3s** y por fin recibe ese hígado. Acuérdate de ese hígado, porque años después le va a cambiar
+- **66s** la vida. Aprende a manejar con los pies, a rascarse frotando la cara y a beber con popote
+- **70.4s** y mientras busca una salida. El mismo año de su accidente, un doctor
+- **73.8s** en Francia hace el primer transplante de mano exitoso. Félix lo ve en las noticias,
+- **78.1s** pero no habla francés. En 2001 le escribe a un equipo de Estados Unidos que también
+- **81.7s** transplanta manos y le dicen que no, porque los nervios crecen un milímetro
+- **85.5s** al día. De la muñeca a los dedos llegan, pero del hombro a la mano tardarían tanto que
+- **90s** los músculos ya no servirían. Pasan seis años. Hasta que en 2007 prende la tele y ve a ese
+- **95.1s** mismo doctor francés de visita en Islandia. Félix no tiene su número, así que llama
+- **99.2s** a todos los hoteles de la ciudad uno por uno, hasta que lo encuentra. Y el doctor
+- **102.8s** Du Bernard le dice lo que nadie le había dicho. No sé si es posible. No fue un
+- **106.8s** sí, pero tampoco un no. Y con eso, Félix aguantó años.
+- **110.6s** Primero tiene que traducir todo su expediente al francés. Los traductores cobran una
+- **114s** fortuna y el gobierno le dice que eso no le toca. Entonces alguien le recuerda que la
+- **118.2s** expresidenta de Islandia fue maestra de francés y Félix va y le toca la puerta.
+- **122.4s** Ella lo conecta con un médico francés y el expediente por fin sale del país. En
+- **126.6s** 2011 lo llaman a Francia para hacerle pruebas y los viajes lo llenan de deudas.
+- **130.6s** Así que hacen una colecta y Félix corre 10 kilómetros en el maratón de
+- **134.2s** Reykjavík sin brazos con unas 200 personas a su lado y llega la respuesta.
+- **138.6s** Estamos listos para intentarlo sin promesas porque nadie sabía si los
+- **142.4s** nervios iban a crecer y si fallaba el plan B era usar un músculo de su espalda para
+- **146.3s** que al menos pudiera doblar un codo, pero había un problema enorme. Para no
+- **149.7s** rechazar unos brazos ajenos tendría que tomar de por vida unas pastillas que le
+- **153.1s** bajan las defensas y eso no se le receta a la ligera a alguien cuya vida no corre
+- **157.1s** peligro, excepto que Félix ya las estaba tomando por el hígado. El
+- **160.7s** trasplante que casi no le dan era justo lo que le habría la puerta. Se muda
+- **164.3s** a León en Francia y le dicen que falta poco. Su mamá se va con él para
+- **167.6s** cuidarlo y sus papás pasan ocho años separados por esto, pero esa
+- **170.8s** operación nunca se había hecho y Francia tiene que reescribir sus reglas. Cada
+- **174.5s** cambio seis meses de revisión hasta tienen que construir una mesa de
+- **177.6s** operaciones especial. Hasta 2016 no entra en la lista y empieza a la espera con el
+- **182.2s** teléfono siempre encima. No se va de vacaciones ni se aleja de la ciudad,
+- **185.5s** solo seis semanas al año lo sacan de la lista para que sus doctores puedan
+- **188.7s** descansar. En esos años conoce a Silvia, una maestra de yoga y se casa
+- **192.2s** con ella y ella le dice algo que nadie esperaba que a él no le faltaba
+- **195.7s** nada. Un día el teléfono suena, encontraron un donante y al rato otra
+- **199.7s** llamada. La familia dijo que no, porque en Francia para donar un brazo hay que pedirle
+- **203.2s** permiso a la familia en el peor día de su vida. Le pasa al menos tres veces.
+- **207s** Es la diferencia entre estar vivo y tener una vida, decía él. Hasta una noche de
+- **211.1s** enero de 2021 suena otra vez a las nueve y a la mañana siguiente le confirman
+- **215.4s** que sí. Es 12 de enero, 23 años exactos desde su accidente. Al día siguiente
+- **219.9s** 50 personas de cinco hospitales se preparan para operarlo. Cuatro
+- **223.5s** equipos de cirujanos trabajan para que los brazos pasen el menor tiempo
+- **226.5s** posible fuera de un cuerpo. Unen huesos, músculos, tendones, venas, nervios y piel.
+- **231.7s** De un lado fijan el hueso nuevo al pedacito que le quedaba de apenas nueve
+- **235.3s** centímetros. Del otro le reconstruyen el hombro. 15 horas después, Félix tiene
+- **239.6s** brazos otra vez. Días después, ya despierto, suelta una frase.
+- **243.4s** Me gustan mis manos, pero todavía no las puede mover.
+- **246.3s** Y ahí empieza lo más duro, siete meses de un dolor casi insoportable,
+- **250.5s** porque los nervios van creciendo y le duele cada milímetro.
+- **253.4s** Le habían dicho que las manos, si acaso, tardarían dos años.
+- **256.6s** A los cinco meses ya mueve el bíceps. A los nueve meses siente sus manos.
+- **260.7s** Aprende a vestirse solo, a lavarse los dientes, a comer contenedor y hasta puede
+- **264.9s** usar reloj. Y por fin hace lo que llevaba 23 años esperando.
+- **268.7s** Abraza a sus hijas y carga a sus nietos, a los que nunca había podido cargar.
+- **272.7s** Tengo un hígado danés y brazos franceses. Bromea.
+- **275.4s** Soy un Frankenstein moderno.
+- **276.9s** Su papá alcanzó a verlo con brazos antes de morir.
+- **279.3s** Y en 2024 hasta se lanzó a la presidencia de Islandia.
+- **282.4s** Hoy le escriben desde todos los continentes personas que perdieron un brazo,
+- **285.6s** porque él sabe lo que puede hacer una sola respuesta de un doctor que no dijo
+- **289.4s** que no. Pero la historia no terminó ahí. En 2023 tuvo un primer susto.
+- **293.2s** Se le hinchó alrededor de las uñas, se le cayeron y necesitó una dosis
+- **296.9s** enorme de medicina para que su cuerpo no rechazara los brazos.
+- **300.1s** Este verano le encontraron cáncer en la nariz y lo operaron en agosto.
+- **303.3s** Y hace unas semanas contó algo más. Sus brazos están mostrando señales de
+- **307s** rechazo. Él cree que el tratamiento, los análisis y tantas agujas pudieron
+- **311s** provocarlo. Justo lo que esas pastillas llevaban años evitando.
+- **314.4s** Ya está en tratamiento y lo contó con humor. Dijo que ya no es él quien rechaza
+- **317.9s** los brazos. Son los brazos los que lo rechazan a él.
+- **320.6s** Ese día celebraba 19 años sin recaer.
+- **323.2s** El hombre que esperó 23 años por unos brazos hoy sigue peleando por no perderlos.
+- **327.8s** Y terminó su vídeo diciendo son días felices.

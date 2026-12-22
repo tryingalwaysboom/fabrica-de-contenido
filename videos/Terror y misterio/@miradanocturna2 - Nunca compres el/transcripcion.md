@@ -1,0 +1,61 @@
+# Audio
+Música: sonido original – Mirada Nocturna
+
+Descripción: Nunca compres el animal que un forastero vende demasiado barato en la subasta de ganado. #historiasdeterror #miedo  #parati #creepy #rancho 
+
+- **0s** Nunca compres el animal que un porastero vende demasiado barato en la subasta de ganado,
+- **5.8s** porque si te lo vende por nada, es que el pago viene después.
+- **11.1s** Ese año, el rancho de Don Anselmo estaba en las últimas. La sequía había secado
+- **16.6s** los bebederos, el ganado estaba flaco y el granero casi vacío.
+- **21.9s** Por eso, cuando Mateo y su hermano menor, Diego, fueron a la subasta de ganado del
+- **26.8s** otro lado de la frontera, en Texas, llevaban instrucciones claras de su abuelo.
+- **31.8s** Vender dos becerros y no comprar nada. La subasta se hacía en un galerón de lámina,
+- **38.8s** lleno de polvo, olora estiércol y gritos del subastador.
+- **42.9s** Vendieron los becerros a mal precio. Ya se iban cuando un hombre los detuvo en la salida.
+- **49.5s** Era alto, de traje negro y sombrero tejano del mismo color.
+- **54.9s** Tenía la piel muy blanca y una sonrisa que no le llegaba a los ojos.
+- **59s** Nadie más en el galerón parecía verlo.
+- **62.2s** ¿Son los nietos de Don Anselmo? preguntó. Mateo sintió un escalofrío.
+- **68.1s** Nunca le había dicho su nombre.
+- **70.4s** Tengo algo para su abuelo, dijo el hombre y señaló un corral al fondo.
+- **75.4s** Adentro había un toro negro, enorme, con el pelo brillante como aceite y unos cuernos
+- **83.1s** largos y torcidos. Respiraba hondo y de lo psico le salía un vapor que olía a azufre.
+- **89.6s** Se los dejo en un dólar.
+- **91.7s** No, gracias, dijo Mateo de inmediato. Pero Diego ya tenía el dólar en la mano.
+- **97.6s** Tenía 15 años y quería, por una vez, que su abuelo lo mirara con orgullo.
+- **103.2s** ¡Un toro así levanta el rancho, Mateo! Imagínate la cara del abuelo.
+- **107.9s** El forastero tomó el dólar antes de que Mateo pudiera detenerlo. Sus dedos estaban helados.
+- **114.6s** Trato hecho, dijo.
+- **116.8s** Salúdenme a Don Anselmo.
+- **118.4s** Llegaron al rancho a la nochecer, con el toro en el remolque de la troca.
+- **123.1s** Don Anselmo salió al portón con el sombrero en la mano.
+- **126.6s** Sonreía al ver regresar a sus nietos.
+- **129.2s** Hasta que vio al animal. La sonrisa se le borró, se le puso la cara gris.
+- **135.2s** ¿Quién se los vendió?
+- **137.1s** Un señor de traje negro, abuelo, dijo Diego.
+- **140.3s** Nos lo dejó en un dólar.
+- **141.9s** Don Anselmo se acercó al remolque.
+- **144.6s** El toro giró la cabeza despacio y lo miró.
+- **147.8s** Tenía los ojos rojos, como brazas.
+- **151s** El viejo no retrocedió.
+- **153.3s** Los estuvo con la mirada, apretando la quijada.
+- **156.9s** Otra vez tú, murmuró.
+- **159.6s** Esa noche nadie quiso cenar.
+- **162.5s** Doña Justina rezó en la cocina con las veladoras encendidas.
+- **167.2s** Don Anselmo se quedó en el portal con el machete en las piernas,
+- **170.8s** sin decir una palabra.
+- **173.1s** Pasada la media noche, las vacas empezaron a bramar.
+- **176.9s** No eran bramídos normales, eran gritos, largos, desesperados.
+- **183.3s** Mateo agarró la lámpara y corrió al corral.
+- **186.2s** Las vacas estaban amontonadas en una esquina,
+- **189s** temblando, con los ojos en blanco.
+- **192.2s** Y en el centro, tirada en la tierra, había una vaca seca,
+- **197.3s** arrugada como un cuero viejo, sin una gota de sangre.
+- **202.3s** Junto a ella estaba el toro negro, quieto,
+- **206s** con el hocico manchado de rojo.
+- **208.8s** Mateo levantó la lámpara.
+- **210.7s** El toro volteó a verlo.
+- **212.9s** Y de su garganta, en lugar de un bramido,
+- **215.8s** salió una voz de hombre, la misma voz del forastero.
+- **220.3s** Dile a tu abuelo que esta vez no vine a ofrecerle nada.
+- **224.6s** El toro dio un paso hacia él, vine a cobrar.

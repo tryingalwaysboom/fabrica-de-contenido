@@ -1,0 +1,201 @@
+# Audio
+Música: sonido original – Empty
+
+Descripción: Quedó atrapado 3 días en una burbuja de aire, a 30 metros bajo el mar… y el buzo que lo encontró pensó que era un cadáver 🌊 #historiasreales #supervivencia #oceano #misterio #historia 
+
+- **0s** Este hombre sobrevivió tres días en el fondo del océano, encerrado en un barco hundido,
+- **4.1s** sin luz, sin comida, sin agua para beber, a 30 metros bajo el mar, respirando de una burbuja
+- **8.8s** de aire que cada hora se hacía más pequeña.
+- **10.8s** Y cuando por fin llegó un buzo y lo vio, pensó que era un cadáver.
+- **13.6s** Ni él mismo entiende por qué el agua nunca lleno ese cuarto.
+- **16s** Y lo que le pasó cuando volvió a casa, fue casi igual de increíble.
+- **18.9s** Se llama Harry Sonokene y es de Nigeria.
+- **21s** Durante años fue cocinero en un hotel y cocinaba para cientos de personas.
+- **24s** Pero en su tierra, el Delta del Níger, el petróleo del mar pagaba mucho mejor.
+- **27.5s** Así que se hizo cocinero en un barco.
+- **28.9s** El océano cocinaba para cientos, solo para doce marineros.
+- **31.3s** Los primeros días se mareaba, pero el tercero ya estaba perfecto.
+- **34.1s** Hasta aprendió a amarrar las soyas y los sartenes con cuerdas para que no se cayeran con las olas.
+- **37.8s** Le encantaba ese trabajo, el silencio, el mar tranquilo, el barco que se mese.
+- **41.9s** Sus compañeros lo trataban como una madre, le contaban sus ideas y sus penas.
+- **45.4s** Una noche, soñó que su barco se hundía.
+- **47.3s** Al despertar, se rió, pensó que solo era un sueño.
+- **49.7s** Recuerda ese sueño.
+- **50.6s** En mayo de 2013 empezó a trabajar en un remolcador llamado JazzCon4.
+- **54.4s** Un remolcador es un barco pequeño y muy fuerte que empuja y jala barcos gigantes.
+- **58.6s** Ese día, el JazzCon4 y otros dos remolcadores sujetaban un enorme petrolero junto a una plataforma de Chevron,
+- **64.1s** a unos 30 kilómetros de la costa, en mar abierto.
+- **66.4s** El mar estaba agitado y las olas golpeaban fuerte.
+- **68.8s** El 26 de mayo, antes de que saliera el sol,
+- **71s** Jarrysson se levantó como siempre a preparar la cocina.
+- **73.3s** La noche anterior, su esposa lo había llamado y le había mandado unos salmos de la Biblia para leer.
+- **77.1s** A las 5 menos 10 de la mañana, fue al baño, cerró la puerta.
+- **79.8s** Y entonces, sintió que el barco se inclinaba.
+- **81.9s** Una sacudida y el remolcador empezó a darse vuelta.
+- **84.3s** El inodoro en el que estaba sentado, de pronto, estaba sobre su cabeza.
+- **87.3s** Se apagaron las luces.
+- **88.3s** Las cosas le caían encima y el golpe lo lanzaba de una pared a otra.
+- **91.4s** Y oyó a sus compañeros gritar,
+- **92.7s** ¡Dios, ayúdame! ¡Dios, ayúdame!
+- **95s** El barco se hundía rapidísimo.
+- **96.6s** Muchos todavía dormían.
+- **97.6s** Y en esas aguas, por miedo a los piratas,
+- **99.5s** dormían encerrados en sus camarotes.
+- **101.2s** Esa precaución les costó la vida.
+- **102.8s** Jarrysson empujó con todas sus fuerzas la puerta de metal del baño y logró salir.
+- **106.5s** Afuera, todo estaba negro.
+- **107.8s** Tres compañeros iban delante de él, buscando la salida.
+- **110.2s** Y de repente, el agua entró con toda su fuerza.
+- **112.6s** Vio cómo se llevaba al primero, al segundo y al tercero.
+- **115.4s** Supo que estaban muertos.
+- **116.6s** Y el agua también lo arrastró a él.
+- **118.3s** Lejos de la única salida por un pasillo angosto.
+- **120.5s** Hasta otro baño, junto al camarote de un oficial.
+- **122.5s** Mientras, el jazz con cuatro se hundía boca abajo.
+- **124.9s** Hasta que chocó contra el fondo, a 30 metros de profundidad.
+- **127.6s** Y Jarrysson, para su sorpresa, seguía respirando.
+- **130.2s** Estaba en un baño diminuto, en calzoncillos,
+- **132.3s** con el agua helada por encima de la cintura.
+- **134.1s** Arriba de su cabeza, donde antes estaba el piso,
+- **136.2s** quedaba un poco de aire.
+- **137.2s** Una burbuja atrapada dentro del barco volteado.
+- **139.5s** Se agarró del lavamanos, que ahora colgaba al revés,
+- **141.5s** para mantener la cabeza fuera del agua.
+- **143.2s** Y así pasó casi un día entero, en la oscuridad total.
+- **145.8s** Encontró un chaleco salvavidas con una linterna.
+- **148.2s** Una cita, nadó bajo el agua de un cuarto a otro,
+- **150.2s** buscando una salida, pero no había ninguna.
+- **152s** Y luego, la linterna se apagó.
+- **153.5s** El agua estaba helada, y el frío era su otro enemigo.
+- **156.2s** Metido en el agua, un cuerpo se enfría hasta morir en pocas horas.
+- **159s** Así que se armó de valor.
+- **160.1s** Abrió la puerta y nadó hasta el camarote del oficial.
+- **162.4s** Arrancó los páneles de las paredes.
+- **163.9s** Y con un colchón, se hizo una plataforma para sacar el cuerpo del agua.
+- **166.8s** Ahí se quedó, medio fuera del agua,
+- **168.2s** en una burbuja de poco más de un metro de alto.
+- **170.2s** Pero esa burbuja tenía un problema.
+- **171.6s** Cada vez que respiraba, el aire se gastaba un poquito más.
+- **174.2s** Y el agua, muy despacio, parecía subir.
+- **176.5s** Él pensaba, en cualquier momento, esto se llena de agua.
+- **179.2s** Pero no se llenaba.
+- **179.9s** ¿Por qué?
+- **180.4s** Guarda esa pregunta.
+- **181.2s** Tenía hambre, pero sobre todo, un acep terrible.
+- **183.7s** Y lo único que había era agua del mar.
+- **185.4s** La sal le arrancó la piel de la lengua.
+- **187.2s** Y luego, vino lo peor.
+- **188.5s** En la oscuridad, sabía que los cuerpos de sus compañeros estaban cerca.
+- **191.5s** Podía olerlos.
+- **192.3s** Y entonces, llegaron los peces y empezaron a comérselos cuerpos.
+- **195.6s** Él no los veía, pero podía oírlos.
+- **197.3s** Fue el horror, con todo después.
+- **199s** Tenía miedo de que vinieran los tigurones.
+- **200.7s** Pensaba en su esposa, en su madre.
+- **202.4s** Lloraba, rezaba y cantaba alabanzas en la oscuridad.
+- **205.3s** Y repetía los salmos que su esposa le había mandado la noche anterior.
+- **207.9s** Y le hizo una promesa a Dios.
+- **209.2s** Si me sacas de aquí, nunca volveré al mar.
+- **211.4s** Nunca.
+- **211.9s** Recuerda esa promesa.
+- **212.8s** Pasó un día, pasó otro.
+- **214.1s** Ya no sabía si era de día o de noche.
+- **215.8s** Y arriba, en la superficie, todos lo daban por muerto.
+- **218.2s** La empresa dueña del remolcador y Chevron contrataron a un equipo de buzos.
+- **221.5s** Una empresa holandesa, con buzos de Sudáfrica.
+- **223.6s** Pero no iban a rescatar a nadie.
+- **225s** Iban a sacar los cadáveres.
+- **226.3s** Bajaron hasta el fondo dentro de una campana.
+- **228.1s** Una cámara de metal que los lleva a la profundidad.
+- **230s** Desde un barco en la superficie, un supervisor lo miraba todo por la cámara del casco de cada buzo.
+- **235.3s** Nadie esperaba encontrar a nadie vivo.
+- **236.9s** Y entonces, en la oscuridad, Jarryson oyó algo.
+- **239.5s** Golpes de martillo contra el casco.
+- **240.9s** ¡Boom! ¡Boom! ¡Boom!
+- **242.1s** Alguien estaba abriendo el barco.
+- **243.4s** Buseó, encontró un dispensador de agua, le arrancó el filtro y golpeó la pared con todas sus fuerzas.
+- **247.9s** Quería que alguien lo oyera.
+- **249.2s** Después, vio una luz.
+- **250.4s** El agua empezó a burbujear.
+- **251.6s** Era un buzo.
+- **252.2s** Pero el buzo pasó demasiado rápido.
+- **253.8s** Y se fue.
+- **254.3s** Jarryson intentó seguirlo en la oscuridad, pero lo perdió.
+- **256.4s** Volvió a su plataforma.
+- **257.4s** Y si ya no regresaban, hasta que la luz volvió.
+- **259.3s** El buzo se llamaba Nicolás Van Gerden.
+- **261.2s** Avanzaba por el pasillo.
+- **262.3s** Entre cosas que flotaban, alumbrando con su linterna.
+- **264.4s** Y entonces, vio una mano.
+- **265.8s** Una mano blanca de agua que salía de la oscuridad.
+- **268.2s** Llevaban días sacando muertos.
+- **269.7s** Así que dijo por el micrófono.
+- **270.8s** ¡Cadaver! ¡Un cadáver!
+- **271.9s** Estiró la mano para agarrarlo y la mano lo agarró a él.
+- **274.5s** El buzo se llevó el susto de su vida y gritó.
+- **276.6s** ¡Está vivo! ¡Está vivo!
+- **278s** Habían pasado unas 60 horas desde el naufragio.
+- **280s** Pero el rescate apenas comenzaba.
+- **281.7s** Porque no podían simplemente subirlo.
+- **283.2s** Después de tanto tiempo a 30 metros, su cuerpo estaba cargado de gas a presión.
+- **286.7s** Como una botella de refresco agitada.
+- **288.2s** Si lo subían de golpe, ese gas se convertiría en burbujas dentro de su sangre.
+- **291.2s** Y lo más probable es que se le parara el corazón.
+- **293s** Así que le pusieron un casco de buzo y un arnés.
+- **295.2s** Y lo guiaron por el barco hundido.
+- **296.4s** Entre el barro y la oscuridad, hasta la campana.
+- **298.4s** La campana lo subió sin perder la presión del fondo.
+- **300.4s** Y lo pasaron a una cámara de descompresión, en el barco de rescate.
+- **303.1s** Ahí se quedó dos días y medio más.
+- **304.8s** Mientras su cuerpo volvía poco a poco a la normalidad.
+- **307s** Y ahí se enteró.
+- **307.8s** De los 12 del barco, él era el único vivo y lloró.
+- **310.6s** 10 cuerpos fueron recuperados.
+- **312.1s** A uno de sus compañeros nunca lo encontraron.
+- **314s** Cuando volvió a casa, lo recibieron como un milagro.
+- **316.2s** Su familia y un montón de vecinos lo estaban esperando.
+- **318.4s** Pero no todos lo vieron así.
+- **319.6s** 6 meses después, los gustos publicaron el video del rescate.
+- **322.2s** Y le dio la vuelta al mundo.
+- **323.4s** Y empezaron las preguntas.
+- **324.6s** ¿Cómo podía ser que solo él sobreviviera?
+- **326.4s** Hubo quien dijo que había usado magia negra.
+- **328.2s** Hasta el sacerdote de su iglesia se lo preguntó.
+- **330.1s** No fue a los entierros de sus compañeros.
+- **331.8s** Por miedo a lo que dirían las familias.
+- **333.2s** Y cada semana le preguntaba a Dios ¿por qué solo yo?
+- **336.1s** Y por las noches, aquel sueño volvió.
+- **337.9s** Se despertaba gritando.
+- **339s** ¡La cama se hunde! ¡Estamos en el mar!
+- **340.8s** Así que cumplió su promesa.
+- **342.1s** Dejó los barcos y volvió a cocinar en tierra firme.
+- **344.4s** Pero el agua no había terminado con él.
+- **346s** Tiempo después, su carro se salió de un puente y cayó a un lago.
+- **348.8s** Y otra vez logró salir del agua.
+- **350.3s** Y además salvó a la persona que iba con él.
+- **352.1s** Entonces tomó una decisión que nadie esperaba.
+- **354.2s** Rompió su promesa y se hizo buzo.
+- **356.2s** En 2015 se graduó como buzo profesional.
+- **358.4s** Y el diploma se lo entregó el mismo buzo que lo había encontrado
+- **360.8s** en el fondo del mar.
+- **361.6s** Nunca volveré al océano, había dicho.
+- **363.5s** Hoy dice que el mar es donde debe estar.
+- **365.6s** Y aquella pregunta ¿por qué el agua nunca llenó ese cuarto?
+- **368.2s** Mete un vaso boca abajo en una tina llena de agua.
+- **370.2s** El agua no sube hasta arriba.
+- **371.6s** El aire se queda atrapado adentro.
+- **373.1s** Eso fue el jazz con cuatro.
+- **374.3s** Un vaso gigante de metal boca abajo en el fondo del mar.
+- **377.2s** El agua apretó ese aire hasta hacerlo cuatro veces más pequeño.
+- **380.1s** Pero no pudo sacarlo.
+- **381.2s** Y ahí quedaba justo el aire para unas 60 horas.
+- **383.8s** Además, al moverse y chapotear,
+- **385.4s** el agua se iba tragando parte del gas venenoso
+- **387.4s** que él soltaba al respirar.
+- **388.6s** Pero ese aire tenía un límite.
+- **389.9s** Según un experto en medicina del buceo,
+- **391.6s** hacia las 56 horas ese gas ya empezaba a envenenarlo.
+- **394.5s** Y lo encontraron a las 60.
+- **395.8s** Un día más ahí abajo y el buzo sí habría encontrado un cadáver.
+- **399s** El mismo barco que se llevó a sus 11 compañeros
+- **401.3s** fue el que lo mantuvo vivo.

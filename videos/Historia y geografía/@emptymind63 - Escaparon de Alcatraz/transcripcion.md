@@ -1,0 +1,95 @@
+# Audio
+Música: sonido original – Empty
+
+Descripción: Escaparon de Alcatraz y NADIE los encontró. Cabezas falsas, una balsa de impermeables y una carta en 2013 🏝️ #Alcatraz #AlcatrazEscape #truestory #latinosenusa #curiosidadesenespañol 
+
+- **0s** En 1962, tres presos escaparon de Alcatraz, la cárcel de la que nadie podía salir.
+- **5.5s** En sus camas dejaron cabezas falsas, con pelo de verdad, y hasta hoy nadie sabe dónde
+- **9.9s** terminaron, pero en 2013 llegó una carta que lo cambió todo.
+- **13.3s** Alcatraz es una isla de roca en medio de la bahía de San Francisco.
+- **16.5s** La llamaban La Roca, y ahí mandaban a los presos más peligrosos de Estados Unidos.
+- **20.7s** Durante 29 años fue la cárcel más temida del país, hasta Al Capone estuvo encerrado
+- **25.4s** ahí.
+- **26.4s** Cada preso vivía solo, en una celda más chica que un baño.
+- **28.5s** La ciudad está a solo dos kilómetros, pero el agua es helada y la corriente arrastra todo
+- **33s** hacia el mar.
+- **34s** Según el FBI, 36 presos intentaron escapar, casi todos terminaron atrapados, o nunca
+- **38.9s** llegaron a la orilla, hasta que llegaron ellos.
+- **41.3s** Frank Morris, huérfano desde los 11 años y con un coeficiente intelectual de 133.
+- **46.4s** Ya se había escapado una vez de otra cárcel.
+- **48.1s** Llegó Alcatraz en 1960, con un número, el 1441, y dos hermanos de Georgia, John
+- **53.5s** y Clarence Anglin, que robaban bancos.
+- **55.7s** Venían de una familia de 13 hijos, y los tres ya se conocían de otra cárcel.
+- **59.6s** Había un cuarto, Allen West, recuerden ese nombre.
+- **62.2s** Sus celdas estaban una al lado de la otra, y detrás de cada lavabo había una pequeña
+- **66.2s** rejilla de ventilación.
+- **67.4s** El aire salado del mar había debilitado el concreto, con paciencia se deshacía.
+- **71.3s** Durante seis meses la fueron agrandando, con cucharas, cucharas del comedor, hojas
+- **75.5s** de sierra y un taladro que armaron con el motor de una aspiradora.
+- **78.5s** Para tapar el ruido, Morris tocaba el acordeón en la hora de música, y para
+- **81.6s** tapar el hueco ponían un cartón pintado igualito a la pared.
+- **84.9s** Detrás había un pasillo de servicio, sin guardias, y arriba, en un piso vacío, armaron
+- **89s** su taller secreto.
+- **90s** Les tomó meses, trabajando de noche mientras los demás dormían.
+- **92.9s** Con más de 50 impermeables robados hicieron chalecos salvavidas, y una balsa de goma
+- **97.1s** del largo de un auto, cosida a mano.
+- **99.2s** Todo lo copiaron de una revista, Popiuder Mechanics.
+- **101.7s** Para inflarla, convirtieron otro acordeón en un fuelle, y para que nadie notara
+- **105s** que faltaban, hicieron lo más increíble, sus propias cabezas, con jabón, pasta
+- **109.5s** de dientes, polvo de cemento y papel higiénico.
+- **112.2s** Las pintaron color piel, y les pegaron pelo de verdad, recogido del piso de la peluquería.
+- **116.2s** Vistas de lejos, en la oscuridad, eran idénticas a una persona dormida.
+- **119.8s** 11 de junio de 1962, a las 9 y media se apagan las luces, ponen las cabezas sobre las almohadas,
+- **126s** y se meten por los agujeros.
+- **127.4s** Esa noche, los guardias hacen sus rondas frente a las celdas, ven a tres hombres durmiendo,
+- **131.8s** pero Allen West no puede salir.
+- **133.6s** El cemento con que tapaba su rejilla se había endurecido, y el hueco quedó demasiado
+- **137.3s** chico.
+- **138.3s** Cuando por fin logra abrirlo, los demás ya se habían ido.
+- **140.8s** Los tres suben por un ducto hasta el techo, sueltan un ventilador y salen a la noche.
+- **144.8s** Bajan 15 metros por una tubería y saltan dos rejas de alambre de puas.
+- **148.6s** Llegan a la orilla, justo a un punto ciego de los reflectores.
+- **151.6s** Inflan la balsa, se suben y desaparecen en la oscuridad de la bahía.
+- **155.1s** A las 7 de la mañana, un guardia pasa contando presos.
+- **158s** Todo normal, tres hombres dormidos.
+- **159.9s** Hasta que intenta despertar a uno, y la cabeza se cae al piso.
+- **163s** Las cabezas engañaron a los guardias durante casi 10 horas.
+- **166.2s** Suenan todas las alarmas.
+- **167.7s** Carcos, helicópteros, el FBI, empieza una búsqueda enorme.
+- **171.3s** Dos días después, encuentran un remo flotando cerca de una isla vecina, y un paquete envuelto
+- **175.8s** en plástico, con fotos y direcciones de la familia Angle.
+- **179.1s** Después, un chaleco salvavida se aparece en una playa, del otro lado del Golden Gate.
+- **183s** Pero de ellos, nada, ni un rastro.
+- **185.2s** Allen West, el que se quedó, le contó todo al FBI.
+- **188.2s** El plan era remar hasta una isla vecina, robar ropa y un auto y desaparecer.
+- **192.6s** Esta isla estaba a unos 3 kilómetros.
+- **194.8s** En un agua tan fría, que, según el FBI, sobrevivir era muy poco probable.
+- **199.1s** Pero en los días siguientes, nadie reportó ningún robo de ropa ni de autos en la zona.
+- **203.3s** 17 años después, el FBI cerró el caso.
+- **206.1s** Dijo que lo más probable es que no llegaran a la orilla.
+- **208.5s** Pero hay un detalle, nunca apareció ninguno de los tres.
+- **211.4s** En 2003, un programa de televisión construyó la misma balsa, con los mismos materiales,
+- **216.2s** y llegó a tierra.
+- **217.2s** Su conclusión, la fuga sí era posible.
+- **219.4s** Los Marshalls de Estados Unidos nunca cerraron el caso, todavía los buscan.
+- **222.9s** Su orden de arresto sigue vigente, hasta que cumplan 100 años.
+- **226s** Y el FBI hizo retratos de cómo se verían hoy, de viejos.
+- **229.2s** Y menos de un año después de la fuga, Alcatraz cerró para siempre.
+- **232.7s** Costaba muchísimo más que cualquier otra cárcel, y el agua salada la estaba destruyendo.
+- **236.7s** Años más tarde, la familia Anglin mostró una foto de 1975.
+- **240.9s** Dos hombres en una granja de Brasil, que se parecían muchísimo a John y Clarence.
+- **245.1s** Unos expertos dijeron que probablemente eran ellos, pero nadie pudo probarlo.
+- **249.2s** Y en 2013, la policía de San Francisco recibió una carta.
+- **252.5s** Decía, mi nombre es John Anglin.
+- **254.6s** Me escapé de Alcatraz en junio de 1962.
+- **257.7s** Sí, los tres lo logramos esa noche, pero apenas.
+- **260.4s** Contaba que Frank había fallecido en 2008, y su hermano Clarence en 2011,
+- **264.5s** que tenía 83 años, estaba enfermo de cáncer y que se entregaba si lo atendían.
+- **268.9s** El FBI analizó la carta.
+- **270.3s** El resultado, no se pudo saber si era real, y nunca más se supo de él.
+- **274s** ¿Una broma?
+- **274.7s** ¿O de verdad John Anglin vivió 50 años escondido?
+- **277.8s** Hoy Alcatraz es un museo, y en esas celdas puedes ver copias de las cabezas falsas.
+- **281.9s** Más de un millón de personas la visitan cada año, y muchas se hacen la misma pregunta.
+- **286.7s** Tres hombres, unas cucharas y 50 impermeables vencieron a la cárcel más segura de Estados Unidos.
+- **292.3s** Lo que nadie sabe es si también vencieron al mar.

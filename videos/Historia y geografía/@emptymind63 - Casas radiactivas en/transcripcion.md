@@ -1,0 +1,70 @@
+# Audio
+Música: sonido original – Empty
+
+Descripción: Casas radiactivas en Juárez: una máquina vendida por 10 dólares y un camión que se equivocó de camino en Los Álamos ☢️ #truestory #nuclearaccident #latinosenusa #curiosidadesenespañol #historiasreales
+
+- **0s** ¿Sabías que en México hubo casas con las paredes radiactivas y la gente vivía adentro
+- **4.4s** sin saberlo? Todo empezó con una máquina de hospital que alguien vendió como chatarra
+- **8.1s** por 10 dólares y nadie se dio cuenta hasta que un camión se equivocó de camino en Estados
+- **12.4s** Unidos.
+- **13.4s** Ciudad Juárez, en la frontera, justo en frente del paso Texas. En 1977, un hospital privado
+- **18.8s** compró una máquina para tratar el cáncer. La compraron usada, en Texas, y sin permiso
+- **23s** para tenerla. Nunca la usaron. Pasó casi seis años guardada en una bodega.
+- **27s** Una bodega que no cumplían ni las reglas mínimas para guardar algo así. Y adentro de su cabeza
+- **31.1s** había un cilindro de acero del tamaño de una botella de leche. Dentro del cilindro,
+- **35.1s** unas seis mil bolitas de metal. Cada una como la cabeza de un alfiler. Eran cobalto 60.
+- **39.8s** Un metal que suelta una radiación que no se ve, no huele y no se siente. Por eso va
+- **43.8s** encerrado en plomo y cuando se usa apunta solo a donde está el tumor. Pero ese plomo
+- **48.1s** estaba a punto de abrirse.
+- **49.5s** Diciembre de 1983. Vicente Sotelo, electricista del hospital, tiene 29 años. Gana 35
+- **55.8s** dólares a la semana y tiene una familia que mantener. Él contó que le dieron permiso de
+- **59.4s** vender lo que sobraba en la bodega, como chatarra. Con un compañero, Ricardo Hernández, desarman
+- **63.8s** la máquina vieja. Para sacar el metal, Vicente perfora el cilindro. Y sin que nadie lo note,
+- **68.3s** cientos de bolitas caen en la caja de su camioneta.
+- **70.9s** Él no ve nada raro, solo fierro viejo. Lo lleva al yonque Fenix y se lo pagan,
+- **74.8s** unos 10 dólares. En el yonque, una grúa con un imán gigante levanta la pieza
+- **78.8s** y se le cae. Las bolitas salen volando por todo el yonque. Muchas se pegan al
+- **82.9s** y se revuelven con toneladas de fierro. Hasta los papeles de la oficina del yonque se volvieron
+- **87s** radiactivos. Mientras tanto, la camioneta de Vicente se descompone y se queda estacionada
+- **91.1s** en su calle, en la colonia Bella Vista, durante casi siete semanas, con las bolitas
+- **95.4s** todavía en la caja. Los vecinos se recargaban en ella a platicar y los niños de la cuadra
+- **99.2s** se subían a jugar. Estar una hora a un metro de esa camioneta era como recibir de
+- **103.3s** golpe más de 100 años de radiación normal y nadie en la calle tenía idea. Pero
+- **107.4s** el fierro del yonque ya iba en camino. Lo compraron dos fundidoras. Una lo
+- **110.9s** derritió e hizo varilla, la que va adentro de las paredes y los techos de las casas.
+- **114.4s** La otra hizo patas de mesa para restaurantes de comida rápida y el cobalto no se quema
+- **118.8s** en el horno. Se derrite junto con el acero y sigue soltando radiación.
+- **122.4s** Salieron más de 6.000 toneladas de varilla y 30.000 patas de mesa. Se vendieron por
+- **127s** todo México y también Estados Unidos. Con esa varilla se levantaron casas, edificios,
+- **131.7s** bardas, familias enteras comiendo, durmiendo y creciendo entre paredes que soltaban
+- **136.6s** radiación. Así pasaron semanas. Nadie sospechaba nada. Hasta el 16 de enero de 1984.
+- **142.6s** Nuevo México. Un camión cargado de varilla mexicana va hacia el norte. El chofer se
+- **146.4s** equivoca de camino y entra justo por la puerta de los álamos. El laboratorio donde
+- **150.4s** Estados Unidos creó la bomba atómica. Un lugar lleno de detectores de radiación y
+- **154.3s** cuando el camión pasa, todas las alarmas se disparan. Los científicos revisan
+- **157.6s** la carga. No es una fuga del laboratorio. Es la varilla. La varilla está radiactiva.
+- **161.8s** Avisan a México y empieza una cacería al revés. Seguir el fierro hasta su
+- **165.6s** origen. De la varilla a la fundidora. De la fundidora al yonque y del yonque a una
+- **169.7s** camioneta descompuesta en la colonia Bella Vista. Los detectores se volvieron locos
+- **173.2s** frente a ella. Se la llevaron con grúa, lejos de la gente. Y entonces empezó lo
+- **176.8s** más difícil encontrar cada varilla. Estados Unidos prestó un helicóptero con
+- **180.7s** detectores que sobrevoló la ciudad buscando puntos calientes. Revisaron
+- **184.1s** más de 17 mil construcciones. Una por una y 814 ya no tenían arreglo.
+- **189s** Hubo que tumbarlas. Casas donde vivían familias convertidas en escombros. Y en
+- **192.8s** Estados Unidos también salieron a buscar su parte. Unas mil toneladas habían
+- **196.2s** cruzado la frontera. Recuperaron cerca del 90%. En México meses después seguían
+- **200.9s** sin aparecer más de mil toneladas repartidas en 17 estados. Unas 4 mil
+- **205.3s** personas recibieron radiación. Unas 80. Mucha. Y 5. Una dosis enorme de las que
+- **210.1s** pueden enfermar gravemente a cualquiera. Oficialmente nadie perdió la vida.
+- **213.6s** Pero dos trabajadores del yonque quedaron estériles y a otros les
+- **216.6s** sangraban las encías y la nariz. Y Vicente le salieron quemaduras, tuvo
+- **220.3s** vómitos y siguió adelante. Y todo ese fierro a dónde fue a parar. Al desierto
+- **224.2s** de Samalayuca a unos 24 kilómetros de Juárez. Ahí enterraron miles de
+- **228s** toneladas. Barilla, patas de mesa y casi 30.000 toneladas de tierra y escombro.
+- **232.6s** En 2004 la UNAM midió ese lugar y la radiación seguía alta. Algunos
+- **236.5s** científicos de Estados Unidos lo llamaron el peor accidente nuclear de
+- **240s** Norteamérica. Y no hubo planta nuclear ni explosión ni bomba. Solo una
+- **244s** bodega descuidada, una camioneta y unos 10 dólares. Si ese camión no se
+- **248.2s** equivocó de camino en los álamos, ¿cuánto tiempo más habría seguido la
+- **251.2s** gente viviendo entre esas paredes? Y la pregunta que todavía nadie
+- **254.1s** contesta. ¿Dónde quedaron las varillas que no aparecieron?

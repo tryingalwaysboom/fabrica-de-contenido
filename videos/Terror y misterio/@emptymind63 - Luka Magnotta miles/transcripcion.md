@@ -1,0 +1,128 @@
+# Audio
+Música: sonido original – Empty
+
+Descripción: Luka Magnotta: miles lo buscaron por internet por un video de gatitos… y lo delató lo que menos te imaginas 😶 #LukaMagnotta #NoTeMetasConLosGatos #CasoReal #TrueCrime #HistoriaReal 
+
+- **0s** ¿Sabías que un hombre subió a internet un video matando gatitos y miles de
+- **3.9s** desconocidos juraron encontrarlo? Durante un año y medio lo persiguieron desde
+- **7.1s** sus computadoras, pista por pista. Lo que no sabían es que él también los estaba
+- **11s** mirando y que quería que lo buscaran, porque los gatitos sólo eran el ensayo y
+- **14.7s** cuando por fin lo atraparon lo que lo delató fue lo último que te imaginas.
+- **18s** El 21 de diciembre de 2010 aparece en youtube un video llamado One Boy Two
+- **22s** Kittens, un chico dos gatitos. Un hombre con una sudadera verde juega
+- **25.5s** con ellos sobre una cama y luego los mete en una bolsa de plástico y le
+- **28.5s** saca el aire con un aspiradora. No se le ve la cara. En pocas horas el video da la
+- **31.9s** vuelta al mundo y la gente explota de rabia, porque en internet hay una regla
+- **35.3s** que todos conocen, aunque nadie la haya escrito. Con los gatos no te metes. En
+- **39.1s** Las Vegas Diana Thompson, una analista de datos de un casino, lo ve y no puede
+- **42.8s** dormir. En Los Ángeles John Green siente lo mismo. Los dos entran en un grupo de
+- **46.3s** Facebook que se crea esa misma noche para encontrar al del aspiradora. Cada
+- **49.4s** hora llegan cientos de personas, informáticos, artistas, estudiantes,
+- **52.9s** gente que habla ruso, ninguno es policía, pero todos tienen lo
+- **56.1s** mismo. El video. Y empiezan a mirarlo como detectives. Cuadro por cuadro. La
+- **59.7s** cobija de la cama tiene un lobo dibujado. La encuentran en eBay, a 25 dólares.
+- **63.3s** La aspiradora es amarilla, un modelo que se vende en Norteamérica. De fondo se
+- **66.7s** oyen voces en ruso, pero una del grupo que habla ruso nota algo raro. Los
+- **70.2s** acentos no cuadran. Y en el segundo 28, cuando él sale del cuadro, las voces
+- **73.7s** se callan de golpe. Eran una grabación. Las había puesto para
+- **76.5s** despistar. El que hizo ese video no era un loco cualquiera. Estaba jugando
+- **79.6s** con ellos. Y había otra pista. La cuenta que subió el video solo tenía
+- **82.8s** un me gusta. En el trailer de la película atrápame si puedes. Era un reto. Pero un
+- **86.6s** grupo tan grande también se equivoca. Empiezan a salir sospechosos. Chicos que
+- **89.9s** se parecen un poco, nombres, direcciones, acusan a inocentes. Y a algunos el acoso
+- **94.1s** le sale muy caro. Tres semanas sin dormir y no tienen nada. Hasta que a una del
+- **97.6s** grupo le llega un mensaje de un perfil que nadie conoce. Dice solo una cosa. El
+- **101.1s** que buscan se llama Luca Magnota. Quien mandó ese mensaje es uno de los
+- **104.4s** misterios de esta historia. Guarda ese detalle. Buscan el nombre en Google y
+- **107.3s** salen cientos de fotos. Luca en una playa. Luca en un auto deportivo. Luca
+- **111.2s** bajo la torre y fel. Páginas de fans. Noticias que dicen que es modelo, que sale
+- **114.9s** con famosos. Pero algo no encaja. Casi todas esas páginas las había hecho él
+- **119.1s** mismo. Más de 70 perfiles falsos en Facebook y unas 20 páginas web. Todas
+- **123s** para hablar bien de Luca Magnota. Muchas fotos eran montajes. Se pegaba en ciudades
+- **126.4s** donde nunca había estado. En realidad se llamaba Eric Newman. Había nacido en
+- **129.6s** Toronto, en Canadá y en 2006 se cambió el nombre. Había intentado ser
+- **132.9s** famoso de todas las formas en un concurso de televisión, en un programa
+- **136s** de cirugías y no lo eligieron. Así que inventó un escándalo. Hizo
+- **139.1s** correr el rumor de que era novio de una asesina famosa de Canadá y fue al
+- **142.2s** periódico a negarlo. Así consiguió su primera noticia de verdad.
+- **144.8s** Indiana y John lo entienden de golpe. Luca no quería esconderse. Quería que todo
+- **148.5s** el mundo hablará de él. Y no hay nada que haga hablar más a internet que meterse
+- **151.8s** con los gatos. Entre tantos vídeos suyos hay un detalle que se repite.
+- **154.7s** Casi siempre suena la misma canción. True face. The new order. Recuerda esa
+- **158.6s** canción. Volverá. Ahora tienen un nombre y una cara. Les falta lo más
+- **161.8s** difícil. Saber dónde está. Y entonces aparece una foto distinta. Luca en un
+- **165.7s** balcón y detrás una gasolinera Petrocanada. Hay más de mil quinientas en
+- **169.2s** todo Canadá. Pero los datos escondidos de sus fotos apuntan a Toronto. Y en una de
+- **172.7s** sus noticias falsas habla de su departamento en Etobico, un barrio de
+- **175.5s** Toronto. En ese barrio hay sólo nueve gasolineras de esa marca. John las
+- **178.7s** recorre una por una en Google Street View. Y en la cuarta ahí está. El mismo
+- **182.4s** edificio. El mismo balcón. Con todo eso arma un expediente y la policía de
+- **185.9s** Toronto va al edificio. Pero Luca ya no vive ahí. Se había ido dos años
+- **189.1s** antes sin dejar dirección. El rastro se enfría, el grupo se apaga y
+- **192.5s** pasan once meses. Hasta que en diciembre de 2011 aparecen dos vídeos nuevos.
+- **196.3s** Todavía peores. Otro gatito, una bañera, una serpiente pitón. Esta vez lleva un
+- **200.8s** gorro de Santa Claus. El mismo de una de sus fotos. Se está burlando de ellos. Una
+- **204.6s** foto suya aparece frente al palacio de Buckingham en Londres. Y esta vez no es
+- **208.2s** un montaje. Un periodista inglés lo encuentra y habla con él. Dice que es
+- **211.1s** una de las personas más perturbadas que ha conocido. Días después su
+- **214.1s** periódico recibe un correo. Dice que va a desaparecer un tiempo. Y que la
+- **216.9s** próxima vez que sepan de él será en una película con humanos. Y otra
+- **220.1s** vez, Lucas es fuma. Diana y John siguen mirando cada vídeo de fotos que él
+- **223.8s** sube de sí mismo. Horas y horas. Hasta que Diana ve una foto nueva. Luca en unas
+- **227.7s** escaleras de piedra muy raras. Comparan los árboles, los postes de luz, los cruces
+- **231.7s** de calle, ciudad por ciudad. Y coinciden con una sola, Montreal. Una voluntaria de
+- **235.7s** esa ciudad lleva todo el expediente a la protectora de animales y a la policía.
+- **238.8s** Les dice que este hombre va a matar a alguien. Y en los dos sitios le
+- **241.7s** contestan lo mismo. Sólo son gatos. En esa misma ciudad vive Junlin. Tiene
+- **245.4s** 33 años. Viene de Wuhan en China. Y llegó a Canadá para empezar una
+- **248.8s** vida nueva. Estudio ingeniería en computación en la universidad Concordia. Y trabaja
+- **252s** en una tienda para pagarse los estudios. En mayo de 2012 se muda por fin a su
+- **255.6s** propio departamento. Ese mismo mes conoce a Luca por internet. El 24 de mayo, una
+- **259.8s** cámara del edificio de Luca los graba entrando juntos. Es la última vez que
+- **263.1s** alguien ve a Jun con vida. Al día siguiente, en una página de vídeos violentos
+- **266.3s** aparece uno de 11 minutos. Un loco y un picayelos. Un hombre atado a una
+- **270.3s** cama. En la pared un póster de la película Casa Blanca. Lo que pasa
+- **273.2s** después es tan terrible que no lo vamos a contar. Pero de fondo suena
+- **276.3s** una canción. True Face. La misma de los vídeos de Luca. A las 5 de la mañana a
+- **280.1s** John le llega un mensaje. Creo que es el tipo que buscabas. Lo ve y se queda helado.
+- **283.7s** Lo hizo. De verdad lo hizo. Y le queda una pregunta que no lo deja dormir. ¿Lo
+- **287.3s** empujamos nosotros a esto? Un abogado de Montana también lo ve. Reconoce en el
+- **290.9s** vídeo un anillo de Luca y llama a la policía. Nadie le hace caso. El 29 de
+- **294.6s** mayo en Ottawa llega un paquete a la sede del Partido Conservador de
+- **297.6s** Canadá. Dentro hay un pie humano. Esa misma noche en el correo encuentran
+- **301.2s** otro. Dirigido al partido liberal. Una mano. Y en Montreal un concerje
+- **304.6s** sigue un olor horrible detrás de un edificio y encuentra una maleta entre la
+- **307.5s** basura. El edificio es el de Luca. En su departamento la policía encuentra sangre
+- **311.2s** y dentro de un armario escrito en rojo. Si no te gusta el reflejo no mires el
+- **314.9s** espejo. Al día siguiente confirman quién era. June Lin. Y todavía hay dos paquetes
+- **318.7s** más en camino. Hacia dos escuelas de Vancouver. Pero Luca ya no está en
+- **321.8s** Canadá. Horas después del crimen había comprado un vuelo a París con su
+- **324.7s** propio pasaporte. El 31 de mayo Interpol lanza una alerta roja y su cara
+- **328.5s** aparece en la portada de su página. Por fin es lo que siempre quiso. El
+- **331.7s** hombre más buscado del mundo. Y aquel mensaje anónimo que dio su nombre al
+- **334.9s** grupo muchos de ellos creen que lo mandó el propio Luca. Quería que lo
+- **337.7s** encontraran. Pero no todavía. La policía francesa rastrea su celular hasta un
+- **341.3s** hotel a las afueras de París. Cuando entran ya se ha ido. Se sube a un autobús, cruza
+- **345s** Europa de noche y llega a Berlín. El 4 de junio a las 11 de la mañana entra en
+- **348.9s** un cibercafé del barrio de Noichol con lentes oscuros. Se sienta, paga y
+- **352.3s** abre internet. El encargado, Kadir, ve las pantallas de los clientes desde el
+- **355.5s** mostrador. Y lo que ese cliente está leyendo son noticias sobre Luca
+- **358.7s** Magnota. Se está buscando a sí mismo. Kadir mira la foto de las noticias, mira el
+- **362.5s** cliente y es él. Sale a la calle para unos policías que pasan por ahí y entran
+- **366.1s** juntos. Luca les da un nombre falso y luego dice sólo me atraparon. Lo que lo delató
+- **369.9s** no fue una pista ni un detective. Fue su propia fama, la que había buscado toda
+- **373.7s** su vida. Lo devuelven a Canadá en un avión militar. En el juicio dice que un
+- **376.8s** hombre llamado Manny le ordenaba lo que hacía. Pero los fiscales descubren
+- **379.6s** de dónde sale ese nombre, de la película Bajos Instintos. Manny es un
+- **383.1s** personaje de esa película y Trammel, el nombre falso que usó en su hotel de
+- **386.1s** París también. Y el picayelos de su vídeo era un destornillador pintado de
+- **389.3s** plateado para que se pareciera el de la película. Para el jurado no fue locura. Lo
+- **392.4s** había planeado como una película escena por escena con su música y su póster.
+- **396.1s** El 23 de diciembre de 2014 lo declaran culpable de asesinato en primer grado,
+- **399.9s** cadena perpetua, sin poder pedir la libertad en 25 años. El padre de
+- **403.6s** Jung viajó desde China para mirarlo a la cara en el tribunal. Diana y John lo
+- **406.9s** persiguieron un año y medio y al final Diana dice algo que no se le va de la
+- **410.2s** cabeza, que él sólo quería público y que todos los que lo mirábamos,
+- **413.3s** ellos incluidos, éramos ese público. Por eso esta historia no debería terminar con su nombre,
+- **417.3s** sino con el de Jung Lin, que vino a Canadá a empezar una vida nueva. Y con la regla
+- **420.9s** que él rompió primero y que nadie se tomó en serio, no te metas con los gatos.

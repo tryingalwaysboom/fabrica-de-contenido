@@ -1,0 +1,58 @@
+# Audio
+Música: sonido original – Mirada Nocturna
+
+Descripción: El toro negro que Diego compro por un Dolar mato a la primera vaca la misma noche que llegó al rancho. #historiasdeterror  #miedo #rancho #parati #creepy 
+
+- **0s** El toro negro que Diego compró por un dólar mató a la primera vaca la misma noche que
+- **5.4s** llegó al rancho.
+- **6.4s** Y no fue la última.
+- **8.7s** Cada mañana aparecía otra res seca en el corral, luego dos, luego cinco.
+- **15s** Don Anselmo cambió los candados, reforzó la cerca y se quedó despierto noches enteras
+- **20.5s** con la escopeta.
+- **22.2s** El toro nunca se movía cuando él estaba, pero en cuanto el viejo parpadeaba se escuchaban
+- **27.9s** los gritos.
+- **29.6s** Con dos semanas de cuarenta reces solo quedaban nueve.
+- **34.5s** Diego no podía mirar a su abuelo a la cara, lloraba de rabia en el granero donde creía
+- **40s** que nadie lo veía.
+- **42.3s** Un domingo al atardecer, una troca negra se detuvo frente al portón, bajó el porastero
+- **48s** de traje negro con el sombrero tejano y la sonrisa de siempre.
+- **52.8s** Don Anselmo salió a recibirlo con el machete en la mano.
+- **56.4s** Sabía que ibas a venir.
+- **58.4s** Anselmo, Anselmo, dijo Luzbel abriendo los brazos, mira como tienes tu rancho, el ganado
+- **65.5s** muerto, el granero vacío, la tierra rajada, yo puedo arreglarlo todo.
+- **71.3s** Mañana amanecerías con mil reces, los graneros llenos y oro en el pozo.
+- **77.2s** ¿Y qué quieres a cambio?
+- **79.1s** Lo de siempre.
+- **80.1s** Arrodilla te frente a mí, una sola vez.
+- **84s** Don Anselmo escupió en la tierra.
+- **86.6s** Me lo has pedido desde que tenía la edad de Mateo y la respuesta sigue siendo la misma.
+- **92.6s** La sonrisa de Luzbel desapareció.
+- **95.4s** Se levantó un viento helado que tumbó las sillas del portal.
+- **99.4s** Don Anselmo sintió un peso enorme sobre los hombros, como si una mano invisible lo empujara
+- **104.8s** hacia el suelo.
+- **106.3s** Le temblaron las piernas, se le doblaron las rodillas.
+- **110.2s** Doña Justina gritó desde la puerta.
+- **113.3s** El viejo estaba a centímetros de tocar la tierra con las rodillas.
+- **117.6s** Apretó los dientes, lavó el machete en el suelo y se apoyó en él con todas sus fuerzas.
+- **124s** Despacio, temblando, se fue levantando hasta quedar derecho otra vez.
+- **130s** Luzbel lo miró con odio.
+- **132.4s** Muy bien, viejo.
+- **133.8s** Tú no te arrodillas, pero alguien de tu sangre sí lo va a hacer y miró hacia la ventana
+- **139.7s** donde estaba Mateo.
+- **142s** Toda misma noche, Don Anselmo fue a ver a Don Cleto, el herrero viejo del rancho vecino.
+- **147.6s** Necesito un cierro de marcar, le dijo, pero no con mi marca, con una cruz y hecho con los
+- **153.8s** clavos de la cruz vieja del panteón.
+- **156.8s** El herrero lo miró asustado, pero no preguntó nada, prendió la fragua.
+- **161.9s** Mientras tanto, Doña Justina rezaba sobre una reata nueva, mojándola en agua bendita
+- **167.4s** nudo por nudo.
+- **169.4s** Más rosarios por cada vuelta, le había dicho Don Anselmo, sino no lo va a aguantar.
+- **175.6s** Pero esa noche, mientras el abuelo estaba en la herrería, el toro rompió la cerca.
+- **181.2s** Mateo despertó con el temblor de la tierra, corrió afuera y lo vio en medio del potrero,
+- **187.6s** negro contra la luna, rascando el suelo con la pata.
+- **191.6s** Lucas gritó desde la casa que se metiera, Diego salió con una lámpara, el toro
+- **196.6s** y vistió. Mateo corrió entre los mezquites, pero el animal era más rápido, lo alcanzó,
+- **203.4s** lo tumbó y lo arrastró por la tierra enganchado de la camisa con un cuerno.
+- **208.8s** Cuando Don Anselmo regresó con el fierro todavía caliente, en el potrero sólo estaba
+- **213.6s** Diego, de rodillas, llorando, con el sombrero de Mateo en las manos.
+- **219.4s** Se lo llevó, abuelo, dijo, se lo llevó para allá, señaló hacia el corral viejo,
+- **226.1s** el abandonado, el mismo corral donde, hacía 10 años, encontraron muerto a Alfonso, el padre de Mateo.

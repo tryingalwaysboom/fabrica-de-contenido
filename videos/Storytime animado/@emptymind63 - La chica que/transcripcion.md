@@ -1,0 +1,58 @@
+# Audio
+Música: sonido original – Empty
+
+Descripción: La chica que cayó 3 km sin paracaídas y sobrevivió 11 días sola en la selva amazónica. ¿Cómo lo logró? 🌳 #JulianeKoepcke #HistoriasReales #Supervivencia
+
+- **0s** ¿Sabías que en 1971 una chica de 17 años cayó desde 3 kilómetros de altura sin paracaídas
+- **6s** atada a su asiento de avión y sobrevivió? En ese avión iban 92 personas y solo ella
+- **10.7s** salió con vida. Pero la caída fue solo el principio. Despertó sola, en medio de
+- **14.7s** la selva amazónica, herida, casi ciega y con una sola sandalia. Y lo que la salvó
+- **18.9s** fue una frase que su papá le había dicho años antes. Se llamaba Juliane Köpke.
+- **22.9s** Sus papás eran dos científicos alemanes que vivían en Perú y estudiaban los animales
+- **27s** En plena Amazonía habían construido una estación de investigación llamada Panguana.
+- **30.7s** Ahí Juliane creció entre monos, serpientes y ríos. Y su papá le enseñó cómo sobrevivir
+- **35.6s** en la selva. El 23 de diciembre de 1971 se graduó del colegio en Lima. Y al día siguiente,
+- **40.7s** en Nochebuena, subió a un avión con su mamá para pasar la navidad con su papá.
+- **44.1s** Su papá les había pedido que no volaran con esa aerolínea porque tenía mala fama,
+- **47.7s** pero ya tenían los boletos y querían llegar antes de navidad. El avión
+- **50.8s** salió de Lima con siete horas de retraso, rumbo a Pucalpa, en un vuelo de menos de
+- **54.5s** una hora. Juliane iba en la ventanilla y su mamá a su lado. Media hora después,
+- **58.1s** el avión entró en una tormenta enorme. Afuera todo se puso negro y el avión empezó a sacudirse.
+- **62.9s** Se abrieron los compartimentos y sobre la gente llovieron maletas y regalos de navidad.
+- **66.8s** Los pilotos podían haber dado la vuelta, pero siguieron. Entonces Juliane
+- **70.3s** vio una luz cegadora en el ala. Era un rayo. Su mamá le tomó la mano y le dijo,
+- **74s** este es el final, todo se acabó. El avión se fue empicada y la gente empezó a gritar.
+- **77.9s** Y de repente se partió en el aire. Un segundo antes, Juliane estaba sentada al lado de
+- **82.2s** su mamá. Un segundo después, estaba afuera, en el cielo, sola. Seguía atada a su asiento,
+- **86.8s** una fila de tres, dando vueltas en el aire. Debajo, la selva giraba como un mar verde que subía
+- **91.5s** hacia ella. Caía desde tres kilómetros de altura, como nueve torres y fel, una encima de otra.
+- **96.1s** Y ahí perdió el conocimiento. Cuando abrió los ojos, ya era de día. Estaba en el suelo de
+- **100.2s** la selva, junto a su asiento. Tenía la clavícula rota, un corte profundo en el brazo y un ojo
+- **104.5s** tan hinchado que casi no lo podía abrir. Había perdido sus lentes y sin ellos,
+- **108.2s** casi no veía nada. Llevaba un vestido corto, sin mangas y una sola sandalia. Gritó el nombre de
+- **113.1s** su mamá. Nadie contestó. Y hasta hoy nadie sabe con certeza cómo sobrevivió a esa caída.
+- **117.5s** Entre los restos, encontró una bolsita de caramelos de navidad. Era toda la comida que iba a tener.
+- **122.1s** Arriba se oían los aviones que buscaban el avión, pero la selva era tan espesa que nadie podía
+- **126.9s** verla desde el cielo. Entonces se acordó de lo que le había dicho su papá. Si algún día
+- **130.3s** te pierdes en la selva, busca agua. Sigue el arroyo, porque el arroyo te lleva un río y el
+- **134.8s** río te lleva a la gente y empezó a caminar. Encontró un arroyo y lo siguió. Con su única sandalia
+- **139.5s** iba tanteando el suelo, porque ahí podía haber serpientes. Al cuarto día encontró algo que la
+- **143.9s** dejó helada. Una fila de asientos, clavada en el suelo, con tres pasajeros todavía atados. Pensó
+- **149.6s** que uno de ellos podía ser su mamá. Con un palo, temblando, comprobó que no era ella y siguió
+- **153.9s** caminando. El arroyo se hizo más grande y ella se metió al agua, porque por la orilla ya
+- **157.9s** no se podía avanzar. Los caramelos se acabaron y en la herida de su brazo las moscas habían
+- **161.8s** puesto sus huevos. Tenía gusanos vivos dentro del brazo. Cada día estaba más débil y ya casi
+- **166.7s** no podía caminar. Al décimo día, cuando ya no podía más, vio algo en la orilla, un bote y al
+- **171.3s** lado una cabaña vacía. Adentro había un bidón de la solina y se acordó de algo que le había
+- **175.5s** visto hacer a su papá. Curar a un perro con gusanos echándole combustible. Se echó gasolina
+- **179.7s** en la herida y uno a uno salieron unos 30 gusanos. Esa noche durmió en la cabaña sin saber si
+- **184.6s** alguien iba a volver. Al día siguiente escuchó voces. Eran unos leñadores peruanos que volvían
+- **188.9s** a su cabaña. Le curaron las heridas, le dieron de comer y la llevaron en canoa. 11 horas río abajo.
+- **193.7s** Había pasado 11 días sola en la selva y era la única sobreviviente de 92 personas. Después se
+- **199.4s** supo que unas 14 personas más habían sobrevivido a la caída, pero nadie las encontró a tiempo.
+- **203.8s** Su mamá estaba entre ellos. La encontraron semanas después en la selva. ¿Y por qué
+- **208s** sobrevivió ella? Los expertos creen que fue una suma de milagros. La fila de asientos
+- **211.9s** la frenó. El viento de la tormenta la sostuvo y las ramas de los árboles la
+- **215.3s** recibieron. Pero lo que la sacó de la selva no fue un milagro. Fue la frase de su papá. Sigue el agua.
+- **220.2s** Juliane volvió a la selva. Hoy es bióloga y dirige Panguana, la estación de sus papás.
+- **224.2s** Y todavía hoy se hace la misma pregunta. ¿Por qué fue la única?

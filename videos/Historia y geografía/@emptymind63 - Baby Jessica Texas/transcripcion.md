@@ -1,0 +1,122 @@
+# Audio
+Música: sonido original – Empty
+
+Descripción: Baby Jessica, Texas 1987: 58 horas en un tubo de 20 cm y todo el país mirando. La única que no lo recuerda es ella #babyjessica #truestory #latinosenusa #historiasreales 
+
+- **0s** Esta niña de un año y medio cayó a un pozo del ancho de un plato.
+- **3.3s** Durante dos días y medio, todo Estados Unidos se quedó frente a la tele, esperando.
+- **7.3s** Para sacarla tuvieron que atravesar roca sólida, centímetro a centímetro.
+- **11.2s** Esta es la historia de Baby Jessica.
+- **13.3s** Midland, Texas, 1987.
+- **15.7s** Un pueblo de pozos de petróleo en medio del desierto.
+- **18.3s** Ese año el precio del petróleo se había desplomado.
+- **20.6s** Y muchos hombres del pueblo se habían quedado sin trabajo.
+- **22.9s** Recuerda eso, porque va a importar.
+- **24.4s** Miércoles 14 de octubre por la mañana.
+- **26.4s** En el patio de una casa, unos niños juegan.
+- **28.5s** La dueña de la casa cuidaba niños y entre ellos estaba su sobrina, Jessica McClure, de 18 meses.
+- **33.7s** Su mamá, Sissy, tenía apenas 17 años.
+- **36.4s** Suena el teléfono y Sissy entra a contestar.
+- **38.6s** Fueron unos minutos.
+- **39.6s** Cuando sale, Jessica ya no está.
+- **41.6s** Escondido entre el pasto había un pozo de agua viejo, seco y abandonado.
+- **45.3s** La boca del tubo medía 20 centímetros, más o menos lo que mide un plato.
+- **48.8s** Y Jessica había caído adentro.
+- **50.5s** Bajó casi 7 metros, la altura de un edificio de dos pisos.
+- **54s** Ahí el tubo se angostaba y se quedó atorada.
+- **56.5s** Con una pierna hacia arriba y la frente pegada al metal.
+- **59s** Desde arriba se escuchaba su llanto.
+- **60.9s** Llamaron emergencias.
+- **62s** Los primeros en llegar fueron los bomberos de Midland.
+- **64.1s** Lo primero era que pudiera respirar.
+- **65.9s** Un bombero cortó una manguera de jardín, la conectó a un tanque de oxígeno y la bajó por el tubo.
+- **70.3s** Pero sacarla era otra cosa.
+- **71.8s** Por ese tubo no cabía ningún adulto.
+- **73.6s** Y si intentaban romperlo para hacerlo más ancho, la tierra podía caerle encima.
+- **77.3s** Así que tuvieron una idea.
+- **78.5s** Cabar un segundo pozo al lado del primero, más profundo que ella.
+- **81.9s** Y desde abajo, abrir un túnel de lado hasta llegar a Jessica.
+- **85s** Para eso necesitaban una máquina de perforar.
+- **87.2s** Y aquí es donde importa lo del petróleo.
+- **89.1s** A unos kilómetros, tres hombres trabajaban en una carretera con una perforadora.
+- **92.8s** Rentarla costaba 250 dólares la hora.
+- **95.4s** La llevaron al patio y no cobraron nada.
+- **97.6s** Detrás de ellos llegaron decenas de petroleros sin trabajo.
+- **100.4s** Que sabían hacer exactamente esto.
+- **102.3s** Agujeros en la tierra.
+- **103.4s** La perforadora empezó a bajar.
+- **104.9s** Los primeros metros fueron fáciles.
+- **106.6s** Y entonces chocó con roca.
+- **108.1s** Roca sólida.
+- **109.1s** Mucho más dura de lo que nadie esperaba.
+- **111.1s** Las brocas se gastaban y había horas en que avanzaban apenas unos centímetros.
+- **114.8s** Mientras tanto, en el fondo del pozo pasó algo que nadie olvidó.
+- **118.2s** Los rescatistas pidieron silencio.
+- **119.9s** Y desde abajo subió una vocecita.
+- **121.8s** Jessica estaba cantando.
+- **123.2s** Cantaba la canción de Winnie Poo.
+- **124.8s** Arriba, a hombres enormes, llenos de lodo, se le salieron las lágrimas.
+- **128.8s** A veces también la oían llamar a su mamá.
+- **130.7s** Y desde arriba le hablaban para que no se sintiera sola.
+- **133.2s** Para la noche, el patio ya estaba lleno de cámaras.
+- **136s** Los canales de televisión cortaron su programación.
+- **138.3s** Y una cadena nueva, que transmitía noticias las 24 horas,
+- **141.4s** lo puso en vivo sin parar.
+- **143s** Fue de las primeras veces que un país entero miró un rescate en directo.
+- **146.4s** Y desde otros países también lo seguían, hora por hora.
+- **149s** Los restaurantes del pueblo mandaban comida gratis.
+- **151.4s** Llegaban cartas, juguetes y dinero de todo el país.
+- **154.4s** Y un hombre llegó con una oferta muy rara.
+- **156.5s** Se llamaba Ron Short y había nacido sin clavículas.
+- **159.4s** Podía juntar los hombros por delante del pecho y caber donde nadie más cabía.
+- **163.2s** Se ofreció a bajar.
+- **164.2s** Al final no hizo falta, pero nadie olvidó que estuvo ahí.
+- **167s** Listo, pasó el primer día, pasó la primera noche.
+- **169.4s** El segundo pozo por fin llegó más abajo que Jessica.
+- **172.2s** Ahora venía lo más difícil, el túnel de lado.
+- **174.8s** Las máquinas que temían estaban hechas para acabar hacia abajo, no hacia un costado.
+- **178.5s** Así que los hombres bajaban uno por uno.
+- **180.5s** Se acostaban en el túnel y golpeaban la roca con martillos de aire.
+- **183.8s** Cada uno aguantaba unos minutos y los hubían agotado.
+- **186.8s** Y cada golpe hacía temblar la tierra alrededor de la niña.
+- **189.7s** Entonces trajeron algo que casi nadie había visto.
+- **192.3s** Un chorro de agua tan fino y con tanta presión que cortaba la piedra como un cuchillo.
+- **197.1s** Era una tecnología nueva y fue la que abrió el último tramo.
+- **200s** 45 horas después de la caída, el túnel llegó al tubo.
+- **203.3s** Por fin la tenían a un brazo de distancia, pero Jessica no salía.
+- **206.6s** Estaba tan apretada que no podía enjalarla sin lastimarla.
+- **209.5s** Bajó un paramedico, Robert o Donald, elegido por ser el más delgado.
+- **213.2s** Se arrastró por el túnel hasta el tubo y con mucho cuidado empezó a soltarla poco a poco.
+- **217.9s** El primer intento no funcionó.
+- **219.4s** Subió, descansó y volvió a bajar.
+- **221.6s** Viernes 16 de octubre en la noche.
+- **223.9s** Arriba, miles de personas esperaban en silencio.
+- **226.5s** Y de pronto, Donald empezó a subir con ella en brazos.
+- **229.4s** Arriba la recibió otro paramedico, Steve Forbes, que la sacó a la luz.
+- **233.1s** En vuelta, sucia y viva, después de 58 horas.
+- **237.2s** El patio explotó en aplausos.
+- **239.1s** Sonaron las campanas de las iglesias y los carros tocaron el klaxon por todo el pueblo.
+- **243.5s** Un fotógrafo del periódico local tomó la foto de ese momento.
+- **246.4s** Esa foto ganó el premio Pulitzer.
+- **248.4s** Tres días después, la Bolsa de Nueva York tuvo la peor caída de su historia en un solo día.
+- **253.4s** Y aún así, esa semana medio país seguía hablando de Jessica.
+- **256.8s** Pero la historia no acabó ahí.
+- **258.3s** Su pie había pasado dos días sin sangre y los médicos temían perderlo.
+- **262.2s** La metieron en una cámara de oxígeno una y otra vez.
+- **265.2s** Al final, se salvó el pie y solo perdió un dedito.
+- **268s** Le quedó una cicatriz en la frente, donde estuvo pegada al metal.
+- **270.8s** El presidente Reagan dijo que todo el país se había vuelto su padrino.
+- **274.2s** Hasta le hicieron una película.
+- **275.6s** Y la gente mandó tantas donaciones que le abrieron un fondo para cuando cumpliera 25 años.
+- **280.1s** Y aquí viene lo más curioso.
+- **281.7s** Jessica no se acuerda de nada, ni del pozo, ni de la canción, ni de las cámaras.
+- **286.6s** Se enteró de su propia historia a los cinco años, viéndola en un programa de televisión.
+- **290.5s** Pero el que la sacó sí se acordaba de todo.
+- **292.6s** Robert O'Donnell pasó de héroe nacional a no poder sacarse esos días de la cabeza.
+- **297.1s** Murió en 1995 con 37 años.
+- **300.2s** Y Jessica creció, terminó la escuela, se casó y tuvo dos hijos.
+- **304.2s** A los 25 años recibió el fondo, aunque una parte se había perdido en la crisis de 2008.
+- **308.6s** Nunca se quiso borrar la cicatriz de la frente y vive a menos de tres kilómetros de aquel patio.
+- **313.2s** Un año después del rescate, ella misma destapó un monumento a los que la sacaron.
+- **317s** Todo un país la vio salir de ese tubo de 20 centímetros.
+- **320s** Y la única persona que no recuerda esas 58 horas es ella.

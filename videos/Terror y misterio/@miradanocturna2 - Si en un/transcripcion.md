@@ -1,0 +1,55 @@
+# Audio
+Música: sonido original – Mirada Nocturna
+
+Descripción: Si en un vuelo de madrugada la tripulación tapa con una manta al pasajero de al lado , no preguntes . #historiasdeterror  #miedo  #paranormal  #aviones  #vuelos 
+
+- **0s** Si en un vuelo de madrugada la tripulación tapa con una manta al pasajero de al lado, no preguntes.
+- **6s** Y si la manta se mueve, no la levantes.
+- **10s** Diego tiene 27 años, vuelo nocturno de 11 horas, asiento del medio.
+- **16s** A su derecha, en el 34C, un señor mayor, con terno gris y olora colonia antigua.
+- **23s** El señor le invita un caramelo de limón.
+- **26s** Es mi último viaje, le dice. Allá me están esperando.
+- **30s** Diego sonríe por cortesía. Se pone los audífonos. Se duerme.
+- **36s** Lo despierta un movimiento. La cabina está oscuras.
+- **40s** Dos asafatas están arrodilladas en el pasillo.
+- **43s** El señor del 34C tiene una manta encima, hasta la cabeza, y el cinturón abrochado sobre la manta.
+- **51s** No se preocupe, joven. Susurra una. El señor está descansando.
+- **56s** Pero Diego escucha a la otra decirle al oído.
+- **59s** Lo dejamos en su asiento hasta aterrizar. El vuelo va lleno.
+- **63s** Diego se queda quieto. Faltan seis horas, y no hay otro asiento.
+- **69s** Intenta no mirar, pero la manta sube y baja despacio, como si respirara.
+- **77s** Se dice que es el aire acondicionado.
+- **80s** Hasta que, debajo de la manta, una mano le agarra la muñeca.
+- **84s** Fría, mojada, y una voz, desde abajo de la tela, le susurra.
+- **90s** No dejes que me bajen a la bodega.
+- **93s** Diego aprieta el botón de llamada.
+- **95s** Nadie viene.
+- **97s** Separa en su asiento para pedir ayuda.
+- **101.8s** Y entonces lo ve.
+- **103.8s** No es solo el señor.
+- **105.8s** Todos los pasajeros del avión tienen una manta encima.
+- **109.8s** Hasta la cabeza, con el cinturón abrochado.
+- **112.8s** Fila tras fila.
+- **114.8s** Todos, menos él.
+- **116.8s** Por el pasillo viene una safata, sonriendo, con una manta doblada en las manos.
+- **121.8s** Ya casi llegamos, joven. Póngase cómodo.
+- **124.8s** Diego cierra los ojos y grita.
+- **127.8s** Cuando lo abre, las luces están prendidas.
+- **130.8s** La gente lo mira. Nadie tiene manta.
+- **133.8s** El 34C está vacío.
+- **136.8s** La asafata, confundida, revisa la lista.
+- **139.8s** Ese asiento voló vacío desde México, señor.
+- **142.8s** Aterrizan. Diego baja primero.
+- **145.8s** Desde la ventana de la manga ve a los trabajadores descargar la bodega.
+- **149.8s** Maletas, una jaula con un perro,
+- **152.8s** y una caja larga de madera, con una etiqueta.
+- **155.8s** H-U-M. Restos humanos.
+- **159.8s** El perro, en su jaula, no deja de ladrarle a la caja.
+- **163.8s** Diego mete la mano al bolsillo buscando su celular.
+- **166.8s** Encuentra algo pegajoso, un envoltorio de caramelo de limón.
+- **171.8s** Y en su muñeca, todavía húmedas, las marcas de cinco dedos.
+- **176.8s** En la etiqueta de la caja, el nombre del pasajero.
+- **179.8s** Fecha de fallecimiento hace tres días.
+- **182.8s** Y el destino final no es esta ciudad.
+- **185.8s** Es la de Diego.
+- **187.8s** En el mismo vuelo de conexión que él tiene que tomar ahora.

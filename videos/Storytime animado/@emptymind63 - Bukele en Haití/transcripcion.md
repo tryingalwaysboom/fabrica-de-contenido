@@ -1,0 +1,116 @@
+# Audio
+Música: sonido original – Empty
+
+Descripción: Bukele en Haití: preguntó por X dónde estaba la casa del jefe de los 400 Mawozo y dos días después ya no existía. #latinosenusa #curiosidadesenespañol #historiasreales #bukele #haiti 
+
+- **0s** Bukele preguntó por equis dónde quedaba la casa del jefe de una pandilla.
+- **3.7s** Dos días después, esa casa ya no existía.
+- **6.2s** Y lo más raro es que la casa no estaba en El Salvador, estaba en Haití.
+- **9.9s** Para entender cómo llegó Bukele hasta ahí, hay que regresar unas semanas.
+- **13.3s** Haití es el país más pobre de América y comparte isla con República Dominicana.
+- **17.4s** Hoy, casi toda su capital, Puerto Príncipe, está en manos de pandillas.
+- **21.2s** Controlan las carreteras, los barrios y hasta la entrada a la ciudad.
+- **24.6s** Casi un millón y medio de personas han tenido que dejar sus casas.
+- **27.8s** Y una de las pandillas más temidas se llama Cuatrocientos Maguoso.
+- **31.4s** Su nombre quiere decir algo así como los Cuatrocientos Novatos, pero de novatos no tienen nada.
+- **36.4s** Dominan la llanura de cul-de-sac al este de la capital, en el camino hacia la frontera.
+- **40.3s** Y su jefe se llama Wilson Josef, le dicen Lanmosan Yu.
+- **44s** En criollo Haitiano quiere decir que la muerte no avisa el día.
+- **47.1s** En 2021, su pandilla se llevó a 17 misioneros, casi todos de Estados Unidos.
+- **51.8s** Desde entonces, Estados Unidos ofrece hasta un millón de dólares por él y nunca lo han atrapado.
+- **56.7s** Ahora, ¿qué tiene que ver el Salvador con todo esto?
+- **58.9s** Haití le pidió ayuda al mundo para enfrentar a las pandillas.
+- **61.8s** Y el Salvador mandó unos 200 militares, sobre todo para atender heridos y sacarlos en helicóptero.
+- **66.7s** Entre ellos, iban cuatro técnicos de aviación, los que mantienen funcionando los helicópteros.
+- **70.9s** No eran soldados de combate.
+- **72.2s** El 18 de octubre, los cuatro volvían de un supermercado a su base, iban en una camioneta blindada.
+- **77s** Al pasar por Croix de Bouquet, unos hombres armados los rodearon.
+- **79.9s** El lanzaron un explosivo a la camioneta y la prendieron fuego, y los cuatro desaparecieron.
+- **84.3s** Dos semanas después, la policía encontró la camioneta, quemada y vacía.
+- **87.9s** De ellos, mi rastro.
+- **89.4s** Y ahí fue cuando Bouquet les se enojó.
+- **91.2s** El presidente que encerró a miles de pandilleros en su país les mandó un mensaje a las pandillas de Haití,
+- **96s** que le devolvieran a sus hombres o iban a sentir las consecuencias.
+- **99s** Y no se quedó en palabras.
+- **100.1s** En unas dos semanas, pasó de 200 militares a más de 2000, diez veces más.
+- **105s** Llegaron soldados, camiones y helicópteros de ataque.
+- **107.7s** Su misión, encontrar a los cuatro técnicos.
+- **109.9s** Pero el caso se enredó.
+- **111.1s** Una organización entregó unos restos en el aeropuerto y dijo que eran ellos.
+- **114.7s** Bouquet le lo desmintió.
+- **115.8s** Uno de esos restos ni siquiera era de un adulto.
+- **118s** El jefe de los 400 mauoso dijo que su pandilla no tuvo nada que ver y culpó a otra banda.
+- **123.1s** El gobierno de Haití dice que se los llevaron.
+- **125.1s** Y el Salvador insiste en que siguen vivos.
+- **127.5s** Mientras los buscaban, en Haití ya trabajaba otra fuerza.
+- **130.5s** Una que casi nadie ve.
+- **131.8s** Una fuerza de drones.
+- **133.3s** Opera desde la oficina del primer ministro, junto a la policía,
+- **136.1s** con ayuda de una empresa de seguridad de Estados Unidos.
+- **138.7s** Son drones cargados con explosivos,
+- **140.6s** que vuelan directo a su objetivo.
+- **142.3s** A principios de año, ya habían tumbado las casas de otro jefe de pandilla.
+- **145.7s** Y según el Miami Herald, a finales de octubre atacaron una casa del jefe de los 400 mauoso.
+- **150.5s** Él sobrevivió y se escondió.
+- **152s** Entonces, a principios de noviembre,
+- **153.7s** una usuaria publicó en X la foto de una casa enorme.
+- **156.8s** Grande, nueva, de varios pisos, en medio de una zona muy pobre.
+- **160.5s** Y preguntó cómo un jefe de pandilla podía construirse algo así.
+- **163.7s** Decían que era la casa de Lanmosan Yu.
+- **165.8s** Y Bouquet le contestó.
+- **167s** En criollo Haitiano, para que lo entendieran allá.
+- **169s** ¿Dónde está esa casa?
+- **170.1s** Dénnos la dirección exacta y la vamos a destruir.
+- **172.6s** El mensaje le dio la vuelta al mundo.
+- **174.5s** Y la pandilla respondió.
+- **175.7s** Sacón comunicado diciendo que esa casa era un símbolo de paz.
+- **179.3s** Dijo que en el techo tenían una bandera blanca.
+- **181.5s** Y que querían dialogar, no rendirse.
+- **183.2s** Hasta le habían escrito una carta a la ONU, pidiendo que alguien neviara.
+- **186.4s** La ONU contestó que recibir una carta no significa aceptarla.
+- **189.7s** Pasaron dos días.
+- **190.9s** Domingo 8 de noviembre, 2 y media de la madrugada.
+- **193.6s** Y entonces llegaron los drones.
+- **195.4s** Detrás, cuatro helicópteros.
+- **197.1s** Dos de Haití y dos del Salvador.
+- **198.8s** En tierra, la policía Haitiana, con apoyo de soldados salvadoreños.
+- **202s** Los drones cayeron, uno tras otro, sobre la casa.
+- **204.6s** Según dos fuentes del Miami Herald, adentro había hasta 20 hombres armados de la pandilla.
+- **209s** Y varios no salieron vivos.
+- **210.7s** Después, Bouquet le publicó el video de las explosiones.
+- **213.3s** Y escribió, otra vez en criollo.
+- **215s** Destruimos la casa de la muerte y el cuartel de los 400 mauoso.
+- **218.4s** Dijo que la mayoría de los pandilleros huyó sin siquiera intentar pelear.
+- **221.9s** Para él, era una promesa cumplida.
+- **223.7s** Pero hay un detalle.
+- **224.8s** Lanmosan Yu no estaba en la casa.
+- **227s** Según una organización de derechos humanos, ya se había escondido del otro lado de la capital.
+- **231.1s** El hombre por el que ofrecen un millón de dólares sigue suelto.
+- **234.1s** Y los cuatro técnicos salvadoreños siguen sin aparecer.
+- **236.8s** Ese mismo fin de semana, el primer ministro de Haití anunció la muerte de otro jefe de pandilla.
+- **241.5s** Matías Santil, un jefe de pandilla menos, escribió.
+- **244.5s** Pero los drones también tienen un costo.
+- **246.7s** Según la ONU, en menos de un año estos ataques dejaron cientos de muertos.
+- **250.5s** Y no todos eran pandilleros.
+- **252.1s** Y en Haití ya no está claro quién manda a quién.
+- **254.5s** Hoy hay al menos cinco fuerzas distintas.
+- **256.7s** La policía, el ejército, la fuerza de la ONU, los drones y los soldados de Bukele.
+- **261.2s** Y la mayoría de los salvadoreños no responde a la ONU, sino a un acuerdo directo con Haití.
+- **265.5s** Mientras tanto, en las calles de Haití pasó algo que nadie esperaba.
+- **268.9s** Cientos de personas salieron a marchar en Puerto Príncipe.
+- **271.6s** Pero no contra Bukele, a favor de él.
+- **273.9s** Le pedían que liberara a sus barrios, con un lema en criollo.
+- **276.6s** Desbloquea el país.
+- **277.9s** Algunos dijeron que confían más en él que en su propio gobierno.
+- **280.7s** Otros advierten que el Salvador no puede pagar una guerra larga en otro país.
+- **284.6s** Y la pandilla tampoco se quedó callada.
+- **286.5s** Anunció una marcha para el 18 de noviembre en la Plaza de Crúa de Bukele.
+- **289.9s** Justo un mes después de que desaparecieron los cuatro técnicos.
+- **293s** En la misma zona donde los emboscaron.
+- **294.8s** Así que esta historia todavía no termina.
+- **297.3s** Un presidente preguntó por X dónde quedaba una casa en otro país.
+- **301s** Y dos días después, la casa ya no estaba.
+- **303.2s** Pero lo que de verdad fue a buscar Haití, cuatro hombres que reparaban helicópteros,
+- **306.9s** todavía no aparece.
+- **308s** Y el dueño de la casa que tumbaron sigue escondido, en algún lugar de Puerto Príncipe.
+- **311.8s** Ahora la pregunta es ¿Quién va a encontrar primero a quién?

@@ -1,0 +1,78 @@
+# Audio
+Música: sonido original – Empty
+
+Descripción: Al Capone, el gánster más temido de EE. UU., cayó por no pagar impuestos… y por un traidor de su banda. Mira hasta el final 👀 #A#AlCaponeM#MafiaH#HistoriaRealC#ChicagoAlcatraz 
+
+- **0s** Al Capone fue el gangster más temido de Estados Unidos, y nunca pudieron condenarlo por un
+- **4.3s** solo asesinato. Mandaba en una ciudad entera, compraba policías, jueces y políticos y
+- **8.7s** quien hablaba contra él desaparecía. Al final cayó por algo ridículo, no pagar sus impuestos.
+- **13.5s** Pero lo que de verdad lo hundió no fue un policía ni un juez, fue un traidor dentro
+- **17s** de su propia banda. Y lo que le pasó a ese traidor es lo más increíble de toda esta
+- **20.6s** historia. Alfonso Capone nació en Brooklyn, Nueva York en 1899, hijo de inmigrantes
+- **24.8s** italianos. De joven trabajaba en la puerta de un club y una noche le dijo algo
+- **28.2s** a la mujer equivocada. El hermano de ella sacó una navaja y le cortó la cara tres veces.
+- **31.9s** De ahí le quedó el apodo que odió toda su vida. Scarface, cara cortada. Él contaba que eran heridas
+- **37s** de guerra. En 1919, un jefe de la mafia, Johnny Torrio, se lo llevó a Chicago. Empezó como
+- **41.6s** guardia de la puerta. 6 años después, a Torrio lo acribillaron a balazos en la calle.
+- **45.2s** Sobrevivió, pero tuvo tanto miedo que lo dejó todo y le dio el mando a Capone.
+- **48.8s** Al Capone tenía 26 años y era el dueño de Chicago, y llegó en el momento perfecto.
+- **53.5s** En Estados Unidos acababan de prohibir el alcohol. Nadie podía fabricarlo,
+- **56.7s** venderlo ni beberlo. Pero la gente seguía queriendo beber, así que Capone se lo dio.
+- **60.6s** Cervecerías escondidas, camiones que cruzaban la ciudad de noche y cientos de bares secretos
+- **64.8s** detrás de puertas sin letrero. Se calcula que su banda ganaba unos 100 millones de dólares al año.
+- **68.8s** Y para que nadie lo molestara, pagaba. Policías, jueces, alcaldes. En su tarjeta de presentación
+- **73.6s** decía, vendedor de muebles usados. Y lo más difícil para la policía era esto. No había
+- **77.7s** ni un solo papel con su nombre. No tenía cuentas en el banco. No firmaba nada. Todo lo pagaba
+- **82s** en efectivo. Sobre el papel, al Capone no tenía ni un centavo. Y los que podían hablar
+- **85.8s** contra él, de pronto ya no recordaban nada o no volvían a aparecer. Hasta que una mañana
+- **89.8s** de invierno se pasó de la raya. 14 de febrero de 1929, día de San Valentín.
+- **94.2s** Unos hombres vestidos de policías entraron a un garaje de una banda rival. Pusieron a
+- **97.8s** siete hombres contra la pared y los fusilaron. Capone estaba a 2000 kilómetros, en su mansión
+- **101.9s** de Florida. Nadie pudo probar nada. Pero las fotos salieron en todos los periódicos. Y el
+- **105.9s** país entero se horrorizó. Lo llamaron el enemigo público número 1. Y el mismo
+- **109.8s** presidente de Estados Unidos ordenó, hay que acabar con Capone. El gobierno mandó
+- **113.6s** dos equipos. El primero, el famoso Elliot Ness y sus cintocables, agentes que nadie podía sobornar.
+- **118.6s** Rompían puertas, destrozaban cervecerías y tiraban el alcohol a la calle. Le hicieron
+- **122.3s** perder millones. Pero no lograron meterlo preso. El que lo consiguió fue el otro equipo. Un grupo
+- **126.9s** de contadores del gobierno que no llevaba pistolas, sino lápices. Su jefe se llamaba Frank
+- **131.3s** Wilson y tenía una idea. Unos años antes, la Corte Suprema había decidido algo que casi
+- **135.4s** nadie tomó en serio. El dinero que ganas con un delito también paga impuestos. Y al Capone
+- **139.6s** nunca había pagado ni un dólar. Solo había que probar que ese dinero era suyo. Y eso
+- **143.6s** parecía imposible. Wilson pasó meses revisando miles de papeles. No encontró nada. Hasta que
+- **148.3s** una noche, ya tarde, solo en la oficina, abrió un archivador viejo. Dentro había un libro
+- **152.6s** de cuentas olvidado de uno de los casinos de Capone. Páginas tras páginas, las ganancias
+- **156.4s** del casino, repartidas entre unas iniciales. Y una línea decía, pagado por Al. Era
+- **160.8s** la primera prueba escrita del dinero de Al Capone. Pero un libro no habla. Wilson
+- **164.6s** necesitaba al hombre que lo había escrito. Durante tres semanas comparó esa letra
+- **168s** con miles de firmas, de bancos, de fianzas, de listas de votantes. Hasta que una coincidió.
+- **172.7s** Se llamaba Leslie Schomway, el contador del casino. Pero había desaparecido. Y entonces,
+- **177.1s** alguien le susurró a Wilson dónde estaba, alguien de dentro. Schomway estaba escondido
+- **181s** en Miami, trabajando en una pista de carreras de perros. Wilson lo encontró y lo convenció de
+- **184.8s** declarar contra Capone. Schomway aceptó. Poco después, esa misma voz de dentro
+- **188.7s** le dio otro aviso a Wilson. Capone había contratado asesinos para matarlo.
+- **192.2s** Wilson empezó a cambiar de hotel cada pocos días. En junio de 1931, Al Capone fue
+- **196.6s** acusado de no pagar sus impuestos. Sus abogados hicieron un trato. Si se declaraba culpable,
+- **200.6s** sólo dos años y medio de cárcel. Capone sonrió. Pero el juez se negó. Habría juicio. Y Capone
+- **205s** tenía un plan. Sus hombres consiguieron la lista de los que iban a hacer el jurado y fueron a verlos
+- **208.8s** uno por uno, con dinero o con amenazas. Pero la voz de dentro volvió a hablar. Y el primer día
+- **213.4s** del juicio, el juez hizo algo que nadie esperaba. Cambió el jurado entero por el de otro
+- **217.4s** juicio que empezaba ese mismo día en otra sala. Doce desconocidos, a los que Capone
+- **221.4s** nunca había visto. Esa noche los encerraron en un hotel para que nadie pudiera tocarlos.
+- **225.4s** Capone entendió que esta vez no podía comprar a nadie. 11 días después, el veredicto culpable.
+- **230.6s** 11 años de cárcel. El hombre que había controlado Chicago entraba preso por unos
+- **234.4s** papeles de impuestos. Al principio, en una cárcel de Atlanta, seguía viviendo como un rey. Alfombras,
+- **239s** visitas, dinero. Así que lo mandaron al peor lugar posible. Alcatraz. Una isla de roca en medio
+- **244s** de la bahía de San Francisco. Ahí no era nadie. Un preso más, con un número. Otro preso
+- **248.1s** lo apuñaló por la espalda. Y una enfermedad que llevaba años escondida empezó a comerle
+- **252s** el cerebro. Cuando salió, en 1939, tenía la mente de un niño de 12 años. Murió en Florida,
+- **256.9s** a los 48 años. Pero falta una pregunta. ¿Quién era la voz de dentro? ¿Quién le dijo a Wilson
+- **261.5s** dónde estaba el contador? ¿Quién lo salvó de los asesinos? ¿Y quién avisó del jurado
+- **265s** comprado? Se llamaba Edward Oger. Le decían Eddie Elfácil. Era el abogado de Al Capone,
+- **269.5s** y su socio en las pistas de perros. Uno de sus hombres de confianza. Nadie sabe del todo
+- **273.4s** por qué lo traicionó, pero alguien no lo olvidó. El 8 de noviembre de 1939,
+- **277.6s** Oger manejaba por Chicago. Un auto se le puso al lado y lo mataron escopetazos. Una
+- **281.7s** semana antes de que Al Capone saliera libre. Pero Oger tenía un hijo, Butch, piloto de la marina.
+- **286.5s** Tres años después, en plena guerra, nueve bombarderos japoneses volaron hacia su barco.
+- **290.5s** Butch salió solo a su encuentro y derribó cinco. Le dieron la medalla más alta del país. Y hoy,
+- **295.2s** el aeropuerto más grande de Chicago, la misma ciudad de Al Capone, lleva su nombre.
+- **298.9s** Oger. Cada día, miles de aviones aterrizan en el apellido del hombre que traicionó a Al Capone.

@@ -1,0 +1,62 @@
+# Audio
+Música: sonido original – Mirada Nocturna
+
+Descripción: Don Anselmo compro una hacienda en las afueras de Oaxaca por la mitad de su valor. #historiasdeterror #miedo  #parati #creepy #oaxaca 
+
+- **0s** Don Anselmo creyó haber encontrado el negocio de su vida cuando compró una enorme hacienda
+- **5.3s** en las afueras de Oaxaca por menos de la mitad de su valor.
+- **9.8s** El vendedor tenía tanta prisa por deshacerse de ella que aceptó el dinero sin siquiera
+- **14.7s** negociar y entregó las llaves el mismo día.
+- **18.8s** Sin embargo, antes de marcharse hizo una última petición, que jamás abrieran la habitación
+- **25.6s** ubicada en el extremo norte de la hacienda.
+- **29.5s** Don Anselmo llegó acompañado de sus nietos, Mateo y Diego, y de su viejo amigo, el padre
+- **35s** Julián.
+- **36.5s** Los cuatro quedaron impresionados por el tamaño de la propiedad.
+- **40.8s** Había enormes corredores, establos abandonados, habitaciones cubiertas de polvo y un patio
+- **47.6s** central rodeado de árboles secos.
+- **51.3s** Durante los primeros días comenzaron a limpiar la hacienda.
+- **55s** Todo parecía tranquilo hasta que Mateo descubrió una puerta bloqueada con gruesas tablas.
+- **61.9s** Cuatro clavos de hierro atravesaban el marco y varias marcas oscuras cubrían la madera.
+- **68.1s** La advertencia del vendedor despertó la curiosidad de los muchachos.
+- **72.5s** Diego encontró una abertura entre las tablas y distinguió juguetes antiguos en el interior.
+- **79.2s** Después de retirar los obstáculos, los cuatro entraron.
+- **83.1s** La habitación estaba llena de dibujos infantiles.
+- **86.7s** Algunos mostraban a una niña de cabello negro y detrás de ella una figura monstruosa con
+- **92.8s** brazos demasiado largos.
+- **95.8s** En el centro había una silla de madera con una muñeca de porcelana vestida de blanco.
+- **102s** Cuatro clavos de hierro atravesaban su vestido y sujetaban sus brazos y piernas a la silla.
+- **108.5s** El día de julián examinó los dibujos y encontró una advertencia escrita sobre la pared.
+- **114.3s** Nunca debían retirar los clavos.
+- **117.6s** Pero Diego ya estaba examinando uno de ellos.
+- **120.9s** Sin comprender su importancia, lo arrancó.
+- **124.3s** Los otros tres terminaron cayendo cuando tiró del vestido.
+- **128.2s** De pronto, un olor putrefacto llenó la habitación.
+- **132.4s** Las velas se apagaron y algo golpeó el techo con tanta fuerza que cayó polvo
+- **137.1s** sobre sus cabezas.
+- **139s** Los cuatro salieron apresuradamente.
+- **142.3s** Esa noche Mateo despertó al escuchar un ruido debajo de su cama.
+- **147s** Al encender la linterna descubrió pequeñas huellas de barro alrededor del colchón.
+- **153.2s** Algunas estaban manchadas de sangre.
+- **156.4s** Lo más aterrador era que las pisadas comenzaban en la puerta, recorrían las paredes y
+- **162.5s** terminaban sobre el techo.
+- **165.2s** Entonces aparecieron tres arañazos en la madera de su puerta.
+- **170s** Desde el otro lado, algo comenzó a deslizar lentamente sus dedos por debajo.
+- **176.3s** Mateo despertó a los demás.
+- **178.2s** Don Anselmo y Diego entraron en la habitación, pero encontraron el corredor vacío.
+- **184s** Sólo quedaban unas marcas negras en el suelo que conducían hacia la habitación prohibida.
+- **189.9s** Al amanecer, los cuatro regresaron para revisar la muñeca.
+- **194.1s** La encontraron de pie, aunque la silla seguía en el mismo lugar.
+- **198.5s** Su cabeza estaba inclinada y su vestido blanco tenía varias manchas oscuras.
+- **204.6s** Padre Julián se acercó cuidadosamente.
+- **207.7s** En ese instante, una pequeña mano negra apareció detrás de la muñeca y se aferró
+- **213.1s** al respaldo de la silla.
+- **215s** Los cuatro retrocedieron.
+- **217.1s** Una figura infantil salió lentamente de debajo de la cama.
+- **221.5s** Tenía el rostro de una niña, pero sus brazos llegaban casi hasta el suelo.
+- **226.6s** Su cuello se dobló hacia un costado y su boca se abrió de una manera imposible.
+- **232.2s** Después corrió hacia ellos.
+- **234.7s** Don Anselmo cerró la puerta justo cuando la criatura se abalanzó sobre la madera.
+- **239.4s** Los golpes hicieron temblar todo el corredor.
+- **242.6s** Cuando finalmente cesaron, Mateo descubrió algo escrito con sangre en la puerta.
+- **248.7s** Ya sé cómo se ven.
+- **250.9s** Y desde el interior de la habitación comenzó a escucharse la risa de los cuatro.

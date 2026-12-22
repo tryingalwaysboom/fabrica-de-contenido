@@ -1,0 +1,87 @@
+# Audio
+Música: sonido original - Empty – Empty
+
+Descripción: El robo del Banco Río: 200 policías afuera y los ladrones se fueron en botes por los desagües 🏦 ¿Sabías cómo los atraparon? #elrobodelsiglo #bancorio #historiasreales #robos
+
+- **0s** Sabías que en Argentina unos ladrones robaron un banco rodeado por 200 policías y cuando
+- **4.7s** entraron a buscarlos se habían esfumado, no había ventanas rotas, ni puertas forzadas,
+- **9.3s** ni un solo disparo. Solo encontraron armas de juguete y un cartel que se burlaba de todos.
+- **13.7s** Lo llamaron el robo del siglo y lo más increíble no es como entraron, sino como salieron y
+- **18.3s** al final los traicionó la persona que menos se imaginaban.
+- **21.3s** Todo empezó en la cabeza de un hombre que no parecía un ladrón. Se llamaba Fernando
+- **24.7s** Araujo, tenía 36 años, era pintor y profesor de karate y vivía en Acasuso,
+- **29.3s** un barrio rico al norte de Buenos Aires. En su propio barrio había una sucursal del
+- **32.8s** banco río y un día empezó a mirarla con otros ojos. Pensó en robarla, pero entrar y salir
+- **37.5s** por la puerta en un barrio lleno de policías era imposible y abandonó la idea.
+- **41.2s** Hasta que unas semanas después, a 10 cuadras del banco encontró algo que lo cambió todo,
+- **45.6s** algo que la policía tardaría horas en descubrir, pero para usarlo necesitaba gente,
+- **49.8s** dinero y casi un año de trabajo. Primero sumó a Sebastián García Volster,
+- **53.8s** un compañero del colegio que era un genio con las máquinas.
+- **56.4s** Después llegaron los profesionales, ladrones de verdad con años de cárcel encima y el más
+- **61s** importante de todos, un uruguayo llamado Luis Mario Vitez Ceyanes. Llevaba toda una vida en el
+- **65.8s** delito y de grandes golpes sabía mucho. Su trabajo no era abrir cajas, era hablar y para hacerlo bien
+- **70.8s** tomó clases de actuación. Durante meses compraron herramientas, disfraces y armas de juguete y
+- **75.8s** fabricaron una máquina para reventar cajas de seguridad a la que llamaron cañón power.
+- **79.6s** Sólo faltaba elegir el día, viernes 13 de enero de 2006 al medio día.
+- **84s** Dos hombres entran al banco río de Acasuso, uno de traje y otro disfrazado, con delantal y peluca.
+- **88.9s** Minutos después llegan dos más en auto por el estacionamiento y luego un quinto con gorra.
+- **93.2s** Sacan sus armas y en segundos el banco es suyo, 23 personas quedan como rehenes,
+- **97.7s** pero el jefe de seguridad lo ve todo por las cámaras y da la alarma. En minutos el banco está
+- **102.2s** rodeado patrulleros, el grupo alcón, francotiradores y las cámaras de televisión transmitiendo
+- **106.9s** en vivo. Para cualquier ladrón eso sería el final, pero para ellos era parte del plan.
+- **110.8s** Adentro el uruguayo toma el teléfono y empieza a negociar. Habla tranquilo,
+- **114.5s** educado, sin apuro y la prensa lo bautiza el hombre del traje gris. Pide tiempo,
+- **118.9s** promete soltar rehenes y lo cumple. Primero el guardia, después un empleado,
+- **122.7s** después una mujer embarazada. Afuera los negociadores creen que van ganando y adentro
+- **127.2s** pasa algo rarísimo. Los ladrones piden pizzas y gaseosas para los rehenes y hasta le cantan
+- **131.7s** el feliz cumpleaños a uno de ellos, pero mientras todos miran la puerta nadie mira la
+- **135.9s** bóveda. Allí abajo el resto de la banda está reventando cajas de seguridad,
+- **139.4s** una por una, joyas, dólares, euros, los ahorros de toda una vida. Abren 145 cajas.
+- **145.5s** A las 4 y media de la tarde el hombre del traje gris pide algo más, comida y bebida,
+- **149.7s** porque dice que cuando se entreguen van a pasar hambre y después de eso silencio.
+- **153.4s** Pasa una hora, pasan dos y afuera nadie entiende nada.
+- **156.4s** Hasta que a las 7 de la tarde una rehen llama a su hermana.
+- **159.2s** Hace rato que no se escucha los ladrones. El grupo alcón entra con todo. Los rehenes
+- **163.2s** están ahí, asustados pero vivos y los ladrones no están. No hay nadie en los
+- **167.2s** baños, ni en las oficinas, ni en el techo. 5 hombres se esfumaron de un banco rodeado
+- **171.4s** por 200 policías. En la bóveda encuentran las cajas abiertas, las armas, que eran de juguete
+- **176.6s** y un cartel. Dice, en barrio de ricachones, sin armas ni rencores, es solo plata y no
+- **181.4s** amores. Se habían burlado de todos. Pero por dónde salieron?
+- **185.2s** Recién a las 8 y media de la noche alguien mueve un mueble con ruedas en el vestuario
+- **188.5s** de la limpieza y detrás en el piso hay un agujero. Abajo hay un túnel y en
+- **192.5s** el túnel una bomba. La policía se frena en seco y espera 2 horas a los expertos
+- **196.6s** en explosivos. Cuando por fin la revisan descubren que la bomba también era falsa.
+- **200.7s** Dos horas más, regaladas a los ladrones. Ahora sí, volvamos a lo que Araujo encontró a 10 cuadras
+- **205.6s** del banco. Era una tapa de alcantarilla que bajaba a los desagües de la lluvia. Túneles
+- **209.5s** enormes que corren por debajo de todo el barrio. Con bolster los recorrieron, contando las tapas
+- **213.9s** una por una, hasta encontrar el que pasaba al lado del banco. Y desde ahí, durante meses,
+- **218.3s** cavaron un túnel hasta el piso del banco y dejaron el último tramo sin romper. El día
+- **222.4s** del robo, mientras el hombre del traje gris negociaba, bolster terminaba el agujero
+- **226.1s** desde abajo. Pero el desagüe tenía un problema, el agua. Así que construyeron un dique de
+- **229.9s** madera y metal para controlarla y prepararon dos botes de goma con un motor que hizo bolster.
+- **234.2s** Antes de las 5 de la tarde, mientras afuera esperaban la comida, bajaron las bolsas por
+- **238.1s** el agujero y se fueron navegando por debajo de la ciudad, por debajo de los patrulleros,
+- **242s** por debajo de los francotiradores. 14 cuadras después salieron por una alcantarilla,
+- **246s** donde los esperaba una camioneta. Y esa noche, mientras se repartían el dinero,
+- **249.6s** prendieron la tele y vieron en vivo cómo el grupo alcón entraba al banco vacío. ¿Cuánto
+- **253.8s** se llevaron? Nadie lo sabe exacto, pero se calcula que unos 19 millones de dólares. Era el robo
+- **259.2s** perfecto. Casi. Porque el plan tenía una sola falla. Y no estaba en el túnel, estaba en una casa.
+- **264.3s** Uno de los ladrones, Beto de la Torre, uno de los que entró disfrazado, tenía esposa,
+- **268.2s** Alicia. Y Alicia descubrió que su marido pensaba escaparse con el dinero y con su amante.
+- **272.3s** Furiosa llamó al fiscal y le dio los nombres de toda la banda. Al mismo tiempo,
+- **276.2s** la policía revisó 300 mil líneas de celular que usaron la antena del barrio ese día
+- **280.4s** y encontró los teléfonos de la banda. Un mes después, cae de la torre,
+- **283.3s** con 700 mil dólares en un bolso. Después, cae bolster en la costa y confiesa todo.
+- **287.9s** El hombre del traje gris que estaba en Uruguay se entrega y a Araujo lo encuentran acampando en
+- **292.1s** las montañas de San Juan, en lo que él llamaba un retiro espiritual. Cuando llegan los gendarmes,
+- **296.3s** les dice, no pierdan tiempo, yo soy Fernando Araujo. En 2010 los condenaron apenas de
+- **300.8s** entre 9 y 15 años y al Uruguayo a más de 20. En el juicio, el Uruguayo hasta escribió
+- **305.6s** una canción sobre el robo, pero las penas se redujeron y para 2014 todos estaban libres.
+- **310.1s** El hombre del traje gris volvió a Uruguay y abrió una joyería y cuando le preguntaron por el dinero,
+- **314.4s** dijo, ya me gasté 5 veces el botín. En 2020 su historia llegó al cine,
+- **318.5s** con Guillermo Franchella haciendo de él y de aquellos 19 millones, unos 17 nunca aparecieron.
+- **323.6s** Para muchos fue un robo sin víctimas, una venganza contra los bancos,
+- **326.9s** pero en esas cajas había ahorros de toda una vida, el dinero para una casa y hasta el
+- **331.2s** de un tratamiento contra el cáncer y todavía queda un misterio. Hay quienes dicen que
+- **334.9s** detrás de todo había un hombre más, un ex convicto al que llamaban el enano,
+- **338.7s** nunca lo detuvieron y los 17 millones siguen sin aparecer.

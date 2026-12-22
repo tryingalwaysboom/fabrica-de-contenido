@@ -1,0 +1,146 @@
+# Audio
+Música: sonido original – Empty
+
+Descripción: Un soldado de Corea del Norte cruzó la frontera bajo 40 balas. Y esa mañana ni siquiera pensaba escapar 👀 #coreadelnorte #historiasreales #ohchongsong #frontera #historia 
+
+- **0s** Sabías que un soldado de Corea del Norte cruzó corriendo la frontera más
+- **3.2s** vigilada del mundo, mientras sus propios compañeros le disparaban por la espalda.
+- **6.4s** Le dispararon unas 40 balas, cinco le dieron y aún así siguió corriendo.
+- **10.5s** Pero lo más raro de esta historia no es cómo logró cruzar.
+- **13.2s** Es que esa misma mañana él no tenía ningún plan de escaparse.
+- **16.1s** Y cuando los médicos del sur lo abrieron en el quirófano,
+- **18.2s** lo que encontraron dentro de su cuerpo dejó en shock a todo un país.
+- **21.4s** Esta es la historia real de Ho Chong Song.
+- **23.7s** Corea está partida en dos desde una guerra que oficialmente nunca terminó.
+- **27.7s** Entre el norte y el sur hay una franja de tierra de cuatro kilómetros de ancho,
+- **31s** llena de minas, alambradas y torres de vigilancia.
+- **33.4s** Se llama la zona desmilitarizada y justo en el medio hay un lugar donde los
+- **36.8s** soldados de los dos lados se miran cara a cara. Se llama Panmunjom.
+- **40.3s** Ahí, en algunas partes, la frontera no es un muro.
+- **43s** Es una línea baja de concreto que podrías pasar de un solo paso.
+- **45.8s** De un lado, guardias de Corea del Norte.
+- **47.4s** Del otro, soldados de Corea del Sur y de Estados Unidos.
+- **50s** Tan cerca que se ven las caras.
+- **51.6s** Y los soldados que Corea del Norte manda aquí no son soldados cualquiera.
+- **54.6s** Son elegidos uno por uno de familias en las que el régimen confía.
+- **57.6s** Porque si alguien fuera a escaparse alguna vez, sería por aquí.
+- **60.1s** Uno de ellos es un joven llamado Ho-chung Song, tiene 24 años y ya lleva ocho
+- **64.4s** en el ejército y su padre no es cualquier persona.
+- **66.7s** Según algunos informes, es general del ejército norcoreano en un país donde
+- **70s** millones de personas pasan hambre o es de los afortunados o al menos eso cree
+- **74s** todo el mundo. Acuérdate de esto porque más adelante va a importar 13 de
+- **77.3s** noviembre de 2017. Ese año el mundo entero está nervioso.
+- **80.6s** Corea del Norte está lanzando misiles y se teme una guerra con Estados Unidos
+- **83.9s** o también lo siente.
+- **85s** Después dirá que de verdad creía que la guerra iba a llegar.
+- **87.3s** Pero ese día le pasa algo más, algo que durante mucho tiempo nadie va a poder
+- **91.4s** explicar. Lo único que se sabe es que por la tarde o va al volante de un jeep
+- **94.9s** militar y va rápido, muy rápido. Baja por una carretera llena de árboles con las
+- **98.9s** luces de emergencia encendidas. Pasa un puesto de control sin frenar.
+- **101.8s** Los guardias no entienden qué está pasando y no saben que en unos minutos
+- **105.3s** le van a estar disparando. Delante tiene un puente con un nombre extraño,
+- **108.2s** el puente de las 72 horas. Corea del Norte lo construyó en solo 72 horas.
+- **112.8s** En 1976, después de una pelea mortal en esta misma frontera.
+- **116.7s** Oh, lo cruza a toda velocidad y desde este momento las cámaras del sur
+- **120.5s** graban cada segundo. Pasa junto a un enorme monumento de piedra con la letra
+- **124.1s** del fundador de Corea del Norte, Kim Il-sung. Los soldados norcoreanos
+- **127.2s** giran la cabeza. Aquí nadie maneja así. Nunca. Algunos empiezan a correr
+- **130.9s** detrás de él. Unos cuatro minutos después de pasar el puesto ya casi
+- **133.9s** llega a la línea y entonces a pocos metros de la frontera una de sus
+- **137.1s** ruedas cae en una sanja. El jeep se queda atascado, acelera,
+- **140s** las ruedas giran, no se mueve. Detrás de él cuatro soldados corren
+- **143.3s** hacia él con sus armas. Son soldados de su propia unidad.
+- **145.6s** Oh, tiene unos segundos para decidir. Abre la puerta y corre. Lleva una
+- **149s** chaqueta gruesa, acolchada de invierno. Corre entre dos árboles directo
+- **152.6s** hacia el sur. Los cuatro soldados se detienen y abren fuego.
+- **155.1s** Uno se tira al suelo con un fusil AK-47. Los otros disparan sus pistolas.
+- **158.7s** Algunos están a solo unos metros de él, unas 40 balas en cuestión
+- **162s** de segundos. Las balas le atraviesan la chaqueta, una le da, luego otra.
+- **165.3s** Siente la sangre correr por su cuerpo y sigue corriendo.
+- **167.8s** Cruza la línea y entonces pasa algo que rompe la regla más
+- **170.8s** importante de esta frontera desde 1953. Uno de los soldados
+- **174.3s** norcoreanos que lo persigue cruza la frontera detrás de él.
+- **177s** Durante unos segundos, un soldado norcoreano armado está pisando
+- **180.2s** Corea del Sur. Se da cuenta de lo que hizo, frena y regresa corriendo.
+- **183.4s** Según el armisticio que detuvo la guerra, disparar a través de esta
+- **186.2s** línea y cruzarla está prohibido. Corea del Norte acaba de hacer
+- **189.2s** las dos cosas. Del lado del sur o da unos pasos más y cae
+- **192.5s** detrás de un muro bajo sobre un montón de hojas secas.
+- **194.9s** Tienes cinco balazos, pierde sangre muy rápido y no se puede mover.
+- **198.1s** Los soldados del sur lo ven, pero tienen un problema.
+- **200.2s** Los soldados del norte siguen ahí con sus armas.
+- **202.5s** Si alguien se levanta para ir por él, también le pueden disparar.
+- **205s** Y esto puede convertirse en una batalla.
+- **206.8s** Así que tres soldados surcoreanos hacen algo increíble.
+- **209.5s** Un oficial y dos argentos se tiran al suelo y se arrastran hacia el
+- **212.9s** entre las hojas, centímetro a centímetro, a la vista del norte.
+- **215.9s** Lo agarran y lo arrastran hasta ponerlo a salvo. Está vivo, pero apenas.
+- **219.2s** Un helicóptero militar de Estados Unidos viene a recogerlo.
+- **221.6s** En el aire, uno de sus pulmones colapsa.
+- **223.5s** La tripulación estadounidense le clava una aguja grande en el
+- **225.9s** pecho para que pueda seguir respirando.
+- **227.5s** Uno de ellos es un sargento de Texas llamado Gopal Singh.
+- **230.3s** Acuérdate de ese nombre, porque años después o lo va a querer encontrar.
+- **233.7s** Lo llevan a un hospital al sur de Ceúl, con uno de los
+- **235.7s** hirujanos de trauma más famosos del país, el doctor Lee Kukyong.
+- **239.1s** Años antes había salvado a un capitán de barco baleado por piratas o
+- **242s** malíes, pero ni él había visto nunca algo como lo que está a punto de
+- **245.6s** encontrar o perdió casi la mitad de su sangre.
+- **247.8s** Las balas le rompieron los intestinos en siete lugares, lo operan
+- **251s** y luego tienen que volver a operarlo.
+- **252.6s** Y mientras están dentro de él, encuentran algo que los deja helados,
+- **255.8s** gusanos, decenas de gusanos parásitos viviendo dentro de su cuerpo.
+- **259.8s** El más largo mide 27 centímetros.
+- **261.9s** También tiene tuberculosis y hepatitis B y en su estómago
+- **264.5s** casi no hay comida, solo granos de maíz duro y crudo.
+- **267.2s** Acuérdate, este no es un campesino muerto de hambre.
+- **269.6s** Es uno de los soldados elegidos, el hijo de un general.
+- **272.3s** Si así viven los afortunados, ¿cómo viven todos los demás?
+- **275s** Toda Corea del Sur habla de él durante días o está inconsciente,
+- **278.4s** conectado a una máquina para respirar.
+- **280s** Nadie sabe si va a despertar hasta que una mañana abre los ojos.
+- **283s** Le duele todo y lo primero que quiere saber es dónde está.
+- **285.9s** Esto es Corea del Sur. Los médicos le dicen que sí.
+- **288s** Y entonces pide algo que nadie espera. Música pop de Corea del Sur.
+- **291.4s** Canciones que en el norte te pueden costar un castigo.
+- **293.6s** Así que le ponen K-pop y películas de Estados Unidos.
+- **296.1s** Le encantan Todo Poderoso y la serie CSI.
+- **298.8s** El doctor les dice a los periodistas no se va a morir,
+- **301s** pero de noche tiene pesadillas, tiene terror de que lo devuelvan.
+- **304s** En el norte la reacción es rápida.
+- **305.6s** Cambian a todos los guardias de ese cruce.
+- **307.4s** Caban una sanja justo donde se atascó su Jeep
+- **309.5s** y ponen un portón nuevo en la carretera.
+- **311.1s** Nadie va a volver a bajar por esa carretera así.
+- **313.1s** Y los soldados que le dispararon años después
+- **315.1s** o va a decir algo de ellos que nadie espera.
+- **317.1s** Pero hay una pregunta que persigue esta historia desde el principio.
+- **319.4s** ¿Por qué corrió? No era pobre. Su padre era general.
+- **322.1s** Tenía todo lo que en el norte se puede tener.
+- **324s** Los periódicos publican rumores salvajes.
+- **325.9s** Que había cometido un crimen, que alguien había muerto.
+- **328.1s** Él dice que no es verdad.
+- **329.1s** Durante un año entero no dice nada en público.
+- **331.4s** Hasta que por fin le cuenta su versión a un periódico japonés.
+- **334s** Y la respuesta no es la que nadie esperaba.
+- **336.3s** Esa mañana no tenía ningún plan de escapar.
+- **338.5s** Se había metido en problemas con unos amigos
+- **340.2s** y había estado bebiendo.
+- **341.2s** Al volver a su puesto cruzó ese control sin frenar.
+- **343.7s** Y en Corea del Norte, un soldado que hace eso lo puede pagar con su vida.
+- **346.9s** Sabía que si lo atrapaban podían mandarlo a un campo de prisioneros
+- **349.5s** o fusilarlo. Así que no frenó.
+- **351.4s** Siguió manejando directo al único lugar del que nunca podría volver.
+- **354.9s** La frontera más vigilada del mundo.
+- **356.7s** Tenía miedo de que me ejecutaran si volvía, dice.
+- **358.8s** Así que cruzé la frontera.
+- **360.1s** Dice que no se arrepiente.
+- **361.2s** Y los hombres que le dispararon no los culpa.
+- **363s** Si yo hubiera estado en su lugar, dice, habría hecho lo mismo.
+- **365.5s** Hoy tiene un nombre nuevo y una vida nueva.
+- **367.6s** Consiguió trabajo, se compró un carro.
+- **369.4s** Ya casi no tiene acento del norte.
+- **370.8s** Y todavía hay una persona a la que quiere conocer.
+- **373s** El sargento estadounidense que lo mantuvo respirando en ese helicóptero.
+- **376s** Cuatro soldados, cuarenta balas, cinco heridas.
+- **378.8s** Y un hombre que esa mañana nunca pensó en irse.

@@ -1,0 +1,82 @@
+# Audio
+Música: sonido original – Empty
+
+Descripción: Los sacaron DORMIDOS de una cueva inundada. 12 niños, 18 días y un rescate que parecía imposible  #rescate #curiosidades #historiareal #latinoenusa 
+
+- **0s** Doce niños y su entrenador quedaron atrapados kilómetros adentro de una
+- **3.6s** montaña inundada. Durante nueve días nadie supo si seguían vivos y cuando por
+- **7.9s** fin los encontraron empezó lo más difícil porque para sacarlos tuvieron que
+- **11.7s** hacer algo que nadie se había atrevido a intentar jamás.
+- **14.4s** Tailandia, 23 de junio de 2018, un sábado cualquiera. Un equipo de fútbol infantil,
+- **19.1s** los jabalíes salvajes, termina su entrenamiento. Son doce niños de entre
+- **22.8s** 11 y 16 años con su entrenador de 25. Antes de volver a casa deciden ir a
+- **27.2s** explorar una cueva enorme que está cerca. Se llama Tam Luang, más de 10 kilómetros
+- **31.6s** de túneles debajo de una montaña. En la entrada hay un cartel que avisa algo, no
+- **35.5s** entrar de julio a noviembre, porque en esos meses llegan las lluvias y la cueva
+- **39.5s** se inunda. Era 23 de junio, faltaba apenas una semana. Dejan las bicicletas en
+- **43.9s** la entrada y entran. Pero mientras caminan adentro afuera empieza a
+- **47.4s** llover. Y no una lluvia normal, un diluvio que llegó antes de tiempo. El
+- **51.2s** agua se mete por la montaña y empieza a llenar los túneles detrás de
+- **54.3s** ellos. Cuando quieren volver el camino de salida ya está bajo el agua. Sigan hacia
+- **58.1s** adentro hasta que encuentran una roca alta y seca en medio de la oscuridad. Esa
+- **62.2s** noche afuera las familias empiezan a preocuparse. Los niños no volvieron a
+- **66s** casa. El entrenador principal tiene 20 llamadas perdidas. Un niño del equipo
+- **69.9s** que ese día no fue le dice dónde están los demás en la cueva. Corren a
+- **73.6s** la entrada y encuentran las bicicletas. Todavía ahí adentro en el
+- **77s** barro hay huellas de manos y de pies, pero más allá solo agua. Agua turbia
+- **81.4s** que llega hasta el techo. Al día siguiente llegan los busos de la Marina de
+- **84.3s** Tailandia, pero bajo el agua no se ve nada. Es como meter la cabeza en un vaso de
+- **88.1s** chocolate. La corriente los empuja hacia afuera una y otra vez y la lluvia no
+- **92.3s** para. Llegan busos de Inglaterra, rescatistas de Estados Unidos, de Australia,
+- **96.1s** de China, de Japón. Al final son más de 10.000 personas ayudando. Bombas
+- **100.8s** gigantes sacan más de mil millones de litros de agua de la cueva. Eso es
+- **104.2s** como vaciar 400 piscinas olímpicas. Otros suben a la montaña a buscar
+- **108s** una grieta, un agujero, otra entrada, perforan más de 100 huellos. Ninguno
+- **112.2s** llega a la cueva. Pasan cinco días, siete, nueve y todos se preguntan lo mismo.
+- **116.7s** ¿Cómo sobrevive a alguien nueve días en la oscuridad sin comida? Están sentados
+- **120.8s** en esa roca, a oscuras, con unas pocas linternas que se van apagando. No tienen
+- **124.8s** comida. Para tomar beben las gotas que caen del techo, no el agua sucia del
+- **128.6s** suelo y para aguantar el hambre el entrenador hace algo. Les enseña a
+- **132.2s** meditar. Él había sido monje. Les enseña a respirar despacio, a gastar
+- **136.2s** poca energía, a no tener miedo. El 2 de julio, dos busos ingleses llegan más
+- **140.3s** lejos que nadie. Van dejando una cuerda guía para encontrar el camino de
+- **143.2s** vuelta. Se les acaba la cuerda. Salen a la superficie para ver dónde están. Y antes
+- **147.1s** de ver nada, sienten un olor. Luego luces y sobre una roca, trece personas. Uno de
+- **152.3s** los busos pregunta, ¿cuánto son? Un niño contesta en inglés. Trece. Trece? Genial,
+- **156.9s** responde el buso. Flacos, débiles, pero vivos. Los trece. Pero ahí empieza
+- **161.5s** el verdadero problema. Están a kilómetros de la salida, por túneles
+- **164.9s** completamente inundados. Para un buso experto, el viaje dura seis horas. Hay
+- **168.9s** pasos tan angostos que apenas son más anchos que una caja de zapatos. Y la
+- **172.6s** mayoría de los niños no saben a dar. Les llevan comida y medicinas y cuatro
+- **176.5s** busos se quedan a vivir con ellos en la roca. Mientras tanto, empieza a bajar
+- **180s** otra cosa, el oxígeno. El aire normal tiene 21% de oxígeno. En la cueva
+- **184.6s** baja a 15% y el pronóstico dice que vienen más lluvias. Esperar a que
+- **188.2s** pasen podría tardar meses. Y entonces pasa algo que lo cambia todo.
+- **191.9s** Saman Kunan, un ex buso de la marina, había vuelto como voluntario. Su trabajo?
+- **196.1s** Llevar tanques de aire por los túneles para los que estaban adentro. Una
+- **199.3s** noche, de regreso, se quedó sin aire bajo el agua. Su compañero lo sacó como
+- **203s** pudo, pero ya no despertó. Si un buso experto no logró salir, ¿qué podían
+- **206.6s** hacer 12 niños que no sabían nadar? Ahí aparece un médico australiano que
+- **210.4s** además bucea en cuevas. Richard Jarvis y propone un plan que parecía una
+- **214.1s** locura, dormirlos, anestesiar a los niños por completo para que no entren
+- **218s** en pánico bajo el agua. Cada uno saldría inconsciente, con una máscara
+- **221.2s** que le cubre toda la cara atado a un buso. El propio médico creía que las
+- **224.7s** probabilidades eran muy bajas, tanto que el gobierno le dio inmunidad. Si algo salía
+- **228.8s** mal, nadie podría culparlo. Y desde la roca, los niños mandan cartas a sus
+- **232.5s** familias. No se preocupen, estamos bien. El entrenador también escribe una. Les
+- **236.4s** pide perdón a los papás. 8 de julio empieza el rescate. Uno por uno, los
+- **240.4s** niños se duermen en la roca y empiezan el viaje. Los busos los llevan bajo el
+- **243.8s** agua, por los pasos estrechos, rozando las rocas. Cada tanto hay que darles
+- **248s** otra dosis para que no despierten a mitad de camino. 3 horas por cada niño. A las
+- **251.8s** 5 y 40 de la tarde sale el primero. Vivo. Ese día salen 4. Al día siguiente otros
+- **256.6s** 4. El orden lo eligieron ellos mismos. Primero los que vivían más lejos. El
+- **260.8s** 10 de julio salen los últimos 4 niños. Y al final el entrenador. 18 días
+- **265.5s** después de entrar, los 13 estaban afuera. Vivos. Pero la cueva todavía
+- **269.5s** guardaba un último susto. Con los rescatistas todavía adentro, se rompe
+- **273.2s** una tubería y la bomba principal se apaga. El agua sube en medio metro
+- **276.6s** cada 10 minutos. Unas 100 personas salen corriendo y dejan todo el equipo
+- **280.5s** atrás. Los últimos justo a tiempo. 3 de los niños y el entrenador no eran
+- **284.4s** ciudadanos de ningún país. Después del rescate, Tailandia les dio su nacionalidad.
+- **288.3s** 12 niños entraron a una cueva por un rato y para sacarlos hizo falta medio
+- **292.6s** mundo. 10.000 personas. Un médico que los durmió y un buzo que no volvió a
+- **296.9s** salir. Y todo por un cartel que decía julio cuando la lluvia llegó en junio.

@@ -1,0 +1,80 @@
+# Audio
+Música: sonido original – Empty
+
+Descripción: El hacker más buscado de EE. UU. no usaba virus: usaba el teléfono. Y un juez creyó que podía empezar una guerra nuclear 📞 #kevinmitnick #hacker #historiasreales #ingenieriasocial #fbi 
+
+- **0s** Sabías que el hacker más buscado de Estados Unidos casi nunca necesitó un virus para
+- **3.8s** entrar en una computadora? Su arma era otra, una simple llamada de teléfono. Con su voz
+- **7.8s** entró en Motorola, en compañías de teléfonos y en decenas de redes, y se le escapó al FBI
+- **11.8s** durante más de dos años. Cambió de nombre, de ciudad y de vida una y otra vez. Hasta
+- **16.3s** que un día de Navidad cometió un solo error, se metió en la computadora equivocada.
+- **20s** Y el hombre que estaba del otro lado decidió casarlo. Esta es la historia de Kevin
+- **23.2s** Litnick, y de por qué un juez llegó a creer que podía empezar una guerra nuclear
+- **26.4s** silbando en un teléfono. Los ángeles, a mediados de los años 70. Kevin tiene 12 años y no tiene
+- **31s** dinero para el autobús. Así que un día le pregunta al conductor dónde puede comprar una
+- **34.3s** perforadora de boletos, como la suya. Le dice que es para un trabajo de la escuela. El conductor,
+- **37.9s** encantado de ayudar, se lo dice. Kevin compra la perforadora, saca de la basura del garaje de
+- **42.1s** autobuses los boletos que nadie usó y empieza a viajar gratis por toda la ciudad. Ahí aprendió
+- **46.2s** la lección que guiaría el resto de su vida. La gente quiere ayudar. Sólo hay que saber
+- **49.8s** qué pedirle. Después vino el teléfono. Aprendió cómo funcionaba la red telefónica por
+- **53.5s** dentro y a llamar a las compañías haciéndose pasar por un técnico, por un jefe o por un compañero
+- **57.6s** de otra oficina. Con la voz adecuada y las palabras justas, la gente le daba contraseñas,
+- **61.4s** números y accesos que jamás le darían a un desconocido. A eso hoy se le llama ingeniería
+- **65.6s** social y Kevin era el mejor. A los 16 años entró en la red de una de las empresas de
+- **69.7s** computadoras más grandes del país y se llevó su software. Años después lo atraparon por eso,
+- **73.6s** un año de cárcel. Pero cuando estaba a punto de terminar su libertad vigilada volvió a
+- **77.2s** hacerlo. Se metió en los buzones de voz de la compañía de teléfonos. Un juez ordenó
+- **80.8s** su arresto y Kevin Mitnick sencillamente desapareció. Era noviembre de 1992.
+- **85.4s** Durante los siguientes dos años y medio fue un fantasma. Usaba celulares clonados con números
+- **89.6s** robados para que nadie pudiera saber desde dónde llamaba. Se inventaba identidades nuevas,
+- **93.3s** con nombre, papeles y una historia que contar. En Denver se hizo llamar Eric Weiss, el nombre
+- **98s** verdadero de Harry Houdini, el mago que escapaba de todo. Con ese nombre consiguió trabajo
+- **101.7s** como informático en un bufete de abogados y a sus ratos libres, desde el celular,
+- **105s** seguía llamando. En aquella época el celular más avanzado del mundo era de motorola.
+- **109.1s** Kevin quería su código, el secreto de cómo funcionaba por dentro. No lo robó con un virus.
+- **113s** Hizo unas cuantas llamadas a empleados de motorola haciéndose pasar por uno de ellos.
+- **116.5s** Y ellos mismos se lo enviaron. Al final, en el bufete lo despidieron.
+- **119.4s** El motivo? Se pasaba las pausas pegado al celular. Se mudó a Seattle.
+- **122.7s** Ahora se llamaba Brian Merrill, un vecino tranquilo, educado, que casi nunca salía de su
+- **127.2s** departamento. Pero la compañía de celulares notó algo raro, llamadas que nadie pagaba,
+- **130.8s** saliendo siempre de la misma zona. Siguieron la señal hasta su edificio.
+- **134s** Una mañana de octubre, más de una docena de policías y agentes federales
+- **137.2s** entraron en su departamento. Encontraron computadoras, teléfonos y aparatos para
+- **141s** clonar celulares. Lo que no encontraron fue a Kevin. No estaba en casa.
+- **144.2s** Esa noche, al volver, le preguntó al encargado si había entrado a alguien. Y se fue, nunca volvió.
+- **148.3s** Para entonces, ya tenía un apodo. El Condor. Y un fiscal lo llamaba el hacker más buscado del mundo.
+- **153.2s** Entonces llegó la Navidad de 1994. Mientras casi todo el país habría regalos,
+- **157.5s** alguien entró en la computadora de un hombre en San Diego. Se llamaba Zutomu Shimomura.
+- **161.3s** Y no era un hombre cualquiera. Era uno de los mayores expertos en seguridad informática
+- **165s** del país. Le robaron sus archivos y sus programas. Días después, en su contestador,
+- **168.8s** apareció un mensaje. Los investigadores creyeron que era la voz de Kevin. Decía,
+- **172.1s** ¡Ah, Zutomu, mi sabio discípulo! Estoy muy decepcionado, hijo mío.
+- **176.3s** Shimomura se lo tomó como algo personal. Y decidió hacer lo que el FBI no había
+- **179.8s** logrado en más de dos años. Encontrarlo. Siguió el rastro de los archivos robados
+- **183.4s** de una red a otra, por media California. Vigiló cada conexión, cada tecla que
+- **187.5s** el intruso escribía esperando un descuido. Y lo encontró. El intruso se conectaba
+- **191s** a internet desde un celular, cerca de Raleigh, en Carolina del Norte.
+- **193.8s** Shimomura tomó un avión. Con técnicos de la compañía telefónica y agentes del FBI,
+- **197.4s** recorrió la ciudad de noche con una antena que escuchaba las señales de los celulares.
+- **200.9s** Calle por calle, edificio por edificio. Hasta que la señal los llevó un complejo de departamentos.
+- **205.4s** El 15 de febrero de 1995, a las 2 de la madrugada, el FBI tocó a su puerta.
+- **210.4s** Dentro, había celulares clonados, más de 100 números de teléfono robados y
+- **214s** varias identificaciones falsas. Kevin Mitnick tenía 31 años. Días después,
+- **217.9s** en el juzgado, vio a Shimomura y le dijo, ¡Hola, Zutomu, respeto tus habilidades!
+- **221.8s** Pero lo más raro de esta historia vino después. Kevin pasó más de 4 años en la cárcel sin
+- **226.2s** que lo juzgaran. 8 de esos meses, en aislamiento, solo en una celda.
+- **229.6s** Según contó él, los fiscales convencieron a un juez de algo increíble. Que si le dejaban
+- **233.5s** usar un teléfono, Kevin podía empezar una guerra nuclear, silbando en el auricular.
+- **237.1s** Así de grande era el miedo que le tenían a un hombre con un teléfono.
+- **239.9s** Afuera, miles de personas pegaban en sus autos una calcomanía. Liberen a Kevin.
+- **243.7s** En 1999 se declaró culpable, y en enero del año 2000 salió libre.
+- **247.5s** Con una condición rarísima. No podía tocar una computadora, ni internet, ni un celular.
+- **251.9s** Sólo un teléfono fijo. Y entonces pasó lo que nadie esperaba.
+- **255.2s** Las mismas empresas que le tenían miedo empezaron a contratarlo.
+- **258s** Le pagaban para que entraran en sus sistemas, como antes, y luego les explicara cómo lo había hecho.
+- **262.2s** El hacker más buscado del mundo se convirtió en uno de los expertos en seguridad más
+- **266s** buscados del mundo. Y en cada conferencia repetía la misma lección. El punto más débil
+- **269.9s** de cualquier sistema no es la computadora, es la persona que contesta el teléfono.
+- **273.5s** Kevin Mitnick murió en julio de 2023, a los 59 años. Su esposa estaba embarazada de su primer hijo.
+- **278.7s** Nunca necesitó un virus para entrar en ningún lado.
+- **280.9s** Sólo necesitaba que alguien, al otro lado del teléfono, quisiera ayudar.

@@ -1,0 +1,103 @@
+# Audio
+Música: sonido original – Empty
+
+Descripción: COVID-19: Origen: ¿mercado o laboratorio? La historia completa del virus que apagó el mundo, y por qué sigue siendo un misterio 🦠 #latinosenusa #curiosidadesenespañol #historiasreales #covid19 #truestory 
+
+- **0s** Algo mil veces más pequeño que un grano de arena apagó el mundo entero.
+- **3.9s** Cerró escuelas, dejó los aviones en tierra y encerró a medio planeta en su
+- **7.6s** casa. Y cinco años después, todavía no sabemos de dónde salió.
+- **10.7s** Esta es la historia del COVID-19, como nunca te la contaron.
+- **13.8s** Diciembre de 2019, Wuhan, una ciudad de China con 11 millones de personas,
+- **18.2s** más gente que en toda la ciudad de México.
+- **20.1s** En el centro hay un mercado enorme, pescados, mariscos y jaulas con animales
+- **24s** vivos. Y a los hospitales empiezan a llegar pacientes con fiebre,
+- **27.1s** dos y una neumonía que nadie reconoce. Los antibióticos no funcionan y casi
+- **31.4s** todos tienen algo en común, el mercado. El 30 de diciembre,
+- **34.5s** un joven oftalmólogo de 33 años, ve unos análisis en su hospital.
+- **37.9s** Se llama Lee Wenliang. Toma su celular y les escribe a sus compañeros de la
+- **41.3s** universidad. Siete pacientes, un virus parecido al SARS. Cuídense.
+- **44.8s** Alguien toma una captura de pantalla y en horas su mensaje está en todo
+- **48.1s** internet. Días después, la policía lo cita en la comisaría.
+- **51s** Le ponen una hoja delante y le hacen firmar que difundió rumores
+- **53.9s** falsos. Él firma y vuelve a su hospital a trabajar. Pero ahí lo esperaba otra cosa.
+- **58.1s** Una paciente que llegó por un problema en los ojos. No tenía tos ni fiebre,
+- **61.8s** nada, pero llevaba el virus y se lo pasó a él. Lee Wenliang murió el 7 de
+- **65.6s** febrero de 2020. Desde esa noche, millones de personas en China le dejaron
+- **69.5s** un mensaje en su última publicación. El médico al que callaron tenía
+- **72.7s** razón, pero para entonces ya era demasiado tarde. El 23 de enero,
+- **76.1s** China hace algo que nunca se había visto. Cierra Wuhan, la ciudad
+- **79.5s** entera, sin trenes, sin aviones, sin carros en las calles.
+- **83.1s** 11 millones de personas encerradas en sus departamentos durante 76 días y en las
+- **87.6s** noches se asomaban a las ventanas a cantar para darse ánimo. Mientras tanto,
+- **91.3s** cientos de máquinas levantaban un hospital nuevo. Mil camas en solo 10 días.
+- **95.7s** Millones lo vieron crecer en vivo por internet, pero el virus ya no estaba
+- **99s** sólo en Wuhan. Viajaba en avión, sentado junto a gente que no sabía
+- **102.3s** que lo llevaba. Ese era su truco. Muchos contagiados se sentían
+- **105.4s** perfectamente bien y mientras se sentían bien lo seguían pasando.
+- **108.7s** En febrero, un crucero llega a Japón con 3.700 personas a bordo.
+- **112.5s** Un pasajero que había bajado días antes dio positivo y el barco entero queda
+- **116s** en cuarentena con todos encerrados en sus camarotes. Cuando por fin los dejaron
+- **119.6s** bajar, más de 700 se habían contagiado y entonces llegó a Italia.
+- **123.8s** En el norte, los hospitales se llenaron tan rápido que no alcanzaban las camas.
+- **127.4s** Los médicos tenían que elegir a quién conectar a los pocos respiradores
+- **130.4s** que había y una noche en la ciudad de Bergamo, una fila de camiones
+- **133.7s** del ejército salió por las calles vacías. Esa foto le dio la vuelta
+- **137.1s** al mundo y luego llegó el día en que todo cambió, 11 de marzo de 2020.
+- **141s** En la mañana, la Organización Mundial de la Salud dice la palabra
+- **143.9s** que nadie quería oír. Pandemia. En la tarde, la NBA suspende su temporada
+- **148s** porque un jugador da positivo y en la noche Tom Hanks anuncia que él también
+- **151.7s** lo tiene. En un solo día, el mundo entendió que esto iba en serio.
+- **155.2s** En México, el primer caso ya había llegado, un hombre que volvía de Italia.
+- **158.6s** Y en marzo empezó la jornada de sana distancia con su heroína,
+- **161.8s** su sana distancia. En abril, más de la mitad de la humanidad tenía
+- **165.1s** la orden de quedarse en casa. Las escuelas cerraron y más de 1500 millones
+- **169.1s** de niños se quedaron sin salón. Los aviones se amontonaron en los aeropuertos,
+- **172.5s** sin adónde ir. Las calles se quedaron tan vacías que los animales
+- **175.5s** salieron a pasear por las ciudades y la gente corrió a los supermercados.
+- **178.9s** Lo primero que se acabó no fue la comida, fue el papel de baño.
+- **181.7s** La casa se volvió oficina, escuela y gimnasio.
+- **184.5s** Los cumpleaños, las clases y hasta las bodas se hacían por videollamada
+- **188s** y los abuelos solo podían ver a sus nietos a través de una ventana.
+- **191s** Pero en los hospitales no había nada de calma.
+- **193.2s** Médicos y enfermeras trabajaban turnos de 12 horas con trajes que no se podían
+- **197s** quitar ni para ir al baño. Al quitarse el cubrebocas, se les quedaban
+- **199.9s** las marcas en la cara y cada noche la gente salía a sus balcones a aplaudirles.
+- **203.9s** El mundo necesitaba una salida y la respuesta empezó con una mujer
+- **207.6s** a la que nadie había querido escuchar. Se llama Katalin Kariko.
+- **210.9s** En 1985 salió de Hungría con su esposo y su hija con todo su dinero
+- **215.2s** escondido dentro de un osito de peluche. En Estados Unidos dedicó su vida
+- **218.5s** a una idea, enseñarle al cuerpo a fabricar su propia defensa.
+- **221.7s** Durante años, nadie le dio dinero para investigar.
+- **224.2s** Su universidad hasta le bajó el puesto, pero ella siguió.
+- **227.1s** Y cuando llegó el virus, su idea estaba lista.
+- **229.5s** Antes, hacer una vacuna tardaba 10 años o más.
+- **232.3s** Esta tardó menos de uno. El 8 de diciembre de 2020,
+- **235.8s** Margaret Keenan, una abuela inglesa de 90 años, fue la primera en recibirla.
+- **240.1s** Y tres años después, Katalin Kariko ganó el premio Nobel.
+- **243s** Pero el virus tenía otro truco. Cada vez que se copiaba,
+- **245.8s** cometía pequeños errores y algunos de esos errores lo hacían más fuerte.
+- **249.8s** Primero, Delta. Después, Omicron.
+- **252.1s** Omicron se contagiaba tan rápido que en unas semanas le dio la vuelta al mundo.
+- **255.7s** Hasta que poco a poco, con las vacunas y los contagios,
+- **258.6s** nuestros cuerpos aprendieron a defenderse.
+- **260.6s** El 5 de mayo de 2023, la Organización Mundial de la Salud
+- **263.9s** anunció el fin de la emergencia.
+- **265.4s** Para entonces, los países habían reportado más de 7 millones de muertos.
+- **269.2s** Y la OMS calcula que la cifra real es mucho más alta.
+- **272.5s** Sólo en México, las cifras oficiales pasan de 330.000.
+- **275.9s** Pero falta lo más extraño de esta historia. ¿De dónde salió el virus?
+- **279.3s** Hay dos respuestas y las dos están en Wuhan.
+- **281.9s** La primera, el mercado.
+- **283.1s** En sus jaulas vendían animales salvajes como el perro mapache.
+- **285.9s** Y justo en esos puestos encontraron rastros del virus.
+- **288.7s** La idea es que saltó de un animal a una persona, como otros virus antes.
+- **292.5s** La segunda, un laboratorio.
+- **293.9s** Del otro lado del río está uno de los institutos
+- **296.1s** que más estudia virus de murciélagos en el mundo.
+- **298.4s** La idea es que el virus pudo escaparse de ahí por accidente.
+- **301.1s** En 2025, los expertos de la OMS dieron su respuesta.
+- **304.6s** La mayoría de las pruebas apuntan al animal,
+- **306.7s** pero no pueden descartar el laboratorio,
+- **308.5s** porque China nunca entregó todos los datos.
+- **310.9s** Así que el virus que cambió nuestras vidas sigue siendo un misterio.
+- **313.8s** Algo tan pequeño que no se ve y que detuvo al mundo entero.

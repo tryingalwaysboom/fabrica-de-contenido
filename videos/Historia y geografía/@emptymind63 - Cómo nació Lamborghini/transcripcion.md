@@ -1,0 +1,96 @@
+# Audio
+Música: sonido original – Empty
+
+Descripción: ¿Cómo nació Lamborghini? Enzo Ferrari insultó a un fabricante de tractores… y él se vengó con el auto más rápido del mundo. #lamborghini #ferrari #historiadelosautos #ferrucciolamborghini #historias 
+
+- **0s** La hamburguina existe porque Enzo Ferrari le dijo a un hombre que solo servía para manejar tractores.
+- **4.8s** Ese hombre se llamaba Ferruccio Lamborghini y su venganza todavía rueda por las calles.
+- **9.2s** Y todo empezó con una pieza de tractor escondida dentro de un Ferrari.
+- **12.9s** Ferruccio nació en Italia, en 1916 en un pueblito llamado Renazzo, hijo de campesinos que cultivaba nubas.
+- **18.9s** Pero a él no le interesaba el campo, le interesaban las máquinas que trabajaban el campo.
+- **23s** Así que estudió mecánica en una escuela técnica cerca de Bologna.
+- **26s** En 1940, en plena Segunda Guerra Mundial, lo llamaron a la Fuerza Aérea Italiana.
+- **30.3s** Lo mandaron de mecánico a Rodas, una isla del Maregeo, y terminó como jefe del taller de vehículos.
+- **35.4s** Cuando los alemanes tomaron la isla, se escapó, se vistió de civil y abrió un pequeño taller.
+- **39.9s** Al final de la guerra, los británicos lo arrestaron y no pudo volver a casa hasta 1946.
+- **44.9s** De vuelta, agarró un fiat topolino, un auto chiquitito, y lo trucó hasta convertirlo en un auto de carreras.
+- **50.7s** Y lo metió en la carrera más famosa de Italia, la Mil Emili, aguantó más de mil kilómetros.
+- **55.9s** Hasta que se estrelló contra la pared de un restaurante. Pero Italia estaba en ruinas,
+- **59.5s** y los campesinos necesitaban tractores para volver a sembrar.
+- **62.2s** Y la guerra había dejado montones de camiones militares que ya nadie usaba.
+- **65.6s** Ferruccio los compró, les sacó los motores y los convirtió en tractores.
+- **69.2s** Al primero lo llamó Carioca, y tenía un truco. La gasolina era carísima,
+- **72.9s** así que arrancaba con gasolina y luego seguía con diesel, mucho más barato.
+- **76.6s** Fue un éxito, y en 1948 fundó su fábrica, Lamborghini Tractores.
+- **81.2s** Luego abrió otra, de calefacciones y aires acondicionados, y Ferruccio se hizo millonario.
+- **86s** Y se dio un gusto. Llegó a tener un auto deportivo distinto para cada día de la semana.
+- **90s** Un Mercedes con puertas de ala de gaviota, un Jaguar, dos Maserati, pero sus favoritos eran los Ferrari.
+- **95.5s** En 1958 fue hasta Maranello a comprarse el primero.
+- **98.8s** Y había un problema. A su Ferrari se le dañaba el embrague,
+- **101.4s** la pieza que une el motor con las ruedas. Cada vez tenía que llevarlo hasta Maranello,
+- **105s** y allí se lo llevaban escondidas durante horas para arreglarlo.
+- **108s** Cansado, se lo llevó a su propia fábrica, y les pidió a sus mecánicos que lo abrieran,
+- **111.4s** y descubrieron algo increíble. Era casi la misma pieza que usaban sus tractores.
+- **115.7s** Sólo que a él le costaba 10 liras, y Ferrari se la cobraba a 1.100 veces más cara.
+- **120.8s** Furioso fue a ver a Enzo Ferrari en persona, y Enzo lo hizo esperar muchísimo.
+- **125s** Cuando por fin lo atendió, Ferruccio le dijo,
+- **126.8s** Ferrari, tus autos son basura. Enzo se puso furioso, y le contestó.
+- **130.9s** Lamborghini, tú sabrás manejar un tractor, pero nunca vas a saber manejar un Ferrari.
+- **134.8s** Ferrari nunca más le volvió a hablar.
+- **136.6s** Ferruccio volvió a su fábrica, le puso a su Ferrari piezas propias,
+- **139.6s** y quedó más rápido que los Ferrari normales.
+- **141.6s** Y ahí decidió que iba a ser el mismo el auto perfecto.
+- **144.6s** Rápido como un Ferrari, pero cómodo y bien hecho.
+- **147.1s** En 1963 levantó una fábrica de autos en Santágata,
+- **150.4s** a menos de una hora de Ferrari.
+- **151.9s** Para el motor contrató a Yoto Vizzarini,
+- **153.9s** el ingeniero que había ayudado a crear el Ferrari 250 GTO,
+- **157s** y que se había ido de Ferrari peleado con Enzo.
+- **159.1s** Vizzarini le hizo un motor V12 de carreras,
+- **161.4s** capaz de girar a 11.000 vueltas por minuto.
+- **163.8s** Ese mismo año presentó su primer auto en el salón de Turin,
+- **166.6s** el 350 GTV, pero escondía un secreto.
+- **169.5s** El motor no cabía debajo del capó, así que llenaron el hueco de ladrillos,
+- **173s** y no dejaron abrir el capó en todo el salón.
+- **175.1s** El motor de verdad lo pusieron al lado, en exhibición,
+- **177.6s** como si fuera una escultura.
+- **178.7s** Y eso no era todo, no tenía pedales, ni frenos completos.
+- **181.8s** Nadie lo podía manejar.
+- **183.1s** A la prensa no la convenció del todo, así que Ferruccio lo mandó a rediseñar,
+- **186.5s** y tomaron el motor para la calle.
+- **188s** En 1964, en el salón de Ginebra, presentó el 350 GT,
+- **192.2s** su primer auto a la venta.
+- **193.6s** Llegaba a 254 kilómetros por hora y fabricó 120.
+- **197.4s** Para el emblema, eligió un toro bravo.
+- **199.4s** Ferruccio era de signo tauro,
+- **200.9s** y en 1962 había visitado en Sevilla el rancho de toros de Lidia
+- **204.6s** de un criador llamado Eduardo Miura.
+- **206.5s** Quedó tan impresionado que un toro furioso se convirtió en el símbolo de su marca.
+- **210.3s** Y entonces, sus ingenieros hicieron algo a escondidas de Ferruccio.
+- **213.4s** De noche, en su tiempo libre, diseñaron un auto de carreras para la calle,
+- **216.9s** con el motor detrás del piloto.
+- **218.5s** Ferruccio no quería autos de carreras, pero cuando lo vio, les dijo que sí.
+- **221.8s** En 1965, en Turín, enseñaron solo el chasis, sin carrocería.
+- **226s** Y aún así, la gente ya lo quería comprar.
+- **228.2s** En 1966, en Ginebra, estrenaron el auto entero,
+- **231.7s** y le pusieron el nombre de aquel criador de toros, Miura.
+- **234.2s** Y sí, otra vez, nadie había comprobado si cabía el motor.
+- **237.6s** Así que el capó estuvo cerrado con llave todo el salón.
+- **240.1s** Era el auto de calle más rápido del mundo,
+- **242.2s** y costaba 20 mil dólares de la época.
+- **244.5s** Y cuando Eduardo Miura supo que un auto llevaba su nombre,
+- **246.9s** Ferruccio se lo llevó hasta su rancho, en Sevilla.
+- **249.1s** El hombre que, según Ferrari, solo sabía manejar tractores,
+- **251.6s** acababa de construir el auto más rápido del planeta.
+- **254.3s** Pero en 1971, todo se torció.
+- **256.8s** En Bolivia, un nuevo gobierno militar canceló un pedido enorme de tractores.
+- **260.4s** Con la fábrica de tractores en problemas, tuvo que venderla.
+- **262.9s** Y después, más de la mitad de su fábrica de autos.
+- **265.4s** Y en 1973, la crisis del petróleo hundió las ventas de los autos deportivos.
+- **269.8s** En 1974, Ferruccio vendió lo último que le quedaba,
+- **273.1s** y se alejó para siempre de los autos con su nombre.
+- **275.2s** Se retiró a una finca junto a un lago,
+- **277s** y allí pasó sus últimos años haciendo vino, con las uvas, como sus padres.
+- **280.4s** Hoy, Lamborghini fabrica algunos de los autos más deseados del mundo,
+- **283.6s** y sigue siendo el gran rival de Ferrari.
+- **285.3s** Y todo empezó por un embrague de tractor.

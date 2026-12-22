@@ -1,0 +1,102 @@
+# Audio
+Música: sonido original – Empty
+
+Descripción: Robaron el Museo de Antropología de México. Dos estudiantes se llevaron la máscara de jade del rey Pakal… y la escondieron en un clóset durante más de tres años. #latinosenusa #curiosidadesenespañol #historiasreales #MexicoHistory #TrueCrime 
+
+- **0s** ¿Sabías que dos estudiantes robaron el museo más importante de México en plena noche buena?
+- **4.8s** Se llevaron más de 100 tesoros de hace siglos.
+- **7.2s** Entre ellos, la máscara dejada del rey Pacal, y durante más de tres años nadie supo dónde
+- **11.8s** estaban.
+- **12.8s** Estaban escondidos en un closet.
+- **14.2s** Esta es la historia del robo del siglo en México.
+- **16.4s** El Museo Nacional de Antropología es el corazón de la historia de México.
+- **19.7s** Ahí se guardan los tesoros de los mayas, los mexicas, los apotecos y los olmecas.
+- **23.8s** Y la joya de todas era esta, la máscara funeraria de Pacal.
+- **27.4s** Pacal fue un rey maya de Palenque, en Chiapas.
+- **29.8s** Cubrió al trono con apenas 12 años y gobernó 68.
+- **33.2s** Cuando murió, hace más de 1300 años, lo enterraron dentro de una pirámide, con la cara cubierta
+- **37.7s** por una máscara de Jade.
+- **39.1s** Su tumba estuvo escondida durante siglos, hasta que en 1952, un arqueólogo, Alberto Ruz,
+- **44.7s** bajó por una escalera secreta y la encontró.
+- **46.9s** La máscara estaba hecha con cientos de pedacitos de Jade, con ojos de concha y de osiriana.
+- **51.3s** Desde entonces, millones de personas la habían visto detrás de un vidrio.
+- **54.8s** Nadie imaginaba que alguien se atrevería a llevársela, pero dos jóvenes sí
+- **58.2s** lo imaginaron.
+- **59.2s** Llamaban Carlos Perches y Ramón Sardina.
+- **61.4s** Eran estudiantes de veterinaria, de clase media, no eran ladrones profesionales, pero tenían
+- **65.5s** un plan.
+- **66.5s** Durante seis meses fueron al museo como si fueran turistas, unas cincuenta veces.
+- **70.2s** Tomaban fotos de las vitrinas, anotaban los turnos de los vigilantes y dibujaban los
+- **74.1s** pasillos.
+- **75.1s** Y encontraron un camino que nadie vigilaba, los ductos del aire acondicionado, que corrían
+- **78.9s** por dentro de las paredes hasta las alas.
+- **81.3s** Sólo faltaba elegir la noche, y eligieron la única en que todo México estaría
+- **85s** distraído.
+- **86s** La noche buena.
+- **87s** México ya había sufrido demasiado.
+- **88.8s** Tres meses antes, el gran sismo había derrumbado cientos de edificios.
+- **92.2s** Y esa Navidad, la ciudad solo quería estar en familia.
+- **94.8s** Dentro del museo había ocho vigilantes, pero no estaban haciendo sus rondas.
+- **98.6s** Estaban todos juntos en un mismo lugar, celebrando la Navidad.
+- **101.8s** Pasada la media noche, los dos estudiantes saltaron la reja del museo sobre paseo de
+- **105.8s** la reforma.
+- **106.8s** Se metieron por los ductos del aire acondicionado y gatearon a oscuras por dentro de las
+- **110.2s** paredes hasta salir a las alas.
+- **112s** Primero, la sala malla.
+- **113.4s** Abrieron las vitrinas, una por una.
+- **115.2s** Y ahí estaba, frente a ellos, la Máscara de Pacal.
+- **118.2s** La guardaron en una bolsa, junto con los collares y las joyas de jade de su tumba.
+- **122s** Luego pasaron a la sala mexica.
+- **123.6s** Se llevaron una vasija en forma de mono, tallada en obsidiana, una piedra volcánica negra.
+- **128.1s** En la sala de Oaxaca, la Máscara del Dios murciélago,
+- **130.6s** hecha con pedazos de jade.
+- **131.9s** Piesa por pieza, vitrina por vitrina.
+- **134.3s** Estuvieron adentro unas tres horas, y nadie los vio.
+- **137.1s** Salieron por donde entraron, con la historia de México en unas bolsas.
+- **140.1s** Afuera, la ciudad seguía de fiesta.
+- **142.2s** A las ocho de la mañana, en el cambio de turno,
+- **144.3s** los vigilantes entraron a las alas, y vieron las vitrinas vacías.
+- **147.7s** Altaban unas 140 piezas, y la Máscara de Pacal ya no estaba.
+- **151.6s** La noticia le dio la vuelta a México.
+- **153.5s** Lo llamaron el robo del siglo.
+- **155.4s** Los primeros sospechosos fueron los propios vigilantes.
+- **157.8s** Muchos pensaron que había sido una banda internacional,
+- **160.2s** por encargo de algún coleccionista millonario.
+- **162s** El museo dejó las vitrinas vacías durante meses,
+- **164.5s** con un letrero que avisaba del robo.
+- **166s** Pasaron los meses, luego los años, y ni una pista.
+- **169.5s** Mientras tanto, los tesoros estaban en el lugar menos pensado.
+- **172.6s** En el closet de la casa de Carlos.
+- **174.4s** Entre la ropa y las cajas, la Máscara de un rey Maya.
+- **177.3s** El problema era que no las podían vender.
+- **179.2s** Eran las piezas más famosas de México.
+- **181.2s** Cualquiera que las viera, sabría de dónde salieron.
+- **183.4s** Así que Carlos se fue a Acapulco.
+- **185.1s** Ahí conoció a José Serrano, un hombre metido en negocios peligrosos.
+- **188.4s** Y a su novia, una bailarina de cabaret,
+- **190.2s** a la que llamaban la princesa Yamal.
+- **192s** Una noche, Carlos les contó su secreto.
+- **194.1s** Él era uno de los del robo del siglo.
+- **196s** Se metió en malos pasos, y hasta cambió dos de las piezas.
+- **199s** Ese fue su error.
+- **200s** En enero de 1989, la policía detuvo a otro hombre de ese mundo.
+- **204.3s** Y para que le bajaran la condena, contó todo lo que sabía.
+- **207s** Incluso quién tenía las piezas del museo.
+- **209.2s** La policía siguió a Carlos durante semanas.
+- **211.4s** Y en junio de 1989, entraron a la casa.
+- **214.6s** Abrieron el closet, y ahí estaban 111 piezas.
+- **218s** Y entre ellas, la Máscara de Pacal.
+- **220s** Más de tres años después, los tesoros volvieron a su casa.
+- **223s** Carlos fue a prisión, pero Ramón Sardina nunca apareció.
+- **226s** Se fue con algunas piezas.
+- **227.2s** Y hasta hoy, nadie sabe dónde está.
+- **229.2s** Y lo más extraño de esta historia es que nadie sabe por qué lo hicieron.
+- **232.7s** No vendieron casi nada, no se hicieron ricos.
+- **235s** Se llevaron el mayor tesoro de México para guardarlo en un closet.
+- **238.6s** La historia fue tan increíble que se hizo película.
+- **240.9s** Museo con Gael García Bernal.
+- **242.6s** Hoy, la Máscara de Pacal está otra vez en la sala malla.
+- **245.7s** Pero si la ves de cerca, no es igual que en 1985.
+- **249s** La tuvieron que restaurar pedacito por pedacito.
+- **251.7s** Y algunas de las piezas de esa noche todavía faltan.
+- **254.1s** Sigan en algún lugar, quizás en otro closet.

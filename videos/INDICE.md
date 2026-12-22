@@ -1,6 +1,6 @@
 # Vídeos estudiados
 
-121 vídeos completos en 11 categorías.
+154 vídeos completos en 11 categorías.
 
 ## Salud cuerpo y belleza (43)
 
@@ -50,6 +50,38 @@
 | [@tuqueeresinteligente - Por qué te (2)](Salud%20cuerpo%20y%20belleza/@tuqueeresinteligente%20-%20Por%20qué%20te%20%282%29/estudio.md) | 3400000 | 0.46 | 5.95 | 9.26 | 6 |
 | [@tuqueeresinteligente - Por qué te](Salud%20cuerpo%20y%20belleza/@tuqueeresinteligente%20-%20Por%20qué%20te/estudio.md) | 2500000 | 0.69 | 11.66 | 17.4 | 8 |
 
+## Historia y geografía (27)
+
+| Vídeo | Vistas | Com/1K | Guard/1K | Compart/1K | Gancho |
+|---|---|---|---|---|---|
+| [@emptymind63 - El robo del](Historia%20y%20geografía/@emptymind63%20-%20El%20robo%20del/estudio.md) | 29300000 | 0.46 | 8.81 | 5.82 | 9 |
+| [@emptymind63 - El hacker más](Historia%20y%20geografía/@emptymind63%20-%20El%20hacker%20más/estudio.md) | 9900000 | 0.21 | 8.88 | 4.26 | 8 |
+| [@thelastwork - ISLANDS MALVINAS](Historia%20y%20geografía/@thelastwork%20-%20ISLANDS%20MALVINAS/estudio.md) | 8900000 | 1.2 | 2.58 | 1.98 | 7 |
+| [@emptymind63 - Baby Jessica Texas](Historia%20y%20geografía/@emptymind63%20-%20Baby%20Jessica%20Texas/estudio.md) | 8700000 | 0.34 | 10.05 | 7.03 | 8 |
+| [@emptymind63 - Lo que de](Historia%20y%20geografía/@emptymind63%20-%20Lo%20que%20de/estudio.md) | 8200000 | 0.19 | 7.11 | 4.85 | 8 |
+| [@emptymind63 - COVID-19 Origen mercado](Historia%20y%20geografía/@emptymind63%20-%20COVID-19%20Origen%20mercado/estudio.md) | 7400000 | 0.85 | 11.25 | 9.34 | 9 |
+| [@emptymind63 - Cómo nació Lamborghini](Historia%20y%20geografía/@emptymind63%20-%20Cómo%20nació%20Lamborghini/estudio.md) | 7300000 | 0.18 | 9.44 | 4.99 | 8 |
+| [@emptymind63 - Los sacaron DORMIDOS](Historia%20y%20geografía/@emptymind63%20-%20Los%20sacaron%20DORMIDOS/estudio.md) | 7100000 | 0.38 | 11.58 | 8.54 | 8 |
+| [@emptymind63 - Casas radiactivas en](Historia%20y%20geografía/@emptymind63%20-%20Casas%20radiactivas%20en/estudio.md) | 6600000 | 0.37 | 8.48 | 10.86 | 9 |
+| [@historias.trascendentes - Por qué nadie](Historia%20y%20geografía/@historias.trascendentes%20-%20Por%20qué%20nadie/estudio.md) | 6400000 | 0.31 | 7.92 | 7.98 | 8 |
+| [@emptymind63 - Al Capone el](Historia%20y%20geografía/@emptymind63%20-%20Al%20Capone%20el/estudio.md) | 6300000 | 0.2 | 9.27 | 4.21 | 8 |
+| [@mundocompacto20 - Por qué el (2)](Historia%20y%20geografía/@mundocompacto20%20-%20Por%20qué%20el%20%282%29/estudio.md) | 6100000 | 0.19 | 1.61 | 0.91 | 6 |
+| [@thelastwork - POR QUÉ CHILE](Historia%20y%20geografía/@thelastwork%20-%20POR%20QUÉ%20CHILE/estudio.md) | 5300000 | 0.32 | 1.27 | 0.54 | 5 |
+| [@thelastwork - URUGUAY](Historia%20y%20geografía/@thelastwork%20-%20URUGUAY/estudio.md) | 5100000 | 0.5 | 2.81 | 3.69 | 6 |
+| [@mundocompacto20 - Con solo 15.000](Historia%20y%20geografía/@mundocompacto20%20-%20Con%20solo%2015.000/estudio.md) | 5000000 | 0.51 | 6.13 | 7.38 | 8 |
+| [@mundocompacto20 - La isla donde](Historia%20y%20geografía/@mundocompacto20%20-%20La%20isla%20donde/estudio.md) | 5000000 | 0.15 | 2.58 | 1.08 | 6 |
+| [@mundocompacto20 - Por qué el](Historia%20y%20geografía/@mundocompacto20%20-%20Por%20qué%20el/estudio.md) | 5000000 | 0.48 | 3.09 | 1.78 | 7 |
+| [@mundocompacto20 - México ha enfrentado](Historia%20y%20geografía/@mundocompacto20%20-%20México%20ha%20enfrentado/estudio.md) | 4700000 | 0.62 | 3.69 | 4.68 | 7 |
+| [@emptymind63 - Robaron el Museo](Historia%20y%20geografía/@emptymind63%20-%20Robaron%20el%20Museo/estudio.md) | 4700000 | 0.2 | 8.63 | 4.6 | 8 |
+| [@thelastwork - País que no](Historia%20y%20geografía/@thelastwork%20-%20País%20que%20no/estudio.md) | 4500000 | 0.24 | 3.31 | 0.8 | 7 |
+| [@emptymind63 - Escaparon de Alcatraz](Historia%20y%20geografía/@emptymind63%20-%20Escaparon%20de%20Alcatraz/estudio.md) | 4400000 | 0.2 | 8.58 | 4.52 | 8 |
+| [@mundocompacto20 - Esta es la](Historia%20y%20geografía/@mundocompacto20%20-%20Esta%20es%20la/estudio.md) | 4100000 | 0.18 | 1.64 | 1.24 | 6 |
+| [@mundocompacto20 - In país pequeño](Historia%20y%20geografía/@mundocompacto20%20-%20In%20país%20pequeño/estudio.md) | 3700000 | 0.2 | 2.7 | 2.27 | 7 |
+| [@thelastwork - ESTÉ HOMBRE CRUZÓ](Historia%20y%20geografía/@thelastwork%20-%20ESTÉ%20HOMBRE%20CRUZÓ/estudio.md) | 3200000 | 0.21 | 3.2 | 0.91 | 6 |
+| [@mundocompacto20 - Este hombre ha](Historia%20y%20geografía/@mundocompacto20%20-%20Este%20hombre%20ha/estudio.md) | 3200000 | 0.29 | 1.89 | 1.91 | 6 |
+| [@thelastwork - PARAGUAY](Historia%20y%20geografía/@thelastwork%20-%20PARAGUAY/estudio.md) | 2400000 | 0.83 | 3.54 | 1.88 | 6 |
+| [@dateunshortxtra - Por qué solo](Historia%20y%20geografía/@dateunshortxtra%20-%20Por%20qué%20solo/estudio.md) | 1400000 | 1.47 | 13.85 | 5.73 | 8 |
+
 ## Datos curiosos (23)
 
 | Vídeo | Vistas | Com/1K | Guard/1K | Compart/1K | Gancho |
@@ -78,24 +110,52 @@
 | [@shirusekaii - Por qué los](Datos%20curiosos/@shirusekaii%20-%20Por%20qué%20los/estudio.md) | 1800000 | 0.22 | 4.08 | 2.67 | 6 |
 | [@datoscuriososx2027 - Cuando duermes a](Datos%20curiosos/@datoscuriososx2027%20-%20Cuando%20duermes%20a/estudio.md) | 1600000 | 1.33 | 13.61 | 7.19 | 8 |
 
-## Storytime animado (14)
+## Storytime animado (20)
 
 | Vídeo | Vistas | Com/1K | Guard/1K | Compart/1K | Gancho |
 |---|---|---|---|---|---|
 | [@thevanroblox - En este pueblo](Storytime%20animado/@thevanroblox%20-%20En%20este%20pueblo/estudio.md) | 14800000 | 0.63 | 9.75 | 17.86 | 6 |
+| [@emptymind63 - La chica que](Storytime%20animado/@emptymind63%20-%20La%20chica%20que/estudio.md) | 13100000 | 0.5 | 7.91 | 6.29 | 9 |
 | [@nuko.yt - En esta ciudad](Storytime%20animado/@nuko.yt%20-%20En%20esta%20ciudad/estudio.md) | 12700000 | 0.13 | 4.46 | 4.78 | 8 |
 | [@gelo2mc1 - NADIE PISA LA](Storytime%20animado/@gelo2mc1%20-%20NADIE%20PISA%20LA/estudio.md) | 11800000 | 0.15 | 3.84 | 3.87 | 7 |
 | [@gelo2mc1 - EN ESTE PUEBLO](Storytime%20animado/@gelo2mc1%20-%20EN%20ESTE%20PUEBLO/estudio.md) | 10600000 | 0.1 | 3.7 | 3.08 | 7 |
 | [@gelo2mc1 - NADIE TIRA SU](Storytime%20animado/@gelo2mc1%20-%20NADIE%20TIRA%20SU/estudio.md) | 10300000 | 0.37 | 7.25 | 4.19 | 7 |
 | [@custerkcraft - CORRE](Storytime%20animado/@custerkcraft%20-%20CORRE/estudio.md) | 9600000 | 0.18 | 4.64 | 3.1 | 8 |
+| [@emptymind63 - Quedó atrapado 3](Storytime%20animado/@emptymind63%20-%20Quedó%20atrapado%203/estudio.md) | 8500000 | 0.32 | 7.95 | 5.78 | 9 |
 | [@thevanroblox - En este pueblo (2)](Storytime%20animado/@thevanroblox%20-%20En%20este%20pueblo%20%282%29/estudio.md) | 8100000 | 0.83 | 13.12 | 23.56 | 6 |
+| [@emptymind63 - Bukele en Haití](Storytime%20animado/@emptymind63%20-%20Bukele%20en%20Haití/estudio.md) | 8000000 | 0.39 | 6.75 | 4.94 | 8 |
+| [@emptymind63 - Un soldado de](Storytime%20animado/@emptymind63%20-%20Un%20soldado%20de/estudio.md) | 7700000 | 0.33 | 10.48 | 4.19 | 8 |
+| [@emptymind63 - Esperó 23 años](Storytime%20animado/@emptymind63%20-%20Esperó%2023%20años/estudio.md) | 7400000 | 0.29 | 6.55 | 4.12 | 8 |
 | [@gelo2mc1 - EN ESTE PUEBLO (3)](Storytime%20animado/@gelo2mc1%20-%20EN%20ESTE%20PUEBLO%20%283%29/estudio.md) | 7300000 | 0.17 | 4.5 | 5.38 | 6 |
 | [@gelo2mc1 - EN ESTE PUEBLO (4)](Storytime%20animado/@gelo2mc1%20-%20EN%20ESTE%20PUEBLO%20%284%29/estudio.md) | 6800000 | 0.13 | 5.85 | 4.06 | 7 |
 | [@gelo2mc1 - EN ESTE PUEBLO (2)](Storytime%20animado/@gelo2mc1%20-%20EN%20ESTE%20PUEBLO%20%282%29/estudio.md) | 5900000 | 0.17 | 6.95 | 3.36 | 7 |
 | [@gelo2mc1 - NADIE CAMINA DERECHO](Storytime%20animado/@gelo2mc1%20-%20NADIE%20CAMINA%20DERECHO/estudio.md) | 5700000 | 0.46 | 7.47 | 6.7 | 7 |
 | [@gelo2mc1 - Fábula animada en](Storytime%20animado/@gelo2mc1%20-%20Fábula%20animada%20en/estudio.md) | 5600000 | 0.82 | 10.8 | 4.39 | 7 |
 | [@gelo2mc1 - EN ESTE PUEBLO (5)](Storytime%20animado/@gelo2mc1%20-%20EN%20ESTE%20PUEBLO%20%285%29/estudio.md) | 5500000 | 0.14 | 5.9 | 3.33 | 8 |
+| [@emptymind63 - Multimillonarios pagaron 250](Storytime%20animado/@emptymind63%20-%20Multimillonarios%20pagaron%20250/estudio.md) | 5300000 | 0.27 | 8.34 | 3.85 | 9 |
 | [@aventurasen1minuto - Le puso neumáticos](Storytime%20animado/@aventurasen1minuto%20-%20Le%20puso%20neumáticos/estudio.md) | 3600000 | 0.05 | 3.04 | 0.7 | 6 |
+
+## Terror y misterio (17)
+
+| Vídeo | Vistas | Com/1K | Guard/1K | Compart/1K | Gancho |
+|---|---|---|---|---|---|
+| [@miradanocturna2 - Eusebio le vendió](Terror%20y%20misterio/@miradanocturna2%20-%20Eusebio%20le%20vendió/estudio.md) | 18000000 | 0.28 | 8.59 | 4.15 | 8 |
+| [@miradanocturna2 - Si en un](Terror%20y%20misterio/@miradanocturna2%20-%20Si%20en%20un/estudio.md) | 11600000 | 0.15 | 5.8 | 3.76 | 8 |
+| [@historias.trascendentes - Quién cortó esta](Terror%20y%20misterio/@historias.trascendentes%20-%20Quién%20cortó%20esta/estudio.md) | 9500000 | 0.41 | 1.96 | 1.61 | 8 |
+| [@miradanocturna2 - Josefina paso todo](Terror%20y%20misterio/@miradanocturna2%20-%20Josefina%20paso%20todo/estudio.md) | 8800000 | 0.44 | 9.8 | 4.81 | 6 |
+| [@historias.trascendentes - Cómo es posible](Terror%20y%20misterio/@historias.trascendentes%20-%20Cómo%20es%20posible/estudio.md) | 8600000 | 0.18 | 3.23 | 2.83 | 7 |
+| [@emptymind63 - Luka Magnotta miles](Terror%20y%20misterio/@emptymind63%20-%20Luka%20Magnotta%20miles/estudio.md) | 8200000 | 1.13 | 13.19 | 7.23 | 9 |
+| [@miradanocturna2 - La fortuna llego](Terror%20y%20misterio/@miradanocturna2%20-%20La%20fortuna%20llego/estudio.md) | 7400000 | 0.4 | 13.82 | 3.96 | 6 |
+| [@gelo2mc1 - EN ESTE PUEBLO (2)](Terror%20y%20misterio/@gelo2mc1%20-%20EN%20ESTE%20PUEBLO%20%282%29/estudio.md) | 6100000 | 0.16 | 5.63 | 3.95 | 8 |
+| [@gelo2mc1 - EN ESTE PUEBLO](Terror%20y%20misterio/@gelo2mc1%20-%20EN%20ESTE%20PUEBLO/estudio.md) | 5500000 | 0.4 | 10.03 | 8.04 | 8 |
+| [@miradanocturna2 - El toro negro](Terror%20y%20misterio/@miradanocturna2%20-%20El%20toro%20negro/estudio.md) | 5400000 | 0.17 | 8.77 | 3.93 | 8 |
+| [@miradanocturna2 - Don Anselmo compro](Terror%20y%20misterio/@miradanocturna2%20-%20Don%20Anselmo%20compro/estudio.md) | 4400000 | 0.25 | 10.19 | 5.07 | 6 |
+| [@miradanocturna2 - Nunca compres el](Terror%20y%20misterio/@miradanocturna2%20-%20Nunca%20compres%20el/estudio.md) | 4000000 | 0.12 | 8.32 | 5.05 | 7 |
+| [@paralisisalldormir - Te quedas en](Terror%20y%20misterio/@paralisisalldormir%20-%20Te%20quedas%20en/estudio.md) | 2900000 | 2.2 | 5.68 | 1.43 | 8 |
+| [@paralisisalldormir - La telecabina se](Terror%20y%20misterio/@paralisisalldormir%20-%20La%20telecabina%20se/estudio.md) | 2400000 | 0.79 | 5.45 | 3.74 | 8 |
+| [@paralisisalldormir - Cada hora el](Terror%20y%20misterio/@paralisisalldormir%20-%20Cada%20hora%20el/estudio.md) | 2200000 | 0.62 | 3.29 | 1.53 | 7 |
+| [@paralisisalldormir - A las 3](Terror%20y%20misterio/@paralisisalldormir%20-%20A%20las%203/estudio.md) | 2000000 | 1.1 | 5.58 | 2.84 | 8 |
+| [@paralisisalldormir - Coges el último](Terror%20y%20misterio/@paralisisalldormir%20-%20Coges%20el%20último/estudio.md) | 1800000 | 0.63 | 9.78 | 5.27 | 8 |
 
 ## Tutorial práctico (13)
 
@@ -114,33 +174,6 @@
 | [@nelito1mxn - Cómo distribuir un](Tutorial%20práctico/@nelito1mxn%20-%20Cómo%20distribuir%20un/estudio.md) | 2100000 | 0.24 | 14.51 | 8.05 | 6 |
 | [@importacrew - Tu coche se](Tutorial%20práctico/@importacrew%20-%20Tu%20coche%20se/estudio.md) | 2100000 | 0.27 | 11.44 | 16.38 | 8 |
 | [@tuqueeresinteligente - Sabías que la](Tutorial%20práctico/@tuqueeresinteligente%20-%20Sabías%20que%20la/estudio.md) | 1800000 | 0.17 | 12.29 | 5.67 | 6 |
-
-## Terror y misterio (9)
-
-| Vídeo | Vistas | Com/1K | Guard/1K | Compart/1K | Gancho |
-|---|---|---|---|---|---|
-| [@historias.trascendentes - Quién cortó esta](Terror%20y%20misterio/@historias.trascendentes%20-%20Quién%20cortó%20esta/estudio.md) | 9500000 | 0.41 | 1.96 | 1.61 | 8 |
-| [@historias.trascendentes - Cómo es posible](Terror%20y%20misterio/@historias.trascendentes%20-%20Cómo%20es%20posible/estudio.md) | 8600000 | 0.18 | 3.23 | 2.83 | 7 |
-| [@gelo2mc1 - EN ESTE PUEBLO (2)](Terror%20y%20misterio/@gelo2mc1%20-%20EN%20ESTE%20PUEBLO%20%282%29/estudio.md) | 6100000 | 0.16 | 5.63 | 3.95 | 8 |
-| [@gelo2mc1 - EN ESTE PUEBLO](Terror%20y%20misterio/@gelo2mc1%20-%20EN%20ESTE%20PUEBLO/estudio.md) | 5500000 | 0.4 | 10.03 | 8.04 | 8 |
-| [@paralisisalldormir - Te quedas en](Terror%20y%20misterio/@paralisisalldormir%20-%20Te%20quedas%20en/estudio.md) | 2900000 | 2.2 | 5.68 | 1.43 | 8 |
-| [@paralisisalldormir - La telecabina se](Terror%20y%20misterio/@paralisisalldormir%20-%20La%20telecabina%20se/estudio.md) | 2400000 | 0.79 | 5.45 | 3.74 | 8 |
-| [@paralisisalldormir - Cada hora el](Terror%20y%20misterio/@paralisisalldormir%20-%20Cada%20hora%20el/estudio.md) | 2200000 | 0.62 | 3.29 | 1.53 | 7 |
-| [@paralisisalldormir - A las 3](Terror%20y%20misterio/@paralisisalldormir%20-%20A%20las%203/estudio.md) | 2000000 | 1.1 | 5.58 | 2.84 | 8 |
-| [@paralisisalldormir - Coges el último](Terror%20y%20misterio/@paralisisalldormir%20-%20Coges%20el%20último/estudio.md) | 1800000 | 0.63 | 9.78 | 5.27 | 8 |
-
-## Historia y geografía (8)
-
-| Vídeo | Vistas | Com/1K | Guard/1K | Compart/1K | Gancho |
-|---|---|---|---|---|---|
-| [@thelastwork - ISLANDS MALVINAS](Historia%20y%20geografía/@thelastwork%20-%20ISLANDS%20MALVINAS/estudio.md) | 8900000 | 1.2 | 2.58 | 1.98 | 7 |
-| [@historias.trascendentes - Por qué nadie](Historia%20y%20geografía/@historias.trascendentes%20-%20Por%20qué%20nadie/estudio.md) | 6400000 | 0.31 | 7.92 | 7.98 | 8 |
-| [@thelastwork - POR QUÉ CHILE](Historia%20y%20geografía/@thelastwork%20-%20POR%20QUÉ%20CHILE/estudio.md) | 5300000 | 0.32 | 1.27 | 0.54 | 5 |
-| [@thelastwork - URUGUAY](Historia%20y%20geografía/@thelastwork%20-%20URUGUAY/estudio.md) | 5100000 | 0.5 | 2.81 | 3.69 | 6 |
-| [@thelastwork - País que no](Historia%20y%20geografía/@thelastwork%20-%20País%20que%20no/estudio.md) | 4500000 | 0.24 | 3.31 | 0.8 | 7 |
-| [@thelastwork - ESTÉ HOMBRE CRUZÓ](Historia%20y%20geografía/@thelastwork%20-%20ESTÉ%20HOMBRE%20CRUZÓ/estudio.md) | 3200000 | 0.21 | 3.2 | 0.91 | 6 |
-| [@thelastwork - PARAGUAY](Historia%20y%20geografía/@thelastwork%20-%20PARAGUAY/estudio.md) | 2400000 | 0.83 | 3.54 | 1.88 | 6 |
-| [@dateunshortxtra - Por qué solo](Historia%20y%20geografía/@dateunshortxtra%20-%20Por%20qué%20solo/estudio.md) | 1400000 | 1.47 | 13.85 | 5.73 | 8 |
 
 ## Serie por partes (4)
 

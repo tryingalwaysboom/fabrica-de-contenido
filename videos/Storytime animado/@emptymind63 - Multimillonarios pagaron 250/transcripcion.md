@@ -1,0 +1,119 @@
+# Audio
+Música: sonido original – Empty
+
+Descripción: Multimillonarios pagaron 250 mil dólares por ver el Titanic… y nunca volvieron 🌊 El mundo contó su oxígeno 4 días, pero alguien ya sabía la verdad. #latinosenusa #curiosidadesenespañol #historiasreales #titansubmarine #truestory 
+
+- **0s** Durante cuatro días, el mundo entero contó las horas de oxígeno que les quedaban a cinco
+- **4.1s** personas atrapadas en el fondo del mar, pero ellos ya no estaban vivos desde el primer día
+- **8.2s** y lo peor, alguien lo sabía.
+- **10.2s** Esta es la historia del submarino titán.
+- **12s** En el fondo del Atlántico, a casi cuatro kilómetros de profundidad, está el Titanic.
+- **16.3s** Allá abajo no llega la luz, el agua está casi congelada y la presión es brutal.
+- **20.5s** Es como tener una camioneta parada encima de cada uña de tu mano.
+- **23.8s** Por eso, casi nadie ha podido ir a verlo.
+- **25.8s** Saqué a un empresario estadounidense, Stockton Rush, tuvo una idea, llevar turistas al Titanic
+- **30.4s** a $250,000 dólares por asiento.
+- **32.6s** Su empresa se llamaba Ocean Gate y su submarino, Titán.
+- **35.6s** Rush la fundó en 2009 con un sueño, que cualquiera con dinero pudiera ver el fondo del mar.
+- **40s** Empezó con paseos en California, a unos cuantos metros de profundidad.
+- **42.9s** Luego, bajó a un barco hundido frente a la costa de Estados Unidos, a 76 metros,
+- **47s** pero el gran premio estaba 50 veces más abajo.
+- **49.8s** Pero el Titán no se parecía a ningún otro submarino.
+- **52.2s** Los submarinos que bajan tan hondo son bolas de metal.
+- **54.6s** El Titánio aguanta y la bola reparte la presión por todos lados.
+- **57.8s** El Titán era un tubo y no era de metal, era de fibra de carbono, el material de las bicis
+- **62s** de carreras.
+- **63s** Era más barato y le cabían 5 personas en vez de 3.
+- **65.6s** Medía 6 metros y medio, más o menos lo que mide una camioneta grande.
+- **68.6s** Y ni siquiera viajaba dentro del barco, lo jalaban detrás, sobre una plataforma,
+- **72.3s** golpeándose con las solas.
+- **73.6s** Adentro no había asientos, se sentaban en el piso, sin zapatos, hombro con hombro,
+- **78s** para ver una sola ventanita al frente y para manejarlo un control de videojuegos.
+- **81.8s** Bajo el agua no hay GPS, así que desde el barco lo guiaban con mensajes de texto.
+- **85.6s** Y el Titán nunca fue revisado ni certificado por nadie de fuera.
+- **89s** Rush lo dijo así, he roto algunas reglas para hacer esto.
+- **91.6s** Y hubo avisos, muchos.
+- **93s** En 2018, más de 30 expertos le escribieron una carta.
+- **96.1s** Les preocupaba que alguien saliera lastimado.
+- **98s** Ese mismo año, su propio jefe de operaciones le dijo que el casco tenía problemas.
+- **101.8s** Y lo despidieron.
+- **102.5s** En 2019, en una prueba, el casco empezó a crujir.
+- **105.4s** Aun así, el Titán siguió bajando.
+- **107.3s** En 2021 llegó por primera vez al Titanic.
+- **109.7s** Pero la mayoría de sus viajes se cancelaban por fallas.
+- **112s** Y en 2022, después de un viaje, se oyó un estruendo en el casco.
+- **115.4s** Nadie lo revisó a fondo.
+- **116.6s** El 18 de junio de 2023, el día del padre, cinco hombres se metieron al Titán.
+- **121.1s** Stockton Rush, el dueño que iba manejando.
+- **123.3s** Hamish Harding, un millonario británico que ya había ido al espacio.
+- **126.4s** Paul-Anne-Renard Hollé, de 77 años.
+- **128.6s** El hombre que más veces había bajado al Titanic.
+- **130.9s** Y Shaxada Daud, un empresario pakistaní, con su hijo Suleman, de 19 años.
+- **135s** Su esposa y su hija se quedaron arriba, en el barco, esperándolos.
+- **138.1s** Desde el barco, lo cerraron por fuera con 17 tornillos.
+- **141s** Desde adentro, no había forma de abrir.
+- **143s** A las 9.05 de la mañana, el Titán se hundió hacia el Titanic.
+- **146.1s** Iba a tardar dos horas y media en llegar al fondo.
+- **148.3s** Cada pocos minutos, el barco recibía una señal.
+- **150.4s** Todo bien.
+- **150.9s** Casi dos horas después, el Titán mandó su último mensaje.
+- **153.8s** Soltamos dos pesas.
+- **155.1s** Seis segundos después, la señal desapareció.
+- **157.4s** En el barco, la esposa de Rush escuchó algo y preguntó,
+- **160.2s** ¿qué fue ese golpe?
+- **161s** Nadie le contestó.
+- **161.9s** Dos minutos después, el barco le escribió al Titán.
+- **164.2s** Perdimos tu ubicación.
+- **165.3s** No hubo respuesta.
+- **166.3s** A las 3 de la tarde, el Titán tenía que salir a la superficie.
+- **169s** No salió.
+- **169.6s** Pasaron cuatro horas más antes de que alguien llamara a la Guardia Costera.
+- **172.7s** Y al otro día, empezó la búsqueda más vigilada del planeta.
+- **175.5s** Barcos, aviones y robots de Estados Unidos,
+- **178.1s** Canadá, Francia y Reino Unido.
+- **180s** En la tele, un reloj contaba hacia atrás.
+- **182.1s** El Titán tenía oxígeno para 96 horas.
+- **184.6s** Y entonces, un avión escuchó golpes bajo el agua.
+- **187s** Cada media hora, el mundo entero pensó lo mismo.
+- **189.3s** Están vivos y están pidiendo ayuda, pero no lo estaban.
+- **192s** Los golpes eran ruidos del mar.
+- **193.7s** Y la Marina de Estados Unidos,
+- **194.9s** que escucha el océano con micrófonos secretos,
+- **196.8s** había oído algo el primer día, justo cuando se perdió la señal.
+- **199.8s** Un sonido que parecía una implosión.
+- **201.6s** Una implosión es lo contrario de una explosión.
+- **203.8s** En vez de salir todo hacia fuera, el mar entra de golpe.
+- **206.6s** Es como cuando aplastas una lata de refresco,
+- **208.4s** pero con toda la fuerza del océano.
+- **210.1s** A esa profundidad, el agua entra más rápido que una bala.
+- **212.7s** Los expertos dicen que todo pasó en menos de lo que dura un parpadeo.
+- **215.7s** Ni siquiera alcanzaron a darse cuenta.
+- **217.2s** El 22 de junio, el mismo día en que se acababa el oxígeno,
+- **220.2s** un robot llegó al fondo.
+- **221.4s** Y a 500 metros de la Proa del Titán,
+- **223.4s** encontró la cola del Titán.
+- **224.9s** Desparramados alrededor, los pedazos del submarino.
+- **227.3s** Días después, un barco subió los restos al puerto de Canadá.
+- **230.2s** La tapa, el anillo de titanio, pedazos del casco.
+- **233s** El Titán había quedado junto al barco que fue a ver.
+- **235.2s** El director de la película Titanic, James Cameron, lo dijo así.
+- **238.1s** La misma arrogancia que hundió al Titanic hundió a esa gente.
+- **241s** Porque el Titanic también tenía avisos.
+- **242.8s** Le mandaron mensajes de que había hielo y siguió a toda velocidad.
+- **245.7s** 111 años después, la historia se repitió en el mismo lugar.
+- **249.3s** Dos semanas después, Ocean Gate cerró para siempre.
+- **251.8s** En internet circuló una transcripción falsa de sus últimos minutos,
+- **255s** llena de gritos.
+- **255.9s** Los investigadores dijeron que era inventada.
+- **257.6s** Lo que sí era real apareció en 2025, la grabación del golpe,
+- **261.2s** captada por un micrófono a casi 1.500 kilómetros.
+- **264.1s** La familia de Nárjole demandó a la empresa por más de 50 millones de dólares.
+- **267.9s** Y en 2025, la Guardia Costera de Estados Unidos dio su veredicto.
+- **271.2s** La tragedia se pudo evitar.
+- **272.8s** El casco ya venía dañado de los viajes anteriores.
+- **275.4s** Y nadie lo revisó como se debía.
+- **276.9s** Si Rush hubiera sobrevivido, lo habrían acusado ante la justicia.
+- **279.9s** Cinco personas se metieron a un tubo sellado con tornillos para ver de cerca una tragedia.
+- **283.8s** Y terminaron siendo parte de ella.
+- **285.4s** Hoy, los restos del titán descansan a unos pasos del Titanic, en la oscuridad.
+- **289.2s** Y el mundo pasó cuatro días contando un oxígeno que ya nadie estaba respirando.

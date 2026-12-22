@@ -1,0 +1,2570 @@
+{
+ "cortes": [
+  211.67
+ ],
+ "n_cortes": 1,
+ "primer_corte_s": 211.67,
+ "cortes_por_10s": 0.04,
+ "plano_medio_s": 120.0,
+ "plano_mas_largo_s": 211.67,
+ "texto_pantalla": [
+  {
+   "desde": 0.0,
+   "hasta": 0.0,
+   "texto": "Josefina",
+   "zona": "arriba"
+  },
+  {
+   "desde": 0.5,
+   "hasta": 0.5,
+   "texto": "Josefina paso",
+   "zona": "arriba"
+  },
+  {
+   "desde": 1.0,
+   "hasta": 1.0,
+   "texto": "Josefina paso todo",
+   "zona": "arriba"
+  },
+  {
+   "desde": 1.5,
+   "hasta": 1.5,
+   "texto": "Josefina paso todo el / dia",
+   "zona": "arriba"
+  },
+  {
+   "desde": 2.0,
+   "hasta": 2.0,
+   "texto": "preparando / 00",
+   "zona": "arriba"
+  },
+  {
+   "desde": 2.5,
+   "hasta": 3.0,
+   "texto": "preparando la casa.",
+   "zona": "arriba"
+  },
+  {
+   "desde": 3.5,
+   "hasta": 3.5,
+   "texto": "Mando",
+   "zona": "arriba"
+  },
+  {
+   "desde": 4.0,
+   "hasta": 4.0,
+   "texto": "Mando a los peones",
+   "zona": "arriba"
+  },
+  {
+   "desde": 4.5,
+   "hasta": 4.5,
+   "texto": "Mando a los peones a / sus",
+   "zona": "arriba"
+  },
+  {
+   "desde": 5.0,
+   "hasta": 5.0,
+   "texto": "casas",
+   "zona": "arriba"
+  },
+  {
+   "desde": 5.5,
+   "hasta": 5.5,
+   "texto": "casas antes del",
+   "zona": "arriba"
+  },
+  {
+   "desde": 6.0,
+   "hasta": 6.5,
+   "texto": "casas antes del / atardecer.",
+   "zona": "arriba"
+  },
+  {
+   "desde": 7.0,
+   "hasta": 7.0,
+   "texto": "Apago",
+   "zona": "arriba"
+  },
+  {
+   "desde": 7.5,
+   "hasta": 7.5,
+   "texto": "Apago las lamparas",
+   "zona": "arriba"
+  },
+  {
+   "desde": 8.0,
+   "hasta": 8.0,
+   "texto": "Apago las lamparas / de los",
+   "zona": "arriba"
+  },
+  {
+   "desde": 8.5,
+   "hasta": 9.0,
+   "texto": "corrales.",
+   "zona": "arriba"
+  },
+  {
+   "desde": 9.5,
+   "hasta": 9.5,
+   "texto": "En",
+   "zona": "arriba"
+  },
+  {
+   "desde": 10.0,
+   "hasta": 10.0,
+   "texto": "En el corredor",
+   "zona": "arriba"
+  },
+  {
+   "desde": 10.5,
+   "hasta": 10.5,
+   "texto": "En el corredor puso",
+   "zona": "arriba"
+  },
+  {
+   "desde": 11.0,
+   "hasta": 11.0,
+   "texto": "En el corredor puso / una mesa",
+   "zona": "arriba"
+  },
+  {
+   "desde": 11.5,
+   "hasta": 11.5,
+   "texto": "con dos",
+   "zona": "arriba"
+  },
+  {
+   "desde": 12.0,
+   "hasta": 12.0,
+   "texto": "con dos sillas",
+   "zona": "arriba"
+  },
+  {
+   "desde": 12.5,
+   "hasta": 12.5,
+   "texto": "con dos sillas de un / lado",
+   "zona": "arriba"
+  },
+  {
+   "desde": 13.0,
+   "hasta": 13.0,
+   "texto": "una",
+   "zona": "arriba"
+  },
+  {
+   "desde": 13.5,
+   "hasta": 14.0,
+   "texto": "y una del otro.",
+   "zona": "arriba"
+  },
+  {
+   "desde": 14.5,
+   "hasta": 14.5,
+   "texto": "Sobre",
+   "zona": "arriba"
+  },
+  {
+   "desde": 15.0,
+   "hasta": 15.0,
+   "texto": "Sobre la mesa",
+   "zona": "arriba"
+  },
+  {
+   "desde": 15.5,
+   "hasta": 15.5,
+   "texto": "Sobre la mesa dejo",
+   "zona": "arriba"
+  },
+  {
+   "desde": 16.0,
+   "hasta": 16.0,
+   "texto": "Sobre la mesa dej / su libreta",
+   "zona": "arriba"
+  },
+  {
+   "desde": 16.5,
+   "hasta": 16.5,
+   "texto": "Sobre la mesa dejo / su libreta",
+   "zona": "arriba"
+  },
+  {
+   "desde": 17.0,
+   "hasta": 17.5,
+   "texto": "y, al lado,",
+   "zona": "arriba"
+  },
+  {
+   "desde": 18.0,
+   "hasta": 18.0,
+   "texto": "y, al lado, el papel",
+   "zona": "arriba"
+  },
+  {
+   "desde": 18.5,
+   "hasta": 18.5,
+   "texto": "amarillento",
+   "zona": "arriba"
+  },
+  {
+   "desde": 19.0,
+   "hasta": 19.0,
+   "texto": "amarillento de su",
+   "zona": "arriba"
+  },
+  {
+   "desde": 19.5,
+   "hasta": 20.5,
+   "texto": "matrimonio.",
+   "zona": "arriba"
+  },
+  {
+   "desde": 21.0,
+   "hasta": 21.0,
+   "texto": "《Escuchame",
+   "zona": "arriba"
+  },
+  {
+   "desde": 21.5,
+   "hasta": 22.0,
+   "texto": "《Escuchame bien》,",
+   "zona": "arriba"
+  },
+  {
+   "desde": 22.5,
+   "hasta": 23.0,
+   "texto": "Eusebio.",
+   "zona": "arriba"
+  },
+  {
+   "desde": 23.5,
+   "hasta": 23.5,
+   "texto": "Eusebio. 《Cuando",
+   "zona": "arriba"
+  },
+  {
+   "desde": 24.0,
+   "hasta": 24.0,
+   "texto": "Eusebio. 《Cuando él",
+   "zona": "arriba"
+  },
+  {
+   "desde": 24.5,
+   "hasta": 24.5,
+   "texto": "Eusebio. 《Cuando él / llegue,",
+   "zona": "arriba"
+  },
+  {
+   "desde": 25.0,
+   "hasta": 25.0,
+   "texto": "digas",
+   "zona": "arriba"
+  },
+  {
+   "desde": 25.5,
+   "hasta": 25.5,
+   "texto": "digas ni",
+   "zona": "arriba"
+  },
+  {
+   "desde": 26.0,
+   "hasta": 26.0,
+   "texto": "digas ni media",
+   "zona": "arriba"
+  },
+  {
+   "desde": 26.5,
+   "hasta": 26.5,
+   "texto": "digas ni media / palabra.",
+   "zona": "arriba"
+  },
+  {
+   "desde": 27.0,
+   "hasta": 27.0,
+   "texto": "digas ni media / palabra. Ni",
+   "zona": "arriba"
+  },
+  {
+   "desde": 27.5,
+   "hasta": 27.5,
+   "texto": "digas ni media / palabra. Ni si,",
+   "zona": "arriba"
+  },
+  {
+   "desde": 28.0,
+   "hasta": 28.0,
+   "texto": "ni no,",
+   "zona": "arriba"
+  },
+  {
+   "desde": 28.5,
+   "hasta": 28.5,
+   "texto": "no,",
+   "zona": "arriba"
+  },
+  {
+   "desde": 29.0,
+   "hasta": 29.0,
+   "texto": "no, ni su nombre.》",
+   "zona": "arriba"
+  },
+  {
+   "desde": 29.5,
+   "hasta": 29.5,
+   "texto": "ni no, ni su nombre.>",
+   "zona": "arriba"
+  },
+  {
+   "desde": 30.0,
+   "hasta": 30.0,
+   "texto": "《Todo",
+   "zona": "arriba"
+  },
+  {
+   "desde": 30.5,
+   "hasta": 30.5,
+   "texto": "《Todo lo que digas",
+   "zona": "arriba"
+  },
+  {
+   "desde": 31.5,
+   "hasta": 31.5,
+   "texto": "a usar en tu",
+   "zona": "arriba"
+  },
+  {
+   "desde": 32.0,
+   "hasta": 32.0,
+   "texto": "a usar en tu contra.",
+   "zona": "arriba"
+  },
+  {
+   "desde": 32.5,
+   "hasta": 32.5,
+   "texto": "a usar en tu contra / Dejame",
+   "zona": "arriba"
+  },
+  {
+   "desde": 33.0,
+   "hasta": 33.5,
+   "texto": "hablar a mi.>",
+   "zona": "arriba"
+  },
+  {
+   "desde": 34.0,
+   "hasta": 34.5,
+   "texto": "Eusebio",
+   "zona": "arriba"
+  },
+  {
+   "desde": 35.0,
+   "hasta": 35.5,
+   "texto": "Eusebio asinti6,",
+   "zona": "arriba"
+  },
+  {
+   "desde": 36.0,
+   "hasta": 36.5,
+   "texto": "Eusebio asintio / palido.",
+   "zona": "arriba"
+  },
+  {
+   "desde": 37.0,
+   "hasta": 37.0,
+   "texto": "La",
+   "zona": "arriba"
+  },
+  {
+   "desde": 37.5,
+   "hasta": 37.5,
+   "texto": "La noche",
+   "zona": "arriba"
+  },
+  {
+   "desde": 38.0,
+   "hasta": 38.0,
+   "texto": "La noche' lleg6",
+   "zona": "arriba"
+  },
+  {
+   "desde": 38.5,
+   "hasta": 39.0,
+   "texto": "La noche llego sin / viento.",
+   "zona": "arriba"
+  },
+  {
+   "desde": 39.5,
+   "hasta": 39.5,
+   "texto": "La noche llego sin / viento. Los",
+   "zona": "arriba"
+  },
+  {
+   "desde": 40.0,
+   "hasta": 40.0,
+   "texto": "grillos",
+   "zona": "arriba"
+  },
+  {
+   "desde": 40.5,
+   "hasta": 41.5,
+   "texto": "grillos se callaron.",
+   "zona": "arriba"
+  },
+  {
+   "desde": 42.0,
+   "hasta": 42.0,
+   "texto": "perro",
+   "zona": "arriba"
+  },
+  {
+   "desde": 42.5,
+   "hasta": 42.5,
+   "texto": "perro se meti6",
+   "zona": "arriba"
+  },
+  {
+   "desde": 43.0,
+   "hasta": 43.0,
+   "texto": "perro se metio / debajo",
+   "zona": "arriba"
+  },
+  {
+   "desde": 43.5,
+   "hasta": 44.0,
+   "texto": "la casa",
+   "zona": "arriba"
+  },
+  {
+   "desde": 44.5,
+   "hasta": 44.5,
+   "texto": "la casa y no volvio",
+   "zona": "arriba"
+  },
+  {
+   "desde": 45.0,
+   "hasta": 45.5,
+   "texto": "salir.",
+   "zona": "arriba"
+  },
+  {
+   "desde": 46.5,
+   "hasta": 46.5,
+   "texto": "A medianoche",
+   "zona": "arriba"
+  },
+  {
+   "desde": 47.0,
+   "hasta": 47.0,
+   "texto": "A medianoche se",
+   "zona": "arriba"
+  },
+  {
+   "desde": 47.5,
+   "hasta": 47.5,
+   "texto": "A medianoche se / escucharon",
+   "zona": "arriba"
+  },
+  {
+   "desde": 48.0,
+   "hasta": 48.0,
+   "texto": "pasos en",
+   "zona": "arriba"
+  },
+  {
+   "desde": 48.5,
+   "hasta": 48.5,
+   "texto": "pasos len el corredor.",
+   "zona": "arriba"
+  },
+  {
+   "desde": 49.0,
+   "hasta": 49.0,
+   "texto": "pasos en el corredor.",
+   "zona": "arriba"
+  },
+  {
+   "desde": 49.5,
+   "hasta": 49.5,
+   "texto": "pasos en dh dorredor. / Lentos.",
+   "zona": "arriba"
+  },
+  {
+   "desde": 50.0,
+   "hasta": 50.0,
+   "texto": "pasos sen el corredor. / Lentos.",
+   "zona": "arriba"
+  },
+  {
+   "desde": 50.5,
+   "hasta": 50.5,
+   "texto": "pasos en el corredor. / Lentos.",
+   "zona": "arriba"
+  },
+  {
+   "desde": 51.0,
+   "hasta": 51.5,
+   "texto": "Firmes.",
+   "zona": "arriba"
+  },
+  {
+   "desde": 52.5,
+   "hasta": 52.5,
+   "texto": "Nadie",
+   "zona": "arriba"
+  },
+  {
+   "desde": 53.0,
+   "hasta": 53.0,
+   "texto": "Nadie habia abierto",
+   "zona": "arriba"
+  },
+  {
+   "desde": 53.5,
+   "hasta": 54.0,
+   "texto": "Nadie habia abierto / el porton.",
+   "zona": "arriba"
+  },
+  {
+   "desde": 54.5,
+   "hasta": 54.5,
+   "texto": "Nadie habia abierto / ell porton.",
+   "zona": "arriba"
+  },
+  {
+   "desde": 55.0,
+   "hasta": 55.5,
+   "texto": "visitante",
+   "zona": "arriba"
+  },
+  {
+   "desde": 56.0,
+   "hasta": 56.0,
+   "texto": "visitante ya estaba",
+   "zona": "arriba"
+  },
+  {
+   "desde": 56.5,
+   "hasta": 56.5,
+   "texto": "visitante ya estaba / sentado",
+   "zona": "arriba"
+  },
+  {
+   "desde": 57.0,
+   "hasta": 57.0,
+   "texto": "frente a",
+   "zona": "arriba"
+  },
+  {
+   "desde": 57.5,
+   "hasta": 58.0,
+   "texto": "frente a ellos.",
+   "zona": "arriba"
+  },
+  {
+   "desde": 58.5,
+   "hasta": 58.5,
+   "texto": "El mismo",
+   "zona": "arriba"
+  },
+  {
+   "desde": 59.0,
+   "hasta": 59.0,
+   "texto": "El mismo traje",
+   "zona": "arriba"
+  },
+  {
+   "desde": 59.5,
+   "hasta": 60.0,
+   "texto": "El mismo traje / oscuro,",
+   "zona": "arriba"
+  },
+  {
+   "desde": 60.5,
+   "hasta": 60.5,
+   "texto": "mismos",
+   "zona": "arriba"
+  },
+  {
+   "desde": 61.0,
+   "hasta": 61.0,
+   "texto": "mismos zapatos",
+   "zona": "arriba"
+  },
+  {
+   "desde": 61.5,
+   "hasta": 62.0,
+   "texto": "mismos zapatos / brillantes,",
+   "zona": "arriba"
+  },
+  {
+   "desde": 62.5,
+   "hasta": 62.5,
+   "texto": "mismos zapatos / Tletes, las",
+   "zona": "arriba"
+  },
+  {
+   "desde": 63.0,
+   "hasta": 63.0,
+   "texto": "mismas",
+   "zona": "arriba"
+  },
+  {
+   "desde": 63.5,
+   "hasta": 63.5,
+   "texto": "mismas manos",
+   "zona": "arriba"
+  },
+  {
+   "desde": 64.0,
+   "hasta": 64.5,
+   "texto": "mismas manos finas.",
+   "zona": "arriba"
+  },
+  {
+   "desde": 65.0,
+   "hasta": 65.0,
+   "texto": "Puso",
+   "zona": "arriba"
+  },
+  {
+   "desde": 65.5,
+   "hasta": 65.5,
+   "texto": "Puso el libro negro",
+   "zona": "arriba"
+  },
+  {
+   "desde": 66.0,
+   "hasta": 66.0,
+   "texto": "Puso el libro negro / sobre",
+   "zona": "arriba"
+  },
+  {
+   "desde": 66.5,
+   "hasta": 66.5,
+   "texto": "mesa",
+   "zona": "arriba"
+  },
+  {
+   "desde": 67.0,
+   "hasta": 67.0,
+   "texto": "mesa y lo abrio",
+   "zona": "arriba"
+  },
+  {
+   "desde": 67.5,
+   "hasta": 67.5,
+   "texto": "mesa y lo abnoenla",
+   "zona": "arriba"
+  },
+  {
+   "desde": 68.0,
+   "hasta": 68.0,
+   "texto": "pagina de",
+   "zona": "arriba"
+  },
+  {
+   "desde": 68.5,
+   "hasta": 68.5,
+   "texto": "pagina de lahuella.",
+   "zona": "arriba"
+  },
+  {
+   "desde": 69.0,
+   "hasta": 69.0,
+   "texto": "pagina de la huella.",
+   "zona": "arriba"
+  },
+  {
+   "desde": 69.5,
+   "hasta": 69.5,
+   "texto": "《Se cumplieron",
+   "zona": "arriba"
+  },
+  {
+   "desde": 70.0,
+   "hasta": 70.0,
+   "texto": "《Se cumplieron los",
+   "zona": "arriba"
+  },
+  {
+   "desde": 70.5,
+   "hasta": 70.5,
+   "texto": "《Se cumplierolos / siete anosny",
+   "zona": "arriba"
+  },
+  {
+   "desde": 71.0,
+   "hasta": 71.5,
+   "texto": "Eusebio.",
+   "zona": "arriba"
+  },
+  {
+   "desde": 72.0,
+   "hasta": 72.0,
+   "texto": "Eusebio.Vengo",
+   "zona": "arriba"
+  },
+  {
+   "desde": 72.5,
+   "hasta": 72.5,
+   "texto": "Eusebio.Vengo por / lo",
+   "zona": "arriba"
+  },
+  {
+   "desde": 73.0,
+   "hasta": 74.0,
+   "texto": "pertenece.》",
+   "zona": "arriba"
+  },
+  {
+   "desde": 74.5,
+   "hasta": 74.5,
+   "texto": "Eusebio",
+   "zona": "arriba"
+  },
+  {
+   "desde": 75.0,
+   "hasta": 75.0,
+   "texto": "Eusebio bajo",
+   "zona": "arriba"
+  },
+  {
+   "desde": 75.5,
+   "hasta": 76.0,
+   "texto": "Eusebio bajo la / cabeza.",
+   "zona": "arriba"
+  },
+  {
+   "desde": 76.5,
+   "hasta": 76.5,
+   "texto": "dijo",
+   "zona": "arriba"
+  },
+  {
+   "desde": 77.0,
+   "hasta": 77.5,
+   "texto": "dijo nada.",
+   "zona": "arriba"
+  },
+  {
+   "desde": 78.0,
+   "hasta": 78.0,
+   "texto": "《Antes de",
+   "zona": "arriba"
+  },
+  {
+   "desde": 78.5,
+   "hasta": 79.0,
+   "texto": "《Antes de que se lo / lleve》,",
+   "zona": "arriba"
+  },
+  {
+   "desde": 79.5,
+   "hasta": 80.0,
+   "texto": "dijo Josefina,",
+   "zona": "arriba"
+  },
+  {
+   "desde": 80.5,
+   "hasta": 80.5,
+   "texto": "dijo Josefina, 《quiero",
+   "zona": "arriba"
+  },
+  {
+   "desde": 81.0,
+   "hasta": 81.0,
+   "texto": "dijo Josefina, 《quiero / saber",
+   "zona": "arriba"
+  },
+  {
+   "desde": 81.5,
+   "hasta": 81.5,
+   "texto": "que",
+   "zona": "arriba"
+  },
+  {
+   "desde": 82.0,
+   "hasta": 82.0,
+   "texto": "que viene a cobrar",
+   "zona": "arriba"
+  },
+  {
+   "desde": 82.5,
+   "hasta": 83.5,
+   "texto": "exactamente.>",
+   "zona": "arriba"
+  },
+  {
+   "desde": 84.0,
+   "hasta": 84.0,
+   "texto": "EI",
+   "zona": "arriba"
+  },
+  {
+   "desde": 84.5,
+   "hasta": 84.5,
+   "texto": "El visitante",
+   "zona": "arriba"
+  },
+  {
+   "desde": 85.0,
+   "hasta": 85.0,
+   "texto": "El visitante la / 00",
+   "zona": "arriba"
+  },
+  {
+   "desde": 85.5,
+   "hasta": 85.5,
+   "texto": "primera",
+   "zona": "arriba"
+  },
+  {
+   "desde": 86.0,
+   "hasta": 86.5,
+   "texto": "primera vez.",
+   "zona": "arriba"
+  },
+  {
+   "desde": 87.0,
+   "hasta": 87.5,
+   "texto": "primera vez. Sonrio.",
+   "zona": "arriba"
+  },
+  {
+   "desde": 88.0,
+   "hasta": 88.0,
+   "texto": "ns》",
+   "zona": "arriba"
+  },
+  {
+   "desde": 88.5,
+   "hasta": 88.5,
+   "texto": "ns》 alma.",
+   "zona": "arriba"
+  },
+  {
+   "desde": 89.0,
+   "hasta": 89.0,
+   "texto": "《Su alma.",
+   "zona": "arriba"
+  },
+  {
+   "desde": 89.5,
+   "hasta": 89.5,
+   "texto": "ns》 alma.Completa.",
+   "zona": "arriba"
+  },
+  {
+   "desde": 90.0,
+   "hasta": 90.0,
+   "texto": "《Su alma.Completa.",
+   "zona": "arriba"
+  },
+  {
+   "desde": 90.5,
+   "hasta": 90.5,
+   "texto": "《Su alma.Completa. / Asi lo",
+   "zona": "arriba"
+  },
+  {
+   "desde": 91.0,
+   "hasta": 91.0,
+   "texto": "firmo.>>",
+   "zona": "arriba"
+  },
+  {
+   "desde": 91.5,
+   "hasta": 93.5,
+   "texto": "《Completa?》",
+   "zona": "arriba"
+  },
+  {
+   "desde": 94.0,
+   "hasta": 94.5,
+   "texto": "Josefina",
+   "zona": "arriba"
+  },
+  {
+   "desde": 95.0,
+   "hasta": 95.0,
+   "texto": "Josefina tomo el",
+   "zona": "arriba"
+  },
+  {
+   "desde": 95.5,
+   "hasta": 96.0,
+   "texto": "matrimonio",
+   "zona": "arriba"
+  },
+  {
+   "desde": 96.5,
+   "hasta": 96.5,
+   "texto": "matrimonio y la osnd",
+   "zona": "arriba"
+  },
+  {
+   "desde": 97.0,
+   "hasta": 97.0,
+   "texto": "matrimonio y la puso / encima",
+   "zona": "arriba"
+  },
+  {
+   "desde": 97.5,
+   "hasta": 97.5,
+   "texto": "del libro",
+   "zona": "arriba"
+  },
+  {
+   "desde": 98.0,
+   "hasta": 98.0,
+   "texto": "del libro negro.",
+   "zona": "arriba"
+  },
+  {
+   "desde": 99.0,
+   "hasta": 99.0,
+   "texto": "《Muchos anos",
+   "zona": "arriba"
+  },
+  {
+   "desde": 99.5,
+   "hasta": 99.5,
+   "texto": "《Muchos anos antes",
+   "zona": "arriba"
+  },
+  {
+   "desde": 100.0,
+   "hasta": 100.0,
+   "texto": "《Muchos anos antes / de sentarse",
+   "zona": "arriba"
+  },
+  {
+   "desde": 100.5,
+   "hasta": 101.0,
+   "texto": "en su piedra,",
+   "zona": "arriba"
+  },
+  {
+   "desde": 101.5,
+   "hasta": 101.5,
+   "texto": "en su piedra,este",
+   "zona": "arriba"
+  },
+  {
+   "desde": 102.0,
+   "hasta": 102.0,
+   "texto": "yo",
+   "zona": "arriba"
+  },
+  {
+   "desde": 102.5,
+   "hasta": 102.5,
+   "texto": "yo nos casamos",
+   "zona": "arriba"
+  },
+  {
+   "desde": 103.0,
+   "hasta": 103.0,
+   "texto": "yo nos casamos / frente",
+   "zona": "arriba"
+  },
+  {
+   "desde": 103.5,
+   "hasta": 104.0,
+   "texto": "altar.>>",
+   "zona": "arriba"
+  },
+  {
+   "desde": 104.5,
+   "hasta": 104.5,
+   "texto": "《Ahi juramos",
+   "zona": "arriba"
+  },
+  {
+   "desde": 105.0,
+   "hasta": 105.5,
+   "texto": "《Ahi juramos que / seriamos",
+   "zona": "arriba"
+  },
+  {
+   "desde": 106.0,
+   "hasta": 106.0,
+   "texto": "sola",
+   "zona": "arriba"
+  },
+  {
+   "desde": 106.5,
+   "hasta": 106.5,
+   "texto": "sola carne",
+   "zona": "arriba"
+  },
+  {
+   "desde": 107.0,
+   "hasta": 107.0,
+   "texto": "sola carne y una",
+   "zona": "arriba"
+  },
+  {
+   "desde": 107.5,
+   "hasta": 108.0,
+   "texto": "sola carne y una sola / alma.》",
+   "zona": "arriba"
+  },
+  {
+   "desde": 108.5,
+   "hasta": 108.5,
+   "texto": "《Desde",
+   "zona": "arriba"
+  },
+  {
+   "desde": 109.0,
+   "hasta": 109.0,
+   "texto": "《Desde ese dia,",
+   "zona": "arriba"
+  },
+  {
+   "desde": 109.5,
+   "hasta": 109.5,
+   "texto": "《Desde ese dia,la",
+   "zona": "arriba"
+  },
+  {
+   "desde": 110.0,
+   "hasta": 110.0,
+   "texto": "《Desde ese dia,la / mitad de",
+   "zona": "arriba"
+  },
+  {
+   "desde": 110.5,
+   "hasta": 110.5,
+   "texto": "su alma",
+   "zona": "arriba"
+  },
+  {
+   "desde": 111.0,
+   "hasta": 111.5,
+   "texto": "su alma es mia,",
+   "zona": "arriba"
+  },
+  {
+   "desde": 112.0,
+   "hasta": 112.0,
+   "texto": "mitad",
+   "zona": "arriba"
+  },
+  {
+   "desde": 112.5,
+   "hasta": 112.5,
+   "texto": "mitad de la mia",
+   "zona": "arriba"
+  },
+  {
+   "desde": 113.0,
+   "hasta": 113.0,
+   "texto": "mitadlde la mia es",
+   "zona": "arriba"
+  },
+  {
+   "desde": 113.5,
+   "hasta": 113.5,
+   "texto": "mitad de la mia es / suya.>",
+   "zona": "arriba"
+  },
+  {
+   "desde": 114.0,
+   "hasta": 114.0,
+   "texto": "《Mi",
+   "zona": "arriba"
+  },
+  {
+   "desde": 114.5,
+   "hasta": 114.5,
+   "texto": "《Mi marido le",
+   "zona": "arriba"
+  },
+  {
+   "desde": 115.0,
+   "hasta": 115.0,
+   "texto": "《Mi marido le vendi6",
+   "zona": "arriba"
+  },
+  {
+   "desde": 115.5,
+   "hasta": 115.5,
+   "texto": "《Mi marido le vendio / algo que",
+   "zona": "arriba"
+  },
+  {
+   "desde": 116.0,
+   "hasta": 116.0,
+   "texto": "no era",
+   "zona": "arriba"
+  },
+  {
+   "desde": 116.5,
+   "hasta": 116.5,
+   "texto": "no era / completamente",
+   "zona": "arriba"
+  },
+  {
+   "desde": 117.0,
+   "hasta": 117.5,
+   "texto": "no era / completamente / suyo.》",
+   "zona": "arriba"
+  },
+  {
+   "desde": 118.0,
+   "hasta": 118.0,
+   "texto": "La sonrisa",
+   "zona": "arriba"
+  },
+  {
+   "desde": 118.5,
+   "hasta": 118.5,
+   "texto": "La sonrisa del",
+   "zona": "arriba"
+  },
+  {
+   "desde": 119.0,
+   "hasta": 119.0,
+   "texto": "La sonrisa del / visitante",
+   "zona": "arriba"
+  },
+  {
+   "desde": 119.5,
+   "hasta": 119.5,
+   "texto": "borro.",
+   "zona": "arriba"
+  },
+  {
+   "desde": 120.0,
+   "hasta": 120.0,
+   "texto": "borro. / QO",
+   "zona": "arriba"
+  },
+  {
+   "desde": 120.5,
+   "hasta": 120.5,
+   "texto": "《Eso / QO",
+   "zona": "arriba"
+  },
+  {
+   "desde": 121.0,
+   "hasta": 121.0,
+   "texto": "《Eso son palabras",
+   "zona": "arriba"
+  },
+  {
+   "desde": 121.5,
+   "hasta": 122.0,
+   "texto": "《Eso son palabras de / cura.》",
+   "zona": "arriba"
+  },
+  {
+   "desde": 122.5,
+   "hasta": 122.5,
+   "texto": "《Son",
+   "zona": "arriba"
+  },
+  {
+   "desde": 123.0,
+   "hasta": 123.0,
+   "texto": "《Son palabras de",
+   "zona": "arriba"
+  },
+  {
+   "desde": 123.5,
+   "hasta": 124.0,
+   "texto": "《Son palabras de / juramento.",
+   "zona": "arriba"
+  },
+  {
+   "desde": 124.5,
+   "hasta": 124.5,
+   "texto": "usted",
+   "zona": "arriba"
+  },
+  {
+   "desde": 125.0,
+   "hasta": 125.0,
+   "texto": "usted sabe mejor",
+   "zona": "arriba"
+  },
+  {
+   "desde": 125.5,
+   "hasta": 125.5,
+   "texto": "usted sabe mejor que",
+   "zona": "arriba"
+  },
+  {
+   "desde": 126.0,
+   "hasta": 126.0,
+   "texto": "usted sabe mejor que / nadie",
+   "zona": "arriba"
+  },
+  {
+   "desde": 126.5,
+   "hasta": 126.5,
+   "texto": "que vale",
+   "zona": "arriba"
+  },
+  {
+   "desde": 127.0,
+   "hasta": 127.5,
+   "texto": "que vale un / juramento.>",
+   "zona": "arriba"
+  },
+  {
+   "desde": 128.0,
+   "hasta": 128.0,
+   "texto": "EI",
+   "zona": "arriba"
+  },
+  {
+   "desde": 128.5,
+   "hasta": 128.5,
+   "texto": "El visitante",
+   "zona": "arriba"
+  },
+  {
+   "desde": 129.0,
+   "hasta": 129.0,
+   "texto": "El visitante se volvio",
+   "zona": "arriba"
+  },
+  {
+   "desde": 129.5,
+   "hasta": 130.0,
+   "texto": "Eusebio.",
+   "zona": "arriba"
+  },
+  {
+   "desde": 130.5,
+   "hasta": 130.5,
+   "texto": "《Dimelo",
+   "zona": "arriba"
+  },
+  {
+   "desde": 131.0,
+   "hasta": 131.0,
+   "texto": "《Dimelo tu, / 100",
+   "zona": "arriba"
+  },
+  {
+   "desde": 131.5,
+   "hasta": 132.0,
+   "texto": "《Dimelo tu, Eusebio.",
+   "zona": "arriba"
+  },
+  {
+   "desde": 133.0,
+   "hasta": 133.0,
+   "texto": "es tuya",
+   "zona": "arriba"
+  },
+  {
+   "desde": 133.5,
+   "hasta": 134.0,
+   "texto": "es tuya o no?",
+   "zona": "arriba"
+  },
+  {
+   "desde": 134.5,
+   "hasta": 134.5,
+   "texto": "es tuya o no? / Contesta,",
+   "zona": "arriba"
+  },
+  {
+   "desde": 135.0,
+   "hasta": 135.0,
+   "texto": "aqui",
+   "zona": "arriba"
+  },
+  {
+   "desde": 135.5,
+   "hasta": 135.5,
+   "texto": "aqui termina",
+   "zona": "arriba"
+  },
+  {
+   "desde": 136.0,
+   "hasta": 136.0,
+   "texto": "aqui termina todo.>",
+   "zona": "arriba"
+  },
+  {
+   "desde": 136.5,
+   "hasta": 136.5,
+   "texto": "00",
+   "zona": "centro"
+  },
+  {
+   "desde": 137.0,
+   "hasta": 137.0,
+   "texto": "Eusebio",
+   "zona": "arriba"
+  },
+  {
+   "desde": 137.5,
+   "hasta": 137.5,
+   "texto": "Eusebio apret6",
+   "zona": "arriba"
+  },
+  {
+   "desde": 138.0,
+   "hasta": 138.5,
+   "texto": "Eusebio apreto los / dientes.",
+   "zona": "arriba"
+  },
+  {
+   "desde": 139.0,
+   "hasta": 139.5,
+   "texto": "temblaban",
+   "zona": "arriba"
+  },
+  {
+   "desde": 140.0,
+   "hasta": 140.5,
+   "texto": "temblaban las manos.",
+   "zona": "arriba"
+  },
+  {
+   "desde": 141.0,
+   "hasta": 141.0,
+   "texto": "Sentia",
+   "zona": "arriba"
+  },
+  {
+   "desde": 141.5,
+   "hasta": 141.5,
+   "texto": "Sentia que la",
+   "zona": "arriba"
+  },
+  {
+   "desde": 142.0,
+   "hasta": 142.0,
+   "texto": "Sentia que la boca se / le",
+   "zona": "arriba"
+  },
+  {
+   "desde": 142.5,
+   "hasta": 143.0,
+   "texto": "abria sola.",
+   "zona": "arriba"
+  },
+  {
+   "desde": 143.5,
+   "hasta": 143.5,
+   "texto": "abria sola.Pero",
+   "zona": "arriba"
+  },
+  {
+   "desde": 144.0,
+   "hasta": 144.0,
+   "texto": "abria sola.Pero no / dijo",
+   "zona": "arriba"
+  },
+  {
+   "desde": 144.5,
+   "hasta": 144.5,
+   "texto": "abria sola.Pero no / dijonada.",
+   "zona": "arriba"
+  },
+  {
+   "desde": 145.0,
+   "hasta": 145.5,
+   "texto": "《Usted",
+   "zona": "arriba"
+  },
+  {
+   "desde": 146.0,
+   "hasta": 146.0,
+   "texto": "《Usted mismo puso",
+   "zona": "arriba"
+  },
+  {
+   "desde": 146.5,
+   "hasta": 147.0,
+   "texto": "condicion》,",
+   "zona": "arriba"
+  },
+  {
+   "desde": 147.5,
+   "hasta": 147.5,
+   "texto": "condicion》, siguio",
+   "zona": "arriba"
+  },
+  {
+   "desde": 148.0,
+   "hasta": 148.5,
+   "texto": "condicion》, siguio / Josefina.",
+   "zona": "arriba"
+  },
+  {
+   "desde": 149.0,
+   "hasta": 149.0,
+   "texto": "《Si alguien",
+   "zona": "arriba"
+  },
+  {
+   "desde": 149.5,
+   "hasta": 149.5,
+   "texto": "《Si alguien / demuestra",
+   "zona": "arriba"
+  },
+  {
+   "desde": 150.0,
+   "hasta": 150.0,
+   "texto": "viene / QO",
+   "zona": "arriba"
+  },
+  {
+   "desde": 150.5,
+   "hasta": 150.5,
+   "texto": "viene a cobrar / QO",
+   "zona": "arriba"
+  },
+  {
+   "desde": 151.0,
+   "hasta": 151.0,
+   "texto": "viene a cobrar lo que / no",
+   "zona": "arriba"
+  },
+  {
+   "desde": 151.5,
+   "hasta": 152.0,
+   "texto": "pertenece, / QQ",
+   "zona": "arriba"
+  },
+  {
+   "desde": 152.5,
+   "hasta": 152.5,
+   "texto": "le pertenece, pierde",
+   "zona": "arriba"
+  },
+  {
+   "desde": 153.0,
+   "hasta": 153.5,
+   "texto": "derecho.》",
+   "zona": "arriba"
+  },
+  {
+   "desde": 154.0,
+   "hasta": 154.0,
+   "texto": "《Usted",
+   "zona": "arriba"
+  },
+  {
+   "desde": 154.5,
+   "hasta": 154.5,
+   "texto": "《Usted vino por",
+   "zona": "arriba"
+  },
+  {
+   "desde": 155.0,
+   "hasta": 155.5,
+   "texto": "completa.",
+   "zona": "arriba"
+  },
+  {
+   "desde": 156.0,
+   "hasta": 156.0,
+   "texto": "completa. Pero",
+   "zona": "arriba"
+  },
+  {
+   "desde": 156.5,
+   "hasta": 156.5,
+   "texto": "completa. Pero la / mitad",
+   "zona": "arriba"
+  },
+  {
+   "desde": 157.0,
+   "hasta": 157.0,
+   "texto": "completa. Pero la / mitad de esa",
+   "zona": "arriba"
+  },
+  {
+   "desde": 157.5,
+   "hasta": 157.5,
+   "texto": "alma es",
+   "zona": "arriba"
+  },
+  {
+   "desde": 158.0,
+   "hasta": 158.0,
+   "texto": "alma es mia.",
+   "zona": "arriba"
+  },
+  {
+   "desde": 158.5,
+   "hasta": 158.5,
+   "texto": "alma es mia. Y",
+   "zona": "arriba"
+  },
+  {
+   "desde": 159.0,
+   "hasta": 159.0,
+   "texto": "alma es mia. Y yo",
+   "zona": "arriba"
+  },
+  {
+   "desde": 159.5,
+   "hasta": 159.5,
+   "texto": "firme",
+   "zona": "arriba"
+  },
+  {
+   "desde": 160.0,
+   "hasta": 160.5,
+   "texto": "firme nada.>",
+   "zona": "arriba"
+  },
+  {
+   "desde": 161.0,
+   "hasta": 161.0,
+   "texto": "El libro",
+   "zona": "arriba"
+  },
+  {
+   "desde": 161.5,
+   "hasta": 161.5,
+   "texto": "El libro negro",
+   "zona": "arriba"
+  },
+  {
+   "desde": 162.0,
+   "hasta": 162.0,
+   "texto": "El libro negro empez6",
+   "zona": "arriba"
+  },
+  {
+   "desde": 162.5,
+   "hasta": 163.0,
+   "texto": "humear.",
+   "zona": "arriba"
+  },
+  {
+   "desde": 163.5,
+   "hasta": 163.5,
+   "texto": "La huella",
+   "zona": "arriba"
+  },
+  {
+   "desde": 164.0,
+   "hasta": 164.0,
+   "texto": "La huella del pulgar",
+   "zona": "arriba"
+  },
+  {
+   "desde": 164.5,
+   "hasta": 164.5,
+   "texto": "La huella del pulgar / se",
+   "zona": "arriba"
+  },
+  {
+   "desde": 165.0,
+   "hasta": 165.5,
+   "texto": "borrando,",
+   "zona": "arriba"
+  },
+  {
+   "desde": 166.0,
+   "hasta": 166.0,
+   "texto": "borrando, como tinta",
+   "zona": "arriba"
+  },
+  {
+   "desde": 166.5,
+   "hasta": 166.5,
+   "texto": "borrando,lcomo tinta / bajo",
+   "zona": "arriba"
+  },
+  {
+   "desde": 167.0,
+   "hasta": 167.5,
+   "texto": "Iluvia.",
+   "zona": "arriba"
+  },
+  {
+   "desde": 168.0,
+   "hasta": 168.0,
+   "texto": "El visitante",
+   "zona": "arriba"
+  },
+  {
+   "desde": 168.5,
+   "hasta": 168.5,
+   "texto": "VIS itante",
+   "zona": "arriba"
+  },
+  {
+   "desde": 169.0,
+   "hasta": 169.0,
+   "texto": "EIvi isitante se puso / de",
+   "zona": "arriba"
+  },
+  {
+   "desde": 169.5,
+   "hasta": 169.5,
+   "texto": "golpe",
+   "zona": "arriba"
+  },
+  {
+   "desde": 170.0,
+   "hasta": 170.0,
+   "texto": "de golpe.y",
+   "zona": "arriba"
+  },
+  {
+   "desde": 170.5,
+   "hasta": 171.0,
+   "texto": "de golpely la mesa / cruji6.",
+   "zona": "arriba"
+  },
+  {
+   "desde": 171.5,
+   "hasta": 171.5,
+   "texto": "《Esto",
+   "zona": "arriba"
+  },
+  {
+   "desde": 172.0,
+   "hasta": 172.0,
+   "texto": "《Esto no",
+   "zona": "arriba"
+  },
+  {
+   "desde": 172.5,
+   "hasta": 172.5,
+   "texto": "《Esto no se queda / asi,",
+   "zona": "arriba"
+  },
+  {
+   "desde": 173.0,
+   "hasta": 173.0,
+   "texto": "《Esto no se queda / asi, mujer.》>",
+   "zona": "arriba"
+  },
+  {
+   "desde": 173.5,
+   "hasta": 173.5,
+   "texto": "《Ya",
+   "zona": "arriba"
+  },
+  {
+   "desde": 174.0,
+   "hasta": 174.5,
+   "texto": "《Ya se quedo》",
+   "zona": "arriba"
+  },
+  {
+   "desde": 175.0,
+   "hasta": 175.0,
+   "texto": "《Ya se quedo》 / respondio",
+   "zona": "arriba"
+  },
+  {
+   "desde": 175.5,
+   "hasta": 175.5,
+   "texto": "《Ya se quedo》 / respondi ella.",
+   "zona": "arriba"
+  },
+  {
+   "desde": 176.0,
+   "hasta": 176.0,
+   "texto": "En",
+   "zona": "arriba"
+  },
+  {
+   "desde": 176.5,
+   "hasta": 176.5,
+   "texto": "En la bodega",
+   "zona": "arriba"
+  },
+  {
+   "desde": 177.0,
+   "hasta": 177.0,
+   "texto": "En la bodega se / escucho",
+   "zona": "arriba"
+  },
+  {
+   "desde": 177.5,
+   "hasta": 177.5,
+   "texto": "ruido",
+   "zona": "arriba"
+  },
+  {
+   "desde": 178.0,
+   "hasta": 178.0,
+   "texto": "ruido seco,",
+   "zona": "arriba"
+  },
+  {
+   "desde": 178.5,
+   "hasta": 178.5,
+   "texto": "ruido seco, como",
+   "zona": "arriba"
+  },
+  {
+   "desde": 179.0,
+   "hasta": 179.0,
+   "texto": "ruido seco, como de / piedras",
+   "zona": "arriba"
+  },
+  {
+   "desde": 179.5,
+   "hasta": 180.0,
+   "texto": "cayendo.",
+   "zona": "arriba"
+  },
+  {
+   "desde": 180.5,
+   "hasta": 180.5,
+   "texto": "Las sacas",
+   "zona": "arriba"
+  },
+  {
+   "desde": 181.0,
+   "hasta": 181.5,
+   "texto": "Las sacas se / rompieron",
+   "zona": "arriba"
+  },
+  {
+   "desde": 182.0,
+   "hasta": 182.0,
+   "texto": "monedas",
+   "zona": "arriba"
+  },
+  {
+   "desde": 182.5,
+   "hasta": 182.5,
+   "texto": "monedas rodaron",
+   "zona": "arriba"
+  },
+  {
+   "desde": 183.0,
+   "hasta": 183.0,
+   "texto": "monedas rodaron por",
+   "zona": "arriba"
+  },
+  {
+   "desde": 183.5,
+   "hasta": 183.5,
+   "texto": "monedas rodaron por / el suelo",
+   "zona": "arriba"
+  },
+  {
+   "desde": 184.0,
+   "hasta": 184.0,
+   "texto": "convertidas",
+   "zona": "arriba"
+  },
+  {
+   "desde": 184.5,
+   "hasta": 184.5,
+   "texto": "convertidas en",
+   "zona": "arriba"
+  },
+  {
+   "desde": 185.0,
+   "hasta": 185.0,
+   "texto": "convertidas en / piedritas",
+   "zona": "arriba"
+  },
+  {
+   "desde": 185.5,
+   "hasta": 186.0,
+   "texto": "grises.",
+   "zona": "arriba"
+  },
+  {
+   "desde": 186.5,
+   "hasta": 186.5,
+   "texto": "EI",
+   "zona": "arriba"
+  },
+  {
+   "desde": 187.0,
+   "hasta": 187.0,
+   "texto": "El maiz de",
+   "zona": "arriba"
+  },
+  {
+   "desde": 187.5,
+   "hasta": 187.5,
+   "texto": "El maiz de las / bodegas",
+   "zona": "arriba"
+  },
+  {
+   "desde": 188.0,
+   "hasta": 188.0,
+   "texto": "El maiz de las / bodegas se",
+   "zona": "arriba"
+  },
+  {
+   "desde": 188.5,
+   "hasta": 188.5,
+   "texto": "volvio",
+   "zona": "arriba"
+  },
+  {
+   "desde": 189.0,
+   "hasta": 189.5,
+   "texto": "volvio polvo.",
+   "zona": "arriba"
+  },
+  {
+   "desde": 190.0,
+   "hasta": 190.0,
+   "texto": "Y en el patio,",
+   "zona": "arriba"
+  },
+  {
+   "desde": 190.5,
+   "hasta": 190.5,
+   "texto": "en el patio,",
+   "zona": "arriba"
+  },
+  {
+   "desde": 191.0,
+   "hasta": 191.0,
+   "texto": "en el patio, bajo la",
+   "zona": "arriba"
+  },
+  {
+   "desde": 191.5,
+   "hasta": 191.5,
+   "texto": "uz de la / 700",
+   "zona": "centro"
+  },
+  {
+   "desde": 192.0,
+   "hasta": 192.5,
+   "texto": "uz de la luna,",
+   "zona": "arriba"
+  },
+  {
+   "desde": 193.0,
+   "hasta": 193.0,
+   "texto": "luz de la luna, / Eusebio",
+   "zona": "arriba"
+  },
+  {
+   "desde": 193.5,
+   "hasta": 193.5,
+   "texto": "como",
+   "zona": "arriba"
+  },
+  {
+   "desde": 194.0,
+   "hasta": 194.0,
+   "texto": "como sus sombra",
+   "zona": "arriba"
+  },
+  {
+   "desde": 194.5,
+   "hasta": 195.0,
+   "texto": "como su sombra / regresaba",
+   "zona": "arriba"
+  },
+  {
+   "desde": 195.5,
+   "hasta": 195.5,
+   "texto": "arrastrandose",
+   "zona": "arriba"
+  },
+  {
+   "desde": 196.0,
+   "hasta": 196.0,
+   "texto": "arrastrandose por",
+   "zona": "arriba"
+  },
+  {
+   "desde": 196.5,
+   "hasta": 196.5,
+   "texto": "arrastrandose por la / Otierra",
+   "zona": "arriba"
+  },
+  {
+   "desde": 197.0,
+   "hasta": 197.0,
+   "texto": "hasta",
+   "zona": "arriba"
+  },
+  {
+   "desde": 197.5,
+   "hasta": 197.5,
+   "texto": "hasta pegarse",
+   "zona": "arriba"
+  },
+  {
+   "desde": 198.0,
+   "hasta": 198.0,
+   "texto": "hasta pegarse otra",
+   "zona": "arriba"
+  },
+  {
+   "desde": 198.5,
+   "hasta": 198.5,
+   "texto": "hasta pegarse otra / vez",
+   "zona": "arriba"
+  },
+  {
+   "desde": 199.0,
+   "hasta": 199.5,
+   "texto": "pies.",
+   "zona": "arriba"
+  },
+  {
+   "desde": 200.5,
+   "hasta": 200.5,
+   "texto": "EI",
+   "zona": "arriba"
+  },
+  {
+   "desde": 201.0,
+   "hasta": 201.0,
+   "texto": "El visitante",
+   "zona": "arriba"
+  },
+  {
+   "desde": 201.5,
+   "hasta": 201.5,
+   "texto": "El visitante cerro el",
+   "zona": "arriba"
+  },
+  {
+   "desde": 202.0,
+   "hasta": 202.0,
+   "texto": "El visitante cerro el / libro.",
+   "zona": "arriba"
+  },
+  {
+   "desde": 202.5,
+   "hasta": 202.5,
+   "texto": "Antes",
+   "zona": "arriba"
+  },
+  {
+   "desde": 203.0,
+   "hasta": 204.0,
+   "texto": "Antes de / desaparecer,",
+   "zona": "arriba"
+  },
+  {
+   "desde": 204.5,
+   "hasta": 204.5,
+   "texto": "hacia",
+   "zona": "arriba"
+  },
+  {
+   "desde": 205.0,
+   "hasta": 205.0,
+   "texto": "hacia el monte.",
+   "zona": "arriba"
+  },
+  {
+   "desde": 205.5,
+   "hasta": 205.5,
+   "texto": "hacia el monte. / OO",
+   "zona": "centro"
+  },
+  {
+   "desde": 206.0,
+   "hasta": 206.0,
+   "texto": "《Siempre",
+   "zona": "arriba"
+  },
+  {
+   "desde": 206.5,
+   "hasta": 206.5,
+   "texto": "《Siempre hay",
+   "zona": "arriba"
+  },
+  {
+   "desde": 207.0,
+   "hasta": 207.0,
+   "texto": "《Siempre hay otro / que",
+   "zona": "arriba"
+  },
+  {
+   "desde": 208.0,
+   "hasta": 208.0,
+   "texto": "lo gue no tiene》,",
+   "zona": "arriba"
+  },
+  {
+   "desde": 208.5,
+   "hasta": 208.5,
+   "texto": "lo que no tiene》,",
+   "zona": "arriba"
+  },
+  {
+   "desde": 209.0,
+   "hasta": 209.5,
+   "texto": "lo que no tiene》, dijo.",
+   "zona": "arriba"
+  },
+  {
+   "desde": 210.0,
+   "hasta": 211.0,
+   "texto": "Y se desvanecio.",
+   "zona": "arriba"
+  },
+  {
+   "desde": 211.5,
+   "hasta": 211.5,
+   "texto": "Los",
+   "zona": "arriba"
+  },
+  {
+   "desde": 212.0,
+   "hasta": 212.0,
+   "texto": "Los Rangel",
+   "zona": "arriba"
+  },
+  {
+   "desde": 212.5,
+   "hasta": 212.5,
+   "texto": "Los Rangel quedaron",
+   "zona": "arriba"
+  },
+  {
+   "desde": 213.0,
+   "hasta": 213.0,
+   "texto": "Los Rangel quedaron / igual",
+   "zona": "arriba"
+  },
+  {
+   "desde": 213.5,
+   "hasta": 213.5,
+   "texto": "pobres",
+   "zona": "arriba"
+  },
+  {
+   "desde": 214.0,
+   "hasta": 214.5,
+   "texto": "pobres que antes.",
+   "zona": "arriba"
+  },
+  {
+   "desde": 215.0,
+   "hasta": 215.0,
+   "texto": "pobres que antes. / estaban",
+   "zona": "arriba"
+  },
+  {
+   "desde": 215.5,
+   "hasta": 216.0,
+   "texto": "vivos,",
+   "zona": "arriba"
+  },
+  {
+   "desde": 216.5,
+   "hasta": 216.5,
+   "texto": "VIVOs, juntos",
+   "zona": "arriba"
+  },
+  {
+   "desde": 217.0,
+   "hasta": 217.5,
+   "texto": "vivos, juntos y libres.",
+   "zona": "arriba"
+  },
+  {
+   "desde": 218.0,
+   "hasta": 218.0,
+   "texto": "vivos,juntos y libres.",
+   "zona": "arriba"
+  },
+  {
+   "desde": 218.5,
+   "hasta": 218.5,
+   "texto": "Eusebio",
+   "zona": "arriba"
+  },
+  {
+   "desde": 219.0,
+   "hasta": 219.0,
+   "texto": "Eusebib volvio",
+   "zona": "arriba"
+  },
+  {
+   "desde": 219.5,
+   "hasta": 219.5,
+   "texto": "EusebioVolvio a / trabajar",
+   "zona": "arriba"
+  },
+  {
+   "desde": 220.0,
+   "hasta": 220.0,
+   "texto": "Ye / tierra",
+   "zona": "arriba"
+  },
+  {
+   "desde": 220.5,
+   "hasta": 221.0,
+   "texto": "tierra con sus manos",
+   "zona": "arriba"
+  },
+  {
+   "desde": 221.5,
+   "hasta": 221.5,
+   "texto": "tierra con sus manos, / nunca",
+   "zona": "arriba"
+  },
+  {
+   "desde": 222.0,
+   "hasta": 222.0,
+   "texto": "mas",
+   "zona": "arriba"
+  },
+  {
+   "desde": 222.5,
+   "hasta": 222.5,
+   "texto": "mas miro con",
+   "zona": "arriba"
+  },
+  {
+   "desde": 223.0,
+   "hasta": 223.0,
+   "texto": "mas miro con envidia / la",
+   "zona": "arriba"
+  },
+  {
+   "desde": 223.5,
+   "hasta": 223.5,
+   "texto": "del",
+   "zona": "arriba"
+  },
+  {
+   "desde": 224.0,
+   "hasta": 224.5,
+   "texto": "del vecino.",
+   "zona": "arriba"
+  },
+  {
+   "desde": 225.0,
+   "hasta": 225.0,
+   "texto": "Dias",
+   "zona": "arriba"
+  },
+  {
+   "desde": 225.5,
+   "hasta": 225.5,
+   "texto": "Dias despues,",
+   "zona": "arriba"
+  },
+  {
+   "desde": 226.0,
+   "hasta": 226.0,
+   "texto": "Dias despues, dona",
+   "zona": "arriba"
+  },
+  {
+   "desde": 226.5,
+   "hasta": 226.5,
+   "texto": "Dias despues, dona / Josefina",
+   "zona": "arriba"
+  },
+  {
+   "desde": 227.0,
+   "hasta": 227.0,
+   "texto": "vio por",
+   "zona": "arriba"
+  },
+  {
+   "desde": 227.5,
+   "hasta": 227.5,
+   "texto": "vio por la montana",
+   "zona": "arriba"
+  },
+  {
+   "desde": 228.0,
+   "hasta": 228.0,
+   "texto": "vio por la montana a",
+   "zona": "arriba"
+  },
+  {
+   "desde": 228.5,
+   "hasta": 228.5,
+   "texto": "vio por la montana a / Teodoro,",
+   "zona": "arriba"
+  },
+  {
+   "desde": 229.0,
+   "hasta": 229.0,
+   "texto": "Teodoro,",
+   "zona": "arriba"
+  },
+  {
+   "desde": 229.5,
+   "hasta": 229.5,
+   "texto": "un joven / OO",
+   "zona": "centro"
+  },
+  {
+   "desde": 230.0,
+   "hasta": 230.0,
+   "texto": "un joven que hace",
+   "zona": "arriba"
+  },
+  {
+   "desde": 230.5,
+   "hasta": 230.5,
+   "texto": "un joven que hace / semana",
+   "zona": "arriba"
+  },
+  {
+   "desde": 231.0,
+   "hasta": 231.0,
+   "texto": "era",
+   "zona": "arriba"
+  },
+  {
+   "desde": 231.5,
+   "hasta": 231.5,
+   "texto": "era un simple",
+   "zona": "arriba"
+  },
+  {
+   "desde": 232.0,
+   "hasta": 232.0,
+   "texto": "era un simple / jornalero / XO",
+   "zona": "arriba"
+  },
+  {
+   "desde": 232.5,
+   "hasta": 232.5,
+   "texto": "era un simple / jornalero",
+   "zona": "arriba"
+  },
+  {
+   "desde": 233.0,
+   "hasta": 233.0,
+   "texto": "ahora",
+   "zona": "arriba"
+  },
+  {
+   "desde": 233.5,
+   "hasta": 233.5,
+   "texto": "ahora ya",
+   "zona": "arriba"
+  },
+  {
+   "desde": 234.0,
+   "hasta": 234.0,
+   "texto": "ahora ya era dueno",
+   "zona": "arriba"
+  },
+  {
+   "desde": 234.5,
+   "hasta": 234.5,
+   "texto": "ahora ya era dueno / una",
+   "zona": "arriba"
+  },
+  {
+   "desde": 235.0,
+   "hasta": 235.5,
+   "texto": "hacienda.",
+   "zona": "arriba"
+  },
+  {
+   "desde": 236.0,
+   "hasta": 236.0,
+   "texto": "Aquel",
+   "zona": "arriba"
+  },
+  {
+   "desde": 236.5,
+   "hasta": 236.5,
+   "texto": "Ague visitante",
+   "zona": "arriba"
+  },
+  {
+   "desde": 237.0,
+   "hasta": 237.0,
+   "texto": "Aquel visitante",
+   "zona": "arriba"
+  },
+  {
+   "desde": 237.5,
+   "hasta": 238.0,
+   "texto": "encontrado",
+   "zona": "arriba"
+  },
+  {
+   "desde": 238.5,
+   "hasta": 238.5,
+   "texto": "encontrado una",
+   "zona": "arriba"
+  },
+  {
+   "desde": 239.0,
+   "hasta": 239.5,
+   "texto": "encontrado una / victima.",
+   "zona": "arriba"
+  }
+ ],
+ "primer_texto_s": 0.0,
+ "texto_gancho": "Josefina | Josefina paso | Josefina paso todo | Josefina paso todo el / dia | preparando / 00 | preparando la casa.",
+ "palabras_texto_gancho": 16,
+ "pct_tiempo_con_texto": 99,
+ "habla": {
+  "hay_voz": true,
+  "primera_palabra_s": 0.0,
+  "palabras": 591,
+  "palabras_por_seg": 2.46,
+  "palabras_por_seg_hablando": 3.12,
+  "palabras_primeros_3s": 8,
+  "frase_primeros_3s": "Josefina pasó todo el día preparando la casa,"
+ },
+ "volumen": {
+  "integrado_lufs": -13.9,
+  "por_segundo": [
+   -45.0,
+   -12.6,
+   -15.9,
+   -21.8,
+   -13.9,
+   -15.3,
+   -22.2,
+   -16.6,
+   -16.7,
+   -25.4,
+   -13.5,
+   -13.7,
+   -13.0,
+   -15.7,
+   -28.5,
+   -15.2,
+   -15.1,
+   -16.9,
+   -14.2,
+   -16.0,
+   -29.4,
+   -14.0,
+   -18.1,
+   -23.8,
+   -12.2,
+   -13.0,
+   -15.1,
+   -16.0,
+   -15.1,
+   -16.4,
+   -15.4,
+   -12.6,
+   -18.9,
+   -19.2,
+   -16.5,
+   -22.8,
+   -24.9,
+   -17.1,
+   -14.4,
+   -21.7,
+   -16.1,
+   -24.1,
+   -14.9,
+   -14.1,
+   -16.5,
+   -24.9,
+   -17.2,
+   -16.2,
+   -19.0,
+   -26.1,
+   -25.8,
+   -23.1,
+   -20.0,
+   -15.7,
+   -27.8,
+   -13.4,
+   -13.6,
+   -20.0,
+   -19.9,
+   -17.3,
+   -18.5,
+   -15.9,
+   -22.8,
+   -15.9,
+   -30.5,
+   -13.7,
+   -14.2,
+   -13.0,
+   -19.1,
+   -24.6,
+   -11.7,
+   -22.0,
+   -15.7,
+   -18.8,
+   -23.4,
+   -16.9,
+   -23.6,
+   -25.1,
+   -12.8,
+   -18.1,
+   -21.4,
+   -12.6,
+   -13.1,
+   -21.6,
+   -18.2,
+   -14.3,
+   -22.2,
+   -22.4,
+   -18.7,
+   -18.0,
+   -19.9,
+   -20.4,
+   -20.9,
+   -19.6,
+   -19.4,
+   -12.8,
+   -14.2,
+   -12.9,
+   -22.1,
+   -11.4,
+   -14.4,
+   -14.5,
+   -12.7,
+   -16.2,
+   -17.9,
+   -12.8,
+   -12.5,
+   -13.4,
+   -20.4,
+   -12.9,
+   -12.8,
+   -16.9,
+   -12.5,
+   -18.8,
+   -15.4,
+   -11.1,
+   -11.5,
+   -21.6,
+   -17.0,
+   -16.0,
+   -19.2,
+   -14.7,
+   -18.9,
+   -12.9,
+   -18.7,
+   -12.7,
+   -11.8,
+   -19.5,
+   -16.5,
+   -14.2,
+   -20.8,
+   -12.4,
+   -18.3,
+   -13.9,
+   -18.6,
+   -16.2,
+   -22.6,
+   -14.8,
+   -19.5,
+   -17.2,
+   -20.9,
+   -14.7,
+   -14.5,
+   -20.2,
+   -18.3,
+   -17.4,
+   -12.2,
+   -18.1,
+   -23.2,
+   -12.2,
+   -13.6,
+   -13.4,
+   -14.4,
+   -19.8,
+   -13.0,
+   -13.8,
+   -16.6,
+   -12.7,
+   -15.7,
+   -10.6,
+   -20.6,
+   -13.3,
+   -16.2,
+   -22.6,
+   -13.7,
+   -17.5,
+   -15.1,
+   -25.8,
+   -14.5,
+   -12.7,
+   -13.6,
+   -21.0,
+   -11.6,
+   -19.2,
+   -17.3,
+   -21.8,
+   -17.3,
+   -14.3,
+   -21.0,
+   -15.9,
+   -16.9,
+   -12.7,
+   -12.1,
+   -12.2,
+   -14.6,
+   -19.3,
+   -25.2,
+   -12.2,
+   -15.6,
+   -20.6,
+   -18.4,
+   -13.1,
+   -18.6,
+   -12.2,
+   -13.9,
+   -14.5,
+   -14.1,
+   -18.9,
+   -16.0,
+   -26.8,
+   -22.9,
+   -13.7,
+   -26.8,
+   -13.4,
+   -15.8,
+   -26.1,
+   -13.0,
+   -13.5,
+   -21.7,
+   -24.0,
+   -18.2,
+   -22.0,
+   -12.8,
+   -12.9,
+   -24.9,
+   -13.1,
+   -16.7,
+   -20.4,
+   -19.4,
+   -12.1,
+   -15.7,
+   -18.6,
+   -12.4,
+   -13.9,
+   -27.7,
+   -14.1,
+   -15.7,
+   -12.5,
+   -14.9,
+   -18.2,
+   -12.4,
+   -12.6,
+   -15.9,
+   -14.4,
+   -11.7,
+   -21.7,
+   -16.0,
+   -14.1,
+   -14.4,
+   -20.8,
+   -30.3
+  ],
+  "silencios": []
+ }
+}

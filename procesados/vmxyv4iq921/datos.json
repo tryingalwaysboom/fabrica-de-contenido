@@ -1,0 +1,1491 @@
+{
+ "id": "vmxyv4iq921",
+ "url": "https://vm.tiktok.com/YGWaDuqgp/",
+ "tiktok_id": "7705724758859500822",
+ "titulo": "A las tres de la mañana, en el call center vacío, entró una llamada desde su propia casa. Andrea vive sola. Y no debió decir dónde estaba. #terror #hi",
+ "cuenta": "@agiladorada3",
+ "duracion": 100.0,
+ "ancho": 1080,
+ "alto": 1920,
+ "frames": 336,
+ "paso": 0.3,
+ "hojas": [
+  {
+   "file": "hoja-01.jpg",
+   "desde": 0.0,
+   "hasta": 4.5
+  },
+  {
+   "file": "hoja-02.jpg",
+   "desde": 4.8,
+   "hasta": 9.3
+  },
+  {
+   "file": "hoja-03.jpg",
+   "desde": 9.6,
+   "hasta": 14.1
+  },
+  {
+   "file": "hoja-04.jpg",
+   "desde": 14.4,
+   "hasta": 18.9
+  },
+  {
+   "file": "hoja-05.jpg",
+   "desde": 19.2,
+   "hasta": 23.7
+  },
+  {
+   "file": "hoja-06.jpg",
+   "desde": 24.0,
+   "hasta": 28.5
+  },
+  {
+   "file": "hoja-07.jpg",
+   "desde": 28.8,
+   "hasta": 33.3
+  },
+  {
+   "file": "hoja-08.jpg",
+   "desde": 33.6,
+   "hasta": 38.1
+  },
+  {
+   "file": "hoja-09.jpg",
+   "desde": 38.4,
+   "hasta": 42.9
+  },
+  {
+   "file": "hoja-10.jpg",
+   "desde": 43.2,
+   "hasta": 47.7
+  },
+  {
+   "file": "hoja-11.jpg",
+   "desde": 48.0,
+   "hasta": 52.5
+  },
+  {
+   "file": "hoja-12.jpg",
+   "desde": 52.8,
+   "hasta": 57.3
+  },
+  {
+   "file": "hoja-13.jpg",
+   "desde": 57.6,
+   "hasta": 62.1
+  },
+  {
+   "file": "hoja-14.jpg",
+   "desde": 62.4,
+   "hasta": 66.9
+  },
+  {
+   "file": "hoja-15.jpg",
+   "desde": 67.2,
+   "hasta": 71.7
+  },
+  {
+   "file": "hoja-16.jpg",
+   "desde": 72.0,
+   "hasta": 76.5
+  },
+  {
+   "file": "hoja-17.jpg",
+   "desde": 76.8,
+   "hasta": 81.3
+  },
+  {
+   "file": "hoja-18.jpg",
+   "desde": 81.6,
+   "hasta": 86.1
+  },
+  {
+   "file": "hoja-19.jpg",
+   "desde": 86.4,
+   "hasta": 90.9
+  },
+  {
+   "file": "hoja-20.jpg",
+   "desde": 91.2,
+   "hasta": 95.7
+  },
+  {
+   "file": "hoja-21.jpg",
+   "desde": 96.0,
+   "hasta": 100.5
+  }
+ ],
+ "portada": "portada.jpg",
+ "medidas": {
+  "cortes": [
+   6.78,
+   63.53,
+   84.73
+  ],
+  "n_cortes": 3,
+  "primer_corte_s": 6.78,
+  "cortes_por_10s": 0.3,
+  "plano_medio_s": 25.0,
+  "plano_mas_largo_s": 56.75,
+  "texto_pantalla": [
+   {
+    "desde": 0.0,
+    "hasta": 0.0,
+    "texto": "Si trabajas",
+    "zona": "arriba"
+   },
+   {
+    "desde": 0.5,
+    "hasta": 0.5,
+    "texto": "Si trabajas sola",
+    "zona": "arriba"
+   },
+   {
+    "desde": 1.0,
+    "hasta": 1.0,
+    "texto": "Si trabajas sola de / noche / NEA DE ATENG / ATENDER",
+    "zona": "centro"
+   },
+   {
+    "desde": 1.5,
+    "hasta": 1.5,
+    "texto": "un call / LINEA DEATENCIONTURN / ENCOLA / ASADEANDREA / Fijo-6043182217 / ATENDER RECHAZAR",
+    "zona": "centro"
+   },
+   {
+    "desde": 2.0,
+    "hasta": 2.0,
+    "texto": "un call center / LINEA DEATENCION·TURNONOCHE PUESTO12-ANDREA 03:12 / ENCOLA / LLAMADAENTRANTE / CASA DEANDREA / Fijo·6043182217 / ATENDER RECHAZAR",
+    "zona": "centro"
+   },
+   {
+    "desde": 2.5,
+    "hasta": 2.5,
+    "texto": "un call center y entra / LINEADEATENCION·TURNONOCHE / ENCOLA / LLAMADA ENTRANTE / CASADEANDREA / Fijo·6043182217 / ATENDER RECHAZAR",
+    "zona": "centro"
+   },
+   {
+    "desde": 3.0,
+    "hasta": 3.0,
+    "texto": "llamada / LINEADEATENCION·TURNONOCHE PUESTO12-ANDREA03:12 / ENCOLA / LLAMADA ENTRANTE / CASA DEANDREA / Fijo-6043182217 / ATENDER RECHAZAR",
+    "zona": "centro"
+   },
+   {
+    "desde": 3.5,
+    "hasta": 3.5,
+    "texto": "llamada desde / LINEA DEATENCION·TURNO NOCHE PUESTO12-ANDREA 03:12 / ENCOLA / LLAMADA ENTRANTE / CASA DEANDREA / Fijo·6043182217 / ATENDER RECHAZAR",
+    "zona": "centro"
+   },
+   {
+    "desde": 4.0,
+    "hasta": 4.0,
+    "texto": "llamada desde tu / propia / LiNEA DEATENCION·TURNO NOCHE PUESTO12-ANDREA 03:12 / ENCOLA / LLAMADAENTRANTE / CASADEANDREA / Fijo·6043182217 / ATENDER RECHAZA",
+    "zona": "centro"
+   },
+   {
+    "desde": 4.5,
+    "hasta": 4.5,
+    "texto": "llamada desde tu / propia casa, / INEADEATENCION·TURNONOCHE PUESTO12·ANDREA 03:12 / NCOLA / LLAMADA ENTRANTE / CASADEANDREA / Fijo·6043182217 / ATENDER",
+    "zona": "centro"
+   },
+   {
+    "desde": 5.0,
+    "hasta": 5.0,
+    "texto": "llamada desde tu / propia casa, / ATENCION·TURNO NOCHE PUESTO12·ANDREA 03:12 / LLAMADA ENTRANTE / CASADEANDREA / Fijo·6043182217 / ATENDER",
+    "zona": "centro"
+   },
+   {
+    "desde": 5.5,
+    "hasta": 5.5,
+    "texto": "no contestes. / ENCION·TURNO NOCHE PUESTO12·ANDREA 03:12 / LLAMADA ENTRANTE / CASADE ANDREA / Fijo·6043182217 / ATENDER",
+    "zona": "centro"
+   },
+   {
+    "desde": 6.0,
+    "hasta": 6.0,
+    "texto": "no contestes. / NCION·TURNO NOCHE PUESTO12·ANDREA 03:12 / LLAMADA ENTRANTE / CASADEANDREA / Fijo·6043182217 / ATENDER",
+    "zona": "centro"
+   },
+   {
+    "desde": 6.5,
+    "hasta": 6.5,
+    "texto": "ICION·TURNO NOCHE PUESTO12·ANDREA 03:12 / LLAMADA ENTRANTE / CASADEANDREA / Fijo·6043182217 / MTENDER",
+    "zona": "centro"
+   },
+   {
+    "desde": 7.0,
+    "hasta": 7.5,
+    "texto": "Y si contestas,",
+    "zona": "arriba"
+   },
+   {
+    "desde": 8.0,
+    "hasta": 8.0,
+    "texto": "Y si contestas, nunca",
+    "zona": "arriba"
+   },
+   {
+    "desde": 8.5,
+    "hasta": 8.5,
+    "texto": "Y si contestas, nunca / digas",
+    "zona": "arriba"
+   },
+   {
+    "desde": 9.0,
+    "hasta": 10.0,
+    "texto": "donde estas.",
+    "zona": "arriba"
+   },
+   {
+    "desde": 10.5,
+    "hasta": 10.5,
+    "texto": "Andrea, / 03:OO·PISO9 / Andrea / 24 anos",
+    "zona": "centro"
+   },
+   {
+    "desde": 11.0,
+    "hasta": 11.0,
+    "texto": "Andrea, / 03:OO·PISO9 / Andrea / 24anos",
+    "zona": "centro"
+   },
+   {
+    "desde": 11.5,
+    "hasta": 11.5,
+    "texto": "Andrea,24 / 03:OO·PISO9 / Andrea / 24anos",
+    "zona": "centro"
+   },
+   {
+    "desde": 12.0,
+    "hasta": 12.0,
+    "texto": "Andrea, 24 anos, / 03:0O·PISO9 / Andrea / 24anos",
+    "zona": "centro"
+   },
+   {
+    "desde": 12.5,
+    "hasta": 12.5,
+    "texto": "Andrea,24 anos, / cubre / 03:OO·PISO9 / Andrea / 24anos",
+    "zona": "centro"
+   },
+   {
+    "desde": 13.0,
+    "hasta": 13.0,
+    "texto": "turno / 03:OO·PISO9 / Andrea / 24anos",
+    "zona": "centro"
+   },
+   {
+    "desde": 13.5,
+    "hasta": 13.5,
+    "texto": "turno de noche. / 03:0O·PISO9 / Andrea / 24anos",
+    "zona": "centro"
+   },
+   {
+    "desde": 14.0,
+    "hasta": 14.0,
+    "texto": "turno de noche. / 03:OO·PISO9 / 11 / Andrea / 24anos",
+    "zona": "centro"
+   },
+   {
+    "desde": 14.5,
+    "hasta": 14.5,
+    "texto": "Son / 03:OO·PISO9",
+    "zona": "arriba"
+   },
+   {
+    "desde": 15.0,
+    "hasta": 15.0,
+    "texto": "Son las tres de / 03:0O·PISO9",
+    "zona": "arriba"
+   },
+   {
+    "desde": 15.5,
+    "hasta": 16.0,
+    "texto": "Son las tres de la / manana. / 03:0O·PISO9",
+    "zona": "arriba"
+   },
+   {
+    "desde": 16.5,
+    "hasta": 16.5,
+    "texto": "Cuarenta / 03:O0·40PUESTOS",
+    "zona": "arriba"
+   },
+   {
+    "desde": 17.0,
+    "hasta": 17.0,
+    "texto": "Cuarenta puestos / 03:O0·4OPUESTOS",
+    "zona": "arriba"
+   },
+   {
+    "desde": 17.5,
+    "hasta": 17.5,
+    "texto": "Cuarenta puestos / vacios, / 03:00·40PUESTOS / ALIDA",
+    "zona": "arriba"
+   },
+   {
+    "desde": 18.0,
+    "hasta": 18.0,
+    "texto": "Cuarenta puestos / vacios, / 03:00·40PUESTOS",
+    "zona": "arriba"
+   },
+   {
+    "desde": 18.5,
+    "hasta": 18.5,
+    "texto": "solou / 03:00·40PUESTOS",
+    "zona": "arriba"
+   },
+   {
+    "desde": 19.0,
+    "hasta": 19.0,
+    "texto": "solo su pantalla / 03:O0·40PUESTOS",
+    "zona": "arriba"
+   },
+   {
+    "desde": 19.5,
+    "hasta": 20.0,
+    "texto": "solo su pantalla / encendida. / 03:00·40PUESTOS",
+    "zona": "arriba"
+   },
+   {
+    "desde": 20.5,
+    "hasta": 20.5,
+    "texto": "Entra / 03:12·LLAMADAENTRANTE / LiNEADEATENCION·TURNO NOCHE PUESTO12·ANDREA 03:12 / ENCOLA",
+    "zona": "arriba"
+   },
+   {
+    "desde": 21.0,
+    "hasta": 21.0,
+    "texto": "Entra una llamada. / 03:12·LLAMADAENTRANTE / LINEA DEATENCION·TURNO NOCHE PUESTO12·ANDREA 03:12 / ENCOLA / LLAMADAENTRANTE / Fijo·6043182217 / ATENDER RECHAZAR",
+    "zona": "centro"
+   },
+   {
+    "desde": 21.5,
+    "hasta": 21.5,
+    "texto": "Entra una llamada. / 03:12·LLAMADAENTRANTE / LINEA DEATENCION·TURNONOCHE PUESTO12·ANDREA 03:12 / ENCOLA / LLAMADAENTRANTE / Fijo·6043182217 / ATENDER RECHAZAR",
+    "zona": "centro"
+   },
+   {
+    "desde": 22.0,
+    "hasta": 22.0,
+    "texto": "Entra una llamada. En / la / 03:12·LLAMADAENTRANTE / LINEADEATENCION·TURNO NOCHE PUESTO12·ANDREA 03:12 / ENCOLA / LLAMADAENTRANTE / Fijo·6043182217 / ATENDER RECHAZAR",
+    "zona": "centro"
+   },
+   {
+    "desde": 22.5,
+    "hasta": 22.5,
+    "texto": "pantalla / 03:12·LLAMADAENTRANTE / LINEA DEATENCION·TURNONOCHE PUESTO12·ANDREA 03:12 / EN COLA / LLAMADAENTRANTE / Fijo·6043182217 / ATENDER RECHAZAR",
+    "zona": "centro"
+   },
+   {
+    "desde": 23.0,
+    "hasta": 23.0,
+    "texto": "pantalla dice: / 03:12·LLAMADAENTRANTE / LINEA DEATENCION·TURNO NOCHE PUESTO12·ANDREA 03:12 / ENCOLA / LLAMADAENTRANTE / Fijo·6043182217 / ATENDER RECHAZAR",
+    "zona": "centro"
+   },
+   {
+    "desde": 23.5,
+    "hasta": 23.5,
+    "texto": "pantalla dice: Casa / 03:12·LLAMADAENTRANTE / LINEA DEATENCION·TURNO NOCHE PUESTO12·ANDREA 03:12 / ENCOLA / LLAMADAENTRANTE / CASADEA / Fijo·6043182217 / ATENDER RECHAZAR",
+    "zona": "centro"
+   },
+   {
+    "desde": 24.0,
+    "hasta": 24.5,
+    "texto": "pantalla dice: Casa / de Andrea. / 03:12·LLAMADAENTRANTE / LINEA DEATENCION·TURNO NOCHE PUESTO12·ANDREA 03:12 / ENCOLA / LLAMADAENTRANTE / CASADEANDREA / Fijo·6043182217 / ATENDER RECHAZAR",
+    "zona": "centro"
+   },
+   {
+    "desde": 25.0,
+    "hasta": 25.0,
+    "texto": "Ella / 27 / ·SU CASA",
+    "zona": "arriba"
+   },
+   {
+    "desde": 25.5,
+    "hasta": 25.5,
+    "texto": "Ella vive sola, / 27 / SU CASA",
+    "zona": "arriba"
+   },
+   {
+    "desde": 26.0,
+    "hasta": 26.0,
+    "texto": "Ella vive sola, y / 27 / SU CASA",
+    "zona": "arriba"
+   },
+   {
+    "desde": 26.5,
+    "hasta": 26.5,
+    "texto": "puerta / 27 / SU CASA",
+    "zona": "arriba"
+   },
+   {
+    "desde": 27.0,
+    "hasta": 27.0,
+    "texto": "puerta con llave / 27 / SU CASA",
+    "zona": "arriba"
+   },
+   {
+    "desde": 27.5,
+    "hasta": 27.5,
+    "texto": "puerta con llave le / 27salir. / SU CASA",
+    "zona": "arriba"
+   },
+   {
+    "desde": 28.0,
+    "hasta": 28.0,
+    "texto": "puerta con llave ie / 27salir. / SU CASA",
+    "zona": "arriba"
+   },
+   {
+    "desde": 28.5,
+    "hasta": 28.5,
+    "texto": "No / 03:12·REGLA1 / LINEA DEATENCION·TURNO NOCHE PUESTO12·ANDREA 03:12 / ENCOLA / LLAMADAENTRANTE / CASADEANDREA / Fijo·6043182217 / ATENDER RECHAZAR",
+    "zona": "centro"
+   },
+   {
+    "desde": 29.0,
+    "hasta": 29.0,
+    "texto": "No contesta. / 03:12·REGLA1 / LINEA DEATENCION·TURNO NOCHE PUESTO12·ANDREA 03:12 / ENCOLA / LLAMADAENTRANTE / CASADEANDREA / Fijo·6043182217 / ATENDER RECHAZAR",
+    "zona": "centro"
+   },
+   {
+    "desde": 29.5,
+    "hasta": 29.5,
+    "texto": "No contesta. / 03:12·REGLA1 / LiNEA DEATENCION·TURNO NOCHE PUESTO12·ANDREA 03:12 / EN COLA / LLAMADAENTRANTE / CASADEANDREA / Fijo·6043182217 / ATENDER RECHAZAR",
+    "zona": "centro"
+   },
+   {
+    "desde": 30.0,
+    "hasta": 30.0,
+    "texto": "No contesta. La / Illamada / 03:12·REGLA1 / LiNEA DEATENCION·TURNO NOCHE PUESTO12·ANDREA 03:12 / ENCOLA / LLAMADAENTRANTE / CASADEANDREA / Fijo·6043182217 / ATENDER RECHAZAR",
+    "zona": "centro"
+   },
+   {
+    "desde": 30.5,
+    "hasta": 30.5,
+    "texto": "corta... / 03:12·REGLA1 / LiNEA DEATENCION·TURNO NOCHE PUESTO12·ANDREA 03:12 / ENCOLA / LLAMADAPERDIDA / CASADEANDREA / Fijo·6043182217 / Hace un momento",
+    "zona": "centro"
+   },
+   {
+    "desde": 31.0,
+    "hasta": 31.0,
+    "texto": "corta... / 03:12·REGLA1 / LINEADEATENCION·TURNO NOCHE PUESTO12·ANDREA 03:12 / EN COLA / LLAMADAPERDIDA / CASADEANDREA / Fijo·6043182217 / Hace unmomento",
+    "zona": "centro"
+   },
+   {
+    "desde": 31.5,
+    "hasta": 31.5,
+    "texto": "corta... / 03:12·REGLA1 / LINEADEATENCION·TURNO NOCHE PUESTO12·ANDREA 03:12 / ENCOLA / LLAMADAPERDIDA / CASADEANDREA / Fijo·6043182217 / Hace un momento",
+    "zona": "centro"
+   },
+   {
+    "desde": 32.0,
+    "hasta": 32.0,
+    "texto": "corta...yvuelve / 03:12·REGLA1 / LINEA DEATENCION·TURNO NOCHE PUESTO12·ANDREA 03:12 / ENCOLA / LLAMADAENTRANTE / CASADEANDREA / Fijo·6043182217 / ATENDER RECHAZAR",
+    "zona": "centro"
+   },
+   {
+    "desde": 32.5,
+    "hasta": 32.5,
+    "texto": "corta... yvuelve / entrar. / 03:12·REGLA1 / LINEADEATENCION·TURNO NOCHE PUESTO12·ANDREA 03:12 / ENCOLA / LLAMADA ENTRANTE / CASADEANDREA / Fijo·6043182217 / ATENDER RECHAZAR",
+    "zona": "centro"
+   },
+   {
+    "desde": 33.0,
+    "hasta": 33.0,
+    "texto": "corta... yvuelve / entrar. / 03:12·REGLA1 / LINEADEATENCION·TURNO NOCHE PUESTO12·ANDREA 03:12 / ENCOLA / LLAMADAENTRANTE / CASADEANDREA / Fijo·6043182217 / ATENDER RECHAZAR",
+    "zona": "centro"
+   },
+   {
+    "desde": 33.5,
+    "hasta": 33.5,
+    "texto": "Tiene un / 03:13·CLIENTEENESPERA / LINEADEATENCION·TURNONOCHE PUESTO12·ANDREA 03:13 / ENCOLA / CLIENTEENESPERA 00:04 / CASADEANDREA / Fijo·6043182217 / El cliente sigue esperando / ATENDER RECHAZAR",
+    "zona": "centro"
+   },
+   {
+    "desde": 34.0,
+    "hasta": 34.0,
+    "texto": "Tiene un cliente en / 03:13·CLIENTEENESPERA / LiNEA DEATENCION·TURNO NOCHE PUESTO12·ANDREA 03:13 / ENCOLA / CLIENTEENESPERA 00:04 / CASADEANDREA / Fijo·6043182217 / El cliente sigue esperando / ATENDER RECHAZAR",
+    "zona": "centro"
+   },
+   {
+    "desde": 34.5,
+    "hasta": 34.5,
+    "texto": "Tiene un cliente en / espera. / 03:13·CLIENTEENESPERA / LINEA DEATENCION·TURNO NOCHE PUESTO12·ANDREA 03:13 / ENCOLA / CLIENTEENESPERA 00:05 / CASADEANDREA / Fijo·6043182217 / El cliente sigue esperando / ATENDER RECHAZAR",
+    "zona": "centro"
+   },
+   {
+    "desde": 35.0,
+    "hasta": 35.0,
+    "texto": "Por / 03:13·CLIENTEENESPERA / LiNEA DEATENCION·TURNO NOCHE PUESTO12·ANDREA 03:13 / ENCOLA / CLIENTEENESPERA 00:05 / CASADEANDREA / Fijo·6043182217 / El cliente sigue esperando / ATENDER RECHAZAR",
+    "zona": "centro"
+   },
+   {
+    "desde": 35.5,
+    "hasta": 35.5,
+    "texto": "Por favor, / 03:13·CLIENTEENESPERA / LINEA DE ATENCION·TURNO NOCHE PUESTO12·ANDREA 03:13 / ENCOLA / CLIENTEENESPERA 00:06 / CASADEANDREA / Fijo·6043182217 / El cliente sigue esperando / ATENDER RECHAZAR",
+    "zona": "centro"
+   },
+   {
+    "desde": 36.0,
+    "hasta": 36.0,
+    "texto": "Por favor,atienda / 03:13·CLIENTEENESPERA / LiNEA DE ATENCION·TURNO NOCHE PUESTO12·ANDREA 03:13 / ENCOLA / CLIENTEENESPERA 00:06 / CASADEANDREA / Fijo·6043182217 / El cliente sigue esperando / ATENDER RECHAZAR",
+    "zona": "centro"
+   },
+   {
+    "desde": 36.5,
+    "hasta": 37.0,
+    "texto": "Por favor, atienda / Ilamada. / 03:13·CLIENTEENESPERA / LINEA DE ATENCION·TURNO NOCHE PUESTO12·ANDREA 03:13 / ENCOLA / CLIENTEENESPERA 00:07 / CASADEANDREA / Fijo·6043182217 / El cliente sigue esperando / ATENDER RECHAZAR",
+    "zona": "centro"
+   },
+   {
+    "desde": 37.5,
+    "hasta": 37.5,
+    "texto": "Andrea / 03:13·PUESTO12 / 00",
+    "zona": "centro"
+   },
+   {
+    "desde": 38.0,
+    "hasta": 38.0,
+    "texto": "Andrea se / 03:13·PUESTO12",
+    "zona": "arriba"
+   },
+   {
+    "desde": 38.5,
+    "hasta": 38.5,
+    "texto": "Andrea se quita los / 03:13·PUESTO12 / 11",
+    "zona": "centro"
+   },
+   {
+    "desde": 39.0,
+    "hasta": 39.0,
+    "texto": "Andrea se quita los / audifonos. / 03:13·PUESTO12",
+    "zona": "arriba"
+   },
+   {
+    "desde": 39.5,
+    "hasta": 39.5,
+    "texto": "Andrea se quita los / audifonos. / 03:13·PUESTO12 / 00",
+    "zona": "arriba"
+   },
+   {
+    "desde": 40.0,
+    "hasta": 40.5,
+    "texto": "La llamada / 03:13·AUTOMATICO / LINEA DEATENCION·TURNO NOCHE PUESTO12·ANDREA 03:13 / ENCOLA / CONTESTANDOAUTOMATICAMENTE / CASADEANDREA / Fijo·6043182217",
+    "zona": "centro"
+   },
+   {
+    "desde": 41.0,
+    "hasta": 41.0,
+    "texto": "La llamada se / contestara / 03:13·AUTOMATICO / LINEA DEATENCION·TURNO NOCHE PUESTO12·ANDREA 03:13 / ENCOLA / CONTESTANDOAUTOMATICAMENTE / CASADEANDREA / Fijo·6043182217",
+    "zona": "centro"
+   },
+   {
+    "desde": 41.5,
+    "hasta": 41.5,
+    "texto": "automaticamente. / 03:13·AUTOMATICO / LINEA DEATENCION·TURNO NOCHE PUESTO12·ANDREA 03:13 / ENCOLA / CONTESTANDOAUTOMATICAMENTE / CASADEANDREA / Fijo·6043182217",
+    "zona": "centro"
+   },
+   {
+    "desde": 42.0,
+    "hasta": 43.0,
+    "texto": "automaticamente. / 03:13·AUTOMATICO / LINEA DE ATENCION·TURNO NOCHE PUESTO12·ANDREA 03:13 / ENCOLA / CONTESTANDOAUTOMATICAMENTE / CASADEANDREA / Fijo·6043182217",
+    "zona": "centro"
+   },
+   {
+    "desde": 43.5,
+    "hasta": 43.5,
+    "texto": "se / 03:13·ALTAVOZ / LINEA DE ATENCION·TURNO NOCHE PUESTO12·ANDREA 03:13 / ENCOLA / CONTESTANDOAUTOMATICAMENTE / CASADEANDREA / Fijo·6043182217",
+    "zona": "centro"
+   },
+   {
+    "desde": 44.0,
+    "hasta": 44.0,
+    "texto": "se contesta sola, / 03:13·ALTAVOZ / LINEA DEATENCION·TURNO NOCHE PUESTO12·ANDREA 03:13 / ENCOLA / ENLLAMADA·ALTAVOZ 00:00 / CASADEANDREA / Fijo·6043182217",
+    "zona": "centro"
+   },
+   {
+    "desde": 44.5,
+    "hasta": 44.5,
+    "texto": "se contesta sola, / 03:13·ALTAVOZ / LINEA DE ATENCION·TURNO NOCHE PUESTO12·ANDREA 03:13 / ENCOLA / ENLLAMADA·ALTAVOZ 00:00 / CASADEANDREA / Fijo·6043182217",
+    "zona": "centro"
+   },
+   {
+    "desde": 45.0,
+    "hasta": 45.5,
+    "texto": "altavoz. / 03:13·ALTAVOZ / LINEADEATENCION·TURNO NOCHE PUESTO12·ANDREA 03:13 / ENCOLA / ENLLAMADA·ALTAVOZ 00:01 / CASADEANDREA / Fijo·6043182217",
+    "zona": "centro"
+   },
+   {
+    "desde": 46.0,
+    "hasta": 46.0,
+    "texto": "altavoz. / 03:13·ALTAVOZ / LINEA DEATENCION·TURNO NOCHE PUESTO12·ANDREA 03:13 / ENCOLA / ENLLAMADA·ALTAVOZ 00:02 / CASADEANDREA / Fijo·6043182217",
+    "zona": "centro"
+   },
+   {
+    "desde": 46.5,
+    "hasta": 46.5,
+    "texto": "Andrea... / 03:13·ALTAVOZ / LiNEA DEATENCION·TURNO NOCHE PUESTO12·ANDREA 03:13 / ENCOLA / ENLLAMADA·ALTAVOZ 00:02 / CASADEANDREA / Fijo·6043182217",
+    "zona": "centro"
+   },
+   {
+    "desde": 47.0,
+    "hasta": 47.0,
+    "texto": "Andrea... / 03:13·ALTAVOZ / LiNEA DE ATENCION·TURNO NOCHE PUESTO12·ANDREA 03:13 / ENCOLA / ENLLAMADA·ALTAVOZ 00:03 / CASADEANDREA / Fijo·6043182217",
+    "zona": "centro"
+   },
+   {
+    "desde": 47.5,
+    "hasta": 47.5,
+    "texto": "Andrea...por que no / 03:13·ALTAVOZ / LiNEA DEATENCION·TURNO NOCHE PUESTO12·ANDREA 03:13 / ENCOLA / ENLLAMADA·ALTAVOZ 00:03 / CASADEANDREA / Fijo·6043182217",
+    "zona": "centro"
+   },
+   {
+    "desde": 48.0,
+    "hasta": 48.0,
+    "texto": "vuelto? / 03:13·ALTAVOZ / LiNEA DEATENCION·TURNO NOCHE PUESTO12·ANDREA 03:13 / ENCOLA / ENLLAMADA·ALTAVOZ 00:04 / CASADEANDREA / Fijo·6043182217",
+    "zona": "centro"
+   },
+   {
+    "desde": 48.5,
+    "hasta": 48.5,
+    "texto": "vuelto? / 03:13·ALTAVOZ / LINEA DEATENCION·TURNO NOCHE PUESTO12·ANDREA 03:13 / ENCOLA / EN LLAMADA·ALTAVOZ 00:04 / CASADEANDREA / Fijo·6043182217",
+    "zona": "centro"
+   },
+   {
+    "desde": 49.0,
+    "hasta": 49.0,
+    "texto": "vuelto? Te estoy / 03:13·ALTAVOZ / NEA DE ATENCION·TURNO NOCHE PUESTO12·ANDREA 03:1 / COLA / ENLLAMADA·ALTAVOZ 00:05 / CASADEANDREA / Fijo·6043182217",
+    "zona": "centro"
+   },
+   {
+    "desde": 49.5,
+    "hasta": 49.5,
+    "texto": "vuelto? Te estoy / esperando / 03:13·ALTAVOZ / JEADEATENCION·TURNONOCHE PUESTO12·ANDREA 03: / COLA / ENLLAMADA·ALTAVOZ 00:05 / CASADEANDREA / Fijo·6043182217",
+    "zona": "centro"
+   },
+   {
+    "desde": 50.0,
+    "hasta": 50.0,
+    "texto": "cama. / 03:13·ALTAVOZ / EA DE ATENCION·TURNO NOCHE PUESTO12·ANDREA 03 / COLA / ENLLAMADA·ALTAVOZ 90:00 / CASADEANDREA / Fijo·6043182217",
+    "zona": "centro"
+   },
+   {
+    "desde": 50.5,
+    "hasta": 50.5,
+    "texto": "cama. / 03:13·ALTAVOZ / EA DEATENCION·TURNONOCHE PUESTO12·ANDREA 03 / OLA / ENLLAMADA·ALTAVOZ 00:06 / CASADEANDREA / Fijo·6043182217",
+    "zona": "centro"
+   },
+   {
+    "desde": 51.0,
+    "hasta": 51.0,
+    "texto": "Es / PUESTO12 / 00",
+    "zona": "centro"
+   },
+   {
+    "desde": 51.5,
+    "hasta": 51.5,
+    "texto": "Es supropia / PUESTO12 / 00",
+    "zona": "centro"
+   },
+   {
+    "desde": 52.0,
+    "hasta": 52.5,
+    "texto": "Es su propia voz. / PUESTO12 / 00 / 11",
+    "zona": "centro"
+   },
+   {
+    "desde": 53.0,
+    "hasta": 53.0,
+    "texto": "EL corazon / PUESTO12",
+    "zona": "arriba"
+   },
+   {
+    "desde": 53.5,
+    "hasta": 54.5,
+    "texto": "corazon se le / dispara. / PUESTO12",
+    "zona": "arriba"
+   },
+   {
+    "desde": 55.0,
+    "hasta": 55.0,
+    "texto": "En su casa, / SUCASA·ELCUARTO",
+    "zona": "arriba"
+   },
+   {
+    "desde": 55.5,
+    "hasta": 55.5,
+    "texto": "En su casa / SU CASA·ELCUARTO",
+    "zona": "arriba"
+   },
+   {
+    "desde": 56.0,
+    "hasta": 56.0,
+    "texto": "En su casa, la / lampara / SU CASA·ELCUARTO",
+    "zona": "arriba"
+   },
+   {
+    "desde": 56.5,
+    "hasta": 56.5,
+    "texto": "cuarto / SU CASA·ELCUARTO",
+    "zona": "arriba"
+   },
+   {
+    "desde": 57.0,
+    "hasta": 57.5,
+    "texto": "cuarto esta / encendida, / SU CASA·ELCUARTO",
+    "zona": "arriba"
+   },
+   {
+    "desde": 58.0,
+    "hasta": 58.0,
+    "texto": "cuarto esta / encendida, y bajo / SU CASA·ELCUARTO",
+    "zona": "arriba"
+   },
+   {
+    "desde": 58.5,
+    "hasta": 59.0,
+    "texto": "las cobijas / SU CASA·ELCUARTO",
+    "zona": "arriba"
+   },
+   {
+    "desde": 59.5,
+    "hasta": 59.5,
+    "texto": "lascobijas hay / alguien. / SUCASA·ELCUARTO",
+    "zona": "arriba"
+   },
+   {
+    "desde": 60.0,
+    "hasta": 60.0,
+    "texto": "las cobijas hay / alguien. / SU CASA·ELCUARTO",
+    "zona": "arriba"
+   },
+   {
+    "desde": 60.5,
+    "hasta": 60.5,
+    "texto": "Dime / SUCASA·ELCUARTO",
+    "zona": "arriba"
+   },
+   {
+    "desde": 61.0,
+    "hasta": 61.0,
+    "texto": "Dime donde / SUCASA·ELCUARTO",
+    "zona": "arriba"
+   },
+   {
+    "desde": 61.5,
+    "hasta": 61.5,
+    "texto": "Dime donde estas, / SUCASA·ELCUARTO",
+    "zona": "arriba"
+   },
+   {
+    "desde": 62.0,
+    "hasta": 62.0,
+    "texto": "Dime donde estas, y / SU CASA·ELCUARTO",
+    "zona": "arriba"
+   },
+   {
+    "desde": 62.5,
+    "hasta": 63.0,
+    "texto": "ti. / SU CASA·ELCUARTO",
+    "zona": "arriba"
+   },
+   {
+    "desde": 63.5,
+    "hasta": 63.5,
+    "texto": "Andrea / 03:14·REGLA2 / 00",
+    "zona": "centro"
+   },
+   {
+    "desde": 64.0,
+    "hasta": 64.0,
+    "texto": "Y Andrea hace / 03:14·REGLA2 / 00",
+    "zona": "centro"
+   },
+   {
+    "desde": 64.5,
+    "hasta": 64.5,
+    "texto": "Y Andrea hace lo / 03:14·REGLA2 / 00 / 11",
+    "zona": "centro"
+   },
+   {
+    "desde": 65.0,
+    "hasta": 65.0,
+    "texto": "Y Andrea hace lo / unico / 03:14·REGLA2 / 00 / 11",
+    "zona": "centro"
+   },
+   {
+    "desde": 65.5,
+    "hasta": 66.0,
+    "texto": "no debia. / 03:14·REGLA2 / 00 / 11",
+    "zona": "centro"
+   },
+   {
+    "desde": 66.5,
+    "hasta": 66.5,
+    "texto": "No / 03:14·REGLA2 / 00 / 11",
+    "zona": "centro"
+   },
+   {
+    "desde": 67.0,
+    "hasta": 67.0,
+    "texto": "No estoy / 03:14·REGLA2 / 11",
+    "zona": "centro"
+   },
+   {
+    "desde": 67.5,
+    "hasta": 67.5,
+    "texto": "No estoy en casa. / 03:14·REGLA2 / 11",
+    "zona": "centro"
+   },
+   {
+    "desde": 68.0,
+    "hasta": 68.0,
+    "texto": "No estoy en casa. / Estoy / 03:14·REGLA2 / 11",
+    "zona": "centro"
+   },
+   {
+    "desde": 68.5,
+    "hasta": 69.0,
+    "texto": "la oficina, / 03:14·REGLA2 / 11",
+    "zona": "centro"
+   },
+   {
+    "desde": 69.5,
+    "hasta": 69.5,
+    "texto": "la oficina, y ya / 03:14·REGLA2 / 11",
+    "zona": "centro"
+   },
+   {
+    "desde": 70.0,
+    "hasta": 70.0,
+    "texto": "la / 03:14·REGLA2 / 11",
+    "zona": "centro"
+   },
+   {
+    "desde": 70.5,
+    "hasta": 70.5,
+    "texto": "la policia. / 03:14·REGLA2 / 11",
+    "zona": "centro"
+   },
+   {
+    "desde": 71.0,
+    "hasta": 71.0,
+    "texto": "la policia. / 03:14·REGLA2 / 00 / 11",
+    "zona": "centro"
+   },
+   {
+    "desde": 71.5,
+    "hasta": 71.5,
+    "texto": "Silencio. / 03:14·LLAMADAFINALIZADA / LINEADEATENCION·TURNONOCHE PUESTO12·ANDREA 03:14 / ENCOLA / ENLLAMADA·ALTAVOZ 01:41 / CASADEANDREA / Fijo·6043182217",
+    "zona": "centro"
+   },
+   {
+    "desde": 72.0,
+    "hasta": 72.0,
+    "texto": "Silencio. / 03:14·LLAMADAFINALIZADA / LINEADEATENCION·TURNO NOCHE PUESTO12·ANDREA 03:14 / ENCOLA / ENLLAMADA·ALTAVOZ 01:41 / CASADEANDREA / Fijo·6043182217",
+    "zona": "centro"
+   },
+   {
+    "desde": 72.5,
+    "hasta": 72.5,
+    "texto": "Silencio.Y la llamada / 03:14·LLAMADAFINALIZADA / LiNEADEATENCION·TURNO NOCHE PUESTO12·ANDREA 03:14 / ENCOLA / EN LLAMADA·ALTAVOZ 01:41 / CASADEANDREA / Fijo·6043182217",
+    "zona": "centro"
+   },
+   {
+    "desde": 73.0,
+    "hasta": 73.0,
+    "texto": "Silencio. Y la llamada / se / 03:14·LLAMADAFINALIZADA / LINEADEATENCION·TURNO NOCHE PUESTO12·ANDREA 03:14 / ENCOLA / ENLLAMADA·ALTAVOZ 01:41 / CASADEANDREA / Fijo·6043182217",
+    "zona": "centro"
+   },
+   {
+    "desde": 73.5,
+    "hasta": 73.5,
+    "texto": "corta. / 03:14·LLAMADAFINALIZADA / LINEADEATENCION·TURNO NOCHE PUESTO12·ANDREA 03:14 / ENCOLA / LLAMADAFINALIZADA / CASADEANDREA / Fijo·6043182217 / Duracion:01:42",
+    "zona": "centro"
+   },
+   {
+    "desde": 74.0,
+    "hasta": 74.0,
+    "texto": "Entonces / 03:14·LLAMADAFINALIZADA / LINEA DEATENCION·TURNO NOCHE PUESTO12·ANDREA 03:14 / ENCOLA / LLAMADAFINALIZADA / CASADEANDREA / Fijo·6043182217 / Duracion:01:42",
+    "zona": "centro"
+   },
+   {
+    "desde": 74.5,
+    "hasta": 74.5,
+    "texto": "Entonces / 03:14·LLAMADAFINALIZADA / LINEADEATENCION·TURNO NOCHE PUESTO12·ANDREA 03:14 / ENCOLA / LLAMADAFINALIZADA / CASADEANDREA / Fijo·6043182217 / Duracion:01:42",
+    "zona": "centro"
+   },
+   {
+    "desde": 75.0,
+    "hasta": 75.0,
+    "texto": "Entonces entra / 03:15·RECEPCION / LINEA DEATENCION·TURNO NOCHE PUESTO12·ANDREA 03:15 / EN COLA / LLAMADAINTERNA / RECEPCION·PISO1 / Extension100 / ATENDER RECHAZAR",
+    "zona": "centro"
+   },
+   {
+    "desde": 75.5,
+    "hasta": 75.5,
+    "texto": "Entonces entra otra / Illamada: / 03:15·RECEPCION / LINEADEATENCION·TURNO NOCHE PUESTO12·ANDREA 03:15 / ENCOLA / LLAMADAINTERNA / RECEPCION·PISO1 / Extension100 / ATENDER RECHAZAR",
+    "zona": "centro"
+   },
+   {
+    "desde": 76.0,
+    "hasta": 76.0,
+    "texto": "Entonces entra otra / Illamada: / 03:15·RECEPCION / LINEA DEATENCION·TURNO NOCHE PUESTO12·ANDREA 03:15 / ENCOLA / LLAMADAINTERNA / RECEPCION·PISO1 / Extension100 / ATENDER RECHAZAR",
+    "zona": "centro"
+   },
+   {
+    "desde": 76.5,
+    "hasta": 76.5,
+    "texto": "Recepcion, / 03:15·RECEPCION / LINEA DE ATENCION·TURNO NOCHE PUESTO12·ANDREA 03:15 / ENCOLA / LLAMADAINTERNA / RECEPCION·PISO1 / Extension100 / ATENDER RECHAZAR",
+    "zona": "centro"
+   },
+   {
+    "desde": 77.0,
+    "hasta": 77.0,
+    "texto": "Recepcion, / 03:15·RECEPCION / LINEA DEATENCION·TURNO NOCHE PUESTO12·ANDREA 03:15 / ENCOLA / LLAMADAINTERNA / RECEPCION·PISO1 / Extension100 / ATENDER RECHAZAR",
+    "zona": "centro"
+   },
+   {
+    "desde": 77.5,
+    "hasta": 78.0,
+    "texto": "Recepcion, primer / piso. / 03:15·RECEPCION / LiNEA DEATENCION·TURNO NOCHE PUESTO12·ANDREA 03:15 / ENCOLA / LLAMADAINTERNA / RECEPCION·PISO1 / Extension100 / ATENDER RECHAZAR",
+    "zona": "centro"
+   },
+   {
+    "desde": 78.5,
+    "hasta": 78.5,
+    "texto": "el ascensor / 03:15·ELASCENSOR",
+    "zona": "arriba"
+   },
+   {
+    "desde": 79.0,
+    "hasta": 79.0,
+    "texto": "ascensor sube / 03:15·ELASCENSOR",
+    "zona": "arriba"
+   },
+   {
+    "desde": 79.5,
+    "hasta": 80.0,
+    "texto": "ascensor sube / solo: / 03:15·ELASCENSOR",
+    "zona": "arriba"
+   },
+   {
+    "desde": 80.5,
+    "hasta": 80.5,
+    "texto": "ascensor sube / solo:tres, / 03:15·ELASCENSOR",
+    "zona": "arriba"
+   },
+   {
+    "desde": 81.0,
+    "hasta": 81.0,
+    "texto": "ascensor sube / solo: tres, / 03:15·ELASCENSOR",
+    "zona": "arriba"
+   },
+   {
+    "desde": 81.5,
+    "hasta": 81.5,
+    "texto": "cinco, / 03:15·ELASCENSOR / 54",
+    "zona": "arriba"
+   },
+   {
+    "desde": 82.0,
+    "hasta": 82.5,
+    "texto": "cinco, ocho... / 03:15·ELASCENSOR",
+    "zona": "arriba"
+   },
+   {
+    "desde": 83.0,
+    "hasta": 83.0,
+    "texto": "cinco, ocho...y se / 03:15·ELASCENSOR",
+    "zona": "arriba"
+   },
+   {
+    "desde": 83.5,
+    "hasta": 83.5,
+    "texto": "su / 03:15·ELASCENSOR",
+    "zona": "arriba"
+   },
+   {
+    "desde": 84.0,
+    "hasta": 84.0,
+    "texto": "su piso. / 03:15·ELASCENSOR",
+    "zona": "arriba"
+   },
+   {
+    "desde": 84.5,
+    "hasta": 84.5,
+    "texto": "AI / 03:16·PISO9 / SALDA",
+    "zona": "arriba"
+   },
+   {
+    "desde": 85.0,
+    "hasta": 85.0,
+    "texto": "Al fondo, / 03:16·PISO9 / SALIDA",
+    "zona": "arriba"
+   },
+   {
+    "desde": 85.5,
+    "hasta": 85.5,
+    "texto": "Al fondo, las luces / 03:16·PISO9 / SALIDA",
+    "zona": "arriba"
+   },
+   {
+    "desde": 86.0,
+    "hasta": 86.0,
+    "texto": "Al fondo, laslucesse / apagan, / 03:16·PISO9 / SALIDA",
+    "zona": "arriba"
+   },
+   {
+    "desde": 86.5,
+    "hasta": 86.5,
+    "texto": "Al fondo, las luces se / apagan, / 03:16·PISO9 / SALIDA",
+    "zona": "arriba"
+   },
+   {
+    "desde": 87.0,
+    "hasta": 87.0,
+    "texto": "puesto por / 03:16·PISO9 / SALIDA",
+    "zona": "arriba"
+   },
+   {
+    "desde": 87.5,
+    "hasta": 87.5,
+    "texto": "puesto por puesto, / 03:16·PISO9 / SALIDA",
+    "zona": "arriba"
+   },
+   {
+    "desde": 88.0,
+    "hasta": 88.0,
+    "texto": "puesto por puesto, / hacia / 03:16·PISO9",
+    "zona": "arriba"
+   },
+   {
+    "desde": 88.5,
+    "hasta": 88.5,
+    "texto": "puesto por puesto, / hacia ella. / 03:16·PISO9 / SALIDA",
+    "zona": "arriba"
+   },
+   {
+    "desde": 89.0,
+    "hasta": 89.0,
+    "texto": "La / SALIDA",
+    "zona": "arriba"
+   },
+   {
+    "desde": 89.5,
+    "hasta": 89.5,
+    "texto": "La llamada / 03:16·LLAMADAENTRANTE / LiNEA DE ATENCION·TURNO NOCHE PUESTO12·ANDREA 03:16 / ENCOLA / LLAMADAINTERNA / ASCENSOR·PISO9 / Extension900 / ATENDER RECHAZAR",
+    "zona": "centro"
+   },
+   {
+    "desde": 90.0,
+    "hasta": 90.0,
+    "texto": "La llamada se / contesta / 03:16·LLAMADAENTRANTE / LINEA DEATENCION·TURNO NOCHE PUESTO12·ANDREA 03:16 / ENCOLA / ENLLAMADA·ALTAVOZ 00:00 / ASCENSOR·PISO9 / Extension900",
+    "zona": "centro"
+   },
+   {
+    "desde": 90.5,
+    "hasta": 90.5,
+    "texto": "La llamada se / contesta sola. / 03:16·LLAMADAENTRANTE / LiNEA DEATENCION·TURNO NOCHE PUESTO12·ANDREA 03:16 / ENCOLA / ENLLAMADA·ALTAVOZ 00:00 / ASCENSOR·PISO9 / Extension900",
+    "zona": "centro"
+   },
+   {
+    "desde": 91.0,
+    "hasta": 91.0,
+    "texto": "La llamada se / contesta sola. / 03:16·LLAMADAENTRANTE / LINEADEATENCION·TURNO NOCHE PUESTO12·ANDREA 03:16 / ENCOLA / ENLLAMADA·ALTAVOZ 00:00 / ASCENSOR·PISO9 / Extension900",
+    "zona": "centro"
+   },
+   {
+    "desde": 91.5,
+    "hasta": 91.5,
+    "texto": "Ya llegue, / PUESTO12 / 00 / 11",
+    "zona": "centro"
+   },
+   {
+    "desde": 92.0,
+    "hasta": 92.0,
+    "texto": "Ya llegué, Andrea. / PUESTO12 / 00 / 11",
+    "zona": "centro"
+   },
+   {
+    "desde": 92.5,
+    "hasta": 92.5,
+    "texto": "Ya llegue, Andrea. / Enque / PUESTO12 / 00 / 11",
+    "zona": "centro"
+   },
+   {
+    "desde": 93.0,
+    "hasta": 93.0,
+    "texto": "puesto / PUESTO12",
+    "zona": "arriba"
+   },
+   {
+    "desde": 93.5,
+    "hasta": 93.5,
+    "texto": "puesto estas? / PUESTO12 / 00 / 11",
+    "zona": "centro"
+   },
+   {
+    "desde": 94.0,
+    "hasta": 94.5,
+    "texto": "Andrea / PUESTO12 / 00",
+    "zona": "centro"
+   },
+   {
+    "desde": 95.0,
+    "hasta": 95.0,
+    "texto": "Andrea no dice / PUESTO12",
+    "zona": "arriba"
+   },
+   {
+    "desde": 95.5,
+    "hasta": 95.5,
+    "texto": "Andrea no dice nada. / PUESTO12",
+    "zona": "arriba"
+   },
+   {
+    "desde": 96.0,
+    "hasta": 96.0,
+    "texto": "en / PUESTO12 / LINEA DEATENCION·TURNO NOCHE PUESTO12-ANDREA03:17 / ENCOLA",
+    "zona": "centro"
+   },
+   {
+    "desde": 96.5,
+    "hasta": 96.5,
+    "texto": "Y en la pantalla / PUESTO12 / LINEA DEATENCION·TURNO NOCHE PUESTO12-ANDREA03:17 / ENCOLA",
+    "zona": "centro"
+   },
+   {
+    "desde": 97.0,
+    "hasta": 97.0,
+    "texto": "/ en la pantalla entra / PUESTO12 / LINEA DEATENCION·TURNO NOCHE PUESTO12-ANDREA03:17 / ENCOLA",
+    "zona": "centro"
+   },
+   {
+    "desde": 97.5,
+    "hasta": 97.5,
+    "texto": "llamada / PUESTO13 / LINEA DEATENCION·TURNO NOCHE PUESTO12-ANDREA03:17 / ENCOLA / LLAMADAINTERNA / PUESTO13 / Llamadaintena justo detrasdeti / ATENDER RECHAZAR",
+    "zona": "centro"
+   },
+   {
+    "desde": 98.0,
+    "hasta": 98.0,
+    "texto": "llamada mas: / PUESTO13 / LINEA DEATENCION·TURNO NOCHE PUESTO12-ANDREA03:17 / EN COLA / LLAMADAINTERNA / PUESTO13 / Llamadaintena justo detrasdeti / ATENDER RECHAZAR",
+    "zona": "centro"
+   },
+   {
+    "desde": 98.5,
+    "hasta": 98.5,
+    "texto": "llamada mas: dode / PUESTO13 / LINEA DEATENCION·TURNONOCHE PUESTO12-ANDREA03:17 / EN COLA / LLAMADAINTERNA / PUESTO13 / ATENDER RECHAZAR",
+    "zona": "centro"
+   },
+   {
+    "desde": 99.0,
+    "hasta": 99.0,
+    "texto": "llamada mas: desde / puesto / PUESTO13",
+    "zona": "arriba"
+   },
+   {
+    "desde": 99.5,
+    "hasta": 99.5,
+    "texto": "de atras. / PUESTO13 / LLAMANDOAPUESTO12 / RECHAZAR",
+    "zona": "centro"
+   },
+   {
+    "desde": 100.0,
+    "hasta": 100.0,
+    "texto": "de atras. / PUESTO13 / AMANDOAPUESTO12 / ATENDER RECHAZAR",
+    "zona": "centro"
+   },
+   {
+    "desde": 100.5,
+    "hasta": 100.5,
+    "texto": "de atras. / PUESTO13 / LLAMANDOAPUESTO12 / ATENDER RECHAZAR",
+    "zona": "centro"
+   }
+  ],
+  "primer_texto_s": 0.0,
+  "texto_gancho": "Si trabajas | Si trabajas sola | Si trabajas sola de / noche / NEA DE ATENG / ATENDER | un call / LINEA DEATENCIONTURN / ENCOLA / ASADEANDREA / Fijo-6043182217 / ATENDER RECHAZAR | un call center / LINEA DEATENCION·TURNONOCHE PUESTO12-ANDREA 03:12 / ENCOLA / LLAMADAENTRANTE / CASA DEANDREA / Fijo·6043182217 / ATENDER RECHAZAR | un call center y entra / LINEADEATENCION·TURNONOCHE / ENCOLA / LLAMADA ENTRANTE / CASADEANDREA / Fijo·6043182217 / ATENDER RECHAZAR",
+  "palabras_texto_gancho": 50,
+  "pct_tiempo_con_texto": 100,
+  "habla": {
+   "hay_voz": true,
+   "primera_palabra_s": 0.0,
+   "palabras": 238,
+   "palabras_por_seg": 2.38,
+   "palabras_por_seg_hablando": 3.04,
+   "palabras_primeros_3s": 12,
+   "frase_primeros_3s": "Si trabajas sola de noche en un call center y entra una"
+  },
+  "volumen": {
+   "integrado_lufs": -21.1,
+   "por_segundo": [
+    -49.9,
+    -19.1,
+    -21.6,
+    -19.8,
+    -21.9,
+    -23.6,
+    -32.6,
+    -23.9,
+    -19.9,
+    -32.1,
+    -35.3,
+    -22.7,
+    -21.9,
+    -20.2,
+    -32.1,
+    -24.6,
+    -30.3,
+    -25.3,
+    -29.3,
+    -26.7,
+    -36.0,
+    -23.0,
+    -22.0,
+    -24.4,
+    -33.1,
+    -23.8,
+    -24.5,
+    -23.2,
+    -30.4,
+    -26.8,
+    -22.0,
+    -36.0,
+    -23.0,
+    -20.6,
+    -18.2,
+    -23.4,
+    -17.9,
+    -28.7,
+    -20.5,
+    -30.3,
+    -17.5,
+    -18.0,
+    -19.9,
+    -24.7,
+    -22.1,
+    -22.7,
+    -30.4,
+    -29.3,
+    -27.1,
+    -25.5,
+    -29.5,
+    -24.6,
+    -29.8,
+    -20.2,
+    -28.2,
+    -22.5,
+    -20.1,
+    -25.7,
+    -24.4,
+    -26.0,
+    -33.7,
+    -21.1,
+    -24.2,
+    -25.9,
+    -19.2,
+    -19.5,
+    -30.4,
+    -22.0,
+    -24.9,
+    -24.1,
+    -22.4,
+    -28.4,
+    -27.9,
+    -23.1,
+    -23.9,
+    -19.2,
+    -22.9,
+    -20.4,
+    -26.5,
+    -21.9,
+    -27.0,
+    -25.4,
+    -27.3,
+    -21.9,
+    -28.2,
+    -20.8,
+    -25.2,
+    -24.4,
+    -28.5,
+    -26.1,
+    -26.2,
+    -26.9,
+    -23.3,
+    -26.2,
+    -25.1,
+    -25.1,
+    -22.8,
+    -19.4,
+    -22.6,
+    -19.9,
+    -33.6
+   ],
+   "silencios": [
+    {
+     "desde": 9.6,
+     "hasta": 10.3
+    },
+    {
+     "desde": 14.0,
+     "hasta": 14.6
+    },
+    {
+     "desde": 20.2,
+     "hasta": 20.7
+    },
+    {
+     "desde": 31.5,
+     "hasta": 32.0
+    },
+    {
+     "desde": 46.0,
+     "hasta": 46.4
+    }
+   ]
+  }
+ },
+ "m": {
+  "vistas": 2800000,
+  "likes": 249400,
+  "coment": 772,
+  "compart": 17400,
+  "guard": 20644
+ },
+ "audio": {
+  "url": "https://vm.tiktok.com/YGWaDuqgp/",
+  "idioma": "es",
+  "modelo": "small",
+  "texto": "Si trabajas sola de noche en un call center y entra una llamada desde tu propia casa no contestes y si contestas nunca digas dónde estás. Andrea, 24 años, cubre sola el turno de noche, son las 3 de la mañana, 40 puestos vacíos y solo su pantalla encendida. Entra una llamada, en la pantalla dice casa de Andrea. Ella vive sola y cerró la puerta con llave al salir. No contesta, la llamada se corta y vuelve a entrar. Tiene un cliente en espera, por favor atienda la llamada. Andrea se quita los audífonos. La llamada se contestará automáticamente. Y se contesta sola por el altavoz. Andrea, ¿por qué no has vuelto? Te estoy esperando en tu cama. Es su propia voz, el corazón se le dispara. En su casa la lámpara del cuarto está encendida, debajo las cobijas hay alguien. Dime dónde estás y voy por ti. Y Andrea hace lo único que no debía. No estoy en casa, estoy en la oficina y ya llame a la policía. Silencio y la llamada se corta. Entonces entra otra llamada, recepción primer piso y el ascensor sube solo. Tres, cinco, ocho y se abre en su piso. Al fondo las luces se apagan, puesto por puesto, hacia ella. La llamada se contesta sola. Ya llegué Andrea, ¿en qué puesto estás? Andrea no dice nada y en la pantalla entra una llamada más, desde el puesto de atrás.",
+  "segmentos": [
+   {
+    "inicio": 0.0,
+    "fin": 5.5,
+    "texto": "Si trabajas sola de noche en un call center y entra una llamada desde tu propia casa no"
+   },
+   {
+    "inicio": 5.5,
+    "fin": 9.5,
+    "texto": "contestes y si contestas nunca digas dónde estás."
+   },
+   {
+    "inicio": 10.2,
+    "fin": 17.9,
+    "texto": "Andrea, 24 años, cubre sola el turno de noche, son las 3 de la mañana, 40 puestos vacíos"
+   },
+   {
+    "inicio": 17.9,
+    "fin": 19.9,
+    "texto": "y solo su pantalla encendida."
+   },
+   {
+    "inicio": 20.6,
+    "fin": 24.2,
+    "texto": "Entra una llamada, en la pantalla dice casa de Andrea."
+   },
+   {
+    "inicio": 25.1,
+    "fin": 27.9,
+    "texto": "Ella vive sola y cerró la puerta con llave al salir."
+   },
+   {
+    "inicio": 28.4,
+    "fin": 32.8,
+    "texto": "No contesta, la llamada se corta y vuelve a entrar."
+   },
+   {
+    "inicio": 33.3,
+    "fin": 37.0,
+    "texto": "Tiene un cliente en espera, por favor atienda la llamada."
+   },
+   {
+    "inicio": 37.7,
+    "fin": 39.5,
+    "texto": "Andrea se quita los audífonos."
+   },
+   {
+    "inicio": 40.0,
+    "fin": 42.8,
+    "texto": "La llamada se contestará automáticamente."
+   },
+   {
+    "inicio": 43.5,
+    "fin": 45.6,
+    "texto": "Y se contesta sola por el altavoz."
+   },
+   {
+    "inicio": 46.2,
+    "fin": 50.3,
+    "texto": "Andrea, ¿por qué no has vuelto? Te estoy esperando en tu cama."
+   },
+   {
+    "inicio": 51.0,
+    "fin": 54.4,
+    "texto": "Es su propia voz, el corazón se le dispara."
+   },
+   {
+    "inicio": 54.4,
+    "fin": 60.1,
+    "texto": "En su casa la lámpara del cuarto está encendida, debajo las cobijas hay alguien."
+   },
+   {
+    "inicio": 60.6,
+    "fin": 62.9,
+    "texto": "Dime dónde estás y voy por ti."
+   },
+   {
+    "inicio": 63.5,
+    "fin": 66.1,
+    "texto": "Y Andrea hace lo único que no debía."
+   },
+   {
+    "inicio": 66.8,
+    "fin": 70.9,
+    "texto": "No estoy en casa, estoy en la oficina y ya llame a la policía."
+   },
+   {
+    "inicio": 71.4,
+    "fin": 73.8,
+    "texto": "Silencio y la llamada se corta."
+   },
+   {
+    "inicio": 74.3,
+    "fin": 79.8,
+    "texto": "Entonces entra otra llamada, recepción primer piso y el ascensor sube solo."
+   },
+   {
+    "inicio": 80.3,
+    "fin": 84.2,
+    "texto": "Tres, cinco, ocho y se abre en su piso."
+   },
+   {
+    "inicio": 84.7,
+    "fin": 88.7,
+    "texto": "Al fondo las luces se apagan, puesto por puesto, hacia ella."
+   },
+   {
+    "inicio": 89.3,
+    "fin": 90.7,
+    "texto": "La llamada se contesta sola."
+   },
+   {
+    "inicio": 91.4,
+    "fin": 93.5,
+    "texto": "Ya llegué Andrea, ¿en qué puesto estás?"
+   },
+   {
+    "inicio": 94.2,
+    "fin": 98.2,
+    "texto": "Andrea no dice nada y en la pantalla entra una llamada más,"
+   },
+   {
+    "inicio": 98.5,
+    "fin": 99.7,
+    "texto": "desde el puesto de atrás."
+   }
+  ],
+  "descripcion": "A las tres de la mañana, en el call center vacío, entró una llamada desde su propia casa. Andrea vive sola. Y no debió decir dónde estaba. #terror #historiasdeterror #miedo #callcenter #parati",
+  "musica": "sonido original - THE kick – THE kick"
+ }
+}

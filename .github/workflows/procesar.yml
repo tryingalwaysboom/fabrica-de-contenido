@@ -1,7 +1,7 @@
 name: Procesar
 on:
   push:
-    paths: ['pendientes/urls.txt']
+    paths: ['pendientes/urls.txt', 'pendientes/medir.txt']
   workflow_dispatch:
 permissions:
   contents: write
@@ -20,7 +20,7 @@ jobs:
         with:
           path: ~/.cache/huggingface
           key: whisper-small-v1
-      - run: pip install -q -U yt-dlp faster-whisper pillow
+      - run: pip install -q -U yt-dlp faster-whisper pillow rapidocr_onnxruntime
       - run: |
           git config user.name "fabrica-bot"
           git config user.email "fabrica-bot@users.noreply.github.com"

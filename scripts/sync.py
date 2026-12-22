@@ -99,7 +99,15 @@ def video_md(v):
          f"{e.get('resumen', '_Sin estudio todavía._')}", "",
          f"- Formato: {e.get('formato', '')}", f"- Emoción: {e.get('emocion_principal', '')}",
          f"- Disparadores: {', '.join(e.get('disparadores') or [])}", f"- Duración: {v.get('dur')} s",
-         f"- Enlace: {v.get('enlace') or '—'}", "",
+         f"- Enlace: {v.get('enlace') or '—'}", ""]
+    md = v.get("medidas") or {}
+    if md.get("cortes") is not None:
+        h = md.get("habla") or {}
+        L += ["## Medido (exacto)", f"- Cortes: {md.get('n_cortes')} ({md.get('cortes_por_10s')} cada 10 s), primero a los {md.get('primer_corte_s')} s, plano medio {md.get('plano_medio_s')} s",
+              f"- Texto en pantalla: primero a los {md.get('primer_texto_s')} s, {md.get('pct_tiempo_con_texto')}% del vídeo; gancho: «{md.get('texto_gancho', '')}»",
+              f"- Habla: primera palabra a los {h.get('primera_palabra_s')} s, {h.get('palabras_por_seg_hablando')} palabras/s; 3 primeros s: «{h.get('frase_primeros_3s', '')}»",
+              f"- Volumen: {(md.get('volumen') or {}).get('integrado_lufs')} LUFS, {len((md.get('volumen') or {}).get('silencios') or [])} silencios", ""]
+    L += [
          f"## Gancho {g.get('segundos', '')} · {g.get('nota', '')}/10",
          f"- Técnica: {g.get('tecnica', '')}", f"- Se ve: {g.get('visual', '')}",
          f"- Texto: {g.get('texto_pantalla', '')}", f"- Por qué funciona: {g.get('por_que_funciona', '')}", "",
@@ -124,6 +132,62 @@ def video_md(v):
         L += ["", "Cómo provocarlos:"] + [f"- {x}" for x in ce.get("ideas") or []]
     L += ["", f"_Frente al cerebro:_ {e.get('vs_cerebro', '')}", "",
           f"Fotogramas: en la app ({len(v.get('hojas') or [])} hojas) → {APP}"]
+    return "\n".join(L)
+
+
+# Lo que tienen en común, medido (no opinado): misma definición que en la pestaña Cerebro de la app
+NUM = [("Duración (s)", lambda v, d: v.get("dur")),
+       ("Primer cambio de plano (s)", lambda v, d: d.get("primer_corte_s")),
+       ("Cortes por cada 10 s", lambda v, d: d.get("cortes_por_10s")),
+       ("Duración media de un plano (s)", lambda v, d: d.get("plano_medio_s")),
+       ("Plano más largo (s)", lambda v, d: d.get("plano_mas_largo_s")),
+       ("Primer texto en pantalla (s)", lambda v, d: d.get("primer_texto_s")),
+       ("Palabras de texto en los 3 primeros s", lambda v, d: d.get("palabras_texto_gancho")),
+       ("% del vídeo con texto en pantalla", lambda v, d: d.get("pct_tiempo_con_texto")),
+       ("Primera palabra hablada (s)", lambda v, d: (d.get("habla") or {}).get("primera_palabra_s")),
+       ("Palabras habladas en los 3 primeros s", lambda v, d: (d.get("habla") or {}).get("palabras_primeros_3s")),
+       ("Palabras por segundo al hablar", lambda v, d: (d.get("habla") or {}).get("palabras_por_seg_hablando")),
+       ("Volumen total (LUFS)", lambda v, d: (d.get("volumen") or {}).get("integrado_lufs"))]
+SINO = [("Texto en pantalla antes de 1 s", lambda v, d: d.get("primer_texto_s") is not None and d["primer_texto_s"] < 1),
+        ("Cambio de plano antes de 2 s", lambda v, d: d.get("primer_corte_s") is not None and d["primer_corte_s"] < 2),
+        ("Habla antes de 1 s", lambda v, d: ((d.get("habla") or {}).get("primera_palabra_s") or 99) < 1),
+        ("Tiene voz", lambda v, d: bool((d.get("habla") or {}).get("hay_voz"))),
+        ("Texto en pantalla más de la mitad del vídeo", lambda v, d: (d.get("pct_tiempo_con_texto") or 0) >= 50),
+        ("Ningún plano dura más de 5 s", lambda v, d: (d.get("plano_mas_largo_s") or 99) <= 5),
+        ("Sin silencios (pausas de 0,4 s o más)", lambda v, d: not (d.get("volumen") or {}).get("silencios")),
+        ("Dura más de 61 s", lambda v, d: (v.get("dur") or 0) > 61),
+        ("Texto del gancho en el centro", lambda v, d: (d.get("texto_pantalla") or [{}])[0].get("zona") == "centro"),
+        ("Texto del gancho arriba", lambda v, d: (d.get("texto_pantalla") or [{}])[0].get("zona") == "arriba")]
+
+
+def pct(xs, q):
+    xs = sorted(xs); k = (len(xs) - 1) * q; i = int(k)
+    return xs[i] if i + 1 >= len(xs) else xs[i] + (xs[i + 1] - xs[i]) * (k - i)
+
+
+def fmt(x):
+    return f"{x:.1f}".rstrip("0").rstrip(".") if isinstance(x, float) else str(x)
+
+
+def estadisticas(videos):
+    med = [(v, v["medidas"]) for v in videos if isinstance(v.get("medidas"), dict) and "cortes" in v["medidas"]]
+    n = len(med)
+    L = ["# Lo que tienen en común (medido)", "",
+         f"Medido sin IA en {n} de {len(videos)} vídeos completos: cortes de plano, texto en pantalla (OCR), habla y volumen.", ""]
+    if not n:
+        return "\n".join(L + ["_Aún no hay vídeos medidos._"])
+    sino = []
+    for t, f in SINO:
+        k = sum(1 for v, d in med if f(v, d))
+        sino.append((k / n, t, k))
+    L += ["## Rasgos comunes", "", "| Rasgo | Vídeos | % |", "|---|---|---|"]
+    L += [f"| {'**' + t + '**' if r >= 0.7 else t} | {k}/{n} | {round(r * 100)}% |" for r, t, k in sorted(sino, reverse=True)]
+    L += ["", "En negrita: lo cumple el 70% o más.", "", "## Números", "",
+          "| Medida | Mediana | La mitad está entre |", "|---|---|---|"]
+    for t, f in NUM:
+        xs = [float(x) for x in (f(v, d) for v, d in med) if isinstance(x, (int, float))]
+        if xs:
+            L.append(f"| {t} | {fmt(pct(xs, .5))} | {fmt(pct(xs, .25))} – {fmt(pct(xs, .75))} |")
     return "\n".join(L)
 
 
@@ -168,6 +232,7 @@ def main(a):
         write(f"historial/v{int(c.get('version', 0)):04d}.md",
               f"# Cerebro v{c.get('version')} · {c.get('actualizado')} · {c.get('modo')}\n\n"
               f"{c.get('cambios', '')}\n\n{c.get('resumen', '')}")
+    write("cerebro/en-comun-medido.md", estadisticas(videos))
     # Borrados: lo que ya no está en la app sale también del repo
     ids = {v["id"] for v in todos}
     if ids:  # si la lectura vino vacía no se borra nada, por seguridad
@@ -178,6 +243,9 @@ def main(a):
                 shutil.rmtree(d); print("borrado", os.path.relpath(d, ROOT))
         completos = {v["id"] for v in todos if v.get("completo")}
         for d in glob.glob(os.path.join(ROOT, "procesados", "*")):
+            sin_medidas = {v["id"] for v in todos if not v.get("medidas")}
+            if os.path.basename(d) in sin_medidas and os.path.exists(os.path.join(d, "medidas.json")):
+                continue  # medidas recién calculadas que aún no están en la app
             if os.path.isdir(d) and (os.path.basename(d) not in ids or os.path.basename(d) in completos):
                 shutil.rmtree(d); print("borrado procesado", os.path.basename(d))
         con_hojas = {v["id"] for v in todos if v.get("hojas") and v.get("completo")}

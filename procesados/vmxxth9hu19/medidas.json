@@ -1,0 +1,838 @@
+{
+ "cortes": [],
+ "n_cortes": 0,
+ "primer_corte_s": null,
+ "cortes_por_10s": 0.0,
+ "plano_medio_s": 76.0,
+ "plano_mas_largo_s": 76.0,
+ "texto_pantalla": [
+  {
+   "desde": 0.0,
+   "hasta": 0.0,
+   "texto": "Uruguay / uruguay",
+   "zona": "centro"
+  },
+  {
+   "desde": 0.5,
+   "hasta": 0.5,
+   "texto": "Uruguay / es",
+   "zona": "centro"
+  },
+  {
+   "desde": 1.0,
+   "hasta": 1.0,
+   "texto": "Uruguay / tranqui",
+   "zona": "centro"
+  },
+  {
+   "desde": 1.5,
+   "hasta": 1.5,
+   "texto": "legallizo",
+   "zona": "centro"
+  },
+  {
+   "desde": 2.0,
+   "hasta": 2.0,
+   "texto": "legalizo",
+   "zona": "centro"
+  },
+  {
+   "desde": 3.0,
+   "hasta": 3.0,
+   "texto": "volvio",
+   "zona": "centro"
+  },
+  {
+   "desde": 3.5,
+   "hasta": 3.5,
+   "texto": "pais",
+   "zona": "centro"
+  },
+  {
+   "desde": 4.0,
+   "hasta": 4.0,
+   "texto": "feliz",
+   "zona": "centro"
+  },
+  {
+   "desde": 4.5,
+   "hasta": 5.0,
+   "texto": "sudamerica",
+   "zona": "centro"
+  },
+  {
+   "desde": 6.0,
+   "hasta": 6.0,
+   "texto": "nacion",
+   "zona": "centro"
+  },
+  {
+   "desde": 6.5,
+   "hasta": 6.5,
+   "texto": "pequenia",
+   "zona": "centro"
+  },
+  {
+   "desde": 7.0,
+   "hasta": 7.0,
+   "texto": "esta",
+   "zona": "centro"
+  },
+  {
+   "desde": 7.5,
+   "hasta": 7.5,
+   "texto": "sop",
+   "zona": "centro"
+  },
+  {
+   "desde": 8.0,
+   "hasta": 8.5,
+   "texto": "Brazil",
+   "zona": "arriba"
+  },
+  {
+   "desde": 9.0,
+   "hasta": 9.0,
+   "texto": "Brazil / brasil",
+   "zona": "centro"
+  },
+  {
+   "desde": 9.5,
+   "hasta": 9.5,
+   "texto": "Brazil / norte",
+   "zona": "centro"
+  },
+  {
+   "desde": 10.0,
+   "hasta": 10.0,
+   "texto": "Brazil / Argentina / argentina",
+   "zona": "centro"
+  },
+  {
+   "desde": 10.5,
+   "hasta": 10.5,
+   "texto": "Brazil / Argentina / el",
+   "zona": "centro"
+  },
+  {
+   "desde": 11.0,
+   "hasta": 11.0,
+   "texto": "Brazil / Argentina / oeste",
+   "zona": "centro"
+  },
+  {
+   "desde": 11.5,
+   "hasta": 11.5,
+   "texto": "Brazil / Argentina / sur",
+   "zona": "centro"
+  },
+  {
+   "desde": 12.0,
+   "hasta": 12.0,
+   "texto": "Brazil / Argentina el",
+   "zona": "centro"
+  },
+  {
+   "desde": 12.5,
+   "hasta": 12.5,
+   "texto": "Brazil / Argentina atlantico",
+   "zona": "centro"
+  },
+  {
+   "desde": 13.0,
+   "hasta": 13.0,
+   "texto": "Brazil / rompe / Argentina",
+   "zona": "centro"
+  },
+  {
+   "desde": 13.5,
+   "hasta": 13.5,
+   "texto": "Brazil / costa / Argentina",
+   "zona": "centro"
+  },
+  {
+   "desde": 14.0,
+   "hasta": 14.0,
+   "texto": "sureste",
+   "zona": "centro"
+  },
+  {
+   "desde": 15.0,
+   "hasta": 15.0,
+   "texto": "uruguay",
+   "zona": "centro"
+  },
+  {
+   "desde": 15.5,
+   "hasta": 15.5,
+   "texto": "legalizo",
+   "zona": "centro"
+  },
+  {
+   "desde": 16.0,
+   "hasta": 16.0,
+   "texto": "marihuana",
+   "zona": "centro"
+  },
+  {
+   "desde": 16.5,
+   "hasta": 16.5,
+   "texto": "mil",
+   "zona": "centro"
+  },
+  {
+   "desde": 17.5,
+   "hasta": 17.5,
+   "texto": "278",
+   "zona": "centro"
+  },
+  {
+   "desde": 18.0,
+   "hasta": 18.0,
+   "texto": "1304 pais",
+   "zona": "centro"
+  },
+  {
+   "desde": 18.5,
+   "hasta": 18.5,
+   "texto": "2001 mundo",
+   "zona": "centro"
+  },
+  {
+   "desde": 19.0,
+   "hasta": 19.0,
+   "texto": "2013 hacerlo",
+   "zona": "centro"
+  },
+  {
+   "desde": 19.5,
+   "hasta": 19.5,
+   "texto": "se",
+   "zona": "centro"
+  },
+  {
+   "desde": 20.0,
+   "hasta": 20.0,
+   "texto": "vende",
+   "zona": "centro"
+  },
+  {
+   "desde": 20.5,
+   "hasta": 20.5,
+   "texto": "farmacias",
+   "zona": "centro"
+  },
+  {
+   "desde": 21.0,
+   "hasta": 21.0,
+   "texto": "como",
+   "zona": "centro"
+  },
+  {
+   "desde": 21.5,
+   "hasta": 21.5,
+   "texto": "medicina",
+   "zona": "centro"
+  },
+  {
+   "desde": 22.5,
+   "hasta": 23.0,
+   "texto": "legalizo",
+   "zona": "centro"
+  },
+  {
+   "desde": 23.5,
+   "hasta": 23.5,
+   "texto": "matrimonio",
+   "zona": "centro"
+  },
+  {
+   "desde": 24.0,
+   "hasta": 24.0,
+   "texto": "igualitario",
+   "zona": "centro"
+  },
+  {
+   "desde": 25.0,
+   "hasta": 25.0,
+   "texto": "aborto",
+   "zona": "centro"
+  },
+  {
+   "desde": 25.5,
+   "hasta": 26.0,
+   "texto": "EUTHANASIA / eutanasia",
+   "zona": "centro"
+  },
+  {
+   "desde": 26.5,
+   "hasta": 26.5,
+   "texto": "antes",
+   "zona": "centro"
+  },
+  {
+   "desde": 27.0,
+   "hasta": 27.0,
+   "texto": "la",
+   "zona": "centro"
+  },
+  {
+   "desde": 27.5,
+   "hasta": 27.5,
+   "texto": "paises",
+   "zona": "centro"
+  },
+  {
+   "desde": 28.5,
+   "hasta": 28.5,
+   "texto": "tiene",
+   "zona": "centro"
+  },
+  {
+   "desde": 29.0,
+   "hasta": 29.0,
+   "texto": "680 / sesenta",
+   "zona": "centro"
+  },
+  {
+   "desde": 29.5,
+   "hasta": 29.5,
+   "texto": "68000 Mi2 / ocho",
+   "zona": "centro"
+  },
+  {
+   "desde": 30.0,
+   "hasta": 30.0,
+   "texto": "68000 Mi2 / millas",
+   "zona": "centro"
+  },
+  {
+   "desde": 30.5,
+   "hasta": 30.5,
+   "texto": "68000 Mi2 / cuadradas",
+   "zona": "centro"
+  },
+  {
+   "desde": 31.0,
+   "hasta": 31.0,
+   "texto": "68000 Mi2",
+   "zona": "centro"
+  },
+  {
+   "desde": 31.5,
+   "hasta": 31.5,
+   "texto": "solo",
+   "zona": "centro"
+  },
+  {
+   "desde": 32.0,
+   "hasta": 32.0,
+   "texto": "punto / 273306",
+   "zona": "centro"
+  },
+  {
+   "desde": 32.5,
+   "hasta": 32.5,
+   "texto": "millones / 1625094",
+   "zona": "centro"
+  },
+  {
+   "desde": 33.0,
+   "hasta": 33.0,
+   "texto": "3103435",
+   "zona": "centro"
+  },
+  {
+   "desde": 33.5,
+   "hasta": 33.5,
+   "texto": "3500000",
+   "zona": "centro"
+  },
+  {
+   "desde": 34.0,
+   "hasta": 34.0,
+   "texto": "denT / 3500000",
+   "zona": "centro"
+  },
+  {
+   "desde": 34.5,
+   "hasta": 34.5,
+   "texto": "paises",
+   "zona": "centro"
+  },
+  {
+   "desde": 35.0,
+   "hasta": 35.0,
+   "texto": "pequenos",
+   "zona": "centro"
+  },
+  {
+   "desde": 35.5,
+   "hasta": 35.5,
+   "texto": "menos",
+   "zona": "centro"
+  },
+  {
+   "desde": 36.0,
+   "hasta": 36.0,
+   "texto": "poblados",
+   "zona": "centro"
+  },
+  {
+   "desde": 36.5,
+   "hasta": 37.0,
+   "texto": "sudamerica",
+   "zona": "centro"
+  },
+  {
+   "desde": 37.5,
+   "hasta": 37.5,
+   "texto": "Montevid / montevldeo",
+   "zona": "centro"
+  },
+  {
+   "desde": 38.0,
+   "hasta": 38.0,
+   "texto": "Montevideo / montevideo",
+   "zona": "centro"
+  },
+  {
+   "desde": 38.5,
+   "hasta": 38.5,
+   "texto": "Montevideo / concentra / 50%",
+   "zona": "centro"
+  },
+  {
+   "desde": 39.0,
+   "hasta": 39.0,
+   "texto": "Montevideo / mitad / 50%",
+   "zona": "centro"
+  },
+  {
+   "desde": 39.5,
+   "hasta": 39.5,
+   "texto": "poblacion / 50%",
+   "zona": "centro"
+  },
+  {
+   "desde": 40.0,
+   "hasta": 40.0,
+   "texto": "50%",
+   "zona": "centro"
+  },
+  {
+   "desde": 40.5,
+   "hasta": 40.5,
+   "texto": "resto",
+   "zona": "centro"
+  },
+  {
+   "desde": 41.5,
+   "hasta": 41.5,
+   "texto": "colinas",
+   "zona": "centro"
+  },
+  {
+   "desde": 42.0,
+   "hasta": 42.0,
+   "texto": "ranchos",
+   "zona": "centro"
+  },
+  {
+   "desde": 42.5,
+   "hasta": 42.5,
+   "texto": "pueblos",
+   "zona": "centro"
+  },
+  {
+   "desde": 43.0,
+   "hasta": 43.0,
+   "texto": "costeros",
+   "zona": "centro"
+  },
+  {
+   "desde": 45.0,
+   "hasta": 45.0,
+   "texto": "uruguay",
+   "zona": "centro"
+  },
+  {
+   "desde": 45.5,
+   "hasta": 45.5,
+   "texto": "es",
+   "zona": "centro"
+  },
+  {
+   "desde": 46.0,
+   "hasta": 46.0,
+   "texto": "paises",
+   "zona": "centro"
+  },
+  {
+   "desde": 46.5,
+   "hasta": 46.5,
+   "texto": "estables",
+   "zona": "centro"
+  },
+  {
+   "desde": 47.5,
+   "hasta": 47.5,
+   "texto": "democraticos",
+   "zona": "centro"
+  },
+  {
+   "desde": 48.0,
+   "hasta": 48.0,
+   "texto": "06",
+   "zona": "centro"
+  },
+  {
+   "desde": 48.5,
+   "hasta": 48.5,
+   "texto": "ricos",
+   "zona": "centro"
+  },
+  {
+   "desde": 49.0,
+   "hasta": 49.0,
+   "texto": "latinoamerica",
+   "zona": "centro"
+  },
+  {
+   "desde": 50.0,
+   "hasta": 50.0,
+   "texto": "CORRUPTION / cero",
+   "zona": "centro"
+  },
+  {
+   "desde": 50.5,
+   "hasta": 50.5,
+   "texto": "CORRUPTION / frente",
+   "zona": "centro"
+  },
+  {
+   "desde": 51.0,
+   "hasta": 51.0,
+   "texto": "Sus",
+   "zona": "centro"
+  },
+  {
+   "desde": 52.5,
+   "hasta": 52.5,
+   "texto": "con",
+   "zona": "centro"
+  },
+  {
+   "desde": 53.0,
+   "hasta": 53.0,
+   "texto": "renovables",
+   "zona": "centro"
+  },
+  {
+   "desde": 54.0,
+   "hasta": 54.0,
+   "texto": "noventa",
+   "zona": "centro"
+  },
+  {
+   "desde": 54.5,
+   "hasta": 54.5,
+   "texto": "95% cinco",
+   "zona": "centro"
+  },
+  {
+   "desde": 55.0,
+   "hasta": 55.0,
+   "texto": "95%",
+   "zona": "centro"
+  },
+  {
+   "desde": 55.5,
+   "hasta": 55.5,
+   "texto": "95% eolica",
+   "zona": "centro"
+  },
+  {
+   "desde": 56.0,
+   "hasta": 56.0,
+   "texto": "95c eolica",
+   "zona": "centro"
+  },
+  {
+   "desde": 56.5,
+   "hasta": 56.5,
+   "texto": "95c0ar",
+   "zona": "centro"
+  },
+  {
+   "desde": 57.0,
+   "hasta": 57.5,
+   "texto": "hidroelectrica",
+   "zona": "centro"
+  },
+  {
+   "desde": 58.5,
+   "hasta": 58.5,
+   "texto": "educacion",
+   "zona": "centro"
+  },
+  {
+   "desde": 59.0,
+   "hasta": 59.0,
+   "texto": "salud",
+   "zona": "centro"
+  },
+  {
+   "desde": 59.5,
+   "hasta": 59.5,
+   "texto": "gratis",
+   "zona": "centro"
+  },
+  {
+   "desde": 60.0,
+   "hasta": 60.0,
+   "texto": "FREE",
+   "zona": "centro"
+  },
+  {
+   "desde": 60.5,
+   "hasta": 61.0,
+   "texto": "FREE / uruguay",
+   "zona": "centro"
+  },
+  {
+   "desde": 61.5,
+   "hasta": 61.5,
+   "texto": "obsesionado",
+   "zona": "centro"
+  },
+  {
+   "desde": 62.5,
+   "hasta": 62.5,
+   "texto": "te",
+   "zona": "centro"
+  },
+  {
+   "desde": 63.0,
+   "hasta": 63.0,
+   "texto": "carne",
+   "zona": "centro"
+  },
+  {
+   "desde": 64.0,
+   "hasta": 64.0,
+   "texto": "mas",
+   "zona": "centro"
+  },
+  {
+   "desde": 64.5,
+   "hasta": 64.5,
+   "texto": "carne",
+   "zona": "centro"
+  },
+  {
+   "desde": 65.0,
+   "hasta": 65.0,
+   "texto": "capita",
+   "zona": "centro"
+  },
+  {
+   "desde": 65.5,
+   "hasta": 65.5,
+   "texto": "casi",
+   "zona": "centro"
+  },
+  {
+   "desde": 66.0,
+   "hasta": 66.0,
+   "texto": "mundo",
+   "zona": "centro"
+  },
+  {
+   "desde": 67.0,
+   "hasta": 67.0,
+   "texto": "fitbol",
+   "zona": "centro"
+  },
+  {
+   "desde": 67.5,
+   "hasta": 67.5,
+   "texto": "religion",
+   "zona": "centro"
+  },
+  {
+   "desde": 68.5,
+   "hasta": 68.5,
+   "texto": "gano",
+   "zona": "centro"
+  },
+  {
+   "desde": 69.0,
+   "hasta": 69.0,
+   "texto": "mundiales",
+   "zona": "centro"
+  },
+  {
+   "desde": 69.5,
+   "hasta": 69.5,
+   "texto": "pese",
+   "zona": "centro"
+  },
+  {
+   "desde": 70.0,
+   "hasta": 70.0,
+   "texto": "tener",
+   "zona": "centro"
+  },
+  {
+   "desde": 70.5,
+   "hasta": 70.5,
+   "texto": "que / I0WA",
+   "zona": "abajo"
+  },
+  {
+   "desde": 71.0,
+   "hasta": 71.0,
+   "texto": "ayowa / IOWA",
+   "zona": "abajo"
+  },
+  {
+   "desde": 71.5,
+   "hasta": 71.5,
+   "texto": "IOWA",
+   "zona": "abajo"
+  },
+  {
+   "desde": 72.0,
+   "hasta": 72.0,
+   "texto": "giro / IOWA",
+   "zona": "centro"
+  },
+  {
+   "desde": 72.5,
+   "hasta": 72.5,
+   "texto": "mas",
+   "zona": "centro"
+  },
+  {
+   "desde": 73.0,
+   "hasta": 73.0,
+   "texto": "vacas",
+   "zona": "centro"
+  },
+  {
+   "desde": 74.0,
+   "hasta": 74.0,
+   "texto": "cuatro",
+   "zona": "centro"
+  },
+  {
+   "desde": 74.5,
+   "hasta": 74.5,
+   "texto": "vacas",
+   "zona": "centro"
+  },
+  {
+   "desde": 75.0,
+   "hasta": 75.0,
+   "texto": "persona",
+   "zona": "centro"
+  }
+ ],
+ "primer_texto_s": 0.0,
+ "texto_gancho": "Uruguay / uruguay | Uruguay / es | Uruguay / tranqui | legallizo | legalizo",
+ "palabras_texto_gancho": 8,
+ "pct_tiempo_con_texto": 85,
+ "habla": {
+  "hay_voz": true,
+  "primera_palabra_s": 0.0,
+  "palabras": 190,
+  "palabras_por_seg": 2.5,
+  "palabras_por_seg_hablando": 3.16,
+  "palabras_primeros_3s": 9,
+  "frase_primeros_3s": "Uruguay es muy tranqui. Legalizó todo y se volvió"
+ },
+ "volumen": {
+  "integrado_lufs": -7.1,
+  "por_segundo": [
+   -40.3,
+   -11.3,
+   -7.5,
+   -5.9,
+   -6.6,
+   -15.8,
+   -6.3,
+   -7.2,
+   -11.9,
+   -6.4,
+   -7.1,
+   -8.5,
+   -11.7,
+   -7.2,
+   -10.4,
+   -6.0,
+   -6.3,
+   -12.0,
+   -5.6,
+   -12.9,
+   -5.9,
+   -7.0,
+   -13.1,
+   -5.5,
+   -8.0,
+   -8.2,
+   -6.6,
+   -7.3,
+   -15.4,
+   -5.8,
+   -6.0,
+   -9.6,
+   -5.9,
+   -9.8,
+   -6.5,
+   -6.4,
+   -6.6,
+   -13.6,
+   -6.2,
+   -6.9,
+   -9.5,
+   -6.1,
+   -8.3,
+   -11.5,
+   -12.9,
+   -9.5,
+   -7.5,
+   -8.6,
+   -7.5,
+   -12.4,
+   -6.8,
+   -9.6,
+   -8.3,
+   -11.0,
+   -6.3,
+   -6.2,
+   -8.6,
+   -8.9,
+   -17.4,
+   -6.9,
+   -19.2,
+   -5.8,
+   -7.6,
+   -13.3,
+   -6.6,
+   -8.1,
+   -12.6,
+   -7.0,
+   -9.8,
+   -6.2,
+   -6.7,
+   -12.8,
+   -6.1,
+   -10.4,
+   -13.2,
+   -14.6,
+   -23.4
+  ],
+  "silencios": []
+ }
+}

@@ -1,0 +1,57 @@
+# Audio
+Música: sonido original - Primeros Auxilios – Primeros Auxilios
+
+Descripción: Así son los 4 días de la menstruación. Por eso ellas sufren tanto.
+
+- **0s** Así son los cuatro días de la menstruación,
+- **3.2s** por eso ellas sufren tanto.
+- **5.9s** Todos los hombres tienen que saber esto.
+- **8.9s** Mientras algunos se ríen,
+- **10.6s** hacen bromas o dicen que no es para tanto,
+- **14.1s** hay mujeres soportando dolor real en silencio.
+- **17.7s** Por eso hoy te explicamos cómo se viven realmente
+- **20.8s** los cuatro días de la menstruación
+- **22.8s** y cómo cuidar a las mujeres que amas.
+- **25.5s** Por favor comparte esta valiosa información.
+- **28.2s** Soy laboratorias paramédico y especialista
+- **30.2s** en primeros auxilios y quiero hablarte de algo real.
+- **33.9s** No es drama, no es exageración.
+- **36.7s** Es el dolor que millones de mujeres viven cada mes
+- **40.7s** y que muchas veces el mundo no ve.
+- **43.3s** Un ginecólogo especialista lo resume así.
+- **47.2s** La menstruación puede causar dolor comparable
+- **50.6s** al de otras condiciones médicas importantes.
+- **53.8s** No es psicológico, es fisiológico.
+- **57.6s** El día uno, el golpe más fuerte.
+- **60.4s** El cuerpo empieza a expulsar el revestimiento del útero.
+- **64.2s** Aicólicos intensos, presión abdominal,
+- **67s** cansancio extremo y en muchas mujeres náuseas o mareo.
+- **71.2s** Haz esto, paciencia, comprensión,
+- **74.7s** vos suave, compañía.
+- **76.8s** No minimices, no exigas rendimiento normal.
+- **79.8s** Día dos, el dolor continúa.
+- **82.2s** Para muchas este es el día más intenso,
+- **85s** el sangrado aumenta.
+- **86.9s** El dolor puede bajar a la espalda y las piernas.
+- **89.9s** Haz esto, ofrece ayuda real.
+- **92.6s** Respeta su espacio, pregunta qué necesitas.
+- **96.4s** No bromees, no cuestiones su ánimo.
+- **99.6s** Día tres, el cuerpo empieza a soltar.
+- **103.2s** El dolor disminuye, pero aparece un cansancio profundo.
+- **107.1s** Las emociones pueden estar sensibles.
+- **109.7s** Haz esto, escucha, valida, acompaña.
+- **114s** No digas, ya deberías estar bien.
+- **117s** Día cuatro, cierre y cansancio.
+- **120.1s** El sangrado baja, pero la energía aún no vuelve del todo.
+- **124.6s** Se mezcla alivio con desgaste.
+- **127.2s** Haz esto, mantén la empatía, no presiones,
+- **131.1s** no actúes como si todo hubiera terminado.
+- **134.1s** Algo importante, para muchas mujeres dura cuatro días,
+- **137.6s** para otras más y también es normal.
+- **140.8s** La menstruación no es escándalo, no es exageración.
+- **144.7s** Es un proceso real.
+- **146.3s** Entenderlo también es una forma de amar.
+- **149s** Si quieres cuidar mejor a las mujeres de tu vida, compártelo.
+- **153.2s** Esta información está basada en recomendaciones de
+- **155.3s** ginecología clínica y salud femenina.
+- **158s** El contenido es educativo y no sustituye valoración médica.

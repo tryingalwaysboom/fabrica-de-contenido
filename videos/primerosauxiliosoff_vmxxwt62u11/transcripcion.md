@@ -1,0 +1,69 @@
+# Audio
+Música: sonido original - Primeros Auxilios – Primeros Auxilios
+
+Descripción: Cómo sobrevivir a la picadura de una garrapata | @soyfelipeoficial
+
+- **0.2s** ¿Cómo sobrevivir a la picadura de una garrapata?
+- **4.8s** Envía esto al grupo familiar de WhatsApp, después de salvar la vida a alguien.
+- **9.3s** Lo más peligroso de la garrapata no es la mordida, casi nunca duele y muchas veces ni
+- **14s** la sientes.
+- **15s** El problema es que algunas traen una bacteria llamada riquencia, que causa la fiebre manchada,
+- **21.5s** una enfermedad grave y hasta mortal si no se trata tiempo.
+- **25.3s** Lo feo aparece días después de la picadura, fiebre, dolor de cabezas, arpullido, dolor de cuervo.
+- **33.1s** Y aquí viene lo que mucha gente pregunta, ¿qué pasa si no me trato, si no tomo antibiótico?
+- **39.1s** Fue mucha atención, porque esto es lo más importante del vídeo.
+- **43.1s** Si encuentras una garrapata pegada, primero lo que no debes hacer, no la quemes con cerillo,
+- **50.3s** ni cigarro, ni le pongas calor.
+- **52.5s** En lugar de soltarse, vomita la bacteria dentro de ti y aumenta el riesgo de contagio.
+- **58.1s** No le pongas vaselina, esmalte, alcohol, ni aceite para ahogarla.
+- **64.2s** Eso es un mito que solo la estresa y la hace soltar más aliva infectada.
+- **69.7s** No la jales con los dedos ni las retuersas, porque si la cabeza se queda enterrada se
+- **75.6s** infecta.
+- **76.6s** Y no la aplastes con la mano, si se revienta, esparces la bacteria justo donde no quieres.
+- **83.4s** Ahora, lo que sí debes hacer para quitarla bien, use unas pinzas de punta fina y agarla
+- **90.1s** lo más pegada a la piel que puedas, casi de la cabeza.
+- **94.7s** Jala hacia arriba, firmo y parejo, sin girar, sin sacudir despacio, hasta que se suelte
+- **101s** completa.
+- **102s** Después, lava la zona y tus manos con agua y jabón o ponles alcohol.
+- **106.9s** Y un truco que pocos conoce, guarda la garrapata en una bolsita o tómalo una foto.
+- **112.4s** Si llegaras a enfermarte, eso le ayuda al médico a saber exactamente qué busca.
+- **117.6s** Y aquí viene lo que mucha gente pregunta, ¿qué pasa si no me trato, si no tomo antibiótico?
+- **123.8s** Pon mucha atención, porque esto es lo más importante del video.
+- **127.3s** La fiebre manchada avanza rapidísimo, sin tratamiento puede ser mortal en apenas tres
+- **133.8s** a cinco días desde que empiezan los síntomas y no te lo digo para sustarte de agratis.
+- **140.3s** Aquí en el norte de México la fiebre manchada es especialmente peligrosa y sin tratamiento
+- **146.2s** su mortalidad puede superar el 40%.
+- **149.9s** Los niños pequeños son los que más riesgo corren, por eso esto nunca es un, ya
+- **154.8s** se me pasará.
+- **156.3s** La buena noticia es que sí se cura y muy bien si se agarra tiempo.
+- **160.8s** El antibiótico correcto que usan los médicos para esto se llama doxiciclina y sirve en
+- **166.8s** personas de todas las edades, incluso en niños.
+- **170.6s** Pero ojo, la doxiciclina salva vidas solo si se empieza dentro de los primeros cinco
+- **176.6s** días de síntomas.
+- **178s** Empezar tarde o que te den el antibiótico equivocado es justo lo que vuelve mortal
+- **182.7s** esta enfermedad.
+- **184s** Por eso si vives cuando viste en zonas de garrapatas y te da fiebre con dolor de cabeza
+- **189.4s** no esperes a que salga el sarpullido, ni a que un análisis lo confirme.
+- **194.2s** Ve al médico de inmediato y dile claramente ¿Me picó una garrapata?
+- **199.4s** Los médicos muchas veces empiezan el tratamiento solo por sospecha sin esperar resultados
+- **204.5s** porque cada día cuenta y algo importantísimo, no te automediques, no tomes antibióticos
+- **211.5s** los viejos que tengas guardados ni te los tomes por si acaso, solo porque te picó.
+- **216.8s** Porque tomar el equivocado pueden piorar las cosas, tu trabajo es llegar rápido y dar la
+- **221.8s** pista de la garrapata.
+- **223.6s** Y como varios preguntan ¿Qué es más peligroso la garrapata o la chinché?
+- **228.8s** Las chinchés son molestísimas, tan comezón y ronchas, pero que así nunca transmiten
+- **233.8s** enfermedades graves, la garrapata es otra historia.
+- **237.7s** Una sola picadura puede contagiarte algo que pone en riesgo tu vida, así que en peligro
+- **242.9s** real para tu salud la garrapata gana por mucho.
+- **246.4s** Por eso aunque la hayas quitado bien vigila tu cuerpo los siguientes días y hasta semanas,
+- **251.3s** si aparece fiebre, dolor de cabeza, sarpullido o esos puntitos rojos tan típicos en muñecas
+- **257.4s** y tobillos al médico y otra vez dile que te picó una garrapata y para que
+- **262.9s** de plano nunca llegues a esto, la prevención lo es todo.
+- **267.8s** Después de andar en el monte, en pasto alto o en jardín, revísate y revisa tus hijos,
+- **273.5s** sobre todo cabeza, orejas, axilas, inglés y detrás de las rodillas, que son los rincones
+- **280.6s** favoritos de las garrapatas.
+- **283s** Revisa seguido a tus mascotas, porque el perro es el que más mete a la casa.
+- **288.2s** Manta repelente y ropa de manga larga de colores claros, así las ves más fácil.
+- **293.6s** Manten el patio podado y sin maleza, porque ahí esperan a su próxima víctima.
+- **299s** Y desparacita a tus animales con regularidad, porque recuerda lo bien, una casa con garrapatas
+- **304.8s** casi nunca tienes solo una.

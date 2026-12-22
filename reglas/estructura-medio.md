@@ -1,19 +1,19 @@
 # El medio del vídeo
-_Cerebro v6 · 54 vídeos · 2026-12-21T23:03:24Z_
+_Cerebro v7 · 90 vídeos · 2026-12-22T00:40:00Z_
 
-- **Bucle contable: errores, trucos o víctimas numerados con un contador en pantalla** (fuerza 8/10): 'ERROR 1 / ERROR 2', trucos '1, 2, 3', un taxímetro que marca una cuenta atrás, supervivientes 'Ochenta / Sesenta / Cuarenta' o carteles de edad. El espectador sabe cuánto falta y aguanta vídeos de 2-3 minutos.
-  - Visto en: @amorxia1.0, @amorxia1.0, @aloondra_tejeda, @paralisisalldormir, @paralisisalldormir, @gelo2mc1, @gelo2mc1, @datoscuriososx2027
-- **Siembra y recompensa: pistas en el decorado que el giro explica todas a la vez** (fuerza 6/10): Cordones de fila al fondo, juguetes en el despacho del poderoso, una manía del villano o un árbol que nadie planta, pagados en el clímax pista a pista. En la ficción coincide con los likes más altos (1,4-1,8x) incluso sin CTA.
+- **Bucle contable: hábitos, errores, días o víctimas numerados con un contador en pantalla** (fuerza 9/10): '#1…#6' con la peor al final, 'DÍA 1-4', 'Día 1 → Día 360', una fila de 7 emojis que se tachan, ERROR 1 / ERROR 2, supervivientes 'Ochenta / Sesenta / Cuarenta'. El espectador sabe cuánto falta y aguanta 60-180 s. Está en los vídeos de más alcance (88M, 85M) y en los de más compartidos de salud (7,1x y 10,3x).
+  - Visto en: @primerosauxiliosoff, @primerosauxiliosoff, @primerosauxiliosoff, @homosapienstv, @homosapienstv, @amorxia1.0, @aloondra_tejeda, @paralisisalldormir
+- **CTA de envío dicho en los primeros 5-25 s, justo después del primer susto** (fuerza 8/10): 'Envía esto al grupo familiar de WhatsApp' en el segundo 5 (6,0x), 'mandárselo a tu mamá, a tu pareja… le puedes salvar la vida' a los 12 s (7,1x), 'Envía este video a todas las personas que tengan hijos' a los 7 s (3,9x). Con el mismo tema y casi el mismo guion, el vídeo que lo pide a los 13 s y al final llega a 3,5x y el que solo lo pide al final a 2,4x. No hunde las vistas (10-35M).
+  - Visto en: @primerosauxiliosoff, @primerosauxiliosoff, @primerosauxiliosoff, @primerosauxiliosoff, @primerosauxiliosoff, @primerosauxiliosoff, @primerosauxiliosoff, @primerosauxiliosoff
+- **Contraste o escalada que retrata al espectador escena a escena** (fuerza 6/10): Listas de tres con remate absurdo ('hasta las palomas'), montaje paralelo, la escalada del compromiso o la lista de hábitos que retrata ('si te encantan los tacos… los antojitos'). Mantiene la identificación viva: compartidos 3,0-4,4x en la ficción y 3,4x en el aviso de la vesícula.
+  - Visto en: @thevanroblox, @cerdosperdidos, @cerdosperdidos, @shirusekaii, @primerosauxiliosoff
+- **Siembra y recompensa: pistas en el decorado que el giro explica todas a la vez** (fuerza 6/10): Cordones de fila al fondo, juguetes en el despacho del poderoso, una manía del villano, pagados en el clímax pista a pista. En la ficción coincide con los likes más altos (1,5-2,4x) incluso sin CTA.
   - Visto en: @gelo2mc1, @gelo2mc1, @gelo2mc1, @gelo2mc1, @gelo2mc1, @thevanroblox, @custerkcraft
-- **Contraste o escalada que retrata al espectador escena a escena** (fuerza 6/10): Listas de tres con remate absurdo ('hasta las palomas'), montaje paralelo derroche/esfuerzo o la escalada del compromiso (salir → prometidos). Mantiene la identificación viva a lo largo del vídeo.
-  - Visto en: @thevanroblox, @cerdosperdidos, @cerdosperdidos, @shirusekaii
-- **Amenaza que sube de lo lejano a lo íntimo** (fuerza 5/10): Algo corre → dice tu nombre → te escribe tu madre → una foto tuya 'ahora mismo'; víctimas cada vez más cercanas al protagonista. El clímax es lo personal, no el monstruo.
-  - Visto en: @paralisisalldormir, @paralisisalldormir, @paralisisalldormir, @gelo2mc1
-- **Algo nuevo en pantalla cada 1-3 s que ilustra literalmente lo que se dice** (fuerza 5/10): Un plano, objeto, sticker o zoom del mapa por frase. Está en casi todos los vídeos de las 18 cuentas, rindan o no: es condición mínima, no ventaja.
-  - Visto en: @custerkcraft, @ayy_bebaa, @shirusekaii, @thelastwork, @thelastwork, @thevanroblox
-- **Frases-pivote que reabren la curiosidad** (fuerza 4/10): 'Pero…', 'Y aquí está la trampa', 'Lo loco…', 'Y escuchen esto' cada 15-30 s relanzan un explicador sin cortes de plano.
-  - Visto en: @ayy_bebaa, @ayy_bebaa, @shirusekaii, @shirusekaii, @thelastwork, @thelastwork
-- **Analogía doméstica y viaje al interior para explicar un mecanismo** (fuerza 4/10): Cobija sobre dos sillas, vela, mantequilla rancia, taza de leche con café, una analogía doméstica por fase de un proceso. Hace entendible lo invisible.
-  - Visto en: @ayy_bebaa, @ayy_bebaa, @ayy_bebaa, @ayy_bebaa, @arqviscg, @datoscuriososx2027
-- **Cada cifra demostrada con un gráfico o un contador** (fuerza 4/10): Regla amarilla para '2.50 m', pantalla TOTAL, contadores que suben ('462' → '4270 km'). Necesario para que el dato se entienda, pero en los mapas no genera likes ni guardados por sí solo (0,2-0,5x).
-  - Visto en: @nelito1mxn, @arqviscg, @ayy_bebaa, @thelastwork, @thelastwork
+- **Amenaza o gravedad que sube en peldaños, de lo lejano a lo íntimo** (fuerza 6/10): En ficción: algo corre → dice tu nombre → una foto tuya 'ahora mismo'. En salud: piedra callada → atasco → revienta → 'tu vida puede estar en riesgo' (compartidos 3,4x con CTA); en explicadores: moretón → 'En cambio, si toca una arteria…' → necrosis (1,05x sin CTA). El clímax es lo personal.
+  - Visto en: @paralisisalldormir, @paralisisalldormir, @paralisisalldormir, @primerosauxiliosoff, @homosapienstv, @homosapienstv, @gelo2mc1
+- **Autoridad visible y alivio sin culpa en los avisos de salud** (fuerza 5/10): Paramédico o periodista con uniforme y rótulo de nombre y profesión, 'Revisado por el Dr.…', y una salida que no exige dejarlo todo ('todavía estás a tiempo', 'No tienes que dejar de…', 'NO ES PELIGROSO / NO ES INFECCIÓN / NO ES FALTA DE HIGIENE'). Acompaña a los compartidos de 1,6-7,1x de la cuenta de salud y hace el aviso 'reenviable', aunque no se puede separar del CTA. Es una sola cuenta.
+  - Visto en: @primerosauxiliosoff, @primerosauxiliosoff, @primerosauxiliosoff, @primerosauxiliosoff, @primerosauxiliosoff, @primerosauxiliosoff
+- **Viaje al interior en 3D y analogía doméstica, un plano por frase** (fuerza 5/10): La insulina como llave, el globo que revienta, la uretra de '4 cm' con corchete, la cobija sobre dos sillas. Hace entendible lo invisible y está en casi todos los vídeos de cuerpo, rindan o no: un plano nuevo cada 1-3 s es condición mínima, no ventaja.
+  - Visto en: @primerosauxiliosoff, @primerosauxiliosoff, @primerosauxiliosoff, @primerosauxiliosoff, @ayy_bebaa, @ayy_bebaa, @homosapienstv, @homosapienstv
+- **Frases-pivote y 'Algo similar ocurre con… / A diferencia de…' para encadenar un segundo tema** (fuerza 4/10): 'Pero cuidado', 'Y aquí está lo que muchos no saben', 'Pero eso no es lo más extraño', 'Algo similar ocurre con muchas plantas que comemos'. Relanzan un explicador a los 25-35 s y sostienen el alcance; no mueven las ratios por sí solas.
+  - Visto en: @homosapienstv, @homosapienstv, @homosapienstv, @homosapienstv, @homosapienstv, @primerosauxiliosoff, @ayy_bebaa, @thelastwork

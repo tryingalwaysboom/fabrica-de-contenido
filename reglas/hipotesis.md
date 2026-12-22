@@ -1,19 +1,19 @@
 # Hipótesis por probar
-_Cerebro v6 · 54 vídeos · 2026-12-21T23:03:24Z_
+_Cerebro v7 · 90 vídeos · 2026-12-22T00:40:00Z_
 
-- **Un giro final que interpela al espectador da comentarios sin pregunta** (fuerza 5/10): 'Y ahora son ellos los que te observan a ti': 3,7x sin CTA. El 'narrador era el monstruo' con amenaza al espectador solo llega a 1,05x. Probar más.
-  - Visto en: @shirusekaii, @gelo2mc1
-- **Misterio de deducción con narrador no fiable** (fuerza 4/10): 'Uno de nosotros no es humano' con cuenta atrás de supervivientes y el culpable a la vista: likes y compartidos 1,8x, lo mejor de su cuenta. Un vídeo.
-  - Visto en: @gelo2mc1
-- **Pregunta final que toma partido en un tema identitario** (fuerza 4/10): '¿Y tú aún piensas que las Malvinas les pertenecen a Argentina?': comentarios 3,2x pero likes, compartidos y guardados 0,35-0,45x. Sirve para conversación, no para crecer. Un vídeo.
-  - Visto en: @thelastwork
-- **CTA de guardado con razón futura y gesto demostrado** (fuerza 4/10): 'Guarda este vídeo para que el día que se te prenda una luz sepas exactamente qué hacer', con un dedo que pulsa guardar: 4,9x. Un vídeo.
+- **Pedir el envío pronto (antes del segundo 25) rinde más que pedirlo solo al final** (fuerza 6/10): Mismo tema y casi el mismo guion (orinar después del sexo): CTA a los 13 s y al final, 3,5x; solo al final, 2,4x. La garrapata con CTA en el segundo 5 llega a 6,0x. Falta probarlo con un A/B controlado.
+  - Visto en: @primerosauxiliosoff, @primerosauxiliosoff, @primerosauxiliosoff, @primerosauxiliosoff
+- **'Todos [fracasaron]. Todos menos uno. Tú [ganaste]': la hazaña del espectador sí se comparte** (fuerza 5/10): La fecundación contada como carrera en la que el espectador es el superviviente: comentarios 5,5x, compartidos 4,7x y guardados 2,2x con 4:27 min. Es lo contrario de la hazaña ajena. Un vídeo.
+  - Visto en: @primerosauxiliosoff
+- **Un giro final que interpela al espectador da comentarios sin pregunta** (fuerza 5/10): 'Y ahora son ellos los que te observan a ti': 5,2x sin CTA. Si el giro interpela al protagonista ('Nuko… por fin has llegado') se queda en 0,5x.
+  - Visto en: @shirusekaii, @gelo2mc1, @nuko.yt
+- **CTA de guardado con razón futura y gesto demostrado** (fuerza 4/10): 'Guarda este vídeo para que el día que se te prenda una luz sepas exactamente qué hacer', con un dedo que pulsa guardar: 5,3x. Un vídeo.
   - Visto en: @somos.clave0
-- **La ironía dramática sostiene vídeos largos** (fuerza 3/10): Que el espectador sepa el secreto y los personajes no sostiene 100 s con un corte cada 5 s. Probar en otras cuentas.
-  - Visto en: @cerdosperdidos
-- **CTA de seguir a mitad de vídeo con tarjeta simulada** (fuerza 3/10): 'Si alguna vez te pasó X, síguenos, porque lo que viene…' con una tarjeta SEGUIR → SIGUIENDO ✓ justo antes de la solución. Una cuenta.
-  - Visto en: @amorxia1.0, @amorxia1.0, @amorxia1.0
-- **Repetir la misma plantilla en una cuenta desgasta la interacción** (fuerza 3/10): Los cuentos de @gelo2mc1 con la misma estructura (mudanza, apodo, alcalde villano) caen a 0,4-0,9x en compartidos; los que cambian de género (misterio, terror) suben. Falta comparar por fecha.
-  - Visto en: @gelo2mc1, @gelo2mc1, @gelo2mc1
-- **Pantalla partida con vídeo satisfactorio** (fuerza 2/10): Retiene la vista en una lista de curiosidades (6,8M) pero no genera ninguna interacción (0,2-0,45x). Un vídeo.
+- **Noticia de avance científico que resuelve un problema caro o temido** (fuerza 4/10): 'El primer medicamento para regenerar dientes entra a fase clínica': 20,1M de vistas, comentarios 3,2x y compartidos 2,2x sin CTA, con fuente en pantalla. Un vídeo.
+  - Visto en: @primerosauxiliosoff
+- **Pregunta final que toma partido en un tema identitario** (fuerza 4/10): '¿Y tú aún piensas que las Malvinas les pertenecen a Argentina?': comentarios 4,5x pero likes, compartidos y guardados 0,4-0,5x. Sirve para conversación, no para crecer.
   - Visto en: @thelastwork
+- **Misterio de deducción con narrador no fiable** (fuerza 4/10): 'Uno de nosotros no es humano' con cuenta atrás de supervivientes: likes 2,4x y compartidos 1,5x, lo mejor de su cuenta. Un vídeo.
+  - Visto en: @gelo2mc1
+- **Cortar la historia con 'parte 2 en bio' mata los compartidos** (fuerza 3/10): Un concurso real con la ruina del ganador anunciada y cortada a mitad de frase: 28,6M de vistas pero compartidos 0,03x (el peor valor) y guardados 0,9x. Mandarlo es mandar media historia. Un vídeo.
+  - Visto en: @homosapienstv

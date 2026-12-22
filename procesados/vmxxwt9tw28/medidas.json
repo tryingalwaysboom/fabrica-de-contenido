@@ -1,0 +1,720 @@
+{
+ "cortes": [
+  0.67,
+  1.27,
+  1.87,
+  3.33,
+  5.07,
+  6.23,
+  6.9,
+  7.97,
+  9.67,
+  10.37,
+  11.27,
+  12.1,
+  13.9,
+  15.23,
+  16.6,
+  17.6,
+  19.6,
+  20.3,
+  21.43,
+  24.33,
+  25.0,
+  25.73,
+  27.37,
+  29.6,
+  32.7,
+  33.63,
+  35.23,
+  36.0,
+  37.0,
+  40.2,
+  48.77,
+  50.6,
+  59.37
+ ],
+ "n_cortes": 33,
+ "primer_corte_s": 0.67,
+ "cortes_por_10s": 5.32,
+ "plano_medio_s": 1.82,
+ "plano_mas_largo_s": 8.77,
+ "texto_pantalla": [
+  {
+   "desde": 0.0,
+   "hasta": 0.0,
+   "texto": "se veria",
+   "zona": "abajo"
+  },
+  {
+   "desde": 0.5,
+   "hasta": 0.5,
+   "texto": "tu cuerpo",
+   "zona": "abajo"
+  },
+  {
+   "desde": 1.0,
+   "hasta": 1.5,
+   "texto": "si evolucionara",
+   "zona": "abajo"
+  },
+  {
+   "desde": 2.0,
+   "hasta": 2.0,
+   "texto": "para vivir",
+   "zona": "abajo"
+  },
+  {
+   "desde": 2.5,
+   "hasta": 3.0,
+   "texto": "bajo el agua",
+   "zona": "abajo"
+  },
+  {
+   "desde": 3.5,
+   "hasta": 4.0,
+   "texto": "a las sirenas",
+   "zona": "abajo"
+  },
+  {
+   "desde": 4.5,
+   "hasta": 4.5,
+   "texto": "de disney",
+   "zona": "abajo"
+  },
+  {
+   "desde": 5.0,
+   "hasta": 5.0,
+   "texto": "para",
+   "zona": "abajo"
+  },
+  {
+   "desde": 5.5,
+   "hasta": 5.5,
+   "texto": "sobrevivir",
+   "zona": "abajo"
+  },
+  {
+   "desde": 6.0,
+   "hasta": 6.0,
+   "texto": "ahi abajo",
+   "zona": "abajo"
+  },
+  {
+   "desde": 6.5,
+   "hasta": 6.5,
+   "texto": "la evoluci6n",
+   "zona": "abajo"
+  },
+  {
+   "desde": 7.0,
+   "hasta": 7.0,
+   "texto": "la evolucion",
+   "zona": "abajo"
+  },
+  {
+   "desde": 7.5,
+   "hasta": 7.5,
+   "texto": "tendria que",
+   "zona": "abajo"
+  },
+  {
+   "desde": 8.0,
+   "hasta": 8.0,
+   "texto": "redisenarte",
+   "zona": "abajo"
+  },
+  {
+   "desde": 8.5,
+   "hasta": 9.0,
+   "texto": "brutalmente",
+   "zona": "abajo"
+  },
+  {
+   "desde": 9.5,
+   "hasta": 10.0,
+   "texto": "primero",
+   "zona": "abajo"
+  },
+  {
+   "desde": 10.5,
+   "hasta": 11.0,
+   "texto": "elaire",
+   "zona": "abajo"
+  },
+  {
+   "desde": 11.5,
+   "hasta": 11.5,
+   "texto": "tus pulmones",
+   "zona": "abajo"
+  },
+  {
+   "desde": 12.0,
+   "hasta": 12.0,
+   "texto": "soninutiles",
+   "zona": "abajo"
+  },
+  {
+   "desde": 12.5,
+   "hasta": 12.5,
+   "texto": "sacos",
+   "zona": "abajo"
+  },
+  {
+   "desde": 13.0,
+   "hasta": 13.0,
+   "texto": "flotantes",
+   "zona": "abajo"
+  },
+  {
+   "desde": 13.5,
+   "hasta": 13.5,
+   "texto": "que te",
+   "zona": "abajo"
+  },
+  {
+   "desde": 14.0,
+   "hasta": 14.0,
+   "texto": "harian",
+   "zona": "abajo"
+  },
+  {
+   "desde": 14.5,
+   "hasta": 14.5,
+   "texto": "ahogarte",
+   "zona": "abajo"
+  },
+  {
+   "desde": 15.0,
+   "hasta": 15.5,
+   "texto": "desaparecerian",
+   "zona": "abajo"
+  },
+  {
+   "desde": 16.0,
+   "hasta": 16.0,
+   "texto": "en su lugar",
+   "zona": "abajo"
+  },
+  {
+   "desde": 16.5,
+   "hasta": 16.5,
+   "texto": "ensulugar",
+   "zona": "abajo"
+  },
+  {
+   "desde": 17.0,
+   "hasta": 17.0,
+   "texto": "branquias",
+   "zona": "abajo"
+  },
+  {
+   "desde": 17.5,
+   "hasta": 17.5,
+   "texto": "gigantes",
+   "zona": "abajo"
+  },
+  {
+   "desde": 18.0,
+   "hasta": 18.0,
+   "texto": "se abririan",
+   "zona": "abajo"
+  },
+  {
+   "desde": 18.5,
+   "hasta": 18.5,
+   "texto": "aloslados",
+   "zona": "abajo"
+  },
+  {
+   "desde": 19.0,
+   "hasta": 19.0,
+   "texto": "detucuello",
+   "zona": "abajo"
+  },
+  {
+   "desde": 19.5,
+   "hasta": 20.0,
+   "texto": "y costillas",
+   "zona": "abajo"
+  },
+  {
+   "desde": 20.5,
+   "hasta": 20.5,
+   "texto": "fltrando",
+   "zona": "abajo"
+  },
+  {
+   "desde": 21.0,
+   "hasta": 21.0,
+   "texto": "eloxigeno",
+   "zona": "abajo"
+  },
+  {
+   "desde": 21.5,
+   "hasta": 21.5,
+   "texto": "delagua",
+   "zona": "abajo"
+  },
+  {
+   "desde": 22.0,
+   "hasta": 22.5,
+   "texto": "constantemente",
+   "zona": "abajo"
+  },
+  {
+   "desde": 23.0,
+   "hasta": 23.0,
+   "texto": "adios",
+   "zona": "abajo"
+  },
+  {
+   "desde": 23.5,
+   "hasta": 24.0,
+   "texto": "piel humana",
+   "zona": "abajo"
+  },
+  {
+   "desde": 24.5,
+   "hasta": 24.5,
+   "texto": "el pelo",
+   "zona": "abajo"
+  },
+  {
+   "desde": 25.0,
+   "hasta": 25.0,
+   "texto": "friccion",
+   "zona": "abajo"
+  },
+  {
+   "desde": 25.5,
+   "hasta": 25.5,
+   "texto": "yel",
+   "zona": "abajo"
+  },
+  {
+   "desde": 26.0,
+   "hasta": 26.0,
+   "texto": "roba",
+   "zona": "abajo"
+  },
+  {
+   "desde": 26.5,
+   "hasta": 26.5,
+   "texto": "elcalor",
+   "zona": "abajo"
+  },
+  {
+   "desde": 27.0,
+   "hasta": 27.0,
+   "texto": "corporal",
+   "zona": "abajo"
+  },
+  {
+   "desde": 27.5,
+   "hasta": 28.0,
+   "texto": "25veces",
+   "zona": "abajo"
+  },
+  {
+   "desde": 28.5,
+   "hasta": 28.5,
+   "texto": "mas rapido",
+   "zona": "abajo"
+  },
+  {
+   "desde": 29.0,
+   "hasta": 29.0,
+   "texto": "que elaire",
+   "zona": "abajo"
+  },
+  {
+   "desde": 29.5,
+   "hasta": 30.0,
+   "texto": "serias calvo",
+   "zona": "abajo"
+  },
+  {
+   "desde": 30.5,
+   "hasta": 30.5,
+   "texto": "cubierto",
+   "zona": "abajo"
+  },
+  {
+   "desde": 31.0,
+   "hasta": 31.5,
+   "texto": "piel gruesa",
+   "zona": "abajo"
+  },
+  {
+   "desde": 32.0,
+   "hasta": 32.0,
+   "texto": "gris",
+   "zona": "abajo"
+  },
+  {
+   "desde": 32.5,
+   "hasta": 33.0,
+   "texto": "yresbaladiza",
+   "zona": "abajo"
+  },
+  {
+   "desde": 33.5,
+   "hasta": 33.5,
+   "texto": "unacapa",
+   "zona": "abajo"
+  },
+  {
+   "desde": 34.0,
+   "hasta": 34.0,
+   "texto": "degrasa",
+   "zona": "abajo"
+  },
+  {
+   "desde": 34.5,
+   "hasta": 35.0,
+   "texto": "de ballena",
+   "zona": "abajo"
+  },
+  {
+   "desde": 35.5,
+   "hasta": 35.5,
+   "texto": "nomorir",
+   "zona": "abajo"
+  },
+  {
+   "desde": 36.0,
+   "hasta": 36.5,
+   "texto": "congelado",
+   "zona": "abajo"
+  },
+  {
+   "desde": 37.0,
+   "hasta": 37.0,
+   "texto": "tus extremidades",
+   "zona": "abajo"
+  },
+  {
+   "desde": 37.5,
+   "hasta": 37.5,
+   "texto": "cambiarian",
+   "zona": "abajo"
+  },
+  {
+   "desde": 38.0,
+   "hasta": 38.5,
+   "texto": "radicalmente",
+   "zona": "abajo"
+  },
+  {
+   "desde": 39.0,
+   "hasta": 39.0,
+   "texto": "caminar",
+   "zona": "abajo"
+  },
+  {
+   "desde": 39.5,
+   "hasta": 39.5,
+   "texto": "no sirve",
+   "zona": "abajo"
+  },
+  {
+   "desde": 40.0,
+   "hasta": 40.0,
+   "texto": "tuspiernas",
+   "zona": "abajo"
+  },
+  {
+   "desde": 40.5,
+   "hasta": 41.0,
+   "texto": "se acortarian",
+   "zona": "abajo"
+  },
+  {
+   "desde": 41.5,
+   "hasta": 41.5,
+   "texto": "y fusionarian",
+   "zona": "abajo"
+  },
+  {
+   "desde": 42.0,
+   "hasta": 42.0,
+   "texto": "en una",
+   "zona": "abajo"
+  },
+  {
+   "desde": 42.5,
+   "hasta": 42.5,
+   "texto": "enuna",
+   "zona": "abajo"
+  },
+  {
+   "desde": 43.0,
+   "hasta": 43.0,
+   "texto": "poderosa",
+   "zona": "abajo"
+  },
+  {
+   "desde": 43.5,
+   "hasta": 43.5,
+   "texto": "cola muscular",
+   "zona": "abajo"
+  },
+  {
+   "desde": 44.0,
+   "hasta": 44.0,
+   "texto": "tus manos",
+   "zona": "abajo"
+  },
+  {
+   "desde": 44.5,
+   "hasta": 44.5,
+   "texto": "se volverian",
+   "zona": "abajo"
+  },
+  {
+   "desde": 45.0,
+   "hasta": 45.0,
+   "texto": "paletas",
+   "zona": "abajo"
+  },
+  {
+   "desde": 45.5,
+   "hasta": 45.5,
+   "texto": "palmeadas",
+   "zona": "abajo"
+  },
+  {
+   "desde": 46.0,
+   "hasta": 46.0,
+   "texto": "con dedos",
+   "zona": "abajo"
+  },
+  {
+   "desde": 46.5,
+   "hasta": 47.0,
+   "texto": "largos",
+   "zona": "abajo"
+  },
+  {
+   "desde": 47.5,
+   "hasta": 48.0,
+   "texto": "y delgados",
+   "zona": "abajo"
+  },
+  {
+   "desde": 48.5,
+   "hasta": 49.0,
+   "texto": "finalmente",
+   "zona": "abajo"
+  },
+  {
+   "desde": 49.5,
+   "hasta": 49.5,
+   "texto": "tu cara",
+   "zona": "abajo"
+  },
+  {
+   "desde": 50.0,
+   "hasta": 50.0,
+   "texto": "para ver",
+   "zona": "abajo"
+  },
+  {
+   "desde": 50.5,
+   "hasta": 50.5,
+   "texto": "oscuridad",
+   "zona": "abajo"
+  },
+  {
+   "desde": 51.0,
+   "hasta": 51.0,
+   "texto": "turbia",
+   "zona": "abajo"
+  },
+  {
+   "desde": 51.5,
+   "hasta": 51.5,
+   "texto": "tus ojos",
+   "zona": "abajo"
+  },
+  {
+   "desde": 52.0,
+   "hasta": 52.0,
+   "texto": "serian",
+   "zona": "abajo"
+  },
+  {
+   "desde": 52.5,
+   "hasta": 53.0,
+   "texto": "enormes",
+   "zona": "abajo"
+  },
+  {
+   "desde": 53.5,
+   "hasta": 53.5,
+   "texto": "negros",
+   "zona": "abajo"
+  },
+  {
+   "desde": 54.0,
+   "hasta": 54.5,
+   "texto": "ysaltones",
+   "zona": "abajo"
+  },
+  {
+   "desde": 55.0,
+   "hasta": 55.0,
+   "texto": "protegidos",
+   "zona": "abajo"
+  },
+  {
+   "desde": 55.5,
+   "hasta": 55.5,
+   "texto": "poruna",
+   "zona": "abajo"
+  },
+  {
+   "desde": 56.0,
+   "hasta": 56.0,
+   "texto": "membrana",
+   "zona": "abajo"
+  },
+  {
+   "desde": 56.5,
+   "hasta": 56.5,
+   "texto": "transparente",
+   "zona": "abajo"
+  },
+  {
+   "desde": 57.0,
+   "hasta": 57.0,
+   "texto": "interna",
+   "zona": "abajo"
+  },
+  {
+   "desde": 57.5,
+   "hasta": 57.5,
+   "texto": "como",
+   "zona": "abajo"
+  },
+  {
+   "desde": 58.0,
+   "hasta": 58.0,
+   "texto": "\"goggles\"",
+   "zona": "abajo"
+  },
+  {
+   "desde": 58.5,
+   "hasta": 59.0,
+   "texto": "naturales",
+   "zona": "abajo"
+  },
+  {
+   "desde": 59.5,
+   "hasta": 60.0,
+   "texto": "un torpedo",
+   "zona": "abajo"
+  },
+  {
+   "desde": 60.5,
+   "hasta": 60.5,
+   "texto": "humano",
+   "zona": "abajo"
+  },
+  {
+   "desde": 61.0,
+   "hasta": 61.5,
+   "texto": "eficiente",
+   "zona": "abajo"
+  },
+  {
+   "desde": 62.0,
+   "hasta": 62.5,
+   "texto": "y aterrador",
+   "zona": "abajo"
+  }
+ ],
+ "primer_texto_s": 0.0,
+ "texto_gancho": "se veria | tu cuerpo | si evolucionara | para vivir | bajo el agua",
+ "palabras_texto_gancho": 11,
+ "pct_tiempo_con_texto": 100,
+ "habla": {
+  "hay_voz": true,
+  "primera_palabra_s": 0.0,
+  "palabras": 168,
+  "palabras_por_seg": 2.71,
+  "palabras_por_seg_hablando": 2.95,
+  "palabras_primeros_3s": 12,
+  "frase_primeros_3s": "¿Cómo se vería tu cuerpo si evolucionara para vivir bajo el agua?"
+ },
+ "volumen": {
+  "integrado_lufs": -12.8,
+  "por_segundo": [
+   -46.2,
+   -13.8,
+   -10.1,
+   -7.8,
+   -12.3,
+   -12.1,
+   -11.6,
+   -13.1,
+   -13.2,
+   -14.0,
+   -11.9,
+   -10.5,
+   -12.5,
+   -13.5,
+   -12.6,
+   -13.3,
+   -13.4,
+   -13.6,
+   -13.0,
+   -13.8,
+   -12.0,
+   -11.9,
+   -14.3,
+   -13.5,
+   -13.3,
+   -13.3,
+   -12.9,
+   -13.4,
+   -13.2,
+   -14.0,
+   -13.1,
+   -13.4,
+   -11.7,
+   -12.4,
+   -13.4,
+   -13.2,
+   -14.4,
+   -13.9,
+   -13.9,
+   -13.5,
+   -14.4,
+   -12.8,
+   -11.8,
+   -13.2,
+   -14.4,
+   -14.1,
+   -12.1,
+   -13.6,
+   -14.6,
+   -13.8,
+   -13.2,
+   -14.2,
+   -15.1,
+   -13.8,
+   -14.6,
+   -16.2,
+   -13.1,
+   -14.6,
+   -14.6,
+   -14.6,
+   -14.7,
+   -14.3,
+   -10.7
+  ],
+  "silencios": []
+ }
+}

@@ -1,0 +1,896 @@
+{
+ "id": "vmxyltf6x3",
+ "url": "https://vm.tiktok.com/YGWntKvEE/",
+ "tiktok_id": "7708411843236121869",
+ "titulo": "Por esto te elige a ti cada noche #perros #dachshund #pets #teckel",
+ "cuenta": "@soyundato",
+ "duracion": 56.0,
+ "ancho": 1080,
+ "alto": 1920,
+ "frames": 188,
+ "paso": 0.3,
+ "hojas": [
+  {
+   "file": "hoja-01.jpg",
+   "desde": 0.0,
+   "hasta": 4.5
+  },
+  {
+   "file": "hoja-02.jpg",
+   "desde": 4.8,
+   "hasta": 9.3
+  },
+  {
+   "file": "hoja-03.jpg",
+   "desde": 9.6,
+   "hasta": 14.1
+  },
+  {
+   "file": "hoja-04.jpg",
+   "desde": 14.4,
+   "hasta": 18.9
+  },
+  {
+   "file": "hoja-05.jpg",
+   "desde": 19.2,
+   "hasta": 23.7
+  },
+  {
+   "file": "hoja-06.jpg",
+   "desde": 24.0,
+   "hasta": 28.5
+  },
+  {
+   "file": "hoja-07.jpg",
+   "desde": 28.8,
+   "hasta": 33.3
+  },
+  {
+   "file": "hoja-08.jpg",
+   "desde": 33.6,
+   "hasta": 38.1
+  },
+  {
+   "file": "hoja-09.jpg",
+   "desde": 38.4,
+   "hasta": 42.9
+  },
+  {
+   "file": "hoja-10.jpg",
+   "desde": 43.2,
+   "hasta": 47.7
+  },
+  {
+   "file": "hoja-11.jpg",
+   "desde": 48.0,
+   "hasta": 52.5
+  },
+  {
+   "file": "hoja-12.jpg",
+   "desde": 52.8,
+   "hasta": 56.1
+  }
+ ],
+ "portada": "portada.jpg",
+ "medidas": {
+  "cortes": [
+   5.8,
+   12.58,
+   13.68,
+   30.3,
+   34.13,
+   37.58,
+   44.48
+  ],
+  "n_cortes": 7,
+  "primer_corte_s": 5.8,
+  "cortes_por_10s": 1.25,
+  "plano_medio_s": 7.0,
+  "plano_mas_largo_s": 16.62,
+  "texto_pantalla": [
+   {
+    "desde": 0.0,
+    "hasta": 0.0,
+    "texto": "Tu perro",
+    "zona": "arriba"
+   },
+   {
+    "desde": 0.5,
+    "hasta": 0.5,
+    "texto": "podria",
+    "zona": "arriba"
+   },
+   {
+    "desde": 1.0,
+    "hasta": 1.0,
+    "texto": "en",
+    "zona": "arriba"
+   },
+   {
+    "desde": 1.5,
+    "hasta": 1.5,
+    "texto": "en cualquier / SOFA",
+    "zona": "arriba"
+   },
+   {
+    "desde": 2.0,
+    "hasta": 2.0,
+    "texto": "de / SOFA / ALFOMBRA",
+    "zona": "centro"
+   },
+   {
+    "desde": 2.5,
+    "hasta": 2.5,
+    "texto": "de la casa, / SOFA / SU CAMITA / ALFOMBRA",
+    "zona": "centro"
+   },
+   {
+    "desde": 3.0,
+    "hasta": 3.0,
+    "texto": "aun / SOFA / SU CAMITA / ALFOMBRA",
+    "zona": "centro"
+   },
+   {
+    "desde": 3.5,
+    "hasta": 3.5,
+    "texto": "y aun asi,",
+    "zona": "arriba"
+   },
+   {
+    "desde": 4.0,
+    "hasta": 4.0,
+    "texto": "cada noche,",
+    "zona": "arriba"
+   },
+   {
+    "desde": 4.5,
+    "hasta": 4.5,
+    "texto": "te / 23:02",
+    "zona": "arriba"
+   },
+   {
+    "desde": 5.0,
+    "hasta": 5.0,
+    "texto": "23:02",
+    "zona": "centro"
+   },
+   {
+    "desde": 5.5,
+    "hasta": 5.5,
+    "texto": "ti. / 23:02",
+    "zona": "arriba"
+   },
+   {
+    "desde": 6.0,
+    "hasta": 6.0,
+    "texto": "No es",
+    "zona": "arriba"
+   },
+   {
+    "desde": 6.5,
+    "hasta": 6.5,
+    "texto": "la cama.",
+    "zona": "arriba"
+   },
+   {
+    "desde": 7.5,
+    "hasta": 7.5,
+    "texto": "Dormido,",
+    "zona": "arriba"
+   },
+   {
+    "desde": 8.0,
+    "hasta": 8.0,
+    "texto": "un perro",
+    "zona": "arriba"
+   },
+   {
+    "desde": 8.5,
+    "hasta": 9.0,
+    "texto": "indefenso,",
+    "zona": "arriba"
+   },
+   {
+    "desde": 9.5,
+    "hasta": 9.5,
+    "texto": "ypara",
+    "zona": "arriba"
+   },
+   {
+    "desde": 10.0,
+    "hasta": 10.0,
+    "texto": "los",
+    "zona": "arriba"
+   },
+   {
+    "desde": 10.5,
+    "hasta": 10.5,
+    "texto": "23:20",
+    "zona": "centro"
+   },
+   {
+    "desde": 11.0,
+    "hasta": 11.0,
+    "texto": "busca a quien / 23:20",
+    "zona": "centro"
+   },
+   {
+    "desde": 11.5,
+    "hasta": 11.5,
+    "texto": "mas lo / 3:20",
+    "zona": "centro"
+   },
+   {
+    "desde": 12.0,
+    "hasta": 12.0,
+    "texto": "mas lo protege. / :20",
+    "zona": "centro"
+   },
+   {
+    "desde": 12.5,
+    "hasta": 12.5,
+    "texto": "Pero",
+    "zona": "arriba"
+   },
+   {
+    "desde": 13.5,
+    "hasta": 13.5,
+    "texto": "23:58",
+    "zona": "centro"
+   },
+   {
+    "desde": 14.0,
+    "hasta": 14.0,
+    "texto": "cuando / 23:58",
+    "zona": "centro"
+   },
+   {
+    "desde": 14.5,
+    "hasta": 14.5,
+    "texto": "cuando tu / 23:58",
+    "zona": "centro"
+   },
+   {
+    "desde": 15.0,
+    "hasta": 15.5,
+    "texto": "te dormiste.",
+    "zona": "arriba"
+   },
+   {
+    "desde": 16.0,
+    "hasta": 16.0,
+    "texto": "Durante la / BEAFESTAKES EN #SA BO",
+    "zona": "centro"
+   },
+   {
+    "desde": 16.5,
+    "hasta": 16.5,
+    "texto": "DESPERTARES ENUNA NOCHE / 23:00 8horas 07:00",
+    "zona": "abajo"
+   },
+   {
+    "desde": 17.0,
+    "hasta": 17.0,
+    "texto": "tu perro se / DESPERTARES EN UNA NOCHE / 23:00 8horas 07:00",
+    "zona": "centro"
+   },
+   {
+    "desde": 17.5,
+    "hasta": 17.5,
+    "texto": "despierta / DESPERTARES ENUNANOCHE / 23:00 8horas 07:00 / FUENTE / AdamsyJohnson 1993·23 despertaresen 8h",
+    "zona": "centro"
+   },
+   {
+    "desde": 18.0,
+    "hasta": 18.0,
+    "texto": "mas de / DESPERTARES EN UNANOCHE 11 / 23:00 8horas 07:00 / FUENTE / AdamsyJohnson 1993·23 despertares en 8h",
+    "zona": "centro"
+   },
+   {
+    "desde": 18.5,
+    "hasta": 18.5,
+    "texto": "DESPERTARES EN UNA NOCHE 19 / 23:00 8horas 07:00 / FUENTE / AdamsyJohnson 1993·23 despertares en 8h",
+    "zona": "abajo"
+   },
+   {
+    "desde": 19.0,
+    "hasta": 19.0,
+    "texto": "veces. / DESPERTARES ENUNANOCHE +20 / 23:00 8horas 07:00 / FUENTE / AdamsyJohnson 1993·23 despertaresen 8h",
+    "zona": "centro"
+   },
+   {
+    "desde": 19.5,
+    "hasta": 19.5,
+    "texto": "Abre los",
+    "zona": "arriba"
+   },
+   {
+    "desde": 20.0,
+    "hasta": 20.0,
+    "texto": "Abre los ojos,",
+    "zona": "arriba"
+   },
+   {
+    "desde": 20.5,
+    "hasta": 20.5,
+    "texto": "levanta",
+    "zona": "arriba"
+   },
+   {
+    "desde": 21.0,
+    "hasta": 21.0,
+    "texto": "levanta la cabeza,",
+    "zona": "arriba"
+   },
+   {
+    "desde": 22.0,
+    "hasta": 22.5,
+    "texto": "te oye respirar / TU RESPIRACION",
+    "zona": "arriba"
+   },
+   {
+    "desde": 23.0,
+    "hasta": 23.0,
+    "texto": "y vuelve / TU RESPIRACION",
+    "zona": "arriba"
+   },
+   {
+    "desde": 23.5,
+    "hasta": 23.5,
+    "texto": "dormirse / TU RESPIRACION",
+    "zona": "arriba"
+   },
+   {
+    "desde": 24.0,
+    "hasta": 24.5,
+    "texto": "tranquilo.",
+    "zona": "arriba"
+   },
+   {
+    "desde": 25.0,
+    "hasta": 25.0,
+    "texto": "Por eso",
+    "zona": "arriba"
+   },
+   {
+    "desde": 25.5,
+    "hasta": 25.5,
+    "texto": "a tus",
+    "zona": "arriba"
+   },
+   {
+    "desde": 26.0,
+    "hasta": 26.0,
+    "texto": "a tus piernas / TUS PIERNAS",
+    "zona": "centro"
+   },
+   {
+    "desde": 26.5,
+    "hasta": 26.5,
+    "texto": "O a tu espalda. / TU ESPALDA / TUS PIERNAS",
+    "zona": "centro"
+   },
+   {
+    "desde": 27.0,
+    "hasta": 27.0,
+    "texto": "oatu espalda. / TU ESPALDA / TUS PIERNAS",
+    "zona": "centro"
+   },
+   {
+    "desde": 27.5,
+    "hasta": 27.5,
+    "texto": "Asi nota / TUESPALDA / TUS PIERNAS / CONTACTO CONTIGO",
+    "zona": "centro"
+   },
+   {
+    "desde": 28.0,
+    "hasta": 28.0,
+    "texto": "hasta el / TUESPALDA / TUS PIERNAS / CONTACTO CONTIGO",
+    "zona": "centro"
+   },
+   {
+    "desde": 28.5,
+    "hasta": 28.5,
+    "texto": "pequeno / TU ESPALDA / TUS PIERNAS / CONTACTO CONTIGO",
+    "zona": "centro"
+   },
+   {
+    "desde": 29.0,
+    "hasta": 29.0,
+    "texto": "de tus / TU ESPALDA / TUS PIERNAS / CONTACTO CONTIGO",
+    "zona": "centro"
+   },
+   {
+    "desde": 29.5,
+    "hasta": 29.5,
+    "texto": "de tus movimientos. / TU ESPALDA / TUS PIERNAS / CONTACTO CONTIGO",
+    "zona": "centro"
+   },
+   {
+    "desde": 30.0,
+    "hasta": 30.0,
+    "texto": "de tus movimientos.",
+    "zona": "arriba"
+   },
+   {
+    "desde": 30.5,
+    "hasta": 30.5,
+    "texto": "unos cientificos / PROC.R.SOC. 2017 / Kis et al. / 16 perros durmiendo con electrodos",
+    "zona": "centro"
+   },
+   {
+    "desde": 31.0,
+    "hasta": 31.0,
+    "texto": "unos cientificos / PROC.R.SOC.B 2017 / Kis et al. / 16 perros durmiendo con electrodos",
+    "zona": "centro"
+   },
+   {
+    "desde": 31.5,
+    "hasta": 31.5,
+    "texto": "descubrieron / PROC.R.SOC.B 2017 / Kis et al. / 16 perros durmiendo con electrodos",
+    "zona": "centro"
+   },
+   {
+    "desde": 32.0,
+    "hasta": 32.0,
+    "texto": "PROC.R.SOC.B 2017 / Kis et al. / 16 perros durmiendo con electrodos",
+    "zona": "abajo"
+   },
+   {
+    "desde": 32.5,
+    "hasta": 32.5,
+    "texto": "quevaa / PROC.R.SOC.B 2017 / Kis et al. / Antes de dormir: caricias y juego, o rechazo",
+    "zona": "centro"
+   },
+   {
+    "desde": 33.0,
+    "hasta": 33.0,
+    "texto": "ELECTRODOS / PROC.R.SOC.B 2017 / Kis et al. / Antes de dormir: caricias y juego, o rechazo",
+    "zona": "centro"
+   },
+   {
+    "desde": 33.5,
+    "hasta": 33.5,
+    "texto": "tus noches. / ELECTRODOS / PROC.R.SOC.B 2017 / Kis et al. / Antes de dormir: caricias y juego, o rechazo",
+    "zona": "centro"
+   },
+   {
+    "desde": 34.0,
+    "hasta": 34.0,
+    "texto": "Como",
+    "zona": "arriba"
+   },
+   {
+    "desde": 34.5,
+    "hasta": 34.5,
+    "texto": "Como lo tratas",
+    "zona": "arriba"
+   },
+   {
+    "desde": 35.0,
+    "hasta": 35.0,
+    "texto": "antes",
+    "zona": "arriba"
+   },
+   {
+    "desde": 35.5,
+    "hasta": 35.5,
+    "texto": "antes de dormir / ACTIVIDAD DEL CEREBRO / Despierto Sueno profundo",
+    "zona": "centro"
+   },
+   {
+    "desde": 36.0,
+    "hasta": 36.0,
+    "texto": "cambia / ACTIVIDAD DEL CEREBRO / Despierto Sueno profundo",
+    "zona": "centro"
+   },
+   {
+    "desde": 36.5,
+    "hasta": 36.5,
+    "texto": "como / ACTIVIDAD DEL CEREBRO / Despierto Sueno profundo",
+    "zona": "centro"
+   },
+   {
+    "desde": 37.0,
+    "hasta": 37.0,
+    "texto": "como|duerme. / ACTIVIDAD DEL CEREBRO / Despierto Sueno profundo",
+    "zona": "centro"
+   },
+   {
+    "desde": 37.5,
+    "hasta": 37.5,
+    "texto": "Los",
+    "zona": "arriba"
+   },
+   {
+    "desde": 38.5,
+    "hasta": 39.0,
+    "texto": "MINUTOS DE SUENO PROFUNDO / Cariciasy juego Rechazo / FUENTE / Kis et al.2017.Proceedings of the Royal Society B",
+    "zona": "abajo"
+   },
+   {
+    "desde": 39.5,
+    "hasta": 39.5,
+    "texto": "juego / MINUTOS DE SUENO PROFUNDO / Cariciasy juego Rechazo / FUENTE / Kis et al.2017.Proceedings of the Royal Society B",
+    "zona": "centro"
+   },
+   {
+    "desde": 40.0,
+    "hasta": 40.0,
+    "texto": "tuvieron unos / MINUTOS DE SUENO PROFUNDO / Cariciasy juego Rechazo / FUENTE / Kis et al.2017.Proceedings of the Royal Society B",
+    "zona": "centro"
+   },
+   {
+    "desde": 40.5,
+    "hasta": 40.5,
+    "texto": "20 / MINUTOS DE SUENO PROFUNDO / Cariciasy juego Rechazo / FUENTE / Kis et al.2017.Proceedings of the Royal Society B",
+    "zona": "centro"
+   },
+   {
+    "desde": 41.0,
+    "hasta": 41.0,
+    "texto": "20 minutos / MINUTOS DE SUENO PROFUNDO / +9 min / Caricias y juego Rechazo / FUENTE / Kis et al.2017.Proceedings of the Royal Society B",
+    "zona": "centro"
+   },
+   {
+    "desde": 41.5,
+    "hasta": 41.5,
+    "texto": "de / MINUTOS DE SUENO PROFUNDO / +18 min / Caricias y juego Rechazo / FUENTE / Kis et al.2017.Proceedings of the Royal Society B",
+    "zona": "centro"
+   },
+   {
+    "desde": 42.0,
+    "hasta": 42.0,
+    "texto": "de sueno profundo / MINUTOS DE SUENO PROFUNDO / +20 min / Caricias y juego Rechazo / FUENTE / Kis et al.2017.Proceedings of the Royal Society B",
+    "zona": "centro"
+   },
+   {
+    "desde": 42.5,
+    "hasta": 42.5,
+    "texto": "que / MINUTOS DE SUENO PROFUNDO / +20 min / Caricias y juego Rechazo / FUENTE / Kis et al.2017.Proceedings of the Royal Society B",
+    "zona": "centro"
+   },
+   {
+    "desde": 43.0,
+    "hasta": 43.0,
+    "texto": "se sintieron / MINUTOS DE SUENO PROFUNDO / +20 min / Caricias y juego Rechazo / FUENTE / Kis et al.2017.Proceedings of the Royal Society B",
+    "zona": "centro"
+   },
+   {
+    "desde": 43.5,
+    "hasta": 44.0,
+    "texto": "rechazados. / MINUTOS DE SUENO PROFUNDO / +20 min / Caricias y juego Rechazo / FUENTE / Kis et al.2017.Proceedings of the Royal Society B",
+    "zona": "centro"
+   },
+   {
+    "desde": 44.5,
+    "hasta": 44.5,
+    "texto": "Asi / 22:58",
+    "zona": "centro"
+   },
+   {
+    "desde": 45.0,
+    "hasta": 45.5,
+    "texto": "Asi que esta noche, / 22:58",
+    "zona": "centro"
+   },
+   {
+    "desde": 46.0,
+    "hasta": 46.0,
+    "texto": "antes de apagar / 22:58",
+    "zona": "centro"
+   },
+   {
+    "desde": 46.5,
+    "hasta": 46.5,
+    "texto": "la luz, / 22:58",
+    "zona": "centro"
+   },
+   {
+    "desde": 47.0,
+    "hasta": 47.0,
+    "texto": "dale / 22:58",
+    "zona": "centro"
+   },
+   {
+    "desde": 47.5,
+    "hasta": 47.5,
+    "texto": "dale una caricia / 22:58",
+    "zona": "centro"
+   },
+   {
+    "desde": 48.0,
+    "hasta": 48.0,
+    "texto": "mas.",
+    "zona": "arriba"
+   },
+   {
+    "desde": 48.5,
+    "hasta": 48.5,
+    "texto": "Porque",
+    "zona": "arriba"
+   },
+   {
+    "desde": 49.0,
+    "hasta": 49.0,
+    "texto": "Porque mientras",
+    "zona": "arriba"
+   },
+   {
+    "desde": 49.5,
+    "hasta": 49.5,
+    "texto": "tu duermes,",
+    "zona": "arriba"
+   },
+   {
+    "desde": 50.5,
+    "hasta": 50.5,
+    "texto": "él se despierta",
+    "zona": "arriba"
+   },
+   {
+    "desde": 51.0,
+    "hasta": 51.0,
+    "texto": "para",
+    "zona": "arriba"
+   },
+   {
+    "desde": 51.5,
+    "hasta": 51.5,
+    "texto": "para comprobar",
+    "zona": "arriba"
+   },
+   {
+    "desde": 52.0,
+    "hasta": 52.0,
+    "texto": "que",
+    "zona": "arriba"
+   },
+   {
+    "desde": 52.5,
+    "hasta": 52.5,
+    "texto": "que sigues ahi.",
+    "zona": "arriba"
+   },
+   {
+    "desde": 53.0,
+    "hasta": 53.0,
+    "texto": "Sigueme / NN Un Dato Seguir / DATO undato",
+    "zona": "arriba"
+   },
+   {
+    "desde": 53.5,
+    "hasta": 53.5,
+    "texto": "UN Un Dato Siguiendo / DATO undato",
+    "zona": "centro"
+   },
+   {
+    "desde": 54.0,
+    "hasta": 54.0,
+    "texto": "cuentame: / UN Un Dato Siguiendo / DATO undato",
+    "zona": "arriba"
+   },
+   {
+    "desde": 54.5,
+    "hasta": 54.5,
+    "texto": "idonde / UN Un Dato Siguiendo / DATO undato",
+    "zona": "arriba"
+   },
+   {
+    "desde": 55.0,
+    "hasta": 55.0,
+    "texto": "el tuyo? / UN Un Dato Siguiendo / DATO undato",
+    "zona": "arriba"
+   },
+   {
+    "desde": 55.5,
+    "hasta": 56.0,
+    "texto": "tuyo? / UN Un Dato Siguiendo / DATO undato",
+    "zona": "arriba"
+   }
+  ],
+  "primer_texto_s": 0.0,
+  "texto_gancho": "Tu perro | podria | en | en cualquier / SOFA | de / SOFA / ALFOMBRA | de la casa, / SOFA / SU CAMITA / ALFOMBRA",
+  "palabras_texto_gancho": 17,
+  "pct_tiempo_con_texto": 96,
+  "habla": {
+   "hay_voz": true,
+   "primera_palabra_s": 0.0,
+   "palabras": 168,
+   "palabras_por_seg": 3.0,
+   "palabras_por_seg_hablando": 3.6,
+   "palabras_primeros_3s": 10,
+   "frase_primeros_3s": "Tu perro podría dormir en cualquier rincón de la casa."
+  },
+  "volumen": {
+   "integrado_lufs": -17.7,
+   "por_segundo": [
+    -47.5,
+    -16.8,
+    -18.0,
+    -17.7,
+    -18.2,
+    -18.3,
+    -18.8,
+    -21.9,
+    -18.4,
+    -20.5,
+    -17.7,
+    -19.2,
+    -21.9,
+    -16.6,
+    -18.8,
+    -22.1,
+    -16.5,
+    -18.2,
+    -17.9,
+    -19.4,
+    -18.1,
+    -18.3,
+    -18.4,
+    -19.9,
+    -23.9,
+    -16.0,
+    -17.6,
+    -19.0,
+    -18.6,
+    -18.5,
+    -19.4,
+    -16.9,
+    -17.2,
+    -17.7,
+    -19.6,
+    -16.7,
+    -17.7,
+    -20.2,
+    -16.7,
+    -16.3,
+    -17.6,
+    -17.0,
+    -18.2,
+    -17.8,
+    -19.4,
+    -18.4,
+    -17.6,
+    -21.0,
+    -19.1,
+    -17.8,
+    -18.4,
+    -19.5,
+    -17.7,
+    -16.5,
+    -18.9,
+    -21.5,
+    -39.9
+   ],
+   "silencios": []
+  }
+ },
+ "m": {
+  "vistas": 3900000,
+  "likes": 435000,
+  "coment": 1424,
+  "compart": 112100,
+  "guard": 27006
+ },
+ "audio": {
+  "url": "https://vm.tiktok.com/YGWntKvEE/",
+  "idioma": "es",
+  "modelo": "small",
+  "texto": "Tu perro podría dormir en cualquier rincón de la casa. Y aún así, cada noche te elige a ti. No es por la cama. Dormido, un perro está indefenso. Y para cerrar los ojos, busca a quien más lo protege. Pero lo más bonito pasa cuando tú ya te dormiste. Durante la noche, tu perro se despierta más de 20 veces. Abre los ojos, levanta la cabeza, te oye respirar y vuelve a dormirse tranquilo. Por eso se pega a tus piernas o a tu espalda. Así nota hasta el más pequeño de tus movimientos. Y unos científicos descubrieron algo que va a cambiar tus noches. Cómo lo tratas antes de dormir, cambia cómo duerme. Los perros que recibieron caricias y juego tuvieron unos 20 minutos más de sueño profundo que los que se sintieron rechazados. Así que esta noche, antes de apagar la luz, dale una caricia más. Porque mientras tú duermes, él se despierta para comprobar que sigues ahí. Sígueme y cuéntame, ¿dónde duerme el tuyo?",
+  "segmentos": [
+   {
+    "inicio": 0.0,
+    "fin": 2.8,
+    "texto": "Tu perro podría dormir en cualquier rincón de la casa."
+   },
+   {
+    "inicio": 3.1,
+    "fin": 5.5,
+    "texto": "Y aún así, cada noche te elige a ti."
+   },
+   {
+    "inicio": 6.0,
+    "fin": 6.8,
+    "texto": "No es por la cama."
+   },
+   {
+    "inicio": 7.3,
+    "fin": 9.2,
+    "texto": "Dormido, un perro está indefenso."
+   },
+   {
+    "inicio": 9.5,
+    "fin": 12.4,
+    "texto": "Y para cerrar los ojos, busca a quien más lo protege."
+   },
+   {
+    "inicio": 12.8,
+    "fin": 15.5,
+    "texto": "Pero lo más bonito pasa cuando tú ya te dormiste."
+   },
+   {
+    "inicio": 15.9,
+    "fin": 19.2,
+    "texto": "Durante la noche, tu perro se despierta más de 20 veces."
+   },
+   {
+    "inicio": 19.6,
+    "fin": 23.1,
+    "texto": "Abre los ojos, levanta la cabeza, te oye respirar y"
+   },
+   {
+    "inicio": 23.1,
+    "fin": 24.6,
+    "texto": "vuelve a dormirse tranquilo."
+   },
+   {
+    "inicio": 24.9,
+    "fin": 27.1,
+    "texto": "Por eso se pega a tus piernas o a tu espalda."
+   },
+   {
+    "inicio": 27.1,
+    "fin": 30.0,
+    "texto": "Así nota hasta el más pequeño de tus movimientos."
+   },
+   {
+    "inicio": 30.4,
+    "fin": 33.5,
+    "texto": "Y unos científicos descubrieron algo que va a cambiar tus"
+   },
+   {
+    "inicio": 33.5,
+    "fin": 33.9,
+    "texto": "noches."
+   },
+   {
+    "inicio": 34.3,
+    "fin": 37.4,
+    "texto": "Cómo lo tratas antes de dormir, cambia cómo duerme."
+   },
+   {
+    "inicio": 37.8,
+    "fin": 40.8,
+    "texto": "Los perros que recibieron caricias y juego tuvieron unos 20"
+   },
+   {
+    "inicio": 40.8,
+    "fin": 43.6,
+    "texto": "minutos más de sueño profundo que los que se sintieron"
+   },
+   {
+    "inicio": 43.6,
+    "fin": 44.3,
+    "texto": "rechazados."
+   },
+   {
+    "inicio": 44.6,
+    "fin": 47.0,
+    "texto": "Así que esta noche, antes de apagar la luz,"
+   },
+   {
+    "inicio": 47.3,
+    "fin": 48.4,
+    "texto": "dale una caricia más."
+   },
+   {
+    "inicio": 48.8,
+    "fin": 51.4,
+    "texto": "Porque mientras tú duermes, él se despierta para"
+   },
+   {
+    "inicio": 51.4,
+    "fin": 52.9,
+    "texto": "comprobar que sigues ahí."
+   },
+   {
+    "inicio": 53.3,
+    "fin": 55.6,
+    "texto": "Sígueme y cuéntame, ¿dónde duerme el tuyo?"
+   }
+  ],
+  "descripcion": "Por esto te elige a ti cada noche #perros #dachshund #pets #teckel",
+  "musica": "original sound - Un Dato – Un Dato"
+ }
+}

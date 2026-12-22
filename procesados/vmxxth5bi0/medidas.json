@@ -1,0 +1,836 @@
+{
+ "cortes": [
+  22.77,
+  25.73,
+  37.23,
+  50.3,
+  58.3
+ ],
+ "n_cortes": 5,
+ "primer_corte_s": 22.77,
+ "cortes_por_10s": 0.68,
+ "plano_medio_s": 12.33,
+ "plano_mas_largo_s": 22.77,
+ "texto_pantalla": [
+  {
+   "desde": 0.0,
+   "hasta": 0.0,
+   "texto": "Datos Curiosos / Desde ahora, tu / ESPIRAR AUT",
+   "zona": "centro"
+  },
+  {
+   "desde": 0.5,
+   "hasta": 0.5,
+   "texto": "Datos Curiosos / RESPIRAR AUTO / Desde ahora, tu / LENGUA",
+   "zona": "centro"
+  },
+  {
+   "desde": 1.0,
+   "hasta": 1.5,
+   "texto": "Datos Curiosos / RESPIRAR AUTO / respiracion es / LENGUA / TRAGAR",
+   "zona": "centro"
+  },
+  {
+   "desde": 2.0,
+   "hasta": 2.0,
+   "texto": "Datos Curiosos / RESPIRAR AUTO / respiraci6n es / LENGUA / TRAGAR",
+   "zona": "centro"
+  },
+  {
+   "desde": 2.5,
+   "hasta": 2.5,
+   "texto": "Datos Curiosos / RESPIRAR MANUAL / PARPAD manual. / LENGUA / TRAGAR",
+   "zona": "centro"
+  },
+  {
+   "desde": 3.0,
+   "hasta": 4.0,
+   "texto": "Datos Curiosos / RESPIRAR MANUAL / Si:ahora tienes / LENGUA / TRAGAR",
+   "zona": "centro"
+  },
+  {
+   "desde": 4.5,
+   "hasta": 4.5,
+   "texto": "Datos Curiosos / RESPIRAR MANUAL / que decidir cuando / LENGUA / TRAGAR",
+   "zona": "centro"
+  },
+  {
+   "desde": 5.0,
+   "hasta": 5.0,
+   "texto": "Datos Curiosos / RESPIRAR MANUAL / que decidir cuando / TRAGAR",
+   "zona": "centro"
+  },
+  {
+   "desde": 5.5,
+   "hasta": 5.5,
+   "texto": "Datos Curiosos / RESPIRAR MANUAL / tomar aire, y / LENGUA / TRAGAR",
+   "zona": "abajo"
+  },
+  {
+   "desde": 6.0,
+   "hasta": 6.0,
+   "texto": "Datos Curiosos / RESPIRAR MANUAL / tomar aire, y / LENGUA / TRAGAR AUTO",
+   "zona": "abajo"
+  },
+  {
+   "desde": 6.5,
+   "hasta": 6.5,
+   "texto": "Datos Curiosos / RESPIRAR MANUAL / cuando soltarlo. / LENGUA / TRAGAR",
+   "zona": "abajo"
+  },
+  {
+   "desde": 7.0,
+   "hasta": 7.5,
+   "texto": "Datos Curiosos / RESPIRAR MANUAL / cuando soltarlo. / LENGUA / TRAGAR AUTO",
+   "zona": "abajo"
+  },
+  {
+   "desde": 8.0,
+   "hasta": 8.5,
+   "texto": "Datos Curiosos / Esto pasa porque",
+   "zona": "centro"
+  },
+  {
+   "desde": 9.0,
+   "hasta": 9.5,
+   "texto": "Datos Curiosos / tu respiraci6n",
+   "zona": "centro"
+  },
+  {
+   "desde": 10.0,
+   "hasta": 10.0,
+   "texto": "Datos Curiosos / tiene dos pilotos.",
+   "zona": "centro"
+  },
+  {
+   "desde": 10.5,
+   "hasta": 11.0,
+   "texto": "Datos Curiosos / MANUAL / AUTO / tiene dospilotos.",
+   "zona": "centro"
+  },
+  {
+   "desde": 11.5,
+   "hasta": 11.5,
+   "texto": "Datos Curiosos / MANUAL / AUTO / Uno esta aqui",
+   "zona": "centro"
+  },
+  {
+   "desde": 12.0,
+   "hasta": 12.0,
+   "texto": "MANUAL Datos Curiosos / AUTO / Uno esta aqui",
+   "zona": "centro"
+  },
+  {
+   "desde": 12.5,
+   "hasta": 12.5,
+   "texto": "NUAL / Datos Curiosos / JTO / abajo, en el",
+   "zona": "centro"
+  },
+  {
+   "desde": 13.0,
+   "hasta": 13.0,
+   "texto": "NUAL / Datos Curiosos / ITO / abajo, en el",
+   "zona": "centro"
+  },
+  {
+   "desde": 13.5,
+   "hasta": 14.0,
+   "texto": "NUAL / Datos Curiosos / TO / tronco del cerebro,",
+   "zona": "centro"
+  },
+  {
+   "desde": 14.5,
+   "hasta": 14.5,
+   "texto": "NUAL / Datos Curiosos / JTO / y respira por",
+   "zona": "centro"
+  },
+  {
+   "desde": 15.0,
+   "hasta": 15.0,
+   "texto": "MANUAL Datos Curiosos / AUTO / y respira por",
+   "zona": "centro"
+  },
+  {
+   "desde": 15.5,
+   "hasta": 15.5,
+   "texto": "Datos Curiosos / MANUAL / AUTO / ti todoel",
+   "zona": "centro"
+  },
+  {
+   "desde": 16.0,
+   "hasta": 16.5,
+   "texto": "Datos Curiosos / MANUAL / AUTO / dia, aunque",
+   "zona": "centro"
+  },
+  {
+   "desde": 17.0,
+   "hasta": 17.5,
+   "texto": "Datos Curiosos / MANUAL / AUTO / duermas.",
+   "zona": "centro"
+  },
+  {
+   "desde": 18.0,
+   "hasta": 18.0,
+   "texto": "Datos Curiosos / MANUAL / AUTO / Elotroesta",
+   "zona": "centro"
+  },
+  {
+   "desde": 18.5,
+   "hasta": 18.5,
+   "texto": "Datos Curiosos / IANUAL / AUTO / El otro esta",
+   "zona": "centro"
+  },
+  {
+   "desde": 19.0,
+   "hasta": 19.5,
+   "texto": "Datos Curiosos / NUAL / arriba, y toma / JTO",
+   "zona": "centro"
+  },
+  {
+   "desde": 20.0,
+   "hasta": 20.0,
+   "texto": "Datos Curiosos / NUAL / el control apenas / JTO",
+   "zona": "centro"
+  },
+  {
+   "desde": 20.5,
+   "hasta": 20.5,
+   "texto": "Datos Curiosos / MANUAL / AUTO / el control apenas",
+   "zona": "centro"
+  },
+  {
+   "desde": 21.0,
+   "hasta": 21.5,
+   "texto": "Datos Curiosos / MANUAL / AUTO / piensas en tu",
+   "zona": "centro"
+  },
+  {
+   "desde": 22.0,
+   "hasta": 22.0,
+   "texto": "Datos Curiosos / MANUAL / AUTO / aire.",
+   "zona": "centro"
+  },
+  {
+   "desde": 22.5,
+   "hasta": 22.5,
+   "texto": "Datos Curiosos / MANUAL / AUTO / Ynoes",
+   "zona": "centro"
+  },
+  {
+   "desde": 23.0,
+   "hasta": 23.0,
+   "texto": "Datos Curiosos / RESPIRAR MANUAL / PARPADEAR / lo unico que / LENGUA / TRAGAR",
+   "zona": "centro"
+  },
+  {
+   "desde": 23.5,
+   "hasta": 23.5,
+   "texto": "Datos Curiosos / RESPIRAR MANUAL / RPADE MANUAD / lo unico que",
+   "zona": "centro"
+  },
+  {
+   "desde": 24.0,
+   "hasta": 24.0,
+   "texto": "Datos Curiosos / RESPIRAR MANUAL / PARPADEAR AUTO / LENGUA AUTO / tu cuerpo hace",
+   "zona": "centro"
+  },
+  {
+   "desde": 24.5,
+   "hasta": 25.0,
+   "texto": "Datos Curiosos / RESPIRAR MANUAL / PARPADEAR AUTO / LENGUA AUTO / TRAGAR AUTO / ROPA AUTO / en automatico.",
+   "zona": "centro"
+  },
+  {
+   "desde": 25.5,
+   "hasta": 26.5,
+   "texto": "Datos Curiosos / Tus ojos parpadean",
+   "zona": "centro"
+  },
+  {
+   "desde": 27.0,
+   "hasta": 27.5,
+   "texto": "Datos Curiosos / unas quince veces",
+   "zona": "centro"
+  },
+  {
+   "desde": 28.0,
+   "hasta": 28.5,
+   "texto": "Datos Curiosos / por minuto.",
+   "zona": "centro"
+  },
+  {
+   "desde": 29.0,
+   "hasta": 29.0,
+   "texto": "23 / Datos Curiosos / Cada vezte",
+   "zona": "centro"
+  },
+  {
+   "desde": 29.5,
+   "hasta": 30.0,
+   "texto": "Datos Curiosos / quedas a oscuras",
+   "zona": "centro"
+  },
+  {
+   "desde": 30.5,
+   "hasta": 31.0,
+   "texto": "Datos Curiosos / un instante, y",
+   "zona": "centro"
+  },
+  {
+   "desde": 31.5,
+   "hasta": 32.0,
+   "texto": "Datos Curiosos / tu cerebro borra",
+   "zona": "centro"
+  },
+  {
+   "desde": 32.5,
+   "hasta": 33.0,
+   "texto": "Datos Curiosos / ese apagon para",
+   "zona": "centro"
+  },
+  {
+   "desde": 33.5,
+   "hasta": 33.5,
+   "texto": "Datos Curiosos / que no lo",
+   "zona": "centro"
+  },
+  {
+   "desde": 34.0,
+   "hasta": 34.0,
+   "texto": "Datos Curiosos / veas.",
+   "zona": "centro"
+  },
+  {
+   "desde": 34.5,
+   "hasta": 34.5,
+   "texto": "Datos Curiosos / Ahora vas a",
+   "zona": "centro"
+  },
+  {
+   "desde": 35.0,
+   "hasta": 35.0,
+   "texto": "DatosCuriosos / Ahoravasa",
+   "zona": "centro"
+  },
+  {
+   "desde": 35.5,
+   "hasta": 35.5,
+   "texto": "DatosCuriosos / notar cada",
+   "zona": "centro"
+  },
+  {
+   "desde": 36.0,
+   "hasta": 36.5,
+   "texto": "DatosCuriosos / parpadeo.",
+   "zona": "centro"
+  },
+  {
+   "desde": 37.0,
+   "hasta": 37.0,
+   "texto": "Datos Curiosos / Y tu lengua?",
+   "zona": "centro"
+  },
+  {
+   "desde": 37.5,
+   "hasta": 37.5,
+   "texto": "Datos Curiosos / Ytu lengua?",
+   "zona": "centro"
+  },
+  {
+   "desde": 38.0,
+   "hasta": 38.5,
+   "texto": "Datos Curiosos / Donde esta ahora",
+   "zona": "centro"
+  },
+  {
+   "desde": 39.0,
+   "hasta": 39.5,
+   "texto": "Datos Curiosos / mismo?",
+   "zona": "centro"
+  },
+  {
+   "desde": 40.0,
+   "hasta": 40.0,
+   "texto": "Datos Curiosos / Seguro la sientes",
+   "zona": "centro"
+  },
+  {
+   "desde": 40.5,
+   "hasta": 41.5,
+   "texto": "Datos Curiosos / pegada arriba, y",
+   "zona": "centro"
+  },
+  {
+   "desde": 42.0,
+   "hasta": 42.0,
+   "texto": "Datos Curiosos / no sabes que",
+   "zona": "centro"
+  },
+  {
+   "desde": 42.5,
+   "hasta": 43.0,
+   "texto": "Datos Curiosos / hacer con ella.",
+   "zona": "centro"
+  },
+  {
+   "desde": 43.5,
+   "hasta": 44.5,
+   "texto": "Datos Curiosos / Tragas saliva casi",
+   "zona": "centro"
+  },
+  {
+   "desde": 45.0,
+   "hasta": 45.0,
+   "texto": "Datos Curiosos / una vez por",
+   "zona": "centro"
+  },
+  {
+   "desde": 45.5,
+   "hasta": 45.5,
+   "texto": "Datos Curiosos / minuto, sin",
+   "zona": "centro"
+  },
+  {
+   "desde": 46.0,
+   "hasta": 46.0,
+   "texto": "Datos Curiosos / minuto,sin",
+   "zona": "centro"
+  },
+  {
+   "desde": 46.5,
+   "hasta": 47.0,
+   "texto": "Datos Curiosos / pensarlo.",
+   "zona": "centro"
+  },
+  {
+   "desde": 47.5,
+   "hasta": 48.0,
+   "texto": "Datos Curiosos / ahora mismo,",
+   "zona": "centro"
+  },
+  {
+   "desde": 48.5,
+   "hasta": 49.0,
+   "texto": "Datos Curiosos / tienes ganas de",
+   "zona": "centro"
+  },
+  {
+   "desde": 49.5,
+   "hasta": 49.5,
+   "texto": "Datos Curiosos / tragar.",
+   "zona": "centro"
+  },
+  {
+   "desde": 50.0,
+   "hasta": 50.0,
+   "texto": "Datos Curiosos / Hasta tu ropa:",
+   "zona": "centro"
+  },
+  {
+   "desde": 50.5,
+   "hasta": 50.5,
+   "texto": "Datos Curiosos / Hasta turopa:",
+   "zona": "centro"
+  },
+  {
+   "desde": 51.0,
+   "hasta": 51.0,
+   "texto": "Datos Curiosos / Hasta tu ropa:",
+   "zona": "centro"
+  },
+  {
+   "desde": 51.5,
+   "hasta": 52.0,
+   "texto": "Datos Curiosos / tus nervios dejan",
+   "zona": "centro"
+  },
+  {
+   "desde": 52.5,
+   "hasta": 52.5,
+   "texto": "Datos Curiosos / de avisar lo",
+   "zona": "centro"
+  },
+  {
+   "desde": 53.0,
+   "hasta": 53.0,
+   "texto": "Datos Curiosos / que no cambia",
+   "zona": "centro"
+  },
+  {
+   "desde": 53.5,
+   "hasta": 53.5,
+   "texto": "Datos Curiosos / queno cambia",
+   "zona": "centro"
+  },
+  {
+   "desde": 54.0,
+   "hasta": 54.0,
+   "texto": "Datos Curiosos / y dejasde",
+   "zona": "centro"
+  },
+  {
+   "desde": 54.5,
+   "hasta": 55.0,
+   "texto": "Datos Curiosos / sentirla.",
+   "zona": "centro"
+  },
+  {
+   "desde": 55.5,
+   "hasta": 55.5,
+   "texto": "Datos Curiosos / Peroahora sientes",
+   "zona": "centro"
+  },
+  {
+   "desde": 56.0,
+   "hasta": 56.0,
+   "texto": "Datos Curiosos / Pero ahora sientes",
+   "zona": "centro"
+  },
+  {
+   "desde": 56.5,
+   "hasta": 56.5,
+   "texto": "Datos Curiosos / la ropa en",
+   "zona": "centro"
+  },
+  {
+   "desde": 57.0,
+   "hasta": 57.5,
+   "texto": "Datos Curiosos / tu espalda.",
+   "zona": "centro"
+  },
+  {
+   "desde": 58.0,
+   "hasta": 58.0,
+   "texto": "Datos Curiosos / Tranquilo:en",
+   "zona": "centro"
+  },
+  {
+   "desde": 58.5,
+   "hasta": 59.0,
+   "texto": "Datos Curiosos / RESPIRAR MANUAL / PARP-Tranquilo: en ANUAL / LENGUA MANUAL / TRAGAR MANUAL",
+   "zona": "centro"
+  },
+  {
+   "desde": 59.5,
+   "hasta": 59.5,
+   "texto": "Datos Curiosos / RESPIRAR MANUAL / PARPADEA cuanto dejes de NUAL / LENGUA MANUAL / TRAGAR MANUAL",
+   "zona": "centro"
+  },
+  {
+   "desde": 60.0,
+   "hasta": 60.0,
+   "texto": "Datos Curiosos / RESPIRAR MANUAL / PARPADEAR pensarlo, el piloto MANUAL / LENGUA MANUAL / TRAGAR MANUAL",
+   "zona": "centro"
+  },
+  {
+   "desde": 60.5,
+   "hasta": 61.0,
+   "texto": "Datos Curiosos / RESPIRAR MANUAL / PARPADEAR MANUAL / pensarlo, el piloto / LENGUA MANUAL / TRAGAR MANUAL",
+   "zona": "centro"
+  },
+  {
+   "desde": 61.5,
+   "hasta": 61.5,
+   "texto": "Datos Curiosos / RESPIRAR MANUAL / PARPADEAR MANUAL / de abajo vuelve / LENGUA MANUAL / TRAGAR MANUAL",
+   "zona": "centro"
+  },
+  {
+   "desde": 62.0,
+   "hasta": 62.0,
+   "texto": "Datos Curiosos / RESPIRAR MAAUTO / PARPADEAR MANUAL / de abajo vuelve / LENGUA MANUAL / TRAGAR MANUAL",
+   "zona": "centro"
+  },
+  {
+   "desde": 62.5,
+   "hasta": 62.5,
+   "texto": "Datos Curiosos / RESPIRAR AUTO / PARPADEAR MANUAL / control. / LENGUA MANUAL / TRAGAR MANUAL",
+   "zona": "centro"
+  },
+  {
+   "desde": 63.0,
+   "hasta": 63.0,
+   "texto": "Datos Curiosos / RESPIRAR AUTO / PARPADEAControl. MANUAL / LENGUA MANUAL / TRAGAR MANUAL",
+   "zona": "centro"
+  },
+  {
+   "desde": 63.5,
+   "hasta": 63.5,
+   "texto": "Datos Curiosos / RESPIRAR AUTO / De hecho, mientras / LENGUA MANUAL / TRAGAR MANUAL",
+   "zona": "centro"
+  },
+  {
+   "desde": 64.0,
+   "hasta": 64.0,
+   "texto": "Datos Curiosos / RESPIRAR AUTO / PARPADEAR MANUAL / LENGUA MANUAL / TRAGAR MANUAL / De hecho, mientras / ROPA MANUAL",
+   "zona": "centro"
+  },
+  {
+   "desde": 64.5,
+   "hasta": 65.0,
+   "texto": "Datos Curiosos / RESPIRAR AUTO / PARPADEAR MANUAL / LENGUA MANUAL / TRAGAR MANUAL / ROPA MANUAL / pensabas en tu",
+   "zona": "centro"
+  },
+  {
+   "desde": 65.5,
+   "hasta": 66.0,
+   "texto": "Datos Curiosos / RESPIRAR AUTO / PARPADEAR MANUAL / LENGUA MANUAL / TRAGAR MANUAL / ROPA MANUAL / lengua, seguro ya",
+   "zona": "centro"
+  },
+  {
+   "desde": 66.5,
+   "hasta": 66.5,
+   "texto": "Datos Curiosos / RESPIRAR AUTO / PARPADEAR MANUAL / LENGUA MANUAL / TRAGAR MANUAL / lengua, seguro ya",
+   "zona": "centro"
+  },
+  {
+   "desde": 67.0,
+   "hasta": 67.0,
+   "texto": "Datos Curiosos / RESPIRAR AUTO / PARPADEAR MANUAL / LENGUA MANUAL / TRA respirabas en UAL / ROPA MANUAL",
+   "zona": "centro"
+  },
+  {
+   "desde": 67.5,
+   "hasta": 68.0,
+   "texto": "Datos Curiosos / RESPIRAR AUTO / PARPADEAR MANUAL / LENGUA automatico. MANUAL / TRAGAR MANUAL / ROPA MANUAL",
+   "zona": "centro"
+  },
+  {
+   "desde": 68.5,
+   "hasta": 68.5,
+   "texto": "Datos Curiosos / RESPIRAR AUTO / PARPADEAR MANUAL / LENG Hasta que te NUAL / TRAGAR MANUAL / ROPA MANUAL",
+   "zona": "centro"
+  },
+  {
+   "desde": 69.0,
+   "hasta": 69.0,
+   "texto": "Datos Curiosos / RESPIRAR AUTO / PARPAcToRreCordeMANUAL / LENGUA MANUAL / TRAGAR MANUAL",
+   "zona": "centro"
+  },
+  {
+   "desde": 69.5,
+   "hasta": 69.5,
+   "texto": "Datos Curiosos / RESPIRAR MANUAL / PARPADlorecordeMANUAL / LENGUA MANUAL / TRAGAR MANUAL",
+   "zona": "centro"
+  },
+  {
+   "desde": 70.0,
+   "hasta": 70.0,
+   "texto": "Datos Curiosos / RESPIRAR MANUAL / PARP Enviaselo a un NUAL / LENGUA MANUAL / TRAGAR MANUAL",
+   "zona": "centro"
+  },
+  {
+   "desde": 70.5,
+   "hasta": 70.5,
+   "texto": "Datos Curiosos / RESPIRAR MANUAL / PARPEnviaselo a unNuAL / LENGUA MANUAL / TRAGAR MANUAL",
+   "zona": "centro"
+  },
+  {
+   "desde": 71.0,
+   "hasta": 71.0,
+   "texto": "Datos Curiosos / RESPIRAR MANUAL / amigo, para que / PARPADEAR MANUAL / LENGUA MANUAL / TRAGAR MANUAL",
+   "zona": "abajo"
+  },
+  {
+   "desde": 71.5,
+   "hasta": 71.5,
+   "texto": "Datos Curiosos / RESPIRAR MANUAL / tambien respire en / PARPADEAR MANUAL / LENGUA MANUAL",
+   "zona": "abajo"
+  },
+  {
+   "desde": 72.0,
+   "hasta": 72.0,
+   "texto": "Datos Curiosos / tambien respire en / RESPIRAR MANUAL / PARPADEAR MANUAL",
+   "zona": "centro"
+  },
+  {
+   "desde": 72.5,
+   "hasta": 72.5,
+   "texto": "Datos Curiosos / tambien respire en / SPIRAR MANU",
+   "zona": "centro"
+  },
+  {
+   "desde": 73.0,
+   "hasta": 73.5,
+   "texto": "Datos Curiosos / manual. / PIRAR MAN",
+   "zona": "centro"
+  }
+ ],
+ "primer_texto_s": 0.0,
+ "texto_gancho": "Datos Curiosos / Desde ahora, tu / ESPIRAR AUT | Datos Curiosos / RESPIRAR AUTO / Desde ahora, tu / LENGUA | Datos Curiosos / RESPIRAR AUTO / respiracion es / LENGUA / TRAGAR | Datos Curiosos / RESPIRAR AUTO / respiraci6n es / LENGUA / TRAGAR | Datos Curiosos / RESPIRAR MANUAL / PARPAD manual. / LENGUA / TRAGAR",
+ "palabras_texto_gancho": 39,
+ "pct_tiempo_con_texto": 100,
+ "habla": {
+  "hay_voz": true,
+  "primera_palabra_s": 0.0,
+  "palabras": 200,
+  "palabras_por_seg": 2.7,
+  "palabras_por_seg_hablando": 3.41,
+  "palabras_primeros_3s": 6,
+  "frase_primeros_3s": "Desde ahora, tu respiración es manual,"
+ },
+ "volumen": {
+  "integrado_lufs": -21.1,
+  "por_segundo": [
+   -50.2,
+   -20.5,
+   -28.1,
+   -36.4,
+   -20.4,
+   -19.9,
+   -23.0,
+   -27.8,
+   -26.3,
+   -21.6,
+   -22.8,
+   -35.2,
+   -21.0,
+   -23.7,
+   -22.4,
+   -21.7,
+   -23.8,
+   -35.5,
+   -21.7,
+   -24.9,
+   -21.0,
+   -21.7,
+   -44.5,
+   -19.1,
+   -21.4,
+   -36.8,
+   -21.1,
+   -20.6,
+   -32.5,
+   -26.2,
+   -20.7,
+   -23.8,
+   -19.5,
+   -21.6,
+   -32.3,
+   -20.6,
+   -30.1,
+   -36.3,
+   -25.6,
+   -34.7,
+   -19.7,
+   -21.2,
+   -20.6,
+   -34.4,
+   -20.9,
+   -19.8,
+   -24.4,
+   -30.5,
+   -22.2,
+   -28.4,
+   -26.2,
+   -30.8,
+   -19.5,
+   -21.0,
+   -22.8,
+   -34.8,
+   -20.5,
+   -30.5,
+   -38.2,
+   -26.8,
+   -21.4,
+   -20.1,
+   -21.1,
+   -36.2,
+   -21.7,
+   -20.2,
+   -20.8,
+   -22.4,
+   -34.3,
+   -26.8,
+   -25.1,
+   -23.6,
+   -20.7,
+   -77.6
+  ],
+  "silencios": [
+   {
+    "desde": 2.5,
+    "hasta": 3.1
+   },
+   {
+    "desde": 3.3,
+    "hasta": 3.8
+   },
+   {
+    "desde": 7.6,
+    "hasta": 8.1
+   },
+   {
+    "desde": 11.0,
+    "hasta": 11.6
+   },
+   {
+    "desde": 17.4,
+    "hasta": 18.0
+   },
+   {
+    "desde": 22.0,
+    "hasta": 22.7
+   },
+   {
+    "desde": 25.2,
+    "hasta": 25.7
+   },
+   {
+    "desde": 28.5,
+    "hasta": 29.1
+   },
+   {
+    "desde": 34.2,
+    "hasta": 34.7
+   },
+   {
+    "desde": 36.6,
+    "hasta": 37.3
+   },
+   {
+    "desde": 39.2,
+    "hasta": 39.8
+   },
+   {
+    "desde": 43.3,
+    "hasta": 43.7
+   },
+   {
+    "desde": 47.0,
+    "hasta": 47.5
+   },
+   {
+    "desde": 51.1,
+    "hasta": 51.6
+   },
+   {
+    "desde": 55.1,
+    "hasta": 55.6
+   },
+   {
+    "desde": 57.5,
+    "hasta": 58.3
+   },
+   {
+    "desde": 58.8,
+    "hasta": 59.3
+   },
+   {
+    "desde": 63.1,
+    "hasta": 63.7
+   },
+   {
+    "desde": 68.0,
+    "hasta": 68.5
+   },
+   {
+    "desde": 69.6,
+    "hasta": 70.1
+   },
+   {
+    "desde": 72.9,
+    "hasta": 74.1
+   }
+  ]
+ }
+}

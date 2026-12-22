@@ -1,0 +1,1701 @@
+{
+ "cortes": [],
+ "n_cortes": 0,
+ "primer_corte_s": null,
+ "cortes_por_10s": 0.0,
+ "plano_medio_s": 144.0,
+ "plano_mas_largo_s": 144.0,
+ "texto_pantalla": [
+  {
+   "desde": 0.0,
+   "hasta": 0.0,
+   "texto": "QUE",
+   "zona": "abajo"
+  },
+  {
+   "desde": 0.5,
+   "hasta": 0.5,
+   "texto": "DOLORDESENOS / LOS",
+   "zona": "centro"
+  },
+  {
+   "desde": 1.0,
+   "hasta": 1.0,
+   "texto": "DOLORDE SENOS / SENOS",
+   "zona": "centro"
+  },
+  {
+   "desde": 1.5,
+   "hasta": 1.5,
+   "texto": "DOLORDESENOS / DE",
+   "zona": "centro"
+  },
+  {
+   "desde": 2.0,
+   "hasta": 2.5,
+   "texto": "DOLORDESENOS / REGLA",
+   "zona": "centro"
+  },
+  {
+   "desde": 3.0,
+   "hasta": 3.0,
+   "texto": "1semanaantes / UNA",
+   "zona": "centro"
+  },
+  {
+   "desde": 3.5,
+   "hasta": 3.5,
+   "texto": "1semana antes / ANTES",
+   "zona": "centro"
+  },
+  {
+   "desde": 4.0,
+   "hasta": 4.0,
+   "texto": "1semana antes / TE",
+   "zona": "centro"
+  },
+  {
+   "desde": 4.5,
+   "hasta": 4.5,
+   "texto": "1semanaantes / NT",
+   "zona": "centro"
+  },
+  {
+   "desde": 5.0,
+   "hasta": 5.0,
+   "texto": "1semana antes / ROZAR",
+   "zona": "centro"
+  },
+  {
+   "desde": 5.5,
+   "hasta": 5.5,
+   "texto": "HASTA",
+   "zona": "abajo"
+  },
+  {
+   "desde": 6.0,
+   "hasta": 6.0,
+   "texto": "TE",
+   "zona": "abajo"
+  },
+  {
+   "desde": 6.5,
+   "hasta": 6.5,
+   "texto": "MOLESTA",
+   "zona": "abajo"
+  },
+  {
+   "desde": 7.0,
+   "hasta": 7.0,
+   "texto": "NO",
+   "zona": "abajo"
+  },
+  {
+   "desde": 7.5,
+   "hasta": 7.5,
+   "texto": "ESTAS",
+   "zona": "abajo"
+  },
+  {
+   "desde": 8.0,
+   "hasta": 8.5,
+   "texto": "EXAGERANDO",
+   "zona": "abajo"
+  },
+  {
+   "desde": 9.0,
+   "hasta": 9.0,
+   "texto": "UNA",
+   "zona": "abajo"
+  },
+  {
+   "desde": 10.0,
+   "hasta": 10.0,
+   "texto": "ES",
+   "zona": "abajo"
+  },
+  {
+   "desde": 10.5,
+   "hasta": 10.5,
+   "texto": "CURIOSA",
+   "zona": "abajo"
+  },
+  {
+   "desde": 11.0,
+   "hasta": 11.0,
+   "texto": "QUE",
+   "zona": "abajo"
+  },
+  {
+   "desde": 11.5,
+   "hasta": 11.5,
+   "texto": "CREES",
+   "zona": "abajo"
+  },
+  {
+   "desde": 12.5,
+   "hasta": 12.5,
+   "texto": "DE",
+   "zona": "abajo"
+  },
+  {
+   "desde": 13.0,
+   "hasta": 13.0,
+   "texto": "CADA",
+   "zona": "abajo"
+  },
+  {
+   "desde": 13.5,
+   "hasta": 13.5,
+   "texto": "CUERPO",
+   "zona": "abajo"
+  },
+  {
+   "desde": 14.0,
+   "hasta": 14.0,
+   "texto": "SEPREPARA / PREPARA",
+   "zona": "centro"
+  },
+  {
+   "desde": 14.5,
+   "hasta": 14.5,
+   "texto": "HABITACION",
+   "zona": "abajo"
+  },
+  {
+   "desde": 15.0,
+   "hasta": 15.0,
+   "texto": "POR",
+   "zona": "abajo"
+  },
+  {
+   "desde": 15.5,
+   "hasta": 15.5,
+   "texto": "UN",
+   "zona": "abajo"
+  },
+  {
+   "desde": 16.0,
+   "hasta": 16.0,
+   "texto": "BEBE",
+   "zona": "abajo"
+  },
+  {
+   "desde": 16.5,
+   "hasta": 16.5,
+   "texto": "PUES",
+   "zona": "abajo"
+  },
+  {
+   "desde": 17.0,
+   "hasta": 17.0,
+   "texto": "PREPARA",
+   "zona": "abajo"
+  },
+  {
+   "desde": 17.5,
+   "hasta": 18.0,
+   "texto": "ELUTERO / UTERO",
+   "zona": "centro"
+  },
+  {
+   "desde": 18.5,
+   "hasta": 18.5,
+   "texto": "MISMO",
+   "zona": "abajo"
+  },
+  {
+   "desde": 19.0,
+   "hasta": 19.5,
+   "texto": "PREPARA",
+   "zona": "abajo"
+  },
+  {
+   "desde": 20.0,
+   "hasta": 20.0,
+   "texto": "SENOS",
+   "zona": "abajo"
+  },
+  {
+   "desde": 20.5,
+   "hasta": 20.5,
+   "texto": "SI",
+   "zona": "abajo"
+  },
+  {
+   "desde": 21.0,
+   "hasta": 21.0,
+   "texto": "88 / 888 / DAR",
+   "zona": "centro"
+  },
+  {
+   "desde": 22.5,
+   "hasta": 22.5,
+   "texto": "EN",
+   "zona": "abajo"
+  },
+  {
+   "desde": 23.0,
+   "hasta": 23.5,
+   "texto": "PASOS",
+   "zona": "abajo"
+  },
+  {
+   "desde": 24.5,
+   "hasta": 24.5,
+   "texto": "DE",
+   "zona": "abajo"
+  },
+  {
+   "desde": 25.0,
+   "hasta": 25.0,
+   "texto": "SENOS",
+   "zona": "abajo"
+  },
+  {
+   "desde": 25.5,
+   "hasta": 25.5,
+   "texto": "CONDUCTOS / UNOS",
+   "zona": "centro"
+  },
+  {
+   "desde": 26.0,
+   "hasta": 26.0,
+   "texto": "CONDUCTOS / QUE",
+   "zona": "centro"
+  },
+  {
+   "desde": 26.5,
+   "hasta": 26.5,
+   "texto": "CONDUCTOS / SON",
+   "zona": "centro"
+  },
+  {
+   "desde": 27.0,
+   "hasta": 27.0,
+   "texto": "CONDUCTOS / LLEVARIAN",
+   "zona": "centro"
+  },
+  {
+   "desde": 27.5,
+   "hasta": 27.5,
+   "texto": "LECHE",
+   "zona": "abajo"
+  },
+  {
+   "desde": 28.0,
+   "hasta": 28.0,
+   "texto": "EN",
+   "zona": "abajo"
+  },
+  {
+   "desde": 28.5,
+   "hasta": 28.5,
+   "texto": "1a / MITAD / PRIMERA",
+   "zona": "centro"
+  },
+  {
+   "desde": 29.0,
+   "hasta": 29.0,
+   "texto": "1a / MITAD / MITAD",
+   "zona": "centro"
+  },
+  {
+   "desde": 29.5,
+   "hasta": 29.5,
+   "texto": "1a / MITAD / CICLO",
+   "zona": "centro"
+  },
+  {
+   "desde": 30.0,
+   "hasta": 30.0,
+   "texto": "1a / MITAD / UNA",
+   "zona": "centro"
+  },
+  {
+   "desde": 30.5,
+   "hasta": 30.5,
+   "texto": "LLAMADA",
+   "zona": "abajo"
+  },
+  {
+   "desde": 31.0,
+   "hasta": 31.5,
+   "texto": "ESTROGENO / ESTROGENO",
+   "zona": "centro"
+  },
+  {
+   "desde": 32.0,
+   "hasta": 32.0,
+   "texto": "ESTROGENO / CRECER",
+   "zona": "centro"
+  },
+  {
+   "desde": 32.5,
+   "hasta": 32.5,
+   "texto": "CRECER",
+   "zona": "abajo"
+  },
+  {
+   "desde": 33.0,
+   "hasta": 33.0,
+   "texto": "ESE",
+   "zona": "abajo"
+  },
+  {
+   "desde": 33.5,
+   "hasta": 33.5,
+   "texto": "EL",
+   "zona": "abajo"
+  },
+  {
+   "desde": 34.0,
+   "hasta": 34.5,
+   "texto": "PASO",
+   "zona": "abajo"
+  },
+  {
+   "desde": 35.0,
+   "hasta": 35.0,
+   "texto": "PEROESONO ESTODO / ESO",
+   "zona": "centro"
+  },
+  {
+   "desde": 35.5,
+   "hasta": 35.5,
+   "texto": "PEROESONO ESTODO / ES",
+   "zona": "centro"
+  },
+  {
+   "desde": 36.0,
+   "hasta": 36.0,
+   "texto": "PERO ESONO ES TODO / TODO",
+   "zona": "centro"
+  },
+  {
+   "desde": 36.5,
+   "hasta": 36.5,
+   "texto": "FINAL",
+   "zona": "abajo"
+  },
+  {
+   "desde": 37.0,
+   "hasta": 37.0,
+   "texto": "ESOS",
+   "zona": "abajo"
+  },
+  {
+   "desde": 37.5,
+   "hasta": 37.5,
+   "texto": "TUBITOS",
+   "zona": "abajo"
+  },
+  {
+   "desde": 38.0,
+   "hasta": 38.0,
+   "texto": "LOBULILLOS / UNAS",
+   "zona": "centro"
+  },
+  {
+   "desde": 38.5,
+   "hasta": 38.5,
+   "texto": "LOBULILLOS / BOLSITAS",
+   "zona": "centro"
+  },
+  {
+   "desde": 39.0,
+   "hasta": 39.0,
+   "texto": "LOBULILLOS / SON",
+   "zona": "centro"
+  },
+  {
+   "desde": 39.5,
+   "hasta": 40.0,
+   "texto": "LOBULILLOS / FABRICARIAN",
+   "zona": "centro"
+  },
+  {
+   "desde": 40.5,
+   "hasta": 40.5,
+   "texto": "LOBULILLOS / OLECHE",
+   "zona": "centro"
+  },
+  {
+   "desde": 41.5,
+   "hasta": 41.5,
+   "texto": "2a / MITAD / SEGUNDA",
+   "zona": "centro"
+  },
+  {
+   "desde": 42.0,
+   "hasta": 42.0,
+   "texto": "2a / MITAD / DEL",
+   "zona": "centro"
+  },
+  {
+   "desde": 42.5,
+   "hasta": 42.5,
+   "texto": "2a / MITAD / CICLO",
+   "zona": "centro"
+  },
+  {
+   "desde": 43.0,
+   "hasta": 43.0,
+   "texto": "2a / MITAD / OTRA",
+   "zona": "centro"
+  },
+  {
+   "desde": 43.5,
+   "hasta": 43.5,
+   "texto": "2a / MITAD / HORMONA",
+   "zona": "centro"
+  },
+  {
+   "desde": 44.0,
+   "hasta": 44.5,
+   "texto": "PROGESTERONA / PROGESTERONA",
+   "zona": "centro"
+  },
+  {
+   "desde": 45.0,
+   "hasta": 45.0,
+   "texto": "PROGESTERONA / HACE",
+   "zona": "centro"
+  },
+  {
+   "desde": 45.5,
+   "hasta": 45.5,
+   "texto": "PROGESTERONA / BOLSITAS",
+   "zona": "centro"
+  },
+  {
+   "desde": 46.0,
+   "hasta": 46.0,
+   "texto": "PROGESTERONA / SE",
+   "zona": "centro"
+  },
+  {
+   "desde": 46.5,
+   "hasta": 46.5,
+   "texto": "INFLEN",
+   "zona": "abajo"
+  },
+  {
+   "desde": 47.0,
+   "hasta": 47.0,
+   "texto": "ESE",
+   "zona": "abajo"
+  },
+  {
+   "desde": 47.5,
+   "hasta": 47.5,
+   "texto": "ES",
+   "zona": "abajo"
+  },
+  {
+   "desde": 48.0,
+   "hasta": 48.0,
+   "texto": "SEGUNDO",
+   "zona": "abajo"
+  },
+  {
+   "desde": 48.5,
+   "hasta": 49.0,
+   "texto": "PASO",
+   "zona": "abajo"
+  },
+  {
+   "desde": 49.5,
+   "hasta": 49.5,
+   "texto": "ENTONCES",
+   "zona": "abajo"
+  },
+  {
+   "desde": 50.0,
+   "hasta": 50.0,
+   "texto": "POR",
+   "zona": "abajo"
+  },
+  {
+   "desde": 50.5,
+   "hasta": 50.5,
+   "texto": "&PORQUEDUELE? / DUELE",
+   "zona": "centro"
+  },
+  {
+   "desde": 51.0,
+   "hasta": 51.0,
+   "texto": "&PORQUEDUELE? / TANTO",
+   "zona": "centro"
+  },
+  {
+   "desde": 52.0,
+   "hasta": 52.0,
+   "texto": "ESTA",
+   "zona": "abajo"
+  },
+  {
+   "desde": 52.5,
+   "hasta": 52.5,
+   "texto": "TRUCO",
+   "zona": "abajo"
+  },
+  {
+   "desde": 53.0,
+   "hasta": 53.0,
+   "texto": "MIENTRAS",
+   "zona": "abajo"
+  },
+  {
+   "desde": 53.5,
+   "hasta": 53.5,
+   "texto": "TODO",
+   "zona": "abajo"
+  },
+  {
+   "desde": 54.0,
+   "hasta": 54.5,
+   "texto": "CRECE",
+   "zona": "abajo"
+  },
+  {
+   "desde": 55.0,
+   "hasta": 55.0,
+   "texto": "DE",
+   "zona": "abajo"
+  },
+  {
+   "desde": 55.5,
+   "hasta": 55.5,
+   "texto": "SENOS",
+   "zona": "abajo"
+  },
+  {
+   "desde": 56.0,
+   "hasta": 56.0,
+   "texto": "RETIENELIQUIDO / RETIENE",
+   "zona": "centro"
+  },
+  {
+   "desde": 56.5,
+   "hasta": 56.5,
+   "texto": "RETIENELIQUIDO / LiQUIDO",
+   "zona": "centro"
+  },
+  {
+   "desde": 57.0,
+   "hasta": 57.0,
+   "texto": "COMO",
+   "zona": "abajo"
+  },
+  {
+   "desde": 57.5,
+   "hasta": 57.5,
+   "texto": "UNA",
+   "zona": "abajo"
+  },
+  {
+   "desde": 58.0,
+   "hasta": 58.0,
+   "texto": "ESPONJA",
+   "zona": "abajo"
+  },
+  {
+   "desde": 58.5,
+   "hasta": 58.5,
+   "texto": "LLENANDO",
+   "zona": "abajo"
+  },
+  {
+   "desde": 59.0,
+   "hasta": 59.0,
+   "texto": "DE",
+   "zona": "abajo"
+  },
+  {
+   "desde": 59.5,
+   "hasta": 59.5,
+   "texto": "AGUA",
+   "zona": "abajo"
+  },
+  {
+   "desde": 60.0,
+   "hasta": 60.0,
+   "texto": "TUS",
+   "zona": "abajo"
+  },
+  {
+   "desde": 60.5,
+   "hasta": 60.5,
+   "texto": "SE",
+   "zona": "abajo"
+  },
+  {
+   "desde": 61.0,
+   "hasta": 61.0,
+   "texto": "MAS",
+   "zona": "abajo"
+  },
+  {
+   "desde": 61.5,
+   "hasta": 61.5,
+   "texto": "LLENOS",
+   "zona": "abajo"
+  },
+  {
+   "desde": 62.0,
+   "hasta": 62.0,
+   "texto": "MASPESADOS / MAS",
+   "zona": "centro"
+  },
+  {
+   "desde": 62.5,
+   "hasta": 62.5,
+   "texto": "PESADOS",
+   "zona": "abajo"
+  },
+  {
+   "desde": 63.0,
+   "hasta": 63.0,
+   "texto": "MAS",
+   "zona": "abajo"
+  },
+  {
+   "desde": 63.5,
+   "hasta": 63.5,
+   "texto": "TENSOS",
+   "zona": "abajo"
+  },
+  {
+   "desde": 64.0,
+   "hasta": 64.0,
+   "texto": "TODO",
+   "zona": "abajo"
+  },
+  {
+   "desde": 64.5,
+   "hasta": 64.5,
+   "texto": "Los",
+   "zona": "abajo"
+  },
+  {
+   "desde": 65.0,
+   "hasta": 65.0,
+   "texto": "DUELE / ROZA",
+   "zona": "centro"
+  },
+  {
+   "desde": 65.5,
+   "hasta": 66.0,
+   "texto": "DUELE / DUELE",
+   "zona": "centro"
+  },
+  {
+   "desde": 66.5,
+   "hasta": 66.5,
+   "texto": "ESO",
+   "zona": "abajo"
+  },
+  {
+   "desde": 67.0,
+   "hasta": 67.0,
+   "texto": "31",
+   "zona": "abajo"
+  },
+  {
+   "desde": 67.5,
+   "hasta": 67.5,
+   "texto": "EN",
+   "zona": "abajo"
+  },
+  {
+   "desde": 68.0,
+   "hasta": 68.0,
+   "texto": "DiAS",
+   "zona": "abajo"
+  },
+  {
+   "desde": 68.5,
+   "hasta": 68.5,
+   "texto": "PUEDE",
+   "zona": "abajo"
+  },
+  {
+   "desde": 69.0,
+   "hasta": 69.0,
+   "texto": "SIENTAS",
+   "zona": "abajo"
+  },
+  {
+   "desde": 69.5,
+   "hasta": 70.0,
+   "texto": "BOLITAS",
+   "zona": "abajo"
+  },
+  {
+   "desde": 70.5,
+   "hasta": 71.0,
+   "texto": "PIEDRITAS",
+   "zona": "abajo"
+  },
+  {
+   "desde": 71.5,
+   "hasta": 71.5,
+   "texto": "TODO",
+   "zona": "abajo"
+  },
+  {
+   "desde": 72.0,
+   "hasta": 72.0,
+   "texto": "LAS",
+   "zona": "abajo"
+  },
+  {
+   "desde": 72.5,
+   "hasta": 73.0,
+   "texto": "AXILAS",
+   "zona": "abajo"
+  },
+  {
+   "desde": 73.5,
+   "hasta": 73.5,
+   "texto": "TRANOUILA",
+   "zona": "abajo"
+  },
+  {
+   "desde": 74.0,
+   "hasta": 74.0,
+   "texto": "ESO",
+   "zona": "abajo"
+  },
+  {
+   "desde": 74.5,
+   "hasta": 74.5,
+   "texto": "TAMBIEN",
+   "zona": "abajo"
+  },
+  {
+   "desde": 75.0,
+   "hasta": 75.0,
+   "texto": "ESNORMAL / NORMAL",
+   "zona": "centro"
+  },
+  {
+   "desde": 75.5,
+   "hasta": 75.5,
+   "texto": "NORMAL",
+   "zona": "abajo"
+  },
+  {
+   "desde": 76.0,
+   "hasta": 76.0,
+   "texto": "MICICLO / 10 11 12 13 14 / 15 16 17 18 19 20 21 / 22 23 24 25 26 27 28 / DOLOR",
+   "zona": "centro"
+  },
+  {
+   "desde": 76.5,
+   "hasta": 76.5,
+   "texto": "MICICLO / 10 11 12 13 14 / 15 16 17 18 19 20 21 / 22 23 24 25 26 27 28 / MAS",
+   "zona": "centro"
+  },
+  {
+   "desde": 77.0,
+   "hasta": 77.0,
+   "texto": "MICICLO / 10 11 12 13 14 / 15 16 17 18 19 20 21 / 22 23 24 25 26 27 28 / FUERTE",
+   "zona": "centro"
+  },
+  {
+   "desde": 77.5,
+   "hasta": 77.5,
+   "texto": "3a7 dias antes de la regla / MICICLO / 10 11 12 13 14 / 15 16 17 18 19 20 21 / 22 23 24 25 26 27 28 / TRES",
+   "zona": "arriba"
+  },
+  {
+   "desde": 78.0,
+   "hasta": 78.0,
+   "texto": "3a7 dias antes de la regla / MICICLO / 10 11 12 13 14 / 15 16 17 18 19 20 21 / 22 23 24 25 26 27 28 / SIETE",
+   "zona": "arriba"
+  },
+  {
+   "desde": 78.5,
+   "hasta": 78.5,
+   "texto": "3a7 dias antes de la regla / MICICLO / 10 11 12 13 14 / 15 16 17 18 19 20 21 / 22 23 24 25 26 27 28 / DiAS",
+   "zona": "arriba"
+  },
+  {
+   "desde": 79.0,
+   "hasta": 79.0,
+   "texto": "3a7 dias antes de la regla / MICICLO / 10 11 12 13 14 / 15 16 17 18 19 20 21 / 22 23 24 25 26 27 28 / DE",
+   "zona": "arriba"
+  },
+  {
+   "desde": 79.5,
+   "hasta": 79.5,
+   "texto": "3a7 dias antes dela regla / MICICLO / 10 11 12 13 14 / 15 16 17 18 19 20 21 / 22 23 24 25 26 27 28 / REGLA / REGLA",
+   "zona": "arriba"
+  },
+  {
+   "desde": 80.0,
+   "hasta": 80.0,
+   "texto": "MCICLO / REGLA",
+   "zona": "centro"
+  },
+  {
+   "desde": 80.5,
+   "hasta": 80.5,
+   "texto": "ENTONCES",
+   "zona": "abajo"
+  },
+  {
+   "desde": 81.0,
+   "hasta": 81.0,
+   "texto": "POR",
+   "zona": "abajo"
+  },
+  {
+   "desde": 81.5,
+   "hasta": 81.5,
+   "texto": "CALMA",
+   "zona": "abajo"
+  },
+  {
+   "desde": 82.0,
+   "hasta": 82.0,
+   "texto": "31",
+   "zona": "abajo"
+  },
+  {
+   "desde": 82.5,
+   "hasta": 82.5,
+   "texto": "BAJA",
+   "zona": "abajo"
+  },
+  {
+   "desde": 83.0,
+   "hasta": 83.0,
+   "texto": "POROUE",
+   "zona": "abajo"
+  },
+  {
+   "desde": 83.5,
+   "hasta": 83.5,
+   "texto": "NO",
+   "zona": "abajo"
+  },
+  {
+   "desde": 84.0,
+   "hasta": 84.0,
+   "texto": "NINGUN",
+   "zona": "abajo"
+  },
+  {
+   "desde": 84.5,
+   "hasta": 84.5,
+   "texto": "BEBE",
+   "zona": "abajo"
+  },
+  {
+   "desde": 85.0,
+   "hasta": 85.0,
+   "texto": "LASHORMONASCAEN / HORMONAS",
+   "zona": "centro"
+  },
+  {
+   "desde": 85.5,
+   "hasta": 85.5,
+   "texto": "LASHORMONASCAEN / CAEN",
+   "zona": "centro"
+  },
+  {
+   "desde": 86.0,
+   "hasta": 86.0,
+   "texto": "LASHORMONASCAEN / GOLPE",
+   "zona": "centro"
+  },
+  {
+   "desde": 86.5,
+   "hasta": 86.5,
+   "texto": "EL",
+   "zona": "abajo"
+  },
+  {
+   "desde": 87.0,
+   "hasta": 87.0,
+   "texto": "SUELTA ELLIQUIDO / SUELTA",
+   "zona": "centro"
+  },
+  {
+   "desde": 87.5,
+   "hasta": 87.5,
+   "texto": "SUELTAELLIQUIDO / EL",
+   "zona": "centro"
+  },
+  {
+   "desde": 88.5,
+   "hasta": 88.5,
+   "texto": "SENOS",
+   "zona": "abajo"
+  },
+  {
+   "desde": 89.0,
+   "hasta": 89.5,
+   "texto": "SEDESINFLAN / DESINFLAN",
+   "zona": "centro"
+  },
+  {
+   "desde": 90.0,
+   "hasta": 90.0,
+   "texto": "QUE",
+   "zona": "abajo"
+  },
+  {
+   "desde": 90.5,
+   "hasta": 90.5,
+   "texto": "UTERO",
+   "zona": "abajo"
+  },
+  {
+   "desde": 91.0,
+   "hasta": 91.0,
+   "texto": "SEDESARMA / DESARMA",
+   "zona": "centro"
+  },
+  {
+   "desde": 91.5,
+   "hasta": 92.0,
+   "texto": "SEDESARMA / HABITACION",
+   "zona": "centro"
+  },
+  {
+   "desde": 92.5,
+   "hasta": 92.5,
+   "texto": "NO",
+   "zona": "abajo"
+  },
+  {
+   "desde": 93.0,
+   "hasta": 93.5,
+   "texto": "UNICA",
+   "zona": "abajo"
+  },
+  {
+   "desde": 94.0,
+   "hasta": 94.0,
+   "texto": "7 de cada 10 mujeres / SIETE",
+   "zona": "centro"
+  },
+  {
+   "desde": 94.5,
+   "hasta": 94.5,
+   "texto": "7 de cada 10 mujeres / CADA",
+   "zona": "centro"
+  },
+  {
+   "desde": 95.0,
+   "hasta": 95.0,
+   "texto": "7 de cada 10 mujeres / MUJERES",
+   "zona": "centro"
+  },
+  {
+   "desde": 95.5,
+   "hasta": 95.5,
+   "texto": "7 de cada 10 mujeres / TIENEN",
+   "zona": "centro"
+  },
+  {
+   "desde": 96.0,
+   "hasta": 96.0,
+   "texto": "iiii / 7 de cada 10 mujeres / DOLOR",
+   "zona": "centro"
+  },
+  {
+   "desde": 96.5,
+   "hasta": 96.5,
+   "texto": "7 de cada 10 mujeres / SENOS",
+   "zona": "centro"
+  },
+  {
+   "desde": 97.0,
+   "hasta": 97.0,
+   "texto": "iiii / 7 de cada 10 mujeres / ALGUN",
+   "zona": "centro"
+  },
+  {
+   "desde": 97.5,
+   "hasta": 97.5,
+   "texto": "7 de cada 10 mujeres / MOMENTO",
+   "zona": "centro"
+  },
+  {
+   "desde": 98.0,
+   "hasta": 98.0,
+   "texto": "7 de cada 10 mujeres / VIDA",
+   "zona": "centro"
+  },
+  {
+   "desde": 98.5,
+   "hasta": 98.5,
+   "texto": "Biiii8i888 / 7decada10. / VIDA",
+   "zona": "centro"
+  },
+  {
+   "desde": 99.0,
+   "hasta": 99.0,
+   "texto": "PROBLEMA",
+   "zona": "abajo"
+  },
+  {
+   "desde": 99.5,
+   "hasta": 99.5,
+   "texto": "QUE",
+   "zona": "abajo"
+  },
+  {
+   "desde": 100.0,
+   "hasta": 100.0,
+   "texto": "AGUANTAN",
+   "zona": "abajo"
+  },
+  {
+   "desde": 100.5,
+   "hasta": 100.5,
+   "texto": "CON",
+   "zona": "abajo"
+  },
+  {
+   "desde": 101.0,
+   "hasta": 101.0,
+   "texto": "MISMO",
+   "zona": "abajo"
+  },
+  {
+   "desde": 101.5,
+   "hasta": 101.5,
+   "texto": "DE",
+   "zona": "abajo"
+  },
+  {
+   "desde": 102.0,
+   "hasta": 102.0,
+   "texto": "SIEMPRE",
+   "zona": "abajo"
+  },
+  {
+   "desde": 102.5,
+   "hasta": 102.5,
+   "texto": "ESOS",
+   "zona": "abajo"
+  },
+  {
+   "desde": 103.0,
+   "hasta": 103.0,
+   "texto": "LES",
+   "zona": "abajo"
+  },
+  {
+   "desde": 103.5,
+   "hasta": 104.0,
+   "texto": "APRETADO / APRETADO",
+   "zona": "centro"
+  },
+  {
+   "desde": 104.5,
+   "hasta": 104.5,
+   "texto": "Asi",
+   "zona": "abajo"
+  },
+  {
+   "desde": 105.0,
+   "hasta": 105.0,
+   "texto": "QUE",
+   "zona": "abajo"
+  },
+  {
+   "desde": 105.5,
+   "hasta": 105.5,
+   "texto": "PRIMERO",
+   "zona": "abajo"
+  },
+  {
+   "desde": 106.0,
+   "hasta": 106.0,
+   "texto": "USA",
+   "zona": "abajo"
+  },
+  {
+   "desde": 106.5,
+   "hasta": 106.5,
+   "texto": "SOSTEN",
+   "zona": "abajo"
+  },
+  {
+   "desde": 107.0,
+   "hasta": 107.0,
+   "texto": "SOSTENGA",
+   "zona": "abajo"
+  },
+  {
+   "desde": 107.5,
+   "hasta": 107.5,
+   "texto": "BIEN",
+   "zona": "abajo"
+  },
+  {
+   "desde": 108.0,
+   "hasta": 108.0,
+   "texto": "SINVARILLA / SIN",
+   "zona": "centro"
+  },
+  {
+   "desde": 108.5,
+   "hasta": 108.5,
+   "texto": "SINVARILLA / VARILLA",
+   "zona": "centro"
+  },
+  {
+   "desde": 109.5,
+   "hasta": 109.5,
+   "texto": "ODEPORTIVO / DEPORTIVO",
+   "zona": "centro"
+  },
+  {
+   "desde": 110.0,
+   "hasta": 110.0,
+   "texto": "DEPORTIVO",
+   "zona": "abajo"
+  },
+  {
+   "desde": 110.5,
+   "hasta": 110.5,
+   "texto": "INCLUSOPARADORMIR / PARA",
+   "zona": "centro"
+  },
+  {
+   "desde": 111.0,
+   "hasta": 111.0,
+   "texto": "INCLUSOPARADORMIR / DORMIR",
+   "zona": "centro"
+  },
+  {
+   "desde": 111.5,
+   "hasta": 111.5,
+   "texto": "DORMIR",
+   "zona": "abajo"
+  },
+  {
+   "desde": 112.0,
+   "hasta": 112.5,
+   "texto": "SEGUNDO",
+   "zona": "abajo"
+  },
+  {
+   "desde": 113.0,
+   "hasta": 113.0,
+   "texto": "COMPRESAS / COMPRESAS",
+   "zona": "centro"
+  },
+  {
+   "desde": 113.5,
+   "hasta": 113.5,
+   "texto": "COMPRESAS / FRIAS",
+   "zona": "centro"
+  },
+  {
+   "desde": 114.0,
+   "hasta": 114.5,
+   "texto": "COMPRESAS / TIBIAS",
+   "zona": "centro"
+  },
+  {
+   "desde": 115.0,
+   "hasta": 115.0,
+   "texto": "LA QUETEFUNCIONE / MEJOR",
+   "zona": "centro"
+  },
+  {
+   "desde": 115.5,
+   "hasta": 116.0,
+   "texto": "LA QUETEFUNCIONE / FUNCIONE",
+   "zona": "centro"
+  },
+  {
+   "desde": 117.0,
+   "hasta": 117.0,
+   "texto": "TERCERO",
+   "zona": "abajo"
+  },
+  {
+   "desde": 117.5,
+   "hasta": 117.5,
+   "texto": "EL",
+   "zona": "abajo"
+  },
+  {
+   "desde": 118.0,
+   "hasta": 118.5,
+   "texto": "FUERTE",
+   "zona": "abajo"
+  },
+  {
+   "desde": 119.0,
+   "hasta": 119.0,
+   "texto": "ANALGESICO / ANALGESICO",
+   "zona": "centro"
+  },
+  {
+   "desde": 119.5,
+   "hasta": 119.5,
+   "texto": "ANALGESICO / 8888 COMUN",
+   "zona": "centro"
+  },
+  {
+   "desde": 120.0,
+   "hasta": 120.5,
+   "texto": "ANALGESICO / AYUDAR",
+   "zona": "centro"
+  },
+  {
+   "desde": 121.0,
+   "hasta": 121.0,
+   "texto": "SIGUELASINDICACIONES / SIGUIENDO",
+   "zona": "centro"
+  },
+  {
+   "desde": 121.5,
+   "hasta": 122.0,
+   "texto": "SIGUELASINDICACIONES / INDICACIONES",
+   "zona": "centro"
+  },
+  {
+   "desde": 123.0,
+   "hasta": 123.0,
+   "texto": "LOIMPORTANTE / AHORA",
+   "zona": "centro"
+  },
+  {
+   "desde": 123.5,
+   "hasta": 124.0,
+   "texto": "LOIMPORTANTE / IMPORTANTE",
+   "zona": "centro"
+  },
+  {
+   "desde": 124.5,
+   "hasta": 124.5,
+   "texto": "DOLOR",
+   "zona": "abajo"
+  },
+  {
+   "desde": 125.0,
+   "hasta": 125.0,
+   "texto": "SENOS",
+   "zona": "abajo"
+  },
+  {
+   "desde": 125.5,
+   "hasta": 125.5,
+   "texto": "casi nunca es cancer / NUNCA",
+   "zona": "centro"
+  },
+  {
+   "desde": 126.0,
+   "hasta": 126.0,
+   "texto": "casi nunca es cancer / ES",
+   "zona": "centro"
+  },
+  {
+   "desde": 126.5,
+   "hasta": 126.5,
+   "texto": "casi nunca es cancer / SENAL",
+   "zona": "centro"
+  },
+  {
+   "desde": 127.0,
+   "hasta": 127.0,
+   "texto": "casi nunca es cancer / CANCER",
+   "zona": "centro"
+  },
+  {
+   "desde": 127.5,
+   "hasta": 127.5,
+   "texto": "PERO",
+   "zona": "abajo"
+  },
+  {
+   "desde": 128.0,
+   "hasta": 128.0,
+   "texto": "VEALMEDICO / AL",
+   "zona": "centro"
+  },
+  {
+   "desde": 128.5,
+   "hasta": 128.5,
+   "texto": "VEALMEDICO / SI",
+   "zona": "centro"
+  },
+  {
+   "desde": 129.0,
+   "hasta": 129.0,
+   "texto": "VEALMEDICO / ESTA",
+   "zona": "centro"
+  },
+  {
+   "desde": 129.5,
+   "hasta": 129.5,
+   "texto": "VEALMEDICO / SOLO",
+   "zona": "centro"
+  },
+  {
+   "desde": 130.0,
+   "hasta": 130.0,
+   "texto": "VEALMEDICO / PUNTO",
+   "zona": "centro"
+  },
+  {
+   "desde": 130.5,
+   "hasta": 130.5,
+   "texto": "SI",
+   "zona": "abajo"
+  },
+  {
+   "desde": 131.0,
+   "hasta": 131.0,
+   "texto": "QUE",
+   "zona": "abajo"
+  },
+  {
+   "desde": 131.5,
+   "hasta": 131.5,
+   "texto": "TU",
+   "zona": "abajo"
+  },
+  {
+   "desde": 132.0,
+   "hasta": 132.0,
+   "texto": "REGLA",
+   "zona": "abajo"
+  },
+  {
+   "desde": 132.5,
+   "hasta": 132.5,
+   "texto": "DURA",
+   "zona": "abajo"
+  },
+  {
+   "desde": 133.0,
+   "hasta": 133.0,
+   "texto": "DE",
+   "zona": "abajo"
+  },
+  {
+   "desde": 133.5,
+   "hasta": 133.5,
+   "texto": "2SEM / SEMANAS",
+   "zona": "centro"
+  },
+  {
+   "desde": 134.0,
+   "hasta": 134.0,
+   "texto": "2SEM",
+   "zona": "arriba"
+  },
+  {
+   "desde": 134.5,
+   "hasta": 134.5,
+   "texto": "2SEM / NOTAS",
+   "zona": "centro"
+  },
+  {
+   "desde": 135.0,
+   "hasta": 135.0,
+   "texto": "2SEM / BULTO",
+   "zona": "centro"
+  },
+  {
+   "desde": 135.5,
+   "hasta": 135.5,
+   "texto": "2SEM / NUEVO",
+   "zona": "centro"
+  },
+  {
+   "desde": 136.0,
+   "hasta": 136.0,
+   "texto": "2SEM / LioUIDO",
+   "zona": "centro"
+  },
+  {
+   "desde": 136.5,
+   "hasta": 136.5,
+   "texto": "2SEM / SALE",
+   "zona": "centro"
+  },
+  {
+   "desde": 137.0,
+   "hasta": 137.0,
+   "texto": "2SEM / PEZON",
+   "zona": "centro"
+  },
+  {
+   "desde": 137.5,
+   "hasta": 137.5,
+   "texto": "2SEM",
+   "zona": "arriba"
+  },
+  {
+   "desde": 138.0,
+   "hasta": 138.0,
+   "texto": "2SEM / ROJA",
+   "zona": "centro"
+  },
+  {
+   "desde": 138.5,
+   "hasta": 138.5,
+   "texto": "2SEM",
+   "zona": "arriba"
+  },
+  {
+   "desde": 139.0,
+   "hasta": 139.0,
+   "texto": "2SEM / CAMBIADA",
+   "zona": "centro"
+  },
+  {
+   "desde": 139.5,
+   "hasta": 139.5,
+   "texto": "CAMBIADA",
+   "zona": "abajo"
+  },
+  {
+   "desde": 140.0,
+   "hasta": 140.0,
+   "texto": "GUARDALO",
+   "zona": "abajo"
+  },
+  {
+   "desde": 140.5,
+   "hasta": 140.5,
+   "texto": "MANDASELO",
+   "zona": "abajo"
+  },
+  {
+   "desde": 141.0,
+   "hasta": 141.0,
+   "texto": "ESA",
+   "zona": "abajo"
+  },
+  {
+   "desde": 141.5,
+   "hasta": 141.5,
+   "texto": "QUE",
+   "zona": "abajo"
+  },
+  {
+   "desde": 142.0,
+   "hasta": 142.0,
+   "texto": "MES",
+   "zona": "abajo"
+  },
+  {
+   "desde": 142.5,
+   "hasta": 142.5,
+   "texto": "DICE",
+   "zona": "abajo"
+  },
+  {
+   "desde": 143.0,
+   "hasta": 143.0,
+   "texto": "NADIE",
+   "zona": "abajo"
+  },
+  {
+   "desde": 143.5,
+   "hasta": 144.0,
+   "texto": "TOOUE",
+   "zona": "abajo"
+  }
+ ],
+ "primer_texto_s": 0.0,
+ "texto_gancho": "QUE | DOLORDESENOS / LOS | DOLORDE SENOS / SENOS | DOLORDESENOS / DE | DOLORDESENOS / REGLA",
+ "palabras_texto_gancho": 10,
+ "pct_tiempo_con_texto": 97,
+ "habla": {
+  "hay_voz": true,
+  "primera_palabra_s": 0.0,
+  "palabras": 434,
+  "palabras_por_seg": 3.01,
+  "palabras_por_seg_hablando": 3.68,
+  "palabras_primeros_3s": 11,
+  "frase_primeros_3s": "¿Por qué te duelen los senos antes de la regla? Si"
+ },
+ "volumen": {
+  "integrado_lufs": -14.1,
+  "por_segundo": [
+   -46.0,
+   -13.5,
+   -25.0,
+   -12.7,
+   -13.4,
+   -15.3,
+   -13.6,
+   -15.1,
+   -21.0,
+   -14.4,
+   -13.3,
+   -17.9,
+   -20.3,
+   -13.9,
+   -13.8,
+   -14.0,
+   -17.9,
+   -13.6,
+   -18.0,
+   -14.4,
+   -16.6,
+   -17.6,
+   -16.5,
+   -18.9,
+   -19.6,
+   -13.4,
+   -16.7,
+   -13.7,
+   -19.6,
+   -14.1,
+   -13.8,
+   -13.9,
+   -16.7,
+   -14.1,
+   -21.5,
+   -14.0,
+   -20.4,
+   -13.9,
+   -14.5,
+   -15.5,
+   -15.9,
+   -18.0,
+   -15.0,
+   -14.7,
+   -14.9,
+   -14.8,
+   -14.1,
+   -16.4,
+   -14.7,
+   -21.4,
+   -14.6,
+   -21.1,
+   -15.4,
+   -17.6,
+   -16.2,
+   -14.2,
+   -13.2,
+   -16.9,
+   -14.1,
+   -19.8,
+   -17.1,
+   -14.6,
+   -14.1,
+   -15.0,
+   -15.6,
+   -15.0,
+   -21.4,
+   -14.4,
+   -15.4,
+   -13.3,
+   -16.6,
+   -17.3,
+   -15.8,
+   -20.2,
+   -15.0,
+   -18.5,
+   -12.6,
+   -13.7,
+   -13.8,
+   -15.0,
+   -25.4,
+   -15.2,
+   -16.8,
+   -18.8,
+   -13.3,
+   -13.7,
+   -17.1,
+   -14.2,
+   -14.8,
+   -16.3,
+   -13.1,
+   -14.5,
+   -20.0,
+   -15.4,
+   -14.3,
+   -13.4,
+   -13.2,
+   -12.6,
+   -27.1,
+   -13.2,
+   -13.3,
+   -13.4,
+   -15.4,
+   -13.3,
+   -19.3,
+   -15.9,
+   -15.0,
+   -14.4,
+   -15.5,
+   -14.0,
+   -14.9,
+   -20.2,
+   -18.9,
+   -14.9,
+   -17.6,
+   -14.6,
+   -23.1,
+   -17.1,
+   -15.3,
+   -13.7,
+   -15.6,
+   -13.8,
+   -22.8,
+   -13.8,
+   -19.9,
+   -13.3,
+   -12.6,
+   -21.1,
+   -14.1,
+   -12.3,
+   -17.9,
+   -13.2,
+   -16.7,
+   -14.4,
+   -14.9,
+   -14.3,
+   -17.5,
+   -14.8,
+   -13.4,
+   -20.4,
+   -13.1,
+   -12.3,
+   -13.1,
+   -15.3,
+   -74.0
+  ],
+  "silencios": [
+   {
+    "desde": 21.8,
+    "hasta": 22.2
+   },
+   {
+    "desde": 79.9,
+    "hasta": 80.4
+   },
+   {
+    "desde": 98.4,
+    "hasta": 98.9
+   },
+   {
+    "desde": 116.2,
+    "hasta": 116.6
+   },
+   {
+    "desde": 144.0,
+    "hasta": 144.9
+   }
+  ]
+ }
+}

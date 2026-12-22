@@ -1,0 +1,4044 @@
+{
+ "cortes": [
+  7.63,
+  13.37,
+  40.37,
+  47.17,
+  51.9,
+  56.83,
+  61.87,
+  72.3,
+  84.33,
+  89.5,
+  91.3,
+  92.47,
+  94.1,
+  96.0,
+  99.07,
+  107.8,
+  110.07,
+  111.13,
+  114.73,
+  118.1,
+  123.17,
+  127.63,
+  142.27,
+  145.73,
+  156.9,
+  160.5,
+  163.67,
+  165.77,
+  166.97,
+  172.6,
+  174.47,
+  179.3,
+  189.77,
+  223.73,
+  231.17,
+  234.07,
+  244.47,
+  265.6,
+  280.77,
+  284.6,
+  293.43,
+  294.93,
+  297.33,
+  303.23,
+  308.0
+ ],
+ "n_cortes": 45,
+ "primer_corte_s": 7.63,
+ "cortes_por_10s": 1.43,
+ "plano_medio_s": 6.83,
+ "plano_mas_largo_s": 33.96,
+ "texto_pantalla": [
+  {
+   "desde": 0.0,
+   "hasta": 0.0,
+   "texto": "Bukele",
+   "zona": "arriba"
+  },
+  {
+   "desde": 0.5,
+   "hasta": 0.5,
+   "texto": "Bukele pregunto",
+   "zona": "arriba"
+  },
+  {
+   "desde": 1.0,
+   "hasta": 1.0,
+   "texto": "Bukele pregunto por / Nayib Bukele / @nayibbukele / Kote kay sa a ye? / Ban nou adres egzak la, / n ap detwi I. / Donde esta esa casa? Dennos la / direccion exacta,y la vamos a destruir.",
+   "zona": "abajo"
+  },
+  {
+   "desde": 1.5,
+   "hasta": 1.5,
+   "texto": "Bukele pregunto por / donde / Nayib Bukele / @nayibbukele / Kote kay sa a ye? / Ban nou adres egzak la, / n ap detwi I. / Donde esta esa casa? Dennos la / direccion exacta,y la vamos a destruir.",
+   "zona": "centro"
+  },
+  {
+   "desde": 2.0,
+   "hasta": 2.0,
+   "texto": "quedaba la casa / Nayib Bukele / @nayibbukele / Kote kay sa a ye? / Ban nou adres egzak la, / n ap detwi I. / Donde esta esa casa? Dennos la / direccion exacta,y la vamos a destruir.",
+   "zona": "abajo"
+  },
+  {
+   "desde": 2.5,
+   "hasta": 2.5,
+   "texto": "quedaba la casa del / jefe / Nayib Bukele / @nayibbukele / Kote kay sa a ye? / Ban nou adres egzak la, / n ap detwi I. / Donde esta esa casa? Dennos la / direccion exacta,y la vamos a destruir.",
+   "zona": "centro"
+  },
+  {
+   "desde": 3.0,
+   "hasta": 3.0,
+   "texto": "una pandilla.",
+   "zona": "arriba"
+  },
+  {
+   "desde": 3.5,
+   "hasta": 3.5,
+   "texto": "una pandilla. / 2 dias despues",
+   "zona": "centro"
+  },
+  {
+   "desde": 4.0,
+   "hasta": 4.0,
+   "texto": "Dos dias despues, / 2 dias despues",
+   "zona": "centro"
+  },
+  {
+   "desde": 4.5,
+   "hasta": 4.5,
+   "texto": "Dos dias despues, esa",
+   "zona": "arriba"
+  },
+  {
+   "desde": 5.0,
+   "hasta": 5.0,
+   "texto": "Dos dias despues, esa / casa",
+   "zona": "arriba"
+  },
+  {
+   "desde": 5.5,
+   "hasta": 5.5,
+   "texto": "no existia.",
+   "zona": "arriba"
+  },
+  {
+   "desde": 6.5,
+   "hasta": 6.5,
+   "texto": "Y lo mas raro",
+   "zona": "arriba"
+  },
+  {
+   "desde": 7.0,
+   "hasta": 7.0,
+   "texto": "la",
+   "zona": "arriba"
+  },
+  {
+   "desde": 7.5,
+   "hasta": 7.5,
+   "texto": "la casa no / EI Salvador",
+   "zona": "centro"
+  },
+  {
+   "desde": 8.0,
+   "hasta": 8.0,
+   "texto": "la casa no estah en / EI Salvador",
+   "zona": "centro"
+  },
+  {
+   "desde": 8.5,
+   "hasta": 8.5,
+   "texto": "Salvador. / EISalvador",
+   "zona": "centro"
+  },
+  {
+   "desde": 9.0,
+   "hasta": 9.0,
+   "texto": "Estaba / EI Salvador",
+   "zona": "centro"
+  },
+  {
+   "desde": 9.5,
+   "hasta": 9.5,
+   "texto": "Estaba en Haiti. / Haiti",
+   "zona": "centro"
+  },
+  {
+   "desde": 10.0,
+   "hasta": 10.0,
+   "texto": "Para entender / Haiti",
+   "zona": "centro"
+  },
+  {
+   "desde": 10.5,
+   "hasta": 10.5,
+   "texto": "Para entender como / Haiti",
+   "zona": "centro"
+  },
+  {
+   "desde": 11.0,
+   "hasta": 11.0,
+   "texto": "Bukele / Haiti",
+   "zona": "centro"
+  },
+  {
+   "desde": 11.5,
+   "hasta": 11.5,
+   "texto": "Bukele hasta ahi, / Haiti",
+   "zona": "centro"
+  },
+  {
+   "desde": 12.0,
+   "hasta": 12.0,
+   "texto": "regresar / Haiti / NOVIEMBRE",
+   "zona": "centro"
+  },
+  {
+   "desde": 12.5,
+   "hasta": 12.5,
+   "texto": "regresar unas / semanas. / Haiti / OCTUBRE / 22 / unas semanas antes",
+   "zona": "centro"
+  },
+  {
+   "desde": 13.0,
+   "hasta": 13.0,
+   "texto": "arunas / semanas. / Haiti / OCTUBRE / 18 / unassemanasantes",
+   "zona": "centro"
+  },
+  {
+   "desde": 13.5,
+   "hasta": 13.5,
+   "texto": "Haiti / Haiti",
+   "zona": "centro"
+  },
+  {
+   "desde": 14.0,
+   "hasta": 14.0,
+   "texto": "Haiti es el pais / Haiti",
+   "zona": "centro"
+  },
+  {
+   "desde": 14.5,
+   "hasta": 14.5,
+   "texto": "Haiti es el pais mas / pobre / Haiti / el pais mas pobre de America",
+   "zona": "centro"
+  },
+  {
+   "desde": 15.0,
+   "hasta": 15.0,
+   "texto": "de America, / Haiti / el pais mas pobre de America",
+   "zona": "centro"
+  },
+  {
+   "desde": 15.5,
+   "hasta": 15.5,
+   "texto": "de America,y / comparte / Haiti / el pais mas pobre de America",
+   "zona": "centro"
+  },
+  {
+   "desde": 16.0,
+   "hasta": 16.0,
+   "texto": "de America,y / comparte isla / Haiti / el pais mas pobre de America",
+   "zona": "centro"
+  },
+  {
+   "desde": 16.5,
+   "hasta": 16.5,
+   "texto": "con Republica / Haiti / Rep.Dominicana / el pais mas pobre de America",
+   "zona": "centro"
+  },
+  {
+   "desde": 17.0,
+   "hasta": 17.0,
+   "texto": "con Republica / Dominicana. / Haiti / Rep.Dominicana / el pais mas pobre de America",
+   "zona": "centro"
+  },
+  {
+   "desde": 17.5,
+   "hasta": 17.5,
+   "texto": "Hoy.",
+   "zona": "arriba"
+  },
+  {
+   "desde": 18.0,
+   "hasta": 18.0,
+   "texto": "Hoy, casi toda",
+   "zona": "arriba"
+  },
+  {
+   "desde": 18.5,
+   "hasta": 18.5,
+   "texto": "Hoy, casi toda su / capital,",
+   "zona": "arriba"
+  },
+  {
+   "desde": 19.0,
+   "hasta": 19.0,
+   "texto": "Puerto / Puerto Principe",
+   "zona": "arriba"
+  },
+  {
+   "desde": 19.5,
+   "hasta": 19.5,
+   "texto": "Puerto Principe, / Puerto Principe / Cite Soleil / Croix-des-Bouquets / Delmas / Carrefour / Petion-Ville",
+   "zona": "centro"
+  },
+  {
+   "desde": 20.0,
+   "hasta": 20.0,
+   "texto": "Puerto Principe,esta / en / Puerto Principe / CiteSoleil Croix-des-Bouquets / Delmas / Carrefour / Petion-Ville",
+   "zona": "centro"
+  },
+  {
+   "desde": 20.5,
+   "hasta": 20.5,
+   "texto": "de pandillas. / Cite Soleil Croix-des-Bouquets / Delmas / Carrefour / Petion-Ville / en manos depandillas",
+   "zona": "centro"
+  },
+  {
+   "desde": 21.0,
+   "hasta": 21.0,
+   "texto": "del pandillas. / Cite Soleil Croix-des-Bouquets / Delmas / Carrefour / Petion-Ville / en manos depandillas",
+   "zona": "centro"
+  },
+  {
+   "desde": 21.5,
+   "hasta": 21.5,
+   "texto": "Controlan las / CiteSoleil Croix-des-Bouquets / Delmas / Carrefour / Petion-Ville / las carreteras",
+   "zona": "centro"
+  },
+  {
+   "desde": 22.0,
+   "hasta": 22.0,
+   "texto": "Controlan las / carreteras, / CiteSoleil Croix-des-Bouquets / Delmas / Carrefour / Petion-Ville / las carreteras",
+   "zona": "centro"
+  },
+  {
+   "desde": 22.5,
+   "hasta": 22.5,
+   "texto": "Controlan las / carreteras,los / CiteSoleil Croix-des-Bouquets / Delmas / Carrefour / Petion-Ville / los barrios",
+   "zona": "centro"
+  },
+  {
+   "desde": 23.0,
+   "hasta": 23.0,
+   "texto": "barrios / CiteSoleil Croix-des-Bouquets / Delmas / Carrefour / Petion-Ville / losbarrios",
+   "zona": "centro"
+  },
+  {
+   "desde": 23.5,
+   "hasta": 23.5,
+   "texto": "barrios y hasta la / entrada / CiteSoleil Croix-des-Bouquets / Delmas / Carrefour / Petion-Ville / la entradaa la ciudad",
+   "zona": "centro"
+  },
+  {
+   "desde": 24.0,
+   "hasta": 24.0,
+   "texto": "CiteSoleil Croix-des-Bouquet / Delmas / Carrefour / Petion-Ville / la entrada a la ciudad",
+   "zona": "abajo"
+  },
+  {
+   "desde": 24.5,
+   "hasta": 24.5,
+   "texto": "Casi / GOUTIK",
+   "zona": "arriba"
+  },
+  {
+   "desde": 25.0,
+   "hasta": 25.0,
+   "texto": "Casi unmillon / SUUTIK / casi 1.5 millones / DEJARON SUS CASAS",
+   "zona": "centro"
+  },
+  {
+   "desde": 25.5,
+   "hasta": 25.5,
+   "texto": "Casi unmillon / medio de / SOUTIK / casi 1.5 millones / DEJARON SUS CASAS",
+   "zona": "centro"
+  },
+  {
+   "desde": 26.0,
+   "hasta": 26.0,
+   "texto": "personas / SOUTIK / casi 1.5 millones / DEJARON SUS CASAS",
+   "zona": "centro"
+  },
+  {
+   "desde": 26.5,
+   "hasta": 26.5,
+   "texto": "personas han tenido / que / casi 1.5 millones / DEJARON SUS CASAS",
+   "zona": "centro"
+  },
+  {
+   "desde": 27.0,
+   "hasta": 27.0,
+   "texto": "sus / CUUTIK / casi 1.5 millones / DEJARON SUS CASAS",
+   "zona": "centro"
+  },
+  {
+   "desde": 27.5,
+   "hasta": 27.5,
+   "texto": "sus casas. / PHAR! VUTIK / casi 1.5 millones / DEJARON SUS CASAS",
+   "zona": "centro"
+  },
+  {
+   "desde": 28.0,
+   "hasta": 28.0,
+   "texto": "una de las / 40OMAW07",
+   "zona": "centro"
+  },
+  {
+   "desde": 28.5,
+   "hasta": 28.5,
+   "texto": "una de las pandillas / 40OMAW0",
+   "zona": "centro"
+  },
+  {
+   "desde": 29.0,
+   "hasta": 29.0,
+   "texto": "temidas / 40OMAWO",
+   "zona": "centro"
+  },
+  {
+   "desde": 29.5,
+   "hasta": 29.5,
+   "texto": "temidas se llama / 40OMAW07",
+   "zona": "centro"
+  },
+  {
+   "desde": 30.0,
+   "hasta": 30.0,
+   "texto": "temidas se llama / 40OMAWO",
+   "zona": "centro"
+  },
+  {
+   "desde": 30.5,
+   "hasta": 30.5,
+   "texto": "temidas se llama 400 / 400MAW0 / 400Mawozo",
+   "zona": "centro"
+  },
+  {
+   "desde": 31.0,
+   "hasta": 31.0,
+   "texto": "temidas se llama 400 / Mawozo. / 400MAW0 / 400Mawozo",
+   "zona": "centro"
+  },
+  {
+   "desde": 31.5,
+   "hasta": 31.5,
+   "texto": "Su nombre / 40OMAWD",
+   "zona": "arriba"
+  },
+  {
+   "desde": 32.0,
+   "hasta": 32.0,
+   "texto": "Su nombre quiere / decir / 4OOMAWOZ",
+   "zona": "arriba"
+  },
+  {
+   "desde": 32.5,
+   "hasta": 32.5,
+   "texto": "asi como / 400MAWOZO",
+   "zona": "centro"
+  },
+  {
+   "desde": 33.0,
+   "hasta": 33.0,
+   "texto": "asi como 《los / 4OOMAWOZ0",
+   "zona": "centro"
+  },
+  {
+   "desde": 33.5,
+   "hasta": 33.5,
+   "texto": "asi como 《los / cuatrocientos / 4OOMAWOZ0",
+   "zona": "centro"
+  },
+  {
+   "desde": 34.0,
+   "hasta": 34.0,
+   "texto": "novatos> / 4OOMAW0Z0 / 《los 4o0 novatos》",
+   "zona": "centro"
+  },
+  {
+   "desde": 34.5,
+   "hasta": 34.5,
+   "texto": "Pero / 4OOMAWOZ0 / 《los 4o0 novatos》",
+   "zona": "centro"
+  },
+  {
+   "desde": 35.0,
+   "hasta": 35.0,
+   "texto": "Pero de novatos / 4OOMAWOZ0 / 《los 4o0 novatos》",
+   "zona": "centro"
+  },
+  {
+   "desde": 35.5,
+   "hasta": 35.5,
+   "texto": "Pero de novatos no / tienen / 4OOMAWOZO / 《los 4o0 novatos》",
+   "zona": "centro"
+  },
+  {
+   "desde": 36.0,
+   "hasta": 36.0,
+   "texto": "nada. / 4OOMAWOZO / denovatos,nada",
+   "zona": "centro"
+  },
+  {
+   "desde": 36.5,
+   "hasta": 36.5,
+   "texto": "Dominan / Lago Azuei",
+   "zona": "centro"
+  },
+  {
+   "desde": 37.0,
+   "hasta": 37.0,
+   "texto": "Dominan la llanura / Thomazeau / Ganthier / Croix-des-Bouquets / LagoAzuei / la llanura de Cul-de-Sac",
+   "zona": "centro"
+  },
+  {
+   "desde": 37.5,
+   "hasta": 37.5,
+   "texto": "Cul-de-Sac, / Thomazeau / Ganthier / Croix-des-Bouquets / LagoAzuei / la llanura de Cul-de-Sac",
+   "zona": "centro"
+  },
+  {
+   "desde": 38.0,
+   "hasta": 38.0,
+   "texto": "Cul-de-Sac,al este / Thomazeau / Croix-des-Bouquets Ganthier / LagoAzuei / la llanura de Cul-de-Sac",
+   "zona": "centro"
+  },
+  {
+   "desde": 38.5,
+   "hasta": 38.5,
+   "texto": "capital, / Thomazeau / Croix-des-Bouquets Ganthier / Puerto Principe / LagoAzuei / la llanura de Cul-de-Sac",
+   "zona": "centro"
+  },
+  {
+   "desde": 39.0,
+   "hasta": 39.0,
+   "texto": "capital,en el / CrPuerto.Principets Thomazeau / Ganthier / LagoAzuei / la llanura de Cul-de-Sac",
+   "zona": "centro"
+  },
+  {
+   "desde": 39.5,
+   "hasta": 39.5,
+   "texto": "capital, en el camino / hacia / Croix-des-Bouquihomazeau Puerto Principe / Ganthier / LagoAzuei / la llanura de Cul-de-Sac",
+   "zona": "centro"
+  },
+  {
+   "desde": 40.0,
+   "hasta": 40.0,
+   "texto": "frontera. / Puerto Principe / Croix-des-BouqThomazeau / Ganthier / LagoAzuei / la llanura de Cul-de-Sac",
+   "zona": "centro"
+  },
+  {
+   "desde": 40.5,
+   "hasta": 40.5,
+   "texto": "Y su jefe",
+   "zona": "arriba"
+  },
+  {
+   "desde": 41.0,
+   "hasta": 41.0,
+   "texto": "Y su jefe se llama",
+   "zona": "arriba"
+  },
+  {
+   "desde": 41.5,
+   "hasta": 41.5,
+   "texto": "Y su jefe se llama / Wilson / Wilson Joseph / JEFEDELOS400MAWOZO",
+   "zona": "centro"
+  },
+  {
+   "desde": 42.0,
+   "hasta": 42.0,
+   "texto": "Joseph. / Wilson Joseph / JEFEDELOS400MAWOZO",
+   "zona": "centro"
+  },
+  {
+   "desde": 42.5,
+   "hasta": 42.5,
+   "texto": "Le dicen / Wilson Joseph / JEFEDELOS400MAWOZO",
+   "zona": "centro"
+  },
+  {
+   "desde": 43.0,
+   "hasta": 43.0,
+   "texto": "Le dicen 《Lanmo / Lanmo San Jou",
+   "zona": "centro"
+  },
+  {
+   "desde": 43.5,
+   "hasta": 43.5,
+   "texto": "Le dicen 《Lanmo San / Lanmo San Jou",
+   "zona": "centro"
+  },
+  {
+   "desde": 44.0,
+   "hasta": 44.0,
+   "texto": "En criollo / Lanmo San Jou",
+   "zona": "centro"
+  },
+  {
+   "desde": 44.5,
+   "hasta": 44.5,
+   "texto": "En criollo haitiano, / Lanmo San Jou",
+   "zona": "centro"
+  },
+  {
+   "desde": 45.0,
+   "hasta": 45.0,
+   "texto": "Lanmo San Jou",
+   "zona": "abajo"
+  },
+  {
+   "desde": 45.5,
+   "hasta": 45.5,
+   "texto": "decir que la",
+   "zona": "arriba"
+  },
+  {
+   "desde": 46.0,
+   "hasta": 46.0,
+   "texto": "decir que la muerte",
+   "zona": "arriba"
+  },
+  {
+   "desde": 46.5,
+   "hasta": 46.5,
+   "texto": "la muerte no avisa el dia",
+   "zona": "abajo"
+  },
+  {
+   "desde": 47.0,
+   "hasta": 47.0,
+   "texto": "En",
+   "zona": "arriba"
+  },
+  {
+   "desde": 47.5,
+   "hasta": 47.5,
+   "texto": "En dos mil veintiuno, / 2021",
+   "zona": "arriba"
+  },
+  {
+   "desde": 48.0,
+   "hasta": 48.0,
+   "texto": "2021",
+   "zona": "centro"
+  },
+  {
+   "desde": 48.5,
+   "hasta": 48.5,
+   "texto": "pandilla se llevo / 2021",
+   "zona": "arriba"
+  },
+  {
+   "desde": 49.0,
+   "hasta": 49.0,
+   "texto": "pandilla se llevo a / diecisiete / 2021 / 888888888",
+   "zona": "centro"
+  },
+  {
+   "desde": 49.5,
+   "hasta": 49.5,
+   "texto": "misioneros, / 2021 / 888888888 / 88888888 / 17 misioneros / SELOSLLEVOLAPANDILLA",
+   "zona": "centro"
+  },
+  {
+   "desde": 50.0,
+   "hasta": 50.0,
+   "texto": "misioneros, / 2021 / 888888 / 3888： / 17 misioneros / SELOSLLEVOLAPANDILLA",
+   "zona": "centro"
+  },
+  {
+   "desde": 50.5,
+   "hasta": 50.5,
+   "texto": "misioneros,Icasi / todos / 2021 / 88： / 17 misioneros / SELOSLLEVOLAPANDILLA",
+   "zona": "centro"
+  },
+  {
+   "desde": 51.0,
+   "hasta": 51.0,
+   "texto": "Estados / 2021 / 17 misioneros / SELOSLLEVOLAPANDILLA",
+   "zona": "centro"
+  },
+  {
+   "desde": 51.5,
+   "hasta": 51.5,
+   "texto": "Estados Unidos. / 2021 / 17 misioneros / SELOSLLEVOLAPANDILLA",
+   "zona": "centro"
+  },
+  {
+   "desde": 52.0,
+   "hasta": 52.0,
+   "texto": "Desde entonces, / SEBUSCA / Wilson Joseph / 《LanmoSan Jou》 / RECOMPENSADEHASTA",
+   "zona": "centro"
+  },
+  {
+   "desde": 52.5,
+   "hasta": 52.5,
+   "texto": "Desde entonces, / Estados / SEBUSCA / Wilson Joseph / 《LanmoSanJou》 / RECOMPENSADEHASTA",
+   "zona": "centro"
+  },
+  {
+   "desde": 53.0,
+   "hasta": 53.0,
+   "texto": "Desde entonces, / Estados Unidos / SEBUSCA / Wilson Joseph / 《LanmoSanJou》 / RECOMPENSADEHASTA",
+   "zona": "centro"
+  },
+  {
+   "desde": 53.5,
+   "hasta": 53.5,
+   "texto": "ofrece / SEBUSCA / Wilson Joseph / 《LanmoSanJou》 / RECOMPENSA DE HASTA / US$189,128",
+   "zona": "centro"
+  },
+  {
+   "desde": 54.0,
+   "hasta": 54.0,
+   "texto": "ofrece hasta un / SEBUSCA / Wilson Joseph / 《LanmoSanJou》 / RECOMPENSA DEHASTA / US$757,454",
+   "zona": "centro"
+  },
+  {
+   "desde": 54.5,
+   "hasta": 54.5,
+   "texto": "ofrece hasta un / millon de / SEBUSCA / Wilson Joseph / 《Lanmo San Jou》 / RECOMPENSA DE HASTA / US$999,779",
+   "zona": "centro"
+  },
+  {
+   "desde": 55.0,
+   "hasta": 55.0,
+   "texto": "dolares por / SEBUSCA / Wilson Joseph / 《Lanmo San Jou》 / US$1,000,000 RECOMPENSA DE HASTA",
+   "zona": "centro"
+  },
+  {
+   "desde": 55.5,
+   "hasta": 55.5,
+   "texto": "nunca / SEBUSCA / Wilson Joseph / 《Lanmo San Jou》 / US$1,000,000 RECOMPENSA DEHASTA / nunca lo han atrapado",
+   "zona": "centro"
+  },
+  {
+   "desde": 56.0,
+   "hasta": 56.0,
+   "texto": "nunca lohan / atrapado. / SEBUSCA / Wilson Joseph / 《Lanmo San Jou》 / US$1,000,000 RECOMPENSA DE HASTA / nunca lo han atrapado",
+   "zona": "centro"
+  },
+  {
+   "desde": 56.5,
+   "hasta": 56.5,
+   "texto": "nunca llo han / atrapado. / SEBUSCA / Wilson Joseph / 《Lanmo San Jou》 / US$1,000,000 RECOMPENSA DEHASTA / nunca lo han atrapado",
+   "zona": "centro"
+  },
+  {
+   "desde": 57.0,
+   "hasta": 57.0,
+   "texto": "Ahora, qué",
+   "zona": "arriba"
+  },
+  {
+   "desde": 57.5,
+   "hasta": 57.5,
+   "texto": "Ahora, qué tiene / que ver Ei / EI Salvador",
+   "zona": "centro"
+  },
+  {
+   "desde": 58.0,
+   "hasta": 58.0,
+   "texto": "Salvador con / EISalvador",
+   "zona": "centro"
+  },
+  {
+   "desde": 58.5,
+   "hasta": 58.5,
+   "texto": "Salvador con todo / esto? / EISalvador",
+   "zona": "centro"
+  },
+  {
+   "desde": 59.0,
+   "hasta": 59.0,
+   "texto": "Haiti / EI Salvador",
+   "zona": "centro"
+  },
+  {
+   "desde": 59.5,
+   "hasta": 59.5,
+   "texto": "Haiti le pidi6 / El Salvador / Haiti pide ayuda al mundo",
+   "zona": "centro"
+  },
+  {
+   "desde": 60.0,
+   "hasta": 60.0,
+   "texto": "Haiti le pidioayuda al / mundo / Haiti pide ayuda al mundo",
+   "zona": "centro"
+  },
+  {
+   "desde": 60.5,
+   "hasta": 60.5,
+   "texto": "para enfrentar / Haiti pide ayuda al mundo",
+   "zona": "centro"
+  },
+  {
+   "desde": 61.0,
+   "hasta": 61.5,
+   "texto": "pandillas. / Haiti pide ayuda al mundo",
+   "zona": "centro"
+  },
+  {
+   "desde": 62.0,
+   "hasta": 62.0,
+   "texto": "Y EI Salvador",
+   "zona": "arriba"
+  },
+  {
+   "desde": 62.5,
+   "hasta": 62.5,
+   "texto": "Y El Salvador mando",
+   "zona": "arriba"
+  },
+  {
+   "desde": 63.0,
+   "hasta": 63.0,
+   "texto": "doscientos / 200 militares / DE ELSALVADOR EN HAITi",
+   "zona": "centro"
+  },
+  {
+   "desde": 63.5,
+   "hasta": 63.5,
+   "texto": "doscientos militares, / 200 militares / DE ELSALVADOR EN HAITi",
+   "zona": "centro"
+  },
+  {
+   "desde": 64.0,
+   "hasta": 64.0,
+   "texto": "doscientos militares, / sobre / 200 militares / DE ELSALVADOR EN HAITi",
+   "zona": "centro"
+  },
+  {
+   "desde": 64.5,
+   "hasta": 64.5,
+   "texto": "todo para / 200 militares / DE ELSALVADOR EN HAITi",
+   "zona": "centro"
+  },
+  {
+   "desde": 65.0,
+   "hasta": 65.0,
+   "texto": "todo para atender / heridos / heridos y evacuaciones",
+   "zona": "centro"
+  },
+  {
+   "desde": 65.5,
+   "hasta": 65.5,
+   "texto": "sacarlos / heridosy evacuaciones",
+   "zona": "centro"
+  },
+  {
+   "desde": 66.0,
+   "hasta": 66.5,
+   "texto": "sacarlos en / helicoptero. / heridos y evacuaciones",
+   "zona": "centro"
+  },
+  {
+   "desde": 67.0,
+   "hasta": 67.0,
+   "texto": "Entre ellos",
+   "zona": "arriba"
+  },
+  {
+   "desde": 67.5,
+   "hasta": 67.5,
+   "texto": "Entre ellos iban / cuatro / 4 tecnicos de aviacion",
+   "zona": "centro"
+  },
+  {
+   "desde": 68.0,
+   "hasta": 68.0,
+   "texto": "tecnicos / 4 tecnicos de aviacion",
+   "zona": "centro"
+  },
+  {
+   "desde": 68.5,
+   "hasta": 68.5,
+   "texto": "tecnicos de aviacion: / 4 tecnicos de aviacion",
+   "zona": "centro"
+  },
+  {
+   "desde": 69.0,
+   "hasta": 69.0,
+   "texto": "tecnicos de aviacion: / los que / 4 tecnicos de aviacion",
+   "zona": "centro"
+  },
+  {
+   "desde": 69.5,
+   "hasta": 69.5,
+   "texto": "mantienen / funcionando / 4 tecnicos de aviacion",
+   "zona": "centro"
+  },
+  {
+   "desde": 70.0,
+   "hasta": 70.5,
+   "texto": "helicopteros, / 4 tecnicos de aviacion",
+   "zona": "centro"
+  },
+  {
+   "desde": 71.0,
+   "hasta": 71.0,
+   "texto": "No eran / no eran soldados de combate",
+   "zona": "centro"
+  },
+  {
+   "desde": 71.5,
+   "hasta": 71.5,
+   "texto": "No eran soldados de / no eran soldados de combate",
+   "zona": "centro"
+  },
+  {
+   "desde": 72.0,
+   "hasta": 72.0,
+   "texto": "No eran soldados de / combate. / no eran soldados de combate",
+   "zona": "centro"
+  },
+  {
+   "desde": 72.5,
+   "hasta": 72.5,
+   "texto": "El dieciocho / SUPEMACHE / OCTUBRE / 18",
+   "zona": "centro"
+  },
+  {
+   "desde": 73.0,
+   "hasta": 73.0,
+   "texto": "El dieciocho de / octubre, / SUPEMACHE / OCTUBRE / 18",
+   "zona": "centro"
+  },
+  {
+   "desde": 73.5,
+   "hasta": 73.5,
+   "texto": "cuatro / SUPEMACHE / OCTUBRE / 18",
+   "zona": "centro"
+  },
+  {
+   "desde": 74.0,
+   "hasta": 74.0,
+   "texto": "cuatro volvian de / SUPEMACHE / OCTUBRE / 18 / volvian del supermercado",
+   "zona": "centro"
+  },
+  {
+   "desde": 74.5,
+   "hasta": 74.5,
+   "texto": "supermercado / SUPEMACHE / OCTUBRE / 18 / volvian del supermercado",
+   "zona": "centro"
+  },
+  {
+   "desde": 75.0,
+   "hasta": 75.0,
+   "texto": "supermercadola su / base. / SUPEMACHE / OCTUBRE / 18 / volvian del supermercado",
+   "zona": "centro"
+  },
+  {
+   "desde": 75.5,
+   "hasta": 75.5,
+   "texto": "Iban / SUPEMACHE",
+   "zona": "arriba"
+  },
+  {
+   "desde": 76.0,
+   "hasta": 76.0,
+   "texto": "Iban en una / camioneta / SUPEMACHE",
+   "zona": "arriba"
+  },
+  {
+   "desde": 76.5,
+   "hasta": 76.5,
+   "texto": "blindada. / CHE / camioneta blindada",
+   "zona": "centro"
+  },
+  {
+   "desde": 77.0,
+   "hasta": 77.0,
+   "texto": "Al pasar",
+   "zona": "arriba"
+  },
+  {
+   "desde": 77.5,
+   "hasta": 78.0,
+   "texto": "Croix-des-Bouquets, / Croix-des-Bouquets",
+   "zona": "arriba"
+  },
+  {
+   "desde": 78.5,
+   "hasta": 78.5,
+   "texto": "hombres / Croix-des-Bouquets",
+   "zona": "arriba"
+  },
+  {
+   "desde": 79.0,
+   "hasta": 79.0,
+   "texto": "hombres armados",
+   "zona": "arriba"
+  },
+  {
+   "desde": 79.5,
+   "hasta": 79.5,
+   "texto": "hombres armados los / rodearon. / losrodearon",
+   "zona": "centro"
+  },
+  {
+   "desde": 80.0,
+   "hasta": 80.0,
+   "texto": "Le lanzaron / losrodearon",
+   "zona": "centro"
+  },
+  {
+   "desde": 80.5,
+   "hasta": 80.5,
+   "texto": "Le lanzaron un / explosivo",
+   "zona": "arriba"
+  },
+  {
+   "desde": 81.0,
+   "hasta": 81.5,
+   "texto": "camioneta,",
+   "zona": "arriba"
+  },
+  {
+   "desde": 82.0,
+   "hasta": 82.0,
+   "texto": "camioneta,y la / prendieron",
+   "zona": "arriba"
+  },
+  {
+   "desde": 82.5,
+   "hasta": 82.5,
+   "texto": "fuego.",
+   "zona": "arriba"
+  },
+  {
+   "desde": 83.0,
+   "hasta": 83.0,
+   "texto": "Y los cuatro / 6888",
+   "zona": "centro"
+  },
+  {
+   "desde": 83.5,
+   "hasta": 83.5,
+   "texto": "Ylos cuatro / desaparecieron. / 6888 / los cuatro desaparecieron",
+   "zona": "centro"
+  },
+  {
+   "desde": 84.0,
+   "hasta": 84.0,
+   "texto": "los cuatro / desaparecieron. / los cuatro desaparecieron",
+   "zona": "centro"
+  },
+  {
+   "desde": 84.5,
+   "hasta": 84.5,
+   "texto": "Dos semanas / 2 semanas despues",
+   "zona": "arriba"
+  },
+  {
+   "desde": 85.0,
+   "hasta": 85.0,
+   "texto": "Dos semanas / despues, / 2 semanas despues",
+   "zona": "arriba"
+  },
+  {
+   "desde": 85.5,
+   "hasta": 85.5,
+   "texto": "policia / 2 semanas despues",
+   "zona": "arriba"
+  },
+  {
+   "desde": 86.0,
+   "hasta": 86.0,
+   "texto": "policia encontro la / 2 semanas despues",
+   "zona": "arriba"
+  },
+  {
+   "desde": 86.5,
+   "hasta": 86.5,
+   "texto": "policia encontro la / camioneta,",
+   "zona": "arriba"
+  },
+  {
+   "desde": 87.0,
+   "hasta": 87.0,
+   "texto": "quemada / quemada y vacia",
+   "zona": "centro"
+  },
+  {
+   "desde": 87.5,
+   "hasta": 87.5,
+   "texto": "quemada yl vacia. / quemada y vacia",
+   "zona": "centro"
+  },
+  {
+   "desde": 88.0,
+   "hasta": 88.0,
+   "texto": "De ellos,",
+   "zona": "arriba"
+  },
+  {
+   "desde": 88.5,
+   "hasta": 88.5,
+   "texto": "De ellos, ni / ni rastro",
+   "zona": "centro"
+  },
+  {
+   "desde": 89.0,
+   "hasta": 89.0,
+   "texto": "De ellos,ni rastro. / ni rastro",
+   "zona": "centro"
+  },
+  {
+   "desde": 89.5,
+   "hasta": 89.5,
+   "texto": "ahi",
+   "zona": "arriba"
+  },
+  {
+   "desde": 90.0,
+   "hasta": 90.0,
+   "texto": "ahi fue cuando / Bukele / Nayib Bukele",
+   "zona": "centro"
+  },
+  {
+   "desde": 90.5,
+   "hasta": 91.0,
+   "texto": "enojo.",
+   "zona": "arriba"
+  },
+  {
+   "desde": 91.5,
+   "hasta": 91.5,
+   "texto": "presidente / su megacarcel, en El Salvador",
+   "zona": "arriba"
+  },
+  {
+   "desde": 92.0,
+   "hasta": 92.0,
+   "texto": "El presidente que / encerro / su megacarcel, en El Salvador",
+   "zona": "arriba"
+  },
+  {
+   "desde": 92.5,
+   "hasta": 92.5,
+   "texto": "miles / miles de pandilleros, presos",
+   "zona": "arriba"
+  },
+  {
+   "desde": 93.0,
+   "hasta": 93.0,
+   "texto": "miles de pandilleros / miles de pandilleros, presos",
+   "zona": "arriba"
+  },
+  {
+   "desde": 93.5,
+   "hasta": 93.5,
+   "texto": "pais / miles de pandilleros, presos",
+   "zona": "arriba"
+  },
+  {
+   "desde": 94.0,
+   "hasta": 94.0,
+   "texto": "paisles",
+   "zona": "arriba"
+  },
+  {
+   "desde": 94.5,
+   "hasta": 94.5,
+   "texto": "mensaje / un mensaje a las pandillas de Haiti",
+   "zona": "centro"
+  },
+  {
+   "desde": 95.0,
+   "hasta": 95.0,
+   "texto": "las pandillas / un mensaje a las pandillas de Haiti",
+   "zona": "centro"
+  },
+  {
+   "desde": 95.5,
+   "hasta": 95.5,
+   "texto": "las ndillas Haiti. / un mensaje a las pandillas de Haiti",
+   "zona": "centro"
+  },
+  {
+   "desde": 96.0,
+   "hasta": 96.0,
+   "texto": "Que le devolvieran / devuelvan a mis hombres...",
+   "zona": "centro"
+  },
+  {
+   "desde": 96.5,
+   "hasta": 96.5,
+   "texto": "Que le devolvieran a / devuelvan a mis hombres...",
+   "zona": "centro"
+  },
+  {
+   "desde": 97.0,
+   "hasta": 97.0,
+   "texto": "hombres, / devuelvan a mis hombres...",
+   "zona": "centro"
+  },
+  {
+   "desde": 97.5,
+   "hasta": 97.5,
+   "texto": "hombres, o iban a / devuelvan a mis hombres...",
+   "zona": "centro"
+  },
+  {
+   "desde": 98.0,
+   "hasta": 98.0,
+   "texto": "devuelvan a mis hombres... / ...o habra consecuencias",
+   "zona": "abajo"
+  },
+  {
+   "desde": 98.5,
+   "hasta": 98.5,
+   "texto": "consecuencias. / devuelvan a mis hombres.. / ...o habra consecuencias",
+   "zona": "centro"
+  },
+  {
+   "desde": 99.0,
+   "hasta": 99.0,
+   "texto": "no",
+   "zona": "arriba"
+  },
+  {
+   "desde": 99.5,
+   "hasta": 99.5,
+   "texto": "no se quedo en / palabras. / no se quedo en palabras",
+   "zona": "centro"
+  },
+  {
+   "desde": 100.0,
+   "hasta": 100.0,
+   "texto": "En / no se quedo en palabras",
+   "zona": "centro"
+  },
+  {
+   "desde": 100.5,
+   "hasta": 100.5,
+   "texto": "En unas dos / no se quedo en palabras",
+   "zona": "centro"
+  },
+  {
+   "desde": 101.0,
+   "hasta": 101.0,
+   "texto": "En unas dos semanas, / no se quedo en palabras",
+   "zona": "centro"
+  },
+  {
+   "desde": 101.5,
+   "hasta": 101.5,
+   "texto": "doscientos / 200 / MILITARES DE EL SALVADOR EN HAITi",
+   "zona": "centro"
+  },
+  {
+   "desde": 102.0,
+   "hasta": 102.5,
+   "texto": "doscientos militares / 200 / MILITARES DE EL SALVADOR EN HAITi",
+   "zona": "centro"
+  },
+  {
+   "desde": 103.0,
+   "hasta": 103.0,
+   "texto": "708 / MILITARES DE EL SALVADOR EN HAITi",
+   "zona": "abajo"
+  },
+  {
+   "desde": 103.5,
+   "hasta": 103.5,
+   "texto": "dosmil. / 1,821 / MILITARES DE EL SALVADOREN HAITi",
+   "zona": "centro"
+  },
+  {
+   "desde": 104.0,
+   "hasta": 104.0,
+   "texto": "Diez / x10",
+   "zona": "centro"
+  },
+  {
+   "desde": 104.5,
+   "hasta": 104.5,
+   "texto": "Diez veces mas. / x10",
+   "zona": "centro"
+  },
+  {
+   "desde": 105.0,
+   "hasta": 105.0,
+   "texto": "Llegaron / x10",
+   "zona": "centro"
+  },
+  {
+   "desde": 105.5,
+   "hasta": 105.5,
+   "texto": "Llegaron soldados, / soldados",
+   "zona": "centro"
+  },
+  {
+   "desde": 106.0,
+   "hasta": 106.0,
+   "texto": "Llegaron soldados, / camiones / camiones",
+   "zona": "centro"
+  },
+  {
+   "desde": 106.5,
+   "hasta": 107.0,
+   "texto": "helicopteros / helicopteros de ataque",
+   "zona": "centro"
+  },
+  {
+   "desde": 107.5,
+   "hasta": 107.5,
+   "texto": "helicopterosde / ataque. / helicopteros de ataque",
+   "zona": "centro"
+  },
+  {
+   "desde": 108.0,
+   "hasta": 108.0,
+   "texto": "Su mision: / mision:encontrarlos",
+   "zona": "centro"
+  },
+  {
+   "desde": 108.5,
+   "hasta": 108.5,
+   "texto": "Su mision: encontrar / mision:encontrarlos",
+   "zona": "centro"
+  },
+  {
+   "desde": 109.0,
+   "hasta": 109.0,
+   "texto": "cuatro / mision:encontrarlos",
+   "zona": "centro"
+  },
+  {
+   "desde": 109.5,
+   "hasta": 109.5,
+   "texto": "cuatro tecnicos. / mision:encontrarlos",
+   "zona": "centro"
+  },
+  {
+   "desde": 110.0,
+   "hasta": 110.0,
+   "texto": "Pero el / tecnico tecnico / tecnico / tecnico",
+   "zona": "centro"
+  },
+  {
+   "desde": 110.5,
+   "hasta": 110.5,
+   "texto": "Pero el caso se / enredo. / tecnico / tecnico / tecnico / el caso se enred6",
+   "zona": "centro"
+  },
+  {
+   "desde": 111.0,
+   "hasta": 111.0,
+   "texto": "Una",
+   "zona": "arriba"
+  },
+  {
+   "desde": 111.5,
+   "hasta": 111.5,
+   "texto": "Una organizaci6n",
+   "zona": "arriba"
+  },
+  {
+   "desde": 112.0,
+   "hasta": 112.0,
+   "texto": "Una organizacion / entrego",
+   "zona": "arriba"
+  },
+  {
+   "desde": 112.5,
+   "hasta": 112.5,
+   "texto": "restos",
+   "zona": "arriba"
+  },
+  {
+   "desde": 113.0,
+   "hasta": 113.0,
+   "texto": "restoslen el / aeropuerto / aeropuerto de Puerto Principe",
+   "zona": "arriba"
+  },
+  {
+   "desde": 113.5,
+   "hasta": 113.5,
+   "texto": "restosen el / aeropuerto y dijo / aeropuerto de Puerto Principe",
+   "zona": "arriba"
+  },
+  {
+   "desde": 114.0,
+   "hasta": 114.0,
+   "texto": "que eran / aeropuerto de Puerto Principe / dijeron que eran ellos",
+   "zona": "centro"
+  },
+  {
+   "desde": 115.0,
+   "hasta": 115.0,
+   "texto": "Bukele lo desminti6: / 《No son nuestros hombres.》",
+   "zona": "centro"
+  },
+  {
+   "desde": 115.5,
+   "hasta": 115.5,
+   "texto": "Bukele lodesminti6: / 《No son nuestros hombres.》",
+   "zona": "centro"
+  },
+  {
+   "desde": 116.0,
+   "hasta": 116.0,
+   "texto": "esos / 《No son nuestros hombres.》",
+   "zona": "centro"
+  },
+  {
+   "desde": 116.5,
+   "hasta": 116.5,
+   "texto": "esos restos / 《No son nuestros hombres.》",
+   "zona": "centro"
+  },
+  {
+   "desde": 117.0,
+   "hasta": 117.0,
+   "texto": "esos restos ni / siquiera / 《No son nuestros hombres.> / uno ni siquiera era de un adulto",
+   "zona": "centro"
+  },
+  {
+   "desde": 117.5,
+   "hasta": 117.5,
+   "texto": "un adulto. / 《No son nuestros hombres.》 / unoni siquiera era deun adulto",
+   "zona": "centro"
+  },
+  {
+   "desde": 118.0,
+   "hasta": 118.0,
+   "texto": "Eljefe / el jefedelos400Mawozo / 400",
+   "zona": "centro"
+  },
+  {
+   "desde": 118.5,
+   "hasta": 118.5,
+   "texto": "El jefe de los / el jefedelos400Mawozo / 400",
+   "zona": "centro"
+  },
+  {
+   "desde": 119.0,
+   "hasta": 119.5,
+   "texto": "El jefe delos 400 / Mawozo / el jefedelos400Mawozo / 400",
+   "zona": "arriba"
+  },
+  {
+   "desde": 120.0,
+   "hasta": 120.0,
+   "texto": "dijo que su pandilla / el jefedelos400Mawozo / 400",
+   "zona": "centro"
+  },
+  {
+   "desde": 120.5,
+   "hasta": 120.5,
+   "texto": "dijo que su pandilla / no / el jefedelos400Mawozo / 400",
+   "zona": "arriba"
+  },
+  {
+   "desde": 121.0,
+   "hasta": 121.0,
+   "texto": "nada / 400 / dice que no fueron ellos",
+   "zona": "centro"
+  },
+  {
+   "desde": 121.5,
+   "hasta": 121.5,
+   "texto": "nada que ver, / 400 / dice que no fueron ellos",
+   "zona": "centro"
+  },
+  {
+   "desde": 122.0,
+   "hasta": 122.0,
+   "texto": "nada que ver, y culpo / CHEN / MECI / culpo a la banda Chen Mechan",
+   "zona": "centro"
+  },
+  {
+   "desde": 122.5,
+   "hasta": 122.5,
+   "texto": "otra / CHEN / MECHAN / culpo a la banda Chen Mechan",
+   "zona": "centro"
+  },
+  {
+   "desde": 123.0,
+   "hasta": 123.0,
+   "texto": "EI / tecnico / tecnico / 40oMawozo / fueotrabanda / tres versiones",
+   "zona": "centro"
+  },
+  {
+   "desde": 123.5,
+   "hasta": 123.5,
+   "texto": "El gobierno de Haiti / tecnico / 40oMawozo / fueotrabanda / tres versiones",
+   "zona": "centro"
+  },
+  {
+   "desde": 124.0,
+   "hasta": 124.0,
+   "texto": "El gobierno de Haiti / dice / tecnico / tecnico / 40oMawozo / fueotrabanda / tres versiones",
+   "zona": "centro"
+  },
+  {
+   "desde": 124.5,
+   "hasta": 124.5,
+   "texto": "se los llevaron. / tecnico / tecnico tecnico / 400Mawozo / Haiti / fueotrabanda / selosllevaron / tres versiones",
+   "zona": "centro"
+  },
+  {
+   "desde": 125.0,
+   "hasta": 125.0,
+   "texto": "EI / tecnico / tecnico tecnico / 40oMawozo ElSalvador / Haiti / fueotrabanda siguenvivos / selosllevaron / tres versiones",
+   "zona": "centro"
+  },
+  {
+   "desde": 125.5,
+   "hasta": 125.5,
+   "texto": "Y El Salvador / tecnico / tecnico tecnico / 40oMawozo ElSalvador / Haiti / fueotrabanda siguenvivos / selosllevaron / tres versiones",
+   "zona": "centro"
+  },
+  {
+   "desde": 126.0,
+   "hasta": 126.0,
+   "texto": "/ El Salvador insiste / tecnico / teenico tecnico / 40oMawozo ElSalvador / Haiti / fueotrabanda siguenvivos / selosllevaron / tres versiones",
+   "zona": "centro"
+  },
+  {
+   "desde": 126.5,
+   "hasta": 126.5,
+   "texto": "VEl Salvador insiste / en que / ticnico / tecnico / tecnico / 4ooMawozo ElSalvador / Haiti / fueotrabanda siguenvivos / selosllevaron / tres versiones",
+   "zona": "centro"
+  },
+  {
+   "desde": 127.0,
+   "hasta": 127.0,
+   "texto": "siguen vivos. / tienico / tecnico / tecnico / 40oMawozo ElSalvador / Haiti / fueotrabanda siguenvivos / selosllevaron / tres versiones",
+   "zona": "centro"
+  },
+  {
+   "desde": 127.5,
+   "hasta": 127.5,
+   "texto": "Mientras",
+   "zona": "arriba"
+  },
+  {
+   "desde": 128.0,
+   "hasta": 128.0,
+   "texto": "Mientras los / buscaban,",
+   "zona": "arriba"
+  },
+  {
+   "desde": 128.5,
+   "hasta": 128.5,
+   "texto": "Haiti",
+   "zona": "arriba"
+  },
+  {
+   "desde": 129.0,
+   "hasta": 129.5,
+   "texto": "Haiti ya trabajaba",
+   "zona": "arriba"
+  },
+  {
+   "desde": 130.0,
+   "hasta": 130.0,
+   "texto": "fuerza, / otra fuerza, que casi nadie ve",
+   "zona": "centro"
+  },
+  {
+   "desde": 130.5,
+   "hasta": 130.5,
+   "texto": "fuerza,una / otra fuerza,que casi nadie ve",
+   "zona": "centro"
+  },
+  {
+   "desde": 131.0,
+   "hasta": 131.0,
+   "texto": "fuerza,una que casi / otra fuerza, que casi nadie ve",
+   "zona": "centro"
+  },
+  {
+   "desde": 131.5,
+   "hasta": 131.5,
+   "texto": "fuerza,una que casi / nadie ve. / otra fuerza, que casi nadie ve",
+   "zona": "centro"
+  },
+  {
+   "desde": 132.0,
+   "hasta": 132.0,
+   "texto": "Una fuerza",
+   "zona": "arriba"
+  },
+  {
+   "desde": 132.5,
+   "hasta": 132.5,
+   "texto": "Una fuerza de / una fuerza de drones",
+   "zona": "centro"
+  },
+  {
+   "desde": 133.0,
+   "hasta": 133.0,
+   "texto": "Una fuerza de / drones. / una fuerza de drones",
+   "zona": "centro"
+  },
+  {
+   "desde": 133.5,
+   "hasta": 133.5,
+   "texto": "Opera desde",
+   "zona": "arriba"
+  },
+  {
+   "desde": 134.0,
+   "hasta": 134.0,
+   "texto": "Opera desdela / oficina / la oficina del primer ministro",
+   "zona": "centro"
+  },
+  {
+   "desde": 134.5,
+   "hasta": 134.5,
+   "texto": "primer / la oficina del primer ministro",
+   "zona": "centro"
+  },
+  {
+   "desde": 135.0,
+   "hasta": 135.0,
+   "texto": "primer ministro, / la oficina del primer ministro",
+   "zona": "centro"
+  },
+  {
+   "desde": 135.5,
+   "hasta": 135.5,
+   "texto": "policia, / junto a la policia",
+   "zona": "centro"
+  },
+  {
+   "desde": 136.0,
+   "hasta": 136.0,
+   "texto": "policia, con / junto a la policia",
+   "zona": "centro"
+  },
+  {
+   "desde": 136.5,
+   "hasta": 136.5,
+   "texto": "policia, con ayuda de / una / con una empresa de seguridad de EE. UU.",
+   "zona": "centro"
+  },
+  {
+   "desde": 137.0,
+   "hasta": 137.0,
+   "texto": "empresa de / con una empresa de seguridad de EE. UU.",
+   "zona": "centro"
+  },
+  {
+   "desde": 137.5,
+   "hasta": 137.5,
+   "texto": "empresa de / seguridad / con una empresa de seguridad de EE. UU.",
+   "zona": "centro"
+  },
+  {
+   "desde": 138.0,
+   "hasta": 138.5,
+   "texto": "Estados Unidos. / con una empresa de seguridad de EE. UU.",
+   "zona": "centro"
+  },
+  {
+   "desde": 139.0,
+   "hasta": 139.0,
+   "texto": "Son drones / ALT59m REC / DIST83m",
+   "zona": "centro"
+  },
+  {
+   "desde": 139.5,
+   "hasta": 139.5,
+   "texto": "Son drones cargados / con / cargados con explosivos / ALT58m REC / DIST81m",
+   "zona": "centro"
+  },
+  {
+   "desde": 140.0,
+   "hasta": 140.0,
+   "texto": "explosivos, / cargados con explosivos / ALT54m REC / DIST76m",
+   "zona": "centro"
+  },
+  {
+   "desde": 140.5,
+   "hasta": 140.5,
+   "texto": "explosivos,que / vuelan / cargados con explosivos / ALT49m REC / DIST68m",
+   "zona": "centro"
+  },
+  {
+   "desde": 141.0,
+   "hasta": 141.0,
+   "texto": "explosivos,que / vuelan directo / cargados con explosivos / ALT40m REC / DIST56m",
+   "zona": "centro"
+  },
+  {
+   "desde": 141.5,
+   "hasta": 141.5,
+   "texto": "a su objetivo. / cargados con explosivos / ALT27m REC / DIST38m",
+   "zona": "centro"
+  },
+  {
+   "desde": 142.0,
+   "hasta": 142.0,
+   "texto": "a su objetivo. / cargados con explosivos / ALT9m REC / DIST13m",
+   "zona": "centro"
+  },
+  {
+   "desde": 142.5,
+   "hasta": 142.5,
+   "texto": "A principios / ENERO / 2026",
+   "zona": "arriba"
+  },
+  {
+   "desde": 143.0,
+   "hasta": 143.0,
+   "texto": "A principios de ano, / ENERO / 2026",
+   "zona": "arriba"
+  },
+  {
+   "desde": 143.5,
+   "hasta": 143.5,
+   "texto": "tumbado",
+   "zona": "arriba"
+  },
+  {
+   "desde": 144.0,
+   "hasta": 144.0,
+   "texto": "tumbadolas casas",
+   "zona": "arriba"
+  },
+  {
+   "desde": 144.5,
+   "hasta": 144.5,
+   "texto": "tumbado las casas de / otro / las casas de otro jefe de pandilla",
+   "zona": "centro"
+  },
+  {
+   "desde": 145.0,
+   "hasta": 145.0,
+   "texto": "depandilla. / las casas de otro jefe de pandilla",
+   "zona": "centro"
+  },
+  {
+   "desde": 146.0,
+   "hasta": 146.0,
+   "texto": "segun el Miami",
+   "zona": "arriba"
+  },
+  {
+   "desde": 146.5,
+   "hasta": 146.5,
+   "texto": "segun el Miami / Herald, / segun el Miami Herald",
+   "zona": "arriba"
+  },
+  {
+   "desde": 147.0,
+   "hasta": 147.0,
+   "texto": "finales / segun el Miami Herald",
+   "zona": "arriba"
+  },
+  {
+   "desde": 147.5,
+   "hasta": 147.5,
+   "texto": "finales de octubre / finales de octubre",
+   "zona": "arriba"
+  },
+  {
+   "desde": 148.0,
+   "hasta": 148.0,
+   "texto": "finales de octubre / atacaron / finales de octubre",
+   "zona": "arriba"
+  },
+  {
+   "desde": 148.5,
+   "hasta": 148.5,
+   "texto": "una casa / finales de octubre",
+   "zona": "arriba"
+  },
+  {
+   "desde": 149.0,
+   "hasta": 149.0,
+   "texto": "una casa del jefe de / finales de octubre",
+   "zona": "arriba"
+  },
+  {
+   "desde": 149.5,
+   "hasta": 149.5,
+   "texto": "400 / finales de octubre / la casadel jefedelos4ooMawozo",
+   "zona": "centro"
+  },
+  {
+   "desde": 150.0,
+   "hasta": 150.0,
+   "texto": "400Mawozo. / finales de octubre / la casadeljefedelos4ooMawozo",
+   "zona": "centro"
+  },
+  {
+   "desde": 150.5,
+   "hasta": 150.5,
+   "texto": "El sobrevivi6, / sobrevivio y se escondi6",
+   "zona": "centro"
+  },
+  {
+   "desde": 151.0,
+   "hasta": 151.0,
+   "texto": "El sobrevivi6, / sobrevivi6 y se escondi6",
+   "zona": "centro"
+  },
+  {
+   "desde": 151.5,
+   "hasta": 151.5,
+   "texto": "El sobrevivio, y se / escondio. / sobrevivi6 y se escondi6",
+   "zona": "centro"
+  },
+  {
+   "desde": 152.0,
+   "hasta": 152.0,
+   "texto": "Entonces, / Usuaria deX / 5denoviembre",
+   "zona": "centro"
+  },
+  {
+   "desde": 152.5,
+   "hasta": 152.5,
+   "texto": "Entonces,a / principios / UsuariadeX / 5denoviembre / principios de noviembre",
+   "zona": "centro"
+  },
+  {
+   "desde": 153.0,
+   "hasta": 153.5,
+   "texto": "noviembre, / UsuariadeX / 5denoviembre / principios de noviembre",
+   "zona": "centro"
+  },
+  {
+   "desde": 154.0,
+   "hasta": 154.0,
+   "texto": "noviembre, una / usuaria / Usuaria deX / 5denoviembre / principios de noviembre",
+   "zona": "centro"
+  },
+  {
+   "desde": 154.5,
+   "hasta": 154.5,
+   "texto": "en / UsuariadeX / 5denoviembre / principios de noviembre",
+   "zona": "centro"
+  },
+  {
+   "desde": 155.0,
+   "hasta": 155.0,
+   "texto": "en X la / Usuaria deX / 5denoviembre",
+   "zona": "arriba"
+  },
+  {
+   "desde": 155.5,
+   "hasta": 155.5,
+   "texto": "en X la foto de una / UsuariadeX / 5denoviembre",
+   "zona": "arriba"
+  },
+  {
+   "desde": 156.0,
+   "hasta": 156.0,
+   "texto": "casa / Usuaria de X / 5denoviembre",
+   "zona": "arriba"
+  },
+  {
+   "desde": 156.5,
+   "hasta": 156.5,
+   "texto": "casa enorme. / Usuaria deX / 5denoviembre",
+   "zona": "arriba"
+  },
+  {
+   "desde": 157.0,
+   "hasta": 157.0,
+   "texto": "Grande, / grande",
+   "zona": "centro"
+  },
+  {
+   "desde": 157.5,
+   "hasta": 157.5,
+   "texto": "Grande nueva, / grande / nueva",
+   "zona": "centro"
+  },
+  {
+   "desde": 158.0,
+   "hasta": 158.0,
+   "texto": "Grande, nueva, ae / varios / grande / nueva",
+   "zona": "centro"
+  },
+  {
+   "desde": 158.5,
+   "hasta": 158.5,
+   "texto": "pisos, / grande / nueva / varios pisos",
+   "zona": "centro"
+  },
+  {
+   "desde": 159.0,
+   "hasta": 159.0,
+   "texto": "pisos en medio / grande / nueva / varios pisos",
+   "zona": "centro"
+  },
+  {
+   "desde": 159.5,
+   "hasta": 159.5,
+   "texto": "pisos,en medio de / una zona / grande / nueva / varios pisos",
+   "zona": "centro"
+  },
+  {
+   "desde": 160.0,
+   "hasta": 160.0,
+   "texto": "pobre. / grande / nueva / varios pisos / en una zona muy pobre",
+   "zona": "abajo"
+  },
+  {
+   "desde": 160.5,
+   "hasta": 160.5,
+   "texto": "pregunto / UsuariadeX / 5denoviembre / Ecomo pudo construirse algo asi?",
+   "zona": "centro"
+  },
+  {
+   "desde": 161.0,
+   "hasta": 161.0,
+   "texto": "pregunto como / UsuariadeX / 5denoviembre / Ecomo pudo construirse algo asi?",
+   "zona": "centro"
+  },
+  {
+   "desde": 161.5,
+   "hasta": 161.5,
+   "texto": "pregunto como un / jefede / UsuariadeX / 5denoviembre / Ecomo pudo construirse algo asi?",
+   "zona": "centro"
+  },
+  {
+   "desde": 162.0,
+   "hasta": 162.0,
+   "texto": "pandilla / UsuariadeX / 5denoviembre / Ecomo pudo construirse algo asi?",
+   "zona": "centro"
+  },
+  {
+   "desde": 162.5,
+   "hasta": 162.5,
+   "texto": "pandilla podia / construirse / UsuariadeX / 5denoviembre / Ecomo pudo construirse algo asi?",
+   "zona": "centro"
+  },
+  {
+   "desde": 163.0,
+   "hasta": 163.0,
+   "texto": "algo / UsuariadeX / 5denoviembre / Ecomo pudo construirse algo asi?",
+   "zona": "centro"
+  },
+  {
+   "desde": 163.5,
+   "hasta": 163.5,
+   "texto": "Decian",
+   "zona": "arriba"
+  },
+  {
+   "desde": 164.0,
+   "hasta": 164.0,
+   "texto": "Decian que era",
+   "zona": "arriba"
+  },
+  {
+   "desde": 164.5,
+   "hasta": 164.5,
+   "texto": "Decian que era la / casa / Lanmo San Jou / DECIAN QUE ERA SU CASA",
+   "zona": "centro"
+  },
+  {
+   "desde": 165.0,
+   "hasta": 165.0,
+   "texto": "Lanmo / Lanmo San Jou / DECIANQUE ERA SU CASA",
+   "zona": "centro"
+  },
+  {
+   "desde": 165.5,
+   "hasta": 165.5,
+   "texto": "Lanmo San Jou. / Lanmo San Jou / DECIANQUE ERA SU CASA",
+   "zona": "centro"
+  },
+  {
+   "desde": 166.0,
+   "hasta": 166.0,
+   "texto": "Bukele / Bukele lecontesto",
+   "zona": "centro"
+  },
+  {
+   "desde": 166.5,
+   "hasta": 166.5,
+   "texto": "Bukele le contesto. / Bukelele contesto",
+   "zona": "centro"
+  },
+  {
+   "desde": 167.0,
+   "hasta": 167.0,
+   "texto": "En criollo / NayibBukele / @nayibbukele·6nov. / Kote kay sa a ye? / Ban nou adres egzak la, / n ap detwi I. / Traducido:Donde esta esa casa? Dennos la / direccion exacta,y la vamos a destruir. / en criollo haitiano",
+   "zona": "abajo"
+  },
+  {
+   "desde": 167.5,
+   "hasta": 167.5,
+   "texto": "Encriollo haitiano, / NayibBukele / @nayibbukele·6nov. / Kote kay sa a ye? / Ban nou adres egzak la, / n ap detwi I. / Traducido:Donde esta esa casa? Dennos la / direccion exacta,y la vamos a destruir. / en criollo haitiano",
+   "zona": "abajo"
+  },
+  {
+   "desde": 168.0,
+   "hasta": 168.0,
+   "texto": "entendieran / NayibBukele / @nayibbukele·6 nov. / Kote kay sa a ye? / Ban nou adres egzak la, / n ap detwi I. / Traducido:Donde esta esa casa? Dennos la / direccion exacta,y la vamos a destruir. / en criollo haitiano",
+   "zona": "abajo"
+  },
+  {
+   "desde": 168.5,
+   "hasta": 168.5,
+   "texto": "Yraddieran alla. / Nayib Bukele / @nayibbukele·6 nov. / Kote kay sa a ye? / Ban nou adres egzak la, / n ap detwi I. / Traducido:Donde esta esa casa? Dennos la / direccion exacta,y la vamos a destruir. / en criollo haitiano",
+   "zona": "abajo"
+  },
+  {
+   "desde": 169.0,
+   "hasta": 169.0,
+   "texto": "《bonde / NayibBukele / @nayibbukele·6nov. / Kote kay sa a ye? / Ban nou adres egzak la, / n ap detwi I. / Traducido:Donde esta esa casa?Dennos la / direccion exacta, y la vamos a destruir.",
+   "zona": "centro"
+  },
+  {
+   "desde": 169.5,
+   "hasta": 169.5,
+   "texto": "londe esta esa Ysuaria deX / casa? / Nayib Bukele / @nayibbukele·6nov. / Kote kay sa a ye? / Ban nou adres egzak la, / n ap detwi I. / Traducido:Donde esta esa casa? Dennos la / direccion exacta,y la vamos a destruir.",
+   "zona": "centro"
+  },
+  {
+   "desde": 170.0,
+   "hasta": 170.0,
+   "texto": "dondeesta esa Usuaria deX / casa? Dennos / Nayib Bukele / @nayibbukele·6nov. / Kote kay sa a ye? / Ban nou adres egzak la, / n ap detwi I. / Traducido:Donde esta esa casa? Dennos la / direccion exacta, y la vamos a destruir.",
+   "zona": "centro"
+  },
+  {
+   "desde": 170.5,
+   "hasta": 170.5,
+   "texto": "Usuaria deX / la direccion / NayibBukele / @nayibbukele·6nov. / Kote kay sa a ye? / Ban nou adres egzak la, / n ap detwi I. / Traducido: Donde esta esa casa? Dennos la / direccion exacta, y la vamos a destruir.",
+   "zona": "centro"
+  },
+  {
+   "desde": 171.0,
+   "hasta": 171.0,
+   "texto": "la direccion exacta, Usuaria de X / NayibBukele / @nayibbukele·6nov. / Kote kay sa a ye? / Ban nou adres egzak la, / n ap detwi I. / Traducido:Donde esta esa casa? Dennos la / direccion exacta, y la vamos a destruir.",
+   "zona": "centro"
+  },
+  {
+   "desde": 171.5,
+   "hasta": 171.5,
+   "texto": "Usuaria de X / 5denoviembre / Nayib Bukele / @nayibbukele·6 nov. / Kote kay sa a ye? / Ban nou adres egzak la, / n ap detwi I. / Traducido: Donde esta esa casa? Dennos la / direccion exacta, y la vamos a destruir.",
+   "zona": "centro"
+  },
+  {
+   "desde": 172.0,
+   "hasta": 172.0,
+   "texto": "Usuaria dox / Vapmogiea destruir.> / Nayib Bukele / @nayibbukele·6nov. / Kote kay sa a ye? / Ban nou adres egzak la, / n ap detwi I. / Traducido:Donde esta esa casa?Dennos la / direccion exacta,y la vamos a destruir.",
+   "zona": "centro"
+  },
+  {
+   "desde": 172.5,
+   "hasta": 172.5,
+   "texto": "Elmensaje",
+   "zona": "arriba"
+  },
+  {
+   "desde": 173.0,
+   "hasta": 173.0,
+   "texto": "El mensaje",
+   "zona": "arriba"
+  },
+  {
+   "desde": 173.5,
+   "hasta": 173.5,
+   "texto": "El mensaje le dio la / vuelta",
+   "zona": "arriba"
+  },
+  {
+   "desde": 174.0,
+   "hasta": 174.0,
+   "texto": "mundo. / le dio la vuelta al mundo",
+   "zona": "centro"
+  },
+  {
+   "desde": 174.5,
+   "hasta": 174.5,
+   "texto": "Y la pandilla / la pandilla respondio / 400MAWOZO / Comunicado·Croix-des-Bouquets·6denoviembre / 《simbolo de paz》>",
+   "zona": "centro"
+  },
+  {
+   "desde": 175.0,
+   "hasta": 175.0,
+   "texto": "la pandilla / respondio. / lapandillarespondio / 400MAWOZO / Comunicado·Croix-des-Bouquets·6denoviembre / 《simbolo de paz》",
+   "zona": "centro"
+  },
+  {
+   "desde": 175.5,
+   "hasta": 175.5,
+   "texto": "Saco / lapandillarespondio / 400MAWOZO / Comunicado·Croix-des-Bouquets·6denoviembre / 《simbolo depaz》>",
+   "zona": "centro"
+  },
+  {
+   "desde": 176.0,
+   "hasta": 176.0,
+   "texto": "Saco un comunicado / un comunicado / 400MAWOZO / Comunicado·Croix-des-Bouquets·6denoviembre / 《simbolo de paz>>",
+   "zona": "centro"
+  },
+  {
+   "desde": 176.5,
+   "hasta": 176.5,
+   "texto": "Saco un comunicado / diciendo / un comunicado / 400MAWOZO / Comunicado·Croix-des-Bouquets·6de noviembre / 《simbolo de paz》",
+   "zona": "centro"
+  },
+  {
+   "desde": 177.0,
+   "hasta": 177.0,
+   "texto": "queesa / un comunicado / 400MAWOZO / Comunicado·Croix-des-Bouquets·6denoviembre / 《simbolo depaz>>",
+   "zona": "centro"
+  },
+  {
+   "desde": 177.5,
+   "hasta": 177.5,
+   "texto": "que esa casa era / un comunicado / 400MAWOZO / Comunicado·Croix-des-Bouquets·6denoviembre / 《simbolo de paz>>",
+   "zona": "centro"
+  },
+  {
+   "desde": 178.0,
+   "hasta": 178.0,
+   "texto": "que esa casa era un / 《simbolo / un comunicado / 400MAWOZO / Comunicado·Croix-des-Bouquets·6denoviembre / 《simbolo depaz》>",
+   "zona": "centro"
+  },
+  {
+   "desde": 178.5,
+   "hasta": 178.5,
+   "texto": "de / un comunicado / 400MAWOZO / Comunicado·Croix-des-Bouquets·6denoviembre / 《simbolo depaz>",
+   "zona": "centro"
+  },
+  {
+   "desde": 179.0,
+   "hasta": 179.0,
+   "texto": "de paz> / un comunicado / 400MAWOZO / Comunicado·Croix-des-Bouquets·6denoviembre / 《simbolo depaz>>",
+   "zona": "centro"
+  },
+  {
+   "desde": 179.5,
+   "hasta": 179.5,
+   "texto": "Dijo que en el",
+   "zona": "arriba"
+  },
+  {
+   "desde": 180.0,
+   "hasta": 180.0,
+   "texto": "Dijo que en el techo / tenian",
+   "zona": "arriba"
+  },
+  {
+   "desde": 180.5,
+   "hasta": 180.5,
+   "texto": "una bandera / una bandera blanca",
+   "zona": "centro"
+  },
+  {
+   "desde": 181.0,
+   "hasta": 181.0,
+   "texto": "una bandera blanca. / una bandera blanca",
+   "zona": "centro"
+  },
+  {
+   "desde": 181.5,
+   "hasta": 181.5,
+   "texto": "que querian / una bandera blanca",
+   "zona": "centro"
+  },
+  {
+   "desde": 182.0,
+   "hasta": 182.0,
+   "texto": "que querian / dialogar, / querian dialogar",
+   "zona": "centro"
+  },
+  {
+   "desde": 182.5,
+   "hasta": 182.5,
+   "texto": "rendirse. / querian dialogar / no rendirse",
+   "zona": "centro"
+  },
+  {
+   "desde": 183.0,
+   "hasta": 183.0,
+   "texto": "Hasta",
+   "zona": "arriba"
+  },
+  {
+   "desde": 183.5,
+   "hasta": 183.5,
+   "texto": "Hasta le habian / escrito",
+   "zona": "arriba"
+  },
+  {
+   "desde": 184.0,
+   "hasta": 184.0,
+   "texto": "carta / una carta a la ONU / Unidas",
+   "zona": "centro"
+  },
+  {
+   "desde": 184.5,
+   "hasta": 184.5,
+   "texto": "carta a la ONU, / una carta ala ONU / A:NacionesUnidas",
+   "zona": "centro"
+  },
+  {
+   "desde": 185.0,
+   "hasta": 185.0,
+   "texto": "cartala la ONU, / pidiendo / una carta a la ONU / A:NacionesUnidas",
+   "zona": "centro"
+  },
+  {
+   "desde": 185.5,
+   "hasta": 185.5,
+   "texto": "alguien / una carta a la ONU / A:NacionesUnidas",
+   "zona": "centro"
+  },
+  {
+   "desde": 186.0,
+   "hasta": 186.0,
+   "texto": "alguien mediara. / una carta a la ONU / A:Naciones Unidas",
+   "zona": "centro"
+  },
+  {
+   "desde": 186.5,
+   "hasta": 186.5,
+   "texto": "La ONU contesto / una carta a la ONU / A:Naciones Unidas",
+   "zona": "centro"
+  },
+  {
+   "desde": 187.0,
+   "hasta": 187.0,
+   "texto": "La ONU contesto que / A:NacionesUnidas",
+   "zona": "centro"
+  },
+  {
+   "desde": 187.5,
+   "hasta": 187.5,
+   "texto": "una / RECIBIDA / NacionesUnidas",
+   "zona": "centro"
+  },
+  {
+   "desde": 188.0,
+   "hasta": 188.0,
+   "texto": "una carta / RECIBIDA / NacionesUnidas",
+   "zona": "centro"
+  },
+  {
+   "desde": 188.5,
+   "hasta": 188.5,
+   "texto": "una carta no significa / RECIBIDA / NacionesUnidas / recibirla no es aceptarla",
+   "zona": "centro"
+  },
+  {
+   "desde": 189.0,
+   "hasta": 189.0,
+   "texto": "aceptarla. / RECIBIDA / NacionesUnidas / recibirla no es aceptarla",
+   "zona": "centro"
+  },
+  {
+   "desde": 189.5,
+   "hasta": 189.5,
+   "texto": "Pasaron / RECIBIDA / NacionesUnidas / recibirla no es aceptarla",
+   "zona": "centro"
+  },
+  {
+   "desde": 190.0,
+   "hasta": 190.0,
+   "texto": "Pasaron dos / NOVIEMBRE",
+   "zona": "centro"
+  },
+  {
+   "desde": 190.5,
+   "hasta": 190.5,
+   "texto": "Pasaron dos dias. / domingo 8 de noviembre / NOVIEMBRE",
+   "zona": "centro"
+  },
+  {
+   "desde": 191.0,
+   "hasta": 191.0,
+   "texto": "Domingo, / domingo 8 de noviembre / NOVIEMBRE",
+   "zona": "centro"
+  },
+  {
+   "desde": 191.5,
+   "hasta": 191.5,
+   "texto": "Domingo, ocho de / domingo 8 de noviembre / NOVIEMBRE",
+   "zona": "centro"
+  },
+  {
+   "desde": 192.0,
+   "hasta": 192.0,
+   "texto": "Domingo, ocho de / noviembre. / domingo 8 de noviembre / NOVIEMBRE / 2:30a.m",
+   "zona": "centro"
+  },
+  {
+   "desde": 192.5,
+   "hasta": 192.5,
+   "texto": "Dos y media / domingo 8 de noviembre / NOVIEMBRE / 2:30a.m.",
+   "zona": "centro"
+  },
+  {
+   "desde": 193.0,
+   "hasta": 193.0,
+   "texto": "Dos y media de la / madrugada. / domingo8denoviembre / NOVIEMBRE / 2:30a.m.",
+   "zona": "centro"
+  },
+  {
+   "desde": 193.5,
+   "hasta": 194.0,
+   "texto": "entonces",
+   "zona": "arriba"
+  },
+  {
+   "desde": 194.5,
+   "hasta": 194.5,
+   "texto": "entonces llegaron",
+   "zona": "arriba"
+  },
+  {
+   "desde": 195.0,
+   "hasta": 195.0,
+   "texto": "drones.",
+   "zona": "arriba"
+  },
+  {
+   "desde": 195.5,
+   "hasta": 195.5,
+   "texto": "Detras,",
+   "zona": "arriba"
+  },
+  {
+   "desde": 196.0,
+   "hasta": 196.0,
+   "texto": "Detras, cuatro",
+   "zona": "arriba"
+  },
+  {
+   "desde": 196.5,
+   "hasta": 196.5,
+   "texto": "Detras, cuatro / helicopteros:",
+   "zona": "arriba"
+  },
+  {
+   "desde": 197.0,
+   "hasta": 197.0,
+   "texto": "dos / 2de Haiti",
+   "zona": "centro"
+  },
+  {
+   "desde": 197.5,
+   "hasta": 197.5,
+   "texto": "dos de Haiti, / 2de Haiti",
+   "zona": "centro"
+  },
+  {
+   "desde": 198.0,
+   "hasta": 198.0,
+   "texto": "EI / 2deHaiti 2deEl Salvador",
+   "zona": "centro"
+  },
+  {
+   "desde": 198.5,
+   "hasta": 198.5,
+   "texto": "El Salvador. / 2deHaiti 2de El Salvador",
+   "zona": "centro"
+  },
+  {
+   "desde": 199.0,
+   "hasta": 199.0,
+   "texto": "En tierra,",
+   "zona": "arriba"
+  },
+  {
+   "desde": 199.5,
+   "hasta": 199.5,
+   "texto": "Ent tierra, la policia / policia de Haiti",
+   "zona": "centro"
+  },
+  {
+   "desde": 200.0,
+   "hasta": 200.0,
+   "texto": "haitiana, / policia de Haiti",
+   "zona": "centro"
+  },
+  {
+   "desde": 200.5,
+   "hasta": 200.5,
+   "texto": "haitiana, con apoyo / policia de Haiti",
+   "zona": "centro"
+  },
+  {
+   "desde": 201.0,
+   "hasta": 201.0,
+   "texto": "soldados / con soldados salvadorenos",
+   "zona": "centro"
+  },
+  {
+   "desde": 201.5,
+   "hasta": 201.5,
+   "texto": "soldados / salvadorenos. / con soldados salvadorenos",
+   "zona": "centro"
+  },
+  {
+   "desde": 202.0,
+   "hasta": 202.0,
+   "texto": "Los drones / con soldados salvadorenos",
+   "zona": "centro"
+  },
+  {
+   "desde": 202.5,
+   "hasta": 202.5,
+   "texto": "Los drones cayeron,",
+   "zona": "arriba"
+  },
+  {
+   "desde": 203.0,
+   "hasta": 203.0,
+   "texto": "Los drones cayeron, / uno",
+   "zona": "arriba"
+  },
+  {
+   "desde": 203.5,
+   "hasta": 203.5,
+   "texto": "otro,",
+   "zona": "arriba"
+  },
+  {
+   "desde": 204.0,
+   "hasta": 204.0,
+   "texto": "otro, sobre la casa.",
+   "zona": "arriba"
+  },
+  {
+   "desde": 204.5,
+   "hasta": 204.5,
+   "texto": "Segun",
+   "zona": "arriba"
+  },
+  {
+   "desde": 205.0,
+   "hasta": 205.0,
+   "texto": "Segun dos fuentes",
+   "zona": "arriba"
+  },
+  {
+   "desde": 205.5,
+   "hasta": 205.5,
+   "texto": "Segun dos fuentes / del Miami",
+   "zona": "arriba"
+  },
+  {
+   "desde": 206.0,
+   "hasta": 206.0,
+   "texto": "Herald,",
+   "zona": "arriba"
+  },
+  {
+   "desde": 206.5,
+   "hasta": 206.5,
+   "texto": "Herald, adentro habia",
+   "zona": "arriba"
+  },
+  {
+   "desde": 207.0,
+   "hasta": 207.0,
+   "texto": "Herald,adentro habia / hasta / hasta2o / HOMBRESARMADOS,SEGUNELMIAMIHERAD",
+   "zona": "centro"
+  },
+  {
+   "desde": 207.5,
+   "hasta": 207.5,
+   "texto": "veintehombres / hasta2o / HOMBRESARMADOS,SEGUNELMIAMIHERAD",
+   "zona": "centro"
+  },
+  {
+   "desde": 208.0,
+   "hasta": 208.0,
+   "texto": "veintehombres / armados / hasta2o / HOMBRESARMADOS,SEGUNELMIAMIHERAD",
+   "zona": "centro"
+  },
+  {
+   "desde": 208.5,
+   "hasta": 208.5,
+   "texto": "pandilla. / hasta2o / HOMBRESARMADOS,SEGUNELMIAMIHERAD",
+   "zona": "centro"
+  },
+  {
+   "desde": 209.0,
+   "hasta": 209.0,
+   "texto": "varios / hasta2o / HOMBRESARMADOS,SEGUNELMIAMIHERAD",
+   "zona": "centro"
+  },
+  {
+   "desde": 209.5,
+   "hasta": 209.5,
+   "texto": "variosno / hasta2o / HOMBRESARMADOS,SEGUNELMIAMIHERAD",
+   "zona": "centro"
+  },
+  {
+   "desde": 210.0,
+   "hasta": 210.0,
+   "texto": "varios no salieron / vivos. / varios no salieron vivos",
+   "zona": "centro"
+  },
+  {
+   "desde": 210.5,
+   "hasta": 210.5,
+   "texto": "Despues, / Nayib Bukele / @nayibbukele",
+   "zona": "centro"
+  },
+  {
+   "desde": 211.0,
+   "hasta": 211.0,
+   "texto": "Despues, / Nayib Bukele / @nayibbukele / 0:48",
+   "zona": "centro"
+  },
+  {
+   "desde": 211.5,
+   "hasta": 211.5,
+   "texto": "Despues, Bukele / NaRublico / @nayibbukele / 0:48",
+   "zona": "centro"
+  },
+  {
+   "desde": 212.0,
+   "hasta": 212.0,
+   "texto": "video / Nayib Bukele / @nayibbukele / 0:48 / publico el video",
+   "zona": "centro"
+  },
+  {
+   "desde": 212.5,
+   "hasta": 213.0,
+   "texto": "video de las / explosiones. / @nayibbukele / 0:48 / publico el video",
+   "zona": "centro"
+  },
+  {
+   "desde": 213.5,
+   "hasta": 213.5,
+   "texto": "escribi6, / Nayib Bukele / @nayibbukele / 0:48 / publico el video",
+   "zona": "centro"
+  },
+  {
+   "desde": 214.0,
+   "hasta": 214.0,
+   "texto": "escribi6, otra / Nayib Bukele / @nayibbukele / 0:48 / publico el video",
+   "zona": "centro"
+  },
+  {
+   "desde": 214.5,
+   "hasta": 214.5,
+   "texto": "criollo: / NayibBukele / @nayibbukele / 《DestruimoslaCasa delaMuerte / y elcuarteldelos400Mawozo》 / （loescribioencriollohaitiano) / 0:48",
+   "zona": "centro"
+  },
+  {
+   "desde": 215.0,
+   "hasta": 215.0,
+   "texto": "criollo: 《Destruimos / NayibBukele / @nayibbukele / 《Destruimos la Casa dela Muerte / yelcuartel delos40oMawozo> / (lo escribi6en criollohaitiano) / 0:48",
+   "zona": "centro"
+  },
+  {
+   "desde": 215.5,
+   "hasta": 215.5,
+   "texto": "criollo: 《Destruimos / Nayib aukele / @nayibbukele / 《Destruimos laCasa dela Muerte / yelcuartel delos4o0Mawozo》 / （lo escribi6en criollohaitiano) / 0:48",
+   "zona": "centro"
+  },
+  {
+   "desde": 216.0,
+   "hasta": 216.0,
+   "texto": "de la Muerte, / NayibBukele / @nayibbukele / 《Destruimos la Casa de la Muerte / yelcuarteldelos4ooMawozo》 / (loescribi6 en criollohaitiano) / 0:48",
+   "zona": "centro"
+  },
+  {
+   "desde": 216.5,
+   "hasta": 216.5,
+   "texto": "de la Muerte,y / NayibBukele / @nayibbukele / 《Destruimos la Casa de la Muerte / yelcuartel delos4ooMawozo> / （lo escribi6 en criollohaitiano) / 0:48",
+   "zona": "centro"
+  },
+  {
+   "desde": 217.0,
+   "hasta": 217.0,
+   "texto": "de / NayibBukele / @nayibbukele / 《DestruimoslaCasadela Muerte / y el cuartel de los 400 Mawozo》 / (loescribi6 en criollo haitiano) / 0:48",
+   "zona": "centro"
+  },
+  {
+   "desde": 217.5,
+   "hasta": 217.5,
+   "texto": "de los 400 / Nayib Bukele / @nayibbukele / 《Destruimosla Casa dela Muerte / yelcuarteldelos400Mawozo> / （lo escribioencriollohaitiano) / 0:48",
+   "zona": "centro"
+  },
+  {
+   "desde": 218.0,
+   "hasta": 218.0,
+   "texto": "de los 40o Mawozo>. / NayibBukele / @nayibbukele / 《DestruimoslaCasadelaMuerte / yelcuarteldelos4ooMawozo> / （lo escribi6 encriollohaitiano) / 0:48",
+   "zona": "centro"
+  },
+  {
+   "desde": 218.5,
+   "hasta": 218.5,
+   "texto": "Dijo que",
+   "zona": "arriba"
+  },
+  {
+   "desde": 219.0,
+   "hasta": 219.0,
+   "texto": "Dijo que la mayoria / de",
+   "zona": "arriba"
+  },
+  {
+   "desde": 219.5,
+   "hasta": 219.5,
+   "texto": "pandilleros",
+   "zona": "arriba"
+  },
+  {
+   "desde": 220.0,
+   "hasta": 220.0,
+   "texto": "pandilleroshuyo / la mayoria huyo sin pelear",
+   "zona": "centro"
+  },
+  {
+   "desde": 220.5,
+   "hasta": 220.5,
+   "texto": "pandilleros huyo sin / siquiera / la mayoria huyo sin pelear",
+   "zona": "centro"
+  },
+  {
+   "desde": 221.0,
+   "hasta": 221.0,
+   "texto": "intentar / la mayoria huyo sin pelear",
+   "zona": "centro"
+  },
+  {
+   "desde": 221.5,
+   "hasta": 221.5,
+   "texto": "intentar pelear. / la mayoria huyo sin pelear",
+   "zona": "centro"
+  },
+  {
+   "desde": 222.0,
+   "hasta": 222.0,
+   "texto": "Para él,",
+   "zona": "arriba"
+  },
+  {
+   "desde": 222.5,
+   "hasta": 222.5,
+   "texto": "Para él, era una / OMESA CUMP",
+   "zona": "centro"
+  },
+  {
+   "desde": 223.0,
+   "hasta": 223.0,
+   "texto": "cumplida. / PROMESACUMPLIDA",
+   "zona": "centro"
+  },
+  {
+   "desde": 223.5,
+   "hasta": 223.5,
+   "texto": "Pero",
+   "zona": "arriba"
+  },
+  {
+   "desde": 224.0,
+   "hasta": 224.0,
+   "texto": "Pero hay / pero hay un detalle",
+   "zona": "centro"
+  },
+  {
+   "desde": 224.5,
+   "hasta": 224.5,
+   "texto": "Pero hay un detalle. / pero hay un detalle",
+   "zona": "centro"
+  },
+  {
+   "desde": 225.0,
+   "hasta": 225.0,
+   "texto": "Lanmo San",
+   "zona": "arriba"
+  },
+  {
+   "desde": 225.5,
+   "hasta": 225.5,
+   "texto": "Lanmo San Jou",
+   "zona": "arriba"
+  },
+  {
+   "desde": 226.0,
+   "hasta": 226.0,
+   "texto": "Lanmo San Jou no / estaba / LanmoSanJounoestaba",
+   "zona": "centro"
+  },
+  {
+   "desde": 226.5,
+   "hasta": 226.5,
+   "texto": "casa. / Lanmo San Jou no estaba",
+   "zona": "centro"
+  },
+  {
+   "desde": 227.0,
+   "hasta": 227.0,
+   "texto": "Segun una / segun una organizacion de derechos humanos / Carrefour",
+   "zona": "centro"
+  },
+  {
+   "desde": 227.5,
+   "hasta": 227.5,
+   "texto": "Segun una / organizacion / segun una organizacion de derechos humanos / Carrefour",
+   "zona": "centro"
+  },
+  {
+   "desde": 228.0,
+   "hasta": 228.0,
+   "texto": "derechos / segun una organizacion de derechos humanos / Carrefour",
+   "zona": "centro"
+  },
+  {
+   "desde": 228.5,
+   "hasta": 228.5,
+   "texto": "derechoshumanos, / segun una organizacion de derechos humanos / Carrefour",
+   "zona": "centro"
+  },
+  {
+   "desde": 229.0,
+   "hasta": 229.0,
+   "texto": "derechos humanos / ya se habia / segun una organizacion de derechos humanos / Carrefour",
+   "zona": "centro"
+  },
+  {
+   "desde": 229.5,
+   "hasta": 229.5,
+   "texto": "escondido / segun una organizacion de derechos humanos / Carrefour",
+   "zona": "centro"
+  },
+  {
+   "desde": 230.0,
+   "hasta": 230.0,
+   "texto": "escondidoldel otro / segun una organizacion de derechos humanos / Carrefour / seescondioalotroladodelacapital",
+   "zona": "centro"
+  },
+  {
+   "desde": 230.5,
+   "hasta": 230.5,
+   "texto": "capital. / segun una organizacion de derechos humanos / Carrefour / seescondioalotroladodelacapital",
+   "zona": "centro"
+  },
+  {
+   "desde": 231.0,
+   "hasta": 231.0,
+   "texto": "El / SEBUSCA / Wilson Joseph / 《Lanmo San Jou》 / RECOMPENSA DEHASTA / US$1,000,000",
+   "zona": "centro"
+  },
+  {
+   "desde": 231.5,
+   "hasta": 231.5,
+   "texto": "El hombre por el que / SEBUSCA / Wilson Joseph / 《Lanmo San Jou》 / RECOMPENSA DE HASTA / US$1,000,000",
+   "zona": "centro"
+  },
+  {
+   "desde": 232.0,
+   "hasta": 232.0,
+   "texto": "El hombre por el que / ofrecen / SEBUSCA / Wilson Joseph / 《Lanmo San Jou》 / RECOMPENSA DEHASTA / US1000,000",
+   "zona": "centro"
+  },
+  {
+   "desde": 232.5,
+   "hasta": 232.5,
+   "texto": "un millon de / SEBUSCA / Wilson Joseph / 《Lanmo San Jou》 / RECOMPENSA DE HASTA / US$1,000,000",
+   "zona": "centro"
+  },
+  {
+   "desde": 233.0,
+   "hasta": 233.0,
+   "texto": "un millon de dolares / SEBUSCA / Wilson Joseph / 《Lanmo San Jou》 / RECOMPENSA DE HASTA / US$1,00O,000",
+   "zona": "centro"
+  },
+  {
+   "desde": 233.5,
+   "hasta": 233.5,
+   "texto": "suelto. / SE BUSCA / $IGUESUELTO / Wilson Joseph / 《Lanmo San Jou》 / RECOMPENSA DE HASTA / US1000,00",
+   "zona": "centro"
+  },
+  {
+   "desde": 234.0,
+   "hasta": 234.0,
+   "texto": "los / los cuatro tecnicos salvadorenos",
+   "zona": "centro"
+  },
+  {
+   "desde": 234.5,
+   "hasta": 234.5,
+   "texto": "Y los cuatro tecnicos / los cuatro tecnicos salvadorenos",
+   "zona": "centro"
+  },
+  {
+   "desde": 235.0,
+   "hasta": 235.5,
+   "texto": "salvadorenos / los cuatro tecnicos salvadorenos",
+   "zona": "centro"
+  },
+  {
+   "desde": 236.0,
+   "hasta": 236.0,
+   "texto": "los cuatro tecnicos salvadorenos / siguen sin aparecer",
+   "zona": "abajo"
+  },
+  {
+   "desde": 236.5,
+   "hasta": 236.5,
+   "texto": "aparecer. / los cuatro tecnicos salvadorenos / siguen sin aparecer",
+   "zona": "centro"
+  },
+  {
+   "desde": 237.0,
+   "hasta": 237.0,
+   "texto": "Ese mismo",
+   "zona": "arriba"
+  },
+  {
+   "desde": 237.5,
+   "hasta": 237.5,
+   "texto": "Ese mismo fin de / semana,",
+   "zona": "arriba"
+  },
+  {
+   "desde": 238.0,
+   "hasta": 238.0,
+   "texto": "primer / al prlimer ministro de Haiki",
+   "zona": "arriba"
+  },
+  {
+   "desde": 238.5,
+   "hasta": 238.5,
+   "texto": "primer ministro / elprimer ministro deHaiti",
+   "zona": "arriba"
+  },
+  {
+   "desde": 239.0,
+   "hasta": 239.0,
+   "texto": "primer ministro de / Haiti / elprimer ministro deHaiti",
+   "zona": "arriba"
+  },
+  {
+   "desde": 239.5,
+   "hasta": 239.5,
+   "texto": "anuncio la",
+   "zona": "arriba"
+  },
+  {
+   "desde": 240.0,
+   "hasta": 240.0,
+   "texto": "anuncio la muerte de",
+   "zona": "arriba"
+  },
+  {
+   "desde": 240.5,
+   "hasta": 240.5,
+   "texto": "anuncio la muerte de / otro jefe",
+   "zona": "arriba"
+  },
+  {
+   "desde": 241.0,
+   "hasta": 241.0,
+   "texto": "de pandilla,",
+   "zona": "arriba"
+  },
+  {
+   "desde": 241.5,
+   "hasta": 241.5,
+   "texto": "de pandilla, Mathias / Mathias Saintil, jefe de la banda Boston",
+   "zona": "centro"
+  },
+  {
+   "desde": 242.0,
+   "hasta": 242.0,
+   "texto": "de pandilla,Mathias / Saintil. / Mathias Saintil, jefe de la banda Boston",
+   "zona": "centro"
+  },
+  {
+   "desde": 242.5,
+   "hasta": 242.5,
+   "texto": "《Un jefe / Alix Didier Fils-Aime·6 nov. / Un chef de gang en moins. / Traducido: Un jefe de pandilla menos.",
+   "zona": "centro"
+  },
+  {
+   "desde": 243.0,
+   "hasta": 243.0,
+   "texto": "《Un jefe de pandilla / AlixDidierFils-Aime·6 nov. / Un chef de gang en moins. / Traducido: Un jefe de pandilla menos.",
+   "zona": "centro"
+  },
+  {
+   "desde": 243.5,
+   "hasta": 243.5,
+   "texto": "《Un jefe de pandilla / menos> / AlixDidierFils-Aime·6 nov. / Un chef de gang en moins. / Traducido: Un jefe de pandilla menos.",
+   "zona": "centro"
+  },
+  {
+   "desde": 244.0,
+   "hasta": 244.0,
+   "texto": "escribi6. / AlixDidierFils-Aime·6 nov. / Un chef de gang en moins. / Traducido: Un jefe de pandilla menos.",
+   "zona": "centro"
+  },
+  {
+   "desde": 244.5,
+   "hasta": 244.5,
+   "texto": "Pero",
+   "zona": "arriba"
+  },
+  {
+   "desde": 245.0,
+   "hasta": 245.0,
+   "texto": "Pero los drones",
+   "zona": "arriba"
+  },
+  {
+   "desde": 245.5,
+   "hasta": 245.5,
+   "texto": "Pero los drones / tambien",
+   "zona": "arriba"
+  },
+  {
+   "desde": 246.0,
+   "hasta": 246.0,
+   "texto": "un / pero tienen un costo",
+   "zona": "arriba"
+  },
+  {
+   "desde": 246.5,
+   "hasta": 246.5,
+   "texto": "uncosto. / pero tienen un costo",
+   "zona": "arriba"
+  },
+  {
+   "desde": 247.0,
+   "hasta": 247.0,
+   "texto": "Segun la ONu, / MUERTOS,SEGUN LA ONU (MARZO A DICIEMBRE)",
+   "zona": "centro"
+  },
+  {
+   "desde": 247.5,
+   "hasta": 247.5,
+   "texto": "Segun la ONu,en / menos / 84 / MUERTOS,SEGUN LA ONU(MARZO A DICIEMBRE)",
+   "zona": "centro"
+  },
+  {
+   "desde": 248.0,
+   "hasta": 248.0,
+   "texto": "un ano / 320 / MUERTOS,SEGUNLA ONU(MARZOADICIEMBRE)",
+   "zona": "abajo"
+  },
+  {
+   "desde": 248.5,
+   "hasta": 248.5,
+   "texto": "un ano estos ataques / 630 / MUERTOS,SEGUNLAONU(MARZOADICIEMBRE)",
+   "zona": "abajo"
+  },
+  {
+   "desde": 249.0,
+   "hasta": 249.0,
+   "texto": "un ano estos ataques / dejaron / 876 / MUERTOS,SEGUNLAONU(MARZOADICIEMBRE)",
+   "zona": "centro"
+  },
+  {
+   "desde": 249.5,
+   "hasta": 249.5,
+   "texto": "cientos / 970 / MUERTOS,SEGUNLAONU(MARZOADICIEMBRE)",
+   "zona": "abajo"
+  },
+  {
+   "desde": 250.0,
+   "hasta": 250.0,
+   "texto": "cientos de muertos, / 973 / MUERTOS,SEGUNLAONU(MARZOADICIEMBRE)",
+   "zona": "abajo"
+  },
+  {
+   "desde": 250.5,
+   "hasta": 250.5,
+   "texto": "cientosde muertos,y / no / 973 / MUERTOS,SEGUNLAONU(MARZOADICIEMBRE)",
+   "zona": "centro"
+  },
+  {
+   "desde": 251.0,
+   "hasta": 251.0,
+   "texto": "eran / notodoseranpandilleros / 973 / MUERTOS,SEGUNLAONU(MARZOADICIEMBRE)",
+   "zona": "centro"
+  },
+  {
+   "desde": 251.5,
+   "hasta": 251.5,
+   "texto": "eranpandilleros. / notodoseranpandilleros / 973 / MUERTOS,SEGUNLAONU(MARZOADICIEMBRE)",
+   "zona": "centro"
+  },
+  {
+   "desde": 252.0,
+   "hasta": 252.0,
+   "texto": "en / Policia / SV / Soldados de Bukele Ejercito / ONU / Drones Fuerza de la ONU",
+   "zona": "centro"
+  },
+  {
+   "desde": 252.5,
+   "hasta": 252.5,
+   "texto": "Y en Haiti ya / Policia / SV / Soldados de Bukele Ejercito / ONU / Drones Fuerza de la ONU",
+   "zona": "centro"
+  },
+  {
+   "desde": 253.0,
+   "hasta": 253.0,
+   "texto": "claro / quien manda a quien? / Policia / SV / Soldados de Bukele Ejercito / ONU / Drones Fuerza de la ONU",
+   "zona": "centro"
+  },
+  {
+   "desde": 253.5,
+   "hasta": 253.5,
+   "texto": "claro quien manda / quien manda a quien? / Policia / AS / Soldados de Bukele Ejercito / ONU / Drones Fuerza de la ONU",
+   "zona": "centro"
+  },
+  {
+   "desde": 254.0,
+   "hasta": 254.0,
+   "texto": "claro quién manda / quién. / quien manda a quien? / Policia / SV / Soldadosde Bukele Ejercito / ONU / Drones Fuerza de la ONU",
+   "zona": "centro"
+  },
+  {
+   "desde": 254.5,
+   "hasta": 254.5,
+   "texto": "Hoy hay / quien manda a quien? / Policia / SV / Soldados de Bukele Ejercito / ONU / Drones Fuerza de la ONU",
+   "zona": "centro"
+  },
+  {
+   "desde": 255.0,
+   "hasta": 255.0,
+   "texto": "Hoy hay al menos / al menos cinco fuerzas / Polici / SV / Soldados de Bukele Ejercito / ONU / Drones Fuerza de la ONU",
+   "zona": "centro"
+  },
+  {
+   "desde": 255.5,
+   "hasta": 255.5,
+   "texto": "Hoy hay al menos / cinco fuerzas / al menos cinco fuerzas / Policia / SV / Soldados de Bukele Ejercito / ONU / Drones Fuerza de la ONU",
+   "zona": "centro"
+  },
+  {
+   "desde": 256.0,
+   "hasta": 256.5,
+   "texto": "distintas: / almenos cinco fuerzas / Policia / SV / Soldados de Bukele Ejercito / ONU / Drones Fuerza de la ONu",
+   "zona": "centro"
+  },
+  {
+   "desde": 257.0,
+   "hasta": 257.0,
+   "texto": "distintas: la policia, / al menos cinco fuerzas / Policia / SV / Soldados de Bukele Ejercito / ONU / Drones Fuerza de la ONU",
+   "zona": "centro"
+  },
+  {
+   "desde": 257.5,
+   "hasta": 257.5,
+   "texto": "ejército, / al menos cinco fuerzas / Policia / SV / Soldados de Bukele Ejercito / ONU / Drones Fuerza de la ONU",
+   "zona": "centro"
+  },
+  {
+   "desde": 258.0,
+   "hasta": 258.0,
+   "texto": "ejército, / al menos cinco fuerzas / Policia / SV / Soldados de Bukele Ejercito / nNO / Drones Fuerza de la ONU",
+   "zona": "centro"
+  },
+  {
+   "desde": 258.5,
+   "hasta": 258.5,
+   "texto": "ejercito, la fuerza de / al menos cinco fuerzas / Policia / SV / Soldados de Bukele Ejercito / ONU / Drones FuerzadelaONU",
+   "zona": "centro"
+  },
+  {
+   "desde": 259.0,
+   "hasta": 259.0,
+   "texto": "ejercito, la fuerza de / la ONU, / al menos cinco fuerzas / Policia / SV / Soldados de Bukele Ejercito / ONU / Drones Fuerza de la ONU",
+   "zona": "centro"
+  },
+  {
+   "desde": 259.5,
+   "hasta": 259.5,
+   "texto": "los drones / al menos cinco fuerzas / Policia / SV / Soldados de Bukele Ejercito / ONU / Drones Fuerza de la ONU",
+   "zona": "centro"
+  },
+  {
+   "desde": 260.0,
+   "hasta": 260.0,
+   "texto": "los drones y los / al menos cinco fuerzas / Policia / SV / Soldados de Bukele Ejercito / ONU / Drones Fuerza de la ONU",
+   "zona": "centro"
+  },
+  {
+   "desde": 260.5,
+   "hasta": 260.5,
+   "texto": "los drones y los / soldados de / al menos cinco fuerzas / Policia / SV / Soldados deBukele Ejercito / ONU / Drones Fuerza de la ONU",
+   "zona": "centro"
+  },
+  {
+   "desde": 261.0,
+   "hasta": 261.0,
+   "texto": "Bukele. / al menos cinco fuerzas / Policia / SV / Soldados de Bukele Ejercito / ONU / Drones Fuerza de la ONU",
+   "zona": "centro"
+  },
+  {
+   "desde": 261.5,
+   "hasta": 261.5,
+   "texto": "/la mayoria / al menos cinco fuerzas / Policia / SV / Soldados de Bukele Ejercito / ONU / Drones Fuerza de la ONU",
+   "zona": "centro"
+  },
+  {
+   "desde": 262.0,
+   "hasta": 262.0,
+   "texto": "salvadorenos / al menos cinco fuerzas / Policia / SV / Soldados deBukele Ejercito / ONU / Drones Fuerza de la ONU",
+   "zona": "centro"
+  },
+  {
+   "desde": 262.5,
+   "hasta": 262.5,
+   "texto": "salvadorenos no / Policia / SV / SoldadosdeBukele Ejercito / ONU / Drones Fuerza de la ONU",
+   "zona": "centro"
+  },
+  {
+   "desde": 263.0,
+   "hasta": 263.0,
+   "texto": "salvadorenos no / responde / Policia / SV / SoldadosdeBukele Ejercito / ONU / Drones Fuerza de la ONU",
+   "zona": "centro"
+  },
+  {
+   "desde": 263.5,
+   "hasta": 263.5,
+   "texto": "ONU, / Policia / SV / SoldadosdeBukele Ejercito / NU / Drones Fuerza de la ONU",
+   "zona": "centro"
+  },
+  {
+   "desde": 264.0,
+   "hasta": 264.0,
+   "texto": "ONU, sino a un / acuerdo / Policia / SV. / SoldadosdeBukele Ejercito / NU / Drones Fuerza de la ONu / un acuerdo directo con Haiti",
+   "zona": "centro"
+  },
+  {
+   "desde": 264.5,
+   "hasta": 264.5,
+   "texto": "ONU, sino a un / acuerdo directo / Policia / SV. / SoldadosdeBukele Ejercito / NU / Drones Fuerza de la ONu / un acuerdo directo con Haiti",
+   "zona": "centro"
+  },
+  {
+   "desde": 265.0,
+   "hasta": 265.0,
+   "texto": "Con Haiti. / Policia / SV. / SoldadosdeBukele Ejercito / NU / Drones Fuerza de la ONu / un acuerdo directo con Haiti",
+   "zona": "centro"
+  },
+  {
+   "desde": 265.5,
+   "hasta": 265.5,
+   "texto": "Mientras",
+   "zona": "arriba"
+  },
+  {
+   "desde": 266.0,
+   "hasta": 266.0,
+   "texto": "Mientras tanto,",
+   "zona": "arriba"
+  },
+  {
+   "desde": 266.5,
+   "hasta": 266.5,
+   "texto": "Mientras tanto,en las / calles",
+   "zona": "arriba"
+  },
+  {
+   "desde": 267.0,
+   "hasta": 267.0,
+   "texto": "de Haiti paso",
+   "zona": "arriba"
+  },
+  {
+   "desde": 267.5,
+   "hasta": 267.5,
+   "texto": "de Haiti paso algo",
+   "zona": "arriba"
+  },
+  {
+   "desde": 268.0,
+   "hasta": 268.0,
+   "texto": "de Haiti paso algo / que nadie / algo que nadie esperaba",
+   "zona": "arriba"
+  },
+  {
+   "desde": 268.5,
+   "hasta": 268.5,
+   "texto": "esperaba. / algo que nadie esperaba",
+   "zona": "arriba"
+  },
+  {
+   "desde": 269.0,
+   "hasta": 269.0,
+   "texto": "Cientos / cientos marchan en Puerto Principe",
+   "zona": "arriba"
+  },
+  {
+   "desde": 269.5,
+   "hasta": 269.5,
+   "texto": "Cientos de personas / cientos marchan en Puerto Principe",
+   "zona": "arriba"
+  },
+  {
+   "desde": 270.0,
+   "hasta": 270.0,
+   "texto": "personas / salieron / cientos marchan en Puerto Principe DUTIK",
+   "zona": "arriba"
+  },
+  {
+   "desde": 270.5,
+   "hasta": 270.5,
+   "texto": "marcharen / cientos marchan en Puerto Principe",
+   "zona": "arriba"
+  },
+  {
+   "desde": 271.0,
+   "hasta": 271.0,
+   "texto": "marchar en Puerto / Principe. / cientos marchan en Puerto Principe",
+   "zona": "arriba"
+  },
+  {
+   "desde": 271.5,
+   "hasta": 271.5,
+   "texto": "Pero / cientos marchan en Puerto Principe",
+   "zona": "arriba"
+  },
+  {
+   "desde": 272.0,
+   "hasta": 272.0,
+   "texto": "Pero no contra / no contra Bukele",
+   "zona": "arriba"
+  },
+  {
+   "desde": 272.5,
+   "hasta": 272.5,
+   "texto": "Pero no contra / Bukele. / no contra Bukele / DEBLOKEPEYIA / BUKELE BUNELE / LOKEP JKELE / UKELE DEBLOKEPEYIA OKEPYIA",
+   "zona": "centro"
+  },
+  {
+   "desde": 273.0,
+   "hasta": 273.0,
+   "texto": "A favor / a favor de el / DEBLOKEPEYIA / BUKELE BUKELE / OKEPE DEBLOKEPEYIA BUKELE / BUKELE BUKELE LINERE KARTYE NOU XEPEYIA",
+   "zona": "centro"
+  },
+  {
+   "desde": 273.5,
+   "hasta": 273.5,
+   "texto": "favor de él. / a favor deel / DEBLOKEPEYIA / BUKELE BUKELE / OKEPEY DEBLOKEPEYIA BUKELE / ELE BUKELE BUKELE LISEREKARTYE NOU IPEYIA",
+   "zona": "centro"
+  },
+  {
+   "desde": 274.0,
+   "hasta": 274.0,
+   "texto": "Le pedian / a favor deel / DEBLOKE PEYIA / BUKELE BUKELE / OKEPEY DEBLOKEPEYIA BUK ELE / LE BUKELE BUKELE LIBERE KARTYE NOU",
+   "zona": "centro"
+  },
+  {
+   "desde": 274.5,
+   "hasta": 274.5,
+   "texto": "Le pedian que / liberara / a favor deel / DEBLOKEPEYIA / BUKELE BUKELE / KEPEYI DEBLOKEPEYIA BUKELE / BUKELE BUKELE UBEREKARTYE NOU OABLO",
+   "zona": "centro"
+  },
+  {
+   "desde": 275.0,
+   "hasta": 275.0,
+   "texto": "barrios, / a favor deél / DEBLOKEPEYIA / BUKELE BUKELE / KEPEYI DEBLOKEPEYIA BUKEL / BUKELE BUKELE LIBEREKARTYENOU",
+   "zona": "centro"
+  },
+  {
+   "desde": 275.5,
+   "hasta": 275.5,
+   "texto": "barrios, con un / a favor deél / DEBLOKEPEYIA / BUKELE BUKELE / KEPEYIA DEBLOKEPEYIA BUKELE / BUKELE BUKELE LIBEREKARTYENOL DEBLOK",
+   "zona": "centro"
+  },
+  {
+   "desde": 276.0,
+   "hasta": 276.0,
+   "texto": "criollo: / a favor de el / DEBLOKEPEYIA / BUKELE BUKELE / XEPEYIA DEBLOKEPEYIA BUKELE / BUKELE BUKELE LIBEREKARTYENO DEBLOKI MA",
+   "zona": "centro"
+  },
+  {
+   "desde": 276.5,
+   "hasta": 276.5,
+   "texto": "criollo: 《Desbloguea / 《Desbloquea el pais》 / DEBLOKEPEYI / BUKELE BUKELE / EPEYIA DEBLOKEPEYIA BUKELE / BUKELE BUKELE LIBEREKARTYENG DEBLOKKBYIA",
+   "zona": "centro"
+  },
+  {
+   "desde": 277.0,
+   "hasta": 277.0,
+   "texto": "criollo:《Desbloquea / 《Desbloquea el pais》 / DEBLOKEPEYI / BUKELE BUKELE / EPEYIA DEBLOKEPEYIA BUKELE / BUKELE BUKELE LIBEREKARTYENOL DEBLOKE",
+   "zona": "centro"
+  },
+  {
+   "desde": 277.5,
+   "hasta": 277.5,
+   "texto": "criollo: 《Desbloquea / pais》. / 《Desbloquea el pais》 / DEBLOKEPEYI / BUKELE BUKELE / EPEYIA DEBLOKEPEYIA BUKELE / BUKELE BUKELE LUIOEREKARTYENC DELOKEP",
+   "zona": "centro"
+  },
+  {
+   "desde": 278.0,
+   "hasta": 278.0,
+   "texto": "Algunos dijeron / 《Desbloquea el pais》 / DEBLOKEPEY / BUKELE BUKELE / PEYIA DEBLOKEPEYIA BUKELE / BUKELE LBEREKARTYE DEBOKEH",
+   "zona": "centro"
+  },
+  {
+   "desde": 278.5,
+   "hasta": 278.5,
+   "texto": "Algunos dijeron que / confian / confian mas en el que en su gobierno / BUKELE DEBLOKEPEY / PEYIA BUKELE BUKELE / BUKELE DEBLOKEPEYIA LIBEREKARTYENOU OEROKIME / BUKELE",
+   "zona": "centro"
+  },
+  {
+   "desde": 279.0,
+   "hasta": 279.0,
+   "texto": "mas / confian mas en el que en su gobierno / DEBLOKEPEY / BUKELE BUKELE / PEYIA DEBLOKEPEYIA BUKELE / BUKELE KELE BEREKARTYENG DEBLOKEPEY",
+   "zona": "centro"
+  },
+  {
+   "desde": 279.5,
+   "hasta": 279.5,
+   "texto": "masen el que en / confian mas en el que en su gobierno / DEBLOKEPEY / BUKELE BUKELE / PEYIA DEBLOKEPEYIA BUKELE / BUKELE BEREKARTYENOU DELOKEPE / UKELE.",
+   "zona": "centro"
+  },
+  {
+   "desde": 280.0,
+   "hasta": 280.0,
+   "texto": "propio gobierno. / confian masen el que en su gobierno / DEBLOKEPE / BUKELE BUKELE / PEYIA DEBLOKEPEYIA BUKELE / BUKELE BEREKARTYENOU DEELOKEPET",
+   "zona": "centro"
+  },
+  {
+   "desde": 280.5,
+   "hasta": 280.5,
+   "texto": "propio gobierno. / confian masen el que en su gobierno / DEBLOKEPE / BUKELE BUKELE / PEYIA DEBLOKEPEYIA BUKELE / BUKELE BUKELE EREKARTYENOU / EUGLE BUKELE",
+   "zona": "centro"
+  },
+  {
+   "desde": 281.0,
+   "hasta": 281.0,
+   "texto": "Otros advierten / otros dudan que El Salvadorpueda",
+   "zona": "centro"
+  },
+  {
+   "desde": 281.5,
+   "hasta": 281.5,
+   "texto": "Otros advierten que / EI / otros dudan que El Salvadorpueda",
+   "zona": "centro"
+  },
+  {
+   "desde": 282.0,
+   "hasta": 282.0,
+   "texto": "Salvador / otrosdudan que El Salvadorpueda",
+   "zona": "centro"
+  },
+  {
+   "desde": 282.5,
+   "hasta": 282.5,
+   "texto": "Salvador no puede / Epuede pagar una guerra larga? / otrosdudan que El Salvadorpueda",
+   "zona": "centro"
+  },
+  {
+   "desde": 283.0,
+   "hasta": 283.0,
+   "texto": "guerra / Epuede pagar una guerra larga? / otrosdudan que El Salvadorpueda",
+   "zona": "centro"
+  },
+  {
+   "desde": 283.5,
+   "hasta": 283.5,
+   "texto": "guerra larga / Epuede pagar una guerra larga? / otrosdudan queEl Salvadorpueda",
+   "zona": "centro"
+  },
+  {
+   "desde": 284.0,
+   "hasta": 284.0,
+   "texto": "guerra larga en otro / pais. / Epuede pagar una guerra larga? / otrosdudan queEl Salvadorpueda",
+   "zona": "centro"
+  },
+  {
+   "desde": 284.5,
+   "hasta": 284.5,
+   "texto": "la / 400 MAWOZO / MACH 18 NOVANM",
+   "zona": "centro"
+  },
+  {
+   "desde": 285.0,
+   "hasta": 285.0,
+   "texto": "Y la pandilla tampoco / 400 MAWOZO / MACH 18NOVANM",
+   "zona": "centro"
+  },
+  {
+   "desde": 285.5,
+   "hasta": 285.5,
+   "texto": "Y la pandilla tampoco / se / la pandilla tampoco se callo / 400MAWOZO / MACH18NOVANM",
+   "zona": "centro"
+  },
+  {
+   "desde": 286.0,
+   "hasta": 286.0,
+   "texto": "callada. / la pandilla tampoco se call6 / 400MAWOZO / MACH 18NOVANM",
+   "zona": "centro"
+  },
+  {
+   "desde": 286.5,
+   "hasta": 286.5,
+   "texto": "Anuncio / la pandilla tampoco se call6 / 400MAWOZO / MACH 18NOVANM",
+   "zona": "centro"
+  },
+  {
+   "desde": 287.0,
+   "hasta": 287.0,
+   "texto": "Anuncio una marcha / su marcha:18 denoviembre / 400MAWOZO / MACH18NOVANM",
+   "zona": "centro"
+  },
+  {
+   "desde": 287.5,
+   "hasta": 287.5,
+   "texto": "dieciocho / su marcha:18 denoviembre / 400MAWOZO / MACH18NOVANM / NOVIEMBRE / 18",
+   "zona": "centro"
+  },
+  {
+   "desde": 288.0,
+   "hasta": 288.0,
+   "texto": "dieciocho de / noviembre, / su marcha:18 denoviembre / 400MAWOZO / MACH18NOVANM / NOVIEMBRE / 18",
+   "zona": "centro"
+  },
+  {
+   "desde": 288.5,
+   "hasta": 288.5,
+   "texto": "dieciocho de / noviembre,en la / su marcha:18denoviembre / 400MAWOZO / MACH18NOVANM / NOVIEMBRE / 18",
+   "zona": "centro"
+  },
+  {
+   "desde": 289.0,
+   "hasta": 289.0,
+   "texto": "plaza de / Croix-des-Bouquets. / su marcha:18denoviembre / 400MAWOZO / MACH18NOVANM / NOVIEMBRE / 18",
+   "zona": "centro"
+  },
+  {
+   "desde": 289.5,
+   "hasta": 289.5,
+   "texto": "plaza de / Croix-des-Bouquets. / su marcha:18 de noviembre / 400MAWOZO / MACH18 NOVANM / NOVIEMBRE / 18",
+   "zona": "centro"
+  },
+  {
+   "desde": 290.0,
+   "hasta": 290.0,
+   "texto": "Justo / su marcha:18 de noviembre / 400MAWOZO / MACH18NOVANM / NOVIEMBRE / 18",
+   "zona": "centro"
+  },
+  {
+   "desde": 290.5,
+   "hasta": 290.5,
+   "texto": "Justo un mes / un mes despues / 40OMAWOZO / MACH 18NOVANM / OCTUBRE / 18 NOVIEMBRE / 18",
+   "zona": "centro"
+  },
+  {
+   "desde": 291.0,
+   "hasta": 291.0,
+   "texto": "Justo un mes / despues de / un mes despues / 40OMAWOZO / MACH18 NOVANM / NOVIEMBRE / 18",
+   "zona": "centro"
+  },
+  {
+   "desde": 291.5,
+   "hasta": 291.5,
+   "texto": "desaparecieron / un mes despues / 40OMAWOZO / MACH 18 NOVANM / NOVIEMBRE / 18",
+   "zona": "centro"
+  },
+  {
+   "desde": 292.0,
+   "hasta": 292.0,
+   "texto": "desaparecieron los / cuatro / un mes despues / 40OMAWOZO / MACH 18 NOVANM / NOVIEMBRE / 18",
+   "zona": "centro"
+  },
+  {
+   "desde": 292.5,
+   "hasta": 292.5,
+   "texto": "tecnicos. / un mes despues / 40OMAWOZO / MACH 18 NOVANM / NOVIEMBRE / 18",
+   "zona": "centro"
+  },
+  {
+   "desde": 293.0,
+   "hasta": 293.0,
+   "texto": "En la / un mes despues / 400MAWOZO / MACH18NOVANM",
+   "zona": "centro"
+  },
+  {
+   "desde": 293.5,
+   "hasta": 293.5,
+   "texto": "En la misma zona",
+   "zona": "arriba"
+  },
+  {
+   "desde": 294.0,
+   "hasta": 294.0,
+   "texto": "En la misma zona / donde los / donde los emboscaron",
+   "zona": "centro"
+  },
+  {
+   "desde": 294.5,
+   "hasta": 294.5,
+   "texto": "emboscaron. / dondelos emboscaron",
+   "zona": "centro"
+  },
+  {
+   "desde": 295.0,
+   "hasta": 295.0,
+   "texto": "Asi que",
+   "zona": "arriba"
+  },
+  {
+   "desde": 295.5,
+   "hasta": 296.0,
+   "texto": "Asi que esta historia",
+   "zona": "arriba"
+  },
+  {
+   "desde": 296.5,
+   "hasta": 296.5,
+   "texto": "no / 77177111111 / esta historia todavia no termina",
+   "zona": "centro"
+  },
+  {
+   "desde": 297.0,
+   "hasta": 297.0,
+   "texto": "notermina. / esta historia todavia no termina",
+   "zona": "centro"
+  },
+  {
+   "desde": 297.5,
+   "hasta": 297.5,
+   "texto": "Un presidente",
+   "zona": "arriba"
+  },
+  {
+   "desde": 298.0,
+   "hasta": 298.0,
+   "texto": "Un presidente / pregunto",
+   "zona": "arriba"
+  },
+  {
+   "desde": 298.5,
+   "hasta": 298.5,
+   "texto": "Un presidente / pregunto lporx / Nayib Bukele / @nayibbukele / Kote kay sa a ye? / Donde esta esa casa?",
+   "zona": "centro"
+  },
+  {
+   "desde": 299.0,
+   "hasta": 299.0,
+   "texto": "donde / Nayib Bukele / @nayibbukele / Kote kay sa a ye? / Donde esta esa casa?",
+   "zona": "abajo"
+  },
+  {
+   "desde": 299.5,
+   "hasta": 299.5,
+   "texto": "donde quedaba / Nayib Bukele / @nayibbukele / Kote kay sa a ye? / Donde esta esa casa?",
+   "zona": "abajo"
+  },
+  {
+   "desde": 300.0,
+   "hasta": 300.0,
+   "texto": "donde quedaba una / casa en / Nayib Bukele / @nayibbukele / Kote kay sa a ye? / Donde esta esa casa?",
+   "zona": "centro"
+  },
+  {
+   "desde": 300.5,
+   "hasta": 300.5,
+   "texto": "pais. / Nayib Bukele / @nayibbukele / Kote kay sa a ye? / Donde esta esa casa?",
+   "zona": "abajo"
+  },
+  {
+   "desde": 301.0,
+   "hasta": 301.0,
+   "texto": "Y dos dias / dos dias despues",
+   "zona": "centro"
+  },
+  {
+   "desde": 301.5,
+   "hasta": 301.5,
+   "texto": "Y dos dias despues, / dos dias despues",
+   "zona": "centro"
+  },
+  {
+   "desde": 302.0,
+   "hasta": 302.0,
+   "texto": "Y dos dias despues / la casa / dos dias despues",
+   "zona": "centro"
+  },
+  {
+   "desde": 302.5,
+   "hasta": 302.5,
+   "texto": "ya no / ya no estaba",
+   "zona": "centro"
+  },
+  {
+   "desde": 303.0,
+   "hasta": 303.0,
+   "texto": "Pero",
+   "zona": "arriba"
+  },
+  {
+   "desde": 303.5,
+   "hasta": 303.5,
+   "texto": "Pero lo que de / verdad",
+   "zona": "arriba"
+  },
+  {
+   "desde": 304.0,
+   "hasta": 304.0,
+   "texto": "loque deverdad fue abuscar",
+   "zona": "centro"
+  },
+  {
+   "desde": 304.5,
+   "hasta": 304.5,
+   "texto": "a buscar a Haiti, / loque deverdad fue abuscar",
+   "zona": "arriba"
+  },
+  {
+   "desde": 305.0,
+   "hasta": 305.0,
+   "texto": "a buscar a Haiti, / cuatro / 4 tecnicos de helicopteros",
+   "zona": "arriba"
+  },
+  {
+   "desde": 305.5,
+   "hasta": 305.5,
+   "texto": "hombres que / 4 tecnicos de helicopteros",
+   "zona": "arriba"
+  },
+  {
+   "desde": 306.0,
+   "hasta": 306.5,
+   "texto": "helicopteros, / 4 tecnicos de helicopteros",
+   "zona": "arriba"
+  },
+  {
+   "desde": 307.0,
+   "hasta": 307.0,
+   "texto": "helicopteros,todavia",
+   "zona": "arriba"
+  },
+  {
+   "desde": 307.5,
+   "hasta": 307.5,
+   "texto": "aparece. / todavia no aparecen",
+   "zona": "arriba"
+  },
+  {
+   "desde": 308.0,
+   "hasta": 308.0,
+   "texto": "Y el dueno / SOUTIK / LOTO / UTES",
+   "zona": "centro"
+  },
+  {
+   "desde": 308.5,
+   "hasta": 308.5,
+   "texto": "Y el dueno de la casa / BUUTIK / LOTO",
+   "zona": "centro"
+  },
+  {
+   "desde": 309.0,
+   "hasta": 309.0,
+   "texto": "que tumbaron / SOUTIK / RAIUTEB LOTO",
+   "zona": "centro"
+  },
+  {
+   "desde": 309.5,
+   "hasta": 309.5,
+   "texto": "que tumbaron sigue / BOUTIK / BPHUTED LUTO / el duenodela casa sigue escondido",
+   "zona": "centro"
+  },
+  {
+   "desde": 310.0,
+   "hasta": 310.0,
+   "texto": "que tumbaron sigue / escondido, / BOUTII / el duenodela casa sigue escondido",
+   "zona": "centro"
+  },
+  {
+   "desde": 310.5,
+   "hasta": 310.5,
+   "texto": "en algun / BOUT / LOTO / el duenodela casa sigue escondido",
+   "zona": "centro"
+  },
+  {
+   "desde": 311.0,
+   "hasta": 311.0,
+   "texto": "en algun lugar de / Puerto / el duenodela casa sigue escondido",
+   "zona": "centro"
+  },
+  {
+   "desde": 311.5,
+   "hasta": 311.5,
+   "texto": "Principe. / el dueno de la casa sigue escondido",
+   "zona": "centro"
+  },
+  {
+   "desde": 312.0,
+   "hasta": 312.0,
+   "texto": "Ahora la pregunta",
+   "zona": "arriba"
+  },
+  {
+   "desde": 312.5,
+   "hasta": 312.5,
+   "texto": "Ahora la pregunta es",
+   "zona": "arriba"
+  },
+  {
+   "desde": 313.0,
+   "hasta": 313.0,
+   "texto": "Ahora la pregunta es / quién / SALON / Equien encontrara primero a quien?",
+   "zona": "centro"
+  },
+  {
+   "desde": 313.5,
+   "hasta": 313.5,
+   "texto": "a encontrar / PHA / SALON / Equien encontrara primero a quien?",
+   "zona": "centro"
+  },
+  {
+   "desde": 314.0,
+   "hasta": 314.0,
+   "texto": "a encontrar primero / SALON / Equien encontrara primero a quien?",
+   "zona": "centro"
+  },
+  {
+   "desde": 314.5,
+   "hasta": 314.5,
+   "texto": "a encontrar primero / quien. / PHAR / SALON / Equien encontrara primero a quien?",
+   "zona": "centro"
+  }
+ ],
+ "primer_texto_s": 0.0,
+ "texto_gancho": "Bukele | Bukele pregunto | Bukele pregunto por / Nayib Bukele / @nayibbukele / Kote kay sa a ye? / Ban nou adres egzak la, / n ap detwi I. / Donde esta esa casa? Dennos la / direccion exacta,y la vamos a destruir. | Bukele pregunto por / donde / Nayib Bukele / @nayibbukele / Kote kay sa a ye? / Ban nou adres egzak la, / n ap detwi I. / Donde esta esa casa? Dennos la / direccion exacta,y la vamos a destruir. | quedaba la casa / Nayib Bukele / @nayibbukele / Kote kay sa a ye? / Ban nou adres egzak la, / n ap detwi I. / Donde esta esa casa? Dennos la / direccion exacta,y la vamos a destruir. | quedaba la casa del / jefe / Nayib Bukele / @nayibbukele / Kote kay sa a ye? / Ban nou adres egzak la, / n ap detwi I. / Donde esta esa casa? Dennos la / direccion exacta,y la vamos a destruir.",
+ "palabras_texto_gancho": 134,
+ "pct_tiempo_con_texto": 100,
+ "habla": {
+  "hay_voz": true,
+  "primera_palabra_s": 0.0,
+  "palabras": 1121,
+  "palabras_por_seg": 3.57,
+  "palabras_por_seg_hablando": 4.03,
+  "palabras_primeros_3s": 11,
+  "frase_primeros_3s": "Bukele preguntó por equis donde quedaba la casa del jefe de"
+ },
+ "volumen": {
+  "integrado_lufs": -8.3,
+  "por_segundo": [
+   -41.3,
+   -7.0,
+   -7.9,
+   -9.6,
+   -10.0,
+   -8.6,
+   -8.9,
+   -8.3,
+   -7.2,
+   -8.8,
+   -8.0,
+   -7.3,
+   -9.0,
+   -11.4,
+   -7.5,
+   -10.5,
+   -8.6,
+   -8.8,
+   -9.3,
+   -9.9,
+   -8.9,
+   -11.1,
+   -9.3,
+   -8.3,
+   -8.3,
+   -5.7,
+   -7.5,
+   -11.1,
+   -6.8,
+   -7.7,
+   -8.5,
+   -8.6,
+   -7.9,
+   -8.5,
+   -10.5,
+   -8.5,
+   -7.4,
+   -7.0,
+   -9.9,
+   -8.5,
+   -9.9,
+   -7.9,
+   -9.2,
+   -6.6,
+   -7.7,
+   -8.0,
+   -6.9,
+   -8.0,
+   -7.7,
+   -6.8,
+   -10.6,
+   -9.3,
+   -9.8,
+   -8.5,
+   -7.2,
+   -8.7,
+   -9.9,
+   -9.6,
+   -9.1,
+   -8.6,
+   -6.5,
+   -9.3,
+   -7.5,
+   -7.8,
+   -10.3,
+   -8.4,
+   -9.8,
+   -7.9,
+   -8.0,
+   -9.6,
+   -9.7,
+   -8.6,
+   -9.7,
+   -8.5,
+   -7.2,
+   -9.3,
+   -7.3,
+   -10.7,
+   -8.5,
+   -8.2,
+   -8.6,
+   -8.0,
+   -9.6,
+   -10.2,
+   -8.7,
+   -9.3,
+   -8.6,
+   -9.0,
+   -9.4,
+   -8.9,
+   -7.4,
+   -10.0,
+   -6.5,
+   -7.7,
+   -7.3,
+   -8.6,
+   -8.8,
+   -7.7,
+   -9.5,
+   -10.1,
+   -8.9,
+   -8.8,
+   -7.3,
+   -7.2,
+   -7.2,
+   -8.0,
+   -7.7,
+   -10.7,
+   -8.6,
+   -10.8,
+   -9.9,
+   -8.6,
+   -7.8,
+   -8.5,
+   -9.3,
+   -8.0,
+   -8.5,
+   -7.4,
+   -8.9,
+   -7.5,
+   -7.9,
+   -7.8,
+   -9.2,
+   -9.9,
+   -7.7,
+   -8.4,
+   -7.2,
+   -9.8,
+   -8.7,
+   -8.2,
+   -10.2,
+   -7.8,
+   -8.4,
+   -10.0,
+   -6.7,
+   -9.4,
+   -8.1,
+   -8.4,
+   -10.3,
+   -8.0,
+   -11.1,
+   -8.5,
+   -10.1,
+   -7.0,
+   -9.3,
+   -10.2,
+   -7.6,
+   -9.1,
+   -8.9,
+   -9.4,
+   -9.1,
+   -9.3,
+   -9.2,
+   -7.9,
+   -7.4,
+   -7.4,
+   -8.9,
+   -8.3,
+   -9.5,
+   -7.5,
+   -8.4,
+   -7.0,
+   -7.8,
+   -7.2,
+   -8.1,
+   -7.6,
+   -8.5,
+   -9.3,
+   -9.7,
+   -8.2,
+   -8.2,
+   -9.6,
+   -9.2,
+   -7.2,
+   -8.0,
+   -9.7,
+   -7.1,
+   -7.9,
+   -6.0,
+   -9.2,
+   -7.8,
+   -9.9,
+   -7.6,
+   -8.8,
+   -8.8,
+   -8.4,
+   -9.5,
+   -8.9,
+   -8.3,
+   -11.8,
+   -9.6,
+   -7.4,
+   -8.6,
+   -8.9,
+   -8.9,
+   -11.0,
+   -10.5,
+   -10.2,
+   -9.4,
+   -9.3,
+   -9.8,
+   -9.2,
+   -9.4,
+   -8.5,
+   -10.2,
+   -7.7,
+   -9.4,
+   -7.3,
+   -9.2,
+   -8.5,
+   -10.5,
+   -9.1,
+   -8.5,
+   -10.3,
+   -9.9,
+   -7.8,
+   -9.5,
+   -9.6,
+   -8.2,
+   -7.5,
+   -6.7,
+   -8.9,
+   -9.8,
+   -9.5,
+   -8.8,
+   -6.5,
+   -8.8,
+   -8.6,
+   -8.4,
+   -7.5,
+   -8.1,
+   -9.9,
+   -7.5,
+   -7.3,
+   -10.0,
+   -8.5,
+   -9.0,
+   -6.4,
+   -7.1,
+   -6.6,
+   -8.5,
+   -10.0,
+   -8.3,
+   -9.0,
+   -10.5,
+   -6.3,
+   -9.0,
+   -7.0,
+   -7.6,
+   -8.0,
+   -9.6,
+   -8.3,
+   -9.3,
+   -8.0,
+   -9.4,
+   -6.8,
+   -11.3,
+   -9.0,
+   -10.8,
+   -7.8,
+   -8.4,
+   -8.7,
+   -6.7,
+   -7.9,
+   -7.7,
+   -10.4,
+   -8.2,
+   -7.5,
+   -8.6,
+   -7.8,
+   -7.6,
+   -11.1,
+   -7.8,
+   -10.4,
+   -7.6,
+   -10.6,
+   -8.5,
+   -9.0,
+   -8.1,
+   -7.3,
+   -9.9,
+   -9.3,
+   -7.5,
+   -8.1,
+   -10.7,
+   -8.2,
+   -10.0,
+   -7.9,
+   -9.8,
+   -9.1,
+   -8.4,
+   -8.9,
+   -11.2,
+   -8.5,
+   -9.5,
+   -9.4,
+   -7.5,
+   -9.1,
+   -8.8,
+   -7.2,
+   -9.3,
+   -9.3,
+   -9.6,
+   -9.2,
+   -8.0,
+   -8.8,
+   -9.2,
+   -8.1,
+   -8.5,
+   -7.1,
+   -7.9,
+   -10.2,
+   -8.2,
+   -8.0,
+   -9.9
+  ],
+  "silencios": []
+ }
+}

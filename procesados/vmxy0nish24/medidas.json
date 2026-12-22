@@ -1,0 +1,1478 @@
+{
+ "cortes": [],
+ "n_cortes": 0,
+ "primer_corte_s": null,
+ "cortes_por_10s": 0.0,
+ "plano_medio_s": 123.0,
+ "plano_mas_largo_s": 123.0,
+ "texto_pantalla": [
+  {
+   "desde": 0.0,
+   "hasta": 0.5,
+   "texto": "MES",
+   "zona": "abajo"
+  },
+  {
+   "desde": 1.0,
+   "hasta": 1.0,
+   "texto": "CUERPO",
+   "zona": "abajo"
+  },
+  {
+   "desde": 1.5,
+   "hasta": 1.5,
+   "texto": "MUJER",
+   "zona": "abajo"
+  },
+  {
+   "desde": 2.0,
+   "hasta": 2.0,
+   "texto": "PREPARA",
+   "zona": "abajo"
+  },
+  {
+   "desde": 2.5,
+   "hasta": 2.5,
+   "texto": "HABITACION",
+   "zona": "abajo"
+  },
+  {
+   "desde": 3.0,
+   "hasta": 3.0,
+   "texto": "PARA",
+   "zona": "abajo"
+  },
+  {
+   "desde": 3.5,
+   "hasta": 3.5,
+   "texto": "BEBE",
+   "zona": "abajo"
+  },
+  {
+   "desde": 4.0,
+   "hasta": 4.0,
+   "texto": "QUIZAS",
+   "zona": "abajo"
+  },
+  {
+   "desde": 4.5,
+   "hasta": 5.0,
+   "texto": "LLEGUE",
+   "zona": "abajo"
+  },
+  {
+   "desde": 6.0,
+   "hasta": 6.0,
+   "texto": "NADIE",
+   "zona": "abajo"
+  },
+  {
+   "desde": 6.5,
+   "hasta": 6.5,
+   "texto": "LLEGA",
+   "zona": "abajo"
+  },
+  {
+   "desde": 7.0,
+   "hasta": 7.5,
+   "texto": "DESARMA",
+   "zona": "abajo"
+  },
+  {
+   "desde": 8.0,
+   "hasta": 8.0,
+   "texto": "ESO",
+   "zona": "abajo"
+  },
+  {
+   "desde": 8.5,
+   "hasta": 8.5,
+   "texto": "ES",
+   "zona": "abajo"
+  },
+  {
+   "desde": 9.0,
+   "hasta": 9.5,
+   "texto": "MENSTRUACION / MENSTRUACION",
+   "zona": "centro"
+  },
+  {
+   "desde": 10.0,
+   "hasta": 10.5,
+   "texto": "MENSTRUACION / FUNCIONA",
+   "zona": "centro"
+  },
+  {
+   "desde": 11.5,
+   "hasta": 11.5,
+   "texto": "PASO",
+   "zona": "abajo"
+  },
+  {
+   "desde": 12.0,
+   "hasta": 12.0,
+   "texto": "TODO",
+   "zona": "abajo"
+  },
+  {
+   "desde": 12.5,
+   "hasta": 12.5,
+   "texto": "EMPIEZA",
+   "zona": "abajo"
+  },
+  {
+   "desde": 13.0,
+   "hasta": 13.5,
+   "texto": "CEREBRO",
+   "zona": "abajo"
+  },
+  {
+   "desde": 14.0,
+   "hasta": 14.0,
+   "texto": "GLANDULA",
+   "zona": "abajo"
+  },
+  {
+   "desde": 14.5,
+   "hasta": 14.5,
+   "texto": "PEQUENA",
+   "zona": "abajo"
+  },
+  {
+   "desde": 15.0,
+   "hasta": 15.0,
+   "texto": "ESTA",
+   "zona": "abajo"
+  },
+  {
+   "desde": 15.5,
+   "hasta": 15.5,
+   "texto": "BASE",
+   "zona": "abajo"
+  },
+  {
+   "desde": 16.0,
+   "hasta": 16.0,
+   "texto": "CEREBRO",
+   "zona": "abajo"
+  },
+  {
+   "desde": 16.5,
+   "hasta": 16.5,
+   "texto": "MANDA",
+   "zona": "abajo"
+  },
+  {
+   "desde": 17.0,
+   "hasta": 17.0,
+   "texto": "SENAL",
+   "zona": "abajo"
+  },
+  {
+   "desde": 17.5,
+   "hasta": 17.5,
+   "texto": "LOS",
+   "zona": "abajo"
+  },
+  {
+   "desde": 18.0,
+   "hasta": 18.0,
+   "texto": "OVARIOS",
+   "zona": "abajo"
+  },
+  {
+   "desde": 18.5,
+   "hasta": 18.5,
+   "texto": "EMPIECEN",
+   "zona": "abajo"
+  },
+  {
+   "desde": 19.0,
+   "hasta": 19.0,
+   "texto": "MADURAR",
+   "zona": "abajo"
+  },
+  {
+   "desde": 19.5,
+   "hasta": 19.5,
+   "texto": "VARIOS",
+   "zona": "abajo"
+  },
+  {
+   "desde": 20.0,
+   "hasta": 20.0,
+   "texto": "sonng",
+   "zona": "abajo"
+  },
+  {
+   "desde": 20.5,
+   "hasta": 20.5,
+   "texto": "CADA",
+   "zona": "abajo"
+  },
+  {
+   "desde": 21.0,
+   "hasta": 21.0,
+   "texto": "UNO",
+   "zona": "abajo"
+  },
+  {
+   "desde": 21.5,
+   "hasta": 21.5,
+   "texto": "DE",
+   "zona": "abajo"
+  },
+  {
+   "desde": 22.0,
+   "hasta": 22.0,
+   "texto": "BOLSITA",
+   "zona": "abajo"
+  },
+  {
+   "desde": 22.5,
+   "hasta": 22.5,
+   "texto": "LLENA",
+   "zona": "abajo"
+  },
+  {
+   "desde": 23.0,
+   "hasta": 23.5,
+   "texto": "LiOUIDO",
+   "zona": "abajo"
+  },
+  {
+   "desde": 24.0,
+   "hasta": 24.0,
+   "texto": "estrogeno dia1 / CRECEN",
+   "zona": "centro"
+  },
+  {
+   "desde": 24.5,
+   "hasta": 24.5,
+   "texto": "Oestrogeno dia1 / CRECEN",
+   "zona": "centro"
+  },
+  {
+   "desde": 25.0,
+   "hasta": 25.0,
+   "texto": "estrogeno dia1 / BOLSITAS",
+   "zona": "centro"
+  },
+  {
+   "desde": 25.5,
+   "hasta": 25.5,
+   "texto": "estrogeno dia1 / FABRICAN",
+   "zona": "centro"
+  },
+  {
+   "desde": 26.0,
+   "hasta": 26.5,
+   "texto": "estrogeno dia1 / ESTROGENO / ESTROGENO",
+   "zona": "arriba"
+  },
+  {
+   "desde": 27.0,
+   "hasta": 27.0,
+   "texto": "estrogeno dia1 / ESTROGENO / HORMONA",
+   "zona": "arriba"
+  },
+  {
+   "desde": 27.5,
+   "hasta": 27.5,
+   "texto": "estrogeno dia1 / ESTROGENO / VIAJA",
+   "zona": "arriba"
+  },
+  {
+   "desde": 28.0,
+   "hasta": 28.0,
+   "texto": "estrogeno dia2 / EL",
+   "zona": "centro"
+  },
+  {
+   "desde": 28.5,
+   "hasta": 28.5,
+   "texto": "estrogeno dia2 / UTERO",
+   "zona": "centro"
+  },
+  {
+   "desde": 29.0,
+   "hasta": 29.0,
+   "texto": "estrogeno dia3 / QUE",
+   "zona": "centro"
+  },
+  {
+   "desde": 29.5,
+   "hasta": 29.5,
+   "texto": "estrogeno dia4 / INTERNA",
+   "zona": "centro"
+  },
+  {
+   "desde": 30.0,
+   "hasta": 30.0,
+   "texto": "estrogeno dia5 / SE",
+   "zona": "centro"
+  },
+  {
+   "desde": 30.5,
+   "hasta": 30.5,
+   "texto": "estrogeno dia7 / MAS",
+   "zona": "centro"
+  },
+  {
+   "desde": 31.0,
+   "hasta": 31.0,
+   "texto": "estrogeno dia7 / GRUESA",
+   "zona": "centro"
+  },
+  {
+   "desde": 31.5,
+   "hasta": 31.5,
+   "texto": "estrogeno dia8 / LLENA",
+   "zona": "centro"
+  },
+  {
+   "desde": 32.0,
+   "hasta": 32.0,
+   "texto": "estrogeno dia8 / VASOS",
+   "zona": "centro"
+  },
+  {
+   "desde": 32.5,
+   "hasta": 32.5,
+   "texto": "estrogeno dia9 / SANGUINEOS",
+   "zona": "centro"
+  },
+  {
+   "desde": 33.0,
+   "hasta": 33.0,
+   "texto": "estrogeno dia9 / COMO",
+   "zona": "centro"
+  },
+  {
+   "desde": 33.5,
+   "hasta": 33.5,
+   "texto": "estrogeno / PUSIERAN",
+   "zona": "centro"
+  },
+  {
+   "desde": 34.0,
+   "hasta": 34.0,
+   "texto": "estrogeno / COLCHON",
+   "zona": "centro"
+  },
+  {
+   "desde": 34.5,
+   "hasta": 35.0,
+   "texto": "estrogeno / SUAVE",
+   "zona": "centro"
+  },
+  {
+   "desde": 35.5,
+   "hasta": 35.5,
+   "texto": "estrogeno / DEL",
+   "zona": "centro"
+  },
+  {
+   "desde": 36.0,
+   "hasta": 36.0,
+   "texto": "estrogeno dia10 / CICLO",
+   "zona": "centro"
+  },
+  {
+   "desde": 36.5,
+   "hasta": 36.5,
+   "texto": "estrogeno dia 12 / CUANDO",
+   "zona": "centro"
+  },
+  {
+   "desde": 37.0,
+   "hasta": 37.0,
+   "texto": "estrogeno dia 12 / ESTROGENO",
+   "zona": "centro"
+  },
+  {
+   "desde": 37.5,
+   "hasta": 37.5,
+   "texto": "estrogeno dia 13",
+   "zona": "arriba"
+  },
+  {
+   "desde": 38.0,
+   "hasta": 38.0,
+   "texto": "estrogeno dia 13 / PUNTO",
+   "zona": "centro"
+  },
+  {
+   "desde": 38.5,
+   "hasta": 39.0,
+   "texto": "estrogeno dia13 / ALTO",
+   "zona": "centro"
+  },
+  {
+   "desde": 39.5,
+   "hasta": 39.5,
+   "texto": "estrogeno dia 13 / MANDA",
+   "zona": "centro"
+  },
+  {
+   "desde": 40.0,
+   "hasta": 40.0,
+   "texto": "estrogeno dia 13 / SEGUNDA",
+   "zona": "centro"
+  },
+  {
+   "desde": 40.5,
+   "hasta": 40.5,
+   "texto": "estrogeno dia 13 / SENAL",
+   "zona": "centro"
+  },
+  {
+   "desde": 41.0,
+   "hasta": 41.0,
+   "texto": "estrogeno dia14 / MUY",
+   "zona": "centro"
+  },
+  {
+   "desde": 41.5,
+   "hasta": 41.5,
+   "texto": "estrogeno dia14",
+   "zona": "arriba"
+  },
+  {
+   "desde": 42.0,
+   "hasta": 42.0,
+   "texto": "estrogeno dia14 / BOLSITA",
+   "zona": "centro"
+  },
+  {
+   "desde": 42.5,
+   "hasta": 42.5,
+   "texto": "estrogeno dia14 / MAS",
+   "zona": "centro"
+  },
+  {
+   "desde": 43.0,
+   "hasta": 43.0,
+   "texto": "estrogeno dia14 / SE",
+   "zona": "centro"
+  },
+  {
+   "desde": 43.5,
+   "hasta": 43.5,
+   "texto": "estrogeno dia14 / REVIENTA",
+   "zona": "centro"
+  },
+  {
+   "desde": 44.0,
+   "hasta": 44.0,
+   "texto": "estrogeno dia14 / SUELTA",
+   "zona": "centro"
+  },
+  {
+   "desde": 44.5,
+   "hasta": 44.5,
+   "texto": "estrogeno dia14 / SU",
+   "zona": "centro"
+  },
+  {
+   "desde": 45.0,
+   "hasta": 45.0,
+   "texto": "estrogeno dia14 / OUULO",
+   "zona": "centro"
+  },
+  {
+   "desde": 45.5,
+   "hasta": 45.5,
+   "texto": "estrogeno dia14 / ESO",
+   "zona": "centro"
+  },
+  {
+   "desde": 46.0,
+   "hasta": 46.0,
+   "texto": "estrogeno dia14",
+   "zona": "arriba"
+  },
+  {
+   "desde": 46.5,
+   "hasta": 47.0,
+   "texto": "estrogeno dia14 / OVULACION / OUULACION",
+   "zona": "arriba"
+  },
+  {
+   "desde": 47.5,
+   "hasta": 47.5,
+   "texto": "estrogeno dia14 / OVULACION",
+   "zona": "arriba"
+  },
+  {
+   "desde": 48.0,
+   "hasta": 48.0,
+   "texto": "estrogeno dia15 / POR",
+   "zona": "centro"
+  },
+  {
+   "desde": 48.5,
+   "hasta": 48.5,
+   "texto": "estrogeno dia15 / TROMPA",
+   "zona": "centro"
+  },
+  {
+   "desde": 49.0,
+   "hasta": 49.0,
+   "texto": "estrogeno dia15 / EL",
+   "zona": "centro"
+  },
+  {
+   "desde": 49.5,
+   "hasta": 49.5,
+   "texto": "estrogeno dia15",
+   "zona": "arriba"
+  },
+  {
+   "desde": 50.0,
+   "hasta": 50.0,
+   "texto": "estrogeno dia16 / VIVE",
+   "zona": "centro"
+  },
+  {
+   "desde": 50.5,
+   "hasta": 50.5,
+   "texto": "estrogeno dia 16 / 12-24 horas / DOCE",
+   "zona": "centro"
+  },
+  {
+   "desde": 51.0,
+   "hasta": 51.0,
+   "texto": "estrogeno dia16 / 12-24 horas / VEINTICUATRO",
+   "zona": "centro"
+  },
+  {
+   "desde": 51.5,
+   "hasta": 51.5,
+   "texto": "estrogeno dia 17 / 12-24 horas / HORAS",
+   "zona": "centro"
+  },
+  {
+   "desde": 52.0,
+   "hasta": 52.0,
+   "texto": "estrogeno dia17 / ESPERANDO",
+   "zona": "centro"
+  },
+  {
+   "desde": 52.5,
+   "hasta": 52.5,
+   "texto": "estrogeno dia18",
+   "zona": "arriba"
+  },
+  {
+   "desde": 53.0,
+   "hasta": 53.0,
+   "texto": "estrogeno dia18 / ESPERMATOZOIDE",
+   "zona": "centro"
+  },
+  {
+   "desde": 53.5,
+   "hasta": 53.5,
+   "texto": "estrogeno dia 18 / ESPERMATOZOIDE",
+   "zona": "centro"
+  },
+  {
+   "desde": 54.0,
+   "hasta": 54.0,
+   "texto": "estrogeno dia18 / ESPERMATOZOIDE",
+   "zona": "centro"
+  },
+  {
+   "desde": 54.5,
+   "hasta": 54.5,
+   "texto": "estrogeno dia18 / QUEDA",
+   "zona": "centro"
+  },
+  {
+   "desde": 55.0,
+   "hasta": 55.0,
+   "texto": "estrogeno dia 19 / BOLSITA",
+   "zona": "centro"
+  },
+  {
+   "desde": 55.5,
+   "hasta": 55.5,
+   "texto": "estrogeno dia 19 / OVARIO",
+   "zona": "centro"
+  },
+  {
+   "desde": 56.0,
+   "hasta": 56.0,
+   "texto": "estrogeno dia 19 / NO",
+   "zona": "centro"
+  },
+  {
+   "desde": 56.5,
+   "hasta": 56.5,
+   "texto": "estrogeno dia 19 / PIERDE",
+   "zona": "centro"
+  },
+  {
+   "desde": 57.0,
+   "hasta": 57.0,
+   "texto": "estrogeno dia19 / CONVIERTE",
+   "zona": "centro"
+  },
+  {
+   "desde": 57.5,
+   "hasta": 57.5,
+   "texto": "estrogeno dia19 / EN",
+   "zona": "centro"
+  },
+  {
+   "desde": 58.0,
+   "hasta": 58.0,
+   "texto": "estrogeno dia19 / GLANDULA",
+   "zona": "centro"
+  },
+  {
+   "desde": 58.5,
+   "hasta": 58.5,
+   "texto": "estrogeno dia19 / TEMPORAL",
+   "zona": "centro"
+  },
+  {
+   "desde": 59.0,
+   "hasta": 59.0,
+   "texto": "estrogeno progesterona dia 19 / FABRICA",
+   "zona": "centro"
+  },
+  {
+   "desde": 59.5,
+   "hasta": 60.0,
+   "texto": "estrogeno progesterona dia19 / PROGESTERONA / PROGESTERONA",
+   "zona": "arriba"
+  },
+  {
+   "desde": 60.5,
+   "hasta": 60.5,
+   "texto": "estrogeno progesterona dia19 / PROGESTERONA / HORMONA",
+   "zona": "arriba"
+  },
+  {
+   "desde": 61.0,
+   "hasta": 61.0,
+   "texto": "estrogeno progesterona dia20 / PROGESTERONA / MANTIENE",
+   "zona": "arriba"
+  },
+  {
+   "desde": 61.5,
+   "hasta": 61.5,
+   "texto": "estrogeno progesterona dia21 / ESE",
+   "zona": "centro"
+  },
+  {
+   "desde": 62.0,
+   "hasta": 62.0,
+   "texto": "estrogeno progesterona dia22 / FIRME",
+   "zona": "centro"
+  },
+  {
+   "desde": 62.5,
+   "hasta": 62.5,
+   "texto": "estrogeno progesterona dia22",
+   "zona": "arriba"
+  },
+  {
+   "desde": 63.0,
+   "hasta": 63.0,
+   "texto": "estrogeno progesterona dia 22 / LISTO",
+   "zona": "centro"
+  },
+  {
+   "desde": 63.5,
+   "hasta": 63.5,
+   "texto": "estrogeno progesterona dia 22 / RECIBIR",
+   "zona": "centro"
+  },
+  {
+   "desde": 64.0,
+   "hasta": 64.5,
+   "texto": "estrogeno progesterona dia 22 / EMBRION",
+   "zona": "centro"
+  },
+  {
+   "desde": 65.0,
+   "hasta": 65.0,
+   "texto": "estrogeno progesterona dia22 / MN HAY",
+   "zona": "centro"
+  },
+  {
+   "desde": 65.5,
+   "hasta": 65.5,
+   "texto": "estrogeno progesterona dia 22 / EMBARAZO",
+   "zona": "centro"
+  },
+  {
+   "desde": 66.0,
+   "hasta": 66.0,
+   "texto": "estrogeno progesterona dia22 / NN EMBRION",
+   "zona": "centro"
+  },
+  {
+   "desde": 66.5,
+   "hasta": 66.5,
+   "texto": "estrogeno progesterona dia23 / MANDA",
+   "zona": "centro"
+  },
+  {
+   "desde": 67.0,
+   "hasta": 67.0,
+   "texto": "estrogeno progesterona dia23 / HORMONA",
+   "zona": "centro"
+  },
+  {
+   "desde": 67.5,
+   "hasta": 67.5,
+   "texto": "estrogeno progesterona dia 23 / PARA",
+   "zona": "centro"
+  },
+  {
+   "desde": 68.0,
+   "hasta": 68.0,
+   "texto": "estrogeno progesterona dia24 / TODO",
+   "zona": "centro"
+  },
+  {
+   "desde": 68.5,
+   "hasta": 68.5,
+   "texto": "estrogeno progesterona dia24 / QUEDE",
+   "zona": "centro"
+  },
+  {
+   "desde": 69.0,
+   "hasta": 69.0,
+   "texto": "estrogeno progesterona dia25 / ASi",
+   "zona": "centro"
+  },
+  {
+   "desde": 69.5,
+   "hasta": 69.5,
+   "texto": "estrogeno progesterona dia25 / SI",
+   "zona": "centro"
+  },
+  {
+   "desde": 70.0,
+   "hasta": 70.5,
+   "texto": "estrogeno progesterona dia26 / EMBARAZO",
+   "zona": "centro"
+  },
+  {
+   "desde": 71.0,
+   "hasta": 71.0,
+   "texto": "estrogeno progesterona dia26 / GLANDULA",
+   "zona": "centro"
+  },
+  {
+   "desde": 71.5,
+   "hasta": 71.5,
+   "texto": "estrogeno progesterona dia26 / TEMPORAL",
+   "zona": "centro"
+  },
+  {
+   "desde": 72.0,
+   "hasta": 72.0,
+   "texto": "estrogeno progesterona dia26 / APAGA",
+   "zona": "centro"
+  },
+  {
+   "desde": 72.5,
+   "hasta": 72.5,
+   "texto": "estrogeno progesterona dia26 / MAS",
+   "zona": "centro"
+  },
+  {
+   "desde": 73.0,
+   "hasta": 73.0,
+   "texto": "estrogeno progesterona dia26",
+   "zona": "arriba"
+  },
+  {
+   "desde": 73.5,
+   "hasta": 73.5,
+   "texto": "estrogeno progesterona dia26 / 14 dias / CATORCE",
+   "zona": "centro"
+  },
+  {
+   "desde": 74.0,
+   "hasta": 74.0,
+   "texto": "estrogeno progesterona dia26 / 14",
+   "zona": "arriba"
+  },
+  {
+   "desde": 74.5,
+   "hasta": 74.5,
+   "texto": "estrogeno progesterona dia26 / ESTROGENO",
+   "zona": "centro"
+  },
+  {
+   "desde": 75.0,
+   "hasta": 75.0,
+   "texto": "estrogeno progesterona dia27 / ESTROGENO",
+   "zona": "centro"
+  },
+  {
+   "desde": 75.5,
+   "hasta": 75.5,
+   "texto": "estrogeno progesterona dia28 / PROGESTERONA",
+   "zona": "centro"
+  },
+  {
+   "desde": 76.0,
+   "hasta": 76.0,
+   "texto": "estrogeno progesterona dia28 / CAEN",
+   "zona": "centro"
+  },
+  {
+   "desde": 76.5,
+   "hasta": 77.0,
+   "texto": "estrogeno progesterona dia28 / GOLPE",
+   "zona": "centro"
+  },
+  {
+   "desde": 77.5,
+   "hasta": 77.5,
+   "texto": "estrogeno progesterona dia28 / ESAS",
+   "zona": "centro"
+  },
+  {
+   "desde": 78.0,
+   "hasta": 78.5,
+   "texto": "estrogeno progesterona dia28 / HORMONAS",
+   "zona": "centro"
+  },
+  {
+   "desde": 79.0,
+   "hasta": 79.0,
+   "texto": "estrogeno progesterona dia28 / AVV / SUELTA",
+   "zona": "centro"
+  },
+  {
+   "desde": 79.5,
+   "hasta": 79.5,
+   "texto": "estrogeno progesterona dia28 / AM SUSTANCIAS",
+   "zona": "centro"
+  },
+  {
+   "desde": 80.0,
+   "hasta": 80.0,
+   "texto": "SUSTANCIAS",
+   "zona": "abajo"
+  },
+  {
+   "desde": 80.5,
+   "hasta": 80.5,
+   "texto": "HACEN",
+   "zona": "abajo"
+  },
+  {
+   "desde": 81.0,
+   "hasta": 81.0,
+   "texto": "APRETARSE",
+   "zona": "abajo"
+  },
+  {
+   "desde": 82.0,
+   "hasta": 82.0,
+   "texto": "MM / LOS",
+   "zona": "abajo"
+  },
+  {
+   "desde": 82.5,
+   "hasta": 82.5,
+   "texto": "MM / QUE",
+   "zona": "centro"
+  },
+  {
+   "desde": 83.0,
+   "hasta": 83.0,
+   "texto": "NM / ALIMENTAN",
+   "zona": "centro"
+  },
+  {
+   "desde": 83.5,
+   "hasta": 83.5,
+   "texto": "MM / WA / MN / MM / AM COLCHON",
+   "zona": "centro"
+  },
+  {
+   "desde": 84.0,
+   "hasta": 84.0,
+   "texto": "ESAS",
+   "zona": "abajo"
+  },
+  {
+   "desde": 84.5,
+   "hasta": 84.5,
+   "texto": "MISMAS",
+   "zona": "abajo"
+  },
+  {
+   "desde": 85.0,
+   "hasta": 85.0,
+   "texto": "SUSTANCIAS",
+   "zona": "abajo"
+  },
+  {
+   "desde": 85.5,
+   "hasta": 85.5,
+   "texto": "SON",
+   "zona": "abajo"
+  },
+  {
+   "desde": 86.0,
+   "hasta": 86.0,
+   "texto": "CAUSAN",
+   "zona": "abajo"
+  },
+  {
+   "desde": 86.5,
+   "hasta": 87.0,
+   "texto": "COLICOS / COLICOS",
+   "zona": "centro"
+  },
+  {
+   "desde": 87.5,
+   "hasta": 87.5,
+   "texto": "COLICOS / SIN",
+   "zona": "centro"
+  },
+  {
+   "desde": 88.0,
+   "hasta": 88.0,
+   "texto": "MN / SANGRE",
+   "zona": "abajo"
+  },
+  {
+   "desde": 88.5,
+   "hasta": 88.5,
+   "texto": "COLCHON",
+   "zona": "abajo"
+  },
+  {
+   "desde": 89.0,
+   "hasta": 89.0,
+   "texto": "VA / DESPRENDE",
+   "zona": "centro"
+  },
+  {
+   "desde": 89.5,
+   "hasta": 89.5,
+   "texto": "MW / POCO",
+   "zona": "centro"
+  },
+  {
+   "desde": 90.0,
+   "hasta": 90.0,
+   "texto": "NAN / POCO",
+   "zona": "centro"
+  },
+  {
+   "desde": 90.5,
+   "hasta": 90.5,
+   "texto": "SALE",
+   "zona": "abajo"
+  },
+  {
+   "desde": 91.0,
+   "hasta": 91.0,
+   "texto": "CUERPO",
+   "zona": "abajo"
+  },
+  {
+   "desde": 91.5,
+   "hasta": 91.5,
+   "texto": "CON",
+   "zona": "abajo"
+  },
+  {
+   "desde": 92.0,
+   "hasta": 92.0,
+   "texto": "MNN / POCO",
+   "zona": "centro"
+  },
+  {
+   "desde": 92.5,
+   "hasta": 93.0,
+   "texto": "SANGRE",
+   "zona": "abajo"
+  },
+  {
+   "desde": 93.5,
+   "hasta": 93.5,
+   "texto": "ES",
+   "zona": "abajo"
+  },
+  {
+   "desde": 94.0,
+   "hasta": 94.0,
+   "texto": "LAREGLA / REGLA",
+   "zona": "centro"
+  },
+  {
+   "desde": 94.5,
+   "hasta": 94.5,
+   "texto": "LAREGLA",
+   "zona": "arriba"
+  },
+  {
+   "desde": 95.0,
+   "hasta": 95.0,
+   "texto": "LAREGLA / DURAR",
+   "zona": "centro"
+  },
+  {
+   "desde": 95.5,
+   "hasta": 95.5,
+   "texto": "LAREGLA / 00 / DOS",
+   "zona": "centro"
+  },
+  {
+   "desde": 96.0,
+   "hasta": 96.0,
+   "texto": "00000O / SIETE",
+   "zona": "centro"
+  },
+  {
+   "desde": 96.5,
+   "hasta": 96.5,
+   "texto": "0000000 / DiAS",
+   "zona": "centro"
+  },
+  {
+   "desde": 97.5,
+   "hasta": 97.5,
+   "texto": "PARECE",
+   "zona": "abajo"
+  },
+  {
+   "desde": 98.0,
+   "hasta": 98.0,
+   "texto": "MUCHA",
+   "zona": "abajo"
+  },
+  {
+   "desde": 98.5,
+   "hasta": 98.5,
+   "texto": "TODA",
+   "zona": "abajo"
+  },
+  {
+   "desde": 99.0,
+   "hasta": 99.0,
+   "texto": "REGLA",
+   "zona": "abajo"
+  },
+  {
+   "desde": 99.5,
+   "hasta": 99.5,
+   "texto": "NORMAL",
+   "zona": "abajo"
+  },
+  {
+   "desde": 100.0,
+   "hasta": 100.0,
+   "texto": "PIERDEN",
+   "zona": "abajo"
+  },
+  {
+   "desde": 100.5,
+   "hasta": 100.5,
+   "texto": "DOS",
+   "zona": "abajo"
+  },
+  {
+   "desde": 101.5,
+   "hasta": 101.5,
+   "texto": "203 cucharadas / CUCHARADAS",
+   "zona": "centro"
+  },
+  {
+   "desde": 102.0,
+   "hasta": 102.5,
+   "texto": "203 cucharadas / SANGRE",
+   "zona": "centro"
+  },
+  {
+   "desde": 103.0,
+   "hasta": 103.0,
+   "texto": "RESTO",
+   "zona": "abajo"
+  },
+  {
+   "desde": 103.5,
+   "hasta": 103.5,
+   "texto": "TEJIDO",
+   "zona": "abajo"
+  },
+  {
+   "desde": 104.5,
+   "hasta": 105.0,
+   "texto": "LiQUIDO",
+   "zona": "abajo"
+  },
+  {
+   "desde": 105.5,
+   "hasta": 106.0,
+   "texto": "TERMINA",
+   "zona": "abajo"
+  },
+  {
+   "desde": 106.5,
+   "hasta": 106.5,
+   "texto": "CEREBRO",
+   "zona": "abajo"
+  },
+  {
+   "desde": 108.0,
+   "hasta": 108.0,
+   "texto": "SENAL",
+   "zona": "abajo"
+  },
+  {
+   "desde": 109.0,
+   "hasta": 109.0,
+   "texto": "EMPIEZA",
+   "zona": "abajo"
+  },
+  {
+   "desde": 109.5,
+   "hasta": 109.5,
+   "texto": "OTRA",
+   "zona": "abajo"
+  },
+  {
+   "desde": 110.0,
+   "hasta": 110.0,
+   "texto": "VEz",
+   "zona": "abajo"
+  },
+  {
+   "desde": 110.5,
+   "hasta": 111.0,
+   "texto": "AH",
+   "zona": "abajo"
+  },
+  {
+   "desde": 111.5,
+   "hasta": 111.5,
+   "texto": "CICLO / Q008",
+   "zona": "abajo"
+  },
+  {
+   "desde": 112.0,
+   "hasta": 112.0,
+   "texto": "28 dias / DE / QO8",
+   "zona": "centro"
+  },
+  {
+   "desde": 112.5,
+   "hasta": 112.5,
+   "texto": "28 dias / DIAS",
+   "zona": "centro"
+  },
+  {
+   "desde": 113.0,
+   "hasta": 113.0,
+   "texto": "28 dias / SOLO",
+   "zona": "centro"
+  },
+  {
+   "desde": 113.5,
+   "hasta": 113.5,
+   "texto": "28 dias / TIENE",
+   "zona": "centro"
+  },
+  {
+   "desde": 114.0,
+   "hasta": 114.0,
+   "texto": "28 dias / iiii",
+   "zona": "arriba"
+  },
+  {
+   "desde": 114.5,
+   "hasta": 114.5,
+   "texto": "28 dias / iiiiiiii / UNA",
+   "zona": "centro"
+  },
+  {
+   "desde": 115.0,
+   "hasta": 115.0,
+   "texto": "28 dias / iiiiiiiii / CADA / QoOB",
+   "zona": "centro"
+  },
+  {
+   "desde": 115.5,
+   "hasta": 115.5,
+   "texto": "28 dias / iiiiiiiii / MUJERES",
+   "zona": "centro"
+  },
+  {
+   "desde": 116.0,
+   "hasta": 116.0,
+   "texto": "28 dias / iiiiiiiii / MUJERES / 0008",
+   "zona": "centro"
+  },
+  {
+   "desde": 116.5,
+   "hasta": 116.5,
+   "texto": "dias del ciclo / 28 / 21 / NORMAL",
+   "zona": "centro"
+  },
+  {
+   "desde": 117.0,
+   "hasta": 117.0,
+   "texto": "dias del ciclo / 28 / 21 / ES",
+   "zona": "centro"
+  },
+  {
+   "desde": 117.5,
+   "hasta": 117.5,
+   "texto": "diasdelciclo / 28 / 21 / VEINTIUNO",
+   "zona": "centro"
+  },
+  {
+   "desde": 118.0,
+   "hasta": 118.0,
+   "texto": "diasdelciclo / 28 / 21 35 / TREINTA",
+   "zona": "centro"
+  },
+  {
+   "desde": 118.5,
+   "hasta": 118.5,
+   "texto": "diasdelciclo / 28 / 21 35",
+   "zona": "arriba"
+  },
+  {
+   "desde": 119.0,
+   "hasta": 119.0,
+   "texto": "CINCO",
+   "zona": "abajo"
+  },
+  {
+   "desde": 119.5,
+   "hasta": 119.5,
+   "texto": "008 / MANDASELO",
+   "zona": "abajo"
+  },
+  {
+   "desde": 120.0,
+   "hasta": 120.0,
+   "texto": "QUE",
+   "zona": "abajo"
+  },
+  {
+   "desde": 120.5,
+   "hasta": 120.5,
+   "texto": "TODAVIA",
+   "zona": "abajo"
+  },
+  {
+   "desde": 121.0,
+   "hasta": 121.0,
+   "texto": "008 / ENTIENDE",
+   "zona": "abajo"
+  },
+  {
+   "desde": 121.5,
+   "hasta": 121.5,
+   "texto": "PASA",
+   "zona": "abajo"
+  },
+  {
+   "desde": 122.0,
+   "hasta": 122.0,
+   "texto": "2008 / DiAS",
+   "zona": "abajo"
+  },
+  {
+   "desde": 122.5,
+   "hasta": 122.5,
+   "texto": "DiAS",
+   "zona": "abajo"
+  },
+  {
+   "desde": 123.0,
+   "hasta": 123.0,
+   "texto": "0008",
+   "zona": "centro"
+  }
+ ],
+ "primer_texto_s": 0.0,
+ "texto_gancho": "MES | CUERPO | MUJER | PREPARA | HABITACION",
+ "palabras_texto_gancho": 5,
+ "pct_tiempo_con_texto": 97,
+ "habla": {
+  "hay_voz": true,
+  "primera_palabra_s": 0.0,
+  "palabras": 374,
+  "palabras_por_seg": 3.04,
+  "palabras_por_seg_hablando": 3.46,
+  "palabras_primeros_3s": 10,
+  "frase_primeros_3s": "Cada mes, el cuerpo de una mujer prepara una habitación"
+ },
+ "volumen": {
+  "integrado_lufs": -14.1,
+  "por_segundo": [
+   -47.9,
+   -12.7,
+   -13.8,
+   -13.2,
+   -14.0,
+   -22.5,
+   -14.8,
+   -18.6,
+   -16.6,
+   -17.2,
+   -13.4,
+   -20.5,
+   -20.2,
+   -19.9,
+   -12.6,
+   -13.5,
+   -14.3,
+   -12.4,
+   -13.8,
+   -13.3,
+   -18.2,
+   -13.3,
+   -14.1,
+   -19.4,
+   -14.3,
+   -13.9,
+   -17.5,
+   -13.0,
+   -14.3,
+   -13.6,
+   -13.5,
+   -14.0,
+   -15.3,
+   -16.8,
+   -14.1,
+   -23.3,
+   -16.1,
+   -14.2,
+   -13.7,
+   -15.3,
+   -12.4,
+   -15.1,
+   -14.4,
+   -13.5,
+   -13.9,
+   -19.0,
+   -13.1,
+   -19.2,
+   -14.3,
+   -16.6,
+   -12.9,
+   -14.2,
+   -13.4,
+   -16.0,
+   -18.7,
+   -12.9,
+   -14.3,
+   -15.3,
+   -13.1,
+   -14.8,
+   -16.3,
+   -13.5,
+   -14.1,
+   -14.8,
+   -21.5,
+   -15.2,
+   -13.3,
+   -13.9,
+   -14.9,
+   -17.7,
+   -14.6,
+   -13.2,
+   -13.1,
+   -14.4,
+   -16.8,
+   -15.9,
+   -14.0,
+   -21.3,
+   -15.4,
+   -13.0,
+   -14.1,
+   -14.8,
+   -13.8,
+   -14.2,
+   -16.3,
+   -14.5,
+   -13.7,
+   -16.8,
+   -14.7,
+   -14.1,
+   -14.7,
+   -14.2,
+   -15.8,
+   -20.9,
+   -16.6,
+   -13.1,
+   -16.8,
+   -17.5,
+   -15.0,
+   -13.3,
+   -13.5,
+   -14.2,
+   -18.5,
+   -15.3,
+   -17.1,
+   -19.1,
+   -14.4,
+   -12.7,
+   -15.9,
+   -14.5,
+   -19.8,
+   -15.1,
+   -14.2,
+   -13.4,
+   -13.0,
+   -13.4,
+   -17.5,
+   -13.7,
+   -14.0,
+   -18.6,
+   -12.8,
+   -13.8,
+   -18.7,
+   -91.5
+  ],
+  "silencios": [
+   {
+    "desde": 11.7,
+    "hasta": 12.1
+   },
+   {
+    "desde": 35.0,
+    "hasta": 35.4
+   },
+   {
+    "desde": 47.0,
+    "hasta": 47.5
+   },
+   {
+    "desde": 64.5,
+    "hasta": 64.9
+   },
+   {
+    "desde": 77.1,
+    "hasta": 77.5
+   },
+   {
+    "desde": 93.0,
+    "hasta": 93.4
+   },
+   {
+    "desde": 122.7,
+    "hasta": 123.6
+   }
+  ]
+ }
+}

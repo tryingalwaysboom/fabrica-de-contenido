@@ -1,0 +1,916 @@
+{
+ "cortes": [
+  11.79,
+  18.46,
+  24.46,
+  33.54,
+  36.54,
+  40.25,
+  45.04,
+  48.08,
+  50.96,
+  56.12,
+  61.71,
+  70.79,
+  76.46
+ ],
+ "n_cortes": 13,
+ "primer_corte_s": 11.79,
+ "cortes_por_10s": 1.62,
+ "plano_medio_s": 5.71,
+ "plano_mas_largo_s": 11.79,
+ "texto_pantalla": [
+  {
+   "desde": 0.0,
+   "hasta": 0.0,
+   "texto": "CONTEMIDO / GENER DOPORIA / Por qué siempre / debes orinar despues / de tener sexo",
+   "zona": "centro"
+  },
+  {
+   "desde": 0.5,
+   "hasta": 0.5,
+   "texto": "CONTENIDO / GENE ADOPORI / Por qué siempre / debes orinar despues / de tener sexo",
+   "zona": "centro"
+  },
+  {
+   "desde": 1.0,
+   "hasta": 1.0,
+   "texto": "CON ENIDO / GEN ERADOPORIA / Por que siempre / debes orinar despues / de tener sexo",
+   "zona": "centro"
+  },
+  {
+   "desde": 1.5,
+   "hasta": 1.5,
+   "texto": "CO / GE ERADO PORIA / Por que siempre / debes orinar despues / de tener sexo",
+   "zona": "centro"
+  },
+  {
+   "desde": 2.0,
+   "hasta": 2.0,
+   "texto": "CONTENIDO / ENERADOPORIA / Por que siempre / debes orinar despues / de tener sexo",
+   "zona": "centro"
+  },
+  {
+   "desde": 2.5,
+   "hasta": 2.5,
+   "texto": "GENERADOPORIA / Por que siempre / debes orinar despues / de tener sexo",
+   "zona": "centro"
+  },
+  {
+   "desde": 3.0,
+   "hasta": 3.0,
+   "texto": "CONTENIDO / GENERADOPORIA / Por que siempre / debes orinar despues / de tener sexo",
+   "zona": "centro"
+  },
+  {
+   "desde": 3.5,
+   "hasta": 4.5,
+   "texto": "Por que siempre / debes orinar despues / de tener sexo",
+   "zona": "abajo"
+  },
+  {
+   "desde": 5.0,
+   "hasta": 5.0,
+   "texto": "ERADORC / Por que siempre / debes orinar despues / de tener sexo",
+   "zona": "centro"
+  },
+  {
+   "desde": 5.5,
+   "hasta": 5.5,
+   "texto": "Por que siempre / debes orinar despues / de tener sexo",
+   "zona": "abajo"
+  },
+  {
+   "desde": 6.0,
+   "hasta": 6.0,
+   "texto": "ONTENID / ENERAD / Por que siempre / debes orinar despues / de tener sexo",
+   "zona": "centro"
+  },
+  {
+   "desde": 6.5,
+   "hasta": 6.5,
+   "texto": "GENERADO / Por qué siempre / debes orinar despues / de tener sexo",
+   "zona": "centro"
+  },
+  {
+   "desde": 7.0,
+   "hasta": 7.5,
+   "texto": "Por qué siempre / debes orinar despues / de tener sexo",
+   "zona": "abajo"
+  },
+  {
+   "desde": 8.0,
+   "hasta": 8.0,
+   "texto": "CONTENIE / Por que siempre / debes orinar despues / de tener sexo",
+   "zona": "centro"
+  },
+  {
+   "desde": 8.5,
+   "hasta": 8.5,
+   "texto": "CONTENID / Por que siempre / debes orinar despues / de tener sexo",
+   "zona": "centro"
+  },
+  {
+   "desde": 9.0,
+   "hasta": 9.5,
+   "texto": "Por que siempre / debes orinar despues / de tener sexo",
+   "zona": "abajo"
+  },
+  {
+   "desde": 10.0,
+   "hasta": 10.0,
+   "texto": "OINELNO / Por que siempre / debes orinar despues / de tener sexo",
+   "zona": "centro"
+  },
+  {
+   "desde": 10.5,
+   "hasta": 10.5,
+   "texto": "ONTENIDO / Por que siempre / debes orinar despues / de tener sexo",
+   "zona": "centro"
+  },
+  {
+   "desde": 11.0,
+   "hasta": 11.0,
+   "texto": "OCINELLN / Por que siempre / debes orinar despues / de tener sexo",
+   "zona": "centro"
+  },
+  {
+   "desde": 11.5,
+   "hasta": 11.5,
+   "texto": "CNTENIDO / IERADOP / Por que siempre / debes orinar despues / de tener sexo",
+   "zona": "centro"
+  },
+  {
+   "desde": 12.0,
+   "hasta": 12.0,
+   "texto": "CONTENIDO / GENERADOPORIA / Durantelas",
+   "zona": "arriba"
+  },
+  {
+   "desde": 12.5,
+   "hasta": 13.0,
+   "texto": "CONTENIDO / GENERADOPORIA / relaciones, la",
+   "zona": "arriba"
+  },
+  {
+   "desde": 13.5,
+   "hasta": 13.5,
+   "texto": "CONTENIDO / GENERADOPORIA / friccion puede",
+   "zona": "arriba"
+  },
+  {
+   "desde": 14.0,
+   "hasta": 14.0,
+   "texto": "CONTENIDO / GENERADO PORIA / arrastrar",
+   "zona": "arriba"
+  },
+  {
+   "desde": 14.5,
+   "hasta": 14.5,
+   "texto": "CONTENIDO / GENERADOPORIA / arrastrar",
+   "zona": "arriba"
+  },
+  {
+   "desde": 15.0,
+   "hasta": 15.5,
+   "texto": "CONTENIDO / GENERADO PORIA / bacterias hacia",
+   "zona": "arriba"
+  },
+  {
+   "desde": 16.0,
+   "hasta": 16.0,
+   "texto": "CONTENIDO / GENERADO PORIA / la uretra",
+   "zona": "arriba"
+  },
+  {
+   "desde": 16.5,
+   "hasta": 16.5,
+   "texto": "CONTENIDO / GENERADOPORIA / la uretra",
+   "zona": "arriba"
+  },
+  {
+   "desde": 17.0,
+   "hasta": 17.0,
+   "texto": "CONTENIDO / GENERADO PORIA / En la mujer, esta",
+   "zona": "arriba"
+  },
+  {
+   "desde": 17.5,
+   "hasta": 17.5,
+   "texto": "CONTENIDO / GENERADO PORIA / En la.mujer, esta",
+   "zona": "arriba"
+  },
+  {
+   "desde": 18.0,
+   "hasta": 18.0,
+   "texto": "CONTENIDO / GENERADOPORIA / En la mujer, esta",
+   "zona": "arriba"
+  },
+  {
+   "desde": 18.5,
+   "hasta": 19.0,
+   "texto": "CONTENIDO / GENERADOPOR / 4cm / uretra mide",
+   "zona": "centro"
+  },
+  {
+   "desde": 19.5,
+   "hasta": 19.5,
+   "texto": "CONTENIDO / GENERADOPORI / 4cm / apenas 4",
+   "zona": "centro"
+  },
+  {
+   "desde": 20.0,
+   "hasta": 20.0,
+   "texto": "CONTENIDO / GENERADOPORIA / 4cm / centimetros,",
+   "zona": "centro"
+  },
+  {
+   "desde": 20.5,
+   "hasta": 20.5,
+   "texto": "CONTENID / GENERADOPORIA / 4cm / centimetros,",
+   "zona": "centro"
+  },
+  {
+   "desde": 21.0,
+   "hasta": 21.0,
+   "texto": "CONTENIDO / GENERADOPORIA / 4cm",
+   "zona": "arriba"
+  },
+  {
+   "desde": 21.5,
+   "hasta": 21.5,
+   "texto": "GENERADOPORIA CONTENIDO / 4cm / por lo que las",
+   "zona": "centro"
+  },
+  {
+   "desde": 22.0,
+   "hasta": 22.0,
+   "texto": "GENERABOPORIA / 4cm / bacterias llegan",
+   "zona": "centro"
+  },
+  {
+   "desde": 22.5,
+   "hasta": 22.5,
+   "texto": "CONTENIDO / GENERADOPORIA / 4cm / rapido a",
+   "zona": "centro"
+  },
+  {
+   "desde": 23.0,
+   "hasta": 23.0,
+   "texto": "CONTENIDO / GEMIERADOPORIA / 4cm / la vejiga",
+   "zona": "centro"
+  },
+  {
+   "desde": 23.5,
+   "hasta": 23.5,
+   "texto": "GENERADOPORIA INO ENIDO / 4cm",
+   "zona": "centro"
+  },
+  {
+   "desde": 24.0,
+   "hasta": 24.0,
+   "texto": "TENIDO / EN RADOPORIA / 4cm",
+   "zona": "arriba"
+  },
+  {
+   "desde": 24.5,
+   "hasta": 24.5,
+   "texto": "CONTENIDO / GENERADOPORIA / Una vez ahi,",
+   "zona": "arriba"
+  },
+  {
+   "desde": 25.0,
+   "hasta": 25.0,
+   "texto": "CONTENIDO / GENERADO PORIA",
+   "zona": "arriba"
+  },
+  {
+   "desde": 25.5,
+   "hasta": 26.0,
+   "texto": "CONTENIDO / GENERADOPORIA / multiplicarse y",
+   "zona": "arriba"
+  },
+  {
+   "desde": 26.5,
+   "hasta": 26.5,
+   "texto": "CONTENIDO / GENERADOPORIA / causaruna",
+   "zona": "arriba"
+  },
+  {
+   "desde": 27.0,
+   "hasta": 27.0,
+   "texto": "CONTENIDO / GENERADOPORIA / infeccion",
+   "zona": "arriba"
+  },
+  {
+   "desde": 27.5,
+   "hasta": 28.0,
+   "texto": "CONTENIDO / GENERADOPORIA / urinaria",
+   "zona": "arriba"
+  },
+  {
+   "desde": 28.5,
+   "hasta": 28.5,
+   "texto": "CONTENIDO / GENERADOPORIA / que provoca",
+   "zona": "arriba"
+  },
+  {
+   "desde": 29.0,
+   "hasta": 29.0,
+   "texto": "CONTENIDO / GENERADOPORIA / DOR / ardor, dolor y",
+   "zona": "arriba"
+  },
+  {
+   "desde": 29.5,
+   "hasta": 30.0,
+   "texto": "CONTENIDO / GENERADOPORIA / RDOR DOL / ardor, dolor y / URGENCIA",
+   "zona": "centro"
+  },
+  {
+   "desde": 30.5,
+   "hasta": 30.5,
+   "texto": "CONTENIDO / GENERADOPORIA / RDOR DOLC / ardor, dolor y / URGENCIA",
+   "zona": "centro"
+  },
+  {
+   "desde": 31.0,
+   "hasta": 31.0,
+   "texto": "CONTENIDO / GENERADOPORIA / RDOR DOLC / ganas constantes / URGENCIA",
+   "zona": "centro"
+  },
+  {
+   "desde": 31.5,
+   "hasta": 31.5,
+   "texto": "CONTENIDO / GENERADOPORIA / RDOR DOLO / ganas constantes / URGENCIA",
+   "zona": "centro"
+  },
+  {
+   "desde": 32.0,
+   "hasta": 32.0,
+   "texto": "CONTENIDO / GENERADOPORIA / ARDOR DOLO / de ir al bano / URGENCIA",
+   "zona": "centro"
+  },
+  {
+   "desde": 32.5,
+   "hasta": 32.5,
+   "texto": "CONTENIDO / GENERADOPORIA / ARDOR DOLOF / URGENCIA",
+   "zona": "arriba"
+  },
+  {
+   "desde": 33.0,
+   "hasta": 33.0,
+   "texto": "CONTENIDO / GENERADOPORIA / ARDOR DOLOR / URGENCIA",
+   "zona": "arriba"
+  },
+  {
+   "desde": 33.5,
+   "hasta": 33.5,
+   "texto": "CONTENIDO / GENERADOPORIA / ARDOR DOLOR / ECOMO / URGENCIA",
+   "zona": "arriba"
+  },
+  {
+   "desde": 34.0,
+   "hasta": 34.5,
+   "texto": "CONTENIDO / GENERADOPORIA / ARDOR DOLOR / COMO / PREVENIRLO? / URGENCIA",
+   "zona": "centro"
+  },
+  {
+   "desde": 35.0,
+   "hasta": 35.0,
+   "texto": "CONTENIDO / GENERADOPORIA / ARDOR DOLOR / MUY / PREVENIRLO? / URGENCIA",
+   "zona": "centro"
+  },
+  {
+   "desde": 35.5,
+   "hasta": 36.0,
+   "texto": "CONTENIDO / GENERADOPORIA / ARDOR DOLOR / MUY / SENCILLO / URGENCIA",
+   "zona": "centro"
+  },
+  {
+   "desde": 36.5,
+   "hasta": 36.5,
+   "texto": "CONTENIDO / GENERADO PORIA / Orina dentro de",
+   "zona": "arriba"
+  },
+  {
+   "desde": 37.0,
+   "hasta": 37.5,
+   "texto": "CONTENIDO / GENERADOPORIA / los primeros 15",
+   "zona": "arriba"
+  },
+  {
+   "desde": 38.0,
+   "hasta": 38.0,
+   "texto": "CONTENIDO / GENERADO PORIA / minutos después",
+   "zona": "arriba"
+  },
+  {
+   "desde": 38.5,
+   "hasta": 38.5,
+   "texto": "CONTENIDO / GENERADOPORIA / de tener",
+   "zona": "arriba"
+  },
+  {
+   "desde": 39.0,
+   "hasta": 39.0,
+   "texto": "CONTENIDO / GENERADOPORIA / relaciones",
+   "zona": "arriba"
+  },
+  {
+   "desde": 39.5,
+   "hasta": 39.5,
+   "texto": "CONTENIDO / GENERADOPORIA",
+   "zona": "arriba"
+  },
+  {
+   "desde": 40.0,
+   "hasta": 40.0,
+   "texto": "CONTENIDO / GENERADO PORIA",
+   "zona": "arriba"
+  },
+  {
+   "desde": 40.5,
+   "hasta": 40.5,
+   "texto": "CONTENIDO / GENERADOPORIA / El flujo de orina",
+   "zona": "arriba"
+  },
+  {
+   "desde": 41.0,
+   "hasta": 41.5,
+   "texto": "CONTENIDO / GENERADOPORIA / arrastra las",
+   "zona": "arriba"
+  },
+  {
+   "desde": 42.0,
+   "hasta": 42.0,
+   "texto": "CONTENIDO / GENERADOPORIA / bacterias",
+   "zona": "arriba"
+  },
+  {
+   "desde": 42.5,
+   "hasta": 42.5,
+   "texto": "CONTENIDO / GENERADO PORIA / hacia afuera,",
+   "zona": "arriba"
+  },
+  {
+   "desde": 43.0,
+   "hasta": 43.0,
+   "texto": "CONTENIDO / GENERADOPORIA",
+   "zona": "arriba"
+  },
+  {
+   "desde": 43.5,
+   "hasta": 43.5,
+   "texto": "CONTENIDO / GENERADO PORIA / antes de que",
+   "zona": "arriba"
+  },
+  {
+   "desde": 44.0,
+   "hasta": 44.0,
+   "texto": "CONTENIDO / GENERADOPORIA / causenproblemas",
+   "zona": "arriba"
+  },
+  {
+   "desde": 44.5,
+   "hasta": 44.5,
+   "texto": "CONTENIDO / GENERADOPORIA",
+   "zona": "arriba"
+  },
+  {
+   "desde": 45.0,
+   "hasta": 45.0,
+   "texto": "CONTENIDO / GENERADO PORIA",
+   "zona": "arriba"
+  },
+  {
+   "desde": 45.5,
+   "hasta": 46.0,
+   "texto": "CONTENIDO / GENERADOPORIA / hidratada durante",
+   "zona": "arriba"
+  },
+  {
+   "desde": 46.5,
+   "hasta": 47.5,
+   "texto": "CONTENIDO / GENERADO PORIA / el dia y al",
+   "zona": "arriba"
+  },
+  {
+   "desde": 48.0,
+   "hasta": 48.5,
+   "texto": "CONTENIDO / GENERADO PORIA / limpiarte, hazlo",
+   "zona": "arriba"
+  },
+  {
+   "desde": 49.0,
+   "hasta": 49.0,
+   "texto": "CONTENIDO / GENERADO PORIA / siempre de",
+   "zona": "arriba"
+  },
+  {
+   "desde": 49.5,
+   "hasta": 49.5,
+   "texto": "CONTENIDO / GENERADO PORIA / adelante",
+   "zona": "arriba"
+  },
+  {
+   "desde": 50.0,
+   "hasta": 50.0,
+   "texto": "CONTENIDO / GENERADO PORIA / hacia atrás",
+   "zona": "arriba"
+  },
+  {
+   "desde": 50.5,
+   "hasta": 51.0,
+   "texto": "CONTENIDO / GENERADO PORIA",
+   "zona": "arriba"
+  },
+  {
+   "desde": 51.5,
+   "hasta": 51.5,
+   "texto": "CONTENIDO / GENERADO PORIA / YCUANDO / TENGAS",
+   "zona": "arriba"
+  },
+  {
+   "desde": 52.0,
+   "hasta": 52.0,
+   "texto": "GENERADOPORIA / YCUANDO / TENGAS / TIEMPO",
+   "zona": "centro"
+  },
+  {
+   "desde": 52.5,
+   "hasta": 52.5,
+   "texto": "CONTENIDO / GENERADOPORIA / TE",
+   "zona": "arriba"
+  },
+  {
+   "desde": 53.0,
+   "hasta": 53.5,
+   "texto": "CONTENIDO / GENERADOPORIA / TEDEJAMOS / RECOMENDACIONES",
+   "zona": "arriba"
+  },
+  {
+   "desde": 54.0,
+   "hasta": 54.0,
+   "texto": "CONTENIDO / GENERADOPORIA / TEDEJAMOS / RECOMENDACIONES / EXTRAS",
+   "zona": "arriba"
+  },
+  {
+   "desde": 54.5,
+   "hasta": 54.5,
+   "texto": "CONTENIDO / GENERADOPORIA / QUETAMBIEN",
+   "zona": "arriba"
+  },
+  {
+   "desde": 55.0,
+   "hasta": 55.5,
+   "texto": "CONTENIDO / GENERADO PORIA / QUETAMBIEN / AYUDAN",
+   "zona": "arriba"
+  },
+  {
+   "desde": 56.0,
+   "hasta": 56.0,
+   "texto": "CONTENIDO / GENERADOPORIA / Lavala zona",
+   "zona": "arriba"
+  },
+  {
+   "desde": 56.5,
+   "hasta": 57.5,
+   "texto": "CONTENIDO / GENERADOPORIA / intima solo con",
+   "zona": "arriba"
+  },
+  {
+   "desde": 58.0,
+   "hasta": 58.5,
+   "texto": "CONTENIDO / GENERADOPORIA / agua tibia, sin",
+   "zona": "arriba"
+  },
+  {
+   "desde": 59.0,
+   "hasta": 59.0,
+   "texto": "CONTENIDO / GENERADO PORIA / jabones",
+   "zona": "arriba"
+  },
+  {
+   "desde": 59.5,
+   "hasta": 59.5,
+   "texto": "CONTENIDO / GENERADO PORIA / perfumados ni",
+   "zona": "arriba"
+  },
+  {
+   "desde": 60.0,
+   "hasta": 60.0,
+   "texto": "CONTENIDO / GENERADOPORIA / perfumados ni",
+   "zona": "arriba"
+  },
+  {
+   "desde": 60.5,
+   "hasta": 61.0,
+   "texto": "CONTENIDO / GENERADOPORIA / duchas vaginales",
+   "zona": "arriba"
+  },
+  {
+   "desde": 61.5,
+   "hasta": 61.5,
+   "texto": "CONTENIDO / GENERADOPORIA / SloinKlein cK Colvin / duchas vaginales",
+   "zona": "centro"
+  },
+  {
+   "desde": 62.0,
+   "hasta": 62.0,
+   "texto": "CONTENIDO / GENERADOPORIA / alnKlein cK Colvi",
+   "zona": "arriba"
+  },
+  {
+   "desde": 62.5,
+   "hasta": 62.5,
+   "texto": "CONTENIDO / GENERADOPORIA / biainKlein cK Calvir / Cambiate la ropa",
+   "zona": "centro"
+  },
+  {
+   "desde": 63.0,
+   "hasta": 63.0,
+   "texto": "CONTENIDO / GENERADOPORIA / MainKlein cK Cali / interior antes de",
+   "zona": "centro"
+  },
+  {
+   "desde": 63.5,
+   "hasta": 63.5,
+   "texto": "CONTENIDO / GENERADOPORIA / diainKlein cK Colvi / interior antes de",
+   "zona": "arriba"
+  },
+  {
+   "desde": 64.0,
+   "hasta": 64.0,
+   "texto": "CONTENIDO / GENERADOPORIA / cK Cohvinl / alainKlein / dormir, de",
+   "zona": "centro"
+  },
+  {
+   "desde": 64.5,
+   "hasta": 64.5,
+   "texto": "CONTENIDO / GENERADOPORIA / Cohinielr / ieinKlein cK / dormir, de",
+   "zona": "centro"
+  },
+  {
+   "desde": 65.0,
+   "hasta": 65.0,
+   "texto": "CONTENIDO / GENERADOPORIA / Cohinialn / Casinklein CK / preferencia de",
+   "zona": "centro"
+  },
+  {
+   "desde": 65.5,
+   "hasta": 65.5,
+   "texto": "CONTENIDO / GENERADOPORIA / rrloin cK Cohinlein / algodon",
+   "zona": "arriba"
+  },
+  {
+   "desde": 66.0,
+   "hasta": 66.0,
+   "texto": "CONTENIDO / GENERADOPORIA / sorainKlein cK Colinlein / algodon",
+   "zona": "arriba"
+  },
+  {
+   "desde": 66.5,
+   "hasta": 66.5,
+   "texto": "CONTENIDO / GENERADOPORIA / soainKiein cK Coliniein / Yevita quedarte",
+   "zona": "arriba"
+  },
+  {
+   "desde": 67.0,
+   "hasta": 67.0,
+   "texto": "CONTENIDO / GENERADOPORIA / saainKiein cK Cokiniein / Yevita quedarte",
+   "zona": "arriba"
+  },
+  {
+   "desde": 67.5,
+   "hasta": 67.5,
+   "texto": "CONTENIDO / GENERADOPORIA / saiainRlein cK Cohiniein / con ropa humeda @",
+   "zona": "arriba"
+  },
+  {
+   "desde": 68.0,
+   "hasta": 68.0,
+   "texto": "CONTENIDO / GENERADOPORIA / diginKlein cK Cohiniein / con ropa humeda o",
+   "zona": "arriba"
+  },
+  {
+   "desde": 68.5,
+   "hasta": 68.5,
+   "texto": "CONTENIDO / GENERADOPORIA / klein cK Cohini / con ropa humeda o",
+   "zona": "arriba"
+  },
+  {
+   "desde": 69.0,
+   "hasta": 69.0,
+   "texto": "CONTENIDO / GENERADOPORIA / Cok / sudada despues",
+   "zona": "arriba"
+  },
+  {
+   "desde": 69.5,
+   "hasta": 69.5,
+   "texto": "CONTENIDO / GENERADOPORIA / sudada después",
+   "zona": "arriba"
+  },
+  {
+   "desde": 70.0,
+   "hasta": 70.5,
+   "texto": "CONTENIDO / GENERADOPORIA",
+   "zona": "arriba"
+  },
+  {
+   "desde": 71.0,
+   "hasta": 71.0,
+   "texto": "CONTENIDO / GENERADOPORIA / AMOXICILLIN 500 / 30CAPSULES / TAKE1DAILY / Rx#123456 / DR.A.J.SMITH / DISPENSEO:0OT26 / Son habitos",
+   "zona": "centro"
+  },
+  {
+   "desde": 71.5,
+   "hasta": 71.5,
+   "texto": "CONTENIDO / GENERADOPORIA / AMOXICILLIN 500M / 30CAPSULES / TAKE1DAILY / Rx#123456 / DR.A.J.SMITH PATENT:JOHNDOE / DISPENSEO:0OT26 / sencillos que",
+   "zona": "centro"
+  },
+  {
+   "desde": 72.0,
+   "hasta": 72.0,
+   "texto": "CONTENIDO / GENERADOPORIA / AMOXICILLIN 500m / 30CAPSULES / TAKE1DAILY / Rx#123456 / PATIENT:JOHN DOE DR.A.J.SMITH / DISPENSEO:DOT26 / pueden",
+   "zona": "centro"
+  },
+  {
+   "desde": 72.5,
+   "hasta": 72.5,
+   "texto": "CONTENIDO / GENERADOPORIA / AMOXICILLIN 500m / 30CAPSULES / TAKE1DAILY / Rx#123456 / DR.A.J.SMITH / ahorrarte ardor,",
+   "zona": "centro"
+  },
+  {
+   "desde": 73.0,
+   "hasta": 73.0,
+   "texto": "CONTENIDO / GENERADOPORIA / AMOXICILLIN 500M / 30CAPSULES / TAKE1DAILY / Rx#123456 / DR.A.J.SMITH",
+   "zona": "centro"
+  },
+  {
+   "desde": 73.5,
+   "hasta": 73.5,
+   "texto": "CONTENIDO / GENERADOPORIA / AMOXICILLIN 500M / 30CAPSULES / TAKE1DAILY / Rx#123456 / DR.A.J.SMITH / antibioticos y",
+   "zona": "centro"
+  },
+  {
+   "desde": 74.0,
+   "hasta": 74.0,
+   "texto": "CONTENIDO / GENERADOPORIA / AMOXICILLIN 500m / 30CAPSULES / TAKE 1DAILY / Rx#123456 / DR.A.J.SMITH / DISPENSEO:DOT26 / antibioticos y",
+   "zona": "centro"
+  },
+  {
+   "desde": 74.5,
+   "hasta": 74.5,
+   "texto": "CONTENIDO / GENERADOPORIA / AMOXICILLIN 500m / 30 CAPSULES / TAKE1DAILY / Rx#123456 / DR.A.J.SMITH / antibioticos y",
+   "zona": "centro"
+  },
+  {
+   "desde": 75.0,
+   "hasta": 75.0,
+   "texto": "CONTENIDO / GENERADOPORIA / AMOXICILLIN 500mM / 30 CAPSULES / TAKE1DAILY / Rx#123456 / DR.A.J.SMITH / consultas",
+   "zona": "centro"
+  },
+  {
+   "desde": 75.5,
+   "hasta": 75.5,
+   "texto": "CONTENIDO / GENERADOPORIA / AMOXICILLIN 500m / 30 CAPSULES / TAKE1DAILY / Rx#123456 / DR.A.J.SMITH / médicas",
+   "zona": "centro"
+  },
+  {
+   "desde": 76.0,
+   "hasta": 76.0,
+   "texto": "CONTENIDO / GENERADOPORIA / AMOXICILLIN 500m / 30 CAPSULES / TAKE1DAILY / Rx#123456 / DR.A.J.SMITH",
+   "zona": "centro"
+  },
+  {
+   "desde": 76.5,
+   "hasta": 76.5,
+   "texto": "Comparte",
+   "zona": "abajo"
+  },
+  {
+   "desde": 77.0,
+   "hasta": 77.0,
+   "texto": "informacion con",
+   "zona": "abajo"
+  },
+  {
+   "desde": 77.5,
+   "hasta": 78.0,
+   "texto": "las mujeres mas",
+   "zona": "abajo"
+  },
+  {
+   "desde": 78.5,
+   "hasta": 78.5,
+   "texto": "importantes",
+   "zona": "abajo"
+  },
+  {
+   "desde": 79.0,
+   "hasta": 79.5,
+   "texto": "en tu vida",
+   "zona": "abajo"
+  }
+ ],
+ "primer_texto_s": 0.0,
+ "texto_gancho": "CONTEMIDO / GENER DOPORIA / Por qué siempre / debes orinar despues / de tener sexo | CONTENIDO / GENE ADOPORI / Por qué siempre / debes orinar despues / de tener sexo | CON ENIDO / GEN ERADOPORIA / Por que siempre / debes orinar despues / de tener sexo | CO / GE ERADO PORIA / Por que siempre / debes orinar despues / de tener sexo | CONTENIDO / ENERADOPORIA / Por que siempre / debes orinar despues / de tener sexo | GENERADOPORIA / Por que siempre / debes orinar despues / de tener sexo",
+ "palabras_texto_gancho": 71,
+ "pct_tiempo_con_texto": 100,
+ "habla": {
+  "hay_voz": true,
+  "primera_palabra_s": 0.0,
+  "palabras": 192,
+  "palabras_por_seg": 2.4,
+  "palabras_por_seg_hablando": 2.88,
+  "palabras_primeros_3s": 9,
+  "frase_primeros_3s": "¿Por qué siempre debes orinar después de tener sexo?"
+ },
+ "volumen": {
+  "integrado_lufs": -12.6,
+  "por_segundo": [
+   -44.0,
+   -11.4,
+   -14.6,
+   -15.0,
+   -12.1,
+   -19.2,
+   -14.1,
+   -16.6,
+   -15.6,
+   -11.8,
+   -12.8,
+   -21.0,
+   -11.1,
+   -14.5,
+   -12.8,
+   -16.2,
+   -13.1,
+   -12.9,
+   -14.9,
+   -11.2,
+   -16.9,
+   -18.5,
+   -11.8,
+   -16.8,
+   -15.4,
+   -14.8,
+   -12.1,
+   -11.9,
+   -18.0,
+   -15.6,
+   -15.6,
+   -11.7,
+   -17.2,
+   -20.3,
+   -19.9,
+   -16.9,
+   -19.8,
+   -11.8,
+   -13.0,
+   -16.9,
+   -19.5,
+   -11.4,
+   -14.2,
+   -17.7,
+   -15.9,
+   -16.0,
+   -11.9,
+   -17.6,
+   -16.8,
+   -11.3,
+   -18.8,
+   -15.8,
+   -18.7,
+   -11.3,
+   -13.3,
+   -22.3,
+   -12.9,
+   -12.3,
+   -22.1,
+   -12.4,
+   -15.6,
+   -19.0,
+   -20.3,
+   -11.5,
+   -21.0,
+   -12.1,
+   -22.3,
+   -12.1,
+   -13.2,
+   -15.4,
+   -26.6,
+   -11.7,
+   -13.3,
+   -21.1,
+   -18.8,
+   -12.9,
+   -21.6,
+   -12.3,
+   -12.9,
+   -15.9,
+   -40.8
+  ],
+  "silencios": []
+ }
+}

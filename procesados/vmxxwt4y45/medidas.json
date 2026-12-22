@@ -1,0 +1,540 @@
+{
+ "cortes": [
+  6.04,
+  9.54,
+  10.94,
+  16.18,
+  18.59,
+  21.25,
+  37.17,
+  44.34,
+  49.55,
+  57.32,
+  61.09,
+  72.21,
+  81.01,
+  88.02,
+  98.7,
+  103.44,
+  110.38,
+  117.88
+ ],
+ "n_cortes": 18,
+ "primer_corte_s": 6.04,
+ "cortes_por_10s": 1.43,
+ "plano_medio_s": 6.63,
+ "plano_mas_largo_s": 15.92,
+ "texto_pantalla": [
+  {
+   "desde": 0.0,
+   "hasta": 5.5,
+   "texto": "IMAGEN / GENERADAPORIA / El primer medicamento / para regenerar dientes / entra a fase clinica / enhumanos",
+   "zona": "centro"
+  },
+  {
+   "desde": 6.0,
+   "hasta": 6.0,
+   "texto": "El primer medicamento / para regenerar dientes / entra a fase clinica / enhumanos",
+   "zona": "abajo"
+  },
+  {
+   "desde": 6.5,
+   "hasta": 6.5,
+   "texto": "Elprimermedicamento / para regenerar dientes / entra a fase clinica / enhumanos / ebjo",
+   "zona": "abajo"
+  },
+  {
+   "desde": 7.0,
+   "hasta": 7.0,
+   "texto": "Elprimermedicamento / pararegenerar dientes / entra a fase clinica / enhumanos",
+   "zona": "abajo"
+  },
+  {
+   "desde": 7.5,
+   "hasta": 7.5,
+   "texto": "El primer medicamento / para regenerar dientes / entra a fase clinica / enhumanos",
+   "zona": "abajo"
+  },
+  {
+   "desde": 8.0,
+   "hasta": 9.0,
+   "texto": "IMAGEN / GENERADAPORIA / El primer medicamento / para regenerar dientes / entra a fase clinica / enhumanos",
+   "zona": "centro"
+  },
+  {
+   "desde": 9.5,
+   "hasta": 10.0,
+   "texto": "El primer medicamento / para regenerar dientes / entra a fase clinica / enhumanos",
+   "zona": "abajo"
+  },
+  {
+   "desde": 10.5,
+   "hasta": 10.5,
+   "texto": "RTA / El priniu medicame / pararenerar dientes / entra a fase clinica / en humamos",
+   "zona": "centro"
+  },
+  {
+   "desde": 11.0,
+   "hasta": 14.0,
+   "texto": "IMAGEN / GENERADA PORIA",
+   "zona": "arriba"
+  },
+  {
+   "desde": 14.5,
+   "hasta": 14.5,
+   "texto": "IMAGEN / GENERADAPORIA",
+   "zona": "arriba"
+  },
+  {
+   "desde": 15.0,
+   "hasta": 15.5,
+   "texto": "IMAGEN / GENERADA PORIA",
+   "zona": "arriba"
+  },
+  {
+   "desde": 18.5,
+   "hasta": 21.0,
+   "texto": "IMAGEN / GENERADA PORIA",
+   "zona": "arriba"
+  },
+  {
+   "desde": 21.5,
+   "hasta": 21.5,
+   "texto": "na SaRYats",
+   "zona": "abajo"
+  },
+  {
+   "desde": 22.0,
+   "hasta": 25.0,
+   "texto": "Ana Salvatori / PERIODISTA",
+   "zona": "abajo"
+  },
+  {
+   "desde": 25.5,
+   "hasta": 26.5,
+   "texto": "Toregem Biopharma",
+   "zona": "abajo"
+  },
+  {
+   "desde": 27.0,
+   "hasta": 27.0,
+   "texto": "Junto con / investigadores de la / Universidad de Kioto",
+   "zona": "centro"
+  },
+  {
+   "desde": 27.5,
+   "hasta": 27.5,
+   "texto": "Junto con / investigadores de la / Universidad deKioto",
+   "zona": "centro"
+  },
+  {
+   "desde": 28.0,
+   "hasta": 28.0,
+   "texto": "Junto con / investigadores de la / Universidad de Kioto",
+   "zona": "centro"
+  },
+  {
+   "desde": 28.5,
+   "hasta": 28.5,
+   "texto": "Junto con / investigadores de la / Universidad deKioto",
+   "zona": "centro"
+  },
+  {
+   "desde": 29.0,
+   "hasta": 29.5,
+   "texto": "Junto con / investigadores de la / Universidad de Kioto",
+   "zona": "centro"
+  },
+  {
+   "desde": 30.5,
+   "hasta": 36.0,
+   "texto": "Liderados por el doctor / Katsu Takahashi",
+   "zona": "centro"
+  },
+  {
+   "desde": 37.0,
+   "hasta": 37.5,
+   "texto": "IMAGEN / GENERADA PORIA",
+   "zona": "arriba"
+  },
+  {
+   "desde": 38.0,
+   "hasta": 38.5,
+   "texto": "IMAGEN / GENERADAPORIA",
+   "zona": "arriba"
+  },
+  {
+   "desde": 39.0,
+   "hasta": 39.0,
+   "texto": "IMAGEN / GENERADA PORIA",
+   "zona": "arriba"
+  },
+  {
+   "desde": 39.5,
+   "hasta": 40.0,
+   "texto": "IMAGEN / GENERADAPORIA",
+   "zona": "arriba"
+  },
+  {
+   "desde": 40.5,
+   "hasta": 40.5,
+   "texto": "IMAGEN / GENERADA RA",
+   "zona": "arriba"
+  },
+  {
+   "desde": 41.0,
+   "hasta": 42.0,
+   "texto": "IMAGEN / GENERADAPORIA",
+   "zona": "arriba"
+  },
+  {
+   "desde": 42.5,
+   "hasta": 44.0,
+   "texto": "GENERADAPORIA IMAGEN",
+   "zona": "arriba"
+  },
+  {
+   "desde": 44.5,
+   "hasta": 45.5,
+   "texto": "IMAGEN / GENERADAPORIA / La proteina UsAG-1 / los mantiene / dormidos",
+   "zona": "centro"
+  },
+  {
+   "desde": 46.0,
+   "hasta": 46.5,
+   "texto": "IMAGEN / GENERADA PORIA / La proteina USAG-1 / los mantiene / dormidos",
+   "zona": "centro"
+  },
+  {
+   "desde": 47.0,
+   "hasta": 47.0,
+   "texto": "IMAGEN / GENERADAPORIA / La proteina USAG-1 / los mantiene / dormidos",
+   "zona": "centro"
+  },
+  {
+   "desde": 47.5,
+   "hasta": 47.5,
+   "texto": "IMAGEN / GENERADA PORIA / La proteina USAG-1 / los mantiene / dormidos",
+   "zona": "centro"
+  },
+  {
+   "desde": 48.0,
+   "hasta": 48.0,
+   "texto": "IMAGEN / GENERADAPORIA / La proteina USAG-1 / los mantiene / dormidos",
+   "zona": "centro"
+  },
+  {
+   "desde": 48.5,
+   "hasta": 49.0,
+   "texto": "IMAGEN / GENERADA PORIA / La proteina USAG-1 / los mantiene / dormidos",
+   "zona": "centro"
+  },
+  {
+   "desde": 51.0,
+   "hasta": 51.0,
+   "texto": "Minqueaesa / proteina y perm / juese regenei",
+   "zona": "abajo"
+  },
+  {
+   "desde": 51.5,
+   "hasta": 52.0,
+   "texto": "Bloqueae esa / proteina y permite / que seregeneren",
+   "zona": "abajo"
+  },
+  {
+   "desde": 52.5,
+   "hasta": 57.0,
+   "texto": "Bloquea esa / proteina y permite / que se regeneren",
+   "zona": "abajo"
+  },
+  {
+   "desde": 57.5,
+   "hasta": 60.5,
+   "texto": "En animales / ya funciono",
+   "zona": "abajo"
+  },
+  {
+   "desde": 63.5,
+   "hasta": 65.0,
+   "texto": "Nuevos y / funcionales",
+   "zona": "centro"
+  },
+  {
+   "desde": 65.5,
+   "hasta": 66.5,
+   "texto": "En 2024,comenz6 la / fase 1 de los ensayos / clinicos en humanos",
+   "zona": "abajo"
+  },
+  {
+   "desde": 67.0,
+   "hasta": 67.0,
+   "texto": "En 2024,comenz0la / fase 1 de los ensayos / clinicos en humanos",
+   "zona": "abajo"
+  },
+  {
+   "desde": 67.5,
+   "hasta": 67.5,
+   "texto": "En 2024,comenz0 la / fase 1 de los ensayos / clinicos en humanos",
+   "zona": "abajo"
+  },
+  {
+   "desde": 68.0,
+   "hasta": 70.5,
+   "texto": "En 2024,comenz6 la / fase 1 de los ensayos / clinicos en humanos",
+   "zona": "abajo"
+  },
+  {
+   "desde": 71.0,
+   "hasta": 71.0,
+   "texto": "En 2024, comenz6 la / fase 1 de los ensayos / clinicos en humanos",
+   "zona": "abajo"
+  },
+  {
+   "desde": 71.5,
+   "hasta": 71.5,
+   "texto": "En 2024,comenz6 la / fase 1 de los ensayos / clinicos en humanos",
+   "zona": "abajo"
+  },
+  {
+   "desde": 72.0,
+   "hasta": 77.5,
+   "texto": "IMAGEN / GENERADAPORIA / Primera etapa : / prueba en adultos / sanos",
+   "zona": "arriba"
+  },
+  {
+   "desde": 78.0,
+   "hasta": 78.0,
+   "texto": "IMAGEN / GENERADAPORI / Primera etapa : / prueba en adultos / sanos",
+   "zona": "arriba"
+  },
+  {
+   "desde": 78.5,
+   "hasta": 78.5,
+   "texto": "IMAGEN / GENERADAPOR / Primera etapa : / prueba en adultos / sanos",
+   "zona": "arriba"
+  },
+  {
+   "desde": 79.0,
+   "hasta": 79.0,
+   "texto": "AOER / GENERADAPORI / Primera etapa : / prueba en adultos / sanos",
+   "zona": "arriba"
+  },
+  {
+   "desde": 79.5,
+   "hasta": 79.5,
+   "texto": "GENERADNPOR / Primera etapa : / prueba en adultos / sanos",
+   "zona": "arriba"
+  },
+  {
+   "desde": 80.0,
+   "hasta": 80.0,
+   "texto": "IMAGEN / GENERADAPORIA / Primera etapa : / prueba en adultos / sanos",
+   "zona": "arriba"
+  },
+  {
+   "desde": 80.5,
+   "hasta": 80.5,
+   "texto": "Primera etapa : / prueba en adultos / sanos",
+   "zona": "arriba"
+  },
+  {
+   "desde": 81.0,
+   "hasta": 87.5,
+   "texto": "Segunda fase: / enfoque en ninos con / anodoncia congenita",
+   "zona": "abajo"
+  },
+  {
+   "desde": 91.5,
+   "hasta": 93.5,
+   "texto": ": Cuando podriamos / tenerlo disponible?",
+   "zona": "centro"
+  },
+  {
+   "desde": 98.5,
+   "hasta": 99.5,
+   "texto": "Llegaria al mercado / en elano 2030",
+   "zona": "abajo"
+  },
+  {
+   "desde": 100.0,
+   "hasta": 100.0,
+   "texto": "Llegaria al mercado / en el ano2030",
+   "zona": "abajo"
+  },
+  {
+   "desde": 100.5,
+   "hasta": 103.0,
+   "texto": "Llegaria al mercado / en elano2030",
+   "zona": "abajo"
+  },
+  {
+   "desde": 113.5,
+   "hasta": 113.5,
+   "texto": "ambiaria p / completo la / dontologia",
+   "zona": "arriba"
+  },
+  {
+   "desde": 114.0,
+   "hasta": 117.5,
+   "texto": "Cambiaria por / completo la / odontologia",
+   "zona": "arriba"
+  },
+  {
+   "desde": 122.0,
+   "hasta": 126.0,
+   "texto": "Gracias a una proteina / que descubrieron / como apagar",
+   "zona": "centro"
+  }
+ ],
+ "primer_texto_s": 0.0,
+ "texto_gancho": "IMAGEN / GENERADAPORIA / El primer medicamento / para regenerar dientes / entra a fase clinica / enhumanos",
+ "palabras_texto_gancho": 13,
+ "pct_tiempo_con_texto": 77,
+ "habla": {
+  "hay_voz": true,
+  "primera_palabra_s": 0.0,
+  "palabras": 270,
+  "palabras_por_seg": 2.14,
+  "palabras_por_seg_hablando": 2.32,
+  "palabras_primeros_3s": 7,
+  "frase_primeros_3s": "El primer medicamento para regenerar dientes entra"
+ },
+ "volumen": {
+  "integrado_lufs": -12.7,
+  "por_segundo": [
+   -43.0,
+   -10.7,
+   -12.9,
+   -12.1,
+   -14.4,
+   -21.0,
+   -11.2,
+   -10.5,
+   -11.5,
+   -11.5,
+   -11.7,
+   -15.0,
+   -12.3,
+   -14.0,
+   -16.2,
+   -16.5,
+   -14.2,
+   -14.5,
+   -12.1,
+   -11.6,
+   -19.8,
+   -14.6,
+   -10.0,
+   -11.0,
+   -12.3,
+   -13.1,
+   -14.4,
+   -15.4,
+   -11.3,
+   -12.3,
+   -14.7,
+   -13.6,
+   -13.2,
+   -17.4,
+   -15.2,
+   -14.5,
+   -15.3,
+   -18.6,
+   -10.6,
+   -11.7,
+   -12.8,
+   -15.9,
+   -13.4,
+   -12.1,
+   -13.2,
+   -12.7,
+   -15.4,
+   -17.5,
+   -17.5,
+   -20.5,
+   -14.3,
+   -15.8,
+   -20.9,
+   -12.8,
+   -12.7,
+   -14.6,
+   -11.2,
+   -17.8,
+   -10.6,
+   -13.6,
+   -11.3,
+   -15.6,
+   -15.0,
+   -12.7,
+   -13.0,
+   -15.7,
+   -12.4,
+   -13.2,
+   -12.8,
+   -12.7,
+   -15.9,
+   -16.6,
+   -17.0,
+   -10.8,
+   -10.6,
+   -10.3,
+   -11.6,
+   -13.7,
+   -15.7,
+   -13.0,
+   -17.6,
+   -16.6,
+   -15.5,
+   -12.2,
+   -12.5,
+   -12.1,
+   -11.6,
+   -18.2,
+   -16.2,
+   -16.0,
+   -17.0,
+   -22.2,
+   -9.4,
+   -10.7,
+   -15.7,
+   -14.2,
+   -13.0,
+   -12.9,
+   -12.0,
+   -11.2,
+   -15.0,
+   -12.4,
+   -14.5,
+   -14.6,
+   -16.9,
+   -16.7,
+   -14.7,
+   -12.5,
+   -18.7,
+   -13.3,
+   -21.1,
+   -14.1,
+   -13.3,
+   -16.2,
+   -13.6,
+   -12.4,
+   -13.8,
+   -14.8,
+   -12.3,
+   -15.9,
+   -12.8,
+   -21.4,
+   -15.3,
+   -16.4,
+   -14.7,
+   -12.7,
+   -36.1
+  ],
+  "silencios": [
+   {
+    "desde": 126.2,
+    "hasta": 126.7
+   }
+  ]
+ }
+}

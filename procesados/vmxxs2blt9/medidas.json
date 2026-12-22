@@ -1,0 +1,797 @@
+{
+ "cortes": [],
+ "n_cortes": 0,
+ "primer_corte_s": null,
+ "cortes_por_10s": 0.0,
+ "plano_medio_s": 72.0,
+ "plano_mas_largo_s": 72.0,
+ "texto_pantalla": [
+  {
+   "desde": 0.0,
+   "hasta": 0.0,
+   "texto": "ULTIMA HORA ENVIVO / AGUA 10 anos sin champu / LIMITAD / atencion",
+   "zona": "centro"
+  },
+  {
+   "desde": 0.5,
+   "hasta": 0.5,
+   "texto": "ULTIMA HORA ENVIVO / AGUA 10 anos sin champu / LIMITADA / raza",
+   "zona": "centro"
+  },
+  {
+   "desde": 1.0,
+   "hasta": 1.0,
+   "texto": "ULTIMA HORA ENVIVO / AGUA 10 anos sin champu",
+   "zona": "arriba"
+  },
+  {
+   "desde": 1.5,
+   "hasta": 1.5,
+   "texto": "ULTIMA HORA ENVIVO / AGUA 10 anos sin champu / van",
+   "zona": "centro"
+  },
+  {
+   "desde": 2.0,
+   "hasta": 2.0,
+   "texto": "ULTIMA HORA ENVIVO / AGUA 10 anos sin champu / anios",
+   "zona": "centro"
+  },
+  {
+   "desde": 2.5,
+   "hasta": 2.5,
+   "texto": "ULTIMA HORA ENVIVO / AGUA 10 anos sin champu",
+   "zona": "arriba"
+  },
+  {
+   "desde": 3.0,
+   "hasta": 3.0,
+   "texto": "ULTIMA HORA ENVIVO / AGUA 10 anos sin champu / LIMITAD / extinguio",
+   "zona": "centro"
+  },
+  {
+   "desde": 3.5,
+   "hasta": 3.5,
+   "texto": "ULTIMA HORA ENVIVO / AGUA 10 anos sin champu / extinguio",
+   "zona": "centro"
+  },
+  {
+   "desde": 4.0,
+   "hasta": 4.0,
+   "texto": "ULTIMA HORA ENVIVO / AGUA 10 anos sin champu / champu",
+   "zona": "centro"
+  },
+  {
+   "desde": 4.5,
+   "hasta": 4.5,
+   "texto": "ENVIVO / ULTIMA HORA / AGUA 10 anos sin champu / LIMITADA / las",
+   "zona": "centro"
+  },
+  {
+   "desde": 5.0,
+   "hasta": 5.0,
+   "texto": "ULTIMA HORA ENVIVO / AGUA 10 anos sin champu / ya",
+   "zona": "centro"
+  },
+  {
+   "desde": 5.5,
+   "hasta": 5.5,
+   "texto": "ULTIMA HORA ENVIVO / AGUA 10 anos sin champu / aguantan",
+   "zona": "centro"
+  },
+  {
+   "desde": 6.5,
+   "hasta": 6.5,
+   "texto": "J0 ANOS / CHAMPU 'SIN / cuando",
+   "zona": "arriba"
+  },
+  {
+   "desde": 7.0,
+   "hasta": 7.0,
+   "texto": "10ANOS / SIN MPU / chingados",
+   "zona": "arriba"
+  },
+  {
+   "desde": 7.5,
+   "hasta": 7.5,
+   "texto": "10ANOS / SIN MPU / vamos",
+   "zona": "arriba"
+  },
+  {
+   "desde": 8.0,
+   "hasta": 8.0,
+   "texto": "10ANOS / SIN MPU",
+   "zona": "arriba"
+  },
+  {
+   "desde": 8.5,
+   "hasta": 8.5,
+   "texto": "OANOS / SIN MPU",
+   "zona": "arriba"
+  },
+  {
+   "desde": 9.0,
+   "hasta": 9.0,
+   "texto": "OANOS / SIN / nomas",
+   "zona": "arriba"
+  },
+  {
+   "desde": 9.5,
+   "hasta": 9.5,
+   "texto": "ANOS / SIN APU / lavarme",
+   "zona": "arriba"
+  },
+  {
+   "desde": 10.0,
+   "hasta": 10.0,
+   "texto": "ANOS / NIS CPU / el",
+   "zona": "arriba"
+  },
+  {
+   "desde": 10.5,
+   "hasta": 10.5,
+   "texto": "OANOS / SIN FIPU",
+   "zona": "arriba"
+  },
+  {
+   "desde": 11.0,
+   "hasta": 11.0,
+   "texto": "LAVAD / AGU DE / orale",
+   "zona": "arriba"
+  },
+  {
+   "desde": 11.5,
+   "hasta": 11.5,
+   "texto": "LAVAD / AGUA DE / avancen",
+   "zona": "arriba"
+  },
+  {
+   "desde": 12.0,
+   "hasta": 12.0,
+   "texto": "LAVAD / AGUA DE / para",
+   "zona": "arriba"
+  },
+  {
+   "desde": 12.5,
+   "hasta": 12.5,
+   "texto": "LAVAD / AGUA DE / adelante",
+   "zona": "arriba"
+  },
+  {
+   "desde": 13.0,
+   "hasta": 13.0,
+   "texto": "LAVA DE / AG / es",
+   "zona": "centro"
+  },
+  {
+   "desde": 13.5,
+   "hasta": 13.5,
+   "texto": "LAVADO / AGUA DE / agua",
+   "zona": "arriba"
+  },
+  {
+   "desde": 14.0,
+   "hasta": 14.0,
+   "texto": "LAVAD / AGU DE / por",
+   "zona": "arriba"
+  },
+  {
+   "desde": 14.5,
+   "hasta": 14.5,
+   "texto": "LAVA / AG DE / desgracia",
+   "zona": "centro"
+  },
+  {
+   "desde": 15.0,
+   "hasta": 15.0,
+   "texto": "LAV / casos",
+   "zona": "centro"
+  },
+  {
+   "desde": 15.5,
+   "hasta": 15.5,
+   "texto": "animales",
+   "zona": "abajo"
+  },
+  {
+   "desde": 16.0,
+   "hasta": 16.0,
+   "texto": "viviendo",
+   "zona": "abajo"
+  },
+  {
+   "desde": 16.5,
+   "hasta": 16.5,
+   "texto": "de",
+   "zona": "abajo"
+  },
+  {
+   "desde": 17.5,
+   "hasta": 17.5,
+   "texto": "van",
+   "zona": "abajo"
+  },
+  {
+   "desde": 18.0,
+   "hasta": 18.0,
+   "texto": "aumento",
+   "zona": "abajo"
+  },
+  {
+   "desde": 18.5,
+   "hasta": 18.5,
+   "texto": "chiste",
+   "zona": "abajo"
+  },
+  {
+   "desde": 19.5,
+   "hasta": 19.5,
+   "texto": "asi",
+   "zona": "abajo"
+  },
+  {
+   "desde": 20.5,
+   "hasta": 20.5,
+   "texto": "lo",
+   "zona": "abajo"
+  },
+  {
+   "desde": 21.0,
+   "hasta": 21.0,
+   "texto": "por",
+   "zona": "abajo"
+  },
+  {
+   "desde": 21.5,
+   "hasta": 21.5,
+   "texto": "bote",
+   "zona": "abajo"
+  },
+  {
+   "desde": 22.0,
+   "hasta": 22.0,
+   "texto": "champu",
+   "zona": "abajo"
+  },
+  {
+   "desde": 22.5,
+   "hasta": 22.5,
+   "texto": "ya",
+   "zona": "abajo"
+  },
+  {
+   "desde": 23.0,
+   "hasta": 23.0,
+   "texto": "acuerdo",
+   "zona": "abajo"
+  },
+  {
+   "desde": 23.5,
+   "hasta": 23.5,
+   "texto": "siente",
+   "zona": "abajo"
+  },
+  {
+   "desde": 24.0,
+   "hasta": 24.0,
+   "texto": "tener",
+   "zona": "abajo"
+  },
+  {
+   "desde": 24.5,
+   "hasta": 24.5,
+   "texto": "cabello",
+   "zona": "abajo"
+  },
+  {
+   "desde": 25.5,
+   "hasta": 25.5,
+   "texto": "hija",
+   "zona": "abajo"
+  },
+  {
+   "desde": 26.0,
+   "hasta": 26.0,
+   "texto": "anb",
+   "zona": "abajo"
+  },
+  {
+   "desde": 26.5,
+   "hasta": 26.5,
+   "texto": "triste",
+   "zona": "abajo"
+  },
+  {
+   "desde": 27.5,
+   "hasta": 27.5,
+   "texto": "como",
+   "zona": "abajo"
+  },
+  {
+   "desde": 28.0,
+   "hasta": 28.0,
+   "texto": "anb",
+   "zona": "abajo"
+  },
+  {
+   "desde": 28.5,
+   "hasta": 28.5,
+   "texto": "101 / contenta",
+   "zona": "abajo"
+  },
+  {
+   "desde": 29.0,
+   "hasta": 29.0,
+   "texto": "contenta",
+   "zona": "abajo"
+  },
+  {
+   "desde": 29.5,
+   "hasta": 29.5,
+   "texto": "lavarme",
+   "zona": "abajo"
+  },
+  {
+   "desde": 30.0,
+   "hasta": 30.0,
+   "texto": "el",
+   "zona": "abajo"
+  },
+  {
+   "desde": 31.0,
+   "hasta": 31.0,
+   "texto": "acabo",
+   "zona": "abajo"
+  },
+  {
+   "desde": 31.5,
+   "hasta": 31.5,
+   "texto": "el",
+   "zona": "abajo"
+  },
+  {
+   "desde": 33.0,
+   "hasta": 33.5,
+   "texto": "te",
+   "zona": "abajo"
+  },
+  {
+   "desde": 34.0,
+   "hasta": 34.0,
+   "texto": "conseguir",
+   "zona": "abajo"
+  },
+  {
+   "desde": 34.5,
+   "hasta": 34.5,
+   "texto": "el",
+   "zona": "abajo"
+  },
+  {
+   "desde": 35.0,
+   "hasta": 35.0,
+   "texto": "bote",
+   "zona": "abajo"
+  },
+  {
+   "desde": 35.5,
+   "hasta": 35.5,
+   "texto": "ep",
+   "zona": "abajo"
+  },
+  {
+   "desde": 36.0,
+   "hasta": 36.0,
+   "texto": "champu",
+   "zona": "abajo"
+  },
+  {
+   "desde": 37.5,
+   "hasta": 37.5,
+   "texto": "neta",
+   "zona": "abajo"
+  },
+  {
+   "desde": 38.0,
+   "hasta": 38.0,
+   "texto": "como",
+   "zona": "abajo"
+  },
+  {
+   "desde": 38.5,
+   "hasta": 38.5,
+   "texto": "por",
+   "zona": "abajo"
+  },
+  {
+   "desde": 39.0,
+   "hasta": 39.5,
+   "texto": "expliqueme",
+   "zona": "abajo"
+  },
+  {
+   "desde": 40.5,
+   "hasta": 41.0,
+   "texto": "conmigo",
+   "zona": "abajo"
+  },
+  {
+   "desde": 41.5,
+   "hasta": 41.5,
+   "texto": "hija",
+   "zona": "abajo"
+  },
+  {
+   "desde": 42.5,
+   "hasta": 42.5,
+   "texto": "inbe",
+   "zona": "abajo"
+  },
+  {
+   "desde": 43.0,
+   "hasta": 43.0,
+   "texto": "tienes",
+   "zona": "abajo"
+  },
+  {
+   "desde": 43.5,
+   "hasta": 43.5,
+   "texto": "hija",
+   "zona": "abajo"
+  },
+  {
+   "desde": 44.0,
+   "hasta": 44.0,
+   "texto": "dentro",
+   "zona": "abajo"
+  },
+  {
+   "desde": 44.5,
+   "hasta": 44.5,
+   "texto": "ap",
+   "zona": "abajo"
+  },
+  {
+   "desde": 45.0,
+   "hasta": 45.0,
+   "texto": "baul",
+   "zona": "abajo"
+  },
+  {
+   "desde": 46.0,
+   "hasta": 46.0,
+   "texto": "esta",
+   "zona": "abajo"
+  },
+  {
+   "desde": 46.5,
+   "hasta": 46.5,
+   "texto": "ultimo",
+   "zona": "abajo"
+  },
+  {
+   "desde": 47.0,
+   "hasta": 47.0,
+   "texto": "champu",
+   "zona": "abajo"
+  },
+  {
+   "desde": 47.5,
+   "hasta": 47.5,
+   "texto": "mundo",
+   "zona": "abajo"
+  },
+  {
+   "desde": 48.5,
+   "hasta": 48.5,
+   "texto": "pero",
+   "zona": "abajo"
+  },
+  {
+   "desde": 49.0,
+   "hasta": 49.0,
+   "texto": "lo",
+   "zona": "abajo"
+  },
+  {
+   "desde": 49.5,
+   "hasta": 49.5,
+   "texto": "abres",
+   "zona": "abajo"
+  },
+  {
+   "desde": 50.0,
+   "hasta": 50.0,
+   "texto": "casa",
+   "zona": "abajo"
+  },
+  {
+   "desde": 51.0,
+   "hasta": 51.0,
+   "texto": "querer",
+   "zona": "abajo"
+  },
+  {
+   "desde": 52.0,
+   "hasta": 52.0,
+   "texto": "cambio",
+   "zona": "abajo"
+  },
+  {
+   "desde": 53.0,
+   "hasta": 53.0,
+   "texto": "nomas",
+   "zona": "abajo"
+  },
+  {
+   "desde": 54.0,
+   "hasta": 54.0,
+   "texto": "alma",
+   "zona": "abajo"
+  },
+  {
+   "desde": 54.5,
+   "hasta": 54.5,
+   "texto": "hija",
+   "zona": "abajo"
+  },
+  {
+   "desde": 55.0,
+   "hasta": 55.0,
+   "texto": "trato",
+   "zona": "abajo"
+  },
+  {
+   "desde": 55.5,
+   "hasta": 55.5,
+   "texto": "hecho",
+   "zona": "abajo"
+  },
+  {
+   "desde": 56.0,
+   "hasta": 56.0,
+   "texto": "SHAMPOC",
+   "zona": "centro"
+  },
+  {
+   "desde": 56.5,
+   "hasta": 56.5,
+   "texto": "SHAMPO / onb",
+   "zona": "centro"
+  },
+  {
+   "desde": 57.0,
+   "hasta": 57.0,
+   "texto": "SHAMPO / aqui",
+   "zona": "centro"
+  },
+  {
+   "desde": 57.5,
+   "hasta": 58.5,
+   "texto": "SHAMPOC",
+   "zona": "centro"
+  },
+  {
+   "desde": 59.0,
+   "hasta": 59.0,
+   "texto": "SHAMPOC / orale",
+   "zona": "abajo"
+  },
+  {
+   "desde": 59.5,
+   "hasta": 59.5,
+   "texto": "SHAMPOC / si",
+   "zona": "centro"
+  },
+  {
+   "desde": 60.0,
+   "hasta": 60.0,
+   "texto": "SHAMPOR / neta",
+   "zona": "abajo"
+  },
+  {
+   "desde": 60.5,
+   "hasta": 60.5,
+   "texto": "SHAMPOC / tengo",
+   "zona": "abajo"
+  },
+  {
+   "desde": 61.0,
+   "hasta": 61.0,
+   "texto": "SHAMPOC / ultimo",
+   "zona": "abajo"
+  },
+  {
+   "desde": 61.5,
+   "hasta": 61.5,
+   "texto": "SHAMPOO / champu",
+   "zona": "abajo"
+  },
+  {
+   "desde": 62.0,
+   "hasta": 62.0,
+   "texto": "SHAMPOO / del",
+   "zona": "abajo"
+  },
+  {
+   "desde": 63.0,
+   "hasta": 63.5,
+   "texto": "SHAMPOO",
+   "zona": "centro"
+  },
+  {
+   "desde": 64.0,
+   "hasta": 64.0,
+   "texto": "SHAMPOO / lavar",
+   "zona": "centro"
+  },
+  {
+   "desde": 64.5,
+   "hasta": 64.5,
+   "texto": "SHAMPOO / cabello",
+   "zona": "centro"
+  },
+  {
+   "desde": 65.0,
+   "hasta": 65.0,
+   "texto": "SHAMPOO / fin",
+   "zona": "centro"
+  },
+  {
+   "desde": 65.5,
+   "hasta": 65.5,
+   "texto": "SHA",
+   "zona": "centro"
+  },
+  {
+   "desde": 67.0,
+   "hasta": 67.0,
+   "texto": "por",
+   "zona": "abajo"
+  },
+  {
+   "desde": 67.5,
+   "hasta": 67.5,
+   "texto": "no",
+   "zona": "abajo"
+  },
+  {
+   "desde": 68.0,
+   "hasta": 68.0,
+   "texto": "hagas",
+   "zona": "abajo"
+  },
+  {
+   "desde": 68.5,
+   "hasta": 68.5,
+   "texto": "esto",
+   "zona": "abajo"
+  },
+  {
+   "desde": 70.0,
+   "hasta": 70.0,
+   "texto": "ay",
+   "zona": "abajo"
+  },
+  {
+   "desde": 70.5,
+   "hasta": 70.5,
+   "texto": "madre",
+   "zona": "abajo"
+  },
+  {
+   "desde": 71.0,
+   "hasta": 71.5,
+   "texto": "santisima",
+   "zona": "abajo"
+  },
+  {
+   "desde": 72.0,
+   "hasta": 72.0,
+   "texto": "ss",
+   "zona": "abajo"
+  },
+  {
+   "desde": 72.5,
+   "hasta": 72.5,
+   "texto": "hablan",
+   "zona": "abajo"
+  }
+ ],
+ "primer_texto_s": 0.0,
+ "texto_gancho": "ULTIMA HORA ENVIVO / AGUA 10 anos sin champu / LIMITAD / atencion | ULTIMA HORA ENVIVO / AGUA 10 anos sin champu / LIMITADA / raza | ULTIMA HORA ENVIVO / AGUA 10 anos sin champu | ULTIMA HORA ENVIVO / AGUA 10 anos sin champu / van | ULTIMA HORA ENVIVO / AGUA 10 anos sin champu / anios | ULTIMA HORA ENVIVO / AGUA 10 anos sin champu",
+ "palabras_texto_gancho": 54,
+ "pct_tiempo_con_texto": 85,
+ "habla": {
+  "hay_voz": true,
+  "primera_palabra_s": 0.0,
+  "palabras": 202,
+  "palabras_por_seg": 2.81,
+  "palabras_por_seg_hablando": 3.55,
+  "palabras_primeros_3s": 9,
+  "frase_primeros_3s": "Atención, Raza, ya van 10 años desde que se"
+ },
+ "volumen": {
+  "integrado_lufs": -15.5,
+  "por_segundo": [
+   -44.7,
+   -16.0,
+   -14.6,
+   -16.1,
+   -16.4,
+   -11.9,
+   -15.3,
+   -14.0,
+   -17.1,
+   -14.1,
+   -15.9,
+   -10.7,
+   -12.5,
+   -12.5,
+   -13.8,
+   -14.1,
+   -14.8,
+   -14.6,
+   -20.0,
+   -23.0,
+   -29.7,
+   -18.5,
+   -20.4,
+   -21.1,
+   -21.8,
+   -21.1,
+   -15.6,
+   -16.0,
+   -14.2,
+   -13.0,
+   -12.9,
+   -13.7,
+   -15.4,
+   -17.0,
+   -16.7,
+   -16.1,
+   -16.0,
+   -17.3,
+   -16.6,
+   -17.7,
+   -16.9,
+   -17.8,
+   -23.7,
+   -22.7,
+   -23.9,
+   -18.8,
+   -21.6,
+   -22.2,
+   -29.6,
+   -19.3,
+   -24.9,
+   -14.5,
+   -15.5,
+   -15.4,
+   -16.4,
+   -16.5,
+   -21.6,
+   -20.8,
+   -25.2,
+   -13.7,
+   -15.6,
+   -13.2,
+   -14.1,
+   -17.7,
+   -15.6,
+   -15.8,
+   -20.2,
+   -14.2,
+   -15.7,
+   -26.3,
+   -20.1,
+   -18.8,
+   -16.4
+  ],
+  "silencios": [
+   {
+    "desde": 19.7,
+    "hasta": 20.4
+   }
+  ]
+ }
+}

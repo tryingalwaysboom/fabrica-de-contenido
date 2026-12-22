@@ -1,0 +1,5420 @@
+{
+ "cortes": [
+  1.87,
+  3.2,
+  5.5,
+  8.93,
+  23.97,
+  32.67,
+  34.27,
+  38.97,
+  43.2,
+  45.2,
+  49.17,
+  59.57,
+  61.3,
+  63.43,
+  66.13,
+  74.77,
+  80.2,
+  86.4,
+  92.13,
+  99.9,
+  102.97,
+  106.23,
+  108.73,
+  112.23,
+  115.67,
+  124.47,
+  126.73,
+  127.47,
+  130.73,
+  132.23,
+  135.63,
+  137.0,
+  137.7,
+  142.0,
+  144.93,
+  149.5,
+  163.3,
+  168.13,
+  169.9,
+  175.9,
+  178.37,
+  179.87,
+  180.8,
+  183.9,
+  185.37,
+  186.97,
+  190.47,
+  193.73,
+  200.13,
+  204.47,
+  208.03,
+  208.83,
+  213.33,
+  219.7,
+  221.3,
+  225.67,
+  229.37,
+  233.23,
+  235.17,
+  239.07,
+  243.47,
+  245.33,
+  249.43,
+  251.77,
+  253.77,
+  256.73,
+  258.73,
+  272.93,
+  275.47,
+  282.73,
+  294.17,
+  295.77,
+  299.63,
+  308.1,
+  309.43,
+  315.53,
+  317.57,
+  320.83,
+  324.53,
+  325.67,
+  330.13,
+  333.43,
+  342.7,
+  343.93,
+  346.87,
+  351.4,
+  353.3,
+  356.27,
+  360.8,
+  363.9,
+  366.83,
+  369.5,
+  374.37,
+  376.07,
+  378.77,
+  382.7,
+  391.23,
+  396.4,
+  400.1,
+  403.33,
+  406.27,
+  410.83,
+  415.53,
+  420.57,
+  423.37
+ ],
+ "n_cortes": 105,
+ "primer_corte_s": 1.87,
+ "cortes_por_10s": 2.48,
+ "plano_medio_s": 4.0,
+ "plano_mas_largo_s": 15.04,
+ "texto_pantalla": [
+  {
+   "desde": 0.0,
+   "hasta": 0.0,
+   "texto": "SABiAS",
+   "zona": "abajo"
+  },
+  {
+   "desde": 0.5,
+   "hasta": 0.5,
+   "texto": "NO TE METAS CON LOS / QUE UN HOMBRE",
+   "zona": "centro"
+  },
+  {
+   "desde": 1.0,
+   "hasta": 1.0,
+   "texto": "NO TE METAS CON LOS / GATOS / SUBIAINTERNET",
+   "zona": "centro"
+  },
+  {
+   "desde": 1.5,
+   "hasta": 1.5,
+   "texto": "SUBI6 A INTERNET",
+   "zona": "abajo"
+  },
+  {
+   "desde": 2.0,
+   "hasta": 2.0,
+   "texto": "MATANDOGATITOS",
+   "zona": "abajo"
+  },
+  {
+   "desde": 2.5,
+   "hasta": 2.5,
+   "texto": "0:28/1:10 / MATANDOGATITOS",
+   "zona": "abajo"
+  },
+  {
+   "desde": 3.0,
+   "hasta": 3.0,
+   "texto": "YMILES",
+   "zona": "abajo"
+  },
+  {
+   "desde": 3.5,
+   "hasta": 3.5,
+   "texto": "MILES DE / DESC / YMILES",
+   "zona": "centro"
+  },
+  {
+   "desde": 4.0,
+   "hasta": 4.0,
+   "texto": "MILESDE / DESCONOCIDOS / DE DESCONOCIDOS",
+   "zona": "centro"
+  },
+  {
+   "desde": 4.5,
+   "hasta": 4.5,
+   "texto": "MILES DE / DESCONOCIDOS / JURARON",
+   "zona": "centro"
+  },
+  {
+   "desde": 5.0,
+   "hasta": 5.0,
+   "texto": "MILESDE / DESCONOCIDOS / ENCONTRARLO",
+   "zona": "centro"
+  },
+  {
+   "desde": 5.5,
+   "hasta": 5.5,
+   "texto": "DURANTE UN AnO",
+   "zona": "abajo"
+  },
+  {
+   "desde": 6.0,
+   "hasta": 6.0,
+   "texto": "MESES / MEDIO",
+   "zona": "centro"
+  },
+  {
+   "desde": 6.5,
+   "hasta": 6.5,
+   "texto": "16 / MESES / LO PERSIGUIERON",
+   "zona": "centro"
+  },
+  {
+   "desde": 7.0,
+   "hasta": 7.0,
+   "texto": "18 / MESES / banoc / 0:28 / DESDE SUS",
+   "zona": "centro"
+  },
+  {
+   "desde": 7.5,
+   "hasta": 7.5,
+   "texto": "18 / MESES / BJA:Bay / RADORATR VOCESENRUS / PERFILES / COMPUTADORAS",
+   "zona": "centro"
+  },
+  {
+   "desde": 8.0,
+   "hasta": 8.0,
+   "texto": "18 / MESES / LACOBIJA:Bay / LA COBJA:eBay / ASPIRADORAAN / ASPIRADORAAMARILL / PISTA POR PISTA",
+   "zona": "centro"
+  },
+  {
+   "desde": 8.5,
+   "hasta": 8.5,
+   "texto": "18 / MESES / PERFILES / ELVIDEO ACOBUA:ay / ASPIRADORAT / LACOBIJA:eBay ASPIRADORAAMARIL / PISTA POR PISTA",
+   "zona": "centro"
+  },
+  {
+   "desde": 9.0,
+   "hasta": 9.0,
+   "texto": "LO QUE NO",
+   "zona": "abajo"
+  },
+  {
+   "desde": 9.5,
+   "hasta": 9.5,
+   "texto": "SABiAN",
+   "zona": "abajo"
+  },
+  {
+   "desde": 10.0,
+   "hasta": 10.0,
+   "texto": "ES QUE éL",
+   "zona": "abajo"
+  },
+  {
+   "desde": 10.5,
+   "hasta": 10.5,
+   "texto": "TAMBleN LOS",
+   "zona": "abajo"
+  },
+  {
+   "desde": 11.0,
+   "hasta": 11.0,
+   "texto": "ESTABA MIRANDO",
+   "zona": "abajo"
+  },
+  {
+   "desde": 11.5,
+   "hasta": 11.5,
+   "texto": "QUI / Y QUE QUERiA",
+   "zona": "centro"
+  },
+  {
+   "desde": 12.0,
+   "hasta": 12.0,
+   "texto": "QUERIA QUE LO / BUSCARAN / QUE LO BUSCARAN",
+   "zona": "centro"
+  },
+  {
+   "desde": 12.5,
+   "hasta": 12.5,
+   "texto": "CASABLANCA / PORQUE",
+   "zona": "centro"
+  },
+  {
+   "desde": 13.0,
+   "hasta": 13.0,
+   "texto": "CASABLANCA / LOS GATITOS",
+   "zona": "centro"
+  },
+  {
+   "desde": 13.5,
+   "hasta": 13.5,
+   "texto": "CASABLANCA / SOLO ERAN",
+   "zona": "centro"
+  },
+  {
+   "desde": 14.0,
+   "hasta": 14.0,
+   "texto": "EL ENS / CASABLANCA / EL ENSAYO",
+   "zona": "centro"
+  },
+  {
+   "desde": 14.5,
+   "hasta": 14.5,
+   "texto": "INTERNET CAFE / CUANDO POR",
+   "zona": "centro"
+  },
+  {
+   "desde": 15.0,
+   "hasta": 15.0,
+   "texto": "INTERNET CAFE / FIN",
+   "zona": "centro"
+  },
+  {
+   "desde": 15.5,
+   "hasta": 15.5,
+   "texto": "INTERNET CAFE / LO ATRAPARON",
+   "zona": "centro"
+  },
+  {
+   "desde": 16.0,
+   "hasta": 16.0,
+   "texto": "INTERNET CA / LO QuE Lo",
+   "zona": "centro"
+  },
+  {
+   "desde": 16.5,
+   "hasta": 16.5,
+   "texto": "QUE LO / DELATO? / DELAT6",
+   "zona": "centro"
+  },
+  {
+   "desde": 17.0,
+   "hasta": 17.0,
+   "texto": "QUE LO / DELATO? / FUE LO LTIMO",
+   "zona": "centro"
+  },
+  {
+   "desde": 17.5,
+   "hasta": 17.5,
+   "texto": "QUE LO / DELATO? / QUE TE IMAGINAS",
+   "zona": "centro"
+  },
+  {
+   "desde": 18.0,
+   "hasta": 18.0,
+   "texto": "QUE TE IMAGINAS",
+   "zona": "abajo"
+  },
+  {
+   "desde": 18.5,
+   "hasta": 18.5,
+   "texto": "9787 / DE DICIEMBRE",
+   "zona": "centro"
+  },
+  {
+   "desde": 19.0,
+   "hasta": 19.0,
+   "texto": "2972 / 21DEDICIEMBRE / DE DOS MIL",
+   "zona": "centro"
+  },
+  {
+   "desde": 19.5,
+   "hasta": 19.5,
+   "texto": "2010 / 21DE DICIEMBRE / DIEZ",
+   "zona": "centro"
+  },
+  {
+   "desde": 20.0,
+   "hasta": 20.0,
+   "texto": "2010 / 21 DE DICIEMBRE / EN YOUTUBE",
+   "zona": "centro"
+  },
+  {
+   "desde": 20.5,
+   "hasta": 20.5,
+   "texto": "UN VIDEO LLAMADO",
+   "zona": "abajo"
+  },
+  {
+   "desde": 21.0,
+   "hasta": 21.0,
+   "texto": "UNVIDEOLLAMADO",
+   "zona": "abajo"
+  },
+  {
+   "desde": 21.5,
+   "hasta": 21.5,
+   "texto": "1 boy 2 kittens / ONE BOY",
+   "zona": "centro"
+  },
+  {
+   "desde": 22.0,
+   "hasta": 22.0,
+   "texto": "Subirvideo / 1boy2kittens / Publcado / TWO KITTENS",
+   "zona": "centro"
+  },
+  {
+   "desde": 22.5,
+   "hasta": 22.5,
+   "texto": "1boy2kittens / 0:04/1:10 / UN CHICO",
+   "zona": "centro"
+  },
+  {
+   "desde": 23.0,
+   "hasta": 23.5,
+   "texto": "1boy2kittens / 0:04/1:10 / DOS GATITOS",
+   "zona": "centro"
+  },
+  {
+   "desde": 24.0,
+   "hasta": 24.0,
+   "texto": "UN HOMBRE",
+   "zona": "abajo"
+  },
+  {
+   "desde": 24.5,
+   "hasta": 24.5,
+   "texto": "CON UNA SUDADERA",
+   "zona": "abajo"
+  },
+  {
+   "desde": 25.0,
+   "hasta": 25.0,
+   "texto": "VERDE",
+   "zona": "abajo"
+  },
+  {
+   "desde": 25.5,
+   "hasta": 25.5,
+   "texto": "JUEGA CON ELLOS",
+   "zona": "abajo"
+  },
+  {
+   "desde": 26.0,
+   "hasta": 26.0,
+   "texto": "SOBRE UNA CAMA",
+   "zona": "abajo"
+  },
+  {
+   "desde": 26.5,
+   "hasta": 26.5,
+   "texto": "LuEGo LOs",
+   "zona": "abajo"
+  },
+  {
+   "desde": 27.0,
+   "hasta": 27.0,
+   "texto": "METE",
+   "zona": "abajo"
+  },
+  {
+   "desde": 27.5,
+   "hasta": 27.5,
+   "texto": "EN UNA BOLSA",
+   "zona": "abajo"
+  },
+  {
+   "desde": 28.0,
+   "hasta": 28.0,
+   "texto": "DE PL&STICO",
+   "zona": "abajo"
+  },
+  {
+   "desde": 28.5,
+   "hasta": 28.5,
+   "texto": "LE SACA EL",
+   "zona": "abajo"
+  },
+  {
+   "desde": 29.0,
+   "hasta": 29.5,
+   "texto": "UNA ASPIRADORA",
+   "zona": "abajo"
+  },
+  {
+   "desde": 30.0,
+   "hasta": 30.0,
+   "texto": "SIN CARA / LEVE LA",
+   "zona": "centro"
+  },
+  {
+   "desde": 30.5,
+   "hasta": 30.5,
+   "texto": "CARA",
+   "zona": "abajo"
+  },
+  {
+   "desde": 31.0,
+   "hasta": 31.0,
+   "texto": "EN POCAS HORAS",
+   "zona": "abajo"
+  },
+  {
+   "desde": 31.5,
+   "hasta": 31.5,
+   "texto": "EL VIDEO",
+   "zona": "abajo"
+  },
+  {
+   "desde": 32.0,
+   "hasta": 32.0,
+   "texto": "LA VUELTA AL MUN / AL MUNDO",
+   "zona": "centro"
+  },
+  {
+   "desde": 32.5,
+   "hasta": 32.5,
+   "texto": "Comentarios / usuarioo / Quien es este tipo? / usuario37 / HAYQUEENCONTRARLO / usuario74 / Estonosequedaasi / usuario111 / Lo voy a buscar!! / usuario148 Alguienreconoce el cuarto? / usuario185 / QueloarrestenYA / usuario222 / Y·LAGENTE",
+   "zona": "centro"
+  },
+  {
+   "desde": 33.0,
+   "hasta": 33.0,
+   "texto": "Comentarios / usuario13 / HAYQUEENCONTRARLO / usuario50 / Estonosequedaasi / usuario87 / Lovoyabuscar!! / usuario124 Alguienreconoce el cuarto? / usuario161 / QueloarrestenYA / usuario198 / Nopuedoniverlo / usuario235 / Compartan,compartan / EXPLOTADE RABIA / iDondevive?",
+   "zona": "centro"
+  },
+  {
+   "desde": 33.5,
+   "hasta": 33.5,
+   "texto": "Comentarios / Lovoya buscar!! / usuario76 Alguienreconoceelcuart / usuario113 / QueloarrestenYA / usuario150 / Nopuedoniverlo / usuario187 / Compartan,co / usuario224 / Dondevive? / EXPLOTA DE RABIA",
+   "zona": "centro"
+  },
+  {
+   "desde": 34.0,
+   "hasta": 34.0,
+   "texto": "Comentarios / usuario52 / EAlguienreconoceel / usuario89 / QueloarrestenYA / usuario126 / Nopuedoniverlo / usuario163 / Compartan,compartan / usuario200 / Donde vive? / usuario237 / Estoesreal??!! / usuario274 / EXPLOTADERABIA / usuario311 HAYOUEENCONTRAPLO",
+   "zona": "centro"
+  },
+  {
+   "desde": 34.5,
+   "hasta": 34.5,
+   "texto": "EN INTERNET",
+   "zona": "abajo"
+  },
+  {
+   "desde": 35.0,
+   "hasta": 35.0,
+   "texto": "LA REGL / HAY UNA REGLA",
+   "zona": "centro"
+  },
+  {
+   "desde": 35.5,
+   "hasta": 35.5,
+   "texto": "LA REGLA DE / INTERNET / TODOS CONOCEN",
+   "zona": "centro"
+  },
+  {
+   "desde": 36.0,
+   "hasta": 36.0,
+   "texto": "LA REGLA DE / INTERNET / AUNQUENADIE",
+   "zona": "centro"
+  },
+  {
+   "desde": 36.5,
+   "hasta": 36.5,
+   "texto": "LA REGLA DE / INTERNET / LA HAYAESCRITO",
+   "zona": "centro"
+  },
+  {
+   "desde": 37.0,
+   "hasta": 37.0,
+   "texto": "LA REGLALDE / INTERNET / LA HAYA ESCRITO",
+   "zona": "centro"
+  },
+  {
+   "desde": 37.5,
+   "hasta": 37.5,
+   "texto": "CON LOS GATOS / CONLOSGATOS",
+   "zona": "centro"
+  },
+  {
+   "desde": 38.0,
+   "hasta": 38.5,
+   "texto": "CON LOS GATOS / NO TE METES / NOTEMETES",
+   "zona": "centro"
+  },
+  {
+   "desde": 39.0,
+   "hasta": 39.0,
+   "texto": "LAS VEGA / EN LAS VEGAS",
+   "zona": "centro"
+  },
+  {
+   "desde": 39.5,
+   "hasta": 40.0,
+   "texto": "LASVEGAS / DIANA THOMPSON",
+   "zona": "centro"
+  },
+  {
+   "desde": 40.5,
+   "hasta": 40.5,
+   "texto": "UNA ANALISTA",
+   "zona": "abajo"
+  },
+  {
+   "desde": 41.0,
+   "hasta": 41.0,
+   "texto": "DEANNATHOMPSON / ANALISTADEDATOS·LASVEGAS / DE UN CASINO",
+   "zona": "centro"
+  },
+  {
+   "desde": 41.5,
+   "hasta": 41.5,
+   "texto": "DEANNATHOMPSON / ANALISTADEDATOS·LASVEGAS / DEUN CASINO",
+   "zona": "centro"
+  },
+  {
+   "desde": 42.0,
+   "hasta": 42.0,
+   "texto": "DEANNATHOMPSON / ANALISTADEDATOS·LASVEGAS / LO VE Y",
+   "zona": "centro"
+  },
+  {
+   "desde": 42.5,
+   "hasta": 42.5,
+   "texto": "DEANNATHOMPSON / ANALISTA DE DATOS·LASVEGAS / NOPUEDE",
+   "zona": "centro"
+  },
+  {
+   "desde": 43.0,
+   "hasta": 43.0,
+   "texto": "EN LOS 6NGELES",
+   "zona": "abajo"
+  },
+  {
+   "desde": 43.5,
+   "hasta": 43.5,
+   "texto": "EN LOS &NGELES",
+   "zona": "abajo"
+  },
+  {
+   "desde": 44.0,
+   "hasta": 44.0,
+   "texto": "JOHN GREEN",
+   "zona": "abajo"
+  },
+  {
+   "desde": 44.5,
+   "hasta": 44.5,
+   "texto": "JOHN GREEN / LOS ANGELES / SIENTELOMISMO",
+   "zona": "centro"
+  },
+  {
+   "desde": 45.0,
+   "hasta": 45.0,
+   "texto": "Grupos / Find theKittenVacuumer / Grupo·2miembros·creadohoy / LOSDOSENTRAN",
+   "zona": "centro"
+  },
+  {
+   "desde": 45.5,
+   "hasta": 45.5,
+   "texto": "Grupos / Find theKittenVacuumer / Grupo·2miembros·creadohoy / Deanna / se uni6al grupo / John / se uni6 al grupo / LOSDOSENTRAN",
+   "zona": "centro"
+  },
+  {
+   "desde": 46.0,
+   "hasta": 46.0,
+   "texto": "ESA MISMA NOC / Grupos / Find theKittenVacuumer / Grupo·2miembros·creadohoy / Miembro / Deanna / se uni6 algrupo / John / seuni6al grupo / DEFACEBOOK",
+   "zona": "centro"
+  },
+  {
+   "desde": 46.5,
+   "hasta": 46.5,
+   "texto": "ESAMISMA NOCHE / Find theKittenVacuumer / Grupo·2miembros·creadohoy / Miembro / Deanna / seuni6al grupo / John / seuni6algrupo / QUESECREA",
+   "zona": "centro"
+  },
+  {
+   "desde": 47.0,
+   "hasta": 47.0,
+   "texto": "ESA MISMA NOCHE / Find theKittenVacuumer / Grupo·2miembros·creadohoy / Miembro / Deanna / seunioalgrupo / John / seuni6algrupo / ESAMISMA NOCHE",
+   "zona": "centro"
+  },
+  {
+   "desde": 47.5,
+   "hasta": 47.5,
+   "texto": "ESAMISMANOCHE / Find theKittenVacuumer / Grupo·2miembros·creadohoy / Miembro / Deanna / seuni6 al grupo / John / seunioalgrupo / ESAMISMANOCHE",
+   "zona": "centro"
+  },
+  {
+   "desde": 48.0,
+   "hasta": 48.0,
+   "texto": "ESAMISMA NOCHE / Find theKittenVacuumer / Grupo·2miembros·creadohoy / Miembro / Deanna / seuni6algrupo / John / se uni6 al grupo / PARA ENCONTRAR",
+   "zona": "centro"
+  },
+  {
+   "desde": 48.5,
+   "hasta": 48.5,
+   "texto": "ESAMISMA NOCHE / FindtheKittenVacuumer / Grupo·157miembros·creadohoy / Miembro / Deanna / se uni6algrupo / John / seunioalgrupo / DELASPIRADORA",
+   "zona": "centro"
+  },
+  {
+   "desde": 49.0,
+   "hasta": 49.5,
+   "texto": "CADA HORA LLEGAN",
+   "zona": "abajo"
+  },
+  {
+   "desde": 50.0,
+   "hasta": 50.0,
+   "texto": "CIENTOS CADA HOR / DEPERSONAS",
+   "zona": "centro"
+  },
+  {
+   "desde": 50.5,
+   "hasta": 50.5,
+   "texto": "CIENTOSCADA HORA / DE PERSONAS",
+   "zona": "centro"
+  },
+  {
+   "desde": 51.0,
+   "hasta": 51.0,
+   "texto": "INFORMATI / INFORMaTICOS",
+   "zona": "centro"
+  },
+  {
+   "desde": 51.5,
+   "hasta": 51.5,
+   "texto": "ARTISTAS",
+   "zona": "abajo"
+  },
+  {
+   "desde": 52.0,
+   "hasta": 52.0,
+   "texto": "ARTISTA / ARTISTAS",
+   "zona": "centro"
+  },
+  {
+   "desde": 52.5,
+   "hasta": 52.5,
+   "texto": "ESTUDIANT / ESTUDIANTES",
+   "zona": "centro"
+  },
+  {
+   "desde": 53.0,
+   "hasta": 53.0,
+   "texto": "GENTE",
+   "zona": "abajo"
+  },
+  {
+   "desde": 53.5,
+   "hasta": 53.5,
+   "texto": "HABLARUS / QUE HABLA RUSO",
+   "zona": "centro"
+  },
+  {
+   "desde": 54.0,
+   "hasta": 54.0,
+   "texto": "NINGUNOE / HABLARUS / NINGUNO",
+   "zona": "centro"
+  },
+  {
+   "desde": 54.5,
+   "hasta": 54.5,
+   "texto": "NINGUNO ES POLICIA / POLICIA / ES POLICIA PERO",
+   "zona": "centro"
+  },
+  {
+   "desde": 55.0,
+   "hasta": 55.0,
+   "texto": "POL CIA / ES POLICiA PERO",
+   "zona": "centro"
+  },
+  {
+   "desde": 55.5,
+   "hasta": 55.5,
+   "texto": "POL CIA / TODOS",
+   "zona": "centro"
+  },
+  {
+   "desde": 56.0,
+   "hasta": 56.0,
+   "texto": "POL CIA / TIENEN LO MISMO",
+   "zona": "centro"
+  },
+  {
+   "desde": 56.5,
+   "hasta": 56.5,
+   "texto": "EL VIDEO",
+   "zona": "abajo"
+  },
+  {
+   "desde": 57.0,
+   "hasta": 57.0,
+   "texto": "EMPIEZAN",
+   "zona": "abajo"
+  },
+  {
+   "desde": 57.5,
+   "hasta": 57.5,
+   "texto": "COMO DETECTIVES",
+   "zona": "abajo"
+  },
+  {
+   "desde": 58.0,
+   "hasta": 58.0,
+   "texto": "0:13 / COMO DETECTIVES",
+   "zona": "centro"
+  },
+  {
+   "desde": 58.5,
+   "hasta": 58.5,
+   "texto": "CUADRO / CUADRO",
+   "zona": "centro"
+  },
+  {
+   "desde": 59.0,
+   "hasta": 59.0,
+   "texto": "CUADRO POR CUADRO / POR CUADRO",
+   "zona": "centro"
+  },
+  {
+   "desde": 59.5,
+   "hasta": 59.5,
+   "texto": "LA COBIJA",
+   "zona": "abajo"
+  },
+  {
+   "desde": 60.0,
+   "hasta": 60.0,
+   "texto": "DE LA CAMA",
+   "zona": "abajo"
+  },
+  {
+   "desde": 60.5,
+   "hasta": 60.5,
+   "texto": "TIENE UN LOBO",
+   "zona": "abajo"
+  },
+  {
+   "desde": 61.0,
+   "hasta": 61.0,
+   "texto": "DIBUJADO",
+   "zona": "abajo"
+  },
+  {
+   "desde": 61.5,
+   "hasta": 61.5,
+   "texto": "ebay cobija lobo luna pelo largo / Cobijadepelolargo,lobo / aullandoalaluna，60×80\" / US$25.26 / Envio internacional / Comprar ahora / LA ENCUENTRAN",
+   "zona": "centro"
+  },
+  {
+   "desde": 62.0,
+   "hasta": 62.0,
+   "texto": "ebay cobija lobo luna pelo largo / Cobija depelolargo,lobo / aullandoalaluna,60x80\" / US $25.26 / Enviointernacional / Comprar ahora / EN EBAY",
+   "zona": "centro"
+  },
+  {
+   "desde": 62.5,
+   "hasta": 62.5,
+   "texto": "$11 / DOLARES / ebay cobija lobo lunapelo largo / Cobija depelolargo,lobo / aullandoalaluna，60x80\" / US $25.26 / Envioi / Comprar ahora / AVEINTICINCO",
+   "zona": "centro"
+  },
+  {
+   "desde": 63.0,
+   "hasta": 63.0,
+   "texto": "$25 / DOLARES / ebay cobijalobolunapelolargo / Cobija depelolargo,lobo / aullandoalaluna,60x80\" / US $25.26 / Envio / Comprar ahora / DoLARES",
+   "zona": "centro"
+  },
+  {
+   "desde": 63.5,
+   "hasta": 63.5,
+   "texto": "LA ASPIRADORA ES",
+   "zona": "abajo"
+  },
+  {
+   "desde": 64.0,
+   "hasta": 64.0,
+   "texto": "AMARILLA",
+   "zona": "abajo"
+  },
+  {
+   "desde": 64.5,
+   "hasta": 64.5,
+   "texto": "UN MODELO",
+   "zona": "abajo"
+  },
+  {
+   "desde": 65.0,
+   "hasta": 65.0,
+   "texto": "QUESEVENDE",
+   "zona": "abajo"
+  },
+  {
+   "desde": 65.5,
+   "hasta": 65.5,
+   "texto": "SOLO EN / NORTE / EN NORTEAMeRICA",
+   "zona": "centro"
+  },
+  {
+   "desde": 66.0,
+   "hasta": 66.0,
+   "texto": "DE FONDO",
+   "zona": "abajo"
+  },
+  {
+   "desde": 66.5,
+   "hasta": 66.5,
+   "texto": "a,KOHeYHO... / SE OYEN VOCES",
+   "zona": "centro"
+  },
+  {
+   "desde": 67.0,
+   "hasta": 67.0,
+   "texto": "Xa-xa-xa / CMOTPn, CMOTpu! / a, KOHe4HO... / EN RUSO PERO",
+   "zona": "centro"
+  },
+  {
+   "desde": 67.5,
+   "hasta": 67.5,
+   "texto": "Hy AaBa / Xa-xa-xa / CMOTpH, CMOTpn! / a,KOHeYHO.. / EN RUSO PERO",
+   "zona": "centro"
+  },
+  {
+   "desde": 68.0,
+   "hasta": 68.0,
+   "texto": "Hy AaBan / Xa-xa-xa / CMOTPH,CMOTP! / a, KOHeYHO... / UNA DEL GRUPO",
+   "zona": "centro"
+  },
+  {
+   "desde": 68.5,
+   "hasta": 68.5,
+   "texto": "Hy AaBaN / Xa-xa-xa / CMOTPn,CMOTP! / Aa,KOHEHHO / QUE HABLA RUSO",
+   "zona": "centro"
+  },
+  {
+   "desde": 69.0,
+   "hasta": 69.0,
+   "texto": "Hy AaBaN / a-xa-xa / NOTA ALGO RARO",
+   "zona": "centro"
+  },
+  {
+   "desde": 69.5,
+   "hasta": 69.5,
+   "texto": "NOTA ALGO RARO",
+   "zona": "abajo"
+  },
+  {
+   "desde": 70.0,
+   "hasta": 70.0,
+   "texto": "LOS / LOS ACENTOS",
+   "zona": "centro"
+  },
+  {
+   "desde": 70.5,
+   "hasta": 70.5,
+   "texto": "LOS ACENTOS NO / CUADRAN / NO CUADRAN",
+   "zona": "centro"
+  },
+  {
+   "desde": 71.0,
+   "hasta": 71.0,
+   "texto": "0:25/1:10 / 0:28 / Y EN EL SEGUNDO",
+   "zona": "centro"
+  },
+  {
+   "desde": 71.5,
+   "hasta": 71.5,
+   "texto": "7:95 / 0:25/1:10 / 0:28 / Y EN EL SEGUNDO",
+   "zona": "centro"
+  },
+  {
+   "desde": 72.0,
+   "hasta": 72.0,
+   "texto": "0:25/1:10 / 0:28 / CUANDO éL SALE",
+   "zona": "centro"
+  },
+  {
+   "desde": 72.5,
+   "hasta": 72.5,
+   "texto": "0:26/1:10 / 0:28 / CUANDO éL SALE",
+   "zona": "centro"
+  },
+  {
+   "desde": 73.0,
+   "hasta": 73.0,
+   "texto": "0:28/1:10 / 0:28 / DEL CUADRO",
+   "zona": "centro"
+  },
+  {
+   "desde": 73.5,
+   "hasta": 73.5,
+   "texto": "0:29/1:10 / 0:28 / LAS VOCES SE",
+   "zona": "centro"
+  },
+  {
+   "desde": 74.0,
+   "hasta": 74.5,
+   "texto": "0:29/1:10 / 0:28 / CALLAN DE GOLPE",
+   "zona": "centro"
+  },
+  {
+   "desde": 75.0,
+   "hasta": 75.0,
+   "texto": "UNA / voces_rusas.mp3 / UNA GRABACI6N",
+   "zona": "centro"
+  },
+  {
+   "desde": 75.5,
+   "hasta": 76.0,
+   "texto": "UNA / GRABACION / LAS HABiA PUESTO",
+   "zona": "centro"
+  },
+  {
+   "desde": 76.5,
+   "hasta": 76.5,
+   "texto": "UNA / GRABACION / PARA DESPISTAR",
+   "zona": "centro"
+  },
+  {
+   "desde": 77.0,
+   "hasta": 77.0,
+   "texto": "EL QUE HIZO",
+   "zona": "abajo"
+  },
+  {
+   "desde": 77.5,
+   "hasta": 77.5,
+   "texto": "ESE VIDEO",
+   "zona": "abajo"
+  },
+  {
+   "desde": 78.0,
+   "hasta": 78.0,
+   "texto": "LOCO",
+   "zona": "abajo"
+  },
+  {
+   "desde": 78.5,
+   "hasta": 78.5,
+   "texto": "CUALQUIERA",
+   "zona": "abajo"
+  },
+  {
+   "desde": 79.0,
+   "hasta": 79.0,
+   "texto": "ES / ESTABAJUGANDO",
+   "zona": "centro"
+  },
+  {
+   "desde": 79.5,
+   "hasta": 79.5,
+   "texto": "ESTABA / JUGANDO / CON ELLOSY",
+   "zona": "centro"
+  },
+  {
+   "desde": 80.0,
+   "hasta": 80.0,
+   "texto": "babymaggie11 / 1video·se uni6hoy / Videos(1) / 1boy2kittens / Me gusta (1) / TRAILEROFICIAL / Atrapar TCON ELLOS Y",
+   "zona": "centro"
+  },
+  {
+   "desde": 80.5,
+   "hasta": 80.5,
+   "texto": "babymaggie11 / 1video·seuni6hoy / Videos(1) / 1boy2kittens / Me gusta (1) / TRAILEROFICIAL / Atrap HABIA OTRA PISTA",
+   "zona": "centro"
+  },
+  {
+   "desde": 81.0,
+   "hasta": 81.0,
+   "texto": "babymaggie11 / 1video·se uni6hoy / Videos(1) / 1boy2kittens / Me gusta (1) / TRAILEROFICIAL / Atrapan LA CUENTA QUE",
+   "zona": "centro"
+  },
+  {
+   "desde": 81.5,
+   "hasta": 81.5,
+   "texto": "babymaggie11 / 1video·seuni6hoy / Videos(1) / 1boy2kittens / Me gusta (1) / TRAILEROFICIAL / Atrapan NSUBIO EL VIDEO",
+   "zona": "centro"
+  },
+  {
+   "desde": 82.0,
+   "hasta": 82.0,
+   "texto": "babymaggie11 / 1video·seuni6hoy / Videos(1) / 1boy2kittens / Me gusta (1) / TRAILEROFICIAL / Atrapaf NSOLO TENA UN",
+   "zona": "centro"
+  },
+  {
+   "desde": 82.5,
+   "hasta": 82.5,
+   "texto": "babymaggie11 / 1video·se uni6hoy / Videos(1) / 1boy2kittens / Me gusta (1) / TRAILEROFICIAL / Atrapar SOLO TENA UN",
+   "zona": "centro"
+  },
+  {
+   "desde": 83.0,
+   "hasta": 83.0,
+   "texto": "1《ME GUSTA》 / babymaggie11 / 1video·se uni6hoy / Videos(1) / 1boy2kittens / Me gusta (1) / TRAILEROFICIAL",
+   "zona": "centro"
+  },
+  {
+   "desde": 83.5,
+   "hasta": 83.5,
+   "texto": "babymaggie11 / 1 video·se unio hoy / 1《ME GUSTA》 / 1boy2kittens / Me gusta (1) / TRAILEROFICIAL / AtrapaATRARaMEiler / SIPUEDES / EN TRaILER",
+   "zona": "centro"
+  },
+  {
+   "desde": 84.0,
+   "hasta": 84.0,
+   "texto": "Videos(1) / 1boy2kittens / Me gusta (1) / TRAILEROFICIAL / AtrapaATRaRAMEler / SIPUEDES / DE LA PELiCULA",
+   "zona": "centro"
+  },
+  {
+   "desde": 84.5,
+   "hasta": 84.5,
+   "texto": "TRAILER OFICLAL / TRAILER OFICIAL / ATRRAPAMEME TE / bamg SI PUEDES trail",
+   "zona": "centro"
+  },
+  {
+   "desde": 85.0,
+   "hasta": 85.0,
+   "texto": "TOAI ER NCICIAI / TRAILEROFICIAL / SIPUEDES",
+   "zona": "centro"
+  },
+  {
+   "desde": 85.5,
+   "hasta": 85.5,
+   "texto": "TRAILEROFICIAL / TRAILER OFICIAL / ATRAONRETOME / SIPUEDES",
+   "zona": "centro"
+  },
+  {
+   "desde": 86.0,
+   "hasta": 86.0,
+   "texto": "TRAILEROFICIAL / TRAILER OFICIAL / ATERA UNRETOE / SI PUEDES / SIPUEDES",
+   "zona": "centro"
+  },
+  {
+   "desde": 86.5,
+   "hasta": 86.5,
+   "texto": "ESEL? / NOMBRE: / DIRECCION: / UN GRUPO",
+   "zona": "centro"
+  },
+  {
+   "desde": 87.0,
+   "hasta": 87.0,
+   "texto": "MBRE: / ECCION: / ESEL? / NOMBRE FSEL? / ESEL? / NOMBRE: / DIRECCION: / TAN GRANDE",
+   "zona": "centro"
+  },
+  {
+   "desde": 87.5,
+   "hasta": 87.5,
+   "texto": "NOMBRE: / DIRECCION: / ESEL? / NOMBRE NO / DIRECCIC ESEL? DIR / ESEL? / NOMBRE: / DIRECCION: / TAMBIEN",
+   "zona": "centro"
+  },
+  {
+   "desde": 88.0,
+   "hasta": 88.0,
+   "texto": "ESEL? / TAMBIEN SE / EQUIVOO / SEL? / NOMBRE NOMI / DIRECCIC ESEL? DIREC / ESEL? / NOMBRE: / DIRECCION: / LESEL? / SE EQUIVOCA / NOMBRE: / DIRECCION:",
+   "zona": "centro"
+  },
+  {
+   "desde": 88.5,
+   "hasta": 88.5,
+   "texto": "JESEL? / TAMBIEN SE / EQUIVOCA / ESEL? / NOMBRE: / DIRECCION: SEL? / NOMBRE NOMBRE: / DIRECCIC ESEL? DIRECCIC / 2ESEL? / NOM / NOMBRE: DIRE / DIRECCION: / ON: / LESEL? / EMPIEZANASALIR / DIRECCION: / ES-EL?",
+   "zona": "centro"
+  },
+  {
+   "desde": 89.0,
+   "hasta": 89.0,
+   "texto": "TAMBIENSE / EQUIVOCA / 2E / NOMBRE: / DIRECCIC / NOMBRE: / DIRECCION: / NOMBRE NOMBRE: / DIRECCIC NOMBRE: DIRECCION: / DIRECCION: / EL? / ESEL? LES / NOMBRE: / NOMBRE: DIRECCION: / DIRECCION: / MBRE: / ECCION: / LESEL? / NOMBRE: / SOSPECHOSOS / ESEL? EESEL? / EL? / NOMBRE: / BRE: DIRECCION: / CCION:",
+   "zona": "centro"
+  },
+  {
+   "desde": 89.5,
+   "hasta": 89.5,
+   "texto": "27353? / 2T3S37 / NOMBRE: / DIRECCION: / NOMBRE: LESEL? / DIRECCION: / NOMBRE OMBRE: / DIRECCIC NOMBRE: RECCION: / DIRECCION: / LESEL? / MBRE: ESEL? 279597 / CCION: / NOMBRE: / NOMBRE: DIRECCION: / NOMBRE: DIRECCION: / DIRECCION: / NOMBRE: / DIRECCION: / CHICOS LESEL? / LESEL? / NOMBRE: / NOMBRE: DIRECCION: / DIRECCION: / NOME... / DIRECCION:",
+   "zona": "centro"
+  },
+  {
+   "desde": 90.0,
+   "hasta": 90.0,
+   "texto": "NOMRD NOMBRE: / NOMBRE DIRECCION: / DIRECCION: / NOMBRE: / DIRECCION: / ESBL? / NOMERE / DIRCCION / NOMBRE: ESEL? / DIRECCION: / NOMBRE NOMBRE: NOMBRE: / NON / DIRECCIC DIREDIRECCION: DIRECCION: / NOMBRE 2ESEL? LESEL? / DIRECCION： / NOMBRE / NOMBRE: NOMBRE: DIRECCION: / DIRECCION: DIRECCION: / NOMI DIRECCION: / DIRECCION: NOMBRE: / LESEL? QUESEPARECEN / NOMBRE: / DIRECCION: NOMBRE: / LESEL? DIRECCION: / DIRECCION: / NOMBRE: / DIRECCION:",
+   "zona": "centro"
+  },
+  {
+   "desde": 90.5,
+   "hasta": 90.5,
+   "texto": "NOMBRE: DIRECCION: / LKESEL? / NOMRD NOMORE / NOMBRE DIRECION: / DIRECCION: / NOMBRE / DIRECCION: / ESEL? / &ESEL? NOM / NOMBRE / DIRECCION: DIRE / NOMBRE: / DIRECCION: NOMBRE: / DIRECCION: / NOMBRE NONOMBn RE: / DIRECCIC DIREDIRECCION: DIRELCION: / NOMBRE LESEL? QESEL? / DIRECCION: / NOMBRE / NOMBRE: NOMBRE: DIRECCION: / DIRECCION: DIRECCION: / NOMI DIRECCION: / DIRECCION: NOMBRE: / LESEL? NOMBRE: / IECCIC / UN-POCO NOMBRES EL? / NOMBRE: NOMBRE: / DIRECCION: / DIRECCION: NOMBRE: / DIRECCION: / NOMBRE: / DIRECCION: / RE: NOMBRE: / CCION: DIRECCION: / NOMBRE / DIRECCION",
+   "zona": "centro"
+  },
+  {
+   "desde": 91.0,
+   "hasta": 91.0,
+   "texto": "NOMBRE DIRECCION: / LAESEL? / NOMBRE NOMRR / DIRECCION / LESEL? / NOMBRE / DIRECCION: NOMBRE / DIRECCION: / ESEL? / LLESEL? VOMBRE NOMBRE / DIRECCION / NOMARE / DIRECCION: NOMBRE: / DIRECCION: / NOMBRE NOMens RE: / NO / DIRECCK DIREDIRECCION: DIRECCION: / LESEL? EESEL? / DIRECCION: / DIR / NOMBRE: NOMBRE: CIRECCI / DIRECCION: DIRECCION: / NOMI DIRECCION: / NOMBRE / DIRECCION: / ESEL? ESEL? / DIRECCION: / NOMBRE / DIRECCION: / UN POCO NOMBRES / NOMBRE: / DIRECCION: LSEL? / NOMBRE: NOMERE: / DIRECCION: DIRECCION: / LESEL? DIRECCION: / NOMBRE: / DIRECCION: / BRE:",
+   "zona": "centro"
+  },
+  {
+   "desde": 91.5,
+   "hasta": 91.5,
+   "texto": "NOMBRE: DIRECCION: / LAESEL? / NOMRE- / DRECCION ESEL? / NOMBRE / DIRECCION NOMBR / DIRICCION: / ESE / ESEL? LESEL? NOMBRE / DIRECCION: / NOMIRE: / DIRECCION NOMBRE: / DIRECCION: / NOMBRE RE: / NOI NOMo / DIRECCIK DRDIRECCION: DIRELCION: / NOMIRE LESEL? / DIRECCION: NOM / NOMBRE: NOMBRE: DIREO / DIRECCION: DIRECCION: / NOM DIRECCION: / DRECCION: NOMBRE / ESEL? NOMBRE / DIRECCION: / NOMBRE: / DIRECCION: &ESEL? / MBRE: / ECCION: DIRECCIONES / DIRECCION: MBRE: / NOMBRE: NOMSRE / DIRECCION: DIRECCION: / SEL? DIRECCION: / NOMERE: / DIRECCION: / NOMBRE: / DIRECCION:",
+   "zona": "centro"
+  },
+  {
+   "desde": 92.0,
+   "hasta": 92.0,
+   "texto": "ACUSAN",
+   "zona": "abajo"
+  },
+  {
+   "desde": 92.5,
+   "hasta": 92.5,
+   "texto": "INOCENTES / A INOCENTES",
+   "zona": "centro"
+  },
+  {
+   "desde": 93.0,
+   "hasta": 93.5,
+   "texto": "INOCENTES / Y A ALGUNO",
+   "zona": "centro"
+  },
+  {
+   "desde": 94.0,
+   "hasta": 94.0,
+   "texto": "INOCENTES / EL ACOSO LE",
+   "zona": "centro"
+  },
+  {
+   "desde": 94.5,
+   "hasta": 94.5,
+   "texto": "INOCENTES / MUY CARO",
+   "zona": "centro"
+  },
+  {
+   "desde": 95.0,
+   "hasta": 95.0,
+   "texto": "DICIEMBRE / 21 / TRES SEMANAS",
+   "zona": "centro"
+  },
+  {
+   "desde": 95.5,
+   "hasta": 95.5,
+   "texto": "SEMANASSINDORMIR / DICIEMBRE / 27 / SIN DORMIR",
+   "zona": "centro"
+  },
+  {
+   "desde": 96.0,
+   "hasta": 96.0,
+   "texto": "SEMANASSINDORMIR / ENERO / Y NO TIENEN",
+   "zona": "centro"
+  },
+  {
+   "desde": 96.5,
+   "hasta": 96.5,
+   "texto": "SEMANASSIN DORMIR / ENERO / 10 / NADA",
+   "zona": "centro"
+  },
+  {
+   "desde": 97.0,
+   "hasta": 97.0,
+   "texto": "HASTA QUE",
+   "zona": "abajo"
+  },
+  {
+   "desde": 97.5,
+   "hasta": 97.5,
+   "texto": "GRUPO",
+   "zona": "abajo"
+  },
+  {
+   "desde": 98.0,
+   "hasta": 98.0,
+   "texto": "FINDT / Nuevomensaje / de:BeverlyKent·Oamigos / UN MENSAJE",
+   "zona": "centro"
+  },
+  {
+   "desde": 98.5,
+   "hasta": 98.5,
+   "texto": "FIND THEKITTENVACUUMER / Nuevomensaje / de:BeverlyKent·Oamigos / DE UN PERFIL",
+   "zona": "centro"
+  },
+  {
+   "desde": 99.0,
+   "hasta": 99.0,
+   "texto": "FIND THEKITTENVACUUMER / Nuevo mensaje / de:BeverlyKent·O amigos / QUE",
+   "zona": "centro"
+  },
+  {
+   "desde": 99.5,
+   "hasta": 99.5,
+   "texto": "FIND THEKITTEN VACUUMER / Nuevo mensaje / de:BeverlyKent·O amigos / NADIE CONOCE",
+   "zona": "centro"
+  },
+  {
+   "desde": 100.0,
+   "hasta": 100.0,
+   "texto": "Beverly Kent / SOLOUNACOSA",
+   "zona": "centro"
+  },
+  {
+   "desde": 100.5,
+   "hasta": 100.5,
+   "texto": "BeverlyKent / SOLO UNA COSA",
+   "zona": "centro"
+  },
+  {
+   "desde": 101.0,
+   "hasta": 101.0,
+   "texto": "Beverly Kent / El a / EL CBUSCAN",
+   "zona": "centro"
+  },
+  {
+   "desde": 101.5,
+   "hasta": 101.5,
+   "texto": "BeverlyKent / El que buscan se lla / ELQUEBUSCAN",
+   "zona": "centro"
+  },
+  {
+   "desde": 102.0,
+   "hasta": 102.0,
+   "texto": "BeverlyKent / El que buscan se llama / Luka / LUCAMAGNOTA",
+   "zona": "centro"
+  },
+  {
+   "desde": 102.5,
+   "hasta": 102.5,
+   "texto": "BeverlyKent / El que buscan se llama / Luka Magnotta / LUCAMAGNOTA",
+   "zona": "centro"
+  },
+  {
+   "desde": 103.0,
+   "hasta": 103.0,
+   "texto": "EQUIEN LO MAN / QUIéN MAND6 ESE",
+   "zona": "centro"
+  },
+  {
+   "desde": 103.5,
+   "hasta": 103.5,
+   "texto": "EQUIEn Lo MaNdo? / MENSAJE ES",
+   "zona": "centro"
+  },
+  {
+   "desde": 104.0,
+   "hasta": 104.0,
+   "texto": "EQUIEn Lo MaNdo? / UNO DE LOS",
+   "zona": "centro"
+  },
+  {
+   "desde": 104.5,
+   "hasta": 104.5,
+   "texto": "EQUIEn Lo MaNdo? / MISTERIOS",
+   "zona": "centro"
+  },
+  {
+   "desde": 105.0,
+   "hasta": 105.0,
+   "texto": "EQUIEN LO MANDO? / DE ESTA HISTORIA",
+   "zona": "centro"
+  },
+  {
+   "desde": 105.5,
+   "hasta": 105.5,
+   "texto": "GUARDAE / EQUIEN? / GUARDA",
+   "zona": "centro"
+  },
+  {
+   "desde": 106.0,
+   "hasta": 106.0,
+   "texto": "Google / ESEDETALLE",
+   "zona": "centro"
+  },
+  {
+   "desde": 106.5,
+   "hasta": 106.5,
+   "texto": "Google / Luka Magnottl / BUSCANELNOMBRE",
+   "zona": "centro"
+  },
+  {
+   "desde": 107.0,
+   "hasta": 107.0,
+   "texto": "Google / Luka Magnotta / EN GOOGLE",
+   "zona": "centro"
+  },
+  {
+   "desde": 107.5,
+   "hasta": 107.5,
+   "texto": "Google / Luka Magnotta / SALEN CIENTOS",
+   "zona": "centro"
+  },
+  {
+   "desde": 108.0,
+   "hasta": 108.0,
+   "texto": "Google / Luka Magnotta / DE FOTOS LUCA",
+   "zona": "centro"
+  },
+  {
+   "desde": 108.5,
+   "hasta": 108.5,
+   "texto": "3-0 / DEFOTOSLUCA",
+   "zona": "centro"
+  },
+  {
+   "desde": 109.0,
+   "hasta": 109.0,
+   "texto": "LUKA MAGNOTTA / EN SUS FOTOS / EN IMA PLAYA",
+   "zona": "centro"
+  },
+  {
+   "desde": 109.5,
+   "hasta": 109.5,
+   "texto": "LUCA EN UN",
+   "zona": "abajo"
+  },
+  {
+   "desde": 110.0,
+   "hasta": 110.0,
+   "texto": "AUTO",
+   "zona": "abajo"
+  },
+  {
+   "desde": 110.5,
+   "hasta": 110.5,
+   "texto": "DEPORTIVO LUCA",
+   "zona": "abajo"
+  },
+  {
+   "desde": 111.0,
+   "hasta": 111.0,
+   "texto": "DEPORTIVOLUCA",
+   "zona": "abajo"
+  },
+  {
+   "desde": 111.5,
+   "hasta": 111.5,
+   "texto": "BAJOLATORRE",
+   "zona": "abajo"
+  },
+  {
+   "desde": 112.0,
+   "hasta": 112.0,
+   "texto": "LUKAMAGNOTTA / Clubdefansoficial / 《El nuevo James Dean》 / PaGINAS DE FANS",
+   "zona": "centro"
+  },
+  {
+   "desde": 112.5,
+   "hasta": 112.5,
+   "texto": "LUKAMAGNOTTA / Club defansoficial / 《El nuevo JamesDean》 / PaGINAS DE FANS",
+   "zona": "centro"
+  },
+  {
+   "desde": 113.0,
+   "hasta": 113.0,
+   "texto": "LUKA MAGNOTTA / Club defansoficial / CELEB NEWS 24 / El modelo Luka / Magnotta, la nueva / 《Elnuevo. estrella / NOTICIAS",
+   "zona": "centro"
+  },
+  {
+   "desde": 113.5,
+   "hasta": 113.5,
+   "texto": "LUKA MAGNOTTA / Clubdefansoficial / CELEB NEWS 24 / El modelo Luka / Magnotta, la nueva / 《El nuevo J: estrella / QUE DICEN",
+   "zona": "centro"
+  },
+  {
+   "desde": 114.0,
+   "hasta": 114.0,
+   "texto": "LUKA MAGNOTTA / Club defansoficial / CELEB NEWS 24 / El modelo Luka / Magnotta, la nueva / 《El nuevo J: estrella / QUE ES MODELO",
+   "zona": "arriba"
+  },
+  {
+   "desde": 114.5,
+   "hasta": 114.5,
+   "texto": "LUKA MAGNOTTA / Club de fans oficial / CELEB NEWS 24 / El modelo Luka / STAR GOSSIPtrella Magnotta,la nueva / Luka sale con una / famosa? / QUE SALE",
+   "zona": "arriba"
+  },
+  {
+   "desde": 115.0,
+   "hasta": 115.0,
+   "texto": "LUKAMA Club defans oficial / CELEBNEWS24 / El modelo Luka / Magnotta, la nueva / estre / STAR GOSSIP / Luka sale con una / famosa? / CONFAMOSOS / PERO",
+   "zona": "centro"
+  },
+  {
+   "desde": 115.5,
+   "hasta": 115.5,
+   "texto": "LUKAMAGNOTTA Nuevo comentario: / Club de fansoficial / 《Luka esel chico / deCanada / αEl nuevo JamesDean / Publicar / CON FAMOSOS / PERO",
+   "zona": "centro"
+  },
+  {
+   "desde": 116.0,
+   "hasta": 116.0,
+   "texto": "Nuevo comentario: / de Canads / ALGO NO ENCAJA",
+   "zona": "centro"
+  },
+  {
+   "desde": 116.5,
+   "hasta": 116.5,
+   "texto": "ALGO NO ENCAJA",
+   "zona": "abajo"
+  },
+  {
+   "desde": 117.0,
+   "hasta": 117.0,
+   "texto": "CASI TODAS",
+   "zona": "abajo"
+  },
+  {
+   "desde": 117.5,
+   "hasta": 118.0,
+   "texto": "ESAS PaGINAS",
+   "zona": "abajo"
+  },
+  {
+   "desde": 118.5,
+   "hasta": 118.5,
+   "texto": "LAS HABiA HECHO",
+   "zona": "abajo"
+  },
+  {
+   "desde": 119.0,
+   "hasta": 119.0,
+   "texto": "EL MISMO / eL MISMO",
+   "zona": "centro"
+  },
+  {
+   "desde": 119.5,
+   "hasta": 119.5,
+   "texto": "MaS DE SETENTA",
+   "zona": "abajo"
+  },
+  {
+   "desde": 120.0,
+   "hasta": 120.0,
+   "texto": "VladimirR. Natia Dei Ganto / PERFILES FALSOS / MaS DE SETENTA",
+   "zona": "centro"
+  },
+  {
+   "desde": 120.5,
+   "hasta": 120.5,
+   "texto": "VladimirR. Mattia Del Santo Jimmy Angel Kirk / 267amigos 404amigos 541amigos 678amigos 815amigos / 66 / Luka Fan Club Justin Matt Santo / 326agu 46ag 600 amigos 737 amigos 874amigos / VladimirR. MattiaDel Santo Jimmy Angel Kirk / 385 amigos 522 amigos 659 amigos 796 amigos 33 amigos / L.Magnotta / 444 arrigo9 / PERFILESFALSOS",
+   "zona": "centro"
+  },
+  {
+   "desde": 121.0,
+   "hasta": 121.0,
+   "texto": "VladimirR. Mattia Del Santo Jimmy Angel Kirk / 541amigos 678 amigos 815amigos / 70 / PERFILESEALSO / L.Magnotta Rocco Luka Luka Fan Club Justin Matt Santo / 326 amigos 463 amigos 600 amigos 737 amigos 874 amigos / Vladimir R. Mattia Del Santo Jimmy Angel Kirk / 385 amigos 522 amigos 659 amigos 796 amigos 33 amigos / L.Magnotta Rocco Luka Luka Fan Club Justin Matt Santo / 444 amigos 581 amigos 718 amigos 855 amigos 92 amigos / Vladimir R. Mattia Del Santo Jimmy Angel Kirk / 503 amigos 640 amigos 777 amigos 14 amigos 151 amigos / L.Magnotta EN FACEBOOK Matt Santo / 562amigos 210amigos / Vladimir.R. KafiDN SarAe",
+   "zona": "centro"
+  },
+  {
+   "desde": 121.5,
+   "hasta": 121.5,
+   "texto": "L.Magnotta Rocco Luka LukaFan Club Justin Matt Santo / 208amigoi 345aigoi 482amigos 619amigon 756amigos / VladimirR. Mattia Del Santo Jimmy Angel Kirk / 267amigos 404 amigos 541amigos 678 amigos 815 amigos / L.Magnotta Rocco Luka Luka Fan Club Justin Matt Santo / 326 emigos 463 amigos 600 amigos 737 amigos 874 amigos / Vladimir R. Mattia Del Santo Jimmy Angel Kirk / 385 amigos 522 amigos 659 emigos 796 amigos 33 amigos / L.Magnotta Rocco Luka Luka Fan Club Justin Matt Santo / 444 amigos 581amigo4 718 amigos 855 amigos 92 amigos / Vladimir R. Mattia Del Santo Jimmy Angel Kirk / 503 amigos 640 amigos 777 amigos 14 amigos 151 aesigos / L.Magnotta Rocco Luka Luka Fan Club Justin Matt Santo / 562anigos 699aigos 836 amigos 73 amigos 210amigos / YUNASVEINTE / VladimirR. Mattia Del Santo Jimmy Angel Kirk / 621amigos 758amigos 895 amigos 132amigos 269 amigos / L.Magnotta RoccoLuka Luka Fan Club Justin Matt Santo",
+   "zona": "centro"
+  },
+  {
+   "desde": 122.0,
+   "hasta": 122.0,
+   "texto": "anovV. LMagnotta Rocco Luka LukaFan Club Justin Matt Santo LukaS / 200migot 345 migos 482amigos 619 amigos 756 amigos 893am / Rocco ttiaDel Santo Jimmy Angel Kirk Luka / anigos 404 amigos 541 amigos 678 amigos 815 amigo4 52 amig / AGINAS WEB / anovV. L.Magnotta Rocco Luka Luka Fan Club Justin Matt Santo LukaS / amigos 126 amigoi 463 ammigos 600 amigos 77 artigos 874 emigo 111 / Rocco Vladimir R. Mattia Del Santo Jimmy Angel Kirk Luka / amigos 305 amigo 522 emigos 659 amigos 796 amig94 33 amigos 170 ami / anovV. L Magnotta Rocco Luka Luka Fan Club Justin Matt Santo Luka S / amigos 444 amigo4 501 miges 718 amiges 655 smigos 92 emigos 229 ami / Rocco Vladimir R. Mattia Del Santo Jimmy Angel Kirk Luka / Lianigos 503 amigos 640 amigos 777 emigos 14 emigos 151 amigos 285 aml / anovV. L.Magnotta Rocco Luka Luka Fan Club Justin Matt Santo LukaS / emigoa 562amigo4 699 amig9 536 amigos 73 amigo9 210amigoa 147ani / PaGINASWEB / Rocco VladimirR. Mattia Del Santo Jimmy Angel Kirk Luka / emigos 621#migos 758amiges 095amipen 132amigos 209amigos 406a / MAGNOTTA agn CELEBNEWS24 STARGOSSIP LUKAMAGNOTTA tt S:CELEBNEWS24 / Elmodelo Luka 2Luka sale conuna Elmodelo Luka / Magnotta,la nueva famosa? Magnotta,lanueva / estrella estrella",
+   "zona": "centro"
+  },
+  {
+   "desde": 122.5,
+   "hasta": 122.5,
+   "texto": "Luka Rocco Vladimir R. Mattia Del Santo Jimmy Angel Kirk Luka M. / 149 miges 206nige / occoLuka Luka FanClub Justio Matt Santo Luka Star / 18 143emige 756mig / Luka Rocco ViadimirR. Mattia Del Santo Jimmy Angel Kirk LukaM. / angos 675 amigo / Romanov V. L Magnotta Rocco Luka Luka Fan Club Justin Matt Santo Luka Star / 18) eniges 326 aigos 600 aiget 737 amigps 874 amige4 / Luka Rocco Vladimir R. Mattia Del Santo Jimmy Angel Kirk Luka M. / 385 aipo 522.amip 659 amigo 796 amigo4 33 amigro 120 amige4 / RomanovV. LMagnotta Rocco Luka Luka Fan Club Justin Matt Santo Luka Stat / 464 ag 715 mgo+ e55 92 #mig 229 ge / Luka Rocco Vladimir R. Mattia Del Santo Jimmy Angel Kirk Luka M. / 366 oige 503 emigo 640 ±migo 777 amiges 14 eniges 151 amige 254 aniges / Romanov V. LMagnotte Rocco Luka Luka Fan Club Justin Matt Santo Luka Star / 425amigoe M2 sigi 699 amipee 836 amipe9 73 amipis 210 amip9s 307amipet / LukaRocco VladimirR. Mattia Del Sant TODAS / Angel Kirk LukaM. / 464angos 621amigos 755 amigou A06 emigos / LUKAMAGNOTTA CELEDNEWS24 STARGOSSP LUKAMAGNOTTA CELEBNEWS24 / Elmodelo Luka LLuka sale con una famosa? / Magnotta,la nueva Magnotta,la nueva / estrella estrella",
+   "zona": "centro"
+  },
+  {
+   "desde": 123.0,
+   "hasta": 123.0,
+   "texto": "Luka Rocco VladimirR. Mattia Del Santo Jimmy Angel Kirk Lala M / ga 20t aoigl / 20 Rocco Luka Lulka Fan Club Justin MattSanto Lulka Star / 2p 4miprt 756ig / Luka Rocco Viadimir R. Jimmy Angel Kirk Luka M. / 130aiget 287 erigi9 404 smig 678 aig 815 eeiget / Romanov V. LMagotta Rocco Luka Luka Fan Club Justin Matt Santo Luka Star / 60age / Luka Rocco Vladimir R. Mattia Del Sante Jimnty Angal Kirk Lulka M. / 248 arigos 3e5 smigot 522 amigpt 659 emigoa 7946 smigos 33 emigo4 170 anigp4 / Romanov V. L.Magnotta Rocco Luka Luka Fan Club Justin Matt Santo Luka Star / 307 amige4 444 smiget 5e1 amipet 718 eniget / Luka Rocco Vladimir R. Mattla Del Santo Jinmy Angal Kirk Luka M. / 164 xmipes 647 amepet 14 aniget 151 amigt 284 smiga / RomanevV. L. Magnotta Rocce Luka Luka Fan Club Justin Matt Santo Lska Star / 73wi / Luaka Rocco Viadimir R. Mattia Del Sante Angel Kirk LukaM. / 464 srigo PARA HABLAR BIEN 405 amigon / LUKAMAGNOTTA CELSNEWS24 STARGOSP LUKAMAGNOTTA SCELESNEWS24 / Elmodelo Luka LLuka sale conuns Elmodelo Luka / Magnotta,lanueva famosa? Magnotta,la nuevs / estrela estrella / STARGOSS LUKAMAGNOTTA CELEBNEWS 24 STARGOSSP LUKCAMAGN OTA / Luka se con una Emodelo Luka La salecon na / bosa?",
+   "zona": "centro"
+  },
+  {
+   "desde": 123.5,
+   "hasta": 123.5,
+   "texto": "LukaRocco VlainirR. Mattia Del Santo Jimry Angel LulaM. / 20 / Rocco Luka Lulka Fan Club Justin Matt Santo Loka Star / 345 m 413 aniper 756 ps / Lcka Rocco VladimirR. Mattie Det Sante Jimemry Angel LuaM. / 404 e*ig* / Remanov V. L. Magsette Recece Luka Luka Fan Club Jantin Matt Sante Lula Star / 32% anapot 600 amsiget / Luaa Rocco Viadimr R. Mattia Del Santo Jimmry Angel Krk Luka M. / 659 rmiget 3) emijp (29 emigo* / Romanov V. L Magnotta Rocco Luka Lulka Fan Club Jastin Matt Santo Lulka Star / 464 anigot 151 anipet 229 anign / Luta Rocco Vladinmtir R. Mattis Del Santo Jimmy Angel Kirk Luka M. / 166 eni sc) migrt 777 asig ISt amiget / RomanovV. L.Mapnotta Rocco Luka Jastin Matt Santo Lulka Star / 425 a $06 swmigea no eap* / LukaRocco ViadnrR. Mattia Del Sante Jimry Angul Krk LukaM. / DELUCAMAGNATA / CELIRNEWS14 CULNEWS2A / Elmodelo Luka Laka sale con una Emodelo Lula / Megnotta,laniceva Magnotla,lanuevs / estrela estrela / FTARCO CELEB NEWS 24 STAGO LUKAMA NOTTA / Lua sale conuna modelo Lua Lulasaieconuna / famosa? Magnotta,lanueva / estrela",
+   "zona": "centro"
+  },
+  {
+   "desde": 124.0,
+   "hasta": 124.0,
+   "texto": "Jimery Angel Kirk LukaM. / 421 560 m / 20 / Rocco Luka Luka Fan Club Justin Matt Santo Leka Star / 34t enigea / GINAS W / Lulka Recce Vladimir R. Mattia Del Sante Simmy Angel Kirk Luka M. / L.Magnotta Rocco Luka Lilka Fan Club Justin Matt Santo Luaka Star / 32s emiptt 717 ame 074 em9 l eviges / Luka Rocco Vladimir R. Jimmy Aegel Kik Luka M. / 10 agr 522 emip* 619 mga 79 snigoa 30 enipit / L.Megnotta Rocco Luka Lulka Fan Club Jnstin Matt Santo Leka Ster / 444 arige 7I ip 845 amip 229 p / Luka Rocco Vladimir R. Jimey Angel Kirk LukaM. / hco a** 640 +*g*4 / anv V. L.Magnott Rocco Luka Luka Fan Club Astin Matt Santo Ludka Star / 72 g / LukaRocce Vladimir R. Mattia Det Santo Jimmy Angel Kirk LukaM. / 718 enipn e5 srig 132 emipe 2 aniges 109 / DELUCAMAGNATA / CELESNEWS24 SCELNEWS24 / Elmodelo Luka Elmodelo Luka / Magnotta,lanea Magnotta,lanueva / estrella estrells / STARCO STARCOSSP UKAMAGNOTTA / Ulnodelo Luka Lua sie con / Mapnotta.la nueva estrela",
+   "zona": "centro"
+  },
+  {
+   "desde": 124.5,
+   "hasta": 124.5,
+   "texto": "Archivo Editar lmagen Capa / MUCHAS FOTOS",
+   "zona": "centro"
+  },
+  {
+   "desde": 125.0,
+   "hasta": 125.0,
+   "texto": "ArchivoEditarImagen Capa / MON / ERAN MONTAJES",
+   "zona": "centro"
+  },
+  {
+   "desde": 125.5,
+   "hasta": 125.5,
+   "texto": "Archivo Editar Imagen Capa / MONTAJES / ERAN MONTAJES",
+   "zona": "arriba"
+  },
+  {
+   "desde": 126.0,
+   "hasta": 126.0,
+   "texto": "ArchivoEditarImagen Capa / MONTAJES / EN CIUDADES",
+   "zona": "arriba"
+  },
+  {
+   "desde": 126.5,
+   "hasta": 126.5,
+   "texto": "ArchivoEditarImagen Capa / MONTAJES / DONDE NUNCA",
+   "zona": "arriba"
+  },
+  {
+   "desde": 127.0,
+   "hasta": 127.0,
+   "texto": "ArchivoEditarImagen Capa / MONTAJES / HABiA ESTADO",
+   "zona": "arriba"
+  },
+  {
+   "desde": 127.5,
+   "hasta": 127.5,
+   "texto": "EN REALIDAD",
+   "zona": "abajo"
+  },
+  {
+   "desde": 128.0,
+   "hasta": 128.0,
+   "texto": "SELLAMABA",
+   "zona": "abajo"
+  },
+  {
+   "desde": 128.5,
+   "hasta": 128.5,
+   "texto": "ERICNEWMAN / ERICNEWMAN",
+   "zona": "centro"
+  },
+  {
+   "desde": 129.0,
+   "hasta": 129.0,
+   "texto": "ERICNEWMAN / HABIA NACIDO",
+   "zona": "centro"
+  },
+  {
+   "desde": 129.5,
+   "hasta": 129.5,
+   "texto": "TORO / EN TORONTO",
+   "zona": "centro"
+  },
+  {
+   "desde": 130.0,
+   "hasta": 130.0,
+   "texto": "TORONTO,CANADA / EN CANADa",
+   "zona": "centro"
+  },
+  {
+   "desde": 130.5,
+   "hasta": 130.5,
+   "texto": "PROVINCIADEONTARIO / CAMBIO DENOMBRE / NOMBREACTUAL / Eric Clinton Kirk Newman / NUEVONOMBRE / ENCANADa",
+   "zona": "centro"
+  },
+  {
+   "desde": 131.0,
+   "hasta": 131.0,
+   "texto": "5846 / CAMBIO DEPNCYMBRDEONTARIO / CAMBIODENOMBRE / NOMBREACTUAL / vman / NUEVONOMBRE / SECAMBI6EL",
+   "zona": "centro"
+  },
+  {
+   "desde": 131.5,
+   "hasta": 131.5,
+   "texto": "2006 / PROVINCIA DE ONTARIO / CAMBIO DE CAMBIODE NOMBRE / NOMBRE ACTUAL / NUEVO NOMBRE / Luka Rocc / SE CAMBIEL",
+   "zona": "centro"
+  },
+  {
+   "desde": 132.0,
+   "hasta": 132.5,
+   "texto": "CASTING:CHICO DEPORTADA / HABiA INTENTADO",
+   "zona": "centro"
+  },
+  {
+   "desde": 133.0,
+   "hasta": 133.0,
+   "texto": "CASTING:CHICO DEPORTADA / DE TODAS",
+   "zona": "centro"
+  },
+  {
+   "desde": 133.5,
+   "hasta": 133.5,
+   "texto": "CASTING:CHICO DE PORTADA / LAS FORMAS",
+   "zona": "centro"
+  },
+  {
+   "desde": 134.0,
+   "hasta": 134.0,
+   "texto": "CASTING:CHICO DEPORTADA / LAS FORMAS",
+   "zona": "centro"
+  },
+  {
+   "desde": 134.5,
+   "hasta": 134.5,
+   "texto": "CASTING:CHICO DEPORTADA / DE TELEVISION",
+   "zona": "centro"
+  },
+  {
+   "desde": 135.0,
+   "hasta": 135.0,
+   "texto": "CASTING:CHICO DE PORTADA / DE TELEVISION",
+   "zona": "centro"
+  },
+  {
+   "desde": 135.5,
+   "hasta": 135.5,
+   "texto": "CIRUGIA PERFECTA / EN UN PROGRAMA",
+   "zona": "centro"
+  },
+  {
+   "desde": 136.0,
+   "hasta": 136.5,
+   "texto": "CIRUGIA PERFECTA / DE CIRUGiAS",
+   "zona": "centro"
+  },
+  {
+   "desde": 137.0,
+   "hasta": 137.0,
+   "texto": "NO / NO SELECCIONADO / NO LO ELIGIERON",
+   "zona": "centro"
+  },
+  {
+   "desde": 137.5,
+   "hasta": 137.5,
+   "texto": "FORO·CHISMES / ASi QUE",
+   "zona": "centro"
+  },
+  {
+   "desde": 138.0,
+   "hasta": 138.0,
+   "texto": "FORO·CHISMES / INVENT6 UN",
+   "zona": "centro"
+  },
+  {
+   "desde": 138.5,
+   "hasta": 138.5,
+   "texto": "FORO·CHISMES / UN ESCANDALO / INVEN / ESCaNDALO",
+   "zona": "arriba"
+  },
+  {
+   "desde": 139.0,
+   "hasta": 139.0,
+   "texto": "FORO·CHISMES / UN ESCANDALO / INVENTADO / Anonimo / Esverdad queLuka sale con ella? / Anonimo / ;Dicenquesonnovios! / Anonimo / Luka Magnotta y la asesina... / HIZO CORRER",
+   "zona": "centro"
+  },
+  {
+   "desde": 139.5,
+   "hasta": 139.5,
+   "texto": "FORO·CHISMES / UN ESCANDALO / INVENTADO / Anonimo / Esverdad queLuka sale con ella? / Anonimo / ;Dicen que son novios! / Anonimo / Luka Magnotta y la asesina... / Anonimo / CQUe?? / Anonimo / Lo vienotro foro / EL RUMORDE / Esto es un esc",
+   "zona": "centro"
+  },
+  {
+   "desde": 140.0,
+   "hasta": 140.0,
+   "texto": "FORO·CHISMES / UN ESCANDALO / INVENTADO / Anonimo / Esverdad queLuka salecon ella? / Anonimo / ;Dicen que son novios! / Anonimo / Luka Magnotta y la asesina... / Anonimo / CEQUe?? / Anonimo / Lo vien otro foro / Anoni QUEERANOVIO / Esto / Anonimo / Alguien tiene fotos? / Anonimo / Pobre chico,lo estan arruinando",
+   "zona": "centro"
+  },
+  {
+   "desde": 140.5,
+   "hasta": 140.5,
+   "texto": "FORO·CHISMES / UN ESCANDALO / INVENTADO / Anonimo / Es verdad queLuka sale conella? / Anonimo / ;Dicenquesonnovios! / Anonimo / Luka Magnotta y la asesina... / Anonimo / CEQUe?? / Anonimo / Lo vienotroforo / Anon DEUNAASESINA / Esto / Anonimo / Alguien tiene fotos? / Anonimo / Pobre chico, lo estan arruinando / Anonimo",
+   "zona": "centro"
+  },
+  {
+   "desde": 141.0,
+   "hasta": 141.0,
+   "texto": "FORO·CHISMES / UN ESCANDALO / INVENTADO / Anonimo / Es verdad queLuka sale conella? / Anonimo / ;Dicenquesonnovios! / Anonimo / Luka Magnotta y la asesina... / Anonimo / CEQUE?? / Anonimo / Lovien otroforo / Anonimo FAMOSA / Estoesun esca / Anonimo / Alguien tiene fotos? / Anonimo / Pobre chico, lo estan arruinando / Anonimo",
+   "zona": "centro"
+  },
+  {
+   "desde": 141.5,
+   "hasta": 141.5,
+   "texto": "FORO·CHISMES / UN ESCANDALO / INVENTADO / Anonimo / Esverdad queLuka saleconella? / Anonimo / ;Dicenquesonnovios! / Anonimo / Luka Magnotta y la asesina... / Anonimo / CEQUE?? / Anonimo / Lo vienotro foro / Anonimo DE.CANADa / Estoes / Anonimo / Alguien tiene fotos? / Anonimo / Pobre chico,lo estan arruinando / Anonimo",
+   "zona": "centro"
+  },
+  {
+   "desde": 142.0,
+   "hasta": 142.0,
+   "texto": "AL PERI6DICO",
+   "zona": "abajo"
+  },
+  {
+   "desde": 142.5,
+   "hasta": 142.5,
+   "texto": "THE DAILY / TORONTO·SEPTIEMBREDE2007 / 《ELRUMOR ME ESTA / ARRUINANDOLA VIDA> / Unjovenmodeloniegalosrumores / NEGARLO",
+   "zona": "centro"
+  },
+  {
+   "desde": 143.0,
+   "hasta": 143.5,
+   "texto": "THEDAILY / TORONTO·SEPTIEMBREDE2007 / 《ELRUMOR ME ESTA / ARRUINANDOLAVIDA》 / Unjovenmodeloniegalosrumores / ASi CONSIGUI6 SU",
+   "zona": "centro"
+  },
+  {
+   "desde": 144.0,
+   "hasta": 144.0,
+   "texto": "SU PRIMERA NOTIC / THE DAILY / TORONTO·SEPTIEMBREDE2007 / 《ELRUMOR MEESTA / ARRUINANDOLAVIDA> / Unjoven modeloniega losrumores / PRIMERA NOTICIA",
+   "zona": "centro"
+  },
+  {
+   "desde": 144.5,
+   "hasta": 144.5,
+   "texto": "SU PRIMERA NOTICIA / THE DAILY / 《ELRUMORME ESTA TORONTO·SEPTIEMBREDE2007 / ARRUINANDOLAVIDA> Unjovenmodeloniega losrumores / DEVERDAD",
+   "zona": "centro"
+  },
+  {
+   "desde": 145.0,
+   "hasta": 145.0,
+   "texto": "Deanna·Las Vegas / DIANA / John·Los Angeles",
+   "zona": "abajo"
+  },
+  {
+   "desde": 145.5,
+   "hasta": 145.5,
+   "texto": "Deanna·Las Vegas / LO ENTIENDEN / John·Los Angeles",
+   "zona": "abajo"
+  },
+  {
+   "desde": 146.0,
+   "hasta": 146.0,
+   "texto": "Deanna·Las Vegas / DE GOLPELUCA / John·Los Angeles",
+   "zona": "abajo"
+  },
+  {
+   "desde": 146.5,
+   "hasta": 146.5,
+   "texto": "Deanna·LasVegas / DE GOLPELUCA / John·LosAngeles",
+   "zona": "abajo"
+  },
+  {
+   "desde": 147.0,
+   "hasta": 147.0,
+   "texto": "Deanna·LasVegas / NO QUERIA / John·LosAngeles",
+   "zona": "abajo"
+  },
+  {
+   "desde": 147.5,
+   "hasta": 147.5,
+   "texto": "Deanna·LasVegas / ESCONDERSE / John·LosAngeles",
+   "zona": "abajo"
+  },
+  {
+   "desde": 148.0,
+   "hasta": 148.0,
+   "texto": "Luka Magnotta / QUERIA QUE / Luka Magnotta / HABL Luka Magnotta / Luka Magnotta / Luka Magnotta / Luka Magnotta / Luka Magnotta / Luka Magnotta / Deanna·Las Vegas Luka Maonotte / Luka Magnotta / Luka Magnotta / QUERiA QUE / Luka Magnotta / Luka Magnotta / John·Los Angeles",
+   "zona": "centro"
+  },
+  {
+   "desde": 148.5,
+   "hasta": 148.5,
+   "texto": "Luka Magnotta / Luka Magnotta agnotta / QUERIA QUE / Luka Magnotta Luka Magnotta / HABLARANDEEL / uka Magnotta / Luka Magnotta / Luka Magnotta / Luka Magnotta / Luka Magnotta / Luka Magnotta / Deanna·Las Vegas Luka Magnotta / Luka Magnotta / Luka Magnotta / Luka Magnotta / Luka Magnotta / TODOELMUNDO / Luka Magnotta Luka Magnotta / Luka Magnotta / Luka Magnotta / Luka Magnotta / John·LosAngeles",
+   "zona": "centro"
+  },
+  {
+   "desde": 149.0,
+   "hasta": 149.0,
+   "texto": "Luka Magnotta / Luka Magnotta agnotta / QUERIA QUE / Luka Magnotta Luka Magnotta / HABLARANDEEL / uka Magnotta / Luka Magnotta / Luka Magnotta / Luka Magnotta / Luka Magnotta / Luka Magnotta / Deanna·Las Vegas Luka Magnotta / Luka Magnotta / Luka Magnotta / Luka Magnotta / Luka Magnotta / Luka Magnotta / HABLARA DE éL / Luka Magnotta Luka Magnotta / Luka Magnotta / Luka Magnotta / Luka Magnotta / Luka Magnotta / John·LosAngeles Luka Magnotta",
+   "zona": "centro"
+  },
+  {
+   "desde": 149.5,
+   "hasta": 149.5,
+   "texto": "LO MAS COMENTADO / Y NO HAY / lun mar mie jue vie sab dom",
+   "zona": "centro"
+  },
+  {
+   "desde": 150.0,
+   "hasta": 150.0,
+   "texto": "LO MAS COMENTADO / QUE HAGA HABLAR / lun mar mie jue vie sab dom",
+   "zona": "centro"
+  },
+  {
+   "desde": 150.5,
+   "hasta": 151.0,
+   "texto": "LO MAS COMENTADO / MaS A INTERNET / lun mar mie jue vie sab dom",
+   "zona": "centro"
+  },
+  {
+   "desde": 151.5,
+   "hasta": 151.5,
+   "texto": "LO MAS COMENTADO / QUE METERSE / lun mar mie jue vie sab dom",
+   "zona": "centro"
+  },
+  {
+   "desde": 152.0,
+   "hasta": 152.0,
+   "texto": "CON LOS GATOS / lun mar mie jue vie sab dom",
+   "zona": "abajo"
+  },
+  {
+   "desde": 152.5,
+   "hasta": 152.5,
+   "texto": "ENTRE / True Faith",
+   "zona": "abajo"
+  },
+  {
+   "desde": 153.0,
+   "hasta": 153.0,
+   "texto": "TANTOS VIDEOS / True Faith",
+   "zona": "abajo"
+  },
+  {
+   "desde": 153.5,
+   "hasta": 153.5,
+   "texto": "0-0 / HAYUNDETALLE / True Faith",
+   "zona": "abajo"
+  },
+  {
+   "desde": 154.0,
+   "hasta": 154.0,
+   "texto": "QUESEREPITE",
+   "zona": "abajo"
+  },
+  {
+   "desde": 154.5,
+   "hasta": 154.5,
+   "texto": "QUESEREPITE / True Faith",
+   "zona": "abajo"
+  },
+  {
+   "desde": 155.0,
+   "hasta": 155.0,
+   "texto": "SIEMPRE SUENA / True Faith",
+   "zona": "abajo"
+  },
+  {
+   "desde": 155.5,
+   "hasta": 155.5,
+   "texto": "LA MISMA CANCION / True Faith",
+   "zona": "abajo"
+  },
+  {
+   "desde": 156.0,
+   "hasta": 156.0,
+   "texto": "LA MISMA CANCION / True Faith / NewOrder",
+   "zona": "abajo"
+  },
+  {
+   "desde": 156.5,
+   "hasta": 157.0,
+   "texto": "TRUE FACE / True Faith / New Order",
+   "zona": "abajo"
+  },
+  {
+   "desde": 157.5,
+   "hasta": 157.5,
+   "texto": "THE NEW ORDER / True Faith / NewOrder",
+   "zona": "abajo"
+  },
+  {
+   "desde": 158.0,
+   "hasta": 158.0,
+   "texto": "RECUERD / TRUEFAITH NEWORDER / RECUERDA",
+   "zona": "centro"
+  },
+  {
+   "desde": 158.5,
+   "hasta": 158.5,
+   "texto": "RECUERDAESTA / CANCION / JEFAITH / ESA CANCION",
+   "zona": "centro"
+  },
+  {
+   "desde": 159.0,
+   "hasta": 159.0,
+   "texto": "RECUERDAESTA / CANCION / TRUEFAITH NEWORDER / VOLVERa AHORA",
+   "zona": "centro"
+  },
+  {
+   "desde": 159.5,
+   "hasta": 159.5,
+   "texto": "VOLVERa AHORA",
+   "zona": "abajo"
+  },
+  {
+   "desde": 160.0,
+   "hasta": 160.0,
+   "texto": "TIENEN UN NOMBRE",
+   "zona": "abajo"
+  },
+  {
+   "desde": 160.5,
+   "hasta": 160.5,
+   "texto": "UNA CARA",
+   "zona": "abajo"
+  },
+  {
+   "desde": 161.0,
+   "hasta": 161.0,
+   "texto": "LES FALTA LO",
+   "zona": "abajo"
+  },
+  {
+   "desde": 161.5,
+   "hasta": 161.5,
+   "texto": "Mas",
+   "zona": "abajo"
+  },
+  {
+   "desde": 162.0,
+   "hasta": 162.0,
+   "texto": "DIFiCIL SABER",
+   "zona": "abajo"
+  },
+  {
+   "desde": 162.5,
+   "hasta": 162.5,
+   "texto": "DONDE",
+   "zona": "abajo"
+  },
+  {
+   "desde": 163.0,
+   "hasta": 163.0,
+   "texto": "ESTaY ENTONCES",
+   "zona": "abajo"
+  },
+  {
+   "desde": 163.5,
+   "hasta": 163.5,
+   "texto": "PETRO. / CANADA / ESTa Y ENTONCES",
+   "zona": "centro"
+  },
+  {
+   "desde": 164.0,
+   "hasta": 164.0,
+   "texto": "PETRO- / CANADA / APARECE UNA FOTO",
+   "zona": "centro"
+  },
+  {
+   "desde": 164.5,
+   "hasta": 165.0,
+   "texto": "PETRO. / CANADA / DISTINTA LUCA",
+   "zona": "centro"
+  },
+  {
+   "desde": 165.5,
+   "hasta": 165.5,
+   "texto": "PETRO. / CANADA / EN UN BALCON",
+   "zona": "centro"
+  },
+  {
+   "desde": 166.0,
+   "hasta": 166.0,
+   "texto": "PETRO- / CANADA / Y DETR&S",
+   "zona": "centro"
+  },
+  {
+   "desde": 166.5,
+   "hasta": 166.5,
+   "texto": "PETRO- / CANADA / DETRaS",
+   "zona": "centro"
+  },
+  {
+   "desde": 167.0,
+   "hasta": 167.0,
+   "texto": "PETRO- / CANADA / UNA GASOLINERA",
+   "zona": "centro"
+  },
+  {
+   "desde": 167.5,
+   "hasta": 167.5,
+   "texto": "PETRO- / CANADA / PETROCANADA",
+   "zona": "centro"
+  },
+  {
+   "desde": 168.0,
+   "hasta": 168.0,
+   "texto": "HAY MaS DE",
+   "zona": "abajo"
+  },
+  {
+   "desde": 168.5,
+   "hasta": 168.5,
+   "texto": "82 / QUINIENTAS",
+   "zona": "centro"
+  },
+  {
+   "desde": 169.0,
+   "hasta": 169.0,
+   "texto": "1.494 / GASOLINERAS EN CANADA / EN TODO",
+   "zona": "centro"
+  },
+  {
+   "desde": 169.5,
+   "hasta": 169.5,
+   "texto": "1,500 / GASOLINERAS EN CANADA / CANADa PERO",
+   "zona": "centro"
+  },
+  {
+   "desde": 170.0,
+   "hasta": 170.0,
+   "texto": "Propiedades de la foto / Archivo / IMG_2047.JPG / TORONTO / LOSDATOS",
+   "zona": "centro"
+  },
+  {
+   "desde": 170.5,
+   "hasta": 170.5,
+   "texto": "Propiedades de la foto / Archivo / IMG_2047.JPG / Camara / CanonPowerShot / Fecha / 2008 / TORONTO / ESCONDIDOS",
+   "zona": "centro"
+  },
+  {
+   "desde": 171.0,
+   "hasta": 171.0,
+   "texto": "Propiedades de la foto / Archivo / IMG_2047.JPG / Camara / CanonPowerShot / Fecha / 2008 / Latitud / 43.62°N / Longitud / 79.51°0 / TORONTO / DESUSFOTOS",
+   "zona": "centro"
+  },
+  {
+   "desde": 171.5,
+   "hasta": 171.5,
+   "texto": "Propiedades de la foto / Archivo / IMG_2047.JPG / Camara / CanonPowerShot / Fecha / 2008 / Latitud / 43.62°N / Longitud / 79.51°0 / TO ONTO / A TORONTOY",
+   "zona": "centro"
+  },
+  {
+   "desde": 172.0,
+   "hasta": 172.0,
+   "texto": "Propiedades de la foto / Archivo / IMG_2047.JPG / Camara / CanonPowerShot / Fecha / 2008 / Latitud / 43.62°N / Longitud / 79.51°0 / ONTO / ATORONTOY",
+   "zona": "centro"
+  },
+  {
+   "desde": 172.5,
+   "hasta": 172.5,
+   "texto": "CELEBNEWS24 / Luka Magnotta: / 《los fotografos / me persiguen> / ...me esperan afuera de mi / departamento en Etobicoke.. / SUS",
+   "zona": "centro"
+  },
+  {
+   "desde": 173.0,
+   "hasta": 173.0,
+   "texto": "CELEBNEWS24 / Luka Magnotta: / 《los fotografos / me persiguen> / ...me esperan afuera de mi / departamento en Etobicoke..",
+   "zona": "centro"
+  },
+  {
+   "desde": 173.5,
+   "hasta": 173.5,
+   "texto": "CELEBNEWS24 / Luka Magnotta: / 《los fotografos / me persiguen> / ...me esperan afuera de mi / departamento en Etobicoke.. / HABLADE",
+   "zona": "centro"
+  },
+  {
+   "desde": 174.0,
+   "hasta": 174.0,
+   "texto": "CELEBNEWS24 / Luka Magnotta: / 《los fotografos / me persiguen> / ...me esperan afuera de mi / departamento en Etobicoke... / SUDEPARTAMENTO",
+   "zona": "centro"
+  },
+  {
+   "desde": 174.5,
+   "hasta": 174.5,
+   "texto": "CELEBNEWS24 / Luka Magnotta: / 《los fotografos / me persiguen> / ...me esperan afuera de mi / departamento en Etobicoke.. / ENETOBICOKE",
+   "zona": "centro"
+  },
+  {
+   "desde": 175.0,
+   "hasta": 175.0,
+   "texto": "CELEBNEWS24 / Luka Magnotta: / 《los fotografos / me persiguen> / ...me esperan afuera de mi / departamento en Etobicoke.. / UNBARRIO",
+   "zona": "centro"
+  },
+  {
+   "desde": 175.5,
+   "hasta": 175.5,
+   "texto": "CELEBNEWS24 / Luka Magnotta: / 《los fotografos / me persiguen> / ...me esperan afuera de mi / departamento en Etobicoke.. / DETORONTO",
+   "zona": "centro"
+  },
+  {
+   "desde": 176.0,
+   "hasta": 176.0,
+   "texto": "ETOBICOKE / EN ESEBARRIO",
+   "zona": "centro"
+  },
+  {
+   "desde": 176.5,
+   "hasta": 176.5,
+   "texto": "ETOBICOKE / HAYSOLONUEVE",
+   "zona": "centro"
+  },
+  {
+   "desde": 177.0,
+   "hasta": 177.0,
+   "texto": "ETOBICOKE / ENET COKE / GASOLINERAS",
+   "zona": "centro"
+  },
+  {
+   "desde": 177.5,
+   "hasta": 177.5,
+   "texto": "FTORICOKE / EN ETOBTCOKE / DE ESAMARCA",
+   "zona": "centro"
+  },
+  {
+   "desde": 178.0,
+   "hasta": 178.0,
+   "texto": "ETOBICOKE / DEESAMARCA",
+   "zona": "centro"
+  },
+  {
+   "desde": 178.5,
+   "hasta": 178.5,
+   "texto": "LAS RECORRE UNA / Gasolinera 1 de9",
+   "zona": "abajo"
+  },
+  {
+   "desde": 179.0,
+   "hasta": 179.0,
+   "texto": "LAS RECORRE UNA / Gasolinera 2 de9",
+   "zona": "abajo"
+  },
+  {
+   "desde": 179.5,
+   "hasta": 179.5,
+   "texto": "PATRO- / EN GOOGLE / Gasolinera 2de9",
+   "zona": "abajo"
+  },
+  {
+   "desde": 180.0,
+   "hasta": 180.0,
+   "texto": "PETRO- / STREETVIEW / Gasolinera 3de9",
+   "zona": "abajo"
+  },
+  {
+   "desde": 180.5,
+   "hasta": 180.5,
+   "texto": "EN LA / Gasolinera3 de9",
+   "zona": "abajo"
+  },
+  {
+   "desde": 181.0,
+   "hasta": 181.0,
+   "texto": "CUARTA / Gasolinera 4 de 9",
+   "zona": "abajo"
+  },
+  {
+   "desde": 181.5,
+   "hasta": 181.5,
+   "texto": "AHi ESTa EL / Gasolinera 4de9",
+   "zona": "abajo"
+  },
+  {
+   "desde": 182.0,
+   "hasta": 182.0,
+   "texto": "MISMO EDIFICIO / Gasolinera 4de9",
+   "zona": "abajo"
+  },
+  {
+   "desde": 182.5,
+   "hasta": 182.5,
+   "texto": "EL MISMO / BALCON / MISMO EDIFICIO / Gasolinera 4 de9",
+   "zona": "centro"
+  },
+  {
+   "desde": 183.0,
+   "hasta": 183.0,
+   "texto": "ELMISMO / BALCON / ELMISMOBALCON / Gasolinera 4 de9",
+   "zona": "centro"
+  },
+  {
+   "desde": 183.5,
+   "hasta": 183.5,
+   "texto": "CON TODO ESO / Gasolinera 4de9",
+   "zona": "abajo"
+  },
+  {
+   "desde": 184.0,
+   "hasta": 184.0,
+   "texto": "CON-TODO ESO",
+   "zona": "abajo"
+  },
+  {
+   "desde": 184.5,
+   "hasta": 184.5,
+   "texto": "EXPEDIENTE / LUKA MAGNOTTA / Videos·fotos·ubicacion / ARMANUN",
+   "zona": "centro"
+  },
+  {
+   "desde": 185.0,
+   "hasta": 185.0,
+   "texto": "EXPEDIENTE / LUKA MAGNOTTA / Videos·fotos·ubicacion / EXPEDIENTE",
+   "zona": "centro"
+  },
+  {
+   "desde": 185.5,
+   "hasta": 185.5,
+   "texto": "Y La policiA",
+   "zona": "abajo"
+  },
+  {
+   "desde": 186.0,
+   "hasta": 186.0,
+   "texto": "DE TORONTO",
+   "zona": "abajo"
+  },
+  {
+   "desde": 186.5,
+   "hasta": 186.5,
+   "texto": "VA AL EDIFICIO",
+   "zona": "abajo"
+  },
+  {
+   "desde": 187.0,
+   "hasta": 187.0,
+   "texto": "PERO LUCA",
+   "zona": "abajo"
+  },
+  {
+   "desde": 187.5,
+   "hasta": 187.5,
+   "texto": "YA NO VIVE",
+   "zona": "abajo"
+  },
+  {
+   "desde": 188.0,
+   "hasta": 188.0,
+   "texto": "SE / AHi SE HABiA",
+   "zona": "centro"
+  },
+  {
+   "desde": 188.5,
+   "hasta": 188.5,
+   "texto": "SE HABIA IDO / DOS AKOSANTES",
+   "zona": "centro"
+  },
+  {
+   "desde": 189.0,
+   "hasta": 189.0,
+   "texto": "SE HABIA IDO / DOSAnOSANTES",
+   "zona": "centro"
+  },
+  {
+   "desde": 189.5,
+   "hasta": 189.5,
+   "texto": "SIND / SIN DEJAR",
+   "zona": "centro"
+  },
+  {
+   "desde": 190.0,
+   "hasta": 190.0,
+   "texto": "SIN DEJAR DIRECCION / DIRECCION",
+   "zona": "centro"
+  },
+  {
+   "desde": 190.5,
+   "hasta": 190.5,
+   "texto": "ELRASTRO",
+   "zona": "abajo"
+  },
+  {
+   "desde": 191.0,
+   "hasta": 191.0,
+   "texto": "SE ENFRiA",
+   "zona": "abajo"
+  },
+  {
+   "desde": 191.5,
+   "hasta": 192.0,
+   "texto": "SE APAGA",
+   "zona": "abajo"
+  },
+  {
+   "desde": 192.5,
+   "hasta": 192.5,
+   "texto": "PASAN ONCE",
+   "zona": "abajo"
+  },
+  {
+   "desde": 193.0,
+   "hasta": 193.0,
+   "texto": "MESES / MESES HASTA QUE",
+   "zona": "centro"
+  },
+  {
+   "desde": 193.5,
+   "hasta": 193.5,
+   "texto": "MESES HASTA QUE",
+   "zona": "abajo"
+  },
+  {
+   "desde": 194.0,
+   "hasta": 194.0,
+   "texto": "2888 / DICIEMBRE / CONTENIDOVIOLENTO / CONTENIDO VIOLENTO / EN DICIEMBRE",
+   "zona": "centro"
+  },
+  {
+   "desde": 194.5,
+   "hasta": 194.5,
+   "texto": "2011 / DICIEMBRE / CONTENIDOVIOLENTO / CONTENIDOVIOLENTO / DE DOS MIL",
+   "zona": "centro"
+  },
+  {
+   "desde": 195.0,
+   "hasta": 195.0,
+   "texto": "2011 / DICIEMBRE / CONTENIDOVIOLENTO / CONTENIDOVIOLENTO / APARECEN",
+   "zona": "centro"
+  },
+  {
+   "desde": 195.5,
+   "hasta": 195.5,
+   "texto": "2011 / DICIEMBRE / CONTENIDOVIOLENTO / CONTENIDOVIOLENTO / DOS VIDEOS",
+   "zona": "centro"
+  },
+  {
+   "desde": 196.0,
+   "hasta": 196.0,
+   "texto": "2011 / DICIEMBRE / CONTENIDOVIOLENTO / CONTENIDOVIOLENTO / NUEVOS",
+   "zona": "centro"
+  },
+  {
+   "desde": 196.5,
+   "hasta": 197.0,
+   "texto": "2011 / DICIEMBRE / CONTENIDOVIOLENTO / CONTENIDOVIOLENTO / TODAViA PEORES",
+   "zona": "centro"
+  },
+  {
+   "desde": 197.5,
+   "hasta": 198.0,
+   "texto": "OTRO GATITO",
+   "zona": "abajo"
+  },
+  {
+   "desde": 198.5,
+   "hasta": 198.5,
+   "texto": "UNA BAnERA",
+   "zona": "abajo"
+  },
+  {
+   "desde": 199.0,
+   "hasta": 199.0,
+   "texto": "UNA SERPIENTE",
+   "zona": "abajo"
+  },
+  {
+   "desde": 199.5,
+   "hasta": 199.5,
+   "texto": "PITON ESTA VEZ",
+   "zona": "abajo"
+  },
+  {
+   "desde": 200.0,
+   "hasta": 200.0,
+   "texto": "VIDEONUEVO·DIC.2011 / PIToN ESTA VEZ",
+   "zona": "centro"
+  },
+  {
+   "desde": 200.5,
+   "hasta": 200.5,
+   "texto": "VIDEONUEVO·DIC.2011 / LLEVA UN GORRO",
+   "zona": "centro"
+  },
+  {
+   "desde": 201.0,
+   "hasta": 201.0,
+   "texto": "VIDEONUEVO·DIC.2011 / DE SANTA CLAUS",
+   "zona": "centro"
+  },
+  {
+   "desde": 201.5,
+   "hasta": 201.5,
+   "texto": "VIDEONUEVO·DIC.2011 / UNA DESUSFOTOS / EL MISMO DE",
+   "zona": "centro"
+  },
+  {
+   "desde": 202.0,
+   "hasta": 202.0,
+   "texto": "VIDEONUEVO·DIC.2011 / UNADESUSFOTOS / EL MISMO DE",
+   "zona": "centro"
+  },
+  {
+   "desde": 202.5,
+   "hasta": 202.5,
+   "texto": "VIDEONUEVO·DIC.2011 / UNADESUSFOTOS / DE SUS FOTOS",
+   "zona": "centro"
+  },
+  {
+   "desde": 203.0,
+   "hasta": 203.0,
+   "texto": "SE / EST& BURLANDO",
+   "zona": "centro"
+  },
+  {
+   "desde": 203.5,
+   "hasta": 203.5,
+   "texto": "SE BURLA DE / ELLOS / ESTaBURLANDO",
+   "zona": "centro"
+  },
+  {
+   "desde": 204.0,
+   "hasta": 204.0,
+   "texto": "SE BURLA DE / ELLOS / DE ELLOS",
+   "zona": "centro"
+  },
+  {
+   "desde": 204.5,
+   "hasta": 204.5,
+   "texto": "UNAFOTOSUYA",
+   "zona": "abajo"
+  },
+  {
+   "desde": 205.0,
+   "hasta": 205.0,
+   "texto": "APARECEFRENTE",
+   "zona": "abajo"
+  },
+  {
+   "desde": 205.5,
+   "hasta": 205.5,
+   "texto": "AL PALACIO",
+   "zona": "abajo"
+  },
+  {
+   "desde": 206.0,
+   "hasta": 206.0,
+   "texto": "DE BUCKINGHAM",
+   "zona": "abajo"
+  },
+  {
+   "desde": 206.5,
+   "hasta": 206.5,
+   "texto": "EN LONDRES",
+   "zona": "abajo"
+  },
+  {
+   "desde": 207.0,
+   "hasta": 207.0,
+   "texto": "LONDRES / EN LONDRES",
+   "zona": "centro"
+  },
+  {
+   "desde": 207.5,
+   "hasta": 207.5,
+   "texto": "LONDRES / YESTAVEZ",
+   "zona": "centro"
+  },
+  {
+   "desde": 208.0,
+   "hasta": 208.0,
+   "texto": "ES UN MONTAJE AL",
+   "zona": "abajo"
+  },
+  {
+   "desde": 208.5,
+   "hasta": 208.5,
+   "texto": "ESUN MONTAJEL",
+   "zona": "abajo"
+  },
+  {
+   "desde": 209.0,
+   "hasta": 209.0,
+   "texto": "PERIODISTA / LONDRES / UN PERIODISTA",
+   "zona": "centro"
+  },
+  {
+   "desde": 209.5,
+   "hasta": 209.5,
+   "texto": "PERIODISTA / LONDRES / LO ENCUENTRA",
+   "zona": "centro"
+  },
+  {
+   "desde": 210.0,
+   "hasta": 210.0,
+   "texto": "PERIODISTA / LONDRES / HABLA CON",
+   "zona": "centro"
+  },
+  {
+   "desde": 210.5,
+   "hasta": 210.5,
+   "texto": "6-0 / DICE QUE",
+   "zona": "centro"
+  },
+  {
+   "desde": 211.0,
+   "hasta": 211.0,
+   "texto": "DE LAS PERSONAS",
+   "zona": "abajo"
+  },
+  {
+   "desde": 211.5,
+   "hasta": 211.5,
+   "texto": "0-0 / DE LAS PERSONAS",
+   "zona": "centro"
+  },
+  {
+   "desde": 212.0,
+   "hasta": 212.0,
+   "texto": "《DELAS / MaS PERTURBADAS",
+   "zona": "centro"
+  },
+  {
+   "desde": 212.5,
+   "hasta": 212.5,
+   "texto": "《DE LAS MAS / PERTURBADAS》 / QUE HA CONOCIDO",
+   "zona": "centro"
+  },
+  {
+   "desde": 213.0,
+   "hasta": 213.0,
+   "texto": "QUE HA CONOCIDO",
+   "zona": "abajo"
+  },
+  {
+   "desde": 213.5,
+   "hasta": 213.5,
+   "texto": "Correo·Redaccion / Resultadosdel futbol / Carta de un lector / Nota de prensa / Fotosdelabodareal / Resultadosdel futbol / Carta deun lector / DiASDESPUeS / Nota de prensa / Fotos de la boda real",
+   "zona": "centro"
+  },
+  {
+   "desde": 214.0,
+   "hasta": 214.0,
+   "texto": "Correo·Redaccion / Resultadosdel futbol / Carta de un lector / Nota de prensa / Fotosdelabodareal / Resultadosdel futbol / Carta de un lector / SU PERI6DICO / Nota de prensa / Fotos de la boda real",
+   "zona": "centro"
+  },
+  {
+   "desde": 214.5,
+   "hasta": 214.5,
+   "texto": "(remitente desconocido) / Para el periodico / Resultadosdel futbol / Carta de un lector / Nota de prensa / Fotosdelaboda real / Resultadosdel futbol / Carta de un lector / RECIBEUN CORREO / Nota de prensa / Fotos de la boda real",
+   "zona": "centro"
+  },
+  {
+   "desde": 215.0,
+   "hasta": 215.0,
+   "texto": "Correo·Redaccion / De:(remitente desconocido) / RECIBEUNCORREO",
+   "zona": "arriba"
+  },
+  {
+   "desde": 215.5,
+   "hasta": 215.5,
+   "texto": "Correo·Redaccion / De:(remitente desconocido) / VAADESAPARECER",
+   "zona": "arriba"
+  },
+  {
+   "desde": 216.0,
+   "hasta": 216.0,
+   "texto": "Correo·Redaccion / De:(remitente desconocido) / Voy a d / UNTIEMPOY",
+   "zona": "arriba"
+  },
+  {
+   "desde": 216.5,
+   "hasta": 216.5,
+   "texto": "Correo·Redaccion / De:(remitente desconocido) / Voy a desaparecer un t / UNTIEMPOY",
+   "zona": "arriba"
+  },
+  {
+   "desde": 217.0,
+   "hasta": 217.0,
+   "texto": "Correo·Redaccion / De:(remitente desconocido) / Voy a desaparecer un tiempo.. / La proxima vez / LAPROXIMAVEZ",
+   "zona": "arriba"
+  },
+  {
+   "desde": 217.5,
+   "hasta": 217.5,
+   "texto": "Correo·Redaccion / De:(remitente desconocido) / Voy a desaparecer un tiempo.. / La proxima vez que sepan / de mi, se / QUESEPANDE",
+   "zona": "arriba"
+  },
+  {
+   "desde": 218.0,
+   "hasta": 218.0,
+   "texto": "Correo·Redaccion / De:(remitente desconocido) / Voy a desaparecer un tiempo.. / La proxima vez que sepan / de mi, sera en una pel / SERENUNA",
+   "zona": "arriba"
+  },
+  {
+   "desde": 218.5,
+   "hasta": 218.5,
+   "texto": "Correo·Redaccion / De:(remitente desconocido) / Voy a desaparecer un tiempo.. / La proxima vez que sepan / de mi, sera en una pelicula. / PELICULA",
+   "zona": "arriba"
+  },
+  {
+   "desde": 219.0,
+   "hasta": 219.0,
+   "texto": "Correo·Redaccion / De:(remitente desconocido) / Voy a desaparecer un tiempo.. / La proxima vez que sepan / de mi, sera en una pelicula. / Con humanos. / CONHUMANOS",
+   "zona": "arriba"
+  },
+  {
+   "desde": 219.5,
+   "hasta": 219.5,
+   "texto": "Y OTRA VEZ",
+   "zona": "abajo"
+  },
+  {
+   "desde": 220.0,
+   "hasta": 220.0,
+   "texto": "SE ESFUMA / Y OTRA VEZ",
+   "zona": "centro"
+  },
+  {
+   "desde": 220.5,
+   "hasta": 220.5,
+   "texto": "SE ESFUMA / LUCAS ESFUMA",
+   "zona": "centro"
+  },
+  {
+   "desde": 221.0,
+   "hasta": 221.0,
+   "texto": "LUCASSEESFUMA",
+   "zona": "abajo"
+  },
+  {
+   "desde": 221.5,
+   "hasta": 221.5,
+   "texto": "DIANA Y JOHN",
+   "zona": "abajo"
+  },
+  {
+   "desde": 222.0,
+   "hasta": 222.0,
+   "texto": "SIGUEN MIRANDO",
+   "zona": "abajo"
+  },
+  {
+   "desde": 222.5,
+   "hasta": 222.5,
+   "texto": "CADA VIDEO",
+   "zona": "abajo"
+  },
+  {
+   "desde": 223.0,
+   "hasta": 223.0,
+   "texto": "DE FOTOS",
+   "zona": "abajo"
+  },
+  {
+   "desde": 223.5,
+   "hasta": 223.5,
+   "texto": "QUE L SUBE",
+   "zona": "abajo"
+  },
+  {
+   "desde": 224.0,
+   "hasta": 224.0,
+   "texto": "DE Si MISMO",
+   "zona": "abajo"
+  },
+  {
+   "desde": 224.5,
+   "hasta": 224.5,
+   "texto": "HORAS / HORAS Y HORAS",
+   "zona": "centro"
+  },
+  {
+   "desde": 225.0,
+   "hasta": 225.0,
+   "texto": "HORAS YHORAS / HORAS Y HORAS",
+   "zona": "centro"
+  },
+  {
+   "desde": 225.5,
+   "hasta": 225.5,
+   "texto": "HASTA QUE",
+   "zona": "abajo"
+  },
+  {
+   "desde": 226.0,
+   "hasta": 226.0,
+   "texto": "DIANA VE",
+   "zona": "abajo"
+  },
+  {
+   "desde": 226.5,
+   "hasta": 227.0,
+   "texto": "NUEVA LUCA EN",
+   "zona": "abajo"
+  },
+  {
+   "desde": 227.5,
+   "hasta": 227.5,
+   "texto": "UNASESCALERAS",
+   "zona": "abajo"
+  },
+  {
+   "desde": 228.0,
+   "hasta": 228.0,
+   "texto": "DE PIEDRA",
+   "zona": "abajo"
+  },
+  {
+   "desde": 228.5,
+   "hasta": 228.5,
+   "texto": "MUY-RARAS",
+   "zona": "abajo"
+  },
+  {
+   "desde": 229.0,
+   "hasta": 229.0,
+   "texto": "MUY RARAS",
+   "zona": "abajo"
+  },
+  {
+   "desde": 229.5,
+   "hasta": 229.5,
+   "texto": "LAFOTO CIUDAD / TORONTO / LOS áRBOLES",
+   "zona": "centro"
+  },
+  {
+   "desde": 230.0,
+   "hasta": 230.0,
+   "texto": "LAFOTO CIUDAD / NUEVA YORK / XTORONTO / LOS áRBOLES",
+   "zona": "centro"
+  },
+  {
+   "desde": 230.5,
+   "hasta": 230.5,
+   "texto": "LA FOTO CIUDAD / CHICAGO / XTORONTO / XNUEVAYORK / DE LUZ",
+   "zona": "centro"
+  },
+  {
+   "desde": 231.0,
+   "hasta": 231.0,
+   "texto": "LA FOTO CIUDAD / CHICAGO / XTORONTO / XNUEVAYORK / LOS CRUCES",
+   "zona": "centro"
+  },
+  {
+   "desde": 231.5,
+   "hasta": 231.5,
+   "texto": "LA FOTO CIUDAD / VANLONVER / XTORONTO / XNUEVAYORK / XCHICAGO / DE CALLE CIUDAD",
+   "zona": "centro"
+  },
+  {
+   "desde": 232.0,
+   "hasta": 232.0,
+   "texto": "LA FOTO CIUDAD / BOSTON / XTORONTO / XNUEVAYORK / XCHICAGO / XVANCOUVER / DE CALLE CIUDAD",
+   "zona": "centro"
+  },
+  {
+   "desde": 232.5,
+   "hasta": 232.5,
+   "texto": "LA FOTO CIUDAD / OTTAWA / XTORONTO / XNUEVAYORK / XCHICAGO / XVANCOUVER / XBOSTON / POR CIUDAD",
+   "zona": "centro"
+  },
+  {
+   "desde": 233.0,
+   "hasta": 233.0,
+   "texto": "COINCIDEN CON",
+   "zona": "abajo"
+  },
+  {
+   "desde": 233.5,
+   "hasta": 233.5,
+   "texto": "Y COINCIDEN CON",
+   "zona": "abajo"
+  },
+  {
+   "desde": 234.0,
+   "hasta": 234.0,
+   "texto": "UNASOLA",
+   "zona": "abajo"
+  },
+  {
+   "desde": 234.5,
+   "hasta": 234.5,
+   "texto": "MONTREAL",
+   "zona": "abajo"
+  },
+  {
+   "desde": 235.0,
+   "hasta": 235.0,
+   "texto": "UNA VOLUNTARIA",
+   "zona": "abajo"
+  },
+  {
+   "desde": 235.5,
+   "hasta": 235.5,
+   "texto": "VOLUNTARIA / MONTREAL / DE ESA CIUDAD",
+   "zona": "centro"
+  },
+  {
+   "desde": 236.0,
+   "hasta": 236.0,
+   "texto": "VOLUNTARIA / MONTREAL / LLEVATODO",
+   "zona": "centro"
+  },
+  {
+   "desde": 236.5,
+   "hasta": 236.5,
+   "texto": "VOLUNTARIA / MONTREAL / ELEXPEDIENTE",
+   "zona": "centro"
+  },
+  {
+   "desde": 237.0,
+   "hasta": 237.0,
+   "texto": "VOLUNTARIA / MONTREAL / A LAPROTECTORA",
+   "zona": "centro"
+  },
+  {
+   "desde": 237.5,
+   "hasta": 237.5,
+   "texto": "216 VOLUNTARIA / MONTREAL / ANBALES / DE ANIMALES",
+   "zona": "centro"
+  },
+  {
+   "desde": 238.0,
+   "hasta": 238.0,
+   "texto": "DE ANIMALES OTECTORA / VOLU / DEANIMALES",
+   "zona": "centro"
+  },
+  {
+   "desde": 238.5,
+   "hasta": 238.5,
+   "texto": "POLICIA",
+   "zona": "abajo"
+  },
+  {
+   "desde": 239.0,
+   "hasta": 239.0,
+   "texto": "LES DICE QUE",
+   "zona": "abajo"
+  },
+  {
+   "desde": 239.5,
+   "hasta": 239.5,
+   "texto": "ESTE HOMBRE",
+   "zona": "abajo"
+  },
+  {
+   "desde": 240.0,
+   "hasta": 240.0,
+   "texto": "《VA / VAA MATAR",
+   "zona": "centro"
+  },
+  {
+   "desde": 240.5,
+   "hasta": 240.5,
+   "texto": "《VAAMATARA / ALGUIEN> / A ALGUIEN",
+   "zona": "centro"
+  },
+  {
+   "desde": 241.0,
+   "hasta": 241.0,
+   "texto": "SITIOS",
+   "zona": "abajo"
+  },
+  {
+   "desde": 241.5,
+   "hasta": 241.5,
+   "texto": "Le CONTESTAN",
+   "zona": "abajo"
+  },
+  {
+   "desde": 242.0,
+   "hasta": 242.0,
+   "texto": "Lo MISMo",
+   "zona": "abajo"
+  },
+  {
+   "desde": 242.5,
+   "hasta": 242.5,
+   "texto": "《SO / SOLO SON GATOS",
+   "zona": "centro"
+  },
+  {
+   "desde": 243.0,
+   "hasta": 243.0,
+   "texto": "《SOLO SON / GATOS》 / SOLO SON GATOS",
+   "zona": "centro"
+  },
+  {
+   "desde": 243.5,
+   "hasta": 243.5,
+   "texto": "EN ESA MISMA",
+   "zona": "abajo"
+  },
+  {
+   "desde": 244.0,
+   "hasta": 244.0,
+   "texto": "JUN LIN / MONTREAL / CIUDAD VIVEJUN",
+   "zona": "centro"
+  },
+  {
+   "desde": 244.5,
+   "hasta": 244.5,
+   "texto": "JUN LIN / MONTREAL / CIUDADVIVEJUN",
+   "zona": "centro"
+  },
+  {
+   "desde": 245.0,
+   "hasta": 245.0,
+   "texto": "TIENE TREINTA",
+   "zona": "abajo"
+  },
+  {
+   "desde": 245.5,
+   "hasta": 245.5,
+   "texto": "11 / ANOS / TRES AnOS",
+   "zona": "centro"
+  },
+  {
+   "desde": 246.0,
+   "hasta": 246.0,
+   "texto": "33 / ANOS / Y TRES ArOS",
+   "zona": "centro"
+  },
+  {
+   "desde": 246.5,
+   "hasta": 246.5,
+   "texto": "WuM / VIENE DE WUHAN",
+   "zona": "centro"
+  },
+  {
+   "desde": 247.0,
+   "hasta": 247.0,
+   "texto": "WUHAN,CHINA / EN CHINA",
+   "zona": "centro"
+  },
+  {
+   "desde": 247.5,
+   "hasta": 247.5,
+   "texto": "LLEG6",
+   "zona": "abajo"
+  },
+  {
+   "desde": 248.0,
+   "hasta": 248.0,
+   "texto": "CANADa PARA",
+   "zona": "abajo"
+  },
+  {
+   "desde": 248.5,
+   "hasta": 248.5,
+   "texto": "EMPEZAR UNA VIDA",
+   "zona": "abajo"
+  },
+  {
+   "desde": 249.0,
+   "hasta": 249.0,
+   "texto": "UNA VIDA NUEVA / NUEVA ES ESTUDIA",
+   "zona": "centro"
+  },
+  {
+   "desde": 249.5,
+   "hasta": 249.5,
+   "texto": "CONCORDIA / INGENIERIA",
+   "zona": "abajo"
+  },
+  {
+   "desde": 250.0,
+   "hasta": 250.0,
+   "texto": "CONCORDIA / EN COMPUTACION",
+   "zona": "abajo"
+  },
+  {
+   "desde": 250.5,
+   "hasta": 250.5,
+   "texto": "CONCORDIA / LA UNIVERSIDAD",
+   "zona": "abajo"
+  },
+  {
+   "desde": 251.0,
+   "hasta": 251.0,
+   "texto": "CONCORDIA UNVESTE·UNVERA / CONCORDIA",
+   "zona": "centro"
+  },
+  {
+   "desde": 251.5,
+   "hasta": 251.5,
+   "texto": "CONCORDIA UNIVERSITEUNIVERIT / Y TRABAJA",
+   "zona": "centro"
+  },
+  {
+   "desde": 252.0,
+   "hasta": 252.0,
+   "texto": "EN TIENDA",
+   "zona": "abajo"
+  },
+  {
+   "desde": 252.5,
+   "hasta": 252.5,
+   "texto": "PARA PAGARSE",
+   "zona": "abajo"
+  },
+  {
+   "desde": 253.0,
+   "hasta": 253.0,
+   "texto": "LOS ESTUDIOS",
+   "zona": "abajo"
+  },
+  {
+   "desde": 253.5,
+   "hasta": 253.5,
+   "texto": "EN MAYO",
+   "zona": "abajo"
+  },
+  {
+   "desde": 254.0,
+   "hasta": 254.0,
+   "texto": "4744 / MAYO / DE DOSMIL",
+   "zona": "centro"
+  },
+  {
+   "desde": 254.5,
+   "hasta": 254.5,
+   "texto": "2012 / MAYO / SEMUDAPOR",
+   "zona": "centro"
+  },
+  {
+   "desde": 255.0,
+   "hasta": 255.0,
+   "texto": "2012 / MAYO / SE MUDA POR",
+   "zona": "centro"
+  },
+  {
+   "desde": 255.5,
+   "hasta": 255.5,
+   "texto": "2012 / MAYO / A SU PROPIO",
+   "zona": "centro"
+  },
+  {
+   "desde": 256.0,
+   "hasta": 256.0,
+   "texto": "2012 / MAYO / DEPARTAMENTO",
+   "zona": "centro"
+  },
+  {
+   "desde": 256.5,
+   "hasta": 256.5,
+   "texto": "ESEMISMO MES",
+   "zona": "abajo"
+  },
+  {
+   "desde": 257.0,
+   "hasta": 257.0,
+   "texto": "ESE MISMO MES",
+   "zona": "abajo"
+  },
+  {
+   "desde": 257.5,
+   "hasta": 257.5,
+   "texto": "Luka / enlinea / CONOCEALUCA",
+   "zona": "centro"
+  },
+  {
+   "desde": 258.0,
+   "hasta": 258.0,
+   "texto": "Luka / enlinea / Hola :) / POR INTERNET",
+   "zona": "centro"
+  },
+  {
+   "desde": 258.5,
+   "hasta": 258.5,
+   "texto": "REC / EL VEINTICUATRO / CAM 02 VESTIBULO / 24-05-2012",
+   "zona": "abajo"
+  },
+  {
+   "desde": 259.0,
+   "hasta": 259.0,
+   "texto": "REC / 75 / DE MAYO / DE MAYO / CAM 02 VESTIBULO / 24-05-2012",
+   "zona": "centro"
+  },
+  {
+   "desde": 259.5,
+   "hasta": 259.5,
+   "texto": "REC / 24 / UNA CaMARA / CAM 02 VESTIBULO / 24-05-2012",
+   "zona": "centro"
+  },
+  {
+   "desde": 260.0,
+   "hasta": 260.0,
+   "texto": "REC / DEL EDIFICIO / CAM 02 VESTIBULO / 24-05-2012",
+   "zona": "abajo"
+  },
+  {
+   "desde": 260.5,
+   "hasta": 260.5,
+   "texto": "REC / DE LUCA / CAM 02 VESTIBULO / 24-05-2012",
+   "zona": "abajo"
+  },
+  {
+   "desde": 261.0,
+   "hasta": 261.0,
+   "texto": "REC / LOS GRABA / CAM 02 VESTIBULO / 24-05-2012",
+   "zona": "abajo"
+  },
+  {
+   "desde": 261.5,
+   "hasta": 261.5,
+   "texto": "REC / ENTRANDO JUNTOS / CAM 02 VESTIBULO / 24-05-2012",
+   "zona": "abajo"
+  },
+  {
+   "desde": 262.0,
+   "hasta": 262.0,
+   "texto": "REC / ES LA LTIMA / CAM 02 VESTIBULO / 24-05-2012",
+   "zona": "abajo"
+  },
+  {
+   "desde": 262.5,
+   "hasta": 262.5,
+   "texto": "REC / LA ULTIMA / ES LA LTIMA / CAM02 VESTIBULO / 24-05-2012",
+   "zona": "centro"
+  },
+  {
+   "desde": 263.0,
+   "hasta": 263.0,
+   "texto": "REC / LA ULTIMA VEZ / QUE ALGUIENVE / CAM02 VESTIBULO / 24-05-2012",
+   "zona": "centro"
+  },
+  {
+   "desde": 263.5,
+   "hasta": 263.5,
+   "texto": "REC / LA ULTIMA VEZ / A JUN CON / CAM02 VESTIBULO / 24-05-2012",
+   "zona": "centro"
+  },
+  {
+   "desde": 264.0,
+   "hasta": 264.0,
+   "texto": "REC / VIDA / CAM 02 VESTIBULO / 24-05-2012",
+   "zona": "abajo"
+  },
+  {
+   "desde": 264.5,
+   "hasta": 264.5,
+   "texto": "VIDEOS·SINCENSURA / AL DIA SIGUIENTE",
+   "zona": "centro"
+  },
+  {
+   "desde": 265.0,
+   "hasta": 265.0,
+   "texto": "VIDEOS·SINCENSURA / EN UNA PaGINA",
+   "zona": "centro"
+  },
+  {
+   "desde": 265.5,
+   "hasta": 265.5,
+   "texto": "VIDEOS·SINCENSURA / DE VIDEOS",
+   "zona": "centro"
+  },
+  {
+   "desde": 266.0,
+   "hasta": 266.0,
+   "texto": "VIDEOS·SINCENSURA / VIOLENTOS",
+   "zona": "centro"
+  },
+  {
+   "desde": 266.5,
+   "hasta": 266.5,
+   "texto": "VIDEOS·SINCENSURA / 11:00 / 1 Lunatic1lcePick / 16vistas·hace 1hora / APARECE UNO",
+   "zona": "centro"
+  },
+  {
+   "desde": 267.0,
+   "hasta": 267.0,
+   "texto": "VIDEOS·SINCENSURA / 11:00 / 1 Lunatic1lce Pick / 716vistas·hace1hora / DE ONCE MINUTOS",
+   "zona": "centro"
+  },
+  {
+   "desde": 267.5,
+   "hasta": 267.5,
+   "texto": "VIDEOS·SINCENSURA / 10 / MINUTOS / 11:00 / 1 Lunatic1lce Pick / 2862vistas·hace 1hora / DE ONCE MINUTOS",
+   "zona": "centro"
+  },
+  {
+   "desde": 268.0,
+   "hasta": 268.0,
+   "texto": "VIDEOS·SINCENSURA / 11:00 / Lunatic1lce Pick / 44vistas·hace1hora / UN LOCO",
+   "zona": "centro"
+  },
+  {
+   "desde": 268.5,
+   "hasta": 268.5,
+   "texto": "VIDEAC.SINICEAICIIDA / 11:00 / inatic1lce Pick / vistas·hace1ho UN PICAHIELOS",
+   "zona": "centro"
+  },
+  {
+   "desde": 269.0,
+   "hasta": 269.0,
+   "texto": "11:00 / natic1lce Pick / vistas hace 1horY UN PICAHIELOS",
+   "zona": "abajo"
+  },
+  {
+   "desde": 269.5,
+   "hasta": 269.5,
+   "texto": "CASABLANCA / UN HOMBRE ATADO",
+   "zona": "centro"
+  },
+  {
+   "desde": 270.0,
+   "hasta": 270.5,
+   "texto": "CASABLANCA / A UNA CAMA",
+   "zona": "centro"
+  },
+  {
+   "desde": 271.0,
+   "hasta": 271.0,
+   "texto": "CASABLANCA / UN P6STER",
+   "zona": "abajo"
+  },
+  {
+   "desde": 271.5,
+   "hasta": 271.5,
+   "texto": "CASABLANCA / DE LA PELiCULA",
+   "zona": "abajo"
+  },
+  {
+   "desde": 272.0,
+   "hasta": 272.5,
+   "texto": "CASABLANCA / CASA BLANCA",
+   "zona": "abajo"
+  },
+  {
+   "desde": 273.0,
+   "hasta": 273.0,
+   "texto": "DESPUeS",
+   "zona": "abajo"
+  },
+  {
+   "desde": 273.5,
+   "hasta": 273.5,
+   "texto": "ES TAN TERRIBLE",
+   "zona": "abajo"
+  },
+  {
+   "desde": 274.0,
+   "hasta": 274.0,
+   "texto": "NO LO VAMO / ES TAN TERRIBLE",
+   "zona": "centro"
+  },
+  {
+   "desde": 274.5,
+   "hasta": 274.5,
+   "texto": "NO LOVAMOSA / CONTAR / LO VAMOS",
+   "zona": "centro"
+  },
+  {
+   "desde": 275.0,
+   "hasta": 275.0,
+   "texto": "NO LOVAMOSA / CONTAR / ACONTAR",
+   "zona": "centro"
+  },
+  {
+   "desde": 275.5,
+   "hasta": 275.5,
+   "texto": "TRUE FAITH NEWORDER / PERO DE FONDO",
+   "zona": "centro"
+  },
+  {
+   "desde": 276.0,
+   "hasta": 276.0,
+   "texto": "NEWORDER TRUEFAITH / SUENA",
+   "zona": "centro"
+  },
+  {
+   "desde": 276.5,
+   "hasta": 276.5,
+   "texto": "NEWORDER TRUEFAITH / UNA CANCI6N",
+   "zona": "centro"
+  },
+  {
+   "desde": 277.0,
+   "hasta": 277.0,
+   "texto": "《TRUE FAITH》",
+   "zona": "arriba"
+  },
+  {
+   "desde": 277.5,
+   "hasta": 277.5,
+   "texto": "UEFAITH NEWORDER / LA MISMA",
+   "zona": "centro"
+  },
+  {
+   "desde": 278.0,
+   "hasta": 278.0,
+   "texto": "LA MISMA CANCION / TRUEFAITH NEWORDER / DE LOS VIDEOS",
+   "zona": "centro"
+  },
+  {
+   "desde": 278.5,
+   "hasta": 278.5,
+   "texto": "LA MISMA CANCION / TRUEFAITH / DE LUCA",
+   "zona": "centro"
+  },
+  {
+   "desde": 279.0,
+   "hasta": 279.0,
+   "texto": "ALl CINCO",
+   "zona": "abajo"
+  },
+  {
+   "desde": 279.5,
+   "hasta": 279.5,
+   "texto": "1:3 / DE LA MANANA / DE LA MArANA",
+   "zona": "centro"
+  },
+  {
+   "desde": 280.0,
+   "hasta": 280.0,
+   "texto": "5:00 / DE LA MANANA / A JOHN LE",
+   "zona": "centro"
+  },
+  {
+   "desde": 280.5,
+   "hasta": 280.5,
+   "texto": "5:00 / DELA MANANA / UN MENSAJE CREO",
+   "zona": "centro"
+  },
+  {
+   "desde": 281.0,
+   "hasta": 281.0,
+   "texto": "《Creo que es el tipo / UN MENSAJE CREO",
+   "zona": "abajo"
+  },
+  {
+   "desde": 281.5,
+   "hasta": 281.5,
+   "texto": "《Creo que es el tipo / CQUE ES EL\"",
+   "zona": "abajo"
+  },
+  {
+   "desde": 282.0,
+   "hasta": 282.0,
+   "texto": "《Creo que es el tipo / QUEBUSCABAS",
+   "zona": "abajo"
+  },
+  {
+   "desde": 282.5,
+   "hasta": 282.5,
+   "texto": "00 / Lo ve Y",
+   "zona": "centro"
+  },
+  {
+   "desde": 283.0,
+   "hasta": 283.0,
+   "texto": "00 / SE QUEDA",
+   "zona": "centro"
+  },
+  {
+   "desde": 283.5,
+   "hasta": 283.5,
+   "texto": "HELADO LO HIZO",
+   "zona": "abajo"
+  },
+  {
+   "desde": 284.0,
+   "hasta": 284.0,
+   "texto": "《LO HIZO》 / HELADO LO HIZO",
+   "zona": "centro"
+  },
+  {
+   "desde": 284.5,
+   "hasta": 284.5,
+   "texto": "《LO HIZO》 / DE VERDAD",
+   "zona": "centro"
+  },
+  {
+   "desde": 285.0,
+   "hasta": 285.0,
+   "texto": "《LO HIZO》 / LO HIZO",
+   "zona": "centro"
+  },
+  {
+   "desde": 285.5,
+   "hasta": 285.5,
+   "texto": "YLE QUEDA",
+   "zona": "abajo"
+  },
+  {
+   "desde": 286.0,
+   "hasta": 286.0,
+   "texto": "UNA PREGUNTA QUE",
+   "zona": "abajo"
+  },
+  {
+   "desde": 286.5,
+   "hasta": 286.5,
+   "texto": "ELOEM / NO LO DEJA",
+   "zona": "centro"
+  },
+  {
+   "desde": 287.0,
+   "hasta": 287.0,
+   "texto": "LO EMPUJAMOS / NOSOTROS? / DORMIR",
+   "zona": "centro"
+  },
+  {
+   "desde": 287.5,
+   "hasta": 287.5,
+   "texto": "LO EMPUJAMOS / NOSOTROS? / LO EMPUJAMOS",
+   "zona": "centro"
+  },
+  {
+   "desde": 288.0,
+   "hasta": 288.0,
+   "texto": "LO EMPUJAMOS / NOSOTROS? / NOSOTROSAESTO",
+   "zona": "centro"
+  },
+  {
+   "desde": 288.5,
+   "hasta": 288.5,
+   "texto": "NOSOTROS A ESTO",
+   "zona": "abajo"
+  },
+  {
+   "desde": 289.0,
+   "hasta": 289.0,
+   "texto": "ELVIDEO / SUFOTO / DE MONTANA",
+   "zona": "centro"
+  },
+  {
+   "desde": 289.5,
+   "hasta": 290.0,
+   "texto": "MONTANA / SUFOTO / TAMBIENLOVE",
+   "zona": "centro"
+  },
+  {
+   "desde": 290.5,
+   "hasta": 290.5,
+   "texto": "MONTANA / SUFOTO / RECONOCE",
+   "zona": "centro"
+  },
+  {
+   "desde": 291.0,
+   "hasta": 291.0,
+   "texto": "MONTANA / SUFOTO / EN ELVIDEO",
+   "zona": "centro"
+  },
+  {
+   "desde": 291.5,
+   "hasta": 291.5,
+   "texto": "ELVIDEO / SUFOTO / DE LUCAY",
+   "zona": "centro"
+  },
+  {
+   "desde": 292.0,
+   "hasta": 292.0,
+   "texto": "ELVIDEO / Policia / Lamando / SU FOTO / LLAMA",
+   "zona": "centro"
+  },
+  {
+   "desde": 292.5,
+   "hasta": 292.5,
+   "texto": "Policia / Llamando... / A LA POLICiA",
+   "zona": "centro"
+  },
+  {
+   "desde": 293.0,
+   "hasta": 293.0,
+   "texto": "Policia / Llamando... / NADIE",
+   "zona": "centro"
+  },
+  {
+   "desde": 293.5,
+   "hasta": 293.5,
+   "texto": "NADIE LE HACE / CASO / Policia / Llamada terminada / LE HACE CASO",
+   "zona": "centro"
+  },
+  {
+   "desde": 294.0,
+   "hasta": 294.0,
+   "texto": "96 / ELVEINTINUEVE",
+   "zona": "centro"
+  },
+  {
+   "desde": 294.5,
+   "hasta": 294.5,
+   "texto": "DEMAYO·OTTAWA / 101100000 / DEMAYO",
+   "zona": "centro"
+  },
+  {
+   "desde": 295.0,
+   "hasta": 295.0,
+   "texto": "29 / DEMAYO·OTTAWA / ENOTTAWA",
+   "zona": "centro"
+  },
+  {
+   "desde": 295.5,
+   "hasta": 295.5,
+   "texto": "LLEGA UN PAQUETE",
+   "zona": "abajo"
+  },
+  {
+   "desde": 296.0,
+   "hasta": 296.0,
+   "texto": "A LA SEDE",
+   "zona": "abajo"
+  },
+  {
+   "desde": 296.5,
+   "hasta": 296.5,
+   "texto": "DEL PARTIDO",
+   "zona": "abajo"
+  },
+  {
+   "desde": 297.0,
+   "hasta": 297.0,
+   "texto": "PARTIDO / CONSERVA / CONSERVADOR",
+   "zona": "centro"
+  },
+  {
+   "desde": 297.5,
+   "hasta": 297.5,
+   "texto": "PARTIDO / CONSERVADOR / DE CANADa DENTRO",
+   "zona": "centro"
+  },
+  {
+   "desde": 298.0,
+   "hasta": 298.0,
+   "texto": "DE CANAN DENTRO",
+   "zona": "abajo"
+  },
+  {
+   "desde": 298.5,
+   "hasta": 298.5,
+   "texto": "HAY UN PIE",
+   "zona": "abajo"
+  },
+  {
+   "desde": 299.0,
+   "hasta": 299.0,
+   "texto": "HUMANO",
+   "zona": "abajo"
+  },
+  {
+   "desde": 299.5,
+   "hasta": 300.0,
+   "texto": "ESA MISMA NOCHE",
+   "zona": "abajo"
+  },
+  {
+   "desde": 300.5,
+   "hasta": 300.5,
+   "texto": "EN EL CORREO",
+   "zona": "abajo"
+  },
+  {
+   "desde": 301.0,
+   "hasta": 301.0,
+   "texto": "ENCUENTRAN",
+   "zona": "abajo"
+  },
+  {
+   "desde": 301.5,
+   "hasta": 301.5,
+   "texto": "OTRO DIRIGIDO",
+   "zona": "abajo"
+  },
+  {
+   "desde": 302.0,
+   "hasta": 302.0,
+   "texto": "AL PARTIDO",
+   "zona": "abajo"
+  },
+  {
+   "desde": 302.5,
+   "hasta": 303.0,
+   "texto": "PARTIDO LIBERAL / LIBERAL UNA MANO",
+   "zona": "centro"
+  },
+  {
+   "desde": 303.5,
+   "hasta": 303.5,
+   "texto": "Y EN MONTREAL",
+   "zona": "abajo"
+  },
+  {
+   "desde": 304.0,
+   "hasta": 304.0,
+   "texto": "UN CONSERJE",
+   "zona": "abajo"
+  },
+  {
+   "desde": 304.5,
+   "hasta": 304.5,
+   "texto": "SIGUE UN OLOR",
+   "zona": "abajo"
+  },
+  {
+   "desde": 305.0,
+   "hasta": 305.5,
+   "texto": "HORRIBLE DETR&S",
+   "zona": "abajo"
+  },
+  {
+   "desde": 306.0,
+   "hasta": 306.0,
+   "texto": "DE UN EDIFICIO",
+   "zona": "abajo"
+  },
+  {
+   "desde": 306.5,
+   "hasta": 306.5,
+   "texto": "ENCUENTRA",
+   "zona": "abajo"
+  },
+  {
+   "desde": 307.0,
+   "hasta": 307.0,
+   "texto": "UNA MALETA",
+   "zona": "abajo"
+  },
+  {
+   "desde": 307.5,
+   "hasta": 307.5,
+   "texto": "ENTRE LA BASURA",
+   "zona": "abajo"
+  },
+  {
+   "desde": 308.0,
+   "hasta": 308.5,
+   "texto": "EL EDIFICIO",
+   "zona": "abajo"
+  },
+  {
+   "desde": 309.0,
+   "hasta": 309.0,
+   "texto": "ELEDIN / LUCA EN",
+   "zona": "centro"
+  },
+  {
+   "desde": 309.5,
+   "hasta": 309.5,
+   "texto": "ifyoudont / likethe / reflecionw. / Dowtlooein / 1dontcare / SU DEPARTAMENTO",
+   "zona": "centro"
+  },
+  {
+   "desde": 310.0,
+   "hasta": 310.0,
+   "texto": "ifyoudont / likethe / reflection. / Don't looiein / Idow'tcare / LA POLICIA",
+   "zona": "centro"
+  },
+  {
+   "desde": 310.5,
+   "hasta": 310.5,
+   "texto": "ifyoudowt / Likethne / reflection. / Dow'tlookeiw / dow'tcare / ENCUENTRASANGRE",
+   "zona": "centro"
+  },
+  {
+   "desde": 311.0,
+   "hasta": 311.0,
+   "texto": "ifyou don't / likethe / reflection. / Dontlooke in / irror. / Idow'tcare / ENCUENTRASANGRE",
+   "zona": "centro"
+  },
+  {
+   "desde": 311.5,
+   "hasta": 311.5,
+   "texto": "ifyou dont / lilkethe / reflection. / Dontlookin / mirror. / Idow'tcare / DEM ARMARIO",
+   "zona": "centro"
+  },
+  {
+   "desde": 312.0,
+   "hasta": 312.0,
+   "texto": "If you don't / likethe / reflection. / Dontlookin / Lhemirror. / on'tcare / DE UNARMARIO",
+   "zona": "centro"
+  },
+  {
+   "desde": 312.5,
+   "hasta": 312.5,
+   "texto": "if you dont / likethe / reflection. / Don't look in / themirror. / Idon'tcare / ESCRITOENROJO",
+   "zona": "centro"
+  },
+  {
+   "desde": 313.0,
+   "hasta": 313.0,
+   "texto": "If you don't / likethe / reflection. / Don't look in / themirror. / Idon'tcare / SI NO TE",
+   "zona": "centro"
+  },
+  {
+   "desde": 313.5,
+   "hasta": 313.5,
+   "texto": "《SI NO TE GUSTA EL / REFL / If you don't / like the / reflection. / Don't lookin / themirror. / Idon'tcare / GUSTA",
+   "zona": "centro"
+  },
+  {
+   "desde": 314.0,
+   "hasta": 314.0,
+   "texto": "《SI NO TE GUSTA EL / REFLEJO,NO MIRESEL / ESPEJO / If you don't / like the / reflection. / Don't look in / the mirror. / Idon'tcare / ELREFLEJO",
+   "zona": "centro"
+  },
+  {
+   "desde": 314.5,
+   "hasta": 314.5,
+   "texto": "《SI NO TE GUSTA EL / REFLEJO,NO MIRESEL / ESPEJO> / If you don't / like the / reflection. / Don't look in / the mirror. / Idon'tcare / NO MIRES",
+   "zona": "centro"
+  },
+  {
+   "desde": 315.0,
+   "hasta": 315.0,
+   "texto": "《SI NO TE GUSTA EL / REFLEJO,NO MIRESEL / ESPEJO> / if you dont / like the / reflection. / Don't look in / the mirror. / Idon'tcare / ELESPEJOAL",
+   "zona": "centro"
+  },
+  {
+   "desde": 315.5,
+   "hasta": 315.5,
+   "texto": "JUN LIN / SIGUIENTE",
+   "zona": "abajo"
+  },
+  {
+   "desde": 316.0,
+   "hasta": 316.0,
+   "texto": "JUN LIN / CONFIRMAN",
+   "zona": "abajo"
+  },
+  {
+   "desde": 316.5,
+   "hasta": 316.5,
+   "texto": "JUN LIN / QUIEN ERA YUNLIN",
+   "zona": "abajo"
+  },
+  {
+   "desde": 317.0,
+   "hasta": 317.0,
+   "texto": "JUNLIN / QUIEN ERAYUNLIN",
+   "zona": "abajo"
+  },
+  {
+   "desde": 317.5,
+   "hasta": 317.5,
+   "texto": "TODAVIA HAY",
+   "zona": "abajo"
+  },
+  {
+   "desde": 318.0,
+   "hasta": 318.5,
+   "texto": "DOS PAQUETES M&S",
+   "zona": "abajo"
+  },
+  {
+   "desde": 319.0,
+   "hasta": 319.0,
+   "texto": "EN CAMINO",
+   "zona": "abajo"
+  },
+  {
+   "desde": 319.5,
+   "hasta": 319.5,
+   "texto": "HACIA DOS",
+   "zona": "abajo"
+  },
+  {
+   "desde": 320.0,
+   "hasta": 320.0,
+   "texto": "DOS ESCUELAS DE / VANCO / DE VANCOUVER",
+   "zona": "centro"
+  },
+  {
+   "desde": 320.5,
+   "hasta": 320.5,
+   "texto": "DEVANCOUVER",
+   "zona": "abajo"
+  },
+  {
+   "desde": 321.0,
+   "hasta": 321.0,
+   "texto": "PEROLUCA",
+   "zona": "abajo"
+  },
+  {
+   "desde": 321.5,
+   "hasta": 321.5,
+   "texto": "YA NO ESTa",
+   "zona": "abajo"
+  },
+  {
+   "desde": 322.0,
+   "hasta": 322.0,
+   "texto": "CANADHORAS",
+   "zona": "abajo"
+  },
+  {
+   "desde": 322.5,
+   "hasta": 322.5,
+   "texto": "DEL CRIMEN",
+   "zona": "abajo"
+  },
+  {
+   "desde": 323.0,
+   "hasta": 323.0,
+   "texto": "10000000 / HABIACOMPRADO",
+   "zona": "centro"
+  },
+  {
+   "desde": 323.5,
+   "hasta": 323.5,
+   "texto": "00000000000 / UNVUELOA",
+   "zona": "centro"
+  },
+  {
+   "desde": 324.0,
+   "hasta": 324.0,
+   "texto": "DESTINO: / PARiS",
+   "zona": "centro"
+  },
+  {
+   "desde": 324.5,
+   "hasta": 324.5,
+   "texto": "CANADA / PASAPORTE/PASSPORT / MAGNOTTA / LUKAROCCO / P<CANMAGNOTTA<<LUKA<ROCCO<<<< / CON SU PROPIO",
+   "zona": "centro"
+  },
+  {
+   "desde": 325.0,
+   "hasta": 325.0,
+   "texto": "CANADA / PASAPORTE/PASSPORT / MAGNOTTA / LUKAROCCO / MONTREAL·2012 SALIDA / P<CANMAGNOTTA<<LUKA<ROCCO<<<< / PASAPORTE",
+   "zona": "centro"
+  },
+  {
+   "desde": 325.5,
+   "hasta": 325.5,
+   "texto": "INTERPOL / ELTREINTA",
+   "zona": "centro"
+  },
+  {
+   "desde": 326.0,
+   "hasta": 326.0,
+   "texto": "10 / DNOTFICACIONROJA / MAGNOTTA / Luka Rocco / Nacido:1982 / Nacionalidad:Canada / Buscadopor:asesinato / BUSCADO / MAYO",
+   "zona": "centro"
+  },
+  {
+   "desde": 326.5,
+   "hasta": 326.5,
+   "texto": "INTERPOL / NOTIFICACIONROJA / MAGNOTTA / Luka Rocco / Nacido:1982 / Nacionalidad:Canada / Buscadopor:asesinato / BUSCADO / INTERPOLLANZA",
+   "zona": "centro"
+  },
+  {
+   "desde": 327.0,
+   "hasta": 327.5,
+   "texto": "INTERPOL / NOTIFICACIONROJA / MAGNOTTA / Luka Rocco / Nacido:1982 / Nacionalidad:Canada / Buscadopor:asesinato / BUSCADO / UNAALERTAROJA",
+   "zona": "centro"
+  },
+  {
+   "desde": 328.0,
+   "hasta": 328.0,
+   "texto": "INTERPOL / NOTIFICACIONROJA / MAGNOTTA / Luka Rocco / Nacido:1982 / Nacionalidad:Canada / Buscadopor:asesinato / BUSCADO / Y SU CARA",
+   "zona": "centro"
+  },
+  {
+   "desde": 328.5,
+   "hasta": 328.5,
+   "texto": "INTERPOL / NOTIFICACIONROJA / MAGNOTTA / Luka Rocco / Nacido:1982 / Nacionalidad:Canada / Buscadopor:asesinato / BUSCADO / APARECE",
+   "zona": "centro"
+  },
+  {
+   "desde": 329.0,
+   "hasta": 329.0,
+   "texto": "NTERPOL / NOTIFICACION ROJA / MAGNOTTA / Luka Rocco / Nacido:1982 / Nacionalidad:Canada / Buscadopor:asesinato / BUSCADO / ENLAPORTADA",
+   "zona": "centro"
+  },
+  {
+   "desde": 329.5,
+   "hasta": 329.5,
+   "texto": "KPOL / IOTIFICACIONROJA / MAGNOTTA / Luka Rocco / Nacido:1982 / Nacionalidad:Canada / Buscado por:asesinato / BUSCADO / DESUPaGINA",
+   "zona": "centro"
+  },
+  {
+   "desde": 330.0,
+   "hasta": 330.0,
+   "texto": "LUKA / NOTTA MAGNOTTA / BUSCADO WANTE / LUKA / NOTTA MAGNOTTA / WANTED RECHEI / LUKA / NOTTA MAGNOTTA / RECHERCHE GESUC / LUKA / NOTTA MAGNOTTA / POR FIN / GESUCHI RICERO / LUKA / NOTTA MAGNOTTA",
+   "zona": "centro"
+  },
+  {
+   "desde": 330.5,
+   "hasta": 330.5,
+   "texto": "LUKA / NOTTA MAGNOTTA / BUSCADO WANTED / LUKA / NOTTA MAGNOTTA / WANTED RECHER / LUKA / NOTTA MAGNOTTA / RECHERCHE GESUCH / LUKA / NOTTA MAGNOTTA / GES ES LO QUE RICERC / LUKA / NOTTA MAGNOTTA",
+   "zona": "centro"
+  },
+  {
+   "desde": 331.0,
+   "hasta": 331.0,
+   "texto": "BUSCADO / UKA LUKA / MAGNOTTA MAGNOTTA / BUSCADO WANTED / UKA LUKA / MAGNOTTA MAGNOTTA / WANTED RECHERCH / UKA LUKA / MAGNOTTA MAGNOTTA / RECHERCHE GESUCHT / UKA LUKA / MAGNOTTA MAGNOTTA / GESUCHT RICERCAT / SIEMPRE QUISO / UKA LUKA / MAGNOTTA MAGNOTTA / RICERCATO PROCURAD",
+   "zona": "centro"
+  },
+  {
+   "desde": 331.5,
+   "hasta": 331.5,
+   "texto": "LUKA LUKA LUKA / MAGNOTTA MAGNOTTA MAGNOT / ICK BUSCADO / LUKA LUKA LUKA / MAGNOTTA MAGNOTTA MAGNO / BUSCADO WANTED / LUKA LUKA LUKA / MAGNOTTA MAGNOTTA MAGNOT / CADO WANTED RECHERCHE / LUKA LUKA LUKA / MAGNOTTA MAGNOTTA MAGNOT / TED RECHERCHE GESUCHT / LUKA LUKA LUKA / MAGNOTTA MAGNOTTA MAGNOT / HERCHE GESUCHT RICERCATO / LUKA EL HOMBRE.MaS LUKA / MAGNOTTA MAGNOT / JCHT RICERCATO PROCURADO / LUKA LUKA LUKA / MAGNOTTA MAGNOTTA MAGNOT",
+   "zona": "centro"
+  },
+  {
+   "desde": 332.0,
+   "hasta": 332.0,
+   "texto": "LUKA LUKA LUKA / MAGNOTTA MAGNOTTA MAGNOTTA / PROCURADO PO3bICK / LUKA LUKA LUKA / EL MAS MAGNOTTA MAGNOTTA MAGNOTTA / PO3bICK BUSCADO / BUSCADOD / LUKA / MAGNOTTA MIAGNOTTA MAGNOTTA / BUSCADO WANTED / LUKA LUKA LUKA / MAGNOTTA MAGNOTTA MAGNOTTA / BUSCADO WANTED RECHERCHE / LUKA LUKA LUKA / MAGNOTTA MAGNOTTA MAGNOTTA / WANTED RECHERCHE GESUCHT / LUKA LUKA LUKA / MAGNOTTA MAGNOTTA MAGNOTTA / RECHERCHE GESUCHT RICERCATO / LUKA LUKA LUKA / MAGNOTTA MAGNOTTA MAGNOTTA / GESUCHT ELHOMBREIMS URADO / LUKA LUKA LUKA / MAGNOTTA MAGNOTTA MAGNOTTA / RICERCATO PROCURADO PO3bICK / LUKA LUKA LUKA / MAGNOTTA MAGNOTTA MAGNOTTA",
+   "zona": "centro"
+  },
+  {
+   "desde": 332.5,
+   "hasta": 332.5,
+   "texto": "LUKA LUKA LUKA LUKA LUK / MAGNOTTA MAGNOTTA MAGNOTTA MAGNOTTA MAC / RICERCATO PROCURADO PO3bICK / LUKA LUKA LUKA LUKA LUK / MAGNOTTA MAGNOTTA MAGNOTTA MAGNOTTA MAC / ELMAS / ATO o3bICK BUSCADO / LUKA LUKA LUK / MAGNO BUSCADODEL MAGNOTTA MA / ADO MUNDO BUSCADO WANTED / LUKA LUKA LUKA LUK / MAGNOTTA MAGNOTTA MAGNOTTA MAGNOTTA MAC / BUSCADO WANTED RECHERCHE / LUKA LUKA LUKA LUKA LUK / MAGNOTTA MAGNOTTA MAGNOTTA MAGNOTTA MA / BUSCADO WANTED RECHERCHE GESUCHT / LUKA LUKA LUKA LUKA LUK / MAGNOTTA MAGNOTTA MAGNOTTA MAGNOTTA MA / WANTED RECHERCHE GESUCHT RICERCATO / LUKA LUKA LUKA LUKA LUK / MAGNOTTA MAGNOTTA MAGNOTTA MAGNOTTA MAC / RECHERCHE GESUCHT RICERCATO PROCURADO / LUKA LUKA LUKA LUKA LUK / MAGNOTTA MAGNOTTA MAGNOTTA MAGNOTTA MA / CHE GESUCHT RICERCATO PROCURADO PO3bICK / LUKA LUKA LUKA LUKA LUK / MAGNOTTA MAGNOTTA MAGNOTTA MAGNOTTA MA / BUSCADO / RICERCATO PROCURADO PO3bICK / LUKA LUKA LUKA LUKA LUK / MAGNOTTA MAGNOTTA MAGNOTTA MAGNOTTA MA / ATO PROCURADO PO3bICK BUSCADO / LUKA LUKA LUKA LUKA LUK / MAGNOTTA MAGNOTTA MAGNOTTA MAGNOTTA MA / ADO PO3bICK BUSCADO WANTED",
+   "zona": "centro"
+  },
+  {
+   "desde": 333.0,
+   "hasta": 333.0,
+   "texto": "MAGNOTTA MAGNOTTA MAGNOTTA MAGNOTTA MAGNOTTA / CHERCHE GESUCHT RICERCATO PROCURADO PO3bICK / LUKA LUKA LUKA LUKA LUKA / MAGNOTTA MAGNOTTA MAGNOTTA MAGNOTTA MAGNOTTA / SUCHT RICERCATO PROCURADO PO3bICK / EL MAS LUKA LUKA LUKA / MAGNOTTA MAGNOTTA MAGNOTTA / CERCATO BUSCADO DEI BUSCADO / LUKA / PAGNOTTA MAGNOTTA / OCURAD MUNDO BUSCADO WANTED / LUKA LUKA LUKA LUKA LUKA / MAGNOTTA MAGNOTTA MAGNOTTA MAGNOTTA MAGNOTTA / 3bICK BUSCADO WANTED RECHERCHE / LUKA LUKA LUKA LUKA LUKA / MAGNOTTA MAGNOTTA MAGNOTTA MAGNOTTA MAGNOTTA / BUSCADO WANTED RECHERCHE GESUCHT / LUKA LUKA LUKA LUKA LUKA / MAGNOTTA MAGNOTTA MAGNOTTA MAGNOTTA MAGNOTTA / SCADO WANTED RECHERCHE GESUCHT RICERCATO / LUKA LUKA LUKA LUKA LUKA / MAGNOTTA MAGNOTTA MAGNOTTA MAGNOTTA MAGNOTTA / ANTED RECHERCHE GESUCHT RICERCATO PROCURADO / LUKA LUKA LUKA LUKA LUKA / MAGNOTTA MAGNOTTA MAGNOTTA MAGNOTTA MAGNOTTA / CHERCHE GESUCHT RICERCATO PROCURADO PO3bICK / LUKA LUKA LUKA LUKA LUKA / MAGNOTTA MAGNOTTA MAGNOTTA MAGNOTTA MAGNOTTA / SUCHT RICERCATO DELMUNDO / LUKA LUKA LUKA LUKA LUKA / MAGNOTTA MAGNOTTA MAGNOTTA MAGNOTTA / CERCATO PROCURADO PO3bICK BUSCADO / LUKA LUKA LUKA LUKA LUKA / MAGNOTTA MAGNOTTA MAGNOTTA MAGNOTTA MAGNOTTA / OCURADO PO3bICK BUSCADO WANTED / LUKA LUKA LUKA LUKA LUKA / MAGNOTTA MAGNOTTA MAGNOTTA MAGNOTTA MAGNOTTA",
+   "zona": "centro"
+  },
+  {
+   "desde": 333.5,
+   "hasta": 333.5,
+   "texto": "BeverlyKent / El que buscan se llama / Luka Magnotta / Y AQUEL MENSAJE",
+   "zona": "centro"
+  },
+  {
+   "desde": 334.0,
+   "hasta": 334.0,
+   "texto": "BeverlyKent / El que buscan se llama / Luka Magnotta / AN·NIMO QUE DIO",
+   "zona": "centro"
+  },
+  {
+   "desde": 334.5,
+   "hasta": 334.5,
+   "texto": "erlyKent / El que buscan se llama / Luka Magnotta / SU NOMBRE",
+   "zona": "centro"
+  },
+  {
+   "desde": 335.0,
+   "hasta": 335.0,
+   "texto": "Beve eht / El que buscan se llama / Luka Magnotta / AL GRUPO",
+   "zona": "centro"
+  },
+  {
+   "desde": 335.5,
+   "hasta": 335.5,
+   "texto": "BeverlyKent / El que buscan se llama / Luka Magnotta / MUCHOS DE ELLOS",
+   "zona": "centro"
+  },
+  {
+   "desde": 336.0,
+   "hasta": 336.0,
+   "texto": "BeverlyKent / El que buscan se llama / Luka Magnotta / CREEN E LO",
+   "zona": "centro"
+  },
+  {
+   "desde": 336.5,
+   "hasta": 336.5,
+   "texto": "BeverlyKent / El que buscan se llama / Luka Magnotta / MAND· EL PROPIO",
+   "zona": "centro"
+  },
+  {
+   "desde": 337.0,
+   "hasta": 337.0,
+   "texto": "ELO MANDO EL / MISMO / BeverlyKent / El que buscan se llama / Luka Magnotta / LUCA QUERiA",
+   "zona": "centro"
+  },
+  {
+   "desde": 337.5,
+   "hasta": 337.5,
+   "texto": "BeverlyKent / El que buscan se llama / Luka Magnotta / QUE LO",
+   "zona": "centro"
+  },
+  {
+   "desde": 338.0,
+   "hasta": 338.0,
+   "texto": "BeverlyKent / El que buscan se llama / Luka Magnotta / ENCONTRARAN",
+   "zona": "centro"
+  },
+  {
+   "desde": 338.5,
+   "hasta": 339.0,
+   "texto": "PERO NO / TODAVIA / PERO NO TODAViA",
+   "zona": "centro"
+  },
+  {
+   "desde": 339.5,
+   "hasta": 339.5,
+   "texto": "BAGNOLET / PARiS / LA POLICiA",
+   "zona": "centro"
+  },
+  {
+   "desde": 340.0,
+   "hasta": 340.0,
+   "texto": "BAGNOLET / PARCS / FRANCESA RASTREA",
+   "zona": "centro"
+  },
+  {
+   "desde": 340.5,
+   "hasta": 340.5,
+   "texto": "BAGNOLET / PARiS / SU CELULAR",
+   "zona": "centro"
+  },
+  {
+   "desde": 341.0,
+   "hasta": 341.0,
+   "texto": "BACNOLET / PARiS / HASTA UN HOTEL",
+   "zona": "centro"
+  },
+  {
+   "desde": 341.5,
+   "hasta": 341.5,
+   "texto": "HOTEL / BACMOLET / PARiS / A LAS AFUERAS",
+   "zona": "centro"
+  },
+  {
+   "desde": 342.0,
+   "hasta": 342.0,
+   "texto": "HOTEL / BAGMOLET / PARiS / DE PARiS",
+   "zona": "centro"
+  },
+  {
+   "desde": 342.5,
+   "hasta": 343.0,
+   "texto": "CUANDO ENTRAN",
+   "zona": "abajo"
+  },
+  {
+   "desde": 343.5,
+   "hasta": 343.5,
+   "texto": "YA SE HA IDO / IDO",
+   "zona": "centro"
+  },
+  {
+   "desde": 344.0,
+   "hasta": 344.0,
+   "texto": "A UNAUTOBUS",
+   "zona": "abajo"
+  },
+  {
+   "desde": 344.5,
+   "hasta": 344.5,
+   "texto": "BRUXELLES / A UN AUTOBUS",
+   "zona": "centro"
+  },
+  {
+   "desde": 345.0,
+   "hasta": 345.0,
+   "texto": "KOLN / CRUZA EUROPA",
+   "zona": "abajo"
+  },
+  {
+   "desde": 345.5,
+   "hasta": 345.5,
+   "texto": "DE NOCHE",
+   "zona": "abajo"
+  },
+  {
+   "desde": 346.0,
+   "hasta": 346.0,
+   "texto": "BERLIN / LLEGA",
+   "zona": "centro"
+  },
+  {
+   "desde": 346.5,
+   "hasta": 346.5,
+   "texto": "EL CUATRODE",
+   "zona": "abajo"
+  },
+  {
+   "desde": 347.0,
+   "hasta": 347.0,
+   "texto": "DE JUNIO·11:00 / JUNIOA LAS",
+   "zona": "centro"
+  },
+  {
+   "desde": 347.5,
+   "hasta": 347.5,
+   "texto": "DE JUNIO·11:00 / ONCE",
+   "zona": "centro"
+  },
+  {
+   "desde": 348.0,
+   "hasta": 348.0,
+   "texto": "DE JUNIO·11:00 / DE LA MArANA",
+   "zona": "centro"
+  },
+  {
+   "desde": 348.5,
+   "hasta": 348.5,
+   "texto": "4214 / ENTRA",
+   "zona": "centro"
+  },
+  {
+   "desde": 349.0,
+   "hasta": 349.0,
+   "texto": "4214 / EN UN CIBERCAFé",
+   "zona": "centro"
+  },
+  {
+   "desde": 349.5,
+   "hasta": 349.5,
+   "texto": "DEL BARRIO",
+   "zona": "abajo"
+  },
+  {
+   "desde": 350.0,
+   "hasta": 350.0,
+   "texto": "NEUKOLLN, / DE NEUK&LLN",
+   "zona": "centro"
+  },
+  {
+   "desde": 350.5,
+   "hasta": 350.5,
+   "texto": "NEUKOLLN, BERLIN / OSCUROS",
+   "zona": "centro"
+  },
+  {
+   "desde": 351.0,
+   "hasta": 351.0,
+   "texto": "NEUKOLLN,BERLIN / OSCUROS",
+   "zona": "centro"
+  },
+  {
+   "desde": 351.5,
+   "hasta": 351.5,
+   "texto": "INTERNET / SIENTA PAGA",
+   "zona": "centro"
+  },
+  {
+   "desde": 352.0,
+   "hasta": 352.0,
+   "texto": "SIENTA PAGA",
+   "zona": "abajo"
+  },
+  {
+   "desde": 352.5,
+   "hasta": 352.5,
+   "texto": "Y ABRE INTERNET",
+   "zona": "abajo"
+  },
+  {
+   "desde": 353.0,
+   "hasta": 353.0,
+   "texto": "EL ENCARGADO",
+   "zona": "abajo"
+  },
+  {
+   "desde": 353.5,
+   "hasta": 353.5,
+   "texto": "INTERNET CAFE / EL ENCARGADO",
+   "zona": "centro"
+  },
+  {
+   "desde": 354.0,
+   "hasta": 354.0,
+   "texto": "KADIR RNET CAFE / ENCARGADO DEL CIBERCAFE / KADIR VE",
+   "zona": "centro"
+  },
+  {
+   "desde": 354.5,
+   "hasta": 354.5,
+   "texto": "ITERNET CAF / KADIR / ENCARGADO DELCIBERCAFE / LAS PANTALLAS",
+   "zona": "centro"
+  },
+  {
+   "desde": 355.0,
+   "hasta": 355.0,
+   "texto": "INTERNET CA / KADIR / ENCARGADO DELCIBERCAFE / DE LOS CLIENTES",
+   "zona": "centro"
+  },
+  {
+   "desde": 355.5,
+   "hasta": 355.5,
+   "texto": "INTERNET CA / KADIR / ENCARGADO DELCIBERCAFE / MOSTRADOR",
+   "zona": "centro"
+  },
+  {
+   "desde": 356.0,
+   "hasta": 356.0,
+   "texto": "INTERNET / LO QUE ESE",
+   "zona": "centro"
+  },
+  {
+   "desde": 356.5,
+   "hasta": 356.5,
+   "texto": "PC1 PC2 PC3 / KANADISCHER / MORDER / GESUCHT / LUKA MAGNOTTA / PC4 PC5 PC6 / PC7 PC8 PC9 / PC10 PC 11 PC12 / CLIENTE",
+   "zona": "centro"
+  },
+  {
+   "desde": 357.0,
+   "hasta": 357.0,
+   "texto": "PC1 PC2 PC3 / KANADISCHER / MORDER / GESUCHT / LUKA MAGNOTTA / PC4 PC5 / PC7 PC8 PC9 / PC10 PC 11 PC12 / ESTa LEYENDO",
+   "zona": "centro"
+  },
+  {
+   "desde": 357.5,
+   "hasta": 357.5,
+   "texto": "PC3 / BILDNEWS / KANADISCHER / MORDER / GESUCHT / LUKAMAGNOTTA / PC 6 / SON NOTICIAS / PC9",
+   "zona": "centro"
+  },
+  {
+   "desde": 358.0,
+   "hasta": 358.0,
+   "texto": "PC3 / BILDNEWS / KANADISCHER / MORDER / GESUCHT / LUKAMAGNOTTA / PC 6 / SON NOTICIAS",
+   "zona": "centro"
+  },
+  {
+   "desde": 358.5,
+   "hasta": 358.5,
+   "texto": "PC3 / BILDNEWS / KANADISCHER / MORDER / GESUCHT / LUKAMAGNOTTA / PC 6 / SOBRE LUCA",
+   "zona": "centro"
+  },
+  {
+   "desde": 359.0,
+   "hasta": 359.0,
+   "texto": "PC3 / BILDNEWS / KANADISCHER / MORDER / GESUCHT / LUKAMAGNOTTA / PC 6 / MAGNATASE",
+   "zona": "centro"
+  },
+  {
+   "desde": 359.5,
+   "hasta": 359.5,
+   "texto": "SE BUSCA A / AILDNEWS DAILYWORLD / KANADISCHER CANADIAN KANASISCHER / MORDER KILLER HORDEN / PC GESUCHT HUNTED GESUCHT / LUKAMAGNOTTA LUKAMAGNOTTA WYA'HAONTIA / BILDNEWS / KANADISCHER / MORDER / GESUCHT / LUKAMAGNOTTA / PC 6 / ESTa BUSCANDO",
+   "zona": "centro"
+  },
+  {
+   "desde": 360.0,
+   "hasta": 360.0,
+   "texto": "SE BUSCA A Si / MISMO DAILYWORLD BERLINERZEITUNG / CANADIAN KANADISCHER / MORDER KILLER MORDER / PC GESUCHT HUNTED GESUCHT / LUKAMAGNOTTA LUKAMAGNOTTA LUKAMAGNOTTA / BILDNEWS / BILDNEWS DAILYWORLD BERLINERZEITUNG / KANADISCHER CANADIAN KANADISCHER / MORDER KILLER MORDER / GESUCHT HUNTED GESUCHT / LUKA MAGNOTTA LUKA MAGNOTTA LUKA MAGNOTTA / LUKAMAGNOTTA / KANADISCHER DALYWORLO / MORDER CANADIAN / GESUCHT KILLER / HUNTED / LUKA MAGNOTTA LUKA MAGNOTTA / PC / A Si MISMO",
+   "zona": "centro"
+  },
+  {
+   "desde": 360.5,
+   "hasta": 360.5,
+   "texto": "BILDNEWS DAILYWORLD BERLINERZEITUNG / KANADISCHER CANADIAN KANADISCHER / MORDER KILLER MORDER / PC GESUCHT HUNTED GESUCHT / LUKAMAGNOTTA LUKAMAGNOTTA LUKA MAGNOTTA / BILDNEWS / BILDNEWS DAILYWORLD BERLINERZEITUNG / KANADISCHER CANADIAN KANADISCHER / MORDER KILLER MORDER / GESUCHT HUNTED GESUCHT / LUKA MAGNOTTA LUKA MAGNOTTA LUKA MAGNOTTA / LUKAMAGNOTTA / BILDNEWS DAILYWORLD BERLINERZEITUNG / KANADISCHER CANADIAN KANADISCHER / MORDER KILLER MORDER / GESUCHT HUNTED GESUCHT / LUKAMAGNOTTA LUKAMAGNOTTA LUKAMAGNOTTA / PC / KADIR",
+   "zona": "centro"
+  },
+  {
+   "desde": 361.0,
+   "hasta": 361.0,
+   "texto": "GESUCHT / LUKA / MAGNOTTA / LA FOTO DE",
+   "zona": "arriba"
+  },
+  {
+   "desde": 361.5,
+   "hasta": 361.5,
+   "texto": "GESUCHT / LUKA / MAGNOTTA / NOTICIAS",
+   "zona": "arriba"
+  },
+  {
+   "desde": 362.0,
+   "hasta": 362.5,
+   "texto": "GESUCHT / LUKA / MAGNOTTA / MIRA AL CLIENTE",
+   "zona": "arriba"
+  },
+  {
+   "desde": 363.0,
+   "hasta": 363.0,
+   "texto": "GESUCHT / LUKA / MAGNOTTA / Y ES éL",
+   "zona": "arriba"
+  },
+  {
+   "desde": 363.5,
+   "hasta": 363.5,
+   "texto": "GESUCHT / LUKA / MAGNOTTA / SALE A LA",
+   "zona": "arriba"
+  },
+  {
+   "desde": 364.0,
+   "hasta": 364.0,
+   "texto": "CALLE",
+   "zona": "abajo"
+  },
+  {
+   "desde": 364.5,
+   "hasta": 364.5,
+   "texto": "UNOS POLICiAS",
+   "zona": "abajo"
+  },
+  {
+   "desde": 365.0,
+   "hasta": 365.0,
+   "texto": "QUE PASAN POR",
+   "zona": "abajo"
+  },
+  {
+   "desde": 365.5,
+   "hasta": 365.5,
+   "texto": "Ahi Y ENTRAN",
+   "zona": "abajo"
+  },
+  {
+   "desde": 366.0,
+   "hasta": 366.5,
+   "texto": "JUNTOS LUCA",
+   "zona": "abajo"
+  },
+  {
+   "desde": 367.0,
+   "hasta": 367.0,
+   "texto": "INTERNET CAFE / NOMBRE",
+   "zona": "centro"
+  },
+  {
+   "desde": 367.5,
+   "hasta": 367.5,
+   "texto": "INTERNET CAFE / FALSO",
+   "zona": "centro"
+  },
+  {
+   "desde": 368.0,
+   "hasta": 368.0,
+   "texto": "INTERNET CAFE / Y LUEGO DICE",
+   "zona": "centro"
+  },
+  {
+   "desde": 368.5,
+   "hasta": 368.5,
+   "texto": "ERNET CAFE / SOLO",
+   "zona": "centro"
+  },
+  {
+   "desde": 369.0,
+   "hasta": 369.0,
+   "texto": "《ME / ATRAPARON> / T CAFE / ME ATRAPARON",
+   "zona": "centro"
+  },
+  {
+   "desde": 369.5,
+   "hasta": 369.5,
+   "texto": "XYVDI2CHES / TH3U210 / DELAT· NO FUE",
+   "zona": "centro"
+  },
+  {
+   "desde": 370.0,
+   "hasta": 370.0,
+   "texto": "DELATO NO FUE",
+   "zona": "abajo"
+  },
+  {
+   "desde": 370.5,
+   "hasta": 370.5,
+   "texto": "UNA PISTA",
+   "zona": "abajo"
+  },
+  {
+   "desde": 371.0,
+   "hasta": 371.0,
+   "texto": "INTERNET C / NI UN DETECTIVE",
+   "zona": "centro"
+  },
+  {
+   "desde": 371.5,
+   "hasta": 371.5,
+   "texto": "INTERNET CAFE / FUE",
+   "zona": "centro"
+  },
+  {
+   "desde": 372.0,
+   "hasta": 372.0,
+   "texto": "SU PROPIA / FAMA / INTERNET CAFE / SU PROPIA FAMA",
+   "zona": "centro"
+  },
+  {
+   "desde": 372.5,
+   "hasta": 372.5,
+   "texto": "SU PROPIA / FAMA / INTERNET CAFE / LA QUE HABiA",
+   "zona": "centro"
+  },
+  {
+   "desde": 373.0,
+   "hasta": 373.0,
+   "texto": "SU PROPIA / FAMA / INTERNET CAFE / BUSCADO",
+   "zona": "centro"
+  },
+  {
+   "desde": 373.5,
+   "hasta": 373.5,
+   "texto": "SU PROPIA / FAMA / TODA SU VIDA",
+   "zona": "centro"
+  },
+  {
+   "desde": 374.0,
+   "hasta": 374.0,
+   "texto": "LODEVUELVENA",
+   "zona": "abajo"
+  },
+  {
+   "desde": 374.5,
+   "hasta": 374.5,
+   "texto": "CANADA / CANADa EN",
+   "zona": "centro"
+  },
+  {
+   "desde": 375.0,
+   "hasta": 375.0,
+   "texto": "CANADA / UN AVION MILITAR",
+   "zona": "centro"
+  },
+  {
+   "desde": 375.5,
+   "hasta": 375.5,
+   "texto": "CANADA / -UN AVIN MILITAR",
+   "zona": "abajo"
+  },
+  {
+   "desde": 376.0,
+   "hasta": 376.0,
+   "texto": "EN ELJUICIO",
+   "zona": "abajo"
+  },
+  {
+   "desde": 376.5,
+   "hasta": 376.5,
+   "texto": "QUEUNHOMBRE",
+   "zona": "abajo"
+  },
+  {
+   "desde": 377.0,
+   "hasta": 377.0,
+   "texto": "LLAMADOMANI",
+   "zona": "abajo"
+  },
+  {
+   "desde": 377.5,
+   "hasta": 377.5,
+   "texto": "《MANNY ME / LE ORDENABA",
+   "zona": "centro"
+  },
+  {
+   "desde": 378.0,
+   "hasta": 378.0,
+   "texto": "《MANNY ME LO / ORDENABA》 / LO QUEHACIA",
+   "zona": "centro"
+  },
+  {
+   "desde": 378.5,
+   "hasta": 378.5,
+   "texto": "PERO",
+   "zona": "abajo"
+  },
+  {
+   "desde": 379.0,
+   "hasta": 379.0,
+   "texto": "LOSFISCALES",
+   "zona": "abajo"
+  },
+  {
+   "desde": 379.5,
+   "hasta": 379.5,
+   "texto": "DED6NDESALE",
+   "zona": "abajo"
+  },
+  {
+   "desde": 380.0,
+   "hasta": 380.0,
+   "texto": "INSTINTOS BAJOS / DED6NDESALE",
+   "zona": "centro"
+  },
+  {
+   "desde": 380.5,
+   "hasta": 380.5,
+   "texto": "BAJOS / INSTINTOS / ESE NOMBRE",
+   "zona": "centro"
+  },
+  {
+   "desde": 381.0,
+   "hasta": 381.0,
+   "texto": "BAJOS / INSTINTOS / AGR-1992 / DE LA PELiCULA",
+   "zona": "centro"
+  },
+  {
+   "desde": 381.5,
+   "hasta": 381.5,
+   "texto": "BAJOS / INSTINTOS / UNTHRILLER·1992 / BAJOSINSTINTOS",
+   "zona": "centro"
+  },
+  {
+   "desde": 382.0,
+   "hasta": 382.0,
+   "texto": "BAJOS / INSTINTOS / UNTHRILLER·1992 / BAJOS INSTINTOS",
+   "zona": "centro"
+  },
+  {
+   "desde": 382.5,
+   "hasta": 382.5,
+   "texto": "ANNIE",
+   "zona": "abajo"
+  },
+  {
+   "desde": 383.0,
+   "hasta": 383.0,
+   "texto": "BAJOSINSTINTOS / PERSONAJES / NICK CURRAN / CATHERINE TRAMELL / BETH GARNER / GUS MORAN / MANNYVARGAS / JOHNCORRELLI / LT.WALKER / HAZEL DOBKINS / ESUNPERSONAJE",
+   "zona": "centro"
+  },
+  {
+   "desde": 383.5,
+   "hasta": 383.5,
+   "texto": "BAJOSINSTINTOS / PERSONAJES / NICK CURRAN / CATHERINE TRAMELL / BETHGARNER / GUS MORAN / MANNYVARGAS / JOHN CORRELLI / LT.WALKER / HAZELDOBKINS / DEESAPELICULA",
+   "zona": "centro"
+  },
+  {
+   "desde": 384.0,
+   "hasta": 384.0,
+   "texto": "BAJOSINSTINTOS / PERSONAJES / NICK CURRAN / CATHERINE TRAMELL / BETHGARNER / GUSMORAN / MANNYVARGAS / JOHNCORRELLI / LT.WALKER / HAZEL DOBKINS / DEESAPELICULA",
+   "zona": "centro"
+  },
+  {
+   "desde": 384.5,
+   "hasta": 384.5,
+   "texto": "BAJOSINSTINTOS / PERSONAJES / NICK CURRAN / CATHERINETRAMELL / BETHGARNER / GUSMORAN / MANNYVARGAS / JOHNCORRELLI / LT.WALKER / HAZEL DOBKINS / ELNOMBREFALSO",
+   "zona": "centro"
+  },
+  {
+   "desde": 385.0,
+   "hasta": 385.0,
+   "texto": "BAJOSINSTINTOS / PERSONAJES / NICK CURRAN / CATHERINETRAMELL / BETHGARNER / GUSMORAN / MANNYVARGAS / JOHN CORRELLI / LT. WALKER / HAZELDOBKINS / HOTEL·PARIS / NOM/NAME / EL NOMBRE FALSO / ARRIVEE / 21 26/05",
+   "zona": "centro"
+  },
+  {
+   "desde": 385.5,
+   "hasta": 385.5,
+   "texto": "BAJOSINSTINTOS / PERSONAJES / NICK CURRAN / CATHERINE TRAMELL / BETHGARNER / GUS MORAN / MANNYVARGAS / JOHNCORRELLI / LT. WALKER / HAZELDOBKINS / HOTEL·PARIS / TraUSOEN NOM/NAME / ARRIVEE / 21 26/05",
+   "zona": "centro"
+  },
+  {
+   "desde": 386.0,
+   "hasta": 386.0,
+   "texto": "BAJOSINSTINTOS / PERSONAJES / NICK CURRAN / CATHERINE TRAMELL / BETHGARNER / GUSMORAN / MANNYVARGAS / JOHNCORRELLI / LT. WALKER / HAZELDOBKINS / HOTEL·PARIS / NOM/NAME / HOTEL DE PAR'S / ARRIVEE / 21 26/05",
+   "zona": "centro"
+  },
+  {
+   "desde": 386.5,
+   "hasta": 386.5,
+   "texto": "BAJOSINSTINTOS / PERSONAJES / NICK CURRAN / CATHERINE TRAMELL / BETHGARNER / GUS MORAN / MANNYVARGA / JOHNCORRELL / LT. WALKER / HAZELDOBKINS / HOTEL PARIS / NOM/N ME / TAMBIEN / ARRIVEE / 21 26/05",
+   "zona": "centro"
+  },
+  {
+   "desde": 387.0,
+   "hasta": 387.0,
+   "texto": "EL PICAHIELO / PREUVE·EVIDENCE / PIECEN°P-117 / 2014",
+   "zona": "abajo"
+  },
+  {
+   "desde": 387.5,
+   "hasta": 387.5,
+   "texto": "PREUVE·EVIDENCE / PIECEN°P-117 / 2014 / DESUVIDEO",
+   "zona": "centro"
+  },
+  {
+   "desde": 388.0,
+   "hasta": 388.5,
+   "texto": "PREUVE·EVIDENCE / PIECEN°P-117 / 2014 / DESTORNILLADOR",
+   "zona": "centro"
+  },
+  {
+   "desde": 389.0,
+   "hasta": 389.0,
+   "texto": "PINTADO DE / PREUVE·EVIDENCE / PIECEN°P-117 / 2014 / DEPLATEADO",
+   "zona": "centro"
+  },
+  {
+   "desde": 389.5,
+   "hasta": 389.5,
+   "texto": "PINTADO DE / PLATEADO / PREUVE·EVIDENCE / PIECEN°P-117 / 2014 / DEPLATEADO",
+   "zona": "centro"
+  },
+  {
+   "desde": 390.0,
+   "hasta": 390.0,
+   "texto": "PINTADO DE / PLATEADO / PREUVE·EVIDENCE / PIECEN°P-117 / 2014 / PARECIERAAL",
+   "zona": "centro"
+  },
+  {
+   "desde": 390.5,
+   "hasta": 390.5,
+   "texto": "PINTADO DE / PLATEADO / PREUVE·EVIDENCE / PIECE N° P-117 / 2014 / DELAPELICULA / BAJOS / INSTINTOS / UN THRILLER·1992",
+   "zona": "centro"
+  },
+  {
+   "desde": 391.0,
+   "hasta": 391.0,
+   "texto": "PIECEP-121·LEPLAN / ESCENA1 ESCENA2 ESCENA3 / Musique·Affiche·Camera·Decor / ELJURADO",
+   "zona": "centro"
+  },
+  {
+   "desde": 391.5,
+   "hasta": 391.5,
+   "texto": "PIECEP-121·LEPLAN / ESCENA1 ESCENA2 ESCENA3 / Musique·Affiche·Camera·Decor / NO FUELOCURA",
+   "zona": "centro"
+  },
+  {
+   "desde": 392.0,
+   "hasta": 392.0,
+   "texto": "PIECEP-121·LEPLAN / ESCENA1 ESCENA2 ESCENA3 / Musique·Affiche·Camera·Decor / NOFUELOCURA",
+   "zona": "centro"
+  },
+  {
+   "desde": 392.5,
+   "hasta": 392.5,
+   "texto": "PIECEP-121·LEPLAN / ESCENA1 ESCENA2 ESCENA3 ESC / Musique·Affiche·Camera·Decor / PLANEADOCOMO",
+   "zona": "centro"
+  },
+  {
+   "desde": 393.0,
+   "hasta": 393.0,
+   "texto": "COMO UNA / PELICULA / PIECEP-121·LEPLAN / ENA1 ESCENA2 ESCENA3 ESCENA / Musique·Affiche·Camera·Decor / UNAPELICULA",
+   "zona": "centro"
+  },
+  {
+   "desde": 393.5,
+   "hasta": 393.5,
+   "texto": "COMO UNA / PELICULA / PIECEP-121·LEPLAN / ESCENA2 ESCENA3 ESCENA4 / Musique·Affiche·Camera·Decor / UNAPELCULA",
+   "zona": "centro"
+  },
+  {
+   "desde": 394.0,
+   "hasta": 394.5,
+   "texto": "COMO UNA / PELICULA / PIECEP-121·LEPLAN / ESCENA2 ESCENA3 ESCENA4 / Musique·Affiche·Camera·Decor / POR ESCENA",
+   "zona": "centro"
+  },
+  {
+   "desde": 395.0,
+   "hasta": 395.0,
+   "texto": "COMO UNA / PELICULA / PIECE P-121·LEPLAN / SCENA2 ESCENA3 ESCENA4 ANCA / Musique·Affiche·Camera·Decor / CON SU MUSICA",
+   "zona": "centro"
+  },
+  {
+   "desde": 395.5,
+   "hasta": 395.5,
+   "texto": "COMO UNA / PELICULA / PIECEP-121·LEPLAN / ENA2 ESCENA3 ESCENA4ANCA / Musique·Affiche·Camera·Decor / YW POSTER",
+   "zona": "centro"
+  },
+  {
+   "desde": 396.0,
+   "hasta": 396.0,
+   "texto": "PIECE P-121·LEPLAN / NA2 ESCENA3 ESCENA4ANCA / Musique·Affiche·Camera·Decor / YSU POSTER",
+   "zona": "centro"
+  },
+  {
+   "desde": 396.5,
+   "hasta": 396.5,
+   "texto": "3081 / 23DE DICIEMBRE / ELVEINTITRES",
+   "zona": "centro"
+  },
+  {
+   "desde": 397.0,
+   "hasta": 397.0,
+   "texto": "2014 / 23 DE DICIEMBRE / DEDOSMIL",
+   "zona": "centro"
+  },
+  {
+   "desde": 397.5,
+   "hasta": 397.5,
+   "texto": "2014 / 23DE DICIEMBRE / CATORCE",
+   "zona": "centro"
+  },
+  {
+   "desde": 398.0,
+   "hasta": 398.0,
+   "texto": "2014 / 23 DE DICIEMBRE / LODECLARAN",
+   "zona": "centro"
+  },
+  {
+   "desde": 398.5,
+   "hasta": 398.5,
+   "texto": "CULPABLI / DEASESINATO",
+   "zona": "centro"
+  },
+  {
+   "desde": 399.0,
+   "hasta": 399.0,
+   "texto": "CULPABLE / 66 / DEASESINATO",
+   "zona": "centro"
+  },
+  {
+   "desde": 399.5,
+   "hasta": 399.5,
+   "texto": "CULPABLE / EN PRIMERGRADO",
+   "zona": "centro"
+  },
+  {
+   "desde": 400.0,
+   "hasta": 400.0,
+   "texto": "CADENAPERPETUA",
+   "zona": "abajo"
+  },
+  {
+   "desde": 400.5,
+   "hasta": 400.5,
+   "texto": "CADENA PERPETUA",
+   "zona": "abajo"
+  },
+  {
+   "desde": 401.0,
+   "hasta": 401.0,
+   "texto": "SIN PODER PEDIR",
+   "zona": "abajo"
+  },
+  {
+   "desde": 401.5,
+   "hasta": 401.5,
+   "texto": "LA LIBERTAD",
+   "zona": "abajo"
+  },
+  {
+   "desde": 402.0,
+   "hasta": 402.0,
+   "texto": "ENVEINTICINCO",
+   "zona": "abajo"
+  },
+  {
+   "desde": 402.5,
+   "hasta": 402.5,
+   "texto": "23 / ANOS SIN LIBERTAD / ENVEINTICINCO",
+   "zona": "centro"
+  },
+  {
+   "desde": 403.0,
+   "hasta": 403.0,
+   "texto": "ELPADREDE",
+   "zona": "abajo"
+  },
+  {
+   "desde": 403.5,
+   "hasta": 403.5,
+   "texto": "YUN",
+   "zona": "abajo"
+  },
+  {
+   "desde": 404.0,
+   "hasta": 404.0,
+   "texto": "VIAJ6 DESDE",
+   "zona": "abajo"
+  },
+  {
+   "desde": 404.5,
+   "hasta": 404.5,
+   "texto": "PARA MIRARLO",
+   "zona": "abajo"
+  },
+  {
+   "desde": 405.0,
+   "hasta": 405.0,
+   "texto": "A LA CARA",
+   "zona": "abajo"
+  },
+  {
+   "desde": 405.5,
+   "hasta": 405.5,
+   "texto": "EN EL TRIBUNAL",
+   "zona": "abajo"
+  },
+  {
+   "desde": 406.0,
+   "hasta": 406.5,
+   "texto": "DIANA Y JOHN",
+   "zona": "abajo"
+  },
+  {
+   "desde": 407.0,
+   "hasta": 407.0,
+   "texto": "UN AnO Y",
+   "zona": "abajo"
+  },
+  {
+   "desde": 407.5,
+   "hasta": 407.5,
+   "texto": "UN AO Y",
+   "zona": "abajo"
+  },
+  {
+   "desde": 408.0,
+   "hasta": 408.0,
+   "texto": "AL FINAL",
+   "zona": "abajo"
+  },
+  {
+   "desde": 408.5,
+   "hasta": 409.0,
+   "texto": "DIANA DICE ALGO",
+   "zona": "abajo"
+  },
+  {
+   "desde": 409.5,
+   "hasta": 409.5,
+   "texto": "QUE NO SE",
+   "zona": "abajo"
+  },
+  {
+   "desde": 410.0,
+   "hasta": 410.5,
+   "texto": "DE LA CABEZA",
+   "zona": "abajo"
+  },
+  {
+   "desde": 411.0,
+   "hasta": 411.0,
+   "texto": "SOLO QUERIA",
+   "zona": "abajo"
+  },
+  {
+   "desde": 411.5,
+   "hasta": 411.5,
+   "texto": "PUBLICOYQUE",
+   "zona": "abajo"
+  },
+  {
+   "desde": 412.0,
+   "hasta": 412.0,
+   "texto": "PuBLICO Y QUE",
+   "zona": "abajo"
+  },
+  {
+   "desde": 412.5,
+   "hasta": 412.5,
+   "texto": "TODOS LOS QUE",
+   "zona": "abajo"
+  },
+  {
+   "desde": 413.0,
+   "hasta": 413.0,
+   "texto": "MIR&BAMOS",
+   "zona": "abajo"
+  },
+  {
+   "desde": 413.5,
+   "hasta": 414.0,
+   "texto": "ELLOSINCLUIDOS",
+   "zona": "abajo"
+  },
+  {
+   "desde": 414.5,
+   "hasta": 414.5,
+   "texto": "ERAMOSS / ESEPUBLICO",
+   "zona": "centro"
+  },
+  {
+   "desde": 415.0,
+   "hasta": 415.0,
+   "texto": "ERAMOS SU / PUBLICO / ESEPUBLICO",
+   "zona": "centro"
+  },
+  {
+   "desde": 415.5,
+   "hasta": 415.5,
+   "texto": "ESTA HISTORIA",
+   "zona": "abajo"
+  },
+  {
+   "desde": 416.0,
+   "hasta": 416.0,
+   "texto": "NO DEBERiA",
+   "zona": "abajo"
+  },
+  {
+   "desde": 416.5,
+   "hasta": 416.5,
+   "texto": "TERMINAR",
+   "zona": "abajo"
+  },
+  {
+   "desde": 417.0,
+   "hasta": 417.0,
+   "texto": "CON SU NOMBRE",
+   "zona": "abajo"
+  },
+  {
+   "desde": 417.5,
+   "hasta": 417.5,
+   "texto": "SINO CON EL",
+   "zona": "abajo"
+  },
+  {
+   "desde": 418.0,
+   "hasta": 418.0,
+   "texto": "DE JUN LIN",
+   "zona": "abajo"
+  },
+  {
+   "desde": 418.5,
+   "hasta": 418.5,
+   "texto": "JUNLIN / WUHAN→MONTREAL / QUEVINOA",
+   "zona": "centro"
+  },
+  {
+   "desde": 419.0,
+   "hasta": 419.0,
+   "texto": "JUN LIN / WUHAN→MONTREAL / CANAD?AEMPEZAR",
+   "zona": "centro"
+  },
+  {
+   "desde": 419.5,
+   "hasta": 420.0,
+   "texto": "JUN LIN / WUHAN→MONTREAL / UNAVIDANUEVA",
+   "zona": "centro"
+  },
+  {
+   "desde": 420.5,
+   "hasta": 420.5,
+   "texto": "REGLA",
+   "zona": "abajo"
+  },
+  {
+   "desde": 421.0,
+   "hasta": 421.0,
+   "texto": "ROMPIPRIMERO",
+   "zona": "abajo"
+  },
+  {
+   "desde": 421.5,
+   "hasta": 421.5,
+   "texto": "ROMPI6PRIMERO",
+   "zona": "abajo"
+  },
+  {
+   "desde": 422.0,
+   "hasta": 422.0,
+   "texto": "QUENADIE",
+   "zona": "abajo"
+  },
+  {
+   "desde": 422.5,
+   "hasta": 422.5,
+   "texto": "TOM ENSERIO",
+   "zona": "abajo"
+  },
+  {
+   "desde": 423.0,
+   "hasta": 423.0,
+   "texto": "NO TE METAS",
+   "zona": "abajo"
+  },
+  {
+   "desde": 423.5,
+   "hasta": 423.5,
+   "texto": "NO TE METAS / CON / NO TEMETAS",
+   "zona": "centro"
+  },
+  {
+   "desde": 424.0,
+   "hasta": 424.0,
+   "texto": "NO TEMETAS / CON LOS GATOS / CON LOS GATOS",
+   "zona": "centro"
+  }
+ ],
+ "primer_texto_s": 0.0,
+ "texto_gancho": "SABiAS | NO TE METAS CON LOS / QUE UN HOMBRE | NO TE METAS CON LOS / GATOS / SUBIAINTERNET | SUBI6 A INTERNET | MATANDOGATITOS | 0:28/1:10 / MATANDOGATITOS",
+ "palabras_texto_gancho": 23,
+ "pct_tiempo_con_texto": 100,
+ "habla": {
+  "hay_voz": true,
+  "primera_palabra_s": 0.0,
+  "palabras": 1771,
+  "palabras_por_seg": 4.18,
+  "palabras_por_seg_hablando": 4.84,
+  "palabras_primeros_3s": 12,
+  "frase_primeros_3s": "¿Sabías que un hombre subió a internet un video matando gatitos y"
+ },
+ "volumen": {
+  "integrado_lufs": -7.8,
+  "por_segundo": [
+   -41.1,
+   -5.9,
+   -8.0,
+   -7.0,
+   -7.4,
+   -8.0,
+   -5.7,
+   -8.9,
+   -11.5,
+   -9.6,
+   -7.8,
+   -9.4,
+   -9.8,
+   -8.3,
+   -9.9,
+   -8.6,
+   -8.9,
+   -8.2,
+   -8.7,
+   -6.5,
+   -6.3,
+   -6.7,
+   -10.2,
+   -11.5,
+   -7.0,
+   -7.5,
+   -8.5,
+   -7.1,
+   -9.3,
+   -8.4,
+   -9.3,
+   -7.1,
+   -7.6,
+   -7.8,
+   -9.0,
+   -7.6,
+   -8.8,
+   -10.0,
+   -10.3,
+   -8.4,
+   -7.9,
+   -7.9,
+   -7.7,
+   -10.1,
+   -6.8,
+   -8.7,
+   -8.2,
+   -7.4,
+   -8.5,
+   -8.5,
+   -9.3,
+   -9.6,
+   -8.7,
+   -8.8,
+   -7.1,
+   -9.4,
+   -8.8,
+   -7.7,
+   -10.1,
+   -11.2,
+   -6.5,
+   -9.5,
+   -8.6,
+   -10.4,
+   -8.6,
+   -7.1,
+   -9.0,
+   -8.4,
+   -7.9,
+   -8.6,
+   -8.0,
+   -8.2,
+   -8.2,
+   -9.0,
+   -10.6,
+   -8.6,
+   -8.6,
+   -7.5,
+   -9.1,
+   -8.5,
+   -9.4,
+   -8.1,
+   -6.7,
+   -8.4,
+   -8.6,
+   -10.3,
+   -8.3,
+   -6.8,
+   -9.4,
+   -11.0,
+   -8.2,
+   -7.2,
+   -8.9,
+   -8.1,
+   -7.0,
+   -8.2,
+   -7.2,
+   -8.4,
+   -7.0,
+   -8.5,
+   -8.2,
+   -8.6,
+   -7.8,
+   -7.9,
+   -7.2,
+   -10.4,
+   -8.2,
+   -7.9,
+   -10.6,
+   -8.9,
+   -9.1,
+   -8.4,
+   -10.5,
+   -7.1,
+   -7.2,
+   -9.8,
+   -8.7,
+   -8.9,
+   -7.9,
+   -7.1,
+   -7.9,
+   -8.0,
+   -8.5,
+   -6.5,
+   -10.5,
+   -9.7,
+   -6.0,
+   -8.2,
+   -6.7,
+   -8.1,
+   -8.7,
+   -6.7,
+   -8.8,
+   -8.6,
+   -10.4,
+   -7.5,
+   -8.9,
+   -8.6,
+   -9.2,
+   -7.4,
+   -6.2,
+   -8.3,
+   -9.1,
+   -8.8,
+   -8.4,
+   -6.0,
+   -7.4,
+   -6.9,
+   -6.8,
+   -7.7,
+   -7.2,
+   -9.5,
+   -11.5,
+   -6.7,
+   -9.8,
+   -6.6,
+   -9.0,
+   -8.3,
+   -9.8,
+   -8.4,
+   -6.2,
+   -8.5,
+   -9.1,
+   -7.8,
+   -8.2,
+   -7.8,
+   -9.8,
+   -8.2,
+   -7.7,
+   -9.1,
+   -7.0,
+   -8.2,
+   -8.5,
+   -7.9,
+   -8.1,
+   -8.3,
+   -6.7,
+   -6.6,
+   -9.1,
+   -6.3,
+   -8.6,
+   -9.5,
+   -7.2,
+   -8.5,
+   -7.8,
+   -9.1,
+   -8.6,
+   -7.2,
+   -7.1,
+   -9.4,
+   -9.8,
+   -8.6,
+   -9.4,
+   -10.3,
+   -6.1,
+   -7.2,
+   -9.6,
+   -9.9,
+   -8.1,
+   -8.5,
+   -8.1,
+   -9.4,
+   -7.3,
+   -8.4,
+   -9.3,
+   -8.1,
+   -9.0,
+   -9.1,
+   -8.9,
+   -7.0,
+   -9.1,
+   -7.4,
+   -8.2,
+   -9.9,
+   -8.2,
+   -9.4,
+   -9.7,
+   -7.8,
+   -8.8,
+   -10.1,
+   -8.8,
+   -7.6,
+   -6.2,
+   -6.9,
+   -8.2,
+   -9.4,
+   -7.6,
+   -7.2,
+   -5.8,
+   -10.3,
+   -8.4,
+   -8.1,
+   -7.9,
+   -7.4,
+   -8.8,
+   -7.1,
+   -7.5,
+   -7.7,
+   -8.1,
+   -7.6,
+   -8.3,
+   -8.2,
+   -9.4,
+   -8.6,
+   -6.3,
+   -8.6,
+   -8.9,
+   -9.6,
+   -7.4,
+   -8.4,
+   -7.0,
+   -10.1,
+   -8.0,
+   -9.0,
+   -6.3,
+   -7.8,
+   -10.0,
+   -7.2,
+   -9.6,
+   -7.7,
+   -6.1,
+   -8.9,
+   -8.5,
+   -7.2,
+   -8.9,
+   -7.6,
+   -8.4,
+   -7.2,
+   -8.2,
+   -8.8,
+   -9.7,
+   -8.4,
+   -9.1,
+   -8.3,
+   -6.5,
+   -10.1,
+   -9.0,
+   -9.7,
+   -7.2,
+   -8.0,
+   -7.4,
+   -9.7,
+   -9.9,
+   -9.0,
+   -7.8,
+   -6.5,
+   -6.6,
+   -7.6,
+   -8.2,
+   -6.6,
+   -8.3,
+   -5.3,
+   -8.6,
+   -7.8,
+   -7.2,
+   -8.4,
+   -7.0,
+   -8.9,
+   -9.2,
+   -8.3,
+   -8.0,
+   -9.6,
+   -7.9,
+   -8.1,
+   -7.7,
+   -6.5,
+   -8.2,
+   -7.6,
+   -8.3,
+   -8.8,
+   -7.5,
+   -8.1,
+   -7.7,
+   -7.4,
+   -6.8,
+   -10.2,
+   -8.5,
+   -7.9,
+   -7.6,
+   -8.7,
+   -8.9,
+   -7.4,
+   -8.6,
+   -6.2,
+   -8.8,
+   -11.2,
+   -7.3,
+   -7.9,
+   -9.3,
+   -10.4,
+   -8.0,
+   -8.1,
+   -6.4,
+   -8.1,
+   -6.2,
+   -7.9,
+   -7.5,
+   -9.1,
+   -8.2,
+   -10.6,
+   -7.5,
+   -7.1,
+   -9.6,
+   -8.9,
+   -7.8,
+   -7.6,
+   -8.6,
+   -7.5,
+   -7.6,
+   -7.0,
+   -9.6,
+   -11.4,
+   -9.5,
+   -9.6,
+   -8.4,
+   -8.8,
+   -9.3,
+   -7.0,
+   -7.3,
+   -9.0,
+   -6.3,
+   -7.0,
+   -8.1,
+   -9.3,
+   -9.2,
+   -8.1,
+   -11.1,
+   -8.8,
+   -7.4,
+   -9.7,
+   -6.8,
+   -10.3,
+   -9.5,
+   -8.0,
+   -8.2,
+   -8.0,
+   -6.9,
+   -5.4,
+   -8.7,
+   -6.8,
+   -8.2,
+   -8.1,
+   -9.2,
+   -8.1,
+   -11.6,
+   -9.0,
+   -10.8,
+   -7.5,
+   -7.0,
+   -9.9,
+   -9.1,
+   -8.4,
+   -8.3,
+   -9.4,
+   -8.9,
+   -8.9,
+   -10.0,
+   -6.9,
+   -7.5,
+   -8.2,
+   -10.5,
+   -7.0,
+   -7.2,
+   -9.3,
+   -6.5,
+   -7.7,
+   -7.6,
+   -6.3,
+   -7.3,
+   -6.0,
+   -8.8,
+   -7.1,
+   -9.1,
+   -8.4,
+   -7.2,
+   -10.5,
+   -6.6,
+   -9.1,
+   -7.7,
+   -6.7,
+   -8.9,
+   -8.0,
+   -7.8,
+   -8.7,
+   -12.2
+  ],
+  "silencios": []
+ }
+}

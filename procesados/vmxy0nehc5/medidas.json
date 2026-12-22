@@ -1,0 +1,581 @@
+{
+ "cortes": [
+  10.45,
+  16.0,
+  37.57
+ ],
+ "n_cortes": 3,
+ "primer_corte_s": 10.45,
+ "cortes_por_10s": 0.71,
+ "plano_medio_s": 10.5,
+ "plano_mas_largo_s": 21.57,
+ "texto_pantalla": [
+  {
+   "desde": 0.0,
+   "hasta": 0.0,
+   "texto": "@importacrew / Si compras",
+   "zona": "arriba"
+  },
+  {
+   "desde": 0.5,
+   "hasta": 0.5,
+   "texto": "@importacrew / Si compras solo / R16 91V",
+   "zona": "arriba"
+  },
+  {
+   "desde": 1.0,
+   "hasta": 1.0,
+   "texto": "@importacrew / Si compras solo dos / neumaticos / 205/55R16 / 205/55R16",
+   "zona": "centro"
+  },
+  {
+   "desde": 1.5,
+   "hasta": 1.5,
+   "texto": "@importacrew / Si compras solo dos / neumaticos",
+   "zona": "arriba"
+  },
+  {
+   "desde": 2.0,
+   "hasta": 2.0,
+   "texto": "@importacrew / nuevos,",
+   "zona": "arriba"
+  },
+  {
+   "desde": 2.5,
+   "hasta": 2.5,
+   "texto": "@importacrew / nuevos, / probablemente",
+   "zona": "arriba"
+  },
+  {
+   "desde": 3.0,
+   "hasta": 3.5,
+   "texto": "@importacrew / pondrias",
+   "zona": "arriba"
+  },
+  {
+   "desde": 4.0,
+   "hasta": 4.5,
+   "texto": "@importacrew / pondrias donde no / toca.",
+   "zona": "arriba"
+  },
+  {
+   "desde": 5.0,
+   "hasta": 5.0,
+   "texto": "@importacrew / Delante,",
+   "zona": "arriba"
+  },
+  {
+   "desde": 5.5,
+   "hasta": 5.5,
+   "texto": "@importacrew / Delante,o",
+   "zona": "arriba"
+  },
+  {
+   "desde": 6.0,
+   "hasta": 6.5,
+   "texto": "@importacrew / Delante,o detras?",
+   "zona": "arriba"
+  },
+  {
+   "desde": 7.0,
+   "hasta": 7.0,
+   "texto": "@importacrew / Casi todos",
+   "zona": "arriba"
+  },
+  {
+   "desde": 7.5,
+   "hasta": 7.5,
+   "texto": "@importacrew / Casi todos los ponen",
+   "zona": "arriba"
+  },
+  {
+   "desde": 8.0,
+   "hasta": 8.0,
+   "texto": "@importacrew / Casi todos los ponen / delante,",
+   "zona": "arriba"
+  },
+  {
+   "desde": 8.5,
+   "hasta": 8.5,
+   "texto": "@importacrew / porque",
+   "zona": "arriba"
+  },
+  {
+   "desde": 9.0,
+   "hasta": 9.0,
+   "texto": "@importacrew / porque es donde",
+   "zona": "arriba"
+  },
+  {
+   "desde": 9.5,
+   "hasta": 9.5,
+   "texto": "@importacrew / porque es donde mas / segastan. / 205/55 / R16",
+   "zona": "centro"
+  },
+  {
+   "desde": 10.0,
+   "hasta": 10.0,
+   "texto": "@importacrew / porque es donde mas / se gastan. / 205/55 / R16 / 91V",
+   "zona": "centro"
+  },
+  {
+   "desde": 10.5,
+   "hasta": 10.5,
+   "texto": "@importacrew / Pero cuando / 91V / 205/55 / R16",
+   "zona": "centro"
+  },
+  {
+   "desde": 11.0,
+   "hasta": 11.0,
+   "texto": "@importacrew / Pero cuando llueve, / R16 / 91V",
+   "zona": "centro"
+  },
+  {
+   "desde": 11.5,
+   "hasta": 11.5,
+   "texto": "@importacrew / Pero cuando llueve, / una rueda / 205/55R16 91V",
+   "zona": "arriba"
+  },
+  {
+   "desde": 12.0,
+   "hasta": 12.0,
+   "texto": "@importacrew / gastada / 205/55R16 91V / 205/55 / R16 / B1V",
+   "zona": "centro"
+  },
+  {
+   "desde": 12.5,
+   "hasta": 12.5,
+   "texto": "@importacrew / gastada no / R16 / 91V",
+   "zona": "centro"
+  },
+  {
+   "desde": 13.0,
+   "hasta": 13.0,
+   "texto": "@importacrew / gastada no puede / echar / R16 / 91V",
+   "zona": "centro"
+  },
+  {
+   "desde": 13.5,
+   "hasta": 13.5,
+   "texto": "@importacrew / agua, / 205/55 R16 / 91V / 205/55",
+   "zona": "centro"
+  },
+  {
+   "desde": 14.0,
+   "hasta": 14.0,
+   "texto": "@importacrew / agua, y se / 91V",
+   "zona": "arriba"
+  },
+  {
+   "desde": 14.5,
+   "hasta": 14.5,
+   "texto": "@importacrew / agua, y se queda / flotando / 205/55 / R16",
+   "zona": "centro"
+  },
+  {
+   "desde": 15.0,
+   "hasta": 15.0,
+   "texto": "@importacrew / encima. / 205/55 / A16 R76 / 205/55R16",
+   "zona": "centro"
+  },
+  {
+   "desde": 15.5,
+   "hasta": 15.5,
+   "texto": "@importacrew / encima.",
+   "zona": "arriba"
+  },
+  {
+   "desde": 16.0,
+   "hasta": 16.0,
+   "texto": "@importacrew / Si flotan",
+   "zona": "arriba"
+  },
+  {
+   "desde": 16.5,
+   "hasta": 16.5,
+   "texto": "@importacrew / Si flotan las de",
+   "zona": "arriba"
+  },
+  {
+   "desde": 17.0,
+   "hasta": 17.0,
+   "texto": "@importacrew / Si flotan las de / delante,",
+   "zona": "arriba"
+  },
+  {
+   "desde": 17.5,
+   "hasta": 17.5,
+   "texto": "@importacrew / coche",
+   "zona": "arriba"
+  },
+  {
+   "desde": 18.0,
+   "hasta": 18.0,
+   "texto": "@importacrew / coche se abre",
+   "zona": "arriba"
+  },
+  {
+   "desde": 18.5,
+   "hasta": 18.5,
+   "texto": "@importacrew / coche se abre eh la / curva:",
+   "zona": "arriba"
+  },
+  {
+   "desde": 19.0,
+   "hasta": 19.0,
+   "texto": "@importacrew / coche se / curva:",
+   "zona": "arriba"
+  },
+  {
+   "desde": 19.5,
+   "hasta": 19.5,
+   "texto": "@importacrew / sueltas",
+   "zona": "arriba"
+  },
+  {
+   "desde": 20.0,
+   "hasta": 20.0,
+   "texto": "@importacrew / sueltas el gas,",
+   "zona": "arriba"
+  },
+  {
+   "desde": 20.5,
+   "hasta": 20.5,
+   "texto": "@importacrew / sueltas el gas, y / vuelve",
+   "zona": "arriba"
+  },
+  {
+   "desde": 21.0,
+   "hasta": 21.0,
+   "texto": "@importacrew / agarrar.",
+   "zona": "arriba"
+  },
+  {
+   "desde": 21.5,
+   "hasta": 21.5,
+   "texto": "@importacrew / Pero",
+   "zona": "arriba"
+  },
+  {
+   "desde": 22.0,
+   "hasta": 22.0,
+   "texto": "@importacrew / Pero si flotan",
+   "zona": "arriba"
+  },
+  {
+   "desde": 22.5,
+   "hasta": 22.5,
+   "texto": "@importacrew / Pero si flotan las de",
+   "zona": "arriba"
+  },
+  {
+   "desde": 23.0,
+   "hasta": 23.0,
+   "texto": "@importacrew / Pero si flotan / atras,",
+   "zona": "arriba"
+  },
+  {
+   "desde": 23.5,
+   "hasta": 23.5,
+   "texto": "@importacrew / la parte",
+   "zona": "arriba"
+  },
+  {
+   "desde": 24.0,
+   "hasta": 24.0,
+   "texto": "@importacrew / la parte trasera se",
+   "zona": "arriba"
+  },
+  {
+   "desde": 24.5,
+   "hasta": 24.5,
+   "texto": "@importacrew / la parte trasera se t / escapa,",
+   "zona": "arriba"
+  },
+  {
+   "desde": 25.0,
+   "hasta": 25.0,
+   "texto": "@importacrew / el",
+   "zona": "arriba"
+  },
+  {
+   "desde": 25.5,
+   "hasta": 25.5,
+   "texto": "@importacrew / y el coche",
+   "zona": "arriba"
+  },
+  {
+   "desde": 26.0,
+   "hasta": 26.5,
+   "texto": "@importacrew / y el coche da un / trompo.",
+   "zona": "arriba"
+  },
+  {
+   "desde": 27.0,
+   "hasta": 27.0,
+   "texto": "@importacrew / Es como",
+   "zona": "arriba"
+  },
+  {
+   "desde": 27.5,
+   "hasta": 27.5,
+   "texto": "@importacrew / Es como un dardo:",
+   "zona": "arriba"
+  },
+  {
+   "desde": 28.0,
+   "hasta": 28.0,
+   "texto": "@importacrew / Es como un dardo: / las",
+   "zona": "arriba"
+  },
+  {
+   "desde": 28.5,
+   "hasta": 28.5,
+   "texto": "@importacrew / de",
+   "zona": "arriba"
+  },
+  {
+   "desde": 29.0,
+   "hasta": 29.0,
+   "texto": "@importacrew / de atras lo",
+   "zona": "arriba"
+  },
+  {
+   "desde": 29.5,
+   "hasta": 29.5,
+   "texto": "@importacrew / de atras lo mantienen / 20",
+   "zona": "arriba"
+  },
+  {
+   "desde": 30.0,
+   "hasta": 30.0,
+   "texto": "@importacrew / de atras lo mantienen / recto. / 20",
+   "zona": "arriba"
+  },
+  {
+   "desde": 30.5,
+   "hasta": 30.5,
+   "texto": "@importacrew / Tiralo / 20",
+   "zona": "arriba"
+  },
+  {
+   "desde": 31.0,
+   "hasta": 31.0,
+   "texto": "@importacrew / Tiralo al reves, / 20",
+   "zona": "arriba"
+  },
+  {
+   "desde": 31.5,
+   "hasta": 31.5,
+   "texto": "@importacrew / Tiralo al reves, y se / 20",
+   "zona": "arriba"
+  },
+  {
+   "desde": 32.0,
+   "hasta": 32.5,
+   "texto": "@importacrew / la vuelta. / 20",
+   "zona": "arriba"
+  },
+  {
+   "desde": 33.0,
+   "hasta": 33.0,
+   "texto": "@importacrew / Asi que las",
+   "zona": "arriba"
+  },
+  {
+   "desde": 33.5,
+   "hasta": 33.5,
+   "texto": "@importacrew / Asi que las nuevas,",
+   "zona": "arriba"
+  },
+  {
+   "desde": 34.0,
+   "hasta": 34.0,
+   "texto": "@importacrew / Asi que las nuevas, / siempre",
+   "zona": "arriba"
+  },
+  {
+   "desde": 34.5,
+   "hasta": 34.5,
+   "texto": "@importacrew / detras,",
+   "zona": "arriba"
+  },
+  {
+   "desde": 35.0,
+   "hasta": 35.0,
+   "texto": "@importacrew / detras,aunque",
+   "zona": "arriba"
+  },
+  {
+   "desde": 35.5,
+   "hasta": 35.5,
+   "texto": "@importacrew / detras,aunque tu / coche",
+   "zona": "arriba"
+  },
+  {
+   "desde": 36.0,
+   "hasta": 36.0,
+   "texto": "@importacrew / traccion",
+   "zona": "arriba"
+  },
+  {
+   "desde": 36.5,
+   "hasta": 37.0,
+   "texto": "@importacrew / traccion delantera.",
+   "zona": "arriba"
+  },
+  {
+   "desde": 37.5,
+   "hasta": 37.5,
+   "texto": "@importacrew / Unete",
+   "zona": "arriba"
+  },
+  {
+   "desde": 38.0,
+   "hasta": 38.0,
+   "texto": "@importacrew / Unetea la comunidad",
+   "zona": "arriba"
+  },
+  {
+   "desde": 38.5,
+   "hasta": 39.0,
+   "texto": "@importacrew / ImportaCrew,",
+   "zona": "arriba"
+  },
+  {
+   "desde": 39.5,
+   "hasta": 39.5,
+   "texto": "@importacrew / ImportaCrew,y qle / tus",
+   "zona": "arriba"
+  },
+  {
+   "desde": 40.0,
+   "hasta": 40.0,
+   "texto": "@importacrew / nuevas",
+   "zona": "arriba"
+  },
+  {
+   "desde": 40.5,
+   "hasta": 40.5,
+   "texto": "@importacrew / nuevas vayan",
+   "zona": "arriba"
+  },
+  {
+   "desde": 41.0,
+   "hasta": 41.0,
+   "texto": "@importacrew / nuevas vayan donde",
+   "zona": "arriba"
+  },
+  {
+   "desde": 41.5,
+   "hasta": 41.5,
+   "texto": "@importacrew / nuevas vayan dbnde / tocan.",
+   "zona": "arriba"
+  },
+  {
+   "desde": 42.0,
+   "hasta": 42.5,
+   "texto": "@importacrew / nuevas vayan donde / tocan.",
+   "zona": "arriba"
+  }
+ ],
+ "primer_texto_s": 0.0,
+ "texto_gancho": "@importacrew / Si compras | @importacrew / Si compras solo / R16 91V | @importacrew / Si compras solo dos / neumaticos / 205/55R16 / 205/55R16 | @importacrew / Si compras solo dos / neumaticos | @importacrew / nuevos, | @importacrew / nuevos, / probablemente",
+ "palabras_texto_gancho": 30,
+ "pct_tiempo_con_texto": 100,
+ "habla": {
+  "hay_voz": true,
+  "primera_palabra_s": 0.0,
+  "palabras": 126,
+  "palabras_por_seg": 3.0,
+  "palabras_por_seg_hablando": 3.6,
+  "palabras_primeros_3s": 7,
+  "frase_primeros_3s": "Si compras solo dos neumáticos nuevos, probablemente"
+ },
+ "volumen": {
+  "integrado_lufs": -21.0,
+  "por_segundo": [
+   -49.1,
+   -21.2,
+   -20.7,
+   -20.9,
+   -31.3,
+   -26.0,
+   -33.3,
+   -19.1,
+   -25.3,
+   -22.8,
+   -31.3,
+   -19.4,
+   -22.3,
+   -22.4,
+   -25.7,
+   -33.6,
+   -20.0,
+   -22.8,
+   -22.8,
+   -29.5,
+   -20.2,
+   -28.7,
+   -20.4,
+   -23.2,
+   -24.2,
+   -24.4,
+   -30.2,
+   -22.3,
+   -26.0,
+   -22.6,
+   -25.6,
+   -21.9,
+   -32.0,
+   -19.7,
+   -21.9,
+   -24.4,
+   -22.6,
+   -25.1,
+   -18.9,
+   -20.5,
+   -19.8,
+   -25.7,
+   -54.6
+  ],
+  "silencios": [
+   {
+    "desde": 4.6,
+    "hasta": 5.0
+   },
+   {
+    "desde": 6.4,
+    "hasta": 6.9
+   },
+   {
+    "desde": 10.0,
+    "hasta": 10.5
+   },
+   {
+    "desde": 15.5,
+    "hasta": 16.0
+   },
+   {
+    "desde": 21.2,
+    "hasta": 21.8
+   },
+   {
+    "desde": 32.5,
+    "hasta": 32.9
+   },
+   {
+    "desde": 37.2,
+    "hasta": 37.6
+   },
+   {
+    "desde": 41.7,
+    "hasta": 42.2
+   },
+   {
+    "desde": 42.3,
+    "hasta": 42.8
+   }
+  ]
+ }
+}

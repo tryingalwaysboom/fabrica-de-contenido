@@ -1,0 +1,4039 @@
+{
+ "cortes": [
+  10.47,
+  15.33,
+  18.33,
+  21.23,
+  28.27,
+  52.13,
+  67.9,
+  75.77,
+  80.0,
+  81.47,
+  93.47,
+  98.03,
+  101.07,
+  109.27,
+  111.23,
+  113.93,
+  118.43,
+  124.5,
+  126.8,
+  133.5,
+  136.53,
+  145.83,
+  152.13,
+  165.27,
+  173.1,
+  184.97,
+  191.33,
+  203.27,
+  209.2,
+  226.93,
+  234.4,
+  237.43,
+  238.9,
+  247.7,
+  253.77,
+  263.5,
+  264.63,
+  272.67,
+  282.13,
+  285.63,
+  288.2,
+  290.77,
+  299.27,
+  306.97,
+  310.47,
+  317.0,
+  324.0,
+  327.27
+ ],
+ "n_cortes": 48,
+ "primer_corte_s": 10.47,
+ "cortes_por_10s": 1.4,
+ "plano_medio_s": 6.98,
+ "plano_mas_largo_s": 23.86,
+ "texto_pantalla": [
+  {
+   "desde": 0.0,
+   "hasta": 0.0,
+   "texto": "SABiAS QUE",
+   "zona": "abajo"
+  },
+  {
+   "desde": 0.5,
+   "hasta": 0.5,
+   "texto": "EN ARGENTINA",
+   "zona": "abajo"
+  },
+  {
+   "desde": 1.0,
+   "hasta": 1.0,
+   "texto": "UNOS LADRONES",
+   "zona": "abajo"
+  },
+  {
+   "desde": 1.5,
+   "hasta": 1.5,
+   "texto": "BANCORIO / 234 / UNOS LADRONES",
+   "zona": "centro"
+  },
+  {
+   "desde": 2.0,
+   "hasta": 2.0,
+   "texto": "BANCORIO / 214 / 214 / 214 / ROBARON UN BANCO",
+   "zona": "centro"
+  },
+  {
+   "desde": 2.5,
+   "hasta": 2.5,
+   "texto": "BANCO RIO / 114 / RODEADO",
+   "zona": "centro"
+  },
+  {
+   "desde": 3.0,
+   "hasta": 3.0,
+   "texto": "BANCO RIO / 224 / 314 / POR DOSCIENTOS / 214",
+   "zona": "centro"
+  },
+  {
+   "desde": 3.5,
+   "hasta": 3.5,
+   "texto": "132 / POLICIAS / BANCO RIO / POR DOSCIENTOS",
+   "zona": "centro"
+  },
+  {
+   "desde": 4.0,
+   "hasta": 4.0,
+   "texto": "200 / POLICIAS / BANCO RiO / POLICIASY",
+   "zona": "centro"
+  },
+  {
+   "desde": 4.5,
+   "hasta": 4.5,
+   "texto": "BANCO RIO / CUANDO ENTRARON",
+   "zona": "centro"
+  },
+  {
+   "desde": 5.0,
+   "hasta": 5.0,
+   "texto": "BANCO RiO / ABUSCARLOS",
+   "zona": "centro"
+  },
+  {
+   "desde": 5.5,
+   "hasta": 5.5,
+   "texto": "BANCO RiO / SEHABIAN",
+   "zona": "centro"
+  },
+  {
+   "desde": 6.0,
+   "hasta": 6.5,
+   "texto": "ESFUMADO",
+   "zona": "abajo"
+  },
+  {
+   "desde": 7.0,
+   "hasta": 7.5,
+   "texto": "VENTANASROTAS",
+   "zona": "abajo"
+  },
+  {
+   "desde": 8.0,
+   "hasta": 8.0,
+   "texto": "NIPUERTAS",
+   "zona": "abajo"
+  },
+  {
+   "desde": 8.5,
+   "hasta": 9.0,
+   "texto": "FORZADASNI",
+   "zona": "abajo"
+  },
+  {
+   "desde": 9.5,
+   "hasta": 9.5,
+   "texto": "UNSOLODISPARO",
+   "zona": "abajo"
+  },
+  {
+   "desde": 10.0,
+   "hasta": 10.0,
+   "texto": "DISPAROS / UNSOLODISPARO",
+   "zona": "centro"
+  },
+  {
+   "desde": 10.5,
+   "hasta": 10.5,
+   "texto": "arrio de ricachones / armas ni rencores, / es solo plata / yno amores / SOLOENCONTRARON",
+   "zona": "arriba"
+  },
+  {
+   "desde": 11.0,
+   "hasta": 11.0,
+   "texto": "rrio de ricachones, / armas ni rencores, / es solo plata / yno amores / ARMASDEJUGUETE",
+   "zona": "arriba"
+  },
+  {
+   "desde": 11.5,
+   "hasta": 11.5,
+   "texto": "de ricachones, / as ni rencores, / solo plata / no amores / ARMASDEJUGUETE",
+   "zona": "arriba"
+  },
+  {
+   "desde": 12.0,
+   "hasta": 12.0,
+   "texto": "En barrio de ricachones, / sin armas ni rencores, / es solo plata / Y no amores / YUNCARTEL",
+   "zona": "centro"
+  },
+  {
+   "desde": 12.5,
+   "hasta": 12.5,
+   "texto": "En barrio de ricachones, / sin armas ni rencores, / es solo plata / Y no amores / QUESEBURLABA",
+   "zona": "centro"
+  },
+  {
+   "desde": 13.0,
+   "hasta": 13.0,
+   "texto": "En barrio de ricachones, / sin armas ni rencores, / es solo plata / Y no amores / DETODOSLO",
+   "zona": "centro"
+  },
+  {
+   "desde": 13.5,
+   "hasta": 13.5,
+   "texto": "En barrio de ricachones, / sin armas ni rencores, / es solo plata / Y no amores",
+   "zona": "centro"
+  },
+  {
+   "desde": 14.0,
+   "hasta": 14.0,
+   "texto": "En barrio de ricachones, / sin armas ni rencores, / es solo plata / Y no amores / LLAMARONELROBO",
+   "zona": "centro"
+  },
+  {
+   "desde": 14.5,
+   "hasta": 14.5,
+   "texto": "EL ROBO DEL / En barrio de ricachones, / sin armas ni rencores, / es solo plata / ynoamores / LLAMARONELROBO",
+   "zona": "centro"
+  },
+  {
+   "desde": 15.0,
+   "hasta": 15.0,
+   "texto": "EL ROBO DEL SIGLO / En barrio de ricachones, sin armas ni rencores, / essoloplata / Ynoamores / DELSIGLO",
+   "zona": "centro"
+  },
+  {
+   "desde": 15.5,
+   "hasta": 16.0,
+   "texto": "INCREiBLE NO",
+   "zona": "abajo"
+  },
+  {
+   "desde": 16.5,
+   "hasta": 16.5,
+   "texto": "ES COMO ENTRARON",
+   "zona": "abajo"
+  },
+  {
+   "desde": 17.0,
+   "hasta": 17.0,
+   "texto": "SINO",
+   "zona": "abajo"
+  },
+  {
+   "desde": 17.5,
+   "hasta": 18.0,
+   "texto": "COMO SALIERON",
+   "zona": "abajo"
+  },
+  {
+   "desde": 18.5,
+   "hasta": 18.5,
+   "texto": "Y AL FINAL",
+   "zona": "abajo"
+  },
+  {
+   "desde": 19.0,
+   "hasta": 19.0,
+   "texto": "TRAICIONO LA",
+   "zona": "abajo"
+  },
+  {
+   "desde": 19.5,
+   "hasta": 20.0,
+   "texto": "PERSONA QUE",
+   "zona": "abajo"
+  },
+  {
+   "desde": 20.5,
+   "hasta": 20.5,
+   "texto": "SE IMAGINABAN",
+   "zona": "abajo"
+  },
+  {
+   "desde": 22.0,
+   "hasta": 22.0,
+   "texto": "DE UN HOMBRE",
+   "zona": "abajo"
+  },
+  {
+   "desde": 22.5,
+   "hasta": 23.0,
+   "texto": "QUE NO PARECiA",
+   "zona": "abajo"
+  },
+  {
+   "desde": 23.5,
+   "hasta": 23.5,
+   "texto": "UN LADRON",
+   "zona": "abajo"
+  },
+  {
+   "desde": 24.0,
+   "hasta": 24.0,
+   "texto": "SELLAMABA",
+   "zona": "abajo"
+  },
+  {
+   "desde": 24.5,
+   "hasta": 24.5,
+   "texto": "Fernando Araujo / PINTOR Y PROFESOR DE KARATE / FERNANDOARAUJO",
+   "zona": "centro"
+  },
+  {
+   "desde": 25.0,
+   "hasta": 25.0,
+   "texto": "Fernando Araujo / PINTOR Y PROFESOR DE KARATE / TENIA TREINTA",
+   "zona": "centro"
+  },
+  {
+   "desde": 25.5,
+   "hasta": 25.5,
+   "texto": "ANOS / Fernando Araujo / PINTOR YPROFESOR DE KARATE / YSEIS ANOS",
+   "zona": "centro"
+  },
+  {
+   "desde": 26.0,
+   "hasta": 26.0,
+   "texto": "31 / ANOS / Fernando Araujo / PINTOR YPROFESOR DE KARATE / YSEIS ANOS",
+   "zona": "centro"
+  },
+  {
+   "desde": 26.5,
+   "hasta": 26.5,
+   "texto": "36 / ANOS / Fernando Araujo / PINTORY PROFESOR DE KARATE / ERAPINTOR",
+   "zona": "centro"
+  },
+  {
+   "desde": 27.0,
+   "hasta": 27.0,
+   "texto": "36 / ANOS / Fernando Araujo / PINTOR YPROFESOR DE KARATE / YPROFESOR",
+   "zona": "centro"
+  },
+  {
+   "desde": 27.5,
+   "hasta": 27.5,
+   "texto": "36 / ANOS / Fernando Araujo / PINTOR Y PROFESOR DE KARATE / DEKARATE",
+   "zona": "centro"
+  },
+  {
+   "desde": 28.0,
+   "hasta": 28.0,
+   "texto": "YVIVIA",
+   "zona": "abajo"
+  },
+  {
+   "desde": 28.5,
+   "hasta": 29.0,
+   "texto": "ENACASSUSO",
+   "zona": "abajo"
+  },
+  {
+   "desde": 29.5,
+   "hasta": 29.5,
+   "texto": "UN BARRIO RICO",
+   "zona": "abajo"
+  },
+  {
+   "desde": 30.0,
+   "hasta": 30.0,
+   "texto": "AL NORTE",
+   "zona": "abajo"
+  },
+  {
+   "desde": 30.5,
+   "hasta": 30.5,
+   "texto": "DEBUENOSAIRES",
+   "zona": "abajo"
+  },
+  {
+   "desde": 31.0,
+   "hasta": 31.0,
+   "texto": "ENSU PROPIO",
+   "zona": "abajo"
+  },
+  {
+   "desde": 31.5,
+   "hasta": 31.5,
+   "texto": "BARRIO HABIA",
+   "zona": "abajo"
+  },
+  {
+   "desde": 32.0,
+   "hasta": 32.5,
+   "texto": "BANCORIO / UNA SUCURSAL",
+   "zona": "centro"
+  },
+  {
+   "desde": 33.0,
+   "hasta": 33.0,
+   "texto": "BANCORIO / DEL BANCO RiO",
+   "zona": "centro"
+  },
+  {
+   "desde": 33.5,
+   "hasta": 33.5,
+   "texto": "BANCO RiO / YUNDiA",
+   "zona": "centro"
+  },
+  {
+   "desde": 34.0,
+   "hasta": 34.0,
+   "texto": "BANCO RIO / EMPezO A MIRaRlA",
+   "zona": "centro"
+  },
+  {
+   "desde": 34.5,
+   "hasta": 34.5,
+   "texto": "BANCORIO / EmPEZOA MIRARLA",
+   "zona": "centro"
+  },
+  {
+   "desde": 35.0,
+   "hasta": 35.5,
+   "texto": "BANCORIO / CON OTROS OJOS",
+   "zona": "centro"
+  },
+  {
+   "desde": 36.0,
+   "hasta": 36.0,
+   "texto": "BANCORIO / PENSO EN ROBARLA",
+   "zona": "centro"
+  },
+  {
+   "desde": 36.5,
+   "hasta": 37.0,
+   "texto": "BANCORIO / PERO ENTRAR",
+   "zona": "centro"
+  },
+  {
+   "desde": 37.5,
+   "hasta": 38.0,
+   "texto": "BANCORIO / PORLA PUERTA",
+   "zona": "centro"
+  },
+  {
+   "desde": 38.5,
+   "hasta": 38.5,
+   "texto": "BANCORiO / ENUN BARRIO",
+   "zona": "centro"
+  },
+  {
+   "desde": 39.0,
+   "hasta": 39.5,
+   "texto": "BANCORIO / DE POLICiAS",
+   "zona": "centro"
+  },
+  {
+   "desde": 40.0,
+   "hasta": 40.0,
+   "texto": "BANCORIO / ERAIMPOSIBLEY",
+   "zona": "centro"
+  },
+  {
+   "desde": 40.5,
+   "hasta": 41.0,
+   "texto": "BANCORIO / ABANDONO LA IDEA",
+   "zona": "centro"
+  },
+  {
+   "desde": 41.5,
+   "hasta": 42.0,
+   "texto": "UNAS SEMANAS",
+   "zona": "abajo"
+  },
+  {
+   "desde": 42.5,
+   "hasta": 43.0,
+   "texto": "DESPUES A DIEZ",
+   "zona": "abajo"
+  },
+  {
+   "desde": 43.5,
+   "hasta": 43.5,
+   "texto": "10 / CUADRAS / DEL BANCO",
+   "zona": "centro"
+  },
+  {
+   "desde": 44.0,
+   "hasta": 44.5,
+   "texto": "ENCONTRO ALGO",
+   "zona": "abajo"
+  },
+  {
+   "desde": 45.0,
+   "hasta": 45.0,
+   "texto": "LO CAMBIO TODO",
+   "zona": "abajo"
+  },
+  {
+   "desde": 45.5,
+   "hasta": 45.5,
+   "texto": "LOCAMBIO TODO",
+   "zona": "abajo"
+  },
+  {
+   "desde": 46.0,
+   "hasta": 46.0,
+   "texto": "QUE LA POLICIA",
+   "zona": "abajo"
+  },
+  {
+   "desde": 46.5,
+   "hasta": 47.0,
+   "texto": "TARDARIA HORAS",
+   "zona": "abajo"
+  },
+  {
+   "desde": 47.5,
+   "hasta": 47.5,
+   "texto": "EN DESCUBRIR",
+   "zona": "abajo"
+  },
+  {
+   "desde": 48.0,
+   "hasta": 48.0,
+   "texto": "ENERO / 89101121314 / 15 1617181920 21 / 22232425262728 / 2930 / BANCO / PERO PARA USARLO",
+   "zona": "arriba"
+  },
+  {
+   "desde": 48.5,
+   "hasta": 48.5,
+   "texto": "ENERO / 91011121314 / 120261195 / 22:232425262728 / 2930 / BANCO / PEROPARA USARLO",
+   "zona": "arriba"
+  },
+  {
+   "desde": 49.0,
+   "hasta": 49.0,
+   "texto": "ENERO / 591011121314 / 15101718192021 / 2223242526272 / BANCO / NECESITABA",
+   "zona": "arriba"
+  },
+  {
+   "desde": 49.5,
+   "hasta": 49.5,
+   "texto": "EN / 242024 / 2220 / BANCO / GENTE DINERO",
+   "zona": "arriba"
+  },
+  {
+   "desde": 50.0,
+   "hasta": 50.0,
+   "texto": "BANCO / GENTE DINERO",
+   "zona": "centro"
+  },
+  {
+   "desde": 50.5,
+   "hasta": 50.5,
+   "texto": "ENERO / 901112134 / 15161715192021 / 22232425262728 / YCASIUN",
+   "zona": "centro"
+  },
+  {
+   "desde": 51.0,
+   "hasta": 51.0,
+   "texto": "ANO",
+   "zona": "abajo"
+  },
+  {
+   "desde": 51.5,
+   "hasta": 51.5,
+   "texto": "91011121314 / 1516日7192021 / 22232426262728 / 2930 / DETRABAJO",
+   "zona": "centro"
+  },
+  {
+   "desde": 52.0,
+   "hasta": 52.0,
+   "texto": "PrImErO SumOA",
+   "zona": "abajo"
+  },
+  {
+   "desde": 52.5,
+   "hasta": 52.5,
+   "texto": "SEBASTIAN",
+   "zona": "abajo"
+  },
+  {
+   "desde": 53.0,
+   "hasta": 53.5,
+   "texto": "Sebastian Garcia Bolster / COMPANERO DELCOLEGIO,GENIO DELA MECANICA / GARCIABOLSTER",
+   "zona": "centro"
+  },
+  {
+   "desde": 54.0,
+   "hasta": 54.0,
+   "texto": "Sebastian Garcia Bolster / COMPANERO DELCOLEGIO,GENIO DELA MECANICA / UNCOMPANERO",
+   "zona": "centro"
+  },
+  {
+   "desde": 54.5,
+   "hasta": 54.5,
+   "texto": "Sebastian Garcia Bolster / COMPANERO DELCOLEGIO,GENIO DELA MECANICA / DELCOLEGIOQUE",
+   "zona": "centro"
+  },
+  {
+   "desde": 55.0,
+   "hasta": 55.0,
+   "texto": "Sebastian Garcia Bolster / COMPANERO DELCOLEGIO,GENIO DE LA MECANICA / ERAUNGENIO",
+   "zona": "centro"
+  },
+  {
+   "desde": 55.5,
+   "hasta": 55.5,
+   "texto": "Sebastian Garcia Bolster / COMPANERO DELCOLEGIO,GENIO DELA MECANICA / ERAUNGENIO",
+   "zona": "centro"
+  },
+  {
+   "desde": 56.0,
+   "hasta": 56.0,
+   "texto": "Sebastian Garcia Bolster / COMPANERO DELCOLEGIO,GENIO DE LA MECANICA / CONLASMAQUINAS",
+   "zona": "centro"
+  },
+  {
+   "desde": 56.5,
+   "hasta": 56.5,
+   "texto": "Sebastian Garcia Bolster / COMPANERO DEL COLEGIO,GENIO DELA MECANICA / DESPUESLLEGARON",
+   "zona": "centro"
+  },
+  {
+   "desde": 57.0,
+   "hasta": 57.0,
+   "texto": "DESpUES LLEGARON",
+   "zona": "abajo"
+  },
+  {
+   "desde": 57.5,
+   "hasta": 58.0,
+   "texto": "PROFESIONALES",
+   "zona": "abajo"
+  },
+  {
+   "desde": 58.5,
+   "hasta": 58.5,
+   "texto": "DEVERDAD",
+   "zona": "abajo"
+  },
+  {
+   "desde": 59.0,
+   "hasta": 59.5,
+   "texto": "CONANOS",
+   "zona": "abajo"
+  },
+  {
+   "desde": 60.0,
+   "hasta": 60.0,
+   "texto": "DE CARCEL ENCIMA",
+   "zona": "abajo"
+  },
+  {
+   "desde": 60.5,
+   "hasta": 60.5,
+   "texto": "YELMAS",
+   "zona": "abajo"
+  },
+  {
+   "desde": 61.0,
+   "hasta": 61.0,
+   "texto": "IMPORTANTE",
+   "zona": "abajo"
+  },
+  {
+   "desde": 61.5,
+   "hasta": 61.5,
+   "texto": "DETODOS",
+   "zona": "abajo"
+  },
+  {
+   "desde": 62.0,
+   "hasta": 62.0,
+   "texto": "UNURUGUAYO",
+   "zona": "abajo"
+  },
+  {
+   "desde": 62.5,
+   "hasta": 62.5,
+   "texto": "LLAMADO",
+   "zona": "abajo"
+  },
+  {
+   "desde": 63.0,
+   "hasta": 63.0,
+   "texto": "Luis Mario Vitette Sellanes / URUGUAYO,LADRON DE TODA LA VIDA / LUISMARIO",
+   "zona": "centro"
+  },
+  {
+   "desde": 63.5,
+   "hasta": 63.5,
+   "texto": "Luis Mario Vitette Sellanes / URUGUAYO,LADRONDETODA LAVIDA / VITETSELLANES",
+   "zona": "centro"
+  },
+  {
+   "desde": 64.0,
+   "hasta": 64.0,
+   "texto": "Luis Mario Vitette Sellanes / URUGUAYO,LADRONDETODA LA VIDA / VITETSELLANES",
+   "zona": "centro"
+  },
+  {
+   "desde": 64.5,
+   "hasta": 64.5,
+   "texto": "Luis Mario Vitette Sellanes / URUGUAYO,LADRONDETODA LAVIDA / LLEVABATODA",
+   "zona": "centro"
+  },
+  {
+   "desde": 65.0,
+   "hasta": 65.0,
+   "texto": "Luis Mario Vitette Sellanes / URUGUAYO,LADRONDETODA LAVIDA / LLEVABA TODA",
+   "zona": "centro"
+  },
+  {
+   "desde": 65.5,
+   "hasta": 65.5,
+   "texto": "Luis Mario Vitette Sellanes / URUGUAYO,LADRONDETODA LAVIDA / ENELDELITO",
+   "zona": "centro"
+  },
+  {
+   "desde": 66.0,
+   "hasta": 66.0,
+   "texto": "Luis Mario Vitette Sellanes / URUGUAYO,LADRONDETODA LA VIDA / ENELDELITO",
+   "zona": "centro"
+  },
+  {
+   "desde": 66.5,
+   "hasta": 66.5,
+   "texto": "Luis Mario Vitette Sellanes / URUGUAYO,LADRONDE TODA LA VIDA / GRANDESGOLPES",
+   "zona": "centro"
+  },
+  {
+   "desde": 67.0,
+   "hasta": 67.0,
+   "texto": "Luis Mario Vitette Sellanes / URUGUAYO,LADRONDE TODA LAVIDA / SABiA MUCHO",
+   "zona": "centro"
+  },
+  {
+   "desde": 67.5,
+   "hasta": 67.5,
+   "texto": "SABiA MUCHO",
+   "zona": "abajo"
+  },
+  {
+   "desde": 68.0,
+   "hasta": 68.0,
+   "texto": "SU TRABAJO",
+   "zona": "abajo"
+  },
+  {
+   "desde": 68.5,
+   "hasta": 69.0,
+   "texto": "ABRIR CAJAS",
+   "zona": "abajo"
+  },
+  {
+   "desde": 69.5,
+   "hasta": 69.5,
+   "texto": "ERA HABLAR",
+   "zona": "abajo"
+  },
+  {
+   "desde": 70.0,
+   "hasta": 70.0,
+   "texto": "Y PaRA HACeRLO",
+   "zona": "abajo"
+  },
+  {
+   "desde": 70.5,
+   "hasta": 71.0,
+   "texto": "BIEN TOMO CLASES",
+   "zona": "abajo"
+  },
+  {
+   "desde": 71.5,
+   "hasta": 71.5,
+   "texto": "DE ACTUACION",
+   "zona": "abajo"
+  },
+  {
+   "desde": 72.0,
+   "hasta": 72.0,
+   "texto": "DEACTUACION",
+   "zona": "abajo"
+  },
+  {
+   "desde": 72.5,
+   "hasta": 72.5,
+   "texto": "DURANTE MESES",
+   "zona": "abajo"
+  },
+  {
+   "desde": 73.0,
+   "hasta": 73.0,
+   "texto": "COMPRARON",
+   "zona": "abajo"
+  },
+  {
+   "desde": 73.5,
+   "hasta": 73.5,
+   "texto": "HERRAMIENTAS",
+   "zona": "abajo"
+  },
+  {
+   "desde": 74.0,
+   "hasta": 74.5,
+   "texto": "DISFRACES",
+   "zona": "abajo"
+  },
+  {
+   "desde": 75.0,
+   "hasta": 75.5,
+   "texto": "DE JUGUETE",
+   "zona": "abajo"
+  },
+  {
+   "desde": 76.0,
+   "hasta": 76.0,
+   "texto": "YFABRICARON",
+   "zona": "abajo"
+  },
+  {
+   "desde": 76.5,
+   "hasta": 76.5,
+   "texto": "UNA MAQUINA",
+   "zona": "abajo"
+  },
+  {
+   "desde": 77.0,
+   "hasta": 77.0,
+   "texto": "PARAREVENTAR",
+   "zona": "abajo"
+  },
+  {
+   "desde": 77.5,
+   "hasta": 78.0,
+   "texto": "DESEGURIDAD",
+   "zona": "abajo"
+  },
+  {
+   "desde": 78.5,
+   "hasta": 78.5,
+   "texto": "QUE LLAMARON",
+   "zona": "abajo"
+  },
+  {
+   "desde": 79.0,
+   "hasta": 79.0,
+   "texto": "《CANONI / CANON POWER",
+   "zona": "centro"
+  },
+  {
+   "desde": 79.5,
+   "hasta": 79.5,
+   "texto": "《CANON POWER》 / CANONPOWER",
+   "zona": "centro"
+  },
+  {
+   "desde": 80.0,
+   "hasta": 80.0,
+   "texto": "ENERO / 2006 / 10 11 12 13 14 15 / 16 17 18 19 20 21 22 / 23 24 25  26 27 28 29 / 30 31 / SOLOFALTABA",
+   "zona": "centro"
+  },
+  {
+   "desde": 80.5,
+   "hasta": 80.5,
+   "texto": "ENERO / 2006 / 10 11 12 13 14 15 / 16 17 18 19 20 21 22 / 23 24 25 26 27 28 29 / 30 31 ELEGIR EL DiA",
+   "zona": "centro"
+  },
+  {
+   "desde": 81.0,
+   "hasta": 81.0,
+   "texto": "ENERO / 2006 / 10 11 12 13 14 15 / 16 17 18 19 20 21 22 / 23 24 25 26 27 28 29 / 30 31 ELEGIREL DIA",
+   "zona": "centro"
+  },
+  {
+   "desde": 81.5,
+   "hasta": 81.5,
+   "texto": "BANCO RIO / VIERNES",
+   "zona": "centro"
+  },
+  {
+   "desde": 82.0,
+   "hasta": 82.0,
+   "texto": "29.9 / VIERNES·MEDIODIA / BANCORIO / TRECEDEENERO",
+   "zona": "centro"
+  },
+  {
+   "desde": 82.5,
+   "hasta": 82.5,
+   "texto": "13.01.4 / VIERNES·MEDIODIA / BANCORIO / DEDOSMIL",
+   "zona": "centro"
+  },
+  {
+   "desde": 83.0,
+   "hasta": 83.0,
+   "texto": "13·01·2006 / VIERNES·MEDIODIA / BANCORIO / SEIS",
+   "zona": "centro"
+  },
+  {
+   "desde": 83.5,
+   "hasta": 83.5,
+   "texto": "13·01·2006 / VIERNES·MEDIODIA / BANCORIO / AL MEDIODIA",
+   "zona": "centro"
+  },
+  {
+   "desde": 84.0,
+   "hasta": 84.0,
+   "texto": "BANCORiO / AL MEDIODIA",
+   "zona": "centro"
+  },
+  {
+   "desde": 84.5,
+   "hasta": 84.5,
+   "texto": "BANCORiO / DOS HOMBRES",
+   "zona": "centro"
+  },
+  {
+   "desde": 85.0,
+   "hasta": 85.0,
+   "texto": "BANCO RiO / ENTRANAL BANCO",
+   "zona": "centro"
+  },
+  {
+   "desde": 85.5,
+   "hasta": 85.5,
+   "texto": "BANCO RiO / EESTACIONAMENTO / RiO DE ACASUSSO",
+   "zona": "centro"
+  },
+  {
+   "desde": 86.0,
+   "hasta": 86.0,
+   "texto": "BANCO RiO / EESTACY / UNO DE TRAJE",
+   "zona": "centro"
+  },
+  {
+   "desde": 86.5,
+   "hasta": 86.5,
+   "texto": "BANCO RiO / UNODETRAJE",
+   "zona": "centro"
+  },
+  {
+   "desde": 87.0,
+   "hasta": 87.0,
+   "texto": "INCORiO / YOTRO",
+   "zona": "centro"
+  },
+  {
+   "desde": 87.5,
+   "hasta": 87.5,
+   "texto": "ORiO / DISFRAZADO",
+   "zona": "centro"
+  },
+  {
+   "desde": 88.0,
+   "hasta": 88.0,
+   "texto": "NCO RiO / CONDELANTAL",
+   "zona": "centro"
+  },
+  {
+   "desde": 88.5,
+   "hasta": 88.5,
+   "texto": "ANCO RiO / EESTACIONAMIENTO / YPELUCA",
+   "zona": "centro"
+  },
+  {
+   "desde": 89.0,
+   "hasta": 89.0,
+   "texto": "NCO RiO / EESTACIONAMIENTO / MINUTOS DESPUES",
+   "zona": "centro"
+  },
+  {
+   "desde": 89.5,
+   "hasta": 89.5,
+   "texto": "NCORiO / EESTACIONAMIENTO / LleGANdOS mAs",
+   "zona": "centro"
+  },
+  {
+   "desde": 90.0,
+   "hasta": 90.0,
+   "texto": "ICORiO / LleGandoS mAs",
+   "zona": "centro"
+  },
+  {
+   "desde": 90.5,
+   "hasta": 90.5,
+   "texto": "CO RiO / EESTACIONAMIENT / ENAUTO POR",
+   "zona": "centro"
+  },
+  {
+   "desde": 91.0,
+   "hasta": 91.0,
+   "texto": "NCO RiO / ESTACIONAMIENTO",
+   "zona": "centro"
+  },
+  {
+   "desde": 91.5,
+   "hasta": 91.5,
+   "texto": "BANCO RiO / ESTACIONAMIENTO",
+   "zona": "centro"
+  },
+  {
+   "desde": 92.0,
+   "hasta": 92.0,
+   "texto": "BANCO RiO / YLUEGO",
+   "zona": "centro"
+  },
+  {
+   "desde": 92.5,
+   "hasta": 92.5,
+   "texto": "BANCO RiO / EESTACIONAMIENTO / UNQUINTO",
+   "zona": "centro"
+  },
+  {
+   "desde": 93.0,
+   "hasta": 93.0,
+   "texto": "BANCO RiO / EESTACIONA / CON GORRA",
+   "zona": "centro"
+  },
+  {
+   "desde": 93.5,
+   "hasta": 94.0,
+   "texto": "BANCORIO / SACANSUSARMAS",
+   "zona": "centro"
+  },
+  {
+   "desde": 94.5,
+   "hasta": 94.5,
+   "texto": "BANCORIO / YENSEGUNDOS",
+   "zona": "centro"
+  },
+  {
+   "desde": 95.0,
+   "hasta": 95.0,
+   "texto": "BANCO RIO / EL BANCOES",
+   "zona": "centro"
+  },
+  {
+   "desde": 95.5,
+   "hasta": 95.5,
+   "texto": "BANCORIO / SUYO",
+   "zona": "centro"
+  },
+  {
+   "desde": 96.0,
+   "hasta": 96.0,
+   "texto": "BANCO RIO / VEINTITRES",
+   "zona": "centro"
+  },
+  {
+   "desde": 96.5,
+   "hasta": 96.5,
+   "texto": "18 / REHENES / BANCORIO / PERSONAS QUEDAN",
+   "zona": "centro"
+  },
+  {
+   "desde": 97.0,
+   "hasta": 97.0,
+   "texto": "23 / REHENES / BANCORIO / PERSONAS QUEDAN",
+   "zona": "centro"
+  },
+  {
+   "desde": 97.5,
+   "hasta": 97.5,
+   "texto": "23 / REHENES / BANCORIO / COMOREHENES",
+   "zona": "centro"
+  },
+  {
+   "desde": 98.0,
+   "hasta": 98.0,
+   "texto": "CAN213/0/0612.4 / PERO EL JEFE",
+   "zona": "centro"
+  },
+  {
+   "desde": 98.5,
+   "hasta": 98.5,
+   "texto": "CAM312/0/0612:2 / CM4130V12:4 / C21/0V0612:41 CAM113/0V0612:40 / DE SEGURIDAD",
+   "zona": "centro"
+  },
+  {
+   "desde": 99.0,
+   "hasta": 99.0,
+   "texto": "CAM313/01/0612:42 / CAM4/0V0612:43 / CAM213/01/0612:41 CAM13/01/061240 / Lo ve todo",
+   "zona": "centro"
+  },
+  {
+   "desde": 99.5,
+   "hasta": 99.5,
+   "texto": "CAM313/01/0612:42 / CAM413/01V0612:43 / CAM213/01/0612:41 CAM113/01/0612:40 / POr LAS CAmaRAS",
+   "zona": "centro"
+  },
+  {
+   "desde": 100.0,
+   "hasta": 100.0,
+   "texto": "CAM313/01/0612:42 / CAM413/0V0612:43 / CAM213/0V0612:41 CAM113/01/0612:40 / POr LAS CAMARAS",
+   "zona": "centro"
+  },
+  {
+   "desde": 100.5,
+   "hasta": 100.5,
+   "texto": "CAM313/01/0612:42 / CAM413/0V0612:43 / CAM213/01V0612:41 CAM113/01/0612:40 / ALARMA",
+   "zona": "centro"
+  },
+  {
+   "desde": 101.0,
+   "hasta": 101.0,
+   "texto": "BANCORIO / EN MINUTOS",
+   "zona": "centro"
+  },
+  {
+   "desde": 101.5,
+   "hasta": 101.5,
+   "texto": "BANCORIO / EL BANCO",
+   "zona": "centro"
+  },
+  {
+   "desde": 102.0,
+   "hasta": 102.0,
+   "texto": "BANCORiO / ESTA RODEADO",
+   "zona": "centro"
+  },
+  {
+   "desde": 102.5,
+   "hasta": 102.5,
+   "texto": "BANCORiO / PATRULLEROS",
+   "zona": "centro"
+  },
+  {
+   "desde": 103.0,
+   "hasta": 103.0,
+   "texto": "BANCORIO / 214 / PATRULLEROS",
+   "zona": "centro"
+  },
+  {
+   "desde": 103.5,
+   "hasta": 103.5,
+   "texto": "BANCORIO / 214 / El grUpO HaLCOn",
+   "zona": "centro"
+  },
+  {
+   "desde": 104.0,
+   "hasta": 104.0,
+   "texto": "BANCORiO / 214 / 214 / EL GrUpO HaLCON",
+   "zona": "centro"
+  },
+  {
+   "desde": 104.5,
+   "hasta": 104.5,
+   "texto": "BANCORIO / 214 FRANCOTIRADORES / 214 / 21年",
+   "zona": "abajo"
+  },
+  {
+   "desde": 105.0,
+   "hasta": 105.0,
+   "texto": "BANCORIO / 214 / 214 / FRANCOTIRADORES",
+   "zona": "abajo"
+  },
+  {
+   "desde": 105.5,
+   "hasta": 105.5,
+   "texto": "BANCO RIO / 214 / YLaSCAMARAS",
+   "zona": "centro"
+  },
+  {
+   "desde": 106.0,
+   "hasta": 106.0,
+   "texto": "BANCO RIO / 214 / 21 / DE TELEVISION",
+   "zona": "centro"
+  },
+  {
+   "desde": 106.5,
+   "hasta": 106.5,
+   "texto": "BANCORIO / TRANSMITIENDO",
+   "zona": "centro"
+  },
+  {
+   "desde": 107.0,
+   "hasta": 107.0,
+   "texto": "ENVIVO / BANCORIO / ENVIVO / TOMADEREHENESENACASSUSO / Banco Rio·San Isidro·23personas adentro",
+   "zona": "centro"
+  },
+  {
+   "desde": 107.5,
+   "hasta": 107.5,
+   "texto": "ENVIVO BANCO RIO / 216 214 / 214 / PARACUALQUIER / TOMADEREHENESENACASSUSO / Banco Rio·SanIsidro·23personasadentro",
+   "zona": "centro"
+  },
+  {
+   "desde": 108.0,
+   "hasta": 108.0,
+   "texto": "ENVIVO / LADRON ESO SERIA / TOMA DE REHENES EN ACASSUSO / Banco Rio·San Isidro·23 personas adentro",
+   "zona": "abajo"
+  },
+  {
+   "desde": 108.5,
+   "hasta": 108.5,
+   "texto": "LADRON ESO SERiA",
+   "zona": "abajo"
+  },
+  {
+   "desde": 109.0,
+   "hasta": 109.0,
+   "texto": "EL FINAL",
+   "zona": "abajo"
+  },
+  {
+   "desde": 109.5,
+   "hasta": 109.5,
+   "texto": "PEROPARA ELLOS",
+   "zona": "abajo"
+  },
+  {
+   "desde": 110.0,
+   "hasta": 110.0,
+   "texto": "ERA",
+   "zona": "abajo"
+  },
+  {
+   "desde": 110.5,
+   "hasta": 110.5,
+   "texto": "PARTEDELPLAN",
+   "zona": "abajo"
+  },
+  {
+   "desde": 111.0,
+   "hasta": 111.0,
+   "texto": "ADENTRO",
+   "zona": "abajo"
+  },
+  {
+   "desde": 111.5,
+   "hasta": 112.0,
+   "texto": "EL URUGUAYO TOMA",
+   "zona": "abajo"
+  },
+  {
+   "desde": 112.5,
+   "hasta": 112.5,
+   "texto": "El TELEFONO",
+   "zona": "abajo"
+  },
+  {
+   "desde": 113.0,
+   "hasta": 113.0,
+   "texto": "YEMPIEZA",
+   "zona": "abajo"
+  },
+  {
+   "desde": 113.5,
+   "hasta": 113.5,
+   "texto": "ANEGOCIAR",
+   "zona": "abajo"
+  },
+  {
+   "desde": 114.0,
+   "hasta": 114.0,
+   "texto": "HABLA TRANQUILO",
+   "zona": "abajo"
+  },
+  {
+   "desde": 114.5,
+   "hasta": 115.0,
+   "texto": "ENVIVO / EDUCADO",
+   "zona": "centro"
+  },
+  {
+   "desde": 115.5,
+   "hasta": 115.5,
+   "texto": "ENVIVO / SIN APURO",
+   "zona": "centro"
+  },
+  {
+   "desde": 116.0,
+   "hasta": 116.0,
+   "texto": "ENVIVO / YLA PRENSA",
+   "zona": "centro"
+  },
+  {
+   "desde": 116.5,
+   "hasta": 116.5,
+   "texto": "ENVIVO / 《ELHOMBREDELTRAJEGRIS / LO BAUTIZA",
+   "zona": "centro"
+  },
+  {
+   "desde": 117.0,
+   "hasta": 117.0,
+   "texto": "ENVIVO / 《ELHOMBREDELTRAJEGRIS / EL HOMBRE",
+   "zona": "centro"
+  },
+  {
+   "desde": 117.5,
+   "hasta": 117.5,
+   "texto": "ENVIVO / 《ELHOMBREDELTRAJEGRIS / DEL TRAJE GRIS",
+   "zona": "centro"
+  },
+  {
+   "desde": 118.0,
+   "hasta": 118.0,
+   "texto": "ENVIVO / 《ELHOMBREDEL TRAJEGRIS》 / DELTRAJE GRIS",
+   "zona": "centro"
+  },
+  {
+   "desde": 118.5,
+   "hasta": 118.5,
+   "texto": "BANCO RiO / YDE TIEMPO",
+   "zona": "centro"
+  },
+  {
+   "desde": 119.0,
+   "hasta": 119.0,
+   "texto": "BANCORiO / ESTACONAMIENTO / PROMETE",
+   "zona": "centro"
+  },
+  {
+   "desde": 119.5,
+   "hasta": 120.0,
+   "texto": "BANCORiO / SOLTARREHENES",
+   "zona": "centro"
+  },
+  {
+   "desde": 120.5,
+   "hasta": 120.5,
+   "texto": "BANCORiO / YLOCUmPLE",
+   "zona": "centro"
+  },
+  {
+   "desde": 121.0,
+   "hasta": 121.0,
+   "texto": "BANCORiO / EESTACIDNAMHS / PRIMERO",
+   "zona": "centro"
+  },
+  {
+   "desde": 121.5,
+   "hasta": 121.5,
+   "texto": "BANCORiO / EESTACIONAN / ELGUARDIA",
+   "zona": "centro"
+  },
+  {
+   "desde": 122.0,
+   "hasta": 122.0,
+   "texto": "BANCO RiO / EESTACION / DESPUES",
+   "zona": "centro"
+  },
+  {
+   "desde": 122.5,
+   "hasta": 122.5,
+   "texto": "BANCO RiO / EESTACIO / UN EMPLEADO",
+   "zona": "centro"
+  },
+  {
+   "desde": 123.0,
+   "hasta": 123.0,
+   "texto": "BANCO RiO / EESTAC / DESPUES",
+   "zona": "centro"
+  },
+  {
+   "desde": 123.5,
+   "hasta": 123.5,
+   "texto": "BANCO RiO / EESTA / UNA MUJER",
+   "zona": "centro"
+  },
+  {
+   "desde": 124.0,
+   "hasta": 124.0,
+   "texto": "BANCO RiO / EEST / EMBARAZADA",
+   "zona": "centro"
+  },
+  {
+   "desde": 124.5,
+   "hasta": 124.5,
+   "texto": "ENVIVO / ELHOMBREDELTRAJEGRIS / AFUERA",
+   "zona": "centro"
+  },
+  {
+   "desde": 125.0,
+   "hasta": 125.5,
+   "texto": "ENVIVO / \"ELHOMBREDELTRAJEGRIS / LOS NEGOCIADORES",
+   "zona": "centro"
+  },
+  {
+   "desde": 126.0,
+   "hasta": 126.5,
+   "texto": "ENVIVO / 《ELHOMBREDELTRAJEGRIS / VAN GANANDO",
+   "zona": "centro"
+  },
+  {
+   "desde": 127.0,
+   "hasta": 127.0,
+   "texto": "BANCO RiO / YADENTROPASA",
+   "zona": "centro"
+  },
+  {
+   "desde": 127.5,
+   "hasta": 128.0,
+   "texto": "BANCO RIO / ALGO RARiSIMO",
+   "zona": "centro"
+  },
+  {
+   "desde": 128.5,
+   "hasta": 128.5,
+   "texto": "BANCO RIO / LOSLADRONES",
+   "zona": "centro"
+  },
+  {
+   "desde": 129.0,
+   "hasta": 129.0,
+   "texto": "BANCO RIO / PIDEN PIZZAS",
+   "zona": "centro"
+  },
+  {
+   "desde": 129.5,
+   "hasta": 129.5,
+   "texto": "BANCO RiO / PIDENPIZZAS",
+   "zona": "centro"
+  },
+  {
+   "desde": 130.0,
+   "hasta": 130.0,
+   "texto": "BANCO RIO / YGASEOSAS",
+   "zona": "centro"
+  },
+  {
+   "desde": 130.5,
+   "hasta": 130.5,
+   "texto": "BANCO RiO / PARALOSREHENES",
+   "zona": "centro"
+  },
+  {
+   "desde": 131.0,
+   "hasta": 131.0,
+   "texto": "BANCO R / YHASTA",
+   "zona": "centro"
+  },
+  {
+   "desde": 131.5,
+   "hasta": 131.5,
+   "texto": "BANCO / LECANTAN",
+   "zona": "centro"
+  },
+  {
+   "desde": 132.0,
+   "hasta": 132.0,
+   "texto": "BANCO / CUMPLEANOS",
+   "zona": "centro"
+  },
+  {
+   "desde": 132.5,
+   "hasta": 132.5,
+   "texto": "BANCO / AUNODE",
+   "zona": "centro"
+  },
+  {
+   "desde": 133.0,
+   "hasta": 133.0,
+   "texto": "BANCO / SOTE.",
+   "zona": "centro"
+  },
+  {
+   "desde": 133.5,
+   "hasta": 133.5,
+   "texto": "BANCO RiO / PERO MIENTRAS",
+   "zona": "centro"
+  },
+  {
+   "desde": 134.0,
+   "hasta": 134.0,
+   "texto": "BANCO RiO / TOdOS MIRAN",
+   "zona": "centro"
+  },
+  {
+   "desde": 134.5,
+   "hasta": 134.5,
+   "texto": "BANCO RiO / LA PUERTA",
+   "zona": "centro"
+  },
+  {
+   "desde": 135.0,
+   "hasta": 135.0,
+   "texto": "BANCO RIO / NADIE MIRA",
+   "zona": "centro"
+  },
+  {
+   "desde": 135.5,
+   "hasta": 135.5,
+   "texto": "NADIE MIRA",
+   "zona": "abajo"
+  },
+  {
+   "desde": 136.0,
+   "hasta": 136.0,
+   "texto": "LA BOVEDA",
+   "zona": "abajo"
+  },
+  {
+   "desde": 136.5,
+   "hasta": 137.0,
+   "texto": "AHi ABAJOEL",
+   "zona": "abajo"
+  },
+  {
+   "desde": 137.5,
+   "hasta": 137.5,
+   "texto": "DeLA bANDA",
+   "zona": "abajo"
+  },
+  {
+   "desde": 138.0,
+   "hasta": 138.0,
+   "texto": "EsTA REVENTANDO",
+   "zona": "abajo"
+  },
+  {
+   "desde": 138.5,
+   "hasta": 138.5,
+   "texto": "CAJAS",
+   "zona": "abajo"
+  },
+  {
+   "desde": 139.0,
+   "hasta": 139.0,
+   "texto": "DESEGURIDAD",
+   "zona": "abajo"
+  },
+  {
+   "desde": 139.5,
+   "hasta": 140.0,
+   "texto": "UNA PORUNA",
+   "zona": "abajo"
+  },
+  {
+   "desde": 140.5,
+   "hasta": 140.5,
+   "texto": "JOYAS",
+   "zona": "abajo"
+  },
+  {
+   "desde": 141.0,
+   "hasta": 142.0,
+   "texto": "DOLARES EUROS",
+   "zona": "abajo"
+  },
+  {
+   "desde": 142.5,
+   "hasta": 142.5,
+   "texto": "LOSAHORROS",
+   "zona": "abajo"
+  },
+  {
+   "desde": 143.0,
+   "hasta": 143.0,
+   "texto": "paralacasa / DETODAUNA",
+   "zona": "abajo"
+  },
+  {
+   "desde": 143.5,
+   "hasta": 143.5,
+   "texto": "para tacasa / VIDA",
+   "zona": "abajo"
+  },
+  {
+   "desde": 144.0,
+   "hasta": 144.0,
+   "texto": "paratacasa / ABRENCIENTO",
+   "zona": "abajo"
+  },
+  {
+   "desde": 144.5,
+   "hasta": 144.5,
+   "texto": "90 / CAJAS ABIERTAS / rcasa / CUARENTA",
+   "zona": "centro"
+  },
+  {
+   "desde": 145.0,
+   "hasta": 145.0,
+   "texto": "145 / CAJAS ABIERTAS / paratacasa / YCINCO CAJAS",
+   "zona": "centro"
+  },
+  {
+   "desde": 145.5,
+   "hasta": 145.5,
+   "texto": "paratucasa / YCINCO CAJAS",
+   "zona": "abajo"
+  },
+  {
+   "desde": 146.0,
+   "hasta": 146.0,
+   "texto": "55 / 21 / Y MEDIA",
+   "zona": "centro"
+  },
+  {
+   "desde": 146.5,
+   "hasta": 146.5,
+   "texto": "16:39 / PIDE COMIDA / DELA TARDE",
+   "zona": "centro"
+  },
+  {
+   "desde": 147.0,
+   "hasta": 147.0,
+   "texto": "16:30 / PIDECOMIDA / EL HOMBRE",
+   "zona": "centro"
+  },
+  {
+   "desde": 147.5,
+   "hasta": 147.5,
+   "texto": "16:30 / PIDECOMIDA / DEL TRAJE GRIS",
+   "zona": "centro"
+  },
+  {
+   "desde": 148.0,
+   "hasta": 148.5,
+   "texto": "PIde ALGO mAs",
+   "zona": "abajo"
+  },
+  {
+   "desde": 149.0,
+   "hasta": 149.0,
+   "texto": "COMIDA YBEBIDA",
+   "zona": "abajo"
+  },
+  {
+   "desde": 149.5,
+   "hasta": 149.5,
+   "texto": "COMIDA Y BEBIDA",
+   "zona": "abajo"
+  },
+  {
+   "desde": 150.0,
+   "hasta": 150.0,
+   "texto": "PORQUE DICE QUE",
+   "zona": "abajo"
+  },
+  {
+   "desde": 150.5,
+   "hasta": 151.0,
+   "texto": "SEENTREGUEN",
+   "zona": "abajo"
+  },
+  {
+   "desde": 151.5,
+   "hasta": 151.5,
+   "texto": "VANA PASAR",
+   "zona": "abajo"
+  },
+  {
+   "desde": 152.0,
+   "hasta": 152.0,
+   "texto": "BANCO RiO / DESPUES",
+   "zona": "centro"
+  },
+  {
+   "desde": 152.5,
+   "hasta": 153.0,
+   "texto": "BANCORiO / EESTACIONAMIENTO / DE ESO SILENCIO",
+   "zona": "centro"
+  },
+  {
+   "desde": 153.5,
+   "hasta": 153.5,
+   "texto": "BANCO RiO / PASA UNA HORA",
+   "zona": "centro"
+  },
+  {
+   "desde": 154.0,
+   "hasta": 154.0,
+   "texto": "4:29 / BANCO RiO / PASA UNA HORA",
+   "zona": "centro"
+  },
+  {
+   "desde": 154.5,
+   "hasta": 154.5,
+   "texto": "BANCO RiO / PASAN DOS",
+   "zona": "centro"
+  },
+  {
+   "desde": 155.0,
+   "hasta": 155.0,
+   "texto": "22:81 / BANCO RiO / Y AFUERA NADIE",
+   "zona": "centro"
+  },
+  {
+   "desde": 155.5,
+   "hasta": 155.5,
+   "texto": "18:30 / BANCO RiO / EESTACIO / Y AFUERA NADIE",
+   "zona": "centro"
+  },
+  {
+   "desde": 156.0,
+   "hasta": 156.0,
+   "texto": "18:30 / BANCO RiO / ESTACI / ENTIENDE NADA",
+   "zona": "centro"
+  },
+  {
+   "desde": 156.5,
+   "hasta": 156.5,
+   "texto": "BANCO RiO / ESTACI / HASTA QUE A",
+   "zona": "centro"
+  },
+  {
+   "desde": 157.0,
+   "hasta": 157.0,
+   "texto": "BANCO RiO / SIETE",
+   "zona": "centro"
+  },
+  {
+   "desde": 157.5,
+   "hasta": 157.5,
+   "texto": "17:06 / BANGO / DELA TARDE",
+   "zona": "centro"
+  },
+  {
+   "desde": 158.0,
+   "hasta": 158.0,
+   "texto": "BAN / UNA REHEnLlaMA",
+   "zona": "centro"
+  },
+  {
+   "desde": 158.5,
+   "hasta": 158.5,
+   "texto": "BA / UNa RehEnLlaMa",
+   "zona": "centro"
+  },
+  {
+   "desde": 159.0,
+   "hasta": 159.0,
+   "texto": "BA / ASUHERMANA",
+   "zona": "centro"
+  },
+  {
+   "desde": 159.5,
+   "hasta": 159.5,
+   "texto": "BANC / HACE RATO QUE",
+   "zona": "centro"
+  },
+  {
+   "desde": 160.0,
+   "hasta": 160.0,
+   "texto": "NCOFiO / NO SE ESCUCHA",
+   "zona": "centro"
+  },
+  {
+   "desde": 160.5,
+   "hasta": 160.5,
+   "texto": "LOS LADRONES",
+   "zona": "abajo"
+  },
+  {
+   "desde": 161.0,
+   "hasta": 161.5,
+   "texto": "El GRUPO HaLCON",
+   "zona": "abajo"
+  },
+  {
+   "desde": 162.0,
+   "hasta": 162.0,
+   "texto": "ENTRA CON TODO",
+   "zona": "abajo"
+  },
+  {
+   "desde": 162.5,
+   "hasta": 162.5,
+   "texto": "POLICIA POUCIA / POLICIA / ENTRA CON TODO",
+   "zona": "centro"
+  },
+  {
+   "desde": 163.0,
+   "hasta": 163.0,
+   "texto": "POUCIA / OUCIA / ESTAN",
+   "zona": "centro"
+  },
+  {
+   "desde": 163.5,
+   "hasta": 163.5,
+   "texto": "BAN / AHi ASUSTADOS",
+   "zona": "centro"
+  },
+  {
+   "desde": 164.0,
+   "hasta": 164.0,
+   "texto": "AHi ASUSTADOS",
+   "zona": "abajo"
+  },
+  {
+   "desde": 164.5,
+   "hasta": 164.5,
+   "texto": "BAN / PERO VIVOS",
+   "zona": "centro"
+  },
+  {
+   "desde": 165.0,
+   "hasta": 165.0,
+   "texto": "BAL / Y LOSLADRONES",
+   "zona": "centro"
+  },
+  {
+   "desde": 165.5,
+   "hasta": 165.5,
+   "texto": "BANO / Y LOS LAdRONES",
+   "zona": "centro"
+  },
+  {
+   "desde": 166.0,
+   "hasta": 166.0,
+   "texto": "POLICI / No EstAN",
+   "zona": "centro"
+  },
+  {
+   "desde": 166.5,
+   "hasta": 166.5,
+   "texto": "POLICIA / NO HAY NAdIE",
+   "zona": "centro"
+  },
+  {
+   "desde": 167.0,
+   "hasta": 167.0,
+   "texto": "En LOS bANoS",
+   "zona": "abajo"
+  },
+  {
+   "desde": 167.5,
+   "hasta": 167.5,
+   "texto": "OFICINA / AZOTEA / EN LOS bANOS",
+   "zona": "centro"
+  },
+  {
+   "desde": 168.0,
+   "hasta": 168.0,
+   "texto": "AZOTEA / EN LAS OFICINAS",
+   "zona": "centro"
+  },
+  {
+   "desde": 168.5,
+   "hasta": 168.5,
+   "texto": "AZOTEA / NI eN El",
+   "zona": "centro"
+  },
+  {
+   "desde": 169.0,
+   "hasta": 169.0,
+   "texto": "TECHO",
+   "zona": "abajo"
+  },
+  {
+   "desde": 169.5,
+   "hasta": 169.5,
+   "texto": "BANCO RiO / CINCO HOMBRES",
+   "zona": "centro"
+  },
+  {
+   "desde": 170.0,
+   "hasta": 170.0,
+   "texto": "BANCO RIO / SE ESFUMARON",
+   "zona": "centro"
+  },
+  {
+   "desde": 170.5,
+   "hasta": 170.5,
+   "texto": "BANCO RIO / DE UN BANCO",
+   "zona": "centro"
+  },
+  {
+   "desde": 171.0,
+   "hasta": 171.0,
+   "texto": "BANCO RIO / RODEADO / 214",
+   "zona": "centro"
+  },
+  {
+   "desde": 171.5,
+   "hasta": 171.5,
+   "texto": "BANCO RIO / POR DOSCIENTOS",
+   "zona": "centro"
+  },
+  {
+   "desde": 172.0,
+   "hasta": 172.0,
+   "texto": "145 / POLICiAS / BANCORIO / POR DOSCIENTOS",
+   "zona": "centro"
+  },
+  {
+   "desde": 172.5,
+   "hasta": 172.5,
+   "texto": "200 / POLICIAS / BANCO RIO / POLICiAS",
+   "zona": "centro"
+  },
+  {
+   "desde": 173.0,
+   "hasta": 173.0,
+   "texto": "En barrio dericachones, sin armas ni rencores, / essoloplata / Ynoamores / ENLA BOVEDA",
+   "zona": "centro"
+  },
+  {
+   "desde": 173.5,
+   "hasta": 173.5,
+   "texto": "En barrio de ricachones, sin armas ni rencores. / ess6loplata ynoamores / ENCUENTRAN",
+   "zona": "centro"
+  },
+  {
+   "desde": 174.0,
+   "hasta": 174.0,
+   "texto": "Enbarrio dericachones. sin armas ni rencores, / essoloplata / ynoamores / LASCAJAS",
+   "zona": "centro"
+  },
+  {
+   "desde": 174.5,
+   "hasta": 174.5,
+   "texto": "En barrio dericachones, sin armas ni rencores, / essoloplata / ynoamores / ABIERTAS",
+   "zona": "centro"
+  },
+  {
+   "desde": 175.0,
+   "hasta": 175.0,
+   "texto": "En barrio de ricachones, / sin armas ni rencores, / es solo plata / yno amores / LASARMAS",
+   "zona": "centro"
+  },
+  {
+   "desde": 175.5,
+   "hasta": 175.5,
+   "texto": "arrio de ricachones, / armas ni rencores, / es solo plata / y no amores / QUEERAN",
+   "zona": "arriba"
+  },
+  {
+   "desde": 176.0,
+   "hasta": 176.0,
+   "texto": "rio de ricachones / mas ni rencores, / es solo plata / y no amores / DEJUGUETE",
+   "zona": "arriba"
+  },
+  {
+   "desde": 176.5,
+   "hasta": 176.5,
+   "texto": "arrio de ricaehones, / armas ni rencores, / es:sola ptata / y no amores / YUNCARTEL",
+   "zona": "arriba"
+  },
+  {
+   "desde": 177.0,
+   "hasta": 177.0,
+   "texto": "En barrio de ricachones, / sin armas ni rencores, / es solo plata / Y no amores / YUNCARTEL",
+   "zona": "centro"
+  },
+  {
+   "desde": 177.5,
+   "hasta": 177.5,
+   "texto": "En barrio de ricachones, / sin armas ni rencores, / es solo plata / Y no amores / ENBARRIO",
+   "zona": "centro"
+  },
+  {
+   "desde": 178.0,
+   "hasta": 178.5,
+   "texto": "En barrio de ricachones / sin armas ni rencores, / es solo plata / Y no amores / DERICACHONES",
+   "zona": "centro"
+  },
+  {
+   "desde": 179.0,
+   "hasta": 179.0,
+   "texto": "En barrio de ricachones / sin armas ni rencores, / es solo plata / Y no amores / SINARMAS",
+   "zona": "centro"
+  },
+  {
+   "desde": 179.5,
+   "hasta": 179.5,
+   "texto": "En barrio de ricachones / sin armas ni rencores / es solo plata / Y no amores / NIRENCORES",
+   "zona": "centro"
+  },
+  {
+   "desde": 180.0,
+   "hasta": 180.0,
+   "texto": "En barrio de ricachones / sin armas ni rencores / es solo plata / Y no amores / ESSOLOPLATA",
+   "zona": "centro"
+  },
+  {
+   "desde": 180.5,
+   "hasta": 181.0,
+   "texto": "En barrio de ricachones / sin armas ni rencores / es solo plata / no amores / ESSOLOPLATA",
+   "zona": "centro"
+  },
+  {
+   "desde": 181.5,
+   "hasta": 181.5,
+   "texto": "En barrio de ricachones / sin armas ni rencores / es solo plata / yno amores / YNOAMORES",
+   "zona": "centro"
+  },
+  {
+   "desde": 182.0,
+   "hasta": 182.0,
+   "texto": "En barrio de ricachones / sin armas ni rencores / es solo plata / y no amores / SEHABiAN",
+   "zona": "centro"
+  },
+  {
+   "desde": 182.5,
+   "hasta": 182.5,
+   "texto": "POLICIA / En barrio de ricachones, / sin armas ni rencores, / es solo plata / ynoamores / BURLADODETODOS",
+   "zona": "centro"
+  },
+  {
+   "desde": 183.0,
+   "hasta": 183.0,
+   "texto": "POLICIA / En barrio de ricachones, sin armas ni rencores, / es solo plata / ynoamores / BURLADODETODOS",
+   "zona": "centro"
+  },
+  {
+   "desde": 183.5,
+   "hasta": 183.5,
+   "texto": "POLICIA / En barrio de ricachone sin armas ni rencores / es solo plata / Ynoamores / PERO POR DONDE",
+   "zona": "centro"
+  },
+  {
+   "desde": 184.0,
+   "hasta": 184.0,
+   "texto": "EPOR DON / POLICIA / En barrio de / PERO PORDONDE sin armas ni / es solo / y no ar",
+   "zona": "centro"
+  },
+  {
+   "desde": 184.5,
+   "hasta": 184.5,
+   "texto": "EPOR DONDE? / de ricachones SALIERONRECIEN / s ni rencores, / olo plata / amores",
+   "zona": "centro"
+  },
+  {
+   "desde": 185.0,
+   "hasta": 185.0,
+   "texto": "ALAS OCHO",
+   "zona": "abajo"
+  },
+  {
+   "desde": 185.5,
+   "hasta": 185.5,
+   "texto": "YMEDIA",
+   "zona": "abajo"
+  },
+  {
+   "desde": 186.0,
+   "hasta": 186.0,
+   "texto": "20:28 / DELA NOCHE",
+   "zona": "centro"
+  },
+  {
+   "desde": 186.5,
+   "hasta": 186.5,
+   "texto": "ALGUIENMUEVE",
+   "zona": "abajo"
+  },
+  {
+   "desde": 187.0,
+   "hasta": 187.0,
+   "texto": "UNMUEBLE",
+   "zona": "abajo"
+  },
+  {
+   "desde": 187.5,
+   "hasta": 187.5,
+   "texto": "CONRUEDAS",
+   "zona": "abajo"
+  },
+  {
+   "desde": 188.0,
+   "hasta": 188.0,
+   "texto": "ENELVESTUARIO",
+   "zona": "abajo"
+  },
+  {
+   "desde": 188.5,
+   "hasta": 188.5,
+   "texto": "DELALIMPIEZA",
+   "zona": "abajo"
+  },
+  {
+   "desde": 189.0,
+   "hasta": 189.5,
+   "texto": "YDETRAS",
+   "zona": "abajo"
+  },
+  {
+   "desde": 190.0,
+   "hasta": 190.0,
+   "texto": "ENELPISO",
+   "zona": "abajo"
+  },
+  {
+   "desde": 190.5,
+   "hasta": 191.0,
+   "texto": "HAYUNAGUJERO",
+   "zona": "abajo"
+  },
+  {
+   "desde": 191.5,
+   "hasta": 192.0,
+   "texto": "HAY UN TUNEL",
+   "zona": "abajo"
+  },
+  {
+   "desde": 192.5,
+   "hasta": 192.5,
+   "texto": "TUNEL",
+   "zona": "abajo"
+  },
+  {
+   "desde": 193.0,
+   "hasta": 193.5,
+   "texto": "UNA BOMBA",
+   "zona": "abajo"
+  },
+  {
+   "desde": 194.0,
+   "hasta": 194.0,
+   "texto": "LA POLICiA",
+   "zona": "abajo"
+  },
+  {
+   "desde": 194.5,
+   "hasta": 194.5,
+   "texto": "SE FRENA EN",
+   "zona": "abajo"
+  },
+  {
+   "desde": 195.0,
+   "hasta": 195.0,
+   "texto": "YESPERA",
+   "zona": "abajo"
+  },
+  {
+   "desde": 195.5,
+   "hasta": 195.5,
+   "texto": "DOS HORAS",
+   "zona": "abajo"
+  },
+  {
+   "desde": 196.0,
+   "hasta": 196.0,
+   "texto": "HORASESPERANDO / A LOSEXPERTOS",
+   "zona": "centro"
+  },
+  {
+   "desde": 196.5,
+   "hasta": 196.5,
+   "texto": "HORASESPERANDO / ENEXPLOSIVOS",
+   "zona": "centro"
+  },
+  {
+   "desde": 197.0,
+   "hasta": 197.0,
+   "texto": "ENEXPLOSIVOS",
+   "zona": "abajo"
+  },
+  {
+   "desde": 197.5,
+   "hasta": 197.5,
+   "texto": "CUANDOPORFIN",
+   "zona": "abajo"
+  },
+  {
+   "desde": 198.0,
+   "hasta": 198.0,
+   "texto": "POLICI / 00:58 / LA REVISAN",
+   "zona": "centro"
+  },
+  {
+   "desde": 198.5,
+   "hasta": 198.5,
+   "texto": "00:57 / DESCUBREN",
+   "zona": "centro"
+  },
+  {
+   "desde": 199.0,
+   "hasta": 199.0,
+   "texto": "POLIC / 00:56 / QUE LA BOMBA",
+   "zona": "centro"
+  },
+  {
+   "desde": 199.5,
+   "hasta": 199.5,
+   "texto": "ERA FALSA / 00:56 / QUE LA BOMBA",
+   "zona": "centro"
+  },
+  {
+   "desde": 200.0,
+   "hasta": 200.0,
+   "texto": "ERA FALSA / PC / 00:55 / ERAFALSA",
+   "zona": "centro"
+  },
+  {
+   "desde": 200.5,
+   "hasta": 200.5,
+   "texto": "ERA FALSA / POI! / ERAFALSA",
+   "zona": "centro"
+  },
+  {
+   "desde": 201.0,
+   "hasta": 201.0,
+   "texto": "50:38 / DOS HORAS REGALADAS / DOS HORAS MAS",
+   "zona": "centro"
+  },
+  {
+   "desde": 201.5,
+   "hasta": 201.5,
+   "texto": "22:30 / DOSHORAS REGALADAS / DOS HORAS MAS",
+   "zona": "centro"
+  },
+  {
+   "desde": 202.0,
+   "hasta": 202.0,
+   "texto": "22:30 / DOSHORASREGALADAS / REGALADAS",
+   "zona": "centro"
+  },
+  {
+   "desde": 202.5,
+   "hasta": 202.5,
+   "texto": "22:30 / DOSHORAS REGALADAS / ALOSLADRONES",
+   "zona": "centro"
+  },
+  {
+   "desde": 203.0,
+   "hasta": 203.0,
+   "texto": "AHORA",
+   "zona": "abajo"
+  },
+  {
+   "desde": 203.5,
+   "hasta": 203.5,
+   "texto": "sivOLVAMOS",
+   "zona": "abajo"
+  },
+  {
+   "desde": 204.0,
+   "hasta": 204.0,
+   "texto": "A LO QUE",
+   "zona": "abajo"
+  },
+  {
+   "desde": 204.5,
+   "hasta": 204.5,
+   "texto": "ENCONTROA DIEz",
+   "zona": "abajo"
+  },
+  {
+   "desde": 205.0,
+   "hasta": 205.0,
+   "texto": "ENCONTROADIEZ",
+   "zona": "abajo"
+  },
+  {
+   "desde": 205.5,
+   "hasta": 205.5,
+   "texto": "CUADRAS",
+   "zona": "abajo"
+  },
+  {
+   "desde": 206.0,
+   "hasta": 206.5,
+   "texto": "ERA UNA TAPA",
+   "zona": "abajo"
+  },
+  {
+   "desde": 207.0,
+   "hasta": 207.0,
+   "texto": "DEALCANTARILLA",
+   "zona": "abajo"
+  },
+  {
+   "desde": 207.5,
+   "hasta": 207.5,
+   "texto": "BAJABA",
+   "zona": "abajo"
+  },
+  {
+   "desde": 208.0,
+   "hasta": 208.0,
+   "texto": "A LOS DESAGUES",
+   "zona": "abajo"
+  },
+  {
+   "desde": 208.5,
+   "hasta": 208.5,
+   "texto": "DE LA LLUVIA",
+   "zona": "abajo"
+  },
+  {
+   "desde": 209.5,
+   "hasta": 209.5,
+   "texto": "TUNELES ENORMES",
+   "zona": "abajo"
+  },
+  {
+   "desde": 210.0,
+   "hasta": 210.0,
+   "texto": "QUE CORREN POR",
+   "zona": "abajo"
+  },
+  {
+   "desde": 210.5,
+   "hasta": 211.0,
+   "texto": "DEBAJO DE TODO",
+   "zona": "abajo"
+  },
+  {
+   "desde": 211.5,
+   "hasta": 211.5,
+   "texto": "EL BARRIO",
+   "zona": "abajo"
+  },
+  {
+   "desde": 212.0,
+   "hasta": 212.0,
+   "texto": "CON BOLSTER",
+   "zona": "abajo"
+  },
+  {
+   "desde": 212.5,
+   "hasta": 212.5,
+   "texto": "LOS RECORRIERON",
+   "zona": "abajo"
+  },
+  {
+   "desde": 213.0,
+   "hasta": 213.0,
+   "texto": "CONTANDO",
+   "zona": "abajo"
+  },
+  {
+   "desde": 213.5,
+   "hasta": 213.5,
+   "texto": "LAS TAPAS",
+   "zona": "abajo"
+  },
+  {
+   "desde": 214.0,
+   "hasta": 214.5,
+   "texto": "UNA POR UNA",
+   "zona": "abajo"
+  },
+  {
+   "desde": 215.0,
+   "hasta": 215.0,
+   "texto": "ENCONTRAR EL",
+   "zona": "abajo"
+  },
+  {
+   "desde": 215.5,
+   "hasta": 215.5,
+   "texto": "QUE PASABA",
+   "zona": "abajo"
+  },
+  {
+   "desde": 216.0,
+   "hasta": 216.0,
+   "texto": "GANCO / AL LADO",
+   "zona": "abajo"
+  },
+  {
+   "desde": 216.5,
+   "hasta": 216.5,
+   "texto": "BANCO / DEL BANCO",
+   "zona": "abajo"
+  },
+  {
+   "desde": 217.0,
+   "hasta": 217.0,
+   "texto": "BANCORIO / AHi DURANTE",
+   "zona": "centro"
+  },
+  {
+   "desde": 217.5,
+   "hasta": 217.5,
+   "texto": "BANCO RIO / AHi DURANTE",
+   "zona": "centro"
+  },
+  {
+   "desde": 218.0,
+   "hasta": 218.0,
+   "texto": "BANCORIO / MESES",
+   "zona": "centro"
+  },
+  {
+   "desde": 218.5,
+   "hasta": 219.0,
+   "texto": "BANCO RIO / CAVARON UN TUNEL",
+   "zona": "centro"
+  },
+  {
+   "desde": 219.5,
+   "hasta": 219.5,
+   "texto": "HASTA EL PISO",
+   "zona": "abajo"
+  },
+  {
+   "desde": 220.0,
+   "hasta": 220.0,
+   "texto": "BAN / DEL BANCO",
+   "zona": "centro"
+  },
+  {
+   "desde": 220.5,
+   "hasta": 220.5,
+   "texto": "BAN / YDEJARON",
+   "zona": "centro"
+  },
+  {
+   "desde": 221.0,
+   "hasta": 221.0,
+   "texto": "BAN / EL ULTIMO TRAMO",
+   "zona": "centro"
+  },
+  {
+   "desde": 221.5,
+   "hasta": 221.5,
+   "texto": "BA / SIN ROMPER",
+   "zona": "centro"
+  },
+  {
+   "desde": 222.0,
+   "hasta": 222.0,
+   "texto": "BAI / SIN ROMPER",
+   "zona": "centro"
+  },
+  {
+   "desde": 222.5,
+   "hasta": 222.5,
+   "texto": "BANCOF / ROBO",
+   "zona": "centro"
+  },
+  {
+   "desde": 223.0,
+   "hasta": 223.0,
+   "texto": "BANCOE / MIENTRAS",
+   "zona": "centro"
+  },
+  {
+   "desde": 223.5,
+   "hasta": 223.5,
+   "texto": "BANCO / DEL TRAJE GRIS",
+   "zona": "centro"
+  },
+  {
+   "desde": 224.0,
+   "hasta": 224.0,
+   "texto": "BANCO RI / DEL TRAJE GRIS",
+   "zona": "centro"
+  },
+  {
+   "desde": 224.5,
+   "hasta": 224.5,
+   "texto": "BANCO RI / NEGOCIABA",
+   "zona": "centro"
+  },
+  {
+   "desde": 225.0,
+   "hasta": 225.0,
+   "texto": "BANCO / BOLSTER",
+   "zona": "centro"
+  },
+  {
+   "desde": 225.5,
+   "hasta": 225.5,
+   "texto": "BAI / TERMINABA",
+   "zona": "centro"
+  },
+  {
+   "desde": 226.0,
+   "hasta": 226.0,
+   "texto": "BA / EL AGUJERO",
+   "zona": "centro"
+  },
+  {
+   "desde": 226.5,
+   "hasta": 226.5,
+   "texto": "BAN / DESDE ABAJO",
+   "zona": "centro"
+  },
+  {
+   "desde": 227.0,
+   "hasta": 227.0,
+   "texto": "PERO EL DESAGUE",
+   "zona": "abajo"
+  },
+  {
+   "desde": 227.5,
+   "hasta": 227.5,
+   "texto": "UN PROBLEMA",
+   "zona": "abajo"
+  },
+  {
+   "desde": 228.0,
+   "hasta": 228.5,
+   "texto": "EL AGUA ASi",
+   "zona": "abajo"
+  },
+  {
+   "desde": 229.0,
+   "hasta": 229.0,
+   "texto": "CONSTRUYERON",
+   "zona": "abajo"
+  },
+  {
+   "desde": 229.5,
+   "hasta": 229.5,
+   "texto": "UN DIQUE",
+   "zona": "abajo"
+  },
+  {
+   "desde": 230.0,
+   "hasta": 230.0,
+   "texto": "DE MADERA",
+   "zona": "abajo"
+  },
+  {
+   "desde": 230.5,
+   "hasta": 230.5,
+   "texto": "Y METAL PARA",
+   "zona": "abajo"
+  },
+  {
+   "desde": 231.0,
+   "hasta": 231.0,
+   "texto": "CONTROLARLA",
+   "zona": "abajo"
+  },
+  {
+   "desde": 231.5,
+   "hasta": 231.5,
+   "texto": "Y PREPARARON",
+   "zona": "abajo"
+  },
+  {
+   "desde": 232.0,
+   "hasta": 232.0,
+   "texto": "DOS BOTES",
+   "zona": "abajo"
+  },
+  {
+   "desde": 232.5,
+   "hasta": 232.5,
+   "texto": "DE GOMA",
+   "zona": "abajo"
+  },
+  {
+   "desde": 233.0,
+   "hasta": 233.0,
+   "texto": "CON UN MOTOR",
+   "zona": "abajo"
+  },
+  {
+   "desde": 233.5,
+   "hasta": 234.0,
+   "texto": "QUE HIZO BOLSTER",
+   "zona": "abajo"
+  },
+  {
+   "desde": 234.5,
+   "hasta": 234.5,
+   "texto": "BANCORIO / EESTACIONAN / ANTES DELAS",
+   "zona": "centro"
+  },
+  {
+   "desde": 235.0,
+   "hasta": 235.0,
+   "texto": "16:3 / ANTESDELASCINCO / BANCORIO / EESTACION / DELATARDE",
+   "zona": "centro"
+  },
+  {
+   "desde": 235.5,
+   "hasta": 235.5,
+   "texto": "17:00 / ANTESDELASCINCO / BANCORIO / EESTA / MIENTRASAFUERA",
+   "zona": "centro"
+  },
+  {
+   "desde": 236.0,
+   "hasta": 236.0,
+   "texto": "17:00 / ANTESDELASCINCO / BANCORIO / MIENTRASAFUERA",
+   "zona": "centro"
+  },
+  {
+   "desde": 236.5,
+   "hasta": 236.5,
+   "texto": "17:00 / ANTESDELASCINCO / BANCORIO / EEST / ESPERABAN",
+   "zona": "centro"
+  },
+  {
+   "desde": 237.0,
+   "hasta": 237.0,
+   "texto": "17:00 / ANTES DE LAS CINCO / BANCORIO / EESTACIONAM / LACOMIDA",
+   "zona": "centro"
+  },
+  {
+   "desde": 237.5,
+   "hasta": 237.5,
+   "texto": "LAS BOLSAS",
+   "zona": "abajo"
+  },
+  {
+   "desde": 238.0,
+   "hasta": 238.5,
+   "texto": "POR EL AGUJERO",
+   "zona": "abajo"
+  },
+  {
+   "desde": 239.0,
+   "hasta": 239.0,
+   "texto": "NAVEGANDO",
+   "zona": "abajo"
+  },
+  {
+   "desde": 239.5,
+   "hasta": 239.5,
+   "texto": "POR DEBAJO",
+   "zona": "abajo"
+  },
+  {
+   "desde": 240.0,
+   "hasta": 240.5,
+   "texto": "DELA CIUDAD",
+   "zona": "abajo"
+  },
+  {
+   "desde": 241.0,
+   "hasta": 241.0,
+   "texto": "DEBAJO DELOS",
+   "zona": "abajo"
+  },
+  {
+   "desde": 241.5,
+   "hasta": 241.5,
+   "texto": "PATRULLEROS",
+   "zona": "abajo"
+  },
+  {
+   "desde": 242.0,
+   "hasta": 242.0,
+   "texto": "POR DEBAJO",
+   "zona": "abajo"
+  },
+  {
+   "desde": 242.5,
+   "hasta": 242.5,
+   "texto": "DELOS",
+   "zona": "abajo"
+  },
+  {
+   "desde": 243.0,
+   "hasta": 243.0,
+   "texto": "FRANCOTIRADORES",
+   "zona": "abajo"
+  },
+  {
+   "desde": 243.5,
+   "hasta": 243.5,
+   "texto": "CATORCECUADRAS",
+   "zona": "abajo"
+  },
+  {
+   "desde": 244.0,
+   "hasta": 244.0,
+   "texto": "11 / CUADRAS / CATORCE CUADRAS",
+   "zona": "centro"
+  },
+  {
+   "desde": 244.5,
+   "hasta": 244.5,
+   "texto": "14 / CUADRAS / DESPUES SALIERON",
+   "zona": "centro"
+  },
+  {
+   "desde": 245.0,
+   "hasta": 245.0,
+   "texto": "DESPUES SALIERON",
+   "zona": "abajo"
+  },
+  {
+   "desde": 245.5,
+   "hasta": 245.5,
+   "texto": "ALCANTARILLA",
+   "zona": "abajo"
+  },
+  {
+   "desde": 246.0,
+   "hasta": 246.0,
+   "texto": "DONDE",
+   "zona": "abajo"
+  },
+  {
+   "desde": 246.5,
+   "hasta": 246.5,
+   "texto": "LOs ESPerabA",
+   "zona": "abajo"
+  },
+  {
+   "desde": 247.0,
+   "hasta": 247.0,
+   "texto": "UNA CAMIONETA",
+   "zona": "abajo"
+  },
+  {
+   "desde": 247.5,
+   "hasta": 248.0,
+   "texto": "YESA NOCHE",
+   "zona": "abajo"
+  },
+  {
+   "desde": 248.5,
+   "hasta": 248.5,
+   "texto": "SE REPARTIAN",
+   "zona": "abajo"
+  },
+  {
+   "desde": 249.0,
+   "hasta": 249.5,
+   "texto": "EL DINERO",
+   "zona": "abajo"
+  },
+  {
+   "desde": 250.0,
+   "hasta": 250.0,
+   "texto": "LA TELEY",
+   "zona": "abajo"
+  },
+  {
+   "desde": 250.5,
+   "hasta": 250.5,
+   "texto": "VIERONENVIVO",
+   "zona": "abajo"
+  },
+  {
+   "desde": 251.0,
+   "hasta": 251.0,
+   "texto": "ACALPINOBOUELATOHADILIANCO / VIERONENVIVO",
+   "zona": "centro"
+  },
+  {
+   "desde": 251.5,
+   "hasta": 251.5,
+   "texto": "INVIVO / ACASSUSO.SIOUECATOMAOELBANCO / EL GRUPO HALCON",
+   "zona": "centro"
+  },
+  {
+   "desde": 252.0,
+   "hasta": 252.0,
+   "texto": "ENVIVO / ENTRAELGRUPOHALCON / EL GRUPO HALCON",
+   "zona": "centro"
+  },
+  {
+   "desde": 252.5,
+   "hasta": 252.5,
+   "texto": "ENVIVO / ENTRAEL GRUPO HALCON / ENTRABA AL BANCO",
+   "zona": "centro"
+  },
+  {
+   "desde": 253.0,
+   "hasta": 253.0,
+   "texto": "ENVIVO / DOLICA / ENTRA EL GRUPO HALCON / VACiO CUANTO",
+   "zona": "centro"
+  },
+  {
+   "desde": 253.5,
+   "hasta": 253.5,
+   "texto": "ENVIVO / POLICIA / POLICIA / ENTRA EL GRUPO HALCON / VACiO CUANTO",
+   "zona": "centro"
+  },
+  {
+   "desde": 254.0,
+   "hasta": 254.0,
+   "texto": "SELLEVARON",
+   "zona": "abajo"
+  },
+  {
+   "desde": 254.5,
+   "hasta": 254.5,
+   "texto": "NADIE",
+   "zona": "abajo"
+  },
+  {
+   "desde": 255.0,
+   "hasta": 255.0,
+   "texto": "LO SABE EXACTO",
+   "zona": "abajo"
+  },
+  {
+   "desde": 255.5,
+   "hasta": 256.0,
+   "texto": "PEROSECALCULA",
+   "zona": "abajo"
+  },
+  {
+   "desde": 256.5,
+   "hasta": 256.5,
+   "texto": "QUEUNOS",
+   "zona": "abajo"
+  },
+  {
+   "desde": 257.0,
+   "hasta": 257.0,
+   "texto": "MILLONES DE DOLARES / DIECINUEVE",
+   "zona": "centro"
+  },
+  {
+   "desde": 257.5,
+   "hasta": 257.5,
+   "texto": "18 / MILLONES DE DOLARES / MILLONES",
+   "zona": "centro"
+  },
+  {
+   "desde": 258.0,
+   "hasta": 258.0,
+   "texto": "19 / MILLONES DE DOLARES / DEDOLARES",
+   "zona": "centro"
+  },
+  {
+   "desde": 258.5,
+   "hasta": 259.0,
+   "texto": "ERA ELROBO",
+   "zona": "abajo"
+  },
+  {
+   "desde": 259.5,
+   "hasta": 260.0,
+   "texto": "PERFECTOCASI",
+   "zona": "abajo"
+  },
+  {
+   "desde": 260.5,
+   "hasta": 260.5,
+   "texto": "PORQUE EL PLAN",
+   "zona": "abajo"
+  },
+  {
+   "desde": 261.0,
+   "hasta": 261.0,
+   "texto": "TENiA UNA",
+   "zona": "abajo"
+  },
+  {
+   "desde": 261.5,
+   "hasta": 261.5,
+   "texto": "UNA SOL / SOLA FALLA",
+   "zona": "centro"
+  },
+  {
+   "desde": 262.0,
+   "hasta": 262.0,
+   "texto": "UNA SOLA FALLA / SOLAFALLA",
+   "zona": "centro"
+  },
+  {
+   "desde": 262.5,
+   "hasta": 262.5,
+   "texto": "YNO ESTABA",
+   "zona": "abajo"
+  },
+  {
+   "desde": 263.0,
+   "hasta": 263.0,
+   "texto": "EN EL TUNEL",
+   "zona": "abajo"
+  },
+  {
+   "desde": 263.5,
+   "hasta": 263.5,
+   "texto": "ESTABA",
+   "zona": "abajo"
+  },
+  {
+   "desde": 264.0,
+   "hasta": 264.0,
+   "texto": "EN UNA CASA",
+   "zona": "abajo"
+  },
+  {
+   "desde": 264.5,
+   "hasta": 264.5,
+   "texto": "UNO DE LOS",
+   "zona": "abajo"
+  },
+  {
+   "desde": 265.0,
+   "hasta": 265.5,
+   "texto": "LADRONES BETO",
+   "zona": "abajo"
+  },
+  {
+   "desde": 266.0,
+   "hasta": 266.0,
+   "texto": "Beto de la Torre / UNO DE LOS DE LABANDA / DELATORRE",
+   "zona": "centro"
+  },
+  {
+   "desde": 266.5,
+   "hasta": 266.5,
+   "texto": "Beto de la Torre / UNO DELOS DE LA BANDA / UNODELOS",
+   "zona": "centro"
+  },
+  {
+   "desde": 267.0,
+   "hasta": 267.5,
+   "texto": "ENTRO DISFRAZADO",
+   "zona": "abajo"
+  },
+  {
+   "desde": 268.0,
+   "hasta": 268.0,
+   "texto": "TENiA ESPOSA",
+   "zona": "abajo"
+  },
+  {
+   "desde": 268.5,
+   "hasta": 269.0,
+   "texto": "Alicia / SU ESPOSA / ALICIA Y ALICIA",
+   "zona": "centro"
+  },
+  {
+   "desde": 269.5,
+   "hasta": 269.5,
+   "texto": "DESCUBRIO QUE",
+   "zona": "abajo"
+  },
+  {
+   "desde": 270.0,
+   "hasta": 270.0,
+   "texto": "SU MARIDO",
+   "zona": "abajo"
+  },
+  {
+   "desde": 270.5,
+   "hasta": 270.5,
+   "texto": "ESCAPARSE",
+   "zona": "abajo"
+  },
+  {
+   "desde": 271.0,
+   "hasta": 271.0,
+   "texto": "CON EL DINERO",
+   "zona": "abajo"
+  },
+  {
+   "desde": 271.5,
+   "hasta": 271.5,
+   "texto": "YCONSU",
+   "zona": "abajo"
+  },
+  {
+   "desde": 272.0,
+   "hasta": 272.0,
+   "texto": "Mi amor / EYa esta todo? / Si.En unos dias / nosvamos con / todo / Te amAMANTE",
+   "zona": "centro"
+  },
+  {
+   "desde": 272.5,
+   "hasta": 272.5,
+   "texto": "FURIOSA",
+   "zona": "abajo"
+  },
+  {
+   "desde": 273.0,
+   "hasta": 273.5,
+   "texto": "LLAMO AL FISCAL",
+   "zona": "abajo"
+  },
+  {
+   "desde": 274.0,
+   "hasta": 274.0,
+   "texto": "LOS NOMBRES DE",
+   "zona": "abajo"
+  },
+  {
+   "desde": 274.5,
+   "hasta": 274.5,
+   "texto": "Fernando Araujo / Sebastian Garcia Bolster LOS NOMBRES DE",
+   "zona": "abajo"
+  },
+  {
+   "desde": 275.0,
+   "hasta": 275.0,
+   "texto": "Fernando Araujo / Sebastian Garcia Bolster / TODALA BANDA / Luis Mario Vitette Sellanes / Beto de la Torre / yelresto dela banda",
+   "zona": "abajo"
+  },
+  {
+   "desde": 275.5,
+   "hasta": 276.0,
+   "texto": "AL MISMO TIEMPO",
+   "zona": "abajo"
+  },
+  {
+   "desde": 276.5,
+   "hasta": 276.5,
+   "texto": "LA POLICIA",
+   "zona": "abajo"
+  },
+  {
+   "desde": 277.0,
+   "hasta": 277.0,
+   "texto": "REVISO TRESCIENTAS",
+   "zona": "abajo"
+  },
+  {
+   "desde": 277.5,
+   "hasta": 277.5,
+   "texto": "30.086 / LINEASDE CELULAR / REVISO TRESCIENTAS",
+   "zona": "centro"
+  },
+  {
+   "desde": 278.0,
+   "hasta": 278.0,
+   "texto": "247.590 / LiNEAS DE CELULAR / MIL LiNEAS",
+   "zona": "centro"
+  },
+  {
+   "desde": 278.5,
+   "hasta": 278.5,
+   "texto": "300.000 / LiNEAS DE CELULAR / DE CELULAR",
+   "zona": "centro"
+  },
+  {
+   "desde": 279.0,
+   "hasta": 279.0,
+   "texto": "300.000 / LiNEAS DE CELULAR / QUE USARON",
+   "zona": "centro"
+  },
+  {
+   "desde": 279.5,
+   "hasta": 279.5,
+   "texto": "300.000 / LiNEAS DE CELULAR / DEL BARRIO",
+   "zona": "centro"
+  },
+  {
+   "desde": 280.0,
+   "hasta": 280.0,
+   "texto": "300.000 / LiNEAS DE CELULAR / ESE DiA Y",
+   "zona": "centro"
+  },
+  {
+   "desde": 280.5,
+   "hasta": 280.5,
+   "texto": "EncOnTro LOs",
+   "zona": "abajo"
+  },
+  {
+   "desde": 281.0,
+   "hasta": 281.0,
+   "texto": "TELEFONOS",
+   "zona": "abajo"
+  },
+  {
+   "desde": 281.5,
+   "hasta": 281.5,
+   "texto": "DE LA BANDA",
+   "zona": "abajo"
+  },
+  {
+   "desde": 282.0,
+   "hasta": 282.5,
+   "texto": "Un MES dESpUEs",
+   "zona": "abajo"
+  },
+  {
+   "desde": 283.0,
+   "hasta": 283.0,
+   "texto": "DET'ERRE TORRE IDO",
+   "zona": "abajo"
+  },
+  {
+   "desde": 283.5,
+   "hasta": 283.5,
+   "texto": "CON SETECIENTOS",
+   "zona": "abajo"
+  },
+  {
+   "desde": 284.0,
+   "hasta": 284.0,
+   "texto": "228.775 / DOLARES EN UN BOLSO / CONSETECIENTOS",
+   "zona": "centro"
+  },
+  {
+   "desde": 284.5,
+   "hasta": 284.5,
+   "texto": "693.230 / DOLARES EN UN BOLSO / 214 / MIL DOLARES",
+   "zona": "centro"
+  },
+  {
+   "desde": 285.0,
+   "hasta": 285.0,
+   "texto": "700.000 / DOLARES EN UN BOLSO / EN UN BOLSO",
+   "zona": "centro"
+  },
+  {
+   "desde": 285.5,
+   "hasta": 285.5,
+   "texto": "DESPUES",
+   "zona": "abajo"
+  },
+  {
+   "desde": 286.0,
+   "hasta": 286.0,
+   "texto": "CAE BOLSTER",
+   "zona": "abajo"
+  },
+  {
+   "desde": 286.5,
+   "hasta": 286.5,
+   "texto": "DETLACOST ENLACOSTA",
+   "zona": "abajo"
+  },
+  {
+   "desde": 287.0,
+   "hasta": 287.0,
+   "texto": "YCONFIESATODO / DETEN",
+   "zona": "abajo"
+  },
+  {
+   "desde": 287.5,
+   "hasta": 287.5,
+   "texto": "YCONFIESATODO",
+   "zona": "abajo"
+  },
+  {
+   "desde": 288.0,
+   "hasta": 288.0,
+   "texto": "POLICIA / EL HOMBRE",
+   "zona": "centro"
+  },
+  {
+   "desde": 288.5,
+   "hasta": 288.5,
+   "texto": "POLICIA / DEL TRAJE GRIS",
+   "zona": "centro"
+  },
+  {
+   "desde": 289.0,
+   "hasta": 289.0,
+   "texto": "POLICiA / QUEESTABA",
+   "zona": "centro"
+  },
+  {
+   "desde": 289.5,
+   "hasta": 289.5,
+   "texto": "POLICi / ENURUGUAY",
+   "zona": "centro"
+  },
+  {
+   "desde": 290.0,
+   "hasta": 290.0,
+   "texto": "POLICIA / SEENTREGA",
+   "zona": "centro"
+  },
+  {
+   "desde": 290.5,
+   "hasta": 290.5,
+   "texto": "POLICIA / YARAUJO",
+   "zona": "centro"
+  },
+  {
+   "desde": 291.0,
+   "hasta": 291.0,
+   "texto": "LO ENCUENTRAN",
+   "zona": "abajo"
+  },
+  {
+   "desde": 291.5,
+   "hasta": 291.5,
+   "texto": "ACAMPANDO",
+   "zona": "abajo"
+  },
+  {
+   "desde": 292.0,
+   "hasta": 292.0,
+   "texto": "ENLAS MONTANAS",
+   "zona": "abajo"
+  },
+  {
+   "desde": 292.5,
+   "hasta": 292.5,
+   "texto": "DESANJUAN",
+   "zona": "abajo"
+  },
+  {
+   "desde": 293.0,
+   "hasta": 293.0,
+   "texto": "ENLOQUE",
+   "zona": "abajo"
+  },
+  {
+   "desde": 293.5,
+   "hasta": 293.5,
+   "texto": "LLAMABA",
+   "zona": "abajo"
+  },
+  {
+   "desde": 294.0,
+   "hasta": 294.5,
+   "texto": "UN RETIRO",
+   "zona": "abajo"
+  },
+  {
+   "desde": 295.0,
+   "hasta": 295.0,
+   "texto": "ESPIRITUAL",
+   "zona": "abajo"
+  },
+  {
+   "desde": 295.5,
+   "hasta": 295.5,
+   "texto": "CUANDO LLEGAN",
+   "zona": "abajo"
+  },
+  {
+   "desde": 296.0,
+   "hasta": 296.0,
+   "texto": "LOSGENDARMES",
+   "zona": "abajo"
+  },
+  {
+   "desde": 296.5,
+   "hasta": 296.5,
+   "texto": "LES DICE",
+   "zona": "abajo"
+  },
+  {
+   "desde": 297.0,
+   "hasta": 297.0,
+   "texto": "NO PIERDAN",
+   "zona": "abajo"
+  },
+  {
+   "desde": 297.5,
+   "hasta": 297.5,
+   "texto": "TIEMPO",
+   "zona": "abajo"
+  },
+  {
+   "desde": 298.0,
+   "hasta": 298.0,
+   "texto": "《YO SOY FE / YOSOYFERNANDO",
+   "zona": "centro"
+  },
+  {
+   "desde": 298.5,
+   "hasta": 298.5,
+   "texto": "《YO SOY FERNANDO ARAUJO> / ARAUJO",
+   "zona": "centro"
+  },
+  {
+   "desde": 299.0,
+   "hasta": 299.0,
+   "texto": "EN DOS MIl",
+   "zona": "abajo"
+  },
+  {
+   "desde": 299.5,
+   "hasta": 299.5,
+   "texto": "4740 / ELJUICIO / DIEZ",
+   "zona": "centro"
+  },
+  {
+   "desde": 300.0,
+   "hasta": 300.0,
+   "texto": "LOS CONDENARON",
+   "zona": "abajo"
+  },
+  {
+   "desde": 300.5,
+   "hasta": 300.5,
+   "texto": "A PENAS",
+   "zona": "abajo"
+  },
+  {
+   "desde": 301.0,
+   "hasta": 301.0,
+   "texto": "DE ENTRE NUEVE",
+   "zona": "abajo"
+  },
+  {
+   "desde": 301.5,
+   "hasta": 301.5,
+   "texto": "9A9y / ANOS DE CARCEL / Y QUINCE ANOS",
+   "zona": "centro"
+  },
+  {
+   "desde": 302.0,
+   "hasta": 302.0,
+   "texto": "9A15 / ANOS DE CARCEL / Y QUINCE ANOS",
+   "zona": "centro"
+  },
+  {
+   "desde": 302.5,
+   "hasta": 302.5,
+   "texto": "Y AL URUGUAYO",
+   "zona": "abajo"
+  },
+  {
+   "desde": 303.0,
+   "hasta": 303.0,
+   "texto": "AMAS DE",
+   "zona": "abajo"
+  },
+  {
+   "desde": 303.5,
+   "hasta": 303.5,
+   "texto": "+49 / ANOSEL URUGUAYO / VEINTE",
+   "zona": "centro"
+  },
+  {
+   "desde": 304.0,
+   "hasta": 304.0,
+   "texto": "EN EL JUICIO",
+   "zona": "abajo"
+  },
+  {
+   "desde": 304.5,
+   "hasta": 304.5,
+   "texto": "EL URUGUAYO",
+   "zona": "abajo"
+  },
+  {
+   "desde": 305.0,
+   "hasta": 305.5,
+   "texto": "ESCRIBIO UNA",
+   "zona": "abajo"
+  },
+  {
+   "desde": 306.0,
+   "hasta": 306.5,
+   "texto": "SOBRE EL ROBO",
+   "zona": "abajo"
+  },
+  {
+   "desde": 307.0,
+   "hasta": 307.0,
+   "texto": "PEROLASPENAS",
+   "zona": "abajo"
+  },
+  {
+   "desde": 307.5,
+   "hasta": 307.5,
+   "texto": "SE REDUJERON",
+   "zona": "abajo"
+  },
+  {
+   "desde": 308.0,
+   "hasta": 308.0,
+   "texto": "YPARA DOS",
+   "zona": "abajo"
+  },
+  {
+   "desde": 308.5,
+   "hasta": 308.5,
+   "texto": "509 / CATORCETODOS",
+   "zona": "centro"
+  },
+  {
+   "desde": 309.0,
+   "hasta": 309.0,
+   "texto": "2014 / TODOS LIBRES / CATORCETODOS",
+   "zona": "centro"
+  },
+  {
+   "desde": 309.5,
+   "hasta": 310.0,
+   "texto": "2014 / TODOS LIBRES / ESTABANLIBRES",
+   "zona": "centro"
+  },
+  {
+   "desde": 310.5,
+   "hasta": 311.0,
+   "texto": "JOYERiA / DEL TRAJE GRIS",
+   "zona": "centro"
+  },
+  {
+   "desde": 311.5,
+   "hasta": 311.5,
+   "texto": "JOYERiA / VOLVIO A URUGUAY",
+   "zona": "centro"
+  },
+  {
+   "desde": 312.0,
+   "hasta": 312.0,
+   "texto": "JOYERiA / Y ABRIO UNA",
+   "zona": "centro"
+  },
+  {
+   "desde": 312.5,
+   "hasta": 312.5,
+   "texto": "JOYERIA / JOYERiA Y",
+   "zona": "centro"
+  },
+  {
+   "desde": 313.0,
+   "hasta": 313.0,
+   "texto": "JOYERIA / CUANDO LE",
+   "zona": "centro"
+  },
+  {
+   "desde": 313.5,
+   "hasta": 313.5,
+   "texto": "JOYERiA / PREGUNTARON",
+   "zona": "centro"
+  },
+  {
+   "desde": 314.0,
+   "hasta": 314.0,
+   "texto": "JOYERiA / POR EL DINERO",
+   "zona": "centro"
+  },
+  {
+   "desde": 314.5,
+   "hasta": 314.5,
+   "texto": "JOYERIA / DIJO YA",
+   "zona": "centro"
+  },
+  {
+   "desde": 315.0,
+   "hasta": 315.0,
+   "texto": "丝YA / JOYERiA / ME GASTE CINCO",
+   "zona": "centro"
+  },
+  {
+   "desde": 315.5,
+   "hasta": 315.5,
+   "texto": "《YA ME GASTE CINCO / JOYERiA / ME GASTE CINCO",
+   "zona": "centro"
+  },
+  {
+   "desde": 316.0,
+   "hasta": 316.5,
+   "texto": "《YA ME GASTE CINCO VECES EL BOTiN》 / JOYERiA / VECESEL BOTIN",
+   "zona": "centro"
+  },
+  {
+   "desde": 317.0,
+   "hasta": 317.0,
+   "texto": "07 / EL ROBO DEL SIGLO / ENdOS mIl",
+   "zona": "centro"
+  },
+  {
+   "desde": 317.5,
+   "hasta": 317.5,
+   "texto": "2029 / EN ELCINE / EL ROBO DEL SIGLO / SU HISTORIA",
+   "zona": "centro"
+  },
+  {
+   "desde": 318.0,
+   "hasta": 318.0,
+   "texto": "2020 / EN ELCINE / EL ROBO DEL SIGLO / LlEGO Al CINE",
+   "zona": "centro"
+  },
+  {
+   "desde": 318.5,
+   "hasta": 318.5,
+   "texto": "EL ROBO DEL SIGLO / CON GUILLERMO",
+   "zona": "centro"
+  },
+  {
+   "desde": 319.0,
+   "hasta": 319.0,
+   "texto": "EL ROBO DEL SIGLO / FRANCELLA",
+   "zona": "centro"
+  },
+  {
+   "desde": 319.5,
+   "hasta": 319.5,
+   "texto": "EL ROBO DEL SIGLO / HACIENDO DE EL",
+   "zona": "centro"
+  },
+  {
+   "desde": 320.0,
+   "hasta": 320.0,
+   "texto": "ELROBO DELSIGLO / HACIENDO DE EL",
+   "zona": "centro"
+  },
+  {
+   "desde": 320.5,
+   "hasta": 320.5,
+   "texto": "Y DE AQUELLOS",
+   "zona": "abajo"
+  },
+  {
+   "desde": 321.0,
+   "hasta": 321.0,
+   "texto": "MILLONES DE DOLARES / DIECINUEVE",
+   "zona": "centro"
+  },
+  {
+   "desde": 321.5,
+   "hasta": 321.5,
+   "texto": "19 / MILLONES DE DOLARES / MILLONES",
+   "zona": "centro"
+  },
+  {
+   "desde": 322.0,
+   "hasta": 322.0,
+   "texto": "UNOS DIECISIETE",
+   "zona": "abajo"
+  },
+  {
+   "desde": 322.5,
+   "hasta": 322.5,
+   "texto": "MILLONESNUNCA APARECIERON / UNOSDIECISIETE",
+   "zona": "centro"
+  },
+  {
+   "desde": 323.0,
+   "hasta": 323.5,
+   "texto": "17 / MILLONESNUNCAAPARECIERON / APARECIERON",
+   "zona": "centro"
+  },
+  {
+   "desde": 324.0,
+   "hasta": 324.0,
+   "texto": "BANCO RiO / PARA MUCHOS",
+   "zona": "centro"
+  },
+  {
+   "desde": 324.5,
+   "hasta": 324.5,
+   "texto": "ERO / BANCO RiO / ESTACIO / FUEUN ROBO",
+   "zona": "centro"
+  },
+  {
+   "desde": 325.0,
+   "hasta": 325.0,
+   "texto": "EROBO SIN ViCTIMAS? / BANCORiO / ESTA / SINViCTIMAS",
+   "zona": "centro"
+  },
+  {
+   "desde": 325.5,
+   "hasta": 326.0,
+   "texto": "BANCO RiO / UNA VENGANZA",
+   "zona": "centro"
+  },
+  {
+   "desde": 326.5,
+   "hasta": 327.0,
+   "texto": "BANCO RiO / BANCOSPERO",
+   "zona": "centro"
+  },
+  {
+   "desde": 327.5,
+   "hasta": 327.5,
+   "texto": "EN ESAS CAJAS",
+   "zona": "abajo"
+  },
+  {
+   "desde": 328.0,
+   "hasta": 328.0,
+   "texto": "HABiA AHORROS",
+   "zona": "abajo"
+  },
+  {
+   "desde": 328.5,
+   "hasta": 328.5,
+   "texto": "AHORROS / HABiA AHORROS",
+   "zona": "centro"
+  },
+  {
+   "desde": 329.0,
+   "hasta": 329.0,
+   "texto": "AHORROS / dE TODA UNA",
+   "zona": "centro"
+  },
+  {
+   "desde": 329.5,
+   "hasta": 329.5,
+   "texto": "AHORROS / VIdA",
+   "zona": "centro"
+  },
+  {
+   "desde": 330.0,
+   "hasta": 330.5,
+   "texto": "PARA UNA CASA",
+   "zona": "abajo"
+  },
+  {
+   "desde": 331.0,
+   "hasta": 331.0,
+   "texto": "DE",
+   "zona": "abajo"
+  },
+  {
+   "desde": 331.5,
+   "hasta": 331.5,
+   "texto": "TRATAMIENTO / UNTRATAMIENTO",
+   "zona": "centro"
+  },
+  {
+   "desde": 332.0,
+   "hasta": 332.0,
+   "texto": "TRATAMIENTO / CONTRA EL CANCER",
+   "zona": "centro"
+  },
+  {
+   "desde": 332.5,
+   "hasta": 332.5,
+   "texto": "TRATAMIENTO / Y TOdAVia QUEDA",
+   "zona": "centro"
+  },
+  {
+   "desde": 333.0,
+   "hasta": 333.0,
+   "texto": "Y tOdaViA QUEdA",
+   "zona": "abajo"
+  },
+  {
+   "desde": 333.5,
+   "hasta": 333.5,
+   "texto": "UN MISTERIO HAY",
+   "zona": "abajo"
+  },
+  {
+   "desde": 334.0,
+   "hasta": 334.0,
+   "texto": "QUIENES",
+   "zona": "abajo"
+  },
+  {
+   "desde": 334.5,
+   "hasta": 335.0,
+   "texto": "DICEN QUE DETRAS",
+   "zona": "abajo"
+  },
+  {
+   "desde": 335.5,
+   "hasta": 335.5,
+   "texto": "DE TODO",
+   "zona": "abajo"
+  },
+  {
+   "desde": 336.0,
+   "hasta": 336.0,
+   "texto": "HABiA UN HoMBre",
+   "zona": "abajo"
+  },
+  {
+   "desde": 336.5,
+   "hasta": 336.5,
+   "texto": "mAs",
+   "zona": "abajo"
+  },
+  {
+   "desde": 337.0,
+   "hasta": 337.0,
+   "texto": "UN EX CONVICtO",
+   "zona": "abajo"
+  },
+  {
+   "desde": 337.5,
+   "hasta": 338.0,
+   "texto": "AL QUE LLAMABAN",
+   "zona": "abajo"
+  },
+  {
+   "desde": 338.5,
+   "hasta": 338.5,
+   "texto": "《EL ENANO / EL ENANO NUNCA",
+   "zona": "centro"
+  },
+  {
+   "desde": 339.0,
+   "hasta": 339.0,
+   "texto": "《EL ENANO / LO DETUVIERON",
+   "zona": "centro"
+  },
+  {
+   "desde": 339.5,
+   "hasta": 339.5,
+   "texto": "《EL ENANO / Y LOS DIECISIETE",
+   "zona": "centro"
+  },
+  {
+   "desde": 340.0,
+   "hasta": 340.0,
+   "texto": "94 / Y LOS DIECISIETE",
+   "zona": "centro"
+  },
+  {
+   "desde": 340.5,
+   "hasta": 340.5,
+   "texto": "17 / MILLONESSINAPARECER / MILLONES SIGUEN",
+   "zona": "centro"
+  },
+  {
+   "desde": 341.0,
+   "hasta": 341.0,
+   "texto": "17 / MILLONESSIN APARECER / MILLONES SIGUEN",
+   "zona": "centro"
+  },
+  {
+   "desde": 341.5,
+   "hasta": 341.5,
+   "texto": "17 / MILLONESSIN APARECER / SIN APARECER",
+   "zona": "centro"
+  }
+ ],
+ "primer_texto_s": 0.0,
+ "texto_gancho": "SABiAS QUE | EN ARGENTINA | UNOS LADRONES | BANCORIO / 234 / UNOS LADRONES | BANCORIO / 214 / 214 / 214 / ROBARON UN BANCO | BANCO RIO / 114 / RODEADO",
+ "palabras_texto_gancho": 21,
+ "pct_tiempo_con_texto": 100,
+ "habla": {
+  "hay_voz": true,
+  "primera_palabra_s": 0.0,
+  "palabras": 1260,
+  "palabras_por_seg": 3.68,
+  "palabras_por_seg_hablando": 4.09,
+  "palabras_primeros_3s": 11,
+  "frase_primeros_3s": "Sabías que en Argentina unos ladrones robaron un banco rodeado por"
+ },
+ "volumen": {
+  "integrado_lufs": -8.0,
+  "por_segundo": [
+   -40.5,
+   -6.1,
+   -6.1,
+   -7.1,
+   -8.8,
+   -8.5,
+   -7.8,
+   -8.1,
+   -8.6,
+   -6.6,
+   -9.1,
+   -8.2,
+   -7.7,
+   -10.3,
+   -6.9,
+   -7.9,
+   -6.7,
+   -8.1,
+   -9.0,
+   -8.5,
+   -7.0,
+   -9.0,
+   -7.1,
+   -8.8,
+   -7.2,
+   -9.5,
+   -8.9,
+   -8.4,
+   -8.7,
+   -8.4,
+   -9.0,
+   -9.2,
+   -7.6,
+   -7.3,
+   -7.3,
+   -10.9,
+   -9.7,
+   -8.7,
+   -8.9,
+   -8.9,
+   -8.7,
+   -9.2,
+   -9.1,
+   -7.5,
+   -8.1,
+   -9.4,
+   -7.4,
+   -8.7,
+   -10.2,
+   -9.2,
+   -8.7,
+   -7.7,
+   -7.4,
+   -8.1,
+   -9.0,
+   -8.1,
+   -10.4,
+   -8.7,
+   -9.6,
+   -9.3,
+   -9.0,
+   -9.1,
+   -6.8,
+   -6.1,
+   -9.4,
+   -6.9,
+   -8.8,
+   -9.5,
+   -7.9,
+   -10.9,
+   -9.5,
+   -9.1,
+   -8.4,
+   -8.0,
+   -9.0,
+   -9.6,
+   -6.9,
+   -8.8,
+   -9.2,
+   -11.1,
+   -7.7,
+   -7.8,
+   -7.0,
+   -9.0,
+   -8.3,
+   -8.7,
+   -10.4,
+   -9.5,
+   -8.9,
+   -8.1,
+   -7.7,
+   -9.2,
+   -8.8,
+   -8.7,
+   -7.1,
+   -8.2,
+   -7.6,
+   -9.3,
+   -8.2,
+   -8.7,
+   -10.4,
+   -8.1,
+   -10.5,
+   -9.2,
+   -9.7,
+   -8.9,
+   -7.6,
+   -9.9,
+   -8.4,
+   -10.0,
+   -10.6,
+   -9.2,
+   -7.2,
+   -9.3,
+   -9.4,
+   -10.1,
+   -8.1,
+   -7.6,
+   -9.7,
+   -9.8,
+   -8.8,
+   -8.0,
+   -7.7,
+   -7.6,
+   -10.0,
+   -7.9,
+   -8.8,
+   -6.8,
+   -8.1,
+   -7.1,
+   -9.2,
+   -9.7,
+   -7.3,
+   -9.5,
+   -7.8,
+   -6.1,
+   -9.3,
+   -7.9,
+   -7.7,
+   -7.9,
+   -8.4,
+   -7.4,
+   -8.5,
+   -8.8,
+   -6.9,
+   -10.3,
+   -7.8,
+   -8.4,
+   -8.7,
+   -8.3,
+   -8.6,
+   -8.9,
+   -8.5,
+   -9.1,
+   -8.5,
+   -7.3,
+   -8.7,
+   -8.0,
+   -7.8,
+   -8.8,
+   -7.6,
+   -9.0,
+   -9.6,
+   -8.4,
+   -8.4,
+   -9.1,
+   -8.0,
+   -6.9,
+   -6.5,
+   -7.6,
+   -5.9,
+   -7.6,
+   -8.2,
+   -8.1,
+   -9.2,
+   -10.1,
+   -8.5,
+   -8.9,
+   -7.1,
+   -7.1,
+   -8.5,
+   -9.1,
+   -7.3,
+   -11.6,
+   -7.1,
+   -7.1,
+   -7.6,
+   -6.7,
+   -7.9,
+   -9.7,
+   -8.0,
+   -9.7,
+   -7.8,
+   -8.8,
+   -7.3,
+   -8.6,
+   -9.1,
+   -12.0,
+   -7.6,
+   -7.3,
+   -8.3,
+   -9.3,
+   -9.0,
+   -9.9,
+   -7.5,
+   -8.6,
+   -9.5,
+   -10.4,
+   -7.2,
+   -6.6,
+   -7.8,
+   -9.0,
+   -8.6,
+   -10.6,
+   -8.5,
+   -8.7,
+   -7.9,
+   -7.2,
+   -7.2,
+   -7.6,
+   -9.5,
+   -6.9,
+   -8.9,
+   -8.6,
+   -7.9,
+   -7.2,
+   -8.7,
+   -7.6,
+   -10.8,
+   -6.5,
+   -8.1,
+   -10.2,
+   -8.4,
+   -8.2,
+   -9.1,
+   -7.2,
+   -8.2,
+   -7.5,
+   -9.3,
+   -6.5,
+   -8.8,
+   -8.8,
+   -9.1,
+   -9.9,
+   -8.7,
+   -7.4,
+   -8.6,
+   -8.4,
+   -9.3,
+   -8.3,
+   -7.5,
+   -6.0,
+   -7.5,
+   -9.4,
+   -7.3,
+   -10.1,
+   -7.2,
+   -5.8,
+   -10.5,
+   -9.8,
+   -11.9,
+   -6.3,
+   -9.7,
+   -8.4,
+   -7.5,
+   -8.4,
+   -9.2,
+   -9.3,
+   -8.6,
+   -6.6,
+   -7.3,
+   -7.9,
+   -9.4,
+   -8.7,
+   -7.2,
+   -9.5,
+   -7.7,
+   -7.2,
+   -6.2,
+   -8.2,
+   -8.3,
+   -9.4,
+   -7.7,
+   -9.6,
+   -6.7,
+   -9.1,
+   -9.8,
+   -10.7,
+   -8.2,
+   -8.4,
+   -9.0,
+   -7.7,
+   -8.0,
+   -9.3,
+   -7.6,
+   -10.1,
+   -7.8,
+   -10.1,
+   -8.1,
+   -7.8,
+   -8.0,
+   -7.2,
+   -9.6,
+   -9.0,
+   -7.4,
+   -6.3,
+   -8.7,
+   -8.1,
+   -9.8,
+   -8.6,
+   -10.0,
+   -7.1,
+   -8.3,
+   -9.1,
+   -7.7,
+   -7.5,
+   -9.1,
+   -7.0,
+   -8.4,
+   -7.3,
+   -7.7,
+   -7.8,
+   -7.1,
+   -9.0,
+   -7.1,
+   -9.7,
+   -9.0,
+   -10.0,
+   -7.7,
+   -8.2,
+   -8.8,
+   -7.7,
+   -10.3,
+   -7.1,
+   -8.8,
+   -8.1,
+   -7.8,
+   -7.7,
+   -8.2,
+   -7.4,
+   -6.9,
+   -8.4,
+   -13.9
+  ],
+  "silencios": []
+ }
+}

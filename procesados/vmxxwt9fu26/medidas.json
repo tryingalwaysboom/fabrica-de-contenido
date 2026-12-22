@@ -1,0 +1,759 @@
+{
+ "cortes": [
+  4.64,
+  5.84,
+  6.84,
+  7.81,
+  11.51,
+  17.42,
+  31.36,
+  36.4,
+  41.11,
+  44.34,
+  50.68,
+  52.69,
+  55.26,
+  58.53
+ ],
+ "n_cortes": 14,
+ "primer_corte_s": 4.64,
+ "cortes_por_10s": 2.33,
+ "plano_medio_s": 4.0,
+ "plano_mas_largo_s": 13.94,
+ "texto_pantalla": [
+  {
+   "desde": 0.0,
+   "hasta": 0.0,
+   "texto": "Cuando / APIENS",
+   "zona": "abajo"
+  },
+  {
+   "desde": 0.5,
+   "hasta": 0.5,
+   "texto": "agua / APIENS",
+   "zona": "abajo"
+  },
+  {
+   "desde": 1.0,
+   "hasta": 1.0,
+   "texto": "pormal / APIENS",
+   "zona": "abajo"
+  },
+  {
+   "desde": 1.5,
+   "hasta": 1.5,
+   "texto": "camino / APIENS",
+   "zona": "abajo"
+  },
+  {
+   "desde": 2.0,
+   "hasta": 2.0,
+   "texto": "camino / SAPIENS",
+   "zona": "abajo"
+  },
+  {
+   "desde": 2.5,
+   "hasta": 2.5,
+   "texto": "es la primera / SAPIENS",
+   "zona": "abajo"
+  },
+  {
+   "desde": 3.0,
+   "hasta": 3.0,
+   "texto": "es laprimera / SAPIEN",
+   "zona": "abajo"
+  },
+  {
+   "desde": 3.5,
+   "hasta": 3.5,
+   "texto": "reaccion / SAPIENS",
+   "zona": "abajo"
+  },
+  {
+   "desde": 4.0,
+   "hasta": 4.0,
+   "texto": "delcuerpo / SAPIENS",
+   "zona": "abajo"
+  },
+  {
+   "desde": 4.5,
+   "hasta": 4.5,
+   "texto": "Altragar / APIENS",
+   "zona": "abajo"
+  },
+  {
+   "desde": 5.0,
+   "hasta": 5.0,
+   "texto": "Altragar / PIENS",
+   "zona": "abajo"
+  },
+  {
+   "desde": 5.5,
+   "hasta": 5.5,
+   "texto": "el liquido / SPIENS",
+   "zona": "abajo"
+  },
+  {
+   "desde": 6.0,
+   "hasta": 6.0,
+   "texto": "dirigirse",
+   "zona": "abajo"
+  },
+  {
+   "desde": 6.5,
+   "hasta": 6.5,
+   "texto": "hacia",
+   "zona": "abajo"
+  },
+  {
+   "desde": 7.0,
+   "hasta": 7.0,
+   "texto": "esofago / SAAVENS",
+   "zona": "abajo"
+  },
+  {
+   "desde": 7.5,
+   "hasta": 7.5,
+   "texto": "pero / SAPENS",
+   "zona": "abajo"
+  },
+  {
+   "desde": 8.0,
+   "hasta": 8.0,
+   "texto": "aveces / SAPI",
+   "zona": "abajo"
+  },
+  {
+   "desde": 8.5,
+   "hasta": 8.5,
+   "texto": "SAPTE",
+   "zona": "abajo"
+  },
+  {
+   "desde": 9.0,
+   "hasta": 9.0,
+   "texto": "alcanzan / SAPIEN",
+   "zona": "abajo"
+  },
+  {
+   "desde": 9.5,
+   "hasta": 9.5,
+   "texto": "la entrada / PIENS",
+   "zona": "abajo"
+  },
+  {
+   "desde": 10.0,
+   "hasta": 10.0,
+   "texto": "de lasvias / SAPIENS",
+   "zona": "abajo"
+  },
+  {
+   "desde": 10.5,
+   "hasta": 11.0,
+   "texto": "respiratorias / SAPIENS",
+   "zona": "abajo"
+  },
+  {
+   "desde": 11.5,
+   "hasta": 11.5,
+   "texto": "unos / SAPIENS",
+   "zona": "abajo"
+  },
+  {
+   "desde": 12.0,
+   "hasta": 12.0,
+   "texto": "receptores / SAPIENS",
+   "zona": "abajo"
+  },
+  {
+   "desde": 12.5,
+   "hasta": 12.5,
+   "texto": "detectan / SAPIENS",
+   "zona": "abajo"
+  },
+  {
+   "desde": 13.0,
+   "hasta": 13.0,
+   "texto": "inmediatamente / SAPIENS",
+   "zona": "abajo"
+  },
+  {
+   "desde": 13.5,
+   "hasta": 13.5,
+   "texto": "que hay / SAPIENS",
+   "zona": "abajo"
+  },
+  {
+   "desde": 14.0,
+   "hasta": 14.0,
+   "texto": "opinb / SAPIENS",
+   "zona": "abajo"
+  },
+  {
+   "desde": 14.5,
+   "hasta": 14.5,
+   "texto": "no deberia / PIENS",
+   "zona": "abajo"
+  },
+  {
+   "desde": 15.0,
+   "hasta": 15.0,
+   "texto": "estar / PIENS",
+   "zona": "abajo"
+  },
+  {
+   "desde": 15.5,
+   "hasta": 15.5,
+   "texto": "yactivan / APIENS",
+   "zona": "abajo"
+  },
+  {
+   "desde": 16.0,
+   "hasta": 16.0,
+   "texto": "yactivan",
+   "zona": "abajo"
+  },
+  {
+   "desde": 16.5,
+   "hasta": 16.5,
+   "texto": "elreflejo / APIENS",
+   "zona": "abajo"
+  },
+  {
+   "desde": 17.0,
+   "hasta": 17.0,
+   "texto": "de la tos / APIENS",
+   "zona": "abajo"
+  },
+  {
+   "desde": 17.5,
+   "hasta": 17.5,
+   "texto": "Entonces / SAPIENS",
+   "zona": "abajo"
+  },
+  {
+   "desde": 18.0,
+   "hasta": 18.0,
+   "texto": "respiratoria / SAPIENS",
+   "zona": "abajo"
+  },
+  {
+   "desde": 18.5,
+   "hasta": 19.0,
+   "texto": "se cierra / SAPIENS",
+   "zona": "abajo"
+  },
+  {
+   "desde": 19.5,
+   "hasta": 19.5,
+   "texto": "durante / SAPIENS",
+   "zona": "abajo"
+  },
+  {
+   "desde": 20.0,
+   "hasta": 20.0,
+   "texto": "un instante / SAPIENS",
+   "zona": "abajo"
+  },
+  {
+   "desde": 20.5,
+   "hasta": 20.5,
+   "texto": "un instante / SAPTENS",
+   "zona": "abajo"
+  },
+  {
+   "desde": 21.0,
+   "hasta": 21.0,
+   "texto": "aumenta / SAPIENS",
+   "zona": "abajo"
+  },
+  {
+   "desde": 21.5,
+   "hasta": 21.5,
+   "texto": "la presion / SAPIENS",
+   "zona": "abajo"
+  },
+  {
+   "desde": 22.0,
+   "hasta": 22.0,
+   "texto": "ydespues / SAPIENS",
+   "zona": "abajo"
+  },
+  {
+   "desde": 22.5,
+   "hasta": 22.5,
+   "texto": "libera / SAPIENS",
+   "zona": "abajo"
+  },
+  {
+   "desde": 23.0,
+   "hasta": 23.0,
+   "texto": "una fuerte / SAPIENS",
+   "zona": "abajo"
+  },
+  {
+   "desde": 23.5,
+   "hasta": 23.5,
+   "texto": "corriente / SAPIENS",
+   "zona": "abajo"
+  },
+  {
+   "desde": 24.0,
+   "hasta": 24.0,
+   "texto": "deaire / SAPIENS",
+   "zona": "abajo"
+  },
+  {
+   "desde": 24.5,
+   "hasta": 24.5,
+   "texto": "expulsar / SAPIENS",
+   "zona": "abajo"
+  },
+  {
+   "desde": 25.0,
+   "hasta": 25.0,
+   "texto": "expulsar",
+   "zona": "abajo"
+  },
+  {
+   "desde": 25.5,
+   "hasta": 25.5,
+   "texto": "esasgotas / SAPIENS",
+   "zona": "abajo"
+  },
+  {
+   "desde": 26.0,
+   "hasta": 26.0,
+   "texto": "hacia / SAPIENS",
+   "zona": "abajo"
+  },
+  {
+   "desde": 26.5,
+   "hasta": 26.5,
+   "texto": "arriba / SAPIENS",
+   "zona": "abajo"
+  },
+  {
+   "desde": 27.0,
+   "hasta": 27.0,
+   "texto": "Poreso / SAPIENS",
+   "zona": "abajo"
+  },
+  {
+   "desde": 27.5,
+   "hasta": 27.5,
+   "texto": "puedestoser / SAPIENS",
+   "zona": "abajo"
+  },
+  {
+   "desde": 28.0,
+   "hasta": 28.0,
+   "texto": "variasveces / SAPIEN",
+   "zona": "abajo"
+  },
+  {
+   "desde": 28.5,
+   "hasta": 28.5,
+   "texto": "seguidas / SAPIENS",
+   "zona": "abajo"
+  },
+  {
+   "desde": 29.0,
+   "hasta": 29.0,
+   "texto": "que la vla / SAPIENS",
+   "zona": "abajo"
+  },
+  {
+   "desde": 29.5,
+   "hasta": 29.5,
+   "texto": "queda / APIENS",
+   "zona": "abajo"
+  },
+  {
+   "desde": 30.0,
+   "hasta": 30.0,
+   "texto": "completamente / SAPIENS",
+   "zona": "abajo"
+  },
+  {
+   "desde": 30.5,
+   "hasta": 30.5,
+   "texto": "despejada / SAPIENS",
+   "zona": "abajo"
+  },
+  {
+   "desde": 31.0,
+   "hasta": 31.0,
+   "texto": "despejada",
+   "zona": "abajo"
+  },
+  {
+   "desde": 31.5,
+   "hasta": 32.0,
+   "texto": "similar / SAPIENS",
+   "zona": "abajo"
+  },
+  {
+   "desde": 32.5,
+   "hasta": 32.5,
+   "texto": "cuando / SAPIENS",
+   "zona": "abajo"
+  },
+  {
+   "desde": 33.0,
+   "hasta": 33.0,
+   "texto": "helado / SAPIENS",
+   "zona": "abajo"
+  },
+  {
+   "desde": 33.5,
+   "hasta": 33.5,
+   "texto": "muyrapido / PIENS",
+   "zona": "abajo"
+  },
+  {
+   "desde": 34.0,
+   "hasta": 34.0,
+   "texto": "ysientes / SAPIENS",
+   "zona": "abajo"
+  },
+  {
+   "desde": 34.5,
+   "hasta": 35.0,
+   "texto": "se te congela / SAPIENS",
+   "zona": "abajo"
+  },
+  {
+   "desde": 35.5,
+   "hasta": 36.0,
+   "texto": "elcerebro / SAPIENS",
+   "zona": "abajo"
+  },
+  {
+   "desde": 36.5,
+   "hasta": 36.5,
+   "texto": "En realidad / SAPIENS",
+   "zona": "abajo"
+  },
+  {
+   "desde": 37.0,
+   "hasta": 37.0,
+   "texto": "tu cerebro / APIENS",
+   "zona": "abajo"
+  },
+  {
+   "desde": 37.5,
+   "hasta": 38.5,
+   "texto": "no se enfria / SAPIENS",
+   "zona": "abajo"
+  },
+  {
+   "desde": 39.0,
+   "hasta": 39.0,
+   "texto": "toca / SAPIENS",
+   "zona": "abajo"
+  },
+  {
+   "desde": 39.5,
+   "hasta": 39.5,
+   "texto": "de golpe / SAPIENS",
+   "zona": "abajo"
+  },
+  {
+   "desde": 40.0,
+   "hasta": 40.0,
+   "texto": "superior / SAPIENS",
+   "zona": "abajo"
+  },
+  {
+   "desde": 40.5,
+   "hasta": 40.5,
+   "texto": "de tu boca / SAPIENS",
+   "zona": "abajo"
+  },
+  {
+   "desde": 41.0,
+   "hasta": 41.0,
+   "texto": "yhace",
+   "zona": "abajo"
+  },
+  {
+   "desde": 42.0,
+   "hasta": 42.0,
+   "texto": "sanguineos",
+   "zona": "abajo"
+  },
+  {
+   "desde": 42.5,
+   "hasta": 42.5,
+   "texto": "cambien",
+   "zona": "abajo"
+  },
+  {
+   "desde": 43.0,
+   "hasta": 43.0,
+   "texto": "rapidamente",
+   "zona": "abajo"
+  },
+  {
+   "desde": 43.5,
+   "hasta": 44.0,
+   "texto": "detamano",
+   "zona": "abajo"
+  },
+  {
+   "desde": 44.5,
+   "hasta": 44.5,
+   "texto": "Losnervios",
+   "zona": "abajo"
+  },
+  {
+   "desde": 45.0,
+   "hasta": 45.0,
+   "texto": "detectan / SAPIENS",
+   "zona": "abajo"
+  },
+  {
+   "desde": 45.5,
+   "hasta": 45.5,
+   "texto": "ese cambio",
+   "zona": "abajo"
+  },
+  {
+   "desde": 46.0,
+   "hasta": 46.5,
+   "texto": "una senal / SAPIENS",
+   "zona": "abajo"
+  },
+  {
+   "desde": 47.0,
+   "hasta": 47.0,
+   "texto": "SAPIENS",
+   "zona": "abajo"
+  },
+  {
+   "desde": 47.5,
+   "hasta": 47.5,
+   "texto": "tu cerebro / SAPIENS",
+   "zona": "abajo"
+  },
+  {
+   "desde": 48.0,
+   "hasta": 48.0,
+   "texto": "interpreta / SAPIENS",
+   "zona": "abajo"
+  },
+  {
+   "desde": 48.5,
+   "hasta": 48.5,
+   "texto": "mal / SAPIENS",
+   "zona": "abajo"
+  },
+  {
+   "desde": 49.0,
+   "hasta": 49.0,
+   "texto": "viene / SAPIENS",
+   "zona": "abajo"
+  },
+  {
+   "desde": 49.5,
+   "hasta": 49.5,
+   "texto": "ylosiente / SAPIENS",
+   "zona": "abajo"
+  },
+  {
+   "desde": 50.0,
+   "hasta": 50.0,
+   "texto": "enlafrente / SAPIENS",
+   "zona": "abajo"
+  },
+  {
+   "desde": 50.5,
+   "hasta": 50.5,
+   "texto": "Por eso / SAPIENS",
+   "zona": "abajo"
+  },
+  {
+   "desde": 51.0,
+   "hasta": 51.0,
+   "texto": "SAPIENS",
+   "zona": "abajo"
+  },
+  {
+   "desde": 51.5,
+   "hasta": 51.5,
+   "texto": "muchisimo / SAPIENS",
+   "zona": "abajo"
+  },
+  {
+   "desde": 52.0,
+   "hasta": 52.0,
+   "texto": "unos / SAPIENS",
+   "zona": "abajo"
+  },
+  {
+   "desde": 52.5,
+   "hasta": 52.5,
+   "texto": "ydespues / SAPIENS",
+   "zona": "abajo"
+  },
+  {
+   "desde": 53.0,
+   "hasta": 53.0,
+   "texto": "desaparece / SAPIENS",
+   "zona": "abajo"
+  },
+  {
+   "desde": 53.5,
+   "hasta": 53.5,
+   "texto": "casi / SAPIENS",
+   "zona": "abajo"
+  },
+  {
+   "desde": 54.0,
+   "hasta": 54.0,
+   "texto": "tan rapido / SAPIENS",
+   "zona": "abajo"
+  },
+  {
+   "desde": 54.5,
+   "hasta": 55.0,
+   "texto": "empezo / SAPIENS",
+   "zona": "abajo"
+  },
+  {
+   "desde": 55.5,
+   "hasta": 55.5,
+   "texto": "eldolor / SAPIENS",
+   "zona": "abajo"
+  },
+  {
+   "desde": 56.0,
+   "hasta": 56.0,
+   "texto": "eldolor / GAPIENS",
+   "zona": "abajo"
+  },
+  {
+   "desde": 56.5,
+   "hasta": 56.5,
+   "texto": "presiona / APIENS",
+   "zona": "abajo"
+  },
+  {
+   "desde": 57.0,
+   "hasta": 57.0,
+   "texto": "laparte / SAPIENS",
+   "zona": "abajo"
+  },
+  {
+   "desde": 57.5,
+   "hasta": 57.5,
+   "texto": "de arriba / SAPIENS",
+   "zona": "abajo"
+  },
+  {
+   "desde": 58.0,
+   "hasta": 58.0,
+   "texto": "con tu lengua / SAPIENS",
+   "zona": "abajo"
+  },
+  {
+   "desde": 58.5,
+   "hasta": 58.5,
+   "texto": "para calentar",
+   "zona": "abajo"
+  },
+  {
+   "desde": 59.0,
+   "hasta": 59.0,
+   "texto": "losnervios",
+   "zona": "abajo"
+  },
+  {
+   "desde": 59.5,
+   "hasta": 60.5,
+   "texto": "que lo causan",
+   "zona": "abajo"
+  }
+ ],
+ "primer_texto_s": 0.0,
+ "texto_gancho": "Cuando / APIENS | agua / APIENS | pormal / APIENS | camino / APIENS | camino / SAPIENS | es la primera / SAPIENS",
+ "palabras_texto_gancho": 14,
+ "pct_tiempo_con_texto": 100,
+ "habla": {
+  "hay_voz": true,
+  "primera_palabra_s": 0.0,
+  "palabras": 200,
+  "palabras_por_seg": 3.33,
+  "palabras_por_seg_hablando": 3.55,
+  "palabras_primeros_3s": 12,
+  "frase_primeros_3s": "Cuando tomas agua y se va por mal camino, toser es la"
+ },
+ "volumen": {
+  "integrado_lufs": -22.8,
+  "por_segundo": [
+   -49.9,
+   -20.9,
+   -22.0,
+   -23.0,
+   -24.9,
+   -21.8,
+   -21.6,
+   -22.6,
+   -21.8,
+   -22.2,
+   -22.2,
+   -24.5,
+   -23.4,
+   -24.0,
+   -23.8,
+   -24.2,
+   -24.7,
+   -25.6,
+   -25.7,
+   -24.4,
+   -23.2,
+   -23.8,
+   -23.0,
+   -24.8,
+   -24.2,
+   -24.1,
+   -27.1,
+   -21.4,
+   -21.4,
+   -22.6,
+   -23.7,
+   -23.9,
+   -23.2,
+   -22.7,
+   -23.6,
+   -23.6,
+   -23.7,
+   -22.0,
+   -24.2,
+   -21.0,
+   -22.2,
+   -22.8,
+   -23.0,
+   -23.1,
+   -23.4,
+   -22.8,
+   -21.9,
+   -21.4,
+   -22.3,
+   -22.2,
+   -23.5,
+   -21.9,
+   -23.2,
+   -24.7,
+   -24.7,
+   -22.3,
+   -20.6,
+   -21.7,
+   -22.8,
+   -24.4,
+   -25.4
+  ],
+  "silencios": []
+ }
+}

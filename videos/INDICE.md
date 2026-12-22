@@ -1,6 +1,6 @@
 # Vídeos estudiados
 
-154 vídeos completos en 11 categorías.
+157 vídeos completos en 11 categorías.
 
 ## Salud cuerpo y belleza (43)
 
@@ -82,7 +82,7 @@
 | [@thelastwork - PARAGUAY](Historia%20y%20geografía/@thelastwork%20-%20PARAGUAY/estudio.md) | 2400000 | 0.83 | 3.54 | 1.88 | 6 |
 | [@dateunshortxtra - Por qué solo](Historia%20y%20geografía/@dateunshortxtra%20-%20Por%20qué%20solo/estudio.md) | 1400000 | 1.47 | 13.85 | 5.73 | 8 |
 
-## Datos curiosos (23)
+## Datos curiosos (26)
 
 | Vídeo | Vistas | Com/1K | Guard/1K | Compart/1K | Gancho |
 |---|---|---|---|---|---|
@@ -92,13 +92,16 @@
 | [@homosapienstv - Como sería tu](Datos%20curiosos/@homosapienstv%20-%20Como%20sería%20tu/estudio.md) | 30900000 | 0.16 | 4.29 | 4.6 | 8 |
 | [@homosapienstv - Qué pasa cuando](Datos%20curiosos/@homosapienstv%20-%20Qué%20pasa%20cuando/estudio.md) | 25100000 | 0.24 | 8.37 | 4.73 | 8 |
 | [@historias.trascendentes - Lo que los](Datos%20curiosos/@historias.trascendentes%20-%20Lo%20que%20los/estudio.md) | 15400000 | 1.42 | 14.19 | 34.92 | 9 |
+| [@soyundato - Animación 3D de](Datos%20curiosos/@soyundato%20-%20Animación%203D%20de/estudio.md) | 10800000 | 1.25 | 20.79 | 12.06 | 9 |
 | [@dateunshortxtra - Por qué no](Datos%20curiosos/@dateunshortxtra%20-%20Por%20qué%20no/estudio.md) | 10200000 | 0.13 | 3.04 | 1.64 | 7 |
 | [@tuqueeresinteligente - Cómo un árbol](Datos%20curiosos/@tuqueeresinteligente%20-%20Cómo%20un%20árbol/estudio.md) | 7800000 | 2.22 | 10.71 | 34.42 | 9 |
 | [@thelastwork - LOS INVENTOS QUE](Datos%20curiosos/@thelastwork%20-%20LOS%20INVENTOS%20QUE/estudio.md) | 6800000 | 0.14 | 1.53 | 1.2 | 6 |
 | [@dateunshortxtra - Por qué quieren](Datos%20curiosos/@dateunshortxtra%20-%20Por%20qué%20quieren/estudio.md) | 6700000 | 0.31 | 7.3 | 2.52 | 8 |
 | [@dateunshortxtra - Por qué los](Datos%20curiosos/@dateunshortxtra%20-%20Por%20qué%20los/estudio.md) | 4900000 | 0.18 | 7.12 | 3.69 | 7 |
+| [@soyundato - Esto le ocurre](Datos%20curiosos/@soyundato%20-%20Esto%20le%20ocurre/estudio.md) | 4700000 | 0.41 | 9.16 | 26.32 | 9 |
 | [@dateunshortxtra - Por qué envejecemos](Datos%20curiosos/@dateunshortxtra%20-%20Por%20qué%20envejecemos/estudio.md) | 4200000 | 0.61 | 8.98 | 3.45 | 8 |
 | [@dateunshortxtra - Por qué una](Datos%20curiosos/@dateunshortxtra%20-%20Por%20qué%20una/estudio.md) | 3900000 | 0.87 | 6.49 | 3.23 | 8 |
+| [@soyundato - Por esto te](Datos%20curiosos/@soyundato%20-%20Por%20esto%20te/estudio.md) | 3900000 | 0.37 | 6.92 | 28.74 | 9 |
 | [@dateunshortxtra - Por qué este](Datos%20curiosos/@dateunshortxtra%20-%20Por%20qué%20este/estudio.md) | 3500000 | 0.24 | 3.48 | 2.46 | 7 |
 | [@historias.trascendentes - La orca es](Datos%20curiosos/@historias.trascendentes%20-%20La%20orca%20es/estudio.md) | 3500000 | 0.3 | 3.89 | 1.73 | 7 |
 | [@tuqueeresinteligente - Así hiciste una](Datos%20curiosos/@tuqueeresinteligente%20-%20Así%20hiciste%20una/estudio.md) | 3500000 | 3.94 | 12.86 | 31.63 | 8 |

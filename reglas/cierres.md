@@ -1,5 +1,5 @@
 # Cierres
-_Cerebro v13 · 154 vídeos · 2026-12-22T10:30:00Z_
+_Cerebro v16 · 157 vídeos · 2026-12-22T11:22:39Z_
 
 - **CTA de envío como broma o mensaje indirecto a alguien con un rasgo ligado al tema** (fuerza 9/10): 'Mándaselo a quien cree que la mierda no sirve para nada' (6,4x), 'tu amigo el Cagón' (7,0x), 'Guárdalo y mándaselo a ese amigo que siempre…' cortado en 'al cu…' (4,8x), 'Envíaselo a un amigo para que también respire manual' (19,3x), 'a ese amigo que jura que aguanta una hora' (4,7x), 'a tu pareja para que por fin entienda tu reloj' (4,4x), 'a ese amigo que liga más que tú' (3,2x). Funciona aunque llegue al final del vídeo si el receptor tiene un rasgo gracioso.
   - Visto en: @datoscuriososx2027, @tuqueeresinteligente, @tuqueeresinteligente, @tuqueeresinteligente, @primerosauxiliosoff, @primerosauxiliosoff, @ampliatum

@@ -1,5 +1,5 @@
 # Lo que no funciona
-_Cerebro v13 · 154 vídeos · 2026-12-22T10:30:00Z_
+_Cerebro v16 · 157 vídeos · 2026-12-22T11:22:39Z_
 
 - **Alcance, dato curioso o mapa sin receptor: esperar compartidos de un vídeo que nadie necesita mandar** (fuerza 9/10): Los 16 explicadores 3D de @homosapienstv (mediana 42,9M de vistas) dan compartidos 0,66x y comentarios 0,54x de media; el concurso del lingote y el de la pared, 0,03-0,04x. Los 15 explicadores de mapa de @mundocompacto20 y @thelastwork se quedan en likes 0,40x, compartidos 0,44x y guardados 0,39x de media (0 de 15 sobre la mediana de likes y guardados), y además con 5,0M de mediana de vistas, por debajo de la general: la isla de caballos salvajes (0,2x), el 90 % de Argentina (0,2x). La misma hazaña ajena (el hombre que camina años por el mundo) contada por dos cuentas da 0,2x y 0,4x. Los '¿por qué…?' de curiosidad (krill, caracol, mamut) se quedan en 0,3-0,5x.
   - Visto en: @homosapienstv, @homosapienstv, @homosapienstv, @mundocompacto20, @mundocompacto20, @mundocompacto20, @thelastwork, @dateunshortxtra

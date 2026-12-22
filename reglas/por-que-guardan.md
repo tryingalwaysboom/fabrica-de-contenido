@@ -1,5 +1,5 @@
 # Por qué guardan
-_Cerebro v13 · 154 vídeos · 2026-12-22T10:30:00Z_
+_Cerebro v16 · 157 vídeos · 2026-12-22T11:22:39Z_
 
 - **Referencia o plantilla que se necesitará justo antes de actuar** (fuerza 9/10): Diseños de tríptico, trucos de cartulina, una chuleta de testigos del coche, una fórmula con ejemplo, la guía NO/SÍ de la garrapata con plazos, el TOTAL de material de un cuarto: 1,8-10,4x en 8 de 8. Ningún explicador de mapa o curiosidad pasa de 2,0x en guardados.
   - Visto en: @aloondra_tejeda, @aloondra_tejeda, @somos.clave0, @arqviscg, @primerosauxiliosoff, @ayy_bebaa, @nelito1mxn, @nelito1mxn

@@ -1,5 +1,5 @@
 # Por qué comparten
-_Cerebro v13 · 154 vídeos · 2026-12-22T10:30:00Z_
+_Cerebro v16 · 157 vídeos · 2026-12-22T11:22:39Z_
 
 - **Envío convertido en broma, efecto o mensaje indirecto a alguien con un rasgo** (fuerza 9/10): Mandarlo le hace algo al receptor ('para que también respire manual', 19,3x), lo señala con un apodo ('tu amigo el Cagón', 7,0x; 'a quien cree que la mierda no sirve para nada', 6,4x) o le dice lo que cuesta decir (las nalgas con remate de pareja, 7,1x sin CTA; 'a tu pareja para que por fin entienda tu reloj', 4,4x). Media 7,1x en ocho vídeos de cinco cuentas, todos sobre 3x.
   - Visto en: @datoscuriososx2027, @historias.trascendentes, @tuqueeresinteligente, @tuqueeresinteligente, @tuqueeresinteligente, @primerosauxiliosoff, @primerosauxiliosoff, @ampliatum
@@ -13,5 +13,7 @@ _Cerebro v13 · 154 vídeos · 2026-12-22T10:30:00Z_
   - Visto en: @emptymind63, @emptymind63, @emptymind63, @emptymind63, @emptymind63, @emptymind63, @emptymind63, @emptymind63
 - **Corrección de un hábito con coste concreto: el receptor es evidente aunque no se pida** (fuerza 6/10): La gasolina después del 'clac' con euros en pantalla (5,3x), el coche parado que se estropea (3,3x), la chuleta de testigos (3,0x), el fármaco que regenera dientes (2,4x), las cuestas en punto muerto (2,4x), las posturas para dormir donde cada error tiene síntoma (2,2x), las extensiones de pestañas (2,0x). Sin CTA de envío se queda en 2-5x, 7 de 7 sobre la mediana; un dilema sin coste claro (ventanillas o aire, neumáticos) baja a 1,0-1,4x.
   - Visto en: @importacrew, @importacrew, @somos.clave0, @importacrew, @primerosauxiliosoff, @tuqueeresinteligente, @ayy_bebaa
+- **Reinterpretar en positivo un gesto cotidiano de tu mascota ('no te pide comida, quiere ser de los tuyos') da compartidos sin pedirlos** (fuerza 6/10): El perro que te mira mientras comes ('no te pide comida, quiere ser de los tuyos') y el perro que duerme contigo ('podría dormir en cualquier rincón y aun así te elige a ti'): 26,3 y 28,7 compartidos por 1.000 sin pedirlos. El vídeo halaga al dueño a través de su mascota, descarta la razón práctica con una X roja y la demuestra con estudios con fuente en pantalla. Misma cuenta (@soyundato): falta probarlo en otra.
+  - Visto en: @soyundato, @soyundato
 - **Tutorial pensado para hacerlo con la amiga** (fuerza 4/10): 'Uno para ti y otro para tu mejor amiga': el propio vídeo plantea el envío. 2,1-2,3x.
   - Visto en: @aloondra_tejeda, @aloondra_tejeda

@@ -1,5 +1,5 @@
 # Por qué comentan
-_Cerebro v13 · 154 vídeos · 2026-12-22T10:30:00Z_
+_Cerebro v16 · 157 vídeos · 2026-12-22T11:22:39Z_
 
 - **Reto o broma participativa: el espectador es el inventor, el maldito o el señalado** (fuerza 8/10): Se comenta para contar que la 'maldición' funciona, para etiquetar al amigo del apodo o para presumir de haber 'inventado' la máquina: 12,9x (planta de estiércol), 7,6x (respiración manual), 7,3x (papel higiénico).
   - Visto en: @tuqueeresinteligente, @datoscuriososx2027, @tuqueeresinteligente

@@ -1,104 +1,98 @@
 # Datos curiosos
-_Cerebro de Datos curiosos v1 · 47 vídeos · 2026-12-23T00:22:24Z_
+_Cerebro de Datos curiosos v2 · 47 vídeos · 2026-12-23T00:36:00Z_
 
-En los 47 vídeos completos de datos curiosos (21 cuentas, mediana de 3,8M de vistas) el público da más likes y comentarios que en el general y algo menos de compartidos y guardados: medianas por 1.000 vistas de 89,55 likes (1,12x la general), 0,41 comentarios (1,24x), 5,33 compartidos (0,92x) y 7,12 guardados (0,95x); 19 de 47 pasan 2x en comentarios, pero solo 5 de 47 en guardados y 3 de 47 en likes. La regla que lo decide todo es que el dato hable del espectador real (su cuerpo ahora, su perro, su rasgo, su grupo): esos 13 vídeos pasan la mediana de compartidos y de comentarios 13 de 13 (10 de 13 sobre 2x en compartidos), frente a 9 de 34 en compartidos del resto; la segunda persona hipotética ('¿Qué pasa si nadas en el río Congo?', 'Si te traga una ballena') da el doble de vistas (mediana 8,75M) y 0 de 8 sobre la mediana de compartidos. El envío en broma a un amigo con un rasgo ligado al dato, dicho en los últimos 7 s, multiplica compartidos (6 de 8 sobre 2x), y el explicador largo '¿POR QUÉ…?' con loop da likes (7 de 8 en @dateunshortxtra) pero nunca compartidos (0 de 8).
+Reconstrucción con los 47 vídeos completos de Datos curiosos (21 cuentas, mediana de 3,8M de vistas; medianas por 1.000 vistas: 89,55 likes, 0,41 comentarios, 5,33 compartidos y 7,12 guardados). Lo que decide es que el dato hable del espectador real —su cuerpo ahora, su perro, su rasgo, su fe—: esos 13 vídeos pasan la mediana de compartidos 13 de 13 (10 sobre 2x), mientras que el 'tú' hipotético ('¿Qué pasa si nadas en el río Congo?') da casi el doble de vistas (8,8M de mediana) y solo pasa esa mediana 1 de 8. El envío dicho en el vídeo a alguien con un rasgo ligado al dato supera 2x en compartidos 7 de 9 veces, frente a 0 de 4 cuando está solo en la descripción; los comentarios los traen la fe (4 de 4 sobre 2x) y las pruebas con el propio cuerpo (3 de 4), no la pregunta de opinión del final (0 de 4 sobre la mediana).
 
-**Frente al general:** Frente al cerebro general: (1) aquí la métrica fácil son los likes y los comentarios, no los compartidos: la mediana de compartidos es 0,92x la general y 25 de 47 quedan bajo ella; (2) la duración larga no castiga los likes, los premia: 15 de 18 vídeos de más de 100 s pasan la mediana de likes frente a 7 de 17 de 70 s o menos (aunque los de más de 100 s solo pasan la de compartidos en 7 de 18); (3) el loop final pesa más que en el general (23 de 42 allí): aquí 18 de 23 con loop pasan la mediana de likes, 11 de 15 sin contar @dateunshortxtra, frente a 8 de 15 sin loop; (4) el CTA de envío va al final, no en los primeros 25 s: los 8 envíos dichos empiezan en los últimos 7 s y aun así 7 de 8 pasan la mediana de compartidos; (5) la segunda persona no basta: separa el 'tú' real (13 de 13 sobre la mediana de compartidos) del 'tú' hipotético o lejano (0 de 8); (6) la referencia práctica no se guarda: los 3 mitos cotidianos de @nuncateloexplicaron (depósito, ventanillas, cremallera) quedan 0 de 3 sobre la mediana de guardados, y lo que se guarda es una prueba que se repite con el cuerpo o el móvil (3 de los 5 vídeos sobre 2x en guardados); (7) el formato es casi único: 41 de 47 animados, voz y texto desde el segundo 0 en 47 de 47, mediana de 100 % del tiempo con texto.
+**Frente al general:** Frente al cerebro general: (1) aquí sobran likes y comentarios y cuestan compartidos (medianas 89,55 likes, 0,41 comentarios, 5,33 compartidos y 7,12 guardados por 1.000 vistas, frente a 81,66 / 0,32 / 5,40 / 7,69 en el general); (2) la segunda persona no basta: separa el 'tú' real (13 de 13 sobre la mediana de compartidos) del hipotético o lejano (1 de 8); (3) el '¿Por qué…?' solo funciona si señala un rasgo del espectador (5 de 5 frente a 0 de 9); (4) la pregunta de opinión dicha al final no trae comentarios (0 de 4): aquí comentan por fe, por contar su prueba o por duelo; (5) lo que se guarda es una prueba repetible con el cuerpo, no la referencia práctica (mitos cotidianos 0 de 3); (6) el arranque no distingue: 44 de 47 son animados y los 47 tienen voz y texto en el 0,0 s; (7) el loop, la duración y los cortes no deciden los compartidos.
 
 ## Fórmulas ganadoras
-- **El dato habla del espectador real: su cuerpo ahora, su perro, su rasgo o su grupo (COMPARTIDOS y COMENTARIOS)** (fuerza 10/10): 1) Gancho en segunda persona sobre algo que el espectador tiene o hace hoy, no sobre una situación imaginada: 'Matemáticamente, eres casi imposible', '¿Por qué el feo de tu grupo liga más que tú?', '¿Por qué caminas… más rápido…?', 'Cuando te sientas a comer y tu perro te mira así…', 'Si empujas una pared treinta segundos, tu brazo va a subir solo'. 2) Dato o estudio que reinterpreta ese rasgo en positivo o lo demuestra en su cuerpo. 3) Remate que se puede mandar o usar ('no fuiste tú, fue la evolución', 'No hay desconocidos: solo familia que aún no se conoce', 'dale una caricia más'). Funciona con y sin CTA de envío.
-  - Visto en: @datoscuriososx2027, @historias.trascendentes, @tu_atiende, @soyundato, @soyundato, @amordeanimales1, @ampliatum, @learn.by.diego4
-- **Dato en broma + envío a un amigo con un rasgo ligado al dato al final (COMPARTIDOS)** (fuerza 9/10): 1) Dato que se puede usar como pulla o maldición ('Desde ahora, tu respiración es manual', papel higiénico, 'el feo de tu grupo liga más'). 2) Explicación animada de 50-110 s. 3) En los últimos 7 s, envío dicho y escrito a un receptor cuyo rasgo es el tema del vídeo: 'Envíaselo a un amigo para que también respiren manual' (16,41x), 'Mándaselo a tu amigo el Cagón' (5,94x), 'Mándaselo a quien cree que la mierda no sirve para nada' (5,45x), 'Envíaselo a ese amigo que liga más que tú' (2,72x). El receptor genérico sin relación con el dato no funciona ('ese amigo que cree que lo sabe todo', 0,30x).
-  - Visto en: @datoscuriososx2027, @tuqueeresinteligente, @tuqueeresinteligente, @amordeanimales1, @ampliatum, @learn.by.diego4, @comuna.cristera
-- **Prueba o maldición que se cumple en el cuerpo del espectador mientras mira (COMENTARIOS, COMPARTIDOS y GUARDADOS)** (fuerza 7/10): 1) Orden en segunda persona desde el 0,0 s que el espectador puede comprobar ya ('Si empujas una pared treinta segundos…', 'Hay un dedo de tu mano que no puedes levantar, y te lo voy a demostrar', 'tu respiración es manual'). 2) Resultado antes de la explicación. 3) Mecanismo en 3D o 2D. 4) Cierre que lo pasa a otro ('Y que lo intente un amigo', 'Envíaselo a un amigo para que también respiren manual'). Comentan su resultado y guardan para repetirlo.
-  - Visto en: @datoscuriososx2027, @soyundato, @soyundato
-- **Tu perro: un gesto real reinterpretado como amor o consuelo (COMPARTIDOS y LIKES)** (fuerza 7/10): 1) Escena que todo dueño ha visto ('tu perro te mira así', 'cada noche te elige a ti', 'se le quedan los ojos abiertos', 'si tuviste que dormir a tu perro'). 2) Corrección de lo que cree con ciencia. 3) Gesto para hoy o absolución ('dale una caricia más', 'Háblale bajito…'). La misma mascota en un hipotético de @homosapienstv (carne cruda, clonar) no funciona: 0,77x y 0,81x en compartidos.
-  - Visto en: @soyundato, @soyundato, @amordeanimales1, @datoscuriososx2027
-- **Explicador '¿POR QUÉ…?' animado largo con loop (fórmula de LIKES, no de compartidos)** (fuerza 6/10): Pregunta en mayúsculas con paradoja o escala ('¿POR QUÉ LOS CALAMARES SON MÁS GRANDES CUANTO MÁS PROFUNDO BAJAS?'), texto largo en el gancho (24-43 palabras), 85-115 s, 9-19 cortes, voz en off en animación 2D y frase final que enlaza con la pregunta. Da likes y, si la pregunta mete al espectador ('TU CUERPO', 'TU BOTE', 'MATARNOS', 'TUS ABUELOS'), comentarios; nunca compartidos.
-  - Visto en: @dateunshortxtra, @dateunshortxtra, @dateunshortxtra, @dateunshortxtra, @dateunshortxtra, @dateunshortxtra, @dateunshortxtra
-- **Pregunta u objeción de fe respondida como dato curioso (COMENTARIOS)** (fuerza 6/10): Objeción o profecía en forma de pregunta ('¿Por qué Jesús le reza a Dios, si él mismo es Dios?', 'Por qué Dios enviará dos profetas antes del fin', 'Jesús murió con unos 33 años, a las 3 de la tarde') con imágenes épicas o cuadros, y cierre de declaración ('Escribe amén si lo crees' 12,62x; 'dilo conmigo: Soy protegido…' 3,88x) o envío al que siempre hace la pregunta.
+- **Dato sobre el espectador real + envío a quien comparte el rasgo** (fuerza 10/10): 1) Gancho en 2ª persona sobre algo que el espectador es o hace ahora ('Desde ahora, tu respiración es manual', 'Matemáticamente eres casi imposible', '¿Por qué el feo de tu grupo liga más que tú?'), con voz y texto desde el 0,0 s y unas 11 palabras en los 3 primeros segundos (mediana de la categoría). 2) Prueba con estudio, cifra en contador o efecto que nota en su cuerpo. 3) Giro hacia él ('Ese eres tú', 'aquí estás'). 4) En los últimos 3-5 s, 'Envíaselo a [quien tiene ese rasgo]' dicho y escrito.
+  - Visto en: @datoscuriososx2027, @ampliatum, @learn.by.diego4, @amordeanimales1, @historias.trascendentes, @tu_atiende, @soyundato, @soyundato
+- **Halago de identidad: un rasgo o 'defecto' propio explicado como ventaja** (fuerza 8/10): '¿Por qué caminas más rápido que los demás…?', '¿Por qué el feo de tu grupo liga más?', 'eres casi imposible', 'cualquier persona es de tu familia': tacha la explicación negativa, la sustituye por una positiva con estudio y cifra, y termina en orgullo o ternura.
+  - Visto en: @ampliatum, @historias.trascendentes, @psicologo_nicolassalcedo, @learn.by.diego4, @tu_atiende
+- **Prueba en directo con el cuerpo o el móvil del espectador** (fuerza 7/10): Orden que se cumple sola o reto ('tu respiración es manual', 'empuja una pared 30 segundos', 'hay un dedo que no puedes levantar', 'escribe en el móvil y deja que el autocorrector complete'), con contador en pantalla mientras lo hace y el mecanismo explicado durante la espera; termina retando a un amigo.
+  - Visto en: @datoscuriososx2027, @soyundato, @soyundato, @fabuloso01
+- **Tu perro: conducta diaria reinterpretada como amor o alivio de culpa** (fuerza 7/10): Abre negando lo que el dueño cree ('no te está pidiendo comida', 'y no, no es porque te esté mirando'), demuéstralo con 2-4 estudios o fases numeradas y cierra con un gesto para hoy ('dale una caricia más') o quitando la culpa a quien lo durmió.
+  - Visto en: @datoscuriososx2027, @soyundato, @soyundato, @amordeanimales1
+- **Fe: dato o coincidencia bíblica + declaración pedida** (fuerza 7/10): Pregunta u objeción que el público creyente oye ('¿Por qué Jesús le reza a Dios si Él mismo es Dios?… No.'), respuesta con cita numerada y cierre que pide declarar ('Escribe amén si lo crees', 'dilo conmigo: Soy protegido…', 'Si crees en Dios, comparte este vídeo').
   - Visto en: @lossecretosdelabiblia7, @clips.videos852, @comuna.cristera, @lossecretosdelabiblia7
-- **'Tú que eres inteligente': problema → invento en segunda persona con humor escatológico (COMENTARIOS y COMPARTIDOS)** (fuerza 5/10): Cifra escatológica o premisa absurda ('UNA VACA CAGA UNOS CINCUENTA KILOS DE MIERDA POR DÍA', 'Si limpias con una hoja de árbol…'), el espectador inventa la solución fallo a fallo, recompensa ('Felicidades, hiciste el papel higiénico') y envío como broma al amigo del rasgo.
-  - Visto en: @tuqueeresinteligente, @tuqueeresinteligente
+- **Cadena de inventor: 'Si haces lo más simple, ya tienes X' → 'Pero…' → 'Tú que eres inteligente…'** (fuerza 6/10): Construye un objeto cotidiano desde la solución más primitiva; cada 'Pero [problema]' trae la máquina real con su nombre en mayúsculas y se cierra con 'Felicidades, construiste…' y un envío en broma ('Mándaselo a tu amigo el Cagón').
+  - Visto en: @tuqueeresinteligente, @tuqueeresinteligente, @shirusekaii, @desarmadoyoutube
 
 ## Ganchos
-- **Segunda persona real: lo que el espectador tiene, hace o siente hoy** (fuerza 10/10): 'eres casi imposible', 'tu respiración es manual', 'caminas… más rápido', 'tu perro te mira así', 'el feo de tu grupo', 'cualquier persona del mundo… de tu familia'. Es el gancho que separa los vídeos que se mandan de los que solo se ven.
-  - Visto en: @learn.by.diego4, @datoscuriososx2027, @psicologo_nicolassalcedo, @soyundato, @ampliatum, @tu_atiende
-- **Voz, texto y subtítulo desde el segundo 0, en animación** (fuerza 9/10): En esta categoría no hay otra forma: primera palabra en el 0,0 s, primer texto antes de 0,5 s y texto en pantalla casi todo el vídeo (mediana 100 %, mínimo 82 %); ritmo de 2,42-3,63 palabras por segundo (mediana 2,9) y mediana de 11 palabras en los 3 primeros segundos. Es el mínimo para competir, no lo que diferencia.
-  - Visto en: @datoscuriososx2027, @historias.trascendentes, @learn.by.diego4, @soyundato
-- **'¿Por qué…?' con paradoja: da comentarios, no compartidos** (fuerza 6/10): Pregunta '¿Por qué…?' con una contradicción ('si tu cuerpo sabe repararse solo', 'si él mismo es Dios', 'el mayor depredador… niega a matarnos'). Comentan si la pregunta incluye al espectador o tiene bandos; se comparte solo si además habla de su rasgo (nalgas 6,02x, el feo 2,72x, caminar 2,53x).
-  - Visto en: @dateunshortxtra, @dateunshortxtra, @dateunshortxtra, @comuna.cristera, @historias.trascendentes, @psicologo_nicolassalcedo
-- **Hipótesis '¿Qué pasa(ría) si…?' o 'Si te…' con imagen imposible: gancho de alcance** (fuerza 5/10): '¿Qué pasa si nadas en el río más peligroso del mundo?', '¿Qué pasaría si solo le dieras carne cruda a tu perro?', 'si te traga una ballena', '¿Qué pasaría si esta noche salieran dos Lunas?'. Úsalo solo si el objetivo son vistas: mediana de 8,75M frente a 3,8M de la categoría, pero bajo la mediana en compartidos siempre.
-  - Visto en: @homosapienstv, @homosapienstv, @homosapienstv, @desarmadoyoutube, @daxorioo
-- **Objeción de fe en forma de pregunta** (fuerza 5/10): '¿Por qué Jesús le reza a Dios, si él mismo es Dios? ¿Se estaba rezando a sí mismo? No.' La pregunta abre bandos y el público de fe responde.
-  - Visto en: @comuna.cristera, @lossecretosdelabiblia7, @lossecretosdelabiblia7, @clips.videos852
-- **Cifra escatológica que escala** (fuerza 4/10): 'UNA VACA CAGA UNOS CINCUENTA KILOS… 50 kg al día · 300 vacas · 15 toneladas': palabrota + escala en contador en los primeros segundos.
-  - Visto en: @tuqueeresinteligente, @tuqueeresinteligente
+- **Afirmación u orden sobre tu cuerpo, ahora mismo** (fuerza 8/10): 'Desde ahora, tu respiración es manual', 'Si empujas una pared 30 segundos, tu brazo va a subir solo', 'Hay un dedo de tu mano que no puedes levantar'. El espectador lo comprueba sin dejar de mirar.
+  - Visto en: @datoscuriososx2027, @soyundato, @soyundato, @fabuloso01
+- **'¿Por qué…?' sobre un rasgo o conducta que distingue al espectador** (fuerza 8/10): Funciona si la pregunta señala algo que el espectador hace o es y otros no ('¿Por qué caminas más rápido…?', '¿Por qué a los hombres les atraen tanto…?'); con un animal, un objeto o algo que le pasa a todos ('¿Por qué envejeces…?' 0,65x) no llega.
+  - Visto en: @ampliatum, @historias.trascendentes, @psicologo_nicolassalcedo, @comuna.cristera, @lossecretosdelabiblia7
+- **Negar lo que el dueño cree de su mascota** (fuerza 7/10): 'Cuando te sientas a comer y tu perro te mira así, no te está pidiendo comida', 'Tu perro podría dormir en cualquier rincón… y aún así te elige a ti'.
+  - Visto en: @soyundato, @soyundato, @datoscuriososx2027, @amordeanimales1
+- **Objeción de fe reformulada en absurdo + 'No.' seco** (fuerza 5/10): '¿Se estaba rezando a sí mismo? No.' en los primeros 6 s; o '¿Por qué Dios enviará dos profetas…?'.
+  - Visto en: @comuna.cristera, @lossecretosdelabiblia7
+- **'Si [haces lo más simple], ya tienes [X]'** (fuerza 5/10): 'Si te limpias con una hoja de árbol, ya tienes papel higiénico', 'Si cuelgas una cortina debajo de tu escalera, ya tienes un cuarto secreto'. Da likes; los compartidos solo llegan con un envío dicho.
+  - Visto en: @tuqueeresinteligente, @shirusekaii, @desarmadoyoutube, @desarmadoyoutube
 
 ## El medio del vídeo
-- **La duración larga se paga en likes (no en compartidos)** (fuerza 7/10): Los explicadores de 100-470 s sostienen el interés con capítulos, contadores o estribillos ('Ese es su X') y reciben likes; no esperes de ellos compartidos sin receptor.
+- **Quitar la culpa o validar a mitad de vídeo** (fuerza 6/10): 'no es falta de educación, empezó hace millones de años', 'no eres impaciente', 'y no, no es porque te mire', 'él no sufrió'.
+  - Visto en: @historias.trascendentes, @psicologo_nicolassalcedo, @datoscuriososx2027, @amordeanimales1
+- **La duración larga se paga en likes, no en compartidos** (fuerza 5/10): Los explicadores de más de 100 s sostienen el interés con fases, contadores o estribillos y reciben likes; los compartidos no dependen de la duración.
   - Visto en: @amordeanimales1, @datoscuriososx2027, @shirusekaii, @clips.videos852, @desarmadoyoutube, @dateunshortxtra
-- **Cerrar en loop con la frase o la imagen del gancho** (fuerza 6/10): La última frase o plano vuelve a la pregunta del inicio ('Y ahora ya sabes por qué…', 'La Luna que ves esta noche podrían ser dos').
-  - Visto en: @datoscuriososx2027, @daxorioo, @desarmadoyoutube, @datoscuriososx2027, @dateunshortxtra, @comuna.cristera
-- **Más cortes no traen compartidos** (fuerza 5/10): Los planos continuos (0 cortes, animación 3D en un solo plano) rinden igual o mejor; los 21-33 cortes de @homosapienstv no levantan ninguna ratio.
+- **El número de cortes no decide** (fuerza 4/10): Un plano continuo animado rinde igual que 30 cortes: los 21-33 cortes de @homosapienstv no levantan ninguna ratio.
   - Visto en: @soyundato, @tuqueeresinteligente, @soyundato, @soyundato, @homosapienstv, @homosapienstv
-- **Serie por partes con 'Descúbrelo en la segunda parte. Sígueme'** (fuerza 4/10): Hipótesis cósmica con escalada de consecuencias, dato extra '¿Sabías que…?' y teaser de la siguiente hipótesis: sube likes y guardados, no compartidos.
-  - Visto en: @daxorioo, @daxorioo, @daxorioo
+- **El loop final no es palanca aquí** (fuerza 3/10): Cerrar con la frase o el plano del gancho no cambia los likes ni los compartidos en esta categoría.
+  - Visto en: @desarmadoyoutube, @dateunshortxtra, @soyundato, @soyundato
 
 ## Cierres
-- **Envío en los últimos 7 s a un receptor cuyo rasgo es el tema del vídeo** (fuerza 9/10): Dicho y escrito: 'Envíaselo a un amigo para que también respiren manual', 'Mándaselo a tu amigo el Cagón', 'Envíaselo a quien hoy necesite oír que es casi imposible', 'Envíaselo a alguien que todavía carga con esa culpa'. El único que falla es el receptor genérico 'ese amigo que cree que lo sabe todo' (0,30x).
-  - Visto en: @datoscuriososx2027, @tuqueeresinteligente, @tuqueeresinteligente, @amordeanimales1, @ampliatum, @learn.by.diego4, @comuna.cristera
-- **Declaración de fe guiada ('Escribe amén si lo crees', 'dilo conmigo')** (fuerza 5/10): Tras la profecía o el dato bíblico, el espectador declara algo en comentarios o en voz alta; con 'Si crees en Dios, comparte este vídeo' también se comparte (5,49x).
+- **Envío dicho y escrito a un receptor cuyo rasgo es el tema** (fuerza 9/10): 'Envíaselo a un amigo para que también respire manual', 'Mándaselo a tu amigo el Cagón', 'Envíaselo a quien hoy necesite oír que es casi imposible', 'Envíaselo a alguien que todavía carga con esa culpa', 'Si crees en Dios, comparte este vídeo'. Falla con un receptor genérico ('ese amigo que cree que lo sabe todo', 0,32x).
+  - Visto en: @datoscuriososx2027, @tuqueeresinteligente, @tuqueeresinteligente, @clips.videos852, @amordeanimales1, @ampliatum, @learn.by.diego4
+- **Declaración de fe guiada** (fuerza 5/10): 'Escribe amén si lo crees', 'Así que dilo conmigo: Soy protegido. Soy guiado. Y soy amado.'
   - Visto en: @lossecretosdelabiblia7, @clips.videos852
-- **Gesto para hoy o consuelo al dueño** (fuerza 5/10): 'dale una caricia más', 'Háblale bajito, ponle la mano en el pecho…', absolución de la culpa: el dato se convierte en algo que hacer esa noche.
+- **Gesto para hoy o consuelo al dueño** (fuerza 5/10): 'Esta noche, antes de apagar la luz, dale una caricia más', 'Háblale bajito, ponle la mano en el pecho…'.
   - Visto en: @soyundato, @datoscuriososx2027, @amordeanimales1
-- **Pregunta dicha en el vídeo al final** (fuerza 3/10): 'Ahora dime tú: ¿a ti te dura más cuando lo llenas…?', 'cuéntame: ¿dónde se pone el tuyo…?'. Mejor que dejarla en la descripción, pero no llega a 2x en comentarios.
-  - Visto en: @soyundato, @nuncateloexplicaron, @soyundato, @thelastwork
+- **'Sígueme' o 'Descúbrelo en la segunda parte' sin receptor** (fuerza 3/10): Sostiene likes y guardados en las series de @daxorioo pero no trae compartidos.
+  - Visto en: @daxorioo, @daxorioo, @daxorioo, @soyundato, @soyundato, @soyundato
 
 ## Por qué comentan
-- **Pertenencia de fe: responden para declarar o matizar** (fuerza 7/10): Profecías, objeciones teológicas y datos de la Pasión; con o sin CTA comentan.
-  - Visto en: @lossecretosdelabiblia7, @comuna.cristera, @lossecretosdelabiblia7, @clips.videos852
-- **Tienen un resultado propio que contar** (fuerza 7/10): La prueba del autocorrector ('Escribe la frase: cuando me muera iré a…', 8,79x), el brazo que sube solo (3,76x), la respiración manual (6,95x). El dedo que no se levanta, solo 1,17x.
-  - Visto en: @fabuloso01, @datoscuriososx2027, @soyundato, @soyundato
-- **La paradoja incluye al espectador o a 'nosotros'** (fuerza 6/10): '¿POR QUÉ ENVEJECES…?', '…HASTA TU BOTE…', '…NIEGA A MATARNOS?', '…CUANDO NACIERON TUS ABUELOS…': opinan sobre algo que les toca. Sobre un animal ajeno (mamut, calamares, caracol) no.
-  - Visto en: @dateunshortxtra, @dateunshortxtra, @dateunshortxtra, @dateunshortxtra
-- **Humor escatológico y palabrota** (fuerza 5/10): El tema que todos conocen y el envío al 'amigo el Cagón' invitan a etiquetar.
-  - Visto en: @tuqueeresinteligente, @tuqueeresinteligente
-- **Duelo de la mascota** (fuerza 5/10): Quien durmió a su perro cuenta su caso.
+- **Declarar la fe propia** (fuerza 7/10): El comentario es la declaración ('amén') o la postura en la duda doctrinal.
+  - Visto en: @lossecretosdelabiblia7, @clips.videos852, @comuna.cristera, @lossecretosdelabiblia7
+- **Contar el resultado de la prueba que acaba de hacer** (fuerza 6/10): 'A mí me subió el brazo', lo que puso el autocorrector, 'ahora respiro en manual'.
+  - Visto en: @datoscuriososx2027, @soyundato, @fabuloso01
+- **Duelo y culpa del dueño de un perro** (fuerza 5/10): Quien durmió a su perro cuenta su caso.
   - Visto en: @amordeanimales1, @datoscuriososx2027
+- **Humor escatológico con el espectador como inventor** (fuerza 4/10): La palabra 'mierda' y la cadena de inventos provocan bromas y etiquetas.
+  - Visto en: @tuqueeresinteligente, @tuqueeresinteligente
 
 ## Por qué guardan
-- **Una prueba que se repite o se enseña a otro** (fuerza 6/10): El brazo que sube solo, la respiración manual, la prueba del autocorrector: se guarda para hacerla con alguien.
-  - Visto en: @fabuloso01, @soyundato, @datoscuriososx2027
-- **Consuelo o declaración para volver a ella** (fuerza 5/10): La absolución del dueño que durmió a su perro (3,31x) y la declaración 'Soy protegido. Soy guiado. Y soy amado' para cada mañana (3,41x).
+- **Una prueba que se puede repetir con el cuerpo o el móvil** (fuerza 6/10): Se guarda para enseñársela a alguien más tarde.
+  - Visto en: @datoscuriososx2027, @soyundato, @fabuloso01
+- **Frases para volver a ellas: fe y duelo** (fuerza 4/10): 'dilo conmigo' y el proceso de la eutanasia explicado por fases son los otros 2 de los 5 sobre 2x.
   - Visto en: @clips.videos852, @amordeanimales1
-- **Serie con segunda parte prometida** (fuerza 3/10): Se guarda para no perder la continuación.
-  - Visto en: @daxorioo, @daxorioo, @daxorioo
 
 ## Por qué comparten
-- **El dato dice algo del espectador o de su perro que se puede mandar** (fuerza 9/10): Excusa ('no fuiste tú, fue la evolución'), halago ('eres casi imposible', 'te elige a ti') o mensaje de unión ('solo familia que aún no se conoce'). Se comparte aunque no se pida.
-  - Visto en: @historias.trascendentes, @tu_atiende, @soyundato, @soyundato, @psicologo_nicolassalcedo, @shirusekaii
-- **Broma o maldición para un amigo con el rasgo del tema** (fuerza 8/10): El envío convierte el dato en una pulla ('amigo el Cagón', 'que también respiren manual', 'ese amigo que liga más que tú').
-  - Visto en: @datoscuriososx2027, @tuqueeresinteligente, @tuqueeresinteligente, @ampliatum
+- **El dato describe a alguien que el espectador conoce** (fuerza 9/10): El envío es una broma o un mensaje indirecto: 'el feo que liga', 'el Cagón', 'quien carga con esa culpa'.
+  - Visto en: @datoscuriososx2027, @historias.trascendentes, @tuqueeresinteligente, @tu_atiende, @ampliatum
+- **Pasar la 'maldición' o la prueba a un amigo** (fuerza 6/10): 'Envíaselo a un amigo para que también respire manual', 'Y que lo intente un amigo'.
+  - Visto en: @datoscuriososx2027, @soyundato, @soyundato, @fabuloso01
 
 ## Lo que no funciona
-- **Hipótesis lejana en segunda persona: muchas vistas, nadie lo manda** (fuerza 8/10): '¿Qué pasa si nadas en el río Congo?', 'Si te traga una ballena, aguanta la respiración', 'Si te entierran vivo…', 'dos Lunas', 'Júpiter en lugar de la Luna'. El 'tú' es imaginario: no hay rasgo ni receptor.
+- **Hipótesis lejana en segunda persona sin rasgo ni receptor** (fuerza 8/10): '¿Qué pasa si nadas en el río Congo?', 'Si te traga una ballena…', 'Si te entierran vivo…', 'dos Lunas', 'Júpiter en lugar de la Luna'. El 'tú' es imaginario.
   - Visto en: @homosapienstv, @homosapienstv, @homosapienstv, @desarmadoyoutube, @soyundato, @daxorioo, @daxorioo, @daxorioo
-- **Confundir alcance con éxito: los vídeos de más de 20M** (fuerza 8/10): Los 5 de @homosapienstv (25-85M de vistas, 21-33 cortes en 4 de ellos, imágenes IA impactantes) quedan bajo la mediana de comentarios y de compartidos; en likes, 2 de 5 apenas la pasan (1,01x y 1,05x).
+- **Confundir alcance con éxito** (fuerza 8/10): Los 5 vídeos de más de 20M (todos de @homosapienstv, imágenes IA impactantes y 21-33 cortes en 4 de ellos) quedan bajo la mediana de likes, comentarios y compartidos.
   - Visto en: @homosapienstv, @homosapienstv, @homosapienstv, @homosapienstv, @homosapienstv
-- **Dejar el CTA o la pregunta solo en la descripción** (fuerza 7/10): Envíos y preguntas buenos ('Envíaselo a ese amigo que se come cualquier cosa del mar', '¿Tú te meterías a nadar cerca de una ballena?') que nadie ve porque no se dicen.
+- **Explicador '¿Por qué [animal o ciencia]?' sin nadie a quien mandarlo** (fuerza 7/10): Los 8 de @dateunshortxtra: buen gancho (7-8/10) y loop, pero el dato no toca al espectador ni nombra receptor.
+  - Visto en: @dateunshortxtra, @dateunshortxtra, @dateunshortxtra, @dateunshortxtra, @dateunshortxtra, @dateunshortxtra, @dateunshortxtra, @dateunshortxtra
+- **Dejar la pregunta o el envío solo en la descripción** (fuerza 7/10): '¿Tú te meterías a nadar cerca de una ballena? 👇', 'Envíaselo a ese amigo que se come cualquier cosa del mar': nadie lo ve.
   - Visto en: @dateunshortxtra, @dateunshortxtra, @dateunshortxtra, @desarmadoyoutube, @desarmadoyoutube, @nuncateloexplicaron, @nuncateloexplicaron
-- **Mito cotidiano de objeto o coche que se zanja** (fuerza 5/10): '¿Llenar el depósito…?', 'ventanillas o aire', 'cremallera': la respuesta cierra el tema y no se guarda ni se agradece.
+- **Pregunta de opinión dicha al final** (fuerza 5/10): '¿Cuál invento te gustó más?', '¿a ti te dura más cuando lo llenas…?', 'cuéntame: ¿dónde duerme el tuyo?': no da nada propio que declarar.
+  - Visto en: @thelastwork, @nuncateloexplicaron, @soyundato, @soyundato
+- **Mito cotidiano de coche u objeto que se zanja** (fuerza 5/10): Depósito lleno, ventanillas o aire, cremallera: la respuesta cierra el tema y ni se guarda ni se agradece.
   - Visto en: @nuncateloexplicaron, @nuncateloexplicaron, @nuncateloexplicaron
-- **Envío a un receptor genérico que no tiene que ver con el dato** (fuerza 3/10): 'Envíaselo a ese amigo que cree que lo sabe todo' tras un dato de animales: 0,30x en compartidos.
+- **Envío a un receptor genérico** (fuerza 3/10): 'Envíaselo a ese amigo que cree que lo sabe todo' tras un dato de orcas.
   - Visto en: @historias.trascendentes
 
 ## Hipótesis por probar
-- **Inversión de roles: el humano como mascota** (fuerza 3/10): 'Si das a un humano un plato de croquetas y agua, ya tiene un hogar': likes 2,32x, comentarios 4,23x y compartidos 2,78x sin CTA; la versión 'tú eres el animal' de la misma cuenta se queda en 0,46x de compartidos.
-  - Visto en: @shirusekaii, @shirusekaii
-- **'Si crees en Dios, comparte este vídeo' tras una declaración guiada** (fuerza 2/10): Compartir como acto de identidad: 5,49x en compartidos y 3,41x en guardados.
-  - Visto en: @clips.videos852
-- **Pregunta abierta sin resolver al final de un caso real** (fuerza 2/10): '¿Fue el hielo? Todavía no se sabe' y la caja negra: 2,13x en comentarios.
-  - Visto en: @datos.zip
-- **Lista de curiosidades con metraje de archivo y pantalla partida** (fuerza 2/10): Inventos antiguos con vídeo satisfactorio al lado: 6,8M de vistas y las cuatro ratios bajo 0,45x.
+- **Lista de psicología pop con una prueba en el móvil a mitad** (fuerza 3/10): 'Escribe la frase: cuando me muera iré a… y deja que el autocorrector complete' dispara comentarios (7,16x) y guardados (2,97x) sin ningún CTA.
+  - Visto en: @fabuloso01
+- **Inversión de roles: el humano como mascota** (fuerza 3/10): 'Si le das a tu humano un plato de croquetas…' supera 2x en likes, comentarios y compartidos sin CTA.
+  - Visto en: @shirusekaii
+- **Lista de inventos antiguos con metraje de archivo y pantalla partida** (fuerza 2/10): 6,8M de vistas pero las cuatro ratios bajo 0,4x.
   - Visto en: @thelastwork

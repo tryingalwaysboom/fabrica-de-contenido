@@ -1,90 +1,92 @@
 # Terror y misterio
-_Cerebro de Terror y misterio v1 · 28 vídeos · 2026-12-23T00:22:27Z_
+_Cerebro de Terror y misterio v2 · 28 vídeos · 2026-12-23T00:48:20Z_
 
-En los 28 vídeos completos de terror y misterio (8 cuentas) la ficción da likes y comentarios algo por encima del general (medianas 86,74 frente a 79,93 likes y 0,35 frente a 0,33 comentarios por 1.000 vistas) y se comparte y guarda menos (4,48 frente a 5,80 compartidos y 6,55 frente a 7,53 guardados): solo 9 de 28 pasan la mediana general de compartidos y ninguno de los 28 lleva CTA de envío. Cada formato mueve una sola métrica: la serie interactiva A/B da comentarios (5 de 5 sobre 1,8x, 0 de 5 sobre la mediana de compartidos), la leyenda larga en tercera persona da likes y guardados (6 de 6 sobre la mediana en ambas, 0 de 6 en compartidos) y el cuento de reglas en segunda persona da compartidos solo cuando el escenario es del propio espectador (su pareja, su coche, sus platos: 4 de 4 sobre 1,2x, frente a 0 de 5 en un trabajo nocturno ajeno). El misterio o la conspiración de no ficción con imágenes de IA no funciona: 0 de 3 sobre la mediana en likes, compartidos y guardados.
+En terror, el gancho que funciona es una regla prohibida o una amenaza visible en el fotograma 0, y lo que decide la métrica es el final: dilema A/B en tarjetas para comentarios, siembra pagada en leyendas largas para likes y guardados, y una situación que el espectador vive (pareja, conducir sola, platos sucios, las noticias) para compartidos. Las leyendas en tercera persona y los oficios nocturnos ajenos casi no se comparten (2 de 13 sobre la mediana). El misterio o la conspiración con imágenes de IA da alcance y nada más.
 
-**Frente al general:** Frente al cerebro general: (1) aquí no hay CTA de envío (0 de 28) y los compartidos no los da un receptor pedido sino la segunda persona en un escenario propio: 8 de los 9 vídeos sobre la mediana de compartidos abren en segunda persona ('Si tu pareja…', 'Nunca dejes los platos…', 'Si ves en las noticias…'); (2) el general dice que el miedo no recibe likes, pero en la ficción de terror los likes son la métrica más estable: 15 de 28 sobre la mediana y 7 de 8 de los vídeos de más de 180 s; (3) la moraleja con final feliz que da likes en el general casi no existe aquí: 24 de 24 ficciones terminan con la amenaza viva o sin resolver; (4) el ritmo es más lento y no penaliza: mediana de 5,5 cortes (general 8), 0,54 cortes por 10 s (0,78), primer corte a los 10,9 s (6,5 s), plano más largo de 43,4 s (29,8 s), 2,63 palabras por segundo (2,93) y 112 s de duración (93 s); 12 de 28 tienen 0-3 cortes y 7 de esos 12 pasan la mediana de likes; (5) el gancho es más largo: mediana de 19,5 palabras en el texto del gancho (general 16) y 11 palabras dichas en los primeros 3 s (10), con voz y texto en el 0,0-0,5 s en 28 de 28; (6) el cuento de reglas que el general cuenta con 7 de 9 sobre la mediana de compartidos queda aquí en 6 de 9 (1 sobre 2x) con la mediana de 5,80, y se separa por el escenario: propio 4 de 4, ajeno 2 de 5.
+**Frente al general:** Frente a las reglas generales: aquí se corta menos (mediana de 5,5 cortes frente a 8; primer corte a los 10,9 s frente a 6,5 s; plano más largo de 43,4 s frente a 29,8 s), se habla más despacio (2,63 palabras/s frente a 2,93), el texto del gancho es más largo (19,5 palabras frente a 16) y los vídeos duran más (112 s frente a 93 s) sin perder likes. El receptor que mueve compartidos no es un amigo etiquetado sino una situación propia escrita en segunda persona. Y los comentarios no salen de preguntar opinión sino de dar poder sobre la historia (votar A/B).
 
 ## Fórmulas ganadoras
-- **Ficción interactiva en segunda persona con voto A/B y continuación (fórmula de COMENTARIOS)** (fuerza 9/10): 1) Si es continuación, abre con el resultado del voto ('Ganó la B: te quedas en el taxi') y la amenaza en pantalla antes de 3 s; si no, con una regla prohibida o una paradoja en el fotograma 0 ('una alerta de emergencia a todo volumen que solo dice: No hagas ningún ruido'). 2) Narración en presente y segunda persona ('te giras', 'la miras'), animación 3D, 107-118 s, mediana de 3 cortes y 26 palabras en el texto del gancho. 3) 2-3 reglas claras y un contador o cuenta atrás visible (taxímetro, piscina que se traga a alguien cada hora) que suben la amenaza de lejos a cerca. 4) Corta a segundos del final con '¿Qué haces? La A: … O la B: …' en tarjetas y 'Sígueme para ver cómo sigue'. Las dos opciones deben poder razonarse con las reglas del vídeo o ser ambas peligrosas.
+- **Capítulo de terror A/B en segunda persona** (fuerza 9/10): 1) Fotograma 0: el resultado del voto anterior ('Ganó la B…') o una regla prohibida con su amenaza visible ('Pase lo que pase, no abráis la ventanilla'). 2) Presente y segunda persona, animación 3D, 107-118 s, 0-6 cortes (mediana 3) con la cámara siempre en movimiento. 3) Un contador en pantalla que vuelve cada 15-20 s (taxímetro, pantallita 30:00 → 20:00 → 01:00, farolas que se apagan). 4) La amenaza sube de lo lejano a lo íntimo. 5) Corta a segundos del desenlace con '¿Qué haces? La A… O la B…' dicho y en tarjetas y 'Sígueme para ver cómo sigue'.
   - Visto en: @paralisisalldormir, @paralisisalldormir, @paralisisalldormir, @paralisisalldormir, @paralisisalldormir
-- **Leyenda larga en tercera persona con regla o pacto sembrado y cliffhanger de serie (fórmula de LIKES y GUARDADOS)** (fuerza 8/10): 1) Abre con una sentencia de leyenda, una premisa de maldición con precio ridículo o la escena in medias res ('Dicen que al diablo se le puede comprar una fortuna, pero jamás se le puede devolver', 'El toro negro que Diego compró por un dólar mató a la primera vaca la misma noche', 'Nunca compres el animal que un forastero vende demasiado barato'), sobre plano aéreo de un rancho o una hacienda al atardecer. 2) 195-255 s con mediana de 3 cortes: la cámara viaja en planos de hasta 226 s y subtítulo palabra a palabra. 3) Siembra una regla prohibida y un objeto o número (cuatro clavos, tres golpes, un acta) que alguien rompe y que el final paga. 4) Cierra con un cliffhanger de serie o una frase del villano, sin CTA.
-  - Visto en: @miradanocturna2, @miradanocturna2, @miradanocturna2, @miradanocturna2, @miradanocturna2, @miradanocturna2
-- **Cuento de reglas en segunda persona sobre un escenario propio del espectador (fórmula de COMPARTIDOS)** (fuerza 7/10): 1) Regla dicha y escrita en el 0,0 s sobre algo que el espectador tiene o hace en su vida: su pareja ('Si tu pareja te escribe «ya llegué, ábreme» mientras duerme a tu lado, no abras'), su coche ('Si vas sola en el coche y te avisa que alguien atrás no lleva el cinturón…', 'Si manejas sola de noche y el GPS…') o un mal hábito de casa ('Nunca dejes los platos sucios para mañana, porque de noche algo viene a limpiarlos'). 2) La amenaza aparece pronto a través de un objeto cotidiano (chat, testigo del cinturón, GPS, brazo bajo el fregadero a los 3,9 s). 3) Protagonista con nombre y marcador de hora o capítulo que avanza; 79-142 s. 4) Final con la amenaza viva. Evita el lugar de trabajo ajeno (peaje, farmacia, acuario): ver antipatrones.
-  - Visto en: @agiladorada3, @agiladorada3, @agiladorada3, @agiladorada3
-- **Creepypasta en primera persona con giro final y 'Dale like' justo después (fórmula de LIKES)** (fuerza 5/10): 1) 'En este pueblo uno de nosotros no es humano' / 'En este pueblo todos son ciegos. Menos yo', con el monstruo ya visible en el fotograma 0 y subtítulos de 1-3 palabras. 2) Montaje muy rápido (117-138 cortes, 7,2-7,9 por 10 s) en 162-174 s, con una cuenta atrás de supervivientes o víctimas cada vez más cercanas. 3) Giro final (el narrador era el monstruo o el monstruo usurpa su voz). 4) 'Dale like y suscríbete' con pulgar animado tras el giro y una advertencia al espectador ('y esta noche…').
-  - Visto en: @gelo2mc1, @gelo2mc1
+- **Regla de terror sobre una situación que vive el espectador** (fuerza 8/10): 'Si [situación que el espectador vive: tu pareja, manejas sola, estás sola en el súper, ves las noticias] y pasa [algo imposible], no [acción]. Y si [escala], no [acción].' en 13-36 palabras de texto desde el segundo 0. Prueba en una interfaz conocida (chat, GPS, ubicación, alerta) y una etiqueta de hora o estado que avanza ('03:17 AM → A 1 metro de ti'). 76-142 s, 4-33 cortes. Final con la amenaza aún viva.
+  - Visto en: @agiladorada3, @agiladorada3, @transmision.404, @agiladorada3, @agiladorada3, @agiladorada3
+- **Leyenda larga con siembra y pago** (fuerza 8/10): Tercera persona, 160-424 s, voz a 2,3-2,5 palabras/s (o 4 palabras/s con corte por subtítulo). En los primeros 20 s se siembra un objeto, número o frase sin explicar (acta de matrimonio, 'cuatro clavos', 'un trato es un trato', 'guarda ese detalle') y el clímax lo cobra; el villano visible antes de 10 s; regla prohibida que alguien rompe; remate que pasa la amenaza a otro o al espectador.
+  - Visto en: @gelo2mc1, @miradanocturna2, @emptymind63, @miradanocturna2, @miradanocturna2, @gelo2mc1, @miradanocturna2
+- **Lista de señales con pregunta de bando** (fuerza 6/10): '¿Ya llegó X? Si ves en las noticias a…, no aplaudas' → señales numeradas con una cita de autoridad cada una, 33 cortes en 76 s (plano medio de 2,2 s), último paso que mete a la familia del espectador, remate en segunda persona y 'Comenta SÍ o NO' en la descripción.
+  - Visto en: @transmision.404
 
 ## Ganchos
-- **Voz y texto desde el 0,0 s con un gancho largo** (fuerza 9/10): Primera palabra en el 0,0 s en 28 de 28 y primer texto en 0,0-0,5 s en 28 de 28; mediana de 19,5 palabras en el texto del gancho (general 16) y 11 palabras dichas en los primeros 3 s (general 10), pero narradas más despacio (2,63 palabras por segundo frente a 2,93). La regla o premisa entera cabe en el gancho.
-  - Visto en: @agiladorada3, @paralisisalldormir, @miradanocturna2, @agiladorada3
-- **Segunda persona: 'Si tú…, no hagas…' / 'Nunca dejes…' / 'Si ves…'** (fuerza 8/10): El espectador está dentro de la premisa desde la primera palabra. Es la apertura que concentra los compartidos de la categoría; dentro de ella deciden el escenario propio (pareja, coche, casa) frente al ajeno.
-  - Visto en: @agiladorada3, @transmision.404, @agiladorada3, @agiladorada3, @agiladorada3, @emptymind63
-- **Sentencia de leyenda o maldición barata en tercera persona** (fuerza 7/10): 'Dicen que al diablo se le puede comprar una fortuna, pero jamás se le puede devolver', 'El toro negro que Diego compró por un dólar mató a la primera vaca la misma noche', 'Don Anselmo creyó encontrado el negocio de su vida…'. Gancho de alcance (mediana de 7,4M de vistas en @miradanocturna2 frente a 3,95M de la categoría) y de likes.
-  - Visto en: @miradanocturna2, @miradanocturna2, @miradanocturna2, @miradanocturna2, @miradanocturna2, @miradanocturna2
-- **Recap del voto o paradoja imposible en un objeto conocido** (fuerza 6/10): 'Ganó la B: te quedas en el taxi', la alerta de emergencia que ordena silencio a todo volumen, el taxímetro que marca una cuenta atrás. Da al espectador una regla que discutir antes de los 3 s.
-  - Visto en: @paralisisalldormir, @paralisisalldormir, @paralisisalldormir
-- **'En este pueblo… menos yo' / 'uno de nosotros no es humano' con el monstruo a la vista** (fuerza 5/10): Premisa de deducción en primera persona con el culpable ya en el plano: invita a mirar otra vez.
+- **Regla prohibida condicional en segunda persona** (fuerza 8/10): 'Si [situación] y [anomalía], no [acción]. Y si [escala], no [acción].' dicho y escrito desde el segundo 0, con la anomalía en imagen antes de 5 s. Rinde en alcance (2,0-13,6 M) y retiene; los compartidos dependen de que la situación sea del espectador.
+  - Visto en: @agiladorada3, @miradanocturna2, @agiladorada3, @agiladorada3, @agiladorada3, @agiladorada3
+- **Amenaza o villano visible en el fotograma 0** (fuerza 7/10): Criatura corriendo por el cable, diablo con ojos rojos a los 4,5 s, alerta roja 'NO HAGAS NINGÚN RUIDO', toro de ojos rojos junto a vacas muertas. Primera palabra a los 0 s y primer texto a los 0 s en la mediana de la categoría.
+  - Visto en: @paralisisalldormir, @miradanocturna2, @paralisisalldormir, @miradanocturna2, @agiladorada3
+- **'En este pueblo, uno de nosotros…' / 'Todos X. Menos yo.'** (fuerza 6/10): Pregunta de deducción en la primera frase con el culpable o el protagonista en primer plano en la palabra clave; 11 palabras en el texto del gancho, primer corte antes de 1,2 s.
   - Visto en: @gelo2mc1, @gelo2mc1
-- **Amenaza o monstruo visible antes de 5 s** (fuerza 4/10): Brazo bajo el fregadero a los 3,9 s, criatura a cuatro patas en el fotograma 0, mano pálida en el vidrio a los 2,1 s. Es práctica habitual pero no separa resultados: con ella, 8 de 12 pasan la mediana de likes; sin ella, 7 de 16.
-  - Visto en: @agiladorada3, @paralisisalldormir, @gelo2mc1, @agiladorada3, @miradanocturna2
+- **Resultado del voto anterior como primera frase** (fuerza 5/10): 'Ganó la B: te quedas en el taxi' sobre las tarjetas del capítulo previo y la amenaza a los 3 s: da el mejor dato de comentarios de la categoría (6,61x).
+  - Visto en: @paralisisalldormir
+- **Precio ridículo + muerte inmediata** (fuerza 5/10): 'El toro negro que Diego compró por un dólar mató a la primera vaca la misma noche' / 'Nunca compres el animal que un forastero vende demasiado barato… el pago viene después'.
+  - Visto en: @miradanocturna2, @miradanocturna2
 
 ## El medio del vídeo
-- **Planos largos con la cámara en movimiento en lugar de cortes** (fuerza 7/10): Mediana de 5,5 cortes (general 8), 0,54 cortes por 10 s (0,78), primer corte a los 10,9 s (6,5 s) y plano más largo de 43,4 s (29,8 s); en las leyendas largas un solo plano llega a 204-226 s. Lo que sostiene el ritmo es el viaje de cámara, el subtítulo palabra a palabra y la voz. Pocos cortes no restan likes.
+- **Planos largos con la cámara en movimiento** (fuerza 7/10): Mediana de 5,5 cortes y 0,54 cortes por 10 s; 24 de 28 tienen un plano de 15 s o más (hasta 204-226 s en las leyendas). El ritmo lo dan el viaje de cámara, el subtítulo palabra a palabra con la palabra clave en recuadro y la voz.
   - Visto en: @miradanocturna2, @miradanocturna2, @miradanocturna2, @paralisisalldormir, @agiladorada3
-- **Siembra y pago: regla, objeto o número dicho al inicio que el final cobra** (fuerza 7/10): Cuatro clavos y cuatro personajes, tres golpes que pasan a cuatro, un acta sin explicar, 'Vine a cobrar' que paga 'el pago viene después', 'Guarda ese detalle'. Es lo que convierte el final en recompensa y trae likes.
-  - Visto en: @miradanocturna2, @miradanocturna2, @emptymind63, @gelo2mc1, @gelo2mc1, @miradanocturna2
-- **Duración larga sin penalización en likes y guardados** (fuerza 7/10): Los vídeos de más de 180 s (195-424 s) son los que más se guardan: el espectador guarda para seguir la serie o volver al caso. Los de 100 s o menos guardan poco.
-  - Visto en: @miradanocturna2, @emptymind63, @miradanocturna2, @miradanocturna2, @miradanocturna2, @miradanocturna2, @miradanocturna2
-- **Marcador en pantalla que avanza: hora, reloj, cuenta atrás o contador** (fuerza 5/10): '03:12 → 03:16', 'REGLA N · ROTA', taxímetro que baja, 'Ochenta / Sesenta / Cuarenta' supervivientes, víctimas contadas. Sostiene vídeos de 80-120 s con pocos cortes. Es recurso de retención, no de una métrica: 8 de 14 pasan la mediana de likes y 8 de 14 la de comentarios.
-  - Visto en: @paralisisalldormir, @paralisisalldormir, @agiladorada3, @agiladorada3, @gelo2mc1, @agiladorada3
+- **Contador o marcador en pantalla que avanza** (fuerza 6/10): Taxímetro, pantallita de la telecabina, 'FALTAN 6 HORAS', 'REGLA N · ROTA', hora 03:12 → 03:16, 'Ochenta / Sesenta / Cuarenta' supervivientes, 'dos… cinco… quedaban nueve'. Vuelve cada 15-30 s y sostiene 80-120 s con 3-14 cortes.
+  - Visto en: @paralisisalldormir, @paralisisalldormir, @miradanocturna2, @agiladorada3, @gelo2mc1, @agiladorada3
+- **Corte por subtítulo en storytime rápido** (fuerza 6/10): 105-138 cortes (7-8 por 10 s), plano medio de 1-2 s y voz a 4 palabras/s: funciona en 162-424 s.
+  - Visto en: @gelo2mc1, @emptymind63, @transmision.404, @gelo2mc1
+- **Prueba en una interfaz que todos conocen** (fuerza 5/10): WhatsApp de 'Mamá' o de 'Dani', GPS en rojo, ubicación compartida, alerta de emergencia, lista de pasajeros con '34C — VACÍO —' rodeado en rojo: da el giro sin narrarlo y se entiende sin audio.
+  - Visto en: @paralisisalldormir, @paralisisalldormir, @agiladorada3, @agiladorada3, @paralisisalldormir, @miradanocturna2
+- **Escalada de lo lejano a lo íntimo** (fuerza 5/10): Algo corre → dice tu nombre → golpea el cristal → te escribe tu madre → una foto tuya; o víctimas cada vez más cercanas (vecina, amigo, aliada, madre).
+  - Visto en: @paralisisalldormir, @gelo2mc1, @paralisisalldormir, @miradanocturna2
 
 ## Cierres
-- **Dilema A/B en tarjetas + 'Sígueme para ver cómo sigue'** (fuerza 9/10): '¿Qué haces? La A: … O la B: …' dicho y en tarjetas, cortado a segundos del desenlace. El siguiente capítulo abre con el resultado.
+- **Dilema A/B en tarjetas + 'Sígueme para ver cómo sigue'** (fuerza 9/10): '¿Qué haces? La A: … O la B: …' dicho y en tarjetas, con las dos opciones razonables con reglas del propio vídeo y ninguna segura. Comentarios 1,86-6,61x; compartidos 0,25-0,91x.
   - Visto en: @paralisisalldormir, @paralisisalldormir, @paralisisalldormir, @paralisisalldormir, @paralisisalldormir
-- **La amenaza sigue viva: cliffhanger o giro sin resolver** (fuerza 7/10): Es el cierre por defecto de la ficción de terror: la criatura ya está detrás, el mal pasa a otra víctima, el villano cobra. Da likes en las leyendas largas pero, sin voto o pregunta en el vídeo, no da conversación.
-  - Visto en: @miradanocturna2, @miradanocturna2, @agiladorada3, @agiladorada3, @miradanocturna2
-- **Remate dirigido al espectador ('y esta noche…', 'si tu familia llora…')** (fuerza 5/10): La última frase saca la amenaza de la historia y la pone en casa del que mira.
-  - Visto en: @gelo2mc1, @gelo2mc1, @transmision.404
-- **'Dale like y suscríbete' con pulgar animado justo después del giro** (fuerza 5/10): Dicho y con icono a los 159-171 s, seguido de la advertencia al espectador.
+- **Giro que paga lo sembrado** (fuerza 7/10): El narrador era el monstruo, la madre no subía la escalera, el acta de matrimonio gana el pleito, 'la risa de los cuatro'. Da likes; sin pregunta no da comentarios.
+  - Visto en: @gelo2mc1, @miradanocturna2, @miradanocturna2, @gelo2mc1, @miradanocturna2
+- **La amenaza sigue viva (cliffhanger o mal sin resolver)** (fuerza 6/10): Cierre por defecto de la ficción: la criatura ya está detrás, el mal pasa a otra víctima. Sin voto ni pregunta en el vídeo no da conversación.
+  - Visto en: @miradanocturna2, @miradanocturna2, @agiladorada3, @miradanocturna2, @miradanocturna2
+- **'Dale like y suscríbete' justo tras el giro + advertencia al espectador** (fuerza 5/10): Pulgar animado a los 159-171 s seguido de 'y esta noche cierra bien tu ventana' / 'no prendas la luz'.
   - Visto en: @gelo2mc1, @gelo2mc1
 
 ## Por qué comentan
-- **El comentario es una decisión con consecuencia o un bando** (fuerza 9/10): Comentan para votar qué hace el protagonista (A/B), para decir SÍ o NO ('¿Tú aplaudirías?') o para repartir culpa ('¿Lo empujamos nosotros?'). Mejor si ninguna opción es segura o las dos se pueden argumentar con las reglas del vídeo.
-  - Visto en: @paralisisalldormir, @transmision.404, @emptymind63, @paralisisalldormir, @paralisisalldormir, @paralisisalldormir, @paralisisalldormir
-- **El suspense solo no hace hablar** (fuerza 6/10): Sin voto ni pregunta dentro del vídeo, el miedo se ve y se aplaude pero no se comenta.
-  - Visto en: @miradanocturna2, @miradanocturna2, @agiladorada3, @miradanocturna2
+- **Votar con consecuencia** (fuerza 9/10): El comentario decide el siguiente capítulo ('Ganó la B'); si las dos opciones se pueden razonar con las reglas dichas, el voto se convierte en opinión.
+  - Visto en: @paralisisalldormir, @paralisisalldormir, @paralisisalldormir
+- **Pregunta de bando o culpa colectiva** (fuerza 7/10): '¿Tú aplaudirías? Comenta SÍ o NO' o '¿Lo empujamos nosotros?' en un caso real: el espectador se posiciona.
+  - Visto en: @transmision.404, @emptymind63
+- **Una regla que queda sin probar o sin explicar** (fuerza 5/10): Normas leídas una a una en un objeto del lugar con una que nunca se cumple, o la siguiente víctima insinuada: deja algo que deducir.
+  - Visto en: @agiladorada3, @miradanocturna2, @miradanocturna2
 
 ## Por qué guardan
-- **Guardar para seguir la serie o volver al relato largo** (fuerza 7/10): Las leyendas por capítulos y el caso real de 7 minutos se guardan; el cuento corto de reglas, no.
+- **Seguir la serie o volver al caso** (fuerza 7/10): Leyendas por capítulos de más de 180 s con cliffhanger y casos reales largos: se guardan para el siguiente episodio.
   - Visto en: @miradanocturna2, @emptymind63, @miradanocturna2, @miradanocturna2, @miradanocturna2
-- **Lista de señales con cita en cada paso para releer** (fuerza 3/10): 'Si ves en las noticias a un hombre que logra en una semana la paz…' + pasos numerados con cita de autoridad: funciona como referencia aunque sea ficción de miedo.
+- **Lista de señales como referencia** (fuerza 5/10): Pasos numerados con cita de autoridad en cada uno: 4,32x guardados.
   - Visto en: @transmision.404
 
 ## Por qué comparten
-- **El miedo está en algo que el espectador o alguien cercano hace a diario** (fuerza 8/10): Su pareja, su coche, conducir sola, los platos que alguien deja para mañana: el vídeo se manda a quien tiene ese hábito o esa situación, sin que nadie lo pida.
-  - Visto en: @agiladorada3, @agiladorada3, @agiladorada3, @agiladorada3
-- **La familia del espectador en el último paso** (fuerza 3/10): 'si tu familia llora…' convierte una lista de señales en algo que se reenvía.
-  - Visto en: @transmision.404
+- **La regla describe a alguien que el espectador conoce** (fuerza 8/10): Tu pareja, quien maneja sola, quien deja los platos para mañana, tu familia viendo las noticias: el vídeo se manda a esa persona. 'Nunca dejes los platos sucios para mañana' llega a 3,92x.
+  - Visto en: @agiladorada3, @transmision.404, @agiladorada3, @agiladorada3, @agiladorada3, @agiladorada3
+- **Giro memorable o caso real indignante** (fuerza 5/10): El narrador era el monstruo; el asesino de gatos que quería ser buscado: se comparte para que otro lo vea.
+  - Visto en: @gelo2mc1, @emptymind63
 
 ## Lo que no funciona
-- **Esperar compartidos de una serie (A/B o leyenda en tercera persona)** (fuerza 8/10): La serie engancha a quien ya la sigue pero nadie la reenvía: la A/B da 0,25-0,91x en compartidos y la leyenda 0,65-0,87x.
+- **Esperar compartidos de una serie A/B o de una leyenda en tercera persona** (fuerza 8/10): Engancha a quien ya la sigue pero nadie la reenvía: A/B 0,25-0,91x y leyendas de @miradanocturna2 0,65-0,87x en compartidos.
   - Visto en: @paralisisalldormir, @paralisisalldormir, @miradanocturna2, @miradanocturna2, @miradanocturna2
-- **Misterio, conspiración o lista de no ficción con imágenes de IA** (fuerza 7/10): '¿Quién carajos cortó esta roca…?', '¿Cómo carajos existe un círculo perfecto…?', 'Los tres demonios que se revelaron contra Dios': alcance de 3,8-9,5M de vistas y nada más.
+- **Misterio, conspiración o lista de no ficción con imágenes de IA** (fuerza 7/10): '¿Quién carajos cortó esta roca…?', '¿Cómo carajos existe un círculo perfecto…?', 'Los tres demonios…': 3,8-9,5 M de vistas y likes 0,34-0,55x; rótulos de IA deformados restan credibilidad.
   - Visto en: @historias.trascendentes, @historias.trascendentes, @lossecretosdelabiblia7
-- **Cuento de reglas en un trabajo nocturno ajeno** (fuerza 7/10): 'Si trabajas sola de noche en un peaje / una farmacia / un call center', 'Si limpias el acuario de noche': el espectador no vive esa situación y no tiene a quién mandarlo. El peaje queda bajo 0,5x en las cuatro métricas.
+- **Regla de terror en un oficio nocturno ajeno** (fuerza 7/10): Peaje, acuario, call center, farmacia: el espectador no vive esa situación y no tiene a quién mandarlo; el peaje queda bajo 0,5x en las cuatro métricas.
+  - Visto en: @agiladorada3, @agiladorada3, @agiladorada3, @agiladorada3
+- **Pregunta '¿Tú habrías…?' solo en la descripción** (fuerza 6/10): '¿Tú habrías abierto la barrera?', '¿Tú pararías?', '¿Tú seguirías trapeando?' fuera del vídeo no mueven comentarios.
   - Visto en: @agiladorada3, @agiladorada3, @agiladorada3, @agiladorada3, @agiladorada3
-- **Pregunta '¿Tú habrías…?' solo en la descripción** (fuerza 6/10): '¿Tú habrías abierto la barrera?', '¿Tú pararías?', '¿Tú seguirías trapeando sin mirarla?' fuera del vídeo no mueven comentarios.
-  - Visto en: @agiladorada3, @agiladorada3, @agiladorada3, @agiladorada3, @agiladorada3
+- **Regla del juego demasiado compleja** (fuerza 4/10): Supervivencia con votos y regla oculta: likes 0,80x y compartidos 0,26x, el peor A/B en guardados (0,44x).
+  - Visto en: @paralisisalldormir
 
 ## Hipótesis por probar
-- **Lista de señales en segunda persona + cita de autoridad por paso + familia al final + 'Comenta SÍ o NO'** (fuerza 3/10): '¿Ya llegó el anticristo? Si ves… no aplaudas': único vídeo con las cuatro ratios sobre 1,8x (comentarios 4,60x, compartidos 3,92x, guardados 4,32x, likes 1,89x), con 33 cortes en 76 s.
+- **'Comenta SÍ o NO' en la descripción sí mueve comentarios** (fuerza 4/10): A diferencia de '¿Tú habrías…?', una orden de responder con dos palabras acompaña 4,56x de comentarios. Falta probarlo en ficción.
   - Visto en: @transmision.404
-- **Abrir el capítulo con el resultado del voto ('Ganó la B')** (fuerza 3/10): El espectador ve que su voto contó: 6,67x en comentarios, el máximo de la categoría.
+- **Abrir con el resultado del voto sube los comentarios del capítulo** (fuerza 4/10): El único capítulo que empieza con 'Ganó la B' es el más comentado de la serie (6,61x frente a 1,86-3,31x).
   - Visto en: @paralisisalldormir
-- **Caso real con culpa colectiva ('¿Lo empujamos nosotros?') y siembra en voz** (fuerza 2/10): True crime de 424 s con 105 cortes y loop perfecto: comentarios 3,42x y likes 1,83x.
-  - Visto en: @emptymind63
-- **Victoria por astucia del débil con moraleja** (fuerza 2/10): La única leyenda que cierra con final feliz (y el mal pasando a otra víctima) tiene los likes más altos de su cuenta: 1,85x.
-  - Visto en: @miradanocturna2
-- **Normas escritas en un objeto del lugar, con una que nunca se cumple** (fuerza 2/10): Deja algo que debatir: 1,74x en comentarios, el único cuento de reglas de @agiladorada3 sobre 1,2x.
+- **Meter a la familia del espectador en el último paso** (fuerza 3/10): 'Si tu familia llora…' en el último punto de una lista coincide con 3,92x de compartidos.
+  - Visto en: @transmision.404
+- **Asco cotidiano da envíos pero no likes** (fuerza 3/10): El monstruo que lame los platos: compartidos 3,92x y likes 0,51x. Añadir alivio o moraleja podría subir el like.
   - Visto en: @agiladorada3

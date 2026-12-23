@@ -1,70 +1,76 @@
 # Storytime animado
-_Cerebro de Storytime animado v1 · 21 vídeos · 2026-12-23T00:29:17Z_
+_Cerebro de Storytime animado v2 · 21 vídeos · 2026-12-23T00:51:00Z_
 
-Los 21 storytimes animados completos (6 cuentas; 9 de @gelo2mc1 y 6 de @emptymind63) son la categoría de likes: mediana de 121,59 likes por 1.000 vistas frente a 79,93 del general, y 20 de 21 pasan la mediana general de likes, pero se comparten y se guardan menos (4,19 compartidos y 6,95 guardados frente a 5,80 y 7,53): solo 5 de 21 pasan la mediana de compartidos y 8 de 21 la de guardados. Los compartidos aparecen solo cuando la premisa retrata al espectador ('En el pueblo todos tienen pareja menos yo': 4,06x y 3,08x en los 2 de @thevanroblox), mientras que la fábula de mundo absurdo 'En este pueblo…' da alcance (5,5-12,7 M de vistas) y likes (11 de 11) pero compartidos en 1 de 11. Los comentarios los decide el CTA dicho en el vídeo: en @gelo2mc1, 3 de 4 vídeos con 'Dale like y suscríbete' + remate pasan la mediana de comentarios frente a 0 de 5 sin él. El ritmo es el más rápido de la app: mediana de 61 cortes, 4,53 cortes por 10 s y 3,91 palabras por segundo.
+El storytime animado es la categoría del like: 20 de 21 pasan la mediana de likes, con cortes cada 2 s y voz rápida. Lo que separa a los mejores es lo que hay después del like: una carencia universal del protagonista ('todos tienen pareja menos yo') trae compartidos, un CTA dicho en el vídeo con remate trae comentarios, y el caso real contado como tráiler trae guardados. La fábula 'En este pueblo [regla absurda]' da alcance (5,5-12,7 M) y likes, pero casi nunca se comparte (1 de 11).
 
-**Frente al general:** Frente al cerebro general: (1) aquí los likes son la norma (mediana 121,59 frente a 79,93; 20 de 21 sobre la mediana general) y los compartidos y guardados la excepción (5 y 8 de 21); (2) el ritmo es el contrario del general: 61 cortes frente a 8, 4,53 cortes por 10 s frente a 0,78, primer corte a 2,66 s frente a 6,54 s y 3,91 palabras por segundo frente a 2,93; (3) el CTA de envío, palanca principal del general, no aparece en ninguno de los 21, y los compartidos fuertes salen del 'todos menos yo'; (4) el CTA de like que el general cuenta para likes aquí sirve para comentarios: 6 de 8 con CTA o pregunta dichos pasan la mediana de comentarios frente a 2 de 13 sin ellos; (5) los vídeos duran más (125 s frente a 93 s) y los casos reales de @emptymind63 y @amordeanimales1 llegan a 293-507 s sin perder likes (7 de 7 sobre 1,27x); (6) el gancho escrito es más corto (12 palabras frente a 16), en subtítulos de 1-3 palabras.
+**Frente al general:** Frente a las reglas generales: aquí se corta muchísimo más (mediana de 61 cortes frente a 8, 4,5 cortes por 10 s frente a 0,78, plano medio de 2,1 s frente a 10,8 s, primer corte a los 2,7 s), la voz va a 3,9 palabras/s (frente a 2,9) y el texto del gancho es corto (12 palabras frente a 16), con subtítulos de 1-3 palabras y la palabra clave en color. Los likes por 1.000 vistas son 1,5 veces los de la app (121,6 frente a 79,9) pero los compartidos están por debajo (4,2 frente a 5,8): el like es fácil, el envío hay que ganarlo con identificación.
 
 ## Fórmulas ganadoras
-- **'En [lugar] todos [tienen X] menos yo' + intentos fallidos + final feliz + pregunta de identificación (fórmula de COMPARTIDOS y COMENTARIOS)** (fuerza 8/10): 1) Subtítulo de una palabra cada vez ('en / pueblo / todos / tienen / pareja / menos / yo') con corte a la cara triste o zoom al protagonista solo (5-6 palabras de gancho). 2) La carencia probada con tres ejemplos en escalada ('hasta las palomas…'). 3) Tres intentos absurdos que fallan o un diálogo de rechazos. 4) La carencia se resuelve con alguien que la comparte o le convierte en héroe. 5) Cierre que pregunta al espectador por su caso: '¿Y tú? ¿A ti te dejaban salir de niño? Comenta abajo' o 'dale like si también te ha tocado la banca para dos solito'. 53-64 s, 18-29 cortes, 2,8 palabras por segundo.
+- **'Todos [tienen X] menos yo' con final feliz y CTA de identificación** (fuerza 8/10): 1) 'En [pueblo], todos tienen pareja / a todos dejan salir… menos a mí', una palabra por subtítulo (5-6 palabras) y corte a la cara triste en 'menos'. 2) Tres ejemplos en escalada con un 'hasta…' absurdo y tres intentos fallidos, un plano por frase (18-29 cortes en 53-64 s). 3) La carencia del protagonista es la llave de la solución o encuentra a alguien con la misma. 4) Cierre dicho mirando a cámara: '¿Y tú? ¿A ti te dejaban salir? Comenta abajo' / 'dale like si también te ha tocado la banca para dos solito'.
   - Visto en: @thevanroblox, @thevanroblox
-- **Caso real contado como tráiler en animación 3D low-poly + siembra en voz + contadores (fórmula de LIKES)** (fuerza 8/10): Desenlace imposible en los primeros 5-15 s con su cifra en contador ('3.000 metros de caída', '40 balas, 5 le dieron'), 'Esta es la historia real de…', siembra explícita ('Acuérdate de ese nombre', 'Guarda esa cifra') pagada después, un 'Pero…' o pregunta bisagra cada 30-60 s y cierre que repite el gancho sobre el plano del principio. 293-507 s, 1,26-3,13 cortes por 10 s.
-  - Visto en: @amordeanimales1, @emptymind63, @emptymind63, @emptymind63, @emptymind63, @emptymind63, @emptymind63
-- **Fábula 'En este pueblo [regla absurda]' en 3D estilo Roblox con villano castigado (fórmula de ALCANCE y LIKES)** (fuerza 7/10): Regla imposible visible en el fotograma 0 ('En este pueblo nadie pisa la calle'), 4-6 gags de 1-2 s que la demuestran, protagonista con el lado malo de la regla, pista sembrada, villano que se beneficia y giro que explica todo; justicia poética al final. 108-160 s, 58-104 cortes (4,96-8,14 por 10 s), subtítulos de 1-3 palabras con la palabra clave en color, 3,7-4,4 palabras por segundo.
-  - Visto en: @gelo2mc1, @gelo2mc1, @gelo2mc1, @gelo2mc1, @gelo2mc1, @gelo2mc1, @gelo2mc1, @custerkcraft, @gelo2mc1, @gelo2mc1, @nuko.yt
+- **Caso real como tráiler con siembra explícita** (fuerza 8/10): 1) 0-15 s: '¿Sabías que…?' con el desenlace imposible y su cifra en contador ('3.000 metros', '40 balas · 5 le dieron'), 2-4 preguntas abiertas en rótulos. 2) Narración de 227-507 s, 37-109 cortes, 3,6-4,2 palabras/s. 3) Siembra en voz alta ('Acuérdate de esto', 'Guarda esa cifra') y pago con la misma palabra. 4) Pregunta bisagra cada 30-60 s y un falso final que abre otro peligro. 5) Cierre que repite el gancho sobre el mismo plano.
+  - Visto en: @emptymind63, @emptymind63, @emptymind63, @amordeanimales1, @emptymind63, @emptymind63, @emptymind63
+- **Fábula 'En este pueblo [regla absurda]' con justicia poética** (fuerza 7/10): 1) Fotograma 0 con la regla visible ('la calle se traga la pelota', 'cada escalón te hace un año más grande'), 9-14 palabras de texto. 2) 4-6 ejemplos de la regla, un chiste por plano de 1-2 s (58-104 cortes). 3) Protagonista con apodo o defecto que resulta ser la llave; villano (alcalde) con manías sembradas a la vista. 4) Giro que explica las pistas y castigo del villano. 5) 'Dale like y suscríbete' + moraleja del pueblo.
+  - Visto en: @gelo2mc1, @gelo2mc1, @gelo2mc1, @gelo2mc1, @gelo2mc1, @nuko.yt
 
 ## Ganchos
-- **Regla del mundo o desenlace imposible visible en el fotograma 0, con voz desde el 0,0 s** (fuerza 8/10): Primera palabra y primer texto en el 0,0 s en la mediana; gancho escrito corto (mediana de 12 palabras frente a 16) pero 12 palabras dichas en los primeros 3 s (general 10), en subtítulo de 1-3 palabras.
-  - Visto en: @gelo2mc1, @gelo2mc1, @emptymind63, @nuko.yt
-- **'Todos… menos yo' en una palabra cada vez** (fuerza 7/10): La carencia del protagonista es la del espectador.
+- **Regla del mundo visible en el fotograma 0** (fuerza 8/10): 'En este pueblo / ciudad [regla imposible]' con la consecuencia ya en imagen (alguien se hunde en la calle, el niño que crece al subir). Una palabra o bloque corto por subtítulo, palabra clave en color.
+  - Visto en: @gelo2mc1, @nuko.yt, @gelo2mc1, @custerkcraft, @gelo2mc1
+- **Tráiler '¿Sabías que…?' con el desenlace y una cifra en contador** (fuerza 8/10): 'Una chica de 17 años cayó desde 3 km sin paracaídas', 'A este hombre le pusieron los brazos de otra persona', 'el mundo contó un oxígeno que ya nadie respiraba'. Nota media 8,6.
+  - Visto en: @emptymind63, @emptymind63, @emptymind63, @amordeanimales1
+- **'Todos… menos yo' con corte a la cara** (fuerza 7/10): La exclusión en 5-6 palabras y el primer plano del protagonista en 'menos'.
   - Visto en: @thevanroblox, @thevanroblox
-- **'¿Sabías que…?' + hazaña real con cifra en contador + 'Esta es la historia real de…'** (fuerza 7/10): Tráiler con el final contado y dos o tres preguntas abiertas en rótulo.
-  - Visto en: @amordeanimales1, @emptymind63, @emptymind63, @emptymind63
-- **Premisa absurda en acción sin nada del espectador (quitar las ruedas a un tren)** (fuerza 3/10): Alcance sin interacción.
+- **Premisa absurda sin protagonista con quien identificarse** (fuerza 3/10): 'Quitó las ruedas a un tren' en el fotograma 0 da 3,6 M de vistas, pero sin carencia, moraleja ni CTA no convierte.
   - Visto en: @aventurasen1minuto
 
 ## El medio del vídeo
-- **Ritmo de corte muy alto en las fábulas Roblox/Minecraft: un gag o un plano cada 1-2 s** (fuerza 7/10): Mediana de la categoría: 61 cortes, 4,53 cortes por 10 s, primer corte a 2,66 s y plano más largo de 10,8 s (general: 8 cortes, 0,78, 6,54 s y 29,8 s). En @gelo2mc1 van de 4,96 a 8,14 cortes por 10 s.
-  - Visto en: @gelo2mc1, @gelo2mc1, @gelo2mc1, @gelo2mc1
-- **Siembra y pago: pista, nombre o cifra al principio que el final explica** (fuerza 7/10): En la ficción, un detalle 'inútil' del protagonista o una pista en el decorado decide el final; en los casos reales, la siembra se dice en voz ('Acuérdate de esto porque más adelante va a importar').
-  - Visto en: @gelo2mc1, @gelo2mc1, @emptymind63, @amordeanimales1
-- **Villano con manías que recibe su propia regla (justicia poética)** (fuerza 6/10): El castigo cómico del villano o del alcalde cierra el arco.
-  - Visto en: @gelo2mc1, @gelo2mc1, @gelo2mc1, @gelo2mc1
-- **Voz rápida** (fuerza 4/10): Mediana de 3,91 palabras por segundo (general 2,93); en las fábulas de @gelo2mc1, 3,73-4,35. Los dos de @thevanroblox, los de más compartidos, van a 2,8.
-  - Visto en: @gelo2mc1, @gelo2mc1
+- **Un plano por frase** (fuerza 8/10): Mediana de 61 cortes, plano medio de 2,1 s y plano más largo de 10,8 s; cada frase de la voz tiene su imagen literal. Voz a 3,9 palabras/s.
+  - Visto en: @gelo2mc1, @gelo2mc1, @emptymind63, @gelo2mc1, @thevanroblox
+- **Siembra y pago a la vista** (fuerza 7/10): Manías del villano, cordones de fila en el decorado, 'Acuérdate de ese nombre', '200 años': el giro explica todas las pistas a la vez y llega el like.
+  - Visto en: @gelo2mc1, @emptymind63, @gelo2mc1, @nuko.yt, @emptymind63
+- **Contador o cifra animada en cada escena** (fuerza 6/10): 0 → 40 balas, carteles de edad, 23 años de espera, contador de oxígeno: da avance en vídeos de 4-8 minutos.
+  - Visto en: @emptymind63, @emptymind63, @gelo2mc1, @emptymind63
+- **Pregunta bisagra y falso final** (fuerza 5/10): '¿Qué tiene que ver X con todo esto?', 'Pero hay un detalle' cada 30-60 s; tras el clímax, un peligro nuevo ('no podían subirlo').
+  - Visto en: @emptymind63, @emptymind63, @emptymind63
 
 ## Cierres
-- **CTA dicho con remate o pregunta de identificación ('Dale like y suscríbete… y haz la tarea. El Bebé ya la hizo', 'y si alguien grita ¡Siguiente!, tú di ¡Yo!', '¿Y tú? Comenta abajo')** (fuerza 8/10): El CTA animado y con chiste dirigido al espectador convierte el like en comentario.
-  - Visto en: @gelo2mc1, @thevanroblox, @thevanroblox, @gelo2mc1, @gelo2mc1, @gelo2mc1
-- **Loop: la frase y el plano final repiten el gancho** (fuerza 5/10): Sobre todo en los casos reales.
-  - Visto en: @emptymind63, @emptymind63, @emptymind63
-- **Cliffhanger o venganza abierta sin pregunta al espectador** (fuerza 4/10): Deja la historia abierta pero no da nada que contestar.
-  - Visto en: @gelo2mc1, @nuko.yt, @gelo2mc1
+- **CTA dicho en el vídeo con remate o identificación** (fuerza 8/10): '¿Y tú? ¿A ti te dejaban salir? Comenta abajo', 'Dale like y suscríbete… y haz la tarea', 'si alguien grita ¡Siguiente!, tú di ¡Yo!', 'Déjalo en los comentarios'.
+  - Visto en: @thevanroblox, @gelo2mc1, @thevanroblox, @gelo2mc1, @amordeanimales1, @gelo2mc1
+- **Justicia poética: el defecto gana y el villano paga** (fuerza 6/10): La bici lenta que frena al instante gana la carrera; el alcalde acaba al final de la fila. Un final amargo sin justicia baja el like a la mediana.
+  - Visto en: @gelo2mc1, @gelo2mc1, @gelo2mc1, @gelo2mc1, @gelo2mc1
+- **Repetir el gancho sobre el mismo plano** (fuerza 5/10): Los casos reales cierran con la frase del principio y el plano del segundo 0: loop sin CTA.
+  - Visto en: @emptymind63, @emptymind63, @amordeanimales1
 
 ## Por qué comentan
-- **El comentario es la respuesta a una pregunta o un chiste dicho al espectador** (fuerza 8/10): Ver cierres: sin CTA dicho, las fábulas se quedan en 0,30-0,52x.
-  - Visto en: @thevanroblox, @gelo2mc1, @thevanroblox
-- **Caso real con bandos o pregunta abierta** (fuerza 4/10): '¿Qué misterio quieres que investiguemos ahora? Déjalo en los comentarios'.
-  - Visto en: @amordeanimales1, @emptymind63, @emptymind63
+- **Les preguntan por su propia vida** (fuerza 8/10): '¿A ti te dejaban salir de niño?' o un like condicionado a identificarse: responden con su experiencia.
+  - Visto en: @thevanroblox, @thevanroblox
+- **Remate que pica al público** (fuerza 6/10): 'Y haz la tarea. El Bebé ya la hizo' para un público escolar: 2,46x en una cuenta donde sin CTA se queda en 0,4-0,5x.
+  - Visto en: @gelo2mc1
+- **Pregunta abierta sobre un caso real** (fuerza 5/10): '¿Cómo lo logró?' o '¿Qué misterio quieres que investiguemos?' en un caso real con final emotivo.
+  - Visto en: @emptymind63, @amordeanimales1
 
 ## Por qué guardan
-- **Relato largo con siembras para volver a verlo** (fuerza 5/10): Los casos reales de 5-8 minutos son los únicos que se guardan con regularidad.
+- **Caso real largo para terminar o volver a ver** (fuerza 6/10): Relatos de 4-8 minutos con siembra explícita: se guardan para acabarlos.
   - Visto en: @amordeanimales1, @emptymind63, @emptymind63, @emptymind63, @emptymind63
 
 ## Por qué comparten
-- **El protagonista es el espectador: soltería, padres estrictos** (fuerza 7/10): Se manda con un 'somos nosotros'.
+- **Carencia universal del protagonista** (fuerza 8/10): Soltería o padres estrictos con final tierno: se manda a quien vive lo mismo.
   - Visto en: @thevanroblox, @thevanroblox
-- **Caso real de un animal con vínculo tierno o de supervivencia de una persona corriente** (fuerza 4/10): Únicos casos reales sobre la mediana de compartidos.
+- **Ternura con un animal o héroe real** (fuerza 5/10): La gorila que pidió un gatito (1,7x), la chica que sobrevivió a la caída (1,08x).
   - Visto en: @amordeanimales1, @emptymind63
 
 ## Lo que no funciona
-- **Fábula cerrada sin CTA ni pregunta dicha** (fuerza 7/10): Likes sí, conversación no.
-  - Visto en: @gelo2mc1, @gelo2mc1, @gelo2mc1, @gelo2mc1, @gelo2mc1
-- **Alegoría o mundo absurdo sin 'eres tú': esperar compartidos o guardados** (fuerza 7/10): Confirma el antipatrón general de la ficción sin identificación.
-  - Visto en: @aventurasen1minuto, @custerkcraft, @gelo2mc1, @nuko.yt
-- **Pregunta o 'parte 2' solo en la descripción** (fuerza 5/10): No genera comentarios.
-  - Visto en: @nuko.yt, @aventurasen1minuto
+- **Esperar compartidos de una alegoría colectiva** (fuerza 8/10): 'En este pueblo' sin un 'menos yo' ni un hábito del espectador: nadie piensa 'esto es para ti'. Compartidos 0,53-0,93x.
+  - Visto en: @gelo2mc1, @gelo2mc1, @gelo2mc1, @gelo2mc1, @custerkcraft
+- **Final abierto o pregunta retórica del personaje sin CTA** (fuerza 7/10): '¿Y los dos creen que me olvidé?', '¿A visitar a mamá?', '¿Queréis parte 2?' solo en la descripción: comentarios 0,38-0,52x.
+  - Visto en: @gelo2mc1, @gelo2mc1, @nuko.yt, @gelo2mc1, @gelo2mc1
+- **Repetir la misma plantilla de fábula muchas veces** (fuerza 4/10): Mudanza 'un viernes', apodo, alcalde villano: en la misma cuenta los cuentos más repetidos interactúan menos (likes 0,9-1,18x frente a 1,5-1,8x).
+  - Visto en: @gelo2mc1, @gelo2mc1, @gelo2mc1
+- **Ficción de ingenio sin carencia ni moraleja** (fuerza 4/10): El tren sin ruedas: 3,6 M de vistas y comentarios 0,15x, compartidos 0,12x.
+  - Visto en: @aventurasen1minuto
 
 ## Hipótesis por probar
-- **Añadir a la fábula 'En este pueblo' una regla que retrate al espectador ('En este pueblo nadie contesta los mensajes… menos tú') podría sumar compartidos a su alcance** (fuerza 3/10): Mezcla de la fábula de @gelo2mc1 (alcance y likes) con el 'menos yo' de @thevanroblox (compartidos).
-- **Un voto A/B dicho al final de la fábula daría comentarios como en la ficción interactiva del general** (fuerza 3/10): Ningún storytime de la categoría lo usa.
+- **'Todos menos yo' + 'En este pueblo' juntos** (fuerza 3/10): Unir la regla absurda (alcance) con una carencia propia en la primera frase podría dar alcance y envíos. El único fábula con 'yo soy el único que…' tiene likes 1,7x pero compartidos 0,58x: hace falta que la carencia sea real para el espectador.
+  - Visto en: @gelo2mc1, @thevanroblox
+- **Duelo por un animal da compartidos sin pedirlos** (fuerza 3/10): Historia real de un animal con vínculo tierno y pérdida: 1,7x de compartidos con 8,5 minutos.
+  - Visto en: @amordeanimales1

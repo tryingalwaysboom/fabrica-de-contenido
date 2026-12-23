@@ -1,78 +1,78 @@
 # Tutorial práctico
-_Cerebro de Tutorial práctico v1 · 21 vídeos · 2026-12-23T00:27:47Z_
+_Cerebro de Tutorial práctico v2 · 21 vídeos · 2026-12-23T00:49:40Z_
 
-Los 21 tutoriales completos (7 cuentas; 8 de @desarmadoyoutube y 5 de @importacrew) se guardan y se comparten algo más que el general (medianas de 9,37 guardados y 6,96 compartidos por 1.000 vistas frente a 7,53 y 5,80) pero reciben menos likes (60,14 frente a 79,93) y menos comentarios (0,24 frente a 0,33): solo 6 de 21 pasan la mediana general de likes y 4 de 21 la de comentarios, mientras que 16 de 21 pasan la de guardados. Los compartidos fuertes (7 de 21 sobre 2x) salen de un error cotidiano o una emergencia en segunda persona con coste o peligro concreto ('¿Sigues echando gasolina cuando salta la pistola?', 'Si te jala una corriente, lo peor es nadar hacia la playa'), y los guardados fuertes (3 de 21 sobre 4x) de una referencia o plantilla para una tarea recurrente (la tarea escolar de @aloondra_tejeda, 8,14x y 9,80x; las luces del coche con CTA de guardado, 4,69x). La categoría casi no corta (mediana de 1 corte, 10 de 21 con 0 cortes): el plano 3D continuo con cámara en movimiento es lo normal, y los dos únicos vídeos de ritmo rápido (22-23 cortes) son los dos mejores en likes y guardados.
+El tutorial no se gana con likes (6 de 21 sobre la mediana) ni con comentarios (4 de 21), sino con guardados (16 de 21) y compartidos (14 de 21). Se guarda lo que el espectador hará pronto y quiere tener a mano (fórmula con cifras, piezas con medidas, plantillas para una tarea con fecha); se comparte la corrección de un hábito o instinto que otro comete ('¿Sigues…?', 'lo peor que puedes hacer es…'). Casi todo se cuenta en un solo plano 3D con la cámara en movimiento.
 
-**Frente al general:** Frente al cerebro general: (1) los tutoriales tienen menos likes (mediana 60,14 frente a 79,93; 15 de 21 bajo la mediana) y menos comentarios (0,24 frente a 0,33; 17 de 21 bajo la mediana), y algo más de guardados (9,37 frente a 7,53) y compartidos (6,96 frente a 5,80); (2) casi no cortan: mediana de 1 corte frente a 8 y 0,16 cortes por 10 s frente a 0,78, con 10 de 21 en un solo plano 3D, y solo los dos de ritmo rápido (22-23 cortes) pasan 2x en likes; (3) los compartidos llegan sin CTA de envío (0 de 7 sobre 2x lo dicen), por el peligro o el coste con receptor evidente, mientras que el general apoya los compartidos en el CTA de envío; (4) el dilema A o B y el mito técnico de nicho, que el general no separa, aquí no rinden (1 de 3 y 0 de 3 sobre la mediana de compartidos); (5) las preguntas en la descripción y el CTA de comunidad (13 de 13 sin efecto) confirman el antipatrón general del CTA escondido; (6) hablan más rápido (3,14 palabras por segundo frente a 2,93) y duran casi lo mismo (88 s frente a 93 s).
+**Frente al general:** Mediana de 1 corte (frente a 8), plano más largo de 66 s (frente a 29,8 s) y 0,16 cortes por 10 s: aquí el plano único animado no penaliza. La voz va algo más rápida (3,14 palabras/s frente a 2,93). Por cada 1.000 vistas la categoría tiene menos likes (60 frente a 80) y comentarios (0,24 frente a 0,33) pero más compartidos (6,96 frente a 5,8) y guardados (9,37 frente a 7,53). El receptor del envío no se pide: lo pone el gancho en segunda persona.
 
 ## Fórmulas ganadoras
-- **Emergencia o error cotidiano en segunda persona + 'lo peor que puedes hacer es [instinto]' tachado + protocolo (fórmula de COMPARTIDOS)** (fuerza 7/10): 1) 'Si [te pasa una amenaza común], lo peor que puedes hacer es [reacción instintiva]' con la reacción en color y tachada antes de 4 s (15-21 palabras de gancho). 2) Enseña el error fallando en pantalla y rebobina. 3) Tacha el mito que todos creen y da el mecanismo con cifras traducidas a objetos. 4) Protocolo en pasos dibujados sobre la escena. 5) Resuelve la objeción y cierra con un resumen en tres verbos o una antítesis sobre el plano del inicio (loop). Sin CTA, en un plano 3D continuo (0 cortes, 88-166 s). El escenario debe ser del espectador o de su familia (el mar, su coche); las abejas no lo son.
+- **Construcción por fallos ('ya tiene casa' → 'Pero…' → 'ESA ES LA X')** (fuerza 8/10): 1) 0-4 s: la solución ingenua que todos harían ('una caja con puertita / ya tiene casa'), 4-12 palabras de texto. 2) Antes de 5 s el primer 'Pero' con el problema en rojo, rebobinado ⏪ y arreglo nombrado en mayúsculas, un eslabón cada 10-15 s. 3) Falso final 'Ahora sí, tiene todo… Hasta que' a dos tercios. 4) El último eslabón desmonta la creencia más común con un estudio. 5) Cierre que repite el gancho. 138-174 s, 0-3 cortes con cámara continua (o 42 cortes).
   - Visto en: @desarmadoyoutube, @desarmadoyoutube, @desarmadoyoutube, @desarmadoyoutube
-- **Hábito con coste en dinero o en peligro: '¿Sigues…?' / 'Si haces X para ahorrar…' + mecanismo en rayos X (fórmula de COMPARTIDOS)** (fuerza 7/10): Pregunta '¿Sigues [hábito común]?' o 'Si haces X para Y, en realidad Z y encima [peligro]' en los primeros 3 s; pon coste concreto antes de 10 s ('pagas gasolina que no te llevas', 'te puedes quedar sin frenos'); mecanismo oculto con animación técnica y un contador en vivo; cifra traducida a un objeto (medio vaso de gasolina); regla de una palabra o antítesis repetible. 4-5 cortes, 57-65 s.
-  - Visto en: @importacrew, @importacrew, @importacrew, @importacrew
-- **Error de una tarea recurrente + '¡ALTO!' + trucos numerados para copiar + recompensa social (fórmula de GUARDADOS y LIKES)** (fuerza 7/10): POV en segunda persona de una tarea que vuelve (la cartulina, el tríptico): en 5 s el error típico con reacción exagerada y plazo ('es mañana'); '¡ALTO!, no lo hagas así'; 1 truco con nombre memorable ('enróllala como taquito') y 2-3 plantillas completas para copiar (una para ti y otra para tu amiga); cierre con aprobación de la maestra o el aplauso del salón y frase cortada que empalma con el inicio. Ritmo rápido: 22-23 cortes, 3,4-3,5 cortes cada 10 s, primer corte antes de 0,9 s.
+- **Corrección de un hábito ajeno con coste en dinero** (fuerza 8/10): '¿Sigues [hábito común]?' / 'Si haces X para ahorrar, gastas más y encima…' con la imagen del error en el fotograma 0; coste en dinero antes de 10 s con un contador; mecanismo en rayos X y una cifra doméstica ('medio vaso de gasolina'); regla de una palabra al final. 57-65 s, 4-5 cortes.
+  - Visto en: @importacrew, @importacrew, @importacrew
+- **'Lo peor que puedes hacer es [tu instinto]' en una emergencia cotidiana** (fuerza 7/10): 'Si [peligro que puede pasarte: corriente en el mar, cable sobre tu coche, coche que te sigue]', la acción instintiva tachada en pantalla antes de 4 s, cada error con consecuencia + X + rebobinado, protocolo con cifras traducidas a objetos (10 m = un autobús) y resumen en tres verbos. Un solo plano de 88-166 s.
+  - Visto en: @desarmadoyoutube, @desarmadoyoutube, @desarmadoyoutube
+- **Error escolar + truco con nombre + recompensa social** (fuerza 7/10): Segunda persona en una tarea con fecha ('Te dejan de tarea un tríptico'), el error en primer plano con reacción ('¡¿QUÉ?!') antes de 5 s, '¡ALTO!' y un truco con nombre casero ('como taquito'), 2-3 trucos numerados con transformación visible en menos de 2 s, cierre con el aplauso de la clase. 65 s, 22-23 cortes, primer corte antes de 1 s.
   - Visto en: @aloondra_tejeda, @aloondra_tejeda
-- **Lista de referencia para el momento de actuar + CTA de guardado con razón futura (fórmula de GUARDADOS)** (fuerza 6/10): Situación temida en segunda persona con dilema ('se prende esta luz roja. ¿Te orillas o sigues?'), regla general rápida, lista con el mismo patrón visual (icono → significado → acción) y 'Guarda este vídeo para que el día que… sepas exactamente qué hacer' enseñando el gesto de guardar. También la fórmula con ejemplo resuelto para llevar a la ferretería.
-  - Visto en: @somos.clave0, @arqviscg
-- **Construir fallo a fallo el hogar de una mascota: 'ya tiene casa' → 'Pero [problema en rojo]' → ⏪ → 'ESA ES LA [PIEZA]' (fórmula de LIKES moderados)** (fuerza 5/10): Premisa ingenua ('una caja con puertita… ya tiene casa'), cada 10-15 s un fallo en rojo, rebobinado y la pieza en mayúsculas, falso final 'Ahora sí, tiene todo. Hasta que…', coda que reinterpreta una manía del animal ('no es travesura, tiene sed') y loop con la frase del gancho. 138-174 s.
-  - Visto en: @desarmadoyoutube, @desarmadoyoutube, @desarmadoyoutube, @desarmadoyoutube
 
 ## Ganchos
-- **'Si te pasa X, lo peor que puedes hacer es Y' con Y tachada en pantalla** (fuerza 7/10): Voz desde el 0,0 s, 'lo peor:' en el 2-3 s y la reacción instintiva en color antes de 4 s.
-  - Visto en: @desarmadoyoutube, @desarmadoyoutube, @desarmadoyoutube
-- **'¿Sigues [hábito]?' o 'Si haces X para ahorrar…' con doble coste** (fuerza 7/10): El espectador se reconoce y el coste en dinero o peligro le da a quién mandarlo.
-  - Visto en: @importacrew, @importacrew
-- **Error visible de una tarea escolar o doméstica en segunda persona con reacción exagerada** (fuerza 6/10): 'Doblas tu hoja en tres… y te queda un pedazo chueco. ¡¿QUÉ?!'; 18-25 palabras en el texto del gancho y primer corte antes de 0,9 s.
-  - Visto en: @aloondra_tejeda, @aloondra_tejeda
-- **Dilema A o B ('¿Delante o detrás?', '¿ventanillas o aire?', '¿arriba o abajo?'); con una situación temida y CTA de guardado sí rinde (2,58x)** (fuerza 3/10): Da alcance pero no interacción: el veredicto cierra la conversación.
-  - Visto en: @importacrew, @importacrew, @arqviscg
-- **Medida o pregunta de presupuesto ('CUARTO 5 x 6 m PARA DOS', '¿Cuánto material lleva un cuarto 4 x 4?')** (fuerza 4/10): Mucho alcance (2,1-2,6 M de vistas) y guardados por encima de la mediana, sin likes.
-  - Visto en: @nelito1mxn, @nelito1mxn
+- **Error o instinto en segunda persona** (fuerza 8/10): '¿Sigues…?', 'Si bajas las cuestas en punto muerto…', 'Si te jala una corriente… lo peor: nadar hacia la playa', 'y te queda un pedazo chueco'. El error se ve antes de 4 s.
+  - Visto en: @importacrew, @desarmadoyoutube, @aloondra_tejeda, @importacrew, @desarmadoyoutube
+- **Solución ingenua que el espectador también compraría** (fuerza 7/10): 'un plato de comida y otro de agua, juntitos: ya tiene casa': siembra el error que el final corrige. 4-12 palabras.
+  - Visto en: @desarmadoyoutube, @desarmadoyoutube, @desarmadoyoutube, @desarmadoyoutube
+- **Pregunta de dolor con medida exacta** (fuerza 6/10): '¿Cuánto material lleva un cuarto 4x4?', '¿Vas a construir tu losa y no sabes cuántas varillas?', 'CUARTO 5 x 6 m / PARA DOS', primera cifra antes de 5 s.
+  - Visto en: @arqviscg, @nelito1mxn, @nelito1mxn
+- **Situación temida + dilema de dos opciones** (fuerza 5/10): 'Vas manejando y se prende esta luz roja. ¿Te orillas o sigues?' Funciona cuando le sigue una lista de referencia; un A/B sin utilidad posterior no rinde.
+  - Visto en: @somos.clave0, @importacrew, @importacrew, @arqviscg
 
 ## El medio del vídeo
-- **Plano 3D o 2D continuo con cámara en movimiento en lugar de cortes** (fuerza 6/10): Mediana de 1 corte (general 8) y 0,16 cortes por 10 s (general 0,78); 10 de 21 con 0 cortes. Funciona para compartidos en las emergencias (4,43x y 2,19x con 0 cortes) pero no para likes: solo 1 de los 10 vídeos sin cortes pasa la mediana general de likes.
-  - Visto en: @desarmadoyoutube, @desarmadoyoutube, @somos.clave0, @arqviscg
-- **Error enseñado fallando → X o tachado → rebobinado ⏪ → solución con nombre** (fuerza 5/10): Bucle problema-solución cada 10-15 s que paga una promesa constante.
-  - Visto en: @desarmadoyoutube, @desarmadoyoutube, @desarmadoyoutube, @desarmadoyoutube
-- **Cada cifra traducida a un objeto cotidiano (medio vaso de gasolina, canchas, el antebrazo = 45 cm)** (fuerza 5/10): Hace el dato visible y repetible.
-  - Visto en: @importacrew, @importacrew, @desarmadoyoutube, @tuqueeresinteligente
-- **Ritmo rápido con transformación por paso (22-23 cortes)** (fuerza 5/10): Cada paso es un corte con destello y resultado visible.
-  - Visto en: @aloondra_tejeda, @aloondra_tejeda
+- **Plano único 3D con la cámara en movimiento** (fuerza 7/10): Mediana de 1 corte; 11 de 21 tienen 0-1 cortes y planos de 61-171 s. El ritmo lo dan cambios en pantalla cada 3-5 s (objeto que aparece, cota dibujada, contador).
+  - Visto en: @somos.clave0, @arqviscg, @desarmadoyoutube, @desarmadoyoutube, @desarmadoyoutube
+- **Código de color fijo y tachado** (fuerza 6/10): Rojo = problema o error (con X), verde/mayúsculas = solución, amarillo = pregunta; el subtítulo funciona como chuleta sin audio.
+  - Visto en: @desarmadoyoutube, @desarmadoyoutube, @desarmadoyoutube, @arqviscg
+- **Cada cifra con un gráfico o un objeto que la demuestra** (fuerza 6/10): Contador que sube (387 → 420 blocks; 0,6 → 0,0 l/h), varilla de 1.207 m que sube al cielo, '10 m = un autobús', antebrazo = 45 cm.
+  - Visto en: @nelito1mxn, @arqviscg, @importacrew, @desarmadoyoutube, @tuqueeresinteligente
+- **Retener la solución tras los errores** (fuerza 5/10): Primero qué NO hacer (4 s), luego el porqué y 'aquí viene el mito', y el qué SÍ a mitad o al final.
+  - Visto en: @desarmadoyoutube, @desarmadoyoutube, @importacrew, @tuqueeresinteligente
 
 ## Cierres
-- **Resumen en tres verbos o antítesis sobre el plano del inicio (loop)** (fuerza 6/10): 'Flota. Nada de lado y pide ayuda'; 'no lo rompe la carretera, lo rompe el garaje'.
-  - Visto en: @desarmadoyoutube, @desarmadoyoutube, @desarmadoyoutube, @importacrew
-- **CTA de guardado con razón futura y el gesto enseñado** (fuerza 6/10): 'Guarda este video para que el día que se te prenda una luz sepas exactamente qué hacer'.
+- **Regla de una línea o tres verbos** (fuerza 6/10): 'Flota. Nada de lado y pide ayuda', 'en ciudad A, en autopista B', 'para'. Se repite al mandarlo.
+  - Visto en: @desarmadoyoutube, @importacrew, @importacrew, @desarmadoyoutube
+- **CTA de guardado con razón futura y gesto** (fuerza 6/10): 'Guárdalo para que el día que se te prenda una luz sepas qué hacer' con el dedo pulsando guardar.
   - Visto en: @somos.clave0, @tuqueeresinteligente
-- **Recompensa social (la maestra aprueba, el salón aplaude) + frase cortada que empalma** (fuerza 5/10): Da likes a un tutorial, que aquí casi nunca los tiene.
-  - Visto en: @aloondra_tejeda, @aloondra_tejeda
-- **CTA de comunidad ('Únete a la comunidad de…')** (fuerza 2/10): No mueve ninguna métrica por sí solo.
-  - Visto en: @importacrew, @importacrew
+- **Frase final que repite el gancho** (fuerza 4/10): Los vídeos de construcción por fallos cierran con la frase inicial: loop y estribillo.
+  - Visto en: @desarmadoyoutube, @desarmadoyoutube, @desarmadoyoutube
 
 ## Por qué comentan
-- **Coda que reinterpreta o regla contraintuitiva con 'qué harías'** (fuerza 3/10): Los comentarios casi no llegan: la pregunta va solo en la descripción en 8 de 8 de @desarmadoyoutube.
+- **Corrección que toca una costumbre propia** (fuerza 4/10): Pocos comentan en tutoriales; lo hacen cuando el vídeo reinterpreta algo que ya vieron ('no es travesura, tiene sed') o pone en duda un hábito ('punto muerto').
   - Visto en: @desarmadoyoutube, @aloondra_tejeda, @importacrew, @desarmadoyoutube
 
 ## Por qué guardan
-- **Plantilla o trucos para una tarea que vuelve (tareas escolares)** (fuerza 8/10): Dos versiones completas para copiar.
-  - Visto en: @aloondra_tejeda, @aloondra_tejeda
-- **Referencia para el momento de actuar: luces del coche, fórmula de varillas, materiales de un cuarto** (fuerza 7/10): Se consulta justo antes de hacerlo (en el coche, en la ferretería).
-  - Visto en: @somos.clave0, @arqviscg, @nelito1mxn, @nelito1mxn
+- **Referencia que se usará pronto** (fuerza 9/10): Fórmula de 2-3 operaciones con ejemplo resuelto, materiales por partidas con pantalla TOTAL, piezas con medidas, plantillas para copiar en una tarea con fecha.
+  - Visto en: @aloondra_tejeda, @aloondra_tejeda, @somos.clave0, @arqviscg, @nelito1mxn, @nelito1mxn, @tuqueeresinteligente
+- **Lista de piezas para el cuidado de un animal** (fuerza 6/10): Los bucles de construcción por fallos dejan una lista que se consulta al montar el hábitat.
+  - Visto en: @desarmadoyoutube, @desarmadoyoutube, @desarmadoyoutube, @desarmadoyoutube
 
 ## Por qué comparten
-- **Peligro o coste que llega a casa del espectador, con receptor evidente (quien conduce, quien se baña en el mar)** (fuerza 8/10): Se manda para proteger o para zanjar una discusión, sin CTA de envío.
-  - Visto en: @importacrew, @desarmadoyoutube, @importacrew, @desarmadoyoutube, @somos.clave0, @desarmadoyoutube, @importacrew
-- **Reinterpretar una manía de la mascota ('no es travesura, tiene sed')** (fuerza 4/10): Único vídeo de construcción de mascotas sobre 2x en compartidos.
-  - Visto en: @desarmadoyoutube
+- **El error lo comete alguien que conoces** (fuerza 8/10): Quien echa gasolina tras el clic, quien tiene el coche parado, quien baja en punto muerto, quien se baña en el mar: el vídeo se manda como aviso protector sin pedirlo.
+  - Visto en: @importacrew, @desarmadoyoutube, @importacrew, @desarmadoyoutube, @desarmadoyoutube, @importacrew, @desarmadoyoutube
+- **Zanjar una discusión o ayudar a una amiga** (fuerza 4/10): '¿Ventanillas o aire?' con veredicto 'depende de'; diseño 'para tu mejor amiga' a mitad de vídeo.
+  - Visto en: @importacrew, @aloondra_tejeda
 
 ## Lo que no funciona
-- **Pregunta escondida en la descripción y CTA de comunidad** (fuerza 6/10): No generan comentarios ni seguidores visibles.
-  - Visto en: @desarmadoyoutube, @desarmadoyoutube, @importacrew, @importacrew
-- **Amenaza poco común o mito técnico de nicho (abejas, tornillos de lámina R-101, neumáticos)** (fuerza 6/10): Sin receptor obvio no se comparte ni se guarda.
-  - Visto en: @desarmadoyoutube, @arqviscg, @importacrew
-- **Esperar likes de un tutorial técnico sin recompensa emocional** (fuerza 6/10): Construcción, coche y seguridad quedan bajo la mediana de likes.
-  - Visto en: @importacrew, @nelito1mxn, @desarmadoyoutube
+- **Emergencia lejana o público raro** (fuerza 7/10): Abejas que te persiguen (10 M de vistas y 0,24-0,41x en todo) o quien va a tener una camada (likes y compartidos bajo la mediana): se memoriza pero no se guarda ni se manda.
+  - Visto en: @desarmadoyoutube, @desarmadoyoutube
+- **Mito técnico sin destinatario ni referencia** (fuerza 6/10): '¿Dónde se atornilla la lámina?', '¿Delante o detrás?': 2,8-6,8 M de vistas y todas las métricas bajo la mediana.
+  - Visto en: @arqviscg, @importacrew
+- **Pregunta solo en la descripción** (fuerza 5/10): '¿Tu gato toma de la llave o de tu vaso? 👇', '¿Lo sabías? 👇': no mueve comentarios.
+  - Visto en: @desarmadoyoutube, @desarmadoyoutube, @desarmadoyoutube, @desarmadoyoutube
+- **CTA de comunidad en lugar de CTA de envío** (fuerza 4/10): 'Únete a la comunidad de ImportaCrew' no sube comentarios ni guardados; los compartidos vienen del gancho.
+  - Visto en: @importacrew, @importacrew, @importacrew
 
 ## Hipótesis por probar
-- **Decir en voz y en pantalla la pregunta que hoy va en la descripción ('¿Tú qué harías primero?') subiría los comentarios de los tutoriales de emergencia** (fuerza 3/10): 0 de 8 vídeos de @desarmadoyoutube la dicen en el vídeo.
-- **Un CTA de envío protector ('mándaselo a quien conduce de noche') en las emergencias de plano continuo llevaría sus compartidos de 1-2x a 3-4x, como en el general** (fuerza 3/10): Solo 2 de 21 dicen un CTA de envío y ninguno es de emergencia.
+- **Añadir 'mándaselo a quien…' a una corrección que ya se comparte sola** (fuerza 3/10): Las correcciones de hábito llegan a 2-4,5x sin pedirlo; nombrar al receptor podría subirlo. El único con envío pedido lo dice al final de 90 s y rinde poco (0,98x).
+  - Visto en: @tuqueeresinteligente
+- **Enseñar el resultado terminado en 2 s y volver a cero** (fuerza 3/10): El cuarto 5x6 terminado antes de reconstruirlo da 2,1 M de vistas y guardados 1,93x.
+  - Visto en: @nelito1mxn
+- **Corte rápido sube likes en tutorial** (fuerza 4/10): Los 3 con 22-42 cortes están sobre 1,5x de likes; de los 18 con 5 o menos, 3 pasan la mediana.
+  - Visto en: @aloondra_tejeda, @aloondra_tejeda, @desarmadoyoutube

@@ -77,4 +77,4 @@ Tutorial animado en 3D que muestra con unas manos de maniquí y un modelo de den
 
 _Frente al cerebro:_ Confirma la fórmula de 'referencia útil para usar antes de actuar' (error típico → regla → pasos): guardados 1,85x con CTA de guardar explícito. Matiza que no llega al 2-11x de los mejores casos porque falta presión o plazo en el gancho (no hay '¿y la exposición es mañana?' ni riesgo grave). Confirma que un CTA de envío solo al final y sin aviso de salud grave no mueve compartidos (1,07x), en línea con la hipótesis de pedir el envío antes del segundo 25. Contradice que la sangre en el gancho baste para alcance: con 1,8M es de los vídeos de menos vistas, porque el tema no tiene la gravedad del cáncer o los niños.
 
-Fotogramas: en la app (20 hojas) → https://claude.ai/artifact/2ogxA8bHF4QXEhpqE6YQrd
+Fotogramas: en la app (0 hojas) → https://claude.ai/artifact/2ogxA8bHF4QXEhpqE6YQrd

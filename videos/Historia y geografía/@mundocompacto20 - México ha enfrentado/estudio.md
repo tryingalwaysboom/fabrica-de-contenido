@@ -77,4 +77,4 @@ Explicador histórico de 78 s con mapas animados que defiende la tesis de que M�
 
 _Frente al cerebro:_ Confirma el patrón de 'tema identitario que da permiso para contar o defender' (Paraguay nombrado en la primera palabra 2,7x, Malvinas 3,9x): aquí México en la primera palabra con un récord da comentarios 2,0x sin preguntar. Confirma el antipatrón de dato curioso sin receptor: likes 0,46x y guardados 0,54x; y que el cierre sin CTA no mueve guardados. Matiza el antipatrón de compartidos: sin CTA llega a 0,87x (más que los '¿por qué…?' de curiosidad, 0,3-0,5x), probablemente porque el orgullo nacional ya define un receptor implícito (otros mexicanos). Añade: el 'bucle contable' del cerebro funciona también como lista cronológica de enemigos con el recuento prometido en el gancho y cobrado al final ('al menos 9').
 
-Fotogramas: en la app (17 hojas) → https://claude.ai/artifact/2ogxA8bHF4QXEhpqE6YQrd
+Fotogramas: en la app (0 hojas) → https://claude.ai/artifact/2ogxA8bHF4QXEhpqE6YQrd

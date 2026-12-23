@@ -80,4 +80,4 @@ Explicador de geografía sobre un país misterioso que 'no tiene cárceles, aero
 
 _Frente al cerebro:_ Confirma el antipatrón [f9] 'Alcance o dato curioso sin receptor': 3,7M de vistas con compartidos 0,43x y likes 0,36x, como los explicadores de curiosidad que dan likes pero no envíos; aquí ni siquiera los likes llegan a la mediana. Confirma [f9] 'Contenido cerrado y sin tensión no genera conversación': lo resuelve todo y no pregunta nada (comentarios 0,65x). Confirma [f2] que sin CTA ni receptor no hay compartidos. Añade un gancho nuevo para el nicho de geografía: 'lista de ausencias imposibles de un lugar sin nombre + iconos tachados acumulados + nombre revelado al final', que retiene pero no basta para interacción; y que poner el nombre en los hashtags (#andorra) debilita la revelación. Nada lo contradice.
 
-Fotogramas: en la app (17 hojas) → https://claude.ai/artifact/2ogxA8bHF4QXEhpqE6YQrd
+Fotogramas: en la app (0 hojas) → https://claude.ai/artifact/2ogxA8bHF4QXEhpqE6YQrd

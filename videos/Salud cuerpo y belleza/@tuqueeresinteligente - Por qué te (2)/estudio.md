@@ -80,4 +80,4 @@ Explicación animada en 3D de por qué duelen los senos antes de la regla: estr�
 
 _Frente al cerebro:_ Confirma que los temas de salud se comparten mucho y reciben pocos likes (likes 0,4x) y que darle un receptor al vídeo dispara los compartidos. Añade una variante: el destinatario cómico ('esa amiga que cada mes dice que nadie la toque') en lugar del protector ('salvar la vida'), que da 1,7x, por debajo de los 2,6-10,3x de la fórmula de aviso de salud con CTA en los primeros 25 s; encaja con la hipótesis de que pedir el envío solo al final rinde menos. Confirma que comentan cuando un tabú se cuenta como algo que te pasa a ti (1,7x). El fotograma 0 sin interior del cuerpo ni riesgo grave encaja con un alcance bajo (3,4M).
 
-Fotogramas: en la app (31 hojas) → https://claude.ai/artifact/2ogxA8bHF4QXEhpqE6YQrd
+Fotogramas: en la app (0 hojas) → https://claude.ai/artifact/2ogxA8bHF4QXEhpqE6YQrd

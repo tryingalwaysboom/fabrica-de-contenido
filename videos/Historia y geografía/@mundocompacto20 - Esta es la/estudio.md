@@ -82,4 +82,4 @@ Explicador de geografía con mapa satelital animado sobre el Tapón del Darién,
 
 _Frente al cerebro:_ Confirma el antipatrón [f9] 'alcance o dato curioso sin receptor': explicador de geografía con 4,1M de vistas y compartidos 0,23x, guardados 0,25x y likes 0,25x. Confirma [f9] 'contenido cerrado y sin tensión no genera conversación' (comentarios 0,58x sin ninguna pregunta) y que la regla que se memoriza en un visionado no se guarda. Añade un matiz: el giro a un drama humano real (migrantes que mueren) tampoco da likes, en línea con 'esperar likes de un aviso grave o de miedo' [f6], pero aquí ni siquiera compensa con compartidos porque no hay a quién protegerlo. La segunda persona ('si lo intentas, puedes perder la vida') no basta si el espectador nunca va a estar ahí: no es el 'eres tú' de las fórmulas ganadoras. Añade para geografía: contador de cifras animado y nombre retrasado como trucos de retención del explicador de mapa.
 
-Fotogramas: en la app (13 hojas) → https://claude.ai/artifact/2ogxA8bHF4QXEhpqE6YQrd
+Fotogramas: en la app (0 hojas) → https://claude.ai/artifact/2ogxA8bHF4QXEhpqE6YQrd

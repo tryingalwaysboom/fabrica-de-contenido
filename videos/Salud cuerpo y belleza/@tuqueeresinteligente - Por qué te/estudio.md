@@ -80,4 +80,4 @@ Explicador animado en 3D estilo muñecos de juguete que responde '¿Por qué te 
 
 _Frente al cerebro:_ Confirma el gancho 'pregunta tabú de sexo en segunda persona' ('¿Cuánto dura el sexo de verdad?', vmxxwt4km3: comentarios 2,4-5,5x, compartidos 4,1-4,7x): aquí compartidos 3,3x y comentarios 2,6x, en el rango. Confirma que lo que dispara compartidos es dar destinatario y razón, pero añade una variante sin canal ni familia: 'con quien lo necesite. Sin burlas', que protege al receptor y funciona en temas vergonzosos; el CTA llega solo al final (139 s), lo que encaja con la hipótesis de que pedirlo pronto rendiría más. Añade guardados 1,8x gracias al ejercicio con plan (3 veces x 12 semanas), en línea con 'referencia útil para usar antes de actuar'. Vistas bajas (2,5M) con 143 s: el alcance no viene del gancho sino del tema.
 
-Fotogramas: en la app (30 hojas) → https://claude.ai/artifact/2ogxA8bHF4QXEhpqE6YQrd
+Fotogramas: en la app (0 hojas) → https://claude.ai/artifact/2ogxA8bHF4QXEhpqE6YQrd

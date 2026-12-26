@@ -1,0 +1,1063 @@
+{
+ "id": "vmy4pvqad7",
+ "url": "https://vm.tiktok.com/YG7YvMFAV/",
+ "tiktok_id": "7691057952349785364",
+ "titulo": "Por qué tu Perro siempre se sacude cuando lo abrazas",
+ "cuenta": "@perrovlogs",
+ "duracion": 80.0,
+ "ancho": 1080,
+ "alto": 1920,
+ "frames": 269,
+ "paso": 0.3,
+ "hojas": [
+  {
+   "file": "hoja-01.jpg",
+   "desde": 0.0,
+   "hasta": 4.5
+  },
+  {
+   "file": "hoja-02.jpg",
+   "desde": 4.8,
+   "hasta": 9.3
+  },
+  {
+   "file": "hoja-03.jpg",
+   "desde": 9.6,
+   "hasta": 14.1
+  },
+  {
+   "file": "hoja-04.jpg",
+   "desde": 14.4,
+   "hasta": 18.9
+  },
+  {
+   "file": "hoja-05.jpg",
+   "desde": 19.2,
+   "hasta": 23.7
+  },
+  {
+   "file": "hoja-06.jpg",
+   "desde": 24.0,
+   "hasta": 28.5
+  },
+  {
+   "file": "hoja-07.jpg",
+   "desde": 28.8,
+   "hasta": 33.3
+  },
+  {
+   "file": "hoja-08.jpg",
+   "desde": 33.6,
+   "hasta": 38.1
+  },
+  {
+   "file": "hoja-09.jpg",
+   "desde": 38.4,
+   "hasta": 42.9
+  },
+  {
+   "file": "hoja-10.jpg",
+   "desde": 43.2,
+   "hasta": 47.7
+  },
+  {
+   "file": "hoja-11.jpg",
+   "desde": 48.0,
+   "hasta": 52.5
+  },
+  {
+   "file": "hoja-12.jpg",
+   "desde": 52.8,
+   "hasta": 57.3
+  },
+  {
+   "file": "hoja-13.jpg",
+   "desde": 57.6,
+   "hasta": 62.1
+  },
+  {
+   "file": "hoja-14.jpg",
+   "desde": 62.4,
+   "hasta": 66.9
+  },
+  {
+   "file": "hoja-15.jpg",
+   "desde": 67.2,
+   "hasta": 71.7
+  },
+  {
+   "file": "hoja-16.jpg",
+   "desde": 72.0,
+   "hasta": 76.5
+  },
+  {
+   "file": "hoja-17.jpg",
+   "desde": 76.8,
+   "hasta": 80.4
+  }
+ ],
+ "portada": "portada.jpg",
+ "medidas": {
+  "cortes": [],
+  "n_cortes": 0,
+  "primer_corte_s": null,
+  "cortes_por_10s": 0.0,
+  "plano_medio_s": 80.0,
+  "plano_mas_largo_s": 80.0,
+  "texto_pantalla": [
+   {
+    "desde": 0.0,
+    "hasta": 0.0,
+    "texto": "LO",
+    "zona": "abajo"
+   },
+   {
+    "desde": 0.5,
+    "hasta": 0.5,
+    "texto": "ABRAZAS",
+    "zona": "abajo"
+   },
+   {
+    "desde": 1.0,
+    "hasta": 1.0,
+    "texto": "LO",
+    "zona": "centro"
+   },
+   {
+    "desde": 2.0,
+    "hasta": 2.0,
+    "texto": "LO",
+    "zona": "centro"
+   },
+   {
+    "desde": 2.5,
+    "hasta": 2.5,
+    "texto": "SUELTAS",
+    "zona": "centro"
+   },
+   {
+    "desde": 3.0,
+    "hasta": 3.5,
+    "texto": "SACUDE",
+    "zona": "abajo"
+   },
+   {
+    "desde": 4.5,
+    "hasta": 4.5,
+    "texto": "PARECE",
+    "zona": "abajo"
+   },
+   {
+    "desde": 5.0,
+    "hasta": 5.0,
+    "texto": "RECHAZO",
+    "zona": "centro"
+   },
+   {
+    "desde": 5.5,
+    "hasta": 5.5,
+    "texto": "NO",
+    "zona": "centro"
+   },
+   {
+    "desde": 6.0,
+    "hasta": 6.0,
+    "texto": "ES",
+    "zona": "centro"
+   },
+   {
+    "desde": 6.5,
+    "hasta": 6.5,
+    "texto": "PERROS",
+    "zona": "centro"
+   },
+   {
+    "desde": 7.0,
+    "hasta": 7.0,
+    "texto": "NUNCA",
+    "zona": "centro"
+   },
+   {
+    "desde": 7.5,
+    "hasta": 7.5,
+    "texto": "ABRAZAN",
+    "zona": "centro"
+   },
+   {
+    "desde": 8.0,
+    "hasta": 8.0,
+    "texto": "ENTRE",
+    "zona": "centro"
+   },
+   {
+    "desde": 8.5,
+    "hasta": 8.5,
+    "texto": "EN",
+    "zona": "centro"
+   },
+   {
+    "desde": 9.0,
+    "hasta": 9.5,
+    "texto": "LENGUAJE",
+    "zona": "centro"
+   },
+   {
+    "desde": 10.0,
+    "hasta": 10.0,
+    "texto": "UNA",
+    "zona": "centro"
+   },
+   {
+    "desde": 10.5,
+    "hasta": 10.5,
+    "texto": "EXTREMIDAD",
+    "zona": "centro"
+   },
+   {
+    "desde": 11.0,
+    "hasta": 11.0,
+    "texto": "ENCIMA",
+    "zona": "centro"
+   },
+   {
+    "desde": 11.5,
+    "hasta": 11.5,
+    "texto": "OTRO",
+    "zona": "abajo"
+   },
+   {
+    "desde": 12.0,
+    "hasta": 12.0,
+    "texto": "play / threat attack / play",
+    "zona": "centro"
+   },
+   {
+    "desde": 12.5,
+    "hasta": 12.5,
+    "texto": "threat / threal attack / play / attack / DOMINANCIA",
+    "zona": "centro"
+   },
+   {
+    "desde": 13.0,
+    "hasta": 13.0,
+    "texto": "threat / attack / attack / DOMINANCIA",
+    "zona": "centro"
+   },
+   {
+    "desde": 13.5,
+    "hasta": 13.5,
+    "texto": "NO",
+    "zona": "centro"
+   },
+   {
+    "desde": 14.0,
+    "hasta": 14.0,
+    "texto": "AFECTO",
+    "zona": "abajo"
+   },
+   {
+    "desde": 14.5,
+    "hasta": 14.5,
+    "texto": "QUE",
+    "zona": "centro"
+   },
+   {
+    "desde": 15.0,
+    "hasta": 15.0,
+    "texto": "LO",
+    "zona": "centro"
+   },
+   {
+    "desde": 15.5,
+    "hasta": 15.5,
+    "texto": "ABRAZAS",
+    "zona": "centro"
+   },
+   {
+    "desde": 16.0,
+    "hasta": 16.0,
+    "texto": "SU",
+    "zona": "centro"
+   },
+   {
+    "desde": 16.5,
+    "hasta": 16.5,
+    "texto": "CEREBRO",
+    "zona": "centro"
+   },
+   {
+    "desde": 17.0,
+    "hasta": 17.0,
+    "texto": "SABE",
+    "zona": "centro"
+   },
+   {
+    "desde": 17.5,
+    "hasta": 17.5,
+    "texto": "HACER",
+    "zona": "abajo"
+   },
+   {
+    "desde": 18.0,
+    "hasta": 18.0,
+    "texto": "ESO",
+    "zona": "centro"
+   },
+   {
+    "desde": 18.5,
+    "hasta": 18.5,
+    "texto": "ES",
+    "zona": "centro"
+   },
+   {
+    "desde": 19.0,
+    "hasta": 19.0,
+    "texto": "AMENAZA",
+    "zona": "centro"
+   },
+   {
+    "desde": 19.5,
+    "hasta": 19.5,
+    "texto": "NO",
+    "zona": "centro"
+   },
+   {
+    "desde": 20.0,
+    "hasta": 20.0,
+    "texto": "JUEGO",
+    "zona": "centro"
+   },
+   {
+    "desde": 20.5,
+    "hasta": 20.5,
+    "texto": "ALGO",
+    "zona": "centro"
+   },
+   {
+    "desde": 21.0,
+    "hasta": 21.0,
+    "texto": "SU",
+    "zona": "centro"
+   },
+   {
+    "desde": 21.5,
+    "hasta": 21.5,
+    "texto": "BIOLOGIA",
+    "zona": "centro"
+   },
+   {
+    "desde": 22.0,
+    "hasta": 22.0,
+    "texto": "NO",
+    "zona": "centro"
+   },
+   {
+    "desde": 22.5,
+    "hasta": 22.5,
+    "texto": "PARA",
+    "zona": "centro"
+   },
+   {
+    "desde": 23.0,
+    "hasta": 23.0,
+    "texto": "CLASIFICAR",
+    "zona": "centro"
+   },
+   {
+    "desde": 24.0,
+    "hasta": 24.0,
+    "texto": "DURANTE",
+    "zona": "centro"
+   },
+   {
+    "desde": 24.5,
+    "hasta": 24.5,
+    "texto": "ABRAZO",
+    "zona": "centro"
+   },
+   {
+    "desde": 25.0,
+    "hasta": 25.0,
+    "texto": "SU",
+    "zona": "centro"
+   },
+   {
+    "desde": 25.5,
+    "hasta": 25.5,
+    "texto": "CORTISOL",
+    "zona": "centro"
+   },
+   {
+    "desde": 26.0,
+    "hasta": 26.0,
+    "texto": "SUBE",
+    "zona": "centro"
+   },
+   {
+    "desde": 26.5,
+    "hasta": 26.5,
+    "texto": "SUS",
+    "zona": "centro"
+   },
+   {
+    "desde": 27.0,
+    "hasta": 27.0,
+    "texto": "MUSCULOS",
+    "zona": "centro"
+   },
+   {
+    "desde": 27.5,
+    "hasta": 27.5,
+    "texto": "TENSAN",
+    "zona": "centro"
+   },
+   {
+    "desde": 28.5,
+    "hasta": 28.5,
+    "texto": "NO",
+    "zona": "centro"
+   },
+   {
+    "desde": 29.0,
+    "hasta": 29.0,
+    "texto": "VA",
+    "zona": "centro"
+   },
+   {
+    "desde": 29.5,
+    "hasta": 29.5,
+    "texto": "LUCHA",
+    "zona": "centro"
+   },
+   {
+    "desde": 30.0,
+    "hasta": 30.0,
+    "texto": "LO",
+    "zona": "centro"
+   },
+   {
+    "desde": 31.0,
+    "hasta": 31.0,
+    "texto": "ERES",
+    "zona": "centro"
+   },
+   {
+    "desde": 31.5,
+    "hasta": 31.5,
+    "texto": "Tu",
+    "zona": "centro"
+   },
+   {
+    "desde": 32.0,
+    "hasta": 32.0,
+    "texto": "PORQUE",
+    "zona": "abajo"
+   },
+   {
+    "desde": 32.5,
+    "hasta": 32.5,
+    "texto": "CONFiA",
+    "zona": "centro"
+   },
+   {
+    "desde": 33.0,
+    "hasta": 33.0,
+    "texto": "TI",
+    "zona": "centro"
+   },
+   {
+    "desde": 33.5,
+    "hasta": 33.5,
+    "texto": "Mas",
+    "zona": "centro"
+   },
+   {
+    "desde": 34.0,
+    "hasta": 34.5,
+    "texto": "ENTIENDE",
+    "zona": "centro"
+   },
+   {
+    "desde": 35.0,
+    "hasta": 35.0,
+    "texto": "GESTO",
+    "zona": "centro"
+   },
+   {
+    "desde": 35.5,
+    "hasta": 35.5,
+    "texto": "EL",
+    "zona": "centro"
+   },
+   {
+    "desde": 36.0,
+    "hasta": 36.0,
+    "texto": "SACUDIDO",
+    "zona": "centro"
+   },
+   {
+    "desde": 36.5,
+    "hasta": 36.5,
+    "texto": "NO",
+    "zona": "centro"
+   },
+   {
+    "desde": 37.0,
+    "hasta": 37.0,
+    "texto": "PARA",
+    "zona": "centro"
+   },
+   {
+    "desde": 37.5,
+    "hasta": 37.5,
+    "texto": "QUITARSE",
+    "zona": "abajo"
+   },
+   {
+    "desde": 38.0,
+    "hasta": 38.0,
+    "texto": "OLOR",
+    "zona": "centro"
+   },
+   {
+    "desde": 38.5,
+    "hasta": 38.5,
+    "texto": "ES",
+    "zona": "centro"
+   },
+   {
+    "desde": 39.0,
+    "hasta": 39.5,
+    "texto": "RESETEO",
+    "zona": "centro"
+   },
+   {
+    "desde": 40.0,
+    "hasta": 40.5,
+    "texto": "EFICIENTE",
+    "zona": "centro"
+   },
+   {
+    "desde": 41.0,
+    "hasta": 41.0,
+    "texto": "SU",
+    "zona": "centro"
+   },
+   {
+    "desde": 42.0,
+    "hasta": 42.0,
+    "texto": "NERVIOSO",
+    "zona": "centro"
+   },
+   {
+    "desde": 42.5,
+    "hasta": 43.0,
+    "texto": "LLAMAN",
+    "zona": "abajo"
+   },
+   {
+    "desde": 43.5,
+    "hasta": 43.5,
+    "texto": "SHAKE",
+    "zona": "abajo"
+   },
+   {
+    "desde": 44.0,
+    "hasta": 44.5,
+    "texto": "DESCARGA",
+    "zona": "centro"
+   },
+   {
+    "desde": 45.0,
+    "hasta": 45.0,
+    "texto": "LO",
+    "zona": "centro"
+   },
+   {
+    "desde": 45.5,
+    "hasta": 45.5,
+    "texto": "ACUMULADO",
+    "zona": "centro"
+   },
+   {
+    "desde": 46.0,
+    "hasta": 46.0,
+    "texto": "EN",
+    "zona": "centro"
+   },
+   {
+    "desde": 46.5,
+    "hasta": 46.5,
+    "texto": "SEGUNDO",
+    "zona": "centro"
+   },
+   {
+    "desde": 48.5,
+    "hasta": 48.5,
+    "texto": "CON",
+    "zona": "centro"
+   },
+   {
+    "desde": 49.0,
+    "hasta": 49.0,
+    "texto": "TIEMPO",
+    "zona": "abajo"
+   },
+   {
+    "desde": 50.0,
+    "hasta": 50.0,
+    "texto": "CAMBIA",
+    "zona": "centro"
+   },
+   {
+    "desde": 50.5,
+    "hasta": 50.5,
+    "texto": "SU",
+    "zona": "centro"
+   },
+   {
+    "desde": 51.0,
+    "hasta": 51.0,
+    "texto": "CEREBRO",
+    "zona": "abajo"
+   },
+   {
+    "desde": 51.5,
+    "hasta": 51.5,
+    "texto": "EMPIEZA",
+    "zona": "abajo"
+   },
+   {
+    "desde": 52.0,
+    "hasta": 52.0,
+    "texto": "ASOCIAR",
+    "zona": "centro"
+   },
+   {
+    "desde": 52.5,
+    "hasta": 52.5,
+    "texto": "PRESION",
+    "zona": "centro"
+   },
+   {
+    "desde": 53.0,
+    "hasta": 53.0,
+    "texto": "DEL",
+    "zona": "abajo"
+   },
+   {
+    "desde": 53.5,
+    "hasta": 53.5,
+    "texto": "ABRAZO",
+    "zona": "centro"
+   },
+   {
+    "desde": 54.0,
+    "hasta": 54.0,
+    "texto": "TU",
+    "zona": "abajo"
+   },
+   {
+    "desde": 55.0,
+    "hasta": 55.0,
+    "texto": "CALOR",
+    "zona": "centro"
+   },
+   {
+    "desde": 55.5,
+    "hasta": 55.5,
+    "texto": "TU",
+    "zona": "abajo"
+   },
+   {
+    "desde": 56.0,
+    "hasta": 56.5,
+    "texto": "OXITOCINA",
+    "zona": "abajo"
+   },
+   {
+    "desde": 57.5,
+    "hasta": 57.5,
+    "texto": "ALGUNOS",
+    "zona": "centro"
+   },
+   {
+    "desde": 58.5,
+    "hasta": 58.5,
+    "texto": "TERMINAN",
+    "zona": "centro"
+   },
+   {
+    "desde": 59.0,
+    "hasta": 59.0,
+    "texto": "BUSCANDO",
+    "zona": "centro"
+   },
+   {
+    "desde": 59.5,
+    "hasta": 59.5,
+    "texto": "ABRAZO",
+    "zona": "centro"
+   },
+   {
+    "desde": 60.0,
+    "hasta": 60.0,
+    "texto": "PORQUE",
+    "zona": "centro"
+   },
+   {
+    "desde": 60.5,
+    "hasta": 60.5,
+    "texto": "APRENDIERON",
+    "zona": "centro"
+   },
+   {
+    "desde": 61.0,
+    "hasta": 61.0,
+    "texto": "QUE",
+    "zona": "abajo"
+   },
+   {
+    "desde": 61.5,
+    "hasta": 62.0,
+    "texto": "GESTO",
+    "zona": "centro"
+   },
+   {
+    "desde": 63.0,
+    "hasta": 63.0,
+    "texto": "SIEMPRE",
+    "zona": "centro"
+   },
+   {
+    "desde": 63.5,
+    "hasta": 63.5,
+    "texto": "VIENE",
+    "zona": "centro"
+   },
+   {
+    "desde": 64.0,
+    "hasta": 64.0,
+    "texto": "ACOMPAKADO",
+    "zona": "centro"
+   },
+   {
+    "desde": 64.5,
+    "hasta": 64.5,
+    "texto": "TI",
+    "zona": "abajo"
+   },
+   {
+    "desde": 65.0,
+    "hasta": 65.0,
+    "texto": "ASi",
+    "zona": "centro"
+   },
+   {
+    "desde": 65.5,
+    "hasta": 65.5,
+    "texto": "DeJALO",
+    "zona": "centro"
+   },
+   {
+    "desde": 66.0,
+    "hasta": 66.0,
+    "texto": "SACUDIRSE",
+    "zona": "centro"
+   },
+   {
+    "desde": 66.5,
+    "hasta": 66.5,
+    "texto": "NO",
+    "zona": "centro"
+   },
+   {
+    "desde": 67.0,
+    "hasta": 67.5,
+    "texto": "TOMES",
+    "zona": "centro"
+   },
+   {
+    "desde": 68.0,
+    "hasta": 68.0,
+    "texto": "PORQUE",
+    "zona": "centro"
+   },
+   {
+    "desde": 68.5,
+    "hasta": 68.5,
+    "texto": "LO",
+    "zona": "centro"
+   },
+   {
+    "desde": 69.5,
+    "hasta": 69.5,
+    "texto": "DESPUéS",
+    "zona": "centro"
+   },
+   {
+    "desde": 70.0,
+    "hasta": 70.0,
+    "texto": "DEL",
+    "zona": "centro"
+   },
+   {
+    "desde": 70.5,
+    "hasta": 70.5,
+    "texto": "SACUDIDO",
+    "zona": "centro"
+   },
+   {
+    "desde": 71.0,
+    "hasta": 71.0,
+    "texto": "LO",
+    "zona": "centro"
+   },
+   {
+    "desde": 71.5,
+    "hasta": 71.5,
+    "texto": "DICE",
+    "zona": "centro"
+   },
+   {
+    "desde": 72.5,
+    "hasta": 72.5,
+    "texto": "REGRESA",
+    "zona": "centro"
+   },
+   {
+    "desde": 73.5,
+    "hasta": 73.5,
+    "texto": "SIEMPRE",
+    "zona": "centro"
+   },
+   {
+    "desde": 74.0,
+    "hasta": 74.0,
+    "texto": "REGRESA",
+    "zona": "centro"
+   },
+   {
+    "desde": 75.0,
+    "hasta": 75.0,
+    "texto": "AUNQUE",
+    "zona": "abajo"
+   },
+   {
+    "desde": 75.5,
+    "hasta": 75.5,
+    "texto": "ENTIENDA",
+    "zona": "centro"
+   },
+   {
+    "desde": 76.0,
+    "hasta": 76.0,
+    "texto": "EL",
+    "zona": "centro"
+   },
+   {
+    "desde": 76.5,
+    "hasta": 76.5,
+    "texto": "ABRAZO",
+    "zona": "centro"
+   },
+   {
+    "desde": 77.0,
+    "hasta": 77.0,
+    "texto": "SABE",
+    "zona": "centro"
+   },
+   {
+    "desde": 77.5,
+    "hasta": 77.5,
+    "texto": "QUE",
+    "zona": "abajo"
+   },
+   {
+    "desde": 78.0,
+    "hasta": 78.0,
+    "texto": "DE",
+    "zona": "centro"
+   },
+   {
+    "desde": 79.0,
+    "hasta": 79.0,
+    "texto": "ESO",
+    "zona": "centro"
+   },
+   {
+    "desde": 79.5,
+    "hasta": 79.5,
+    "texto": "ES",
+    "zona": "centro"
+   }
+  ],
+  "primer_texto_s": 0.0,
+  "texto_gancho": "LO | ABRAZAS | LO | SUELTAS",
+  "palabras_texto_gancho": 4,
+  "pct_tiempo_con_texto": 88,
+  "habla": {
+   "hay_voz": true,
+   "primera_palabra_s": 0.0,
+   "palabras": 212,
+   "palabras_por_seg": 2.65,
+   "palabras_por_seg_hablando": 2.88,
+   "palabras_primeros_3s": 9,
+   "frase_primeros_3s": "Lo abrazas, lo aguanta y cuando lo sueltas, se"
+  },
+  "volumen": {
+   "integrado_lufs": -18.9,
+   "por_segundo": [
+    -53.4,
+    -22.1,
+    -20.6,
+    -19.5,
+    -19.2,
+    -18.7,
+    -19.6,
+    -18.9,
+    -21.8,
+    -20.7,
+    -18.4,
+    -18.8,
+    -19.4,
+    -19.9,
+    -20.7,
+    -18.5,
+    -18.4,
+    -18.6,
+    -19.6,
+    -19.7,
+    -19.1,
+    -17.7,
+    -17.8,
+    -21.3,
+    -18.9,
+    -20.5,
+    -19.7,
+    -18.8,
+    -20.3,
+    -21.2,
+    -21.2,
+    -20.1,
+    -19.1,
+    -17.8,
+    -19.2,
+    -20.1,
+    -19.4,
+    -19.7,
+    -20.6,
+    -18.0,
+    -19.6,
+    -20.2,
+    -20.5,
+    -19.6,
+    -20.2,
+    -20.9,
+    -21.5,
+    -21.0,
+    -18.7,
+    -18.5,
+    -19.3,
+    -17.2,
+    -19.8,
+    -19.7,
+    -19.9,
+    -20.0,
+    -19.0,
+    -19.8,
+    -19.4,
+    -18.1,
+    -19.4,
+    -17.0,
+    -18.6,
+    -17.3,
+    -19.7,
+    -17.9,
+    -17.7,
+    -17.9,
+    -18.3,
+    -17.4,
+    -18.4,
+    -19.7,
+    -19.4,
+    -17.9,
+    -19.0,
+    -16.6,
+    -18.1,
+    -17.9,
+    -18.2,
+    -18.3,
+    -22.7
+   ],
+   "silencios": []
+  }
+ },
+ "m": {
+  "vistas": 774900,
+  "likes": 63000,
+  "coment": 653,
+  "compart": 11700,
+  "guard": 5183
+ },
+ "audio": {
+  "url": "https://vm.tiktok.com/YG7YvMFAV/",
+  "idioma": "es",
+  "modelo": "small",
+  "texto": "Lo abrazas, lo aguanta y cuando lo sueltas, se sacude todo y lo que parece un rechazo no lo es. Los perros nunca se abrazan entre sí, en su lenguaje poner una extremidad encima de otro perro es dominancia, no afecto. Así que cuando lo abrazas, su cerebro no sabe qué hacer con eso, no es amenaza, no es juego, es algo que su biología no tiene para clasificar. Durante el abrazo, su cortisol sube, sus músculos se tensan, pero no se va, no lucha, lo aguanta, porque eres tú, porque confía en ti más de lo que entiende el gesto y el sacudido no es para quitarse tu olor. Es el reseteo más eficiente que tiene su sistema nervioso, lo llaman shake off, descarga todo lo acumulado en un segundo y vuelve a cero. Pero con el tiempo algo cambia, su cerebro empieza a asociar la presión del abrazo con tu olor, tu calor, tu oxitocina y algunos perros. Terminan buscando el abrazo, porque aprendieron que ese gesto extraño siempre viene acompañado de ti. Así que déjalo sacudirse, no lo tomes personal, porque lo que hace después del sacudido lo dice todo. Regresa, siempre regresa, porque aunque no entienda el abrazo, ya sabe que viene de ti y eso es suficiente.",
+  "segmentos": [
+   {
+    "inicio": 0.0,
+    "fin": 6.2,
+    "texto": "Lo abrazas, lo aguanta y cuando lo sueltas, se sacude todo y lo que parece un rechazo no lo es."
+   },
+   {
+    "inicio": 6.4,
+    "fin": 14.5,
+    "texto": "Los perros nunca se abrazan entre sí, en su lenguaje poner una extremidad encima de otro perro es dominancia, no afecto."
+   },
+   {
+    "inicio": 14.5,
+    "fin": 23.4,
+    "texto": "Así que cuando lo abrazas, su cerebro no sabe qué hacer con eso, no es amenaza, no es juego, es algo que su biología no tiene para clasificar."
+   },
+   {
+    "inicio": 23.4,
+    "fin": 31.8,
+    "texto": "Durante el abrazo, su cortisol sube, sus músculos se tensan, pero no se va, no lucha, lo aguanta, porque eres tú,"
+   },
+   {
+    "inicio": 32.0,
+    "fin": 38.5,
+    "texto": "porque confía en ti más de lo que entiende el gesto y el sacudido no es para quitarse tu olor."
+   },
+   {
+    "inicio": 38.6,
+    "fin": 47.9,
+    "texto": "Es el reseteo más eficiente que tiene su sistema nervioso, lo llaman shake off, descarga todo lo acumulado en un segundo y vuelve a cero."
+   },
+   {
+    "inicio": 47.9,
+    "fin": 58.1,
+    "texto": "Pero con el tiempo algo cambia, su cerebro empieza a asociar la presión del abrazo con tu olor, tu calor, tu oxitocina y algunos perros."
+   },
+   {
+    "inicio": 58.3,
+    "fin": 64.9,
+    "texto": "Terminan buscando el abrazo, porque aprendieron que ese gesto extraño siempre viene acompañado de ti."
+   },
+   {
+    "inicio": 65.1,
+    "fin": 71.9,
+    "texto": "Así que déjalo sacudirse, no lo tomes personal, porque lo que hace después del sacudido lo dice todo."
+   },
+   {
+    "inicio": 71.9,
+    "fin": 79.9,
+    "texto": "Regresa, siempre regresa, porque aunque no entienda el abrazo, ya sabe que viene de ti y eso es suficiente."
+   }
+  ],
+  "descripcion": "Por qué tu Perro siempre se sacude cuando lo abrazas ",
+  "musica": "sonido original – PerroVlogs"
+ }
+}

@@ -1,0 +1,575 @@
+{
+ "id": "vmy4n7q7t2",
+ "url": "https://vm.tiktok.com/YG77wmjmo/",
+ "tiktok_id": "7709617600585633045",
+ "titulo": "Cómo distribuir un cuarto de 5x6 metros para una pareja con baño, cocina y recámara usando el clóset como división. 🏠📐  #Autoconstruccion #CuartoDe5x6",
+ "cuenta": "@nelito1mxn",
+ "duracion": 61.0,
+ "ancho": 576,
+ "alto": 1024,
+ "frames": 206,
+ "paso": 0.3,
+ "hojas": [
+  {
+   "file": "hoja-01.jpg",
+   "desde": 0.0,
+   "hasta": 4.5
+  },
+  {
+   "file": "hoja-02.jpg",
+   "desde": 4.8,
+   "hasta": 9.3
+  },
+  {
+   "file": "hoja-03.jpg",
+   "desde": 9.6,
+   "hasta": 14.1
+  },
+  {
+   "file": "hoja-04.jpg",
+   "desde": 14.4,
+   "hasta": 18.9
+  },
+  {
+   "file": "hoja-05.jpg",
+   "desde": 19.2,
+   "hasta": 23.7
+  },
+  {
+   "file": "hoja-06.jpg",
+   "desde": 24.0,
+   "hasta": 28.5
+  },
+  {
+   "file": "hoja-07.jpg",
+   "desde": 28.8,
+   "hasta": 33.3
+  },
+  {
+   "file": "hoja-08.jpg",
+   "desde": 33.6,
+   "hasta": 38.1
+  },
+  {
+   "file": "hoja-09.jpg",
+   "desde": 38.4,
+   "hasta": 42.9
+  },
+  {
+   "file": "hoja-10.jpg",
+   "desde": 43.2,
+   "hasta": 47.7
+  },
+  {
+   "file": "hoja-11.jpg",
+   "desde": 48.0,
+   "hasta": 52.5
+  },
+  {
+   "file": "hoja-12.jpg",
+   "desde": 52.8,
+   "hasta": 57.3
+  },
+  {
+   "file": "hoja-13.jpg",
+   "desde": 57.6,
+   "hasta": 61.5
+  }
+ ],
+ "portada": "portada.jpg",
+ "medidas": {
+  "cortes": [
+   18.67
+  ],
+  "n_cortes": 1,
+  "primer_corte_s": 18.67,
+  "cortes_por_10s": 0.16,
+  "plano_medio_s": 30.5,
+  "plano_mas_largo_s": 42.33,
+  "texto_pantalla": [
+   {
+    "desde": 0.5,
+    "hasta": 1.0,
+    "texto": "CUART05x6m / PARA DOS",
+    "zona": "arriba"
+   },
+   {
+    "desde": 1.5,
+    "hasta": 2.5,
+    "texto": "CUART0 5 x 6 m / PARA DOS",
+    "zona": "arriba"
+   },
+   {
+    "desde": 3.0,
+    "hasta": 3.0,
+    "texto": "CUART05x6 m / PARA DOS",
+    "zona": "arriba"
+   },
+   {
+    "desde": 4.5,
+    "hasta": 7.5,
+    "texto": "BANO + COCINA",
+    "zona": "arriba"
+   },
+   {
+    "desde": 8.0,
+    "hasta": 8.5,
+    "texto": "BANO + COCINA / UN SOLO LADO",
+    "zona": "arriba"
+   },
+   {
+    "desde": 9.0,
+    "hasta": 9.0,
+    "texto": "BANO +COCINA / UN SOLO LADO",
+    "zona": "arriba"
+   },
+   {
+    "desde": 10.5,
+    "hasta": 10.5,
+    "texto": "60 cm",
+    "zona": "arriba"
+   },
+   {
+    "desde": 11.0,
+    "hasta": 11.5,
+    "texto": "60cm",
+    "zona": "arriba"
+   },
+   {
+    "desde": 12.0,
+    "hasta": 12.0,
+    "texto": "60 cm",
+    "zona": "arriba"
+   },
+   {
+    "desde": 12.5,
+    "hasta": 12.5,
+    "texto": "60cm",
+    "zona": "arriba"
+   },
+   {
+    "desde": 15.5,
+    "hasta": 18.0,
+    "texto": "CLOSET = DIVISION",
+    "zona": "arriba"
+   },
+   {
+    "desde": 18.5,
+    "hasta": 18.5,
+    "texto": "LuZ POR ArRIBA",
+    "zona": "arriba"
+   },
+   {
+    "desde": 19.0,
+    "hasta": 20.0,
+    "texto": "LUZPORARRIBA",
+    "zona": "arriba"
+   },
+   {
+    "desde": 20.5,
+    "hasta": 20.5,
+    "texto": "SALAALFRENTE",
+    "zona": "arriba"
+   },
+   {
+    "desde": 21.0,
+    "hasta": 21.0,
+    "texto": "SALAAL FRENTE",
+    "zona": "arriba"
+   },
+   {
+    "desde": 21.5,
+    "hasta": 22.5,
+    "texto": "SALAALFRENTE",
+    "zona": "arriba"
+   },
+   {
+    "desde": 23.0,
+    "hasta": 23.0,
+    "texto": "VENTANA / 2.00 x 1.20 m",
+    "zona": "arriba"
+   },
+   {
+    "desde": 23.5,
+    "hasta": 23.5,
+    "texto": "VENTANA / 2.00x1.20 m",
+    "zona": "arriba"
+   },
+   {
+    "desde": 24.0,
+    "hasta": 24.0,
+    "texto": "VENTANA / 2.00x1.20m",
+    "zona": "arriba"
+   },
+   {
+    "desde": 28.5,
+    "hasta": 28.5,
+    "texto": "APLANADO FINO / TONOARENA",
+    "zona": "arriba"
+   },
+   {
+    "desde": 29.0,
+    "hasta": 29.5,
+    "texto": "APLANADO FINO / TONO ARENA",
+    "zona": "arriba"
+   },
+   {
+    "desde": 30.0,
+    "hasta": 30.0,
+    "texto": "APLANADOFINO / TONOARENA",
+    "zona": "arriba"
+   },
+   {
+    "desde": 30.5,
+    "hasta": 30.5,
+    "texto": "APLANADO FINO / TONOARENA",
+    "zona": "arriba"
+   },
+   {
+    "desde": 31.0,
+    "hasta": 31.0,
+    "texto": "APLANADO FINO / TONO ARENA",
+    "zona": "arriba"
+   },
+   {
+    "desde": 31.5,
+    "hasta": 31.5,
+    "texto": "MURODE CABECERA / MAS OSCURO",
+    "zona": "arriba"
+   },
+   {
+    "desde": 32.0,
+    "hasta": 32.5,
+    "texto": "MURODECABECERA / MAS OSCURO",
+    "zona": "arriba"
+   },
+   {
+    "desde": 33.0,
+    "hasta": 33.0,
+    "texto": "MURODE CABECERA / MAS OSCURO",
+    "zona": "arriba"
+   },
+   {
+    "desde": 33.5,
+    "hasta": 34.0,
+    "texto": "MURO DE CABECERA / MAS OSCURO",
+    "zona": "arriba"
+   },
+   {
+    "desde": 36.5,
+    "hasta": 37.0,
+    "texto": "FIRME PULIDO",
+    "zona": "arriba"
+   },
+   {
+    "desde": 37.5,
+    "hasta": 37.5,
+    "texto": "FIRME PULIDO / +SELLA",
+    "zona": "arriba"
+   },
+   {
+    "desde": 38.0,
+    "hasta": 38.0,
+    "texto": "FIRMEPULIDO / +SELLADOR",
+    "zona": "arriba"
+   },
+   {
+    "desde": 38.5,
+    "hasta": 39.5,
+    "texto": "FIRME PULIDO / +SELLADOR",
+    "zona": "arriba"
+   },
+   {
+    "desde": 40.0,
+    "hasta": 40.5,
+    "texto": "FIRMEPULIDO / +SELLADOR",
+    "zona": "arriba"
+   },
+   {
+    "desde": 41.0,
+    "hasta": 41.5,
+    "texto": "FIRME PULIDO / +SELLADOR",
+    "zona": "arriba"
+   },
+   {
+    "desde": 42.5,
+    "hasta": 42.5,
+    "texto": "PLAFON PVC / TONOMADERA",
+    "zona": "arriba"
+   },
+   {
+    "desde": 43.0,
+    "hasta": 48.0,
+    "texto": "PLAFON PVC / TONO MADERA",
+    "zona": "arriba"
+   },
+   {
+    "desde": 49.0,
+    "hasta": 50.0,
+    "texto": "BARRA DE CONCRETO",
+    "zona": "arriba"
+   },
+   {
+    "desde": 50.5,
+    "hasta": 50.5,
+    "texto": "BARRA DE CONCRETO / REPISAS ABIERTAS",
+    "zona": "arriba"
+   },
+   {
+    "desde": 51.0,
+    "hasta": 52.5,
+    "texto": "BARRA DE CONCRETO / REPISASABIERTAS",
+    "zona": "arriba"
+   },
+   {
+    "desde": 54.5,
+    "hasta": 55.0,
+    "texto": "PUERTA 0.90 X 2.10 m",
+    "zona": "arriba"
+   },
+   {
+    "desde": 55.5,
+    "hasta": 57.5,
+    "texto": "PUERTA 0.90 x 2.10 m / CONTRAELMURO",
+    "zona": "arriba"
+   },
+   {
+    "desde": 58.5,
+    "hasta": 61.5,
+    "texto": "5x6m",
+    "zona": "arriba"
+   }
+  ],
+  "primer_texto_s": 0.5,
+  "texto_gancho": "CUART05x6m / PARA DOS | CUART0 5 x 6 m / PARA DOS",
+  "palabras_texto_gancho": 10,
+  "pct_tiempo_con_texto": 79,
+  "habla": {
+   "hay_voz": true,
+   "primera_palabra_s": 0.0,
+   "palabras": 218,
+   "palabras_por_seg": 3.57,
+   "palabras_por_seg_hablando": 4.55,
+   "palabras_primeros_3s": 12,
+   "frase_primeros_3s": "Un cuarto de cinco por seis alcanza para una pareja, si se"
+  },
+  "volumen": {
+   "integrado_lufs": -23.1,
+   "por_segundo": [
+    -51.4,
+    -23.2,
+    -25.9,
+    -23.8,
+    -29.2,
+    -26.2,
+    -23.6,
+    -23.3,
+    -24.8,
+    -29.5,
+    -24.9,
+    -23.6,
+    -29.8,
+    -23.9,
+    -22.7,
+    -27.2,
+    -31.8,
+    -23.5,
+    -23.0,
+    -25.2,
+    -32.2,
+    -24.8,
+    -25.9,
+    -29.6,
+    -22.4,
+    -23.2,
+    -31.7,
+    -23.3,
+    -24.3,
+    -23.6,
+    -23.8,
+    -23.4,
+    -23.4,
+    -23.9,
+    -31.0,
+    -22.0,
+    -26.1,
+    -21.4,
+    -25.7,
+    -24.9,
+    -23.8,
+    -34.6,
+    -21.5,
+    -24.8,
+    -25.9,
+    -22.8,
+    -24.7,
+    -24.6,
+    -30.3,
+    -24.4,
+    -23.7,
+    -26.2,
+    -31.2,
+    -22.1,
+    -25.1,
+    -21.9,
+    -24.9,
+    -32.4,
+    -26.2,
+    -23.1,
+    -26.7,
+    -28.3
+   ],
+   "silencios": [
+    {
+     "desde": 3.8,
+     "hasta": 4.3
+    },
+    {
+     "desde": 8.7,
+     "hasta": 9.2
+    },
+    {
+     "desde": 12.5,
+     "hasta": 13.1
+    },
+    {
+     "desde": 15.7,
+     "hasta": 16.2
+    },
+    {
+     "desde": 20.1,
+     "hasta": 20.6
+    },
+    {
+     "desde": 23.4,
+     "hasta": 23.9
+    },
+    {
+     "desde": 26.1,
+     "hasta": 26.6
+    },
+    {
+     "desde": 34.2,
+     "hasta": 34.7
+    },
+    {
+     "desde": 41.4,
+     "hasta": 41.9
+    },
+    {
+     "desde": 47.8,
+     "hasta": 48.3
+    },
+    {
+     "desde": 52.5,
+     "hasta": 53.0
+    },
+    {
+     "desde": 57.6,
+     "hasta": 58.0
+    },
+    {
+     "desde": 61.4,
+     "hasta": 61.8
+    }
+   ]
+  }
+ },
+ "m": {
+  "vistas": 2100000,
+  "likes": 127900,
+  "coment": 503,
+  "compart": 17100,
+  "guard": 30927
+ },
+ "audio": {
+  "url": "https://vm.tiktok.com/YG77wmjmo/",
+  "idioma": "es",
+  "modelo": "small",
+  "texto": "Un cuarto de cinco por seis alcanza para una pareja, si se acomoda así. El baño y la cocina van juntos, en el mismo rincón, para que el agua salga por un solo lado. La cama va al fondo, con 60 centímetros libres de cada lado. Y entre la cama y la sala no va un muro, va el closet. Separa, guarda la ropa y, como no llega al techo, deja pasar la luz. La sala y la mesa, al frente, junto a la ventana. Ahora, los acabados con poco presupuesto. Los muros son de block, sin yeso, una planado fino de mezcla y pintura en tono arena, y el muro de la cabecera en un tono más oscuro, para que la cama resalte. El piso es el mismo firme de concreto, pulido el día del colado y consellador. Queda gris, liso y fácil de trapear, sin lozeta. En el plafón va PVC en tono madera, no se pinta, aguanta el vapor de la cocina y el baño, y le da calidez al cuarto. En la cocina, una barra de concreto colado con repisas abiertas, sin puertas. Y el detalle que casi nadie cuida, la puerta de entrada abre contra el muro, nunca contra un mueble. Así, cinco por seis no se siente chico, se siente como casa.",
+  "segmentos": [
+   {
+    "inicio": 0.0,
+    "fin": 3.7,
+    "texto": "Un cuarto de cinco por seis alcanza para una pareja, si se acomoda así."
+   },
+   {
+    "inicio": 4.2,
+    "fin": 8.7,
+    "texto": "El baño y la cocina van juntos, en el mismo rincón, para que el agua salga por un solo lado."
+   },
+   {
+    "inicio": 9.2,
+    "fin": 12.5,
+    "texto": "La cama va al fondo, con 60 centímetros libres de cada lado."
+   },
+   {
+    "inicio": 13.0,
+    "fin": 15.7,
+    "texto": "Y entre la cama y la sala no va un muro, va el closet."
+   },
+   {
+    "inicio": 16.2,
+    "fin": 20.1,
+    "texto": "Separa, guarda la ropa y, como no llega al techo, deja pasar la luz."
+   },
+   {
+    "inicio": 20.5,
+    "fin": 23.4,
+    "texto": "La sala y la mesa, al frente, junto a la ventana."
+   },
+   {
+    "inicio": 23.9,
+    "fin": 26.1,
+    "texto": "Ahora, los acabados con poco presupuesto."
+   },
+   {
+    "inicio": 26.1,
+    "fin": 30.7,
+    "texto": "Los muros son de block, sin yeso, una planado fino de mezcla y pintura en tono arena,"
+   },
+   {
+    "inicio": 31.0,
+    "fin": 34.2,
+    "texto": "y el muro de la cabecera en un tono más oscuro, para que la cama resalte."
+   },
+   {
+    "inicio": 34.7,
+    "fin": 38.3,
+    "texto": "El piso es el mismo firme de concreto, pulido el día del colado y consellador."
+   },
+   {
+    "inicio": 38.6,
+    "fin": 41.4,
+    "texto": "Queda gris, liso y fácil de trapear, sin lozeta."
+   },
+   {
+    "inicio": 41.9,
+    "fin": 46.4,
+    "texto": "En el plafón va PVC en tono madera, no se pinta, aguanta el vapor de la cocina y el baño,"
+   },
+   {
+    "inicio": 46.7,
+    "fin": 47.7,
+    "texto": "y le da calidez al cuarto."
+   },
+   {
+    "inicio": 48.2,
+    "fin": 52.3,
+    "texto": "En la cocina, una barra de concreto colado con repisas abiertas, sin puertas."
+   },
+   {
+    "inicio": 52.3,
+    "fin": 57.6,
+    "texto": "Y el detalle que casi nadie cuida, la puerta de entrada abre contra el muro, nunca contra un mueble."
+   },
+   {
+    "inicio": 57.9,
+    "fin": 61.3,
+    "texto": "Así, cinco por seis no se siente chico, se siente como casa."
+   }
+  ],
+  "descripcion": "Cómo distribuir un cuarto de 5x6 metros para una pareja con baño, cocina y recámara usando el clóset como división. 🏠📐  #Autoconstruccion #CuartoDe5x6 #CasasPequenas #DistribucionDeEspacios #FirmePulido",
+  "musica": "sonido original – Nelito1"
+ }
+}

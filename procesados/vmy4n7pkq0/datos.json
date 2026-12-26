@@ -1,0 +1,953 @@
+{
+ "id": "vmy4n7pkq0",
+ "url": "https://vm.tiktok.com/YG77wm2BW/",
+ "tiktok_id": "7722725255772409101",
+ "titulo": "",
+ "cuenta": "@soyundato",
+ "duracion": 63.0,
+ "ancho": 1080,
+ "alto": 1920,
+ "frames": 212,
+ "paso": 0.3,
+ "hojas": [
+  {
+   "file": "hoja-01.jpg",
+   "desde": 0.0,
+   "hasta": 4.5
+  },
+  {
+   "file": "hoja-02.jpg",
+   "desde": 4.8,
+   "hasta": 9.3
+  },
+  {
+   "file": "hoja-03.jpg",
+   "desde": 9.6,
+   "hasta": 14.1
+  },
+  {
+   "file": "hoja-04.jpg",
+   "desde": 14.4,
+   "hasta": 18.9
+  },
+  {
+   "file": "hoja-05.jpg",
+   "desde": 19.2,
+   "hasta": 23.7
+  },
+  {
+   "file": "hoja-06.jpg",
+   "desde": 24.0,
+   "hasta": 28.5
+  },
+  {
+   "file": "hoja-07.jpg",
+   "desde": 28.8,
+   "hasta": 33.3
+  },
+  {
+   "file": "hoja-08.jpg",
+   "desde": 33.6,
+   "hasta": 38.1
+  },
+  {
+   "file": "hoja-09.jpg",
+   "desde": 38.4,
+   "hasta": 42.9
+  },
+  {
+   "file": "hoja-10.jpg",
+   "desde": 43.2,
+   "hasta": 47.7
+  },
+  {
+   "file": "hoja-11.jpg",
+   "desde": 48.0,
+   "hasta": 52.5
+  },
+  {
+   "file": "hoja-12.jpg",
+   "desde": 52.8,
+   "hasta": 57.3
+  },
+  {
+   "file": "hoja-13.jpg",
+   "desde": 57.6,
+   "hasta": 62.1
+  },
+  {
+   "file": "hoja-14.jpg",
+   "desde": 62.4,
+   "hasta": 63.3
+  }
+ ],
+ "portada": "portada.jpg",
+ "medidas": {
+  "cortes": [],
+  "n_cortes": 0,
+  "primer_corte_s": null,
+  "cortes_por_10s": 0.0,
+  "plano_medio_s": 63.0,
+  "plano_mas_largo_s": 63.0,
+  "texto_pantalla": [
+   {
+    "desde": 0.0,
+    "hasta": 0.0,
+    "texto": "Por que",
+    "zona": "arriba"
+   },
+   {
+    "desde": 0.5,
+    "hasta": 0.5,
+    "texto": "Por que tus / pancakes",
+    "zona": "arriba"
+   },
+   {
+    "desde": 1.0,
+    "hasta": 1.0,
+    "texto": "salen",
+    "zona": "arriba"
+   },
+   {
+    "desde": 1.5,
+    "hasta": 1.5,
+    "texto": "salen planos / PLANOS",
+    "zona": "centro"
+   },
+   {
+    "desde": 2.0,
+    "hasta": 2.0,
+    "texto": "PLANOS",
+    "zona": "abajo"
+   },
+   {
+    "desde": 2.5,
+    "hasta": 3.0,
+    "texto": "y los de la / cafeteria",
+    "zona": "arriba"
+   },
+   {
+    "desde": 3.5,
+    "hasta": 3.5,
+    "texto": "salen",
+    "zona": "arriba"
+   },
+   {
+    "desde": 4.0,
+    "hasta": 4.0,
+    "texto": "salen asi",
+    "zona": "arriba"
+   },
+   {
+    "desde": 4.5,
+    "hasta": 5.0,
+    "texto": "salen asi / de altos? / 16 cm / 4cm",
+    "zona": "centro"
+   },
+   {
+    "desde": 5.5,
+    "hasta": 5.5,
+    "texto": "El culpable",
+    "zona": "arriba"
+   },
+   {
+    "desde": 6.0,
+    "hasta": 6.0,
+    "texto": "El culpable es",
+    "zona": "arriba"
+   },
+   {
+    "desde": 6.5,
+    "hasta": 6.5,
+    "texto": "que",
+    "zona": "arriba"
+   },
+   {
+    "desde": 7.0,
+    "hasta": 7.0,
+    "texto": "que casi",
+    "zona": "arriba"
+   },
+   {
+    "desde": 7.5,
+    "hasta": 7.5,
+    "texto": "que casi todos / hacemos",
+    "zona": "arriba"
+   },
+   {
+    "desde": 8.0,
+    "hasta": 8.0,
+    "texto": "conel",
+    "zona": "arriba"
+   },
+   {
+    "desde": 8.5,
+    "hasta": 9.0,
+    "texto": "con el batidor.",
+    "zona": "arriba"
+   },
+   {
+    "desde": 9.5,
+    "hasta": 9.5,
+    "texto": "Para ocho / pancakes",
+    "zona": "centro"
+   },
+   {
+    "desde": 10.0,
+    "hasta": 10.0,
+    "texto": "Para ocho pancakes, / pancakes",
+    "zona": "centro"
+   },
+   {
+    "desde": 10.5,
+    "hasta": 10.5,
+    "texto": "pancakes",
+    "zona": "abajo"
+   },
+   {
+    "desde": 11.0,
+    "hasta": 11.5,
+    "texto": "dos porciones: / pancakes / porciones",
+    "zona": "centro"
+   },
+   {
+    "desde": 12.0,
+    "hasta": 12.0,
+    "texto": "una taza / taza de harina taza de leche / cda.de azucar huevo / cdtas.polvo de cdas.de / hornear mantequilla / pizca de sal",
+    "zona": "abajo"
+   },
+   {
+    "desde": 12.5,
+    "hasta": 12.5,
+    "texto": "una taza de harina,, / taza de harina taza de leche / cda.de azucar huevo / cdtas.polvo de cdas.de / hornear mantequilla / pizca de sal",
+    "zona": "abajo"
+   },
+   {
+    "desde": 13.0,
+    "hasta": 13.0,
+    "texto": "una taza de harina, / taza de harina taza deleche / cda.de azucar huevo / cdtas.polvo de cdas.de / hornear mantequilla / pizca de sal",
+    "zona": "abajo"
+   },
+   {
+    "desde": 13.5,
+    "hasta": 13.5,
+    "texto": "una cucharada / taza de harina taza deleche / cda.de azucar huevo / cdtas.polvo de cdas.de / hornear mantequilla / pizca de sal",
+    "zona": "abajo"
+   },
+   {
+    "desde": 14.0,
+    "hasta": 14.0,
+    "texto": "una cucharada / de azucar, / taza de harina taza de leche / cda.de azucar huevo / cdtas.polvo de cdas.de / hornear mantequilla / pizca de sal",
+    "zona": "centro"
+   },
+   {
+    "desde": 14.5,
+    "hasta": 14.5,
+    "texto": "una cucharada / de azucar, / taza deharina taza de leche / cda. de azucar huevo / cdtas.polvo de cdas.de / hornear mantequilla / pizca de sal",
+    "zona": "centro"
+   },
+   {
+    "desde": 15.0,
+    "hasta": 15.0,
+    "texto": "dos cucharaditas / taza deharina taza de leche / cda.de azucar huevo / cdtas.polvo de cdas.de / hornear mantequilla / pizca de sal",
+    "zona": "abajo"
+   },
+   {
+    "desde": 15.5,
+    "hasta": 15.5,
+    "texto": "dos cucharaditas / taza de harina taza de leche / cda. de azucar huevo / cdtas.polvo de cdas.de / hornear mantequilla / pizca de sal",
+    "zona": "abajo"
+   },
+   {
+    "desde": 16.0,
+    "hasta": 16.0,
+    "texto": "dos cucharaditas de / polvo / taza de harina taza de leche / cda. de azucar huevo / cdtas.polvo de cdas.de / hornear mantequilla / pizca de sal",
+    "zona": "centro"
+   },
+   {
+    "desde": 16.5,
+    "hasta": 16.5,
+    "texto": "dos cucharaditas de / polvo de hornear / taza deharina taza de leche / cda. de azucar huevo / cdtas.polvo de cdas.de / hornear mantequilla / pizca de sal",
+    "zona": "centro"
+   },
+   {
+    "desde": 17.0,
+    "hasta": 17.0,
+    "texto": "y una / SAL / taza de harina taza de leche / cda. de azucar huevo / cdtas. polvo de cdas.de / hornear mantequilla / pizca de sal",
+    "zona": "abajo"
+   },
+   {
+    "desde": 17.5,
+    "hasta": 17.5,
+    "texto": "y una pizca / taza de harina taza deleche / cda. de azucar huevo / cdtas. polvo de cdas.de / hornear mantequilla / pizca de sal",
+    "zona": "abajo"
+   },
+   {
+    "desde": 18.0,
+    "hasta": 18.0,
+    "texto": "y una pizca / de sal. / taza de harina taza deleche / cda. de azucar huevo / cdtas. polvo de cdas.de / hornear mantequilla / pizca de sal",
+    "zona": "centro"
+   },
+   {
+    "desde": 18.5,
+    "hasta": 18.5,
+    "texto": "En / taza de harina taza de leche / cda. de azucar huevo / cdtas. polvo de cdas.de / hornear mantequilla / pizca de sal",
+    "zona": "abajo"
+   },
+   {
+    "desde": 19.0,
+    "hasta": 19.0,
+    "texto": "En otro bol: / taza de harina taza deleche / cda. de azucar huevo / cdtas. polvo de cdas.de / hornear mantequilla / pizca de sal",
+    "zona": "abajo"
+   },
+   {
+    "desde": 19.5,
+    "hasta": 19.5,
+    "texto": "una / taza de harina taza deleche / cda. de azucar huevo / cdtas. polvo de cdas.de / hornear mantequilla / pizca de sal",
+    "zona": "abajo"
+   },
+   {
+    "desde": 20.0,
+    "hasta": 20.0,
+    "texto": "una taza de / taza de harina taza deleche / cda. de azucar huevo / cdtas. polvo de cdas.de / hornear mantequilla / pizca de sal",
+    "zona": "abajo"
+   },
+   {
+    "desde": 20.5,
+    "hasta": 20.5,
+    "texto": "una taza de leche, / taza de harina taza deleche / cda. de azucar huevo / cdtas. polvo de cdas.de / hornear mantequilla / pizca de sal",
+    "zona": "abajo"
+   },
+   {
+    "desde": 21.0,
+    "hasta": 21.0,
+    "texto": "un huevo / taza de harina taza deleche / cda. de azucar huevo / cdtas. polvo de cdas.de / hornear mantequilla / pizca de sal",
+    "zona": "abajo"
+   },
+   {
+    "desde": 21.5,
+    "hasta": 21.5,
+    "texto": "taza de harina taza deleche / cda. de azucar huevo / cdtas. polvo de cdas.de / hornear mantequilla / pizca de sal",
+    "zona": "abajo"
+   },
+   {
+    "desde": 22.0,
+    "hasta": 22.0,
+    "texto": "y dos cucharadas / taza deharina tazadeleche / cda.de azucar huevo / cdtas.polvo de cdas.de / hornear mantequilla / pizca de sal",
+    "zona": "abajo"
+   },
+   {
+    "desde": 22.5,
+    "hasta": 22.5,
+    "texto": "de / taza de harina taza deleche / cda. de azucar huevo / cdtas. polvo de cdas.de / hornear mantequilla / pizca de sal",
+    "zona": "abajo"
+   },
+   {
+    "desde": 23.0,
+    "hasta": 23.0,
+    "texto": "de mantequilla / taza de harina taza deleche / cda. de azucar huevo / cdtas. polvo de cdas.de / hornear mantequilla / pizca de sal",
+    "zona": "abajo"
+   },
+   {
+    "desde": 23.5,
+    "hasta": 23.5,
+    "texto": "de mantequilla / derretida. / taza de harina taza deleche / cda. de azucar huevo / cdtas. polvo de cdas. de / hornear mantequilla / pizca de sal",
+    "zona": "centro"
+   },
+   {
+    "desde": 24.0,
+    "hasta": 24.0,
+    "texto": "de mantequilla / derretida.",
+    "zona": "arriba"
+   },
+   {
+    "desde": 24.5,
+    "hasta": 24.5,
+    "texto": "Junta los",
+    "zona": "arriba"
+   },
+   {
+    "desde": 25.0,
+    "hasta": 25.0,
+    "texto": "Junta los dos,",
+    "zona": "arriba"
+   },
+   {
+    "desde": 25.5,
+    "hasta": 25.5,
+    "texto": "y aqui",
+    "zona": "arriba"
+   },
+   {
+    "desde": 26.0,
+    "hasta": 26.0,
+    "texto": "y aqui va / el truco: / EL TRUCO",
+    "zona": "centro"
+   },
+   {
+    "desde": 26.5,
+    "hasta": 26.5,
+    "texto": "yaqui va / el truco: / EL TRUCO",
+    "zona": "centro"
+   },
+   {
+    "desde": 27.0,
+    "hasta": 27.0,
+    "texto": "mezcla / vuelta",
+    "zona": "centro"
+   },
+   {
+    "desde": 27.5,
+    "hasta": 27.5,
+    "texto": "vueltas",
+    "zona": "abajo"
+   },
+   {
+    "desde": 28.0,
+    "hasta": 28.0,
+    "texto": "hasta que / vueltas",
+    "zona": "centro"
+   },
+   {
+    "desde": 28.5,
+    "hasta": 28.5,
+    "texto": "hasta que no veas / vueltas",
+    "zona": "centro"
+   },
+   {
+    "desde": 29.0,
+    "hasta": 29.0,
+    "texto": "hasta que no veas / harina / vueltas",
+    "zona": "centro"
+   },
+   {
+    "desde": 29.5,
+    "hasta": 29.5,
+    "texto": "hasta que no veas / harina seca. / vueltas",
+    "zona": "centro"
+   },
+   {
+    "desde": 30.0,
+    "hasta": 30.0,
+    "texto": "Los grumos",
+    "zona": "arriba"
+   },
+   {
+    "desde": 30.5,
+    "hasta": 31.0,
+    "texto": "Los grumos / see quedan: / GRUMOS=BIEN",
+    "zona": "centro"
+   },
+   {
+    "desde": 31.5,
+    "hasta": 31.5,
+    "texto": "Si bates",
+    "zona": "arriba"
+   },
+   {
+    "desde": 32.0,
+    "hasta": 32.0,
+    "texto": "si bates de mas, / iDE MAS!",
+    "zona": "centro"
+   },
+   {
+    "desde": 32.5,
+    "hasta": 32.5,
+    "texto": "salen",
+    "zona": "arriba"
+   },
+   {
+    "desde": 33.0,
+    "hasta": 33.0,
+    "texto": "salen planos / PLANOSYDUROS",
+    "zona": "centro"
+   },
+   {
+    "desde": 33.5,
+    "hasta": 33.5,
+    "texto": "duros / iTOC! / PLANOSYDUROS",
+    "zona": "centro"
+   },
+   {
+    "desde": 34.0,
+    "hasta": 34.5,
+    "texto": "y duros como / suela / 42 / SUELA",
+    "zona": "centro"
+   },
+   {
+    "desde": 35.0,
+    "hasta": 35.0,
+    "texto": "Deja reposar",
+    "zona": "arriba"
+   },
+   {
+    "desde": 35.5,
+    "hasta": 35.5,
+    "texto": "Deja reposar la / 00:00",
+    "zona": "arriba"
+   },
+   {
+    "desde": 36.0,
+    "hasta": 36.0,
+    "texto": "diez / 00:0L / 10 minutos",
+    "zona": "centro"
+   },
+   {
+    "desde": 36.5,
+    "hasta": 36.5,
+    "texto": "diez minutos, / 6:53 / 10 minutos",
+    "zona": "centro"
+   },
+   {
+    "desde": 37.0,
+    "hasta": 37.0,
+    "texto": "para / 1:55 / 10 minutos",
+    "zona": "centro"
+   },
+   {
+    "desde": 37.5,
+    "hasta": 37.5,
+    "texto": "para que el / polvo",
+    "zona": "arriba"
+   },
+   {
+    "desde": 38.0,
+    "hasta": 38.0,
+    "texto": "para que el / polvo de hornear",
+    "zona": "arriba"
+   },
+   {
+    "desde": 38.5,
+    "hasta": 39.0,
+    "texto": "haga burbujas. / BURBUJAS",
+    "zona": "centro"
+   },
+   {
+    "desde": 39.5,
+    "hasta": 40.0,
+    "texto": "Sarten",
+    "zona": "arriba"
+   },
+   {
+    "desde": 40.5,
+    "hasta": 40.5,
+    "texto": "AA444444",
+    "zona": "centro"
+   },
+   {
+    "desde": 41.0,
+    "hasta": 41.0,
+    "texto": "medio-bajo, / MEDIO-BAJO",
+    "zona": "centro"
+   },
+   {
+    "desde": 42.0,
+    "hasta": 42.0,
+    "texto": "un poquito de",
+    "zona": "arriba"
+   },
+   {
+    "desde": 42.5,
+    "hasta": 42.5,
+    "texto": "un poquito de / mantequilla",
+    "zona": "arriba"
+   },
+   {
+    "desde": 43.5,
+    "hasta": 43.5,
+    "texto": "y un cuarto / 1/4 / 1/4 de taza",
+    "zona": "centro"
+   },
+   {
+    "desde": 44.0,
+    "hasta": 44.0,
+    "texto": "y un cuarto / de taza / 1/4 de taza",
+    "zona": "centro"
+   },
+   {
+    "desde": 44.5,
+    "hasta": 44.5,
+    "texto": "y un cuarto / de taza de masa. / 1/4 de taza",
+    "zona": "centro"
+   },
+   {
+    "desde": 45.0,
+    "hasta": 45.0,
+    "texto": "Cuando",
+    "zona": "arriba"
+   },
+   {
+    "desde": 45.5,
+    "hasta": 45.5,
+    "texto": "Cuando las burbujas",
+    "zona": "arriba"
+   },
+   {
+    "desde": 46.0,
+    "hasta": 46.0,
+    "texto": "Cuando las burbujas / revientan",
+    "zona": "arriba"
+   },
+   {
+    "desde": 46.5,
+    "hasta": 46.5,
+    "texto": "y se",
+    "zona": "arriba"
+   },
+   {
+    "desde": 47.0,
+    "hasta": 47.5,
+    "texto": "y,se quedan / abiertas, / HOYITOSABIERTOS",
+    "zona": "centro"
+   },
+   {
+    "desde": 48.0,
+    "hasta": 48.0,
+    "texto": "dale lavuelta",
+    "zona": "arriba"
+   },
+   {
+    "desde": 48.5,
+    "hasta": 48.5,
+    "texto": "dale la vuelta.",
+    "zona": "arriba"
+   },
+   {
+    "desde": 49.0,
+    "hasta": 49.0,
+    "texto": "Un minuto / 0:53 / minuto",
+    "zona": "centro"
+   },
+   {
+    "desde": 49.5,
+    "hasta": 49.5,
+    "texto": "del / 0:32 / minuto",
+    "zona": "centro"
+   },
+   {
+    "desde": 50.0,
+    "hasta": 50.0,
+    "texto": "del otro lado, / LL:O / minuto",
+    "zona": "centro"
+   },
+   {
+    "desde": 50.5,
+    "hasta": 50.5,
+    "texto": "ya / 0:00",
+    "zona": "arriba"
+   },
+   {
+    "desde": 51.0,
+    "hasta": 51.0,
+    "texto": "y a la torre. / de8",
+    "zona": "arriba"
+   },
+   {
+    "desde": 51.5,
+    "hasta": 52.0,
+    "texto": "Mantequilla, / de8",
+    "zona": "arriba"
+   },
+   {
+    "desde": 52.5,
+    "hasta": 52.5,
+    "texto": "un",
+    "zona": "arriba"
+   },
+   {
+    "desde": 53.0,
+    "hasta": 53.0,
+    "texto": "un chorro / de",
+    "zona": "arriba"
+   },
+   {
+    "desde": 53.5,
+    "hasta": 53.5,
+    "texto": "un chorro / de miel,",
+    "zona": "arriba"
+   },
+   {
+    "desde": 54.0,
+    "hasta": 54.0,
+    "texto": "y mira",
+    "zona": "arriba"
+   },
+   {
+    "desde": 54.5,
+    "hasta": 54.5,
+    "texto": "y mira lo altos / 16 cm",
+    "zona": "arriba"
+   },
+   {
+    "desde": 55.0,
+    "hasta": 55.5,
+    "texto": "que quedan. / 16 cm",
+    "zona": "arriba"
+   },
+   {
+    "desde": 56.0,
+    "hasta": 56.0,
+    "texto": "Los grumos",
+    "zona": "arriba"
+   },
+   {
+    "desde": 56.5,
+    "hasta": 56.5,
+    "texto": "Los grumos que / te daban",
+    "zona": "arriba"
+   },
+   {
+    "desde": 57.0,
+    "hasta": 57.0,
+    "texto": "Los grumos que / te daban miedo",
+    "zona": "arriba"
+   },
+   {
+    "desde": 57.5,
+    "hasta": 57.5,
+    "texto": "eran el",
+    "zona": "arriba"
+   },
+   {
+    "desde": 58.0,
+    "hasta": 58.0,
+    "texto": "eran el secreto. / EL SECRETO",
+    "zona": "centro"
+   },
+   {
+    "desde": 58.5,
+    "hasta": 58.5,
+    "texto": "UN Un Dato Seguir / DATO",
+    "zona": "abajo"
+   },
+   {
+    "desde": 59.0,
+    "hasta": 59.0,
+    "texto": "Sigueme para / UN Un Dato Seguir / DATO",
+    "zona": "centro"
+   },
+   {
+    "desde": 59.5,
+    "hasta": 59.5,
+    "texto": "Sigueme epara mas / recetas / UN Un Dato Siguiendo / DATO",
+    "zona": "centro"
+   },
+   {
+    "desde": 60.0,
+    "hasta": 60.0,
+    "texto": "Sigueme para mas / recetas asi: / UN Un Dato Siguiendo / DATO",
+    "zona": "centro"
+   },
+   {
+    "desde": 60.5,
+    "hasta": 60.5,
+    "texto": "UN Un Dato Siguiendo / DATO",
+    "zona": "abajo"
+   },
+   {
+    "desde": 61.0,
+    "hasta": 61.0,
+    "texto": "conmiel / UN Un Dato Siguiendo / DATO",
+    "zona": "centro"
+   },
+   {
+    "desde": 61.5,
+    "hasta": 61.5,
+    "texto": "UN Un Dato Siguiendo / DATO",
+    "zona": "abajo"
+   },
+   {
+    "desde": 62.0,
+    "hasta": 62.0,
+    "texto": "ocon chocolate? / UN Un Dato Siguiendo / DATO",
+    "zona": "centro"
+   },
+   {
+    "desde": 62.5,
+    "hasta": 63.0,
+    "texto": "o con chocolate? / UN Un Dato Siguiendo / DATO",
+    "zona": "centro"
+   }
+  ],
+  "primer_texto_s": 0.0,
+  "texto_gancho": "Por que | Por que tus / pancakes | salen | salen planos / PLANOS | PLANOS | y los de la / cafeteria",
+  "palabras_texto_gancho": 16,
+  "pct_tiempo_con_texto": 99,
+  "habla": {
+   "hay_voz": true,
+   "primera_palabra_s": 0.0,
+   "palabras": 176,
+   "palabras_por_seg": 2.79,
+   "palabras_por_seg_hablando": 3.31,
+   "palabras_primeros_3s": 11,
+   "frase_primeros_3s": "¿Por qué tus pancakes salen planos y los de la cafetería"
+  },
+  "volumen": {
+   "integrado_lufs": -14.2,
+   "por_segundo": [
+    -46.5,
+    -13.5,
+    -14.9,
+    -13.8,
+    -14.4,
+    -18.6,
+    -14.7,
+    -15.3,
+    -15.2,
+    -18.5,
+    -17.5,
+    -18.8,
+    -13.4,
+    -17.7,
+    -16.0,
+    -14.1,
+    -13.3,
+    -14.6,
+    -17.9,
+    -17.8,
+    -14.8,
+    -15.2,
+    -14.3,
+    -16.2,
+    -21.8,
+    -16.4,
+    -17.9,
+    -13.9,
+    -14.4,
+    -16.4,
+    -13.9,
+    -18.3,
+    -13.8,
+    -14.0,
+    -18.3,
+    -14.2,
+    -14.4,
+    -17.2,
+    -14.0,
+    -18.1,
+    -13.9,
+    -15.8,
+    -13.3,
+    -13.5,
+    -14.1,
+    -14.3,
+    -14.3,
+    -14.1,
+    -16.9,
+    -13.0,
+    -12.7,
+    -17.5,
+    -14.9,
+    -13.3,
+    -12.3,
+    -17.0,
+    -13.3,
+    -13.7,
+    -14.8,
+    -12.6,
+    -17.8,
+    -15.1,
+    -17.3,
+    -26.1
+   ],
+   "silencios": [
+    {
+     "desde": 24.0,
+     "hasta": 24.4
+    }
+   ]
+  }
+ },
+ "m": {
+  "vistas": 3000000,
+  "likes": 286900,
+  "coment": 729,
+  "compart": 46800,
+  "guard": 144363
+ },
+ "audio": {
+  "url": "https://vm.tiktok.com/YG77wm2BW/",
+  "idioma": "es",
+  "modelo": "small",
+  "texto": "¿Por qué tus pancakes salen planos y los de la cafetería salen así de altos? El culpable es algo que casi todos hacemos con el batidor. Para 8 pancakes, dos porciones, una taza de harina, una cucharada de azúcar, dos cucharaditas de polvo de hornear y una pizca de sal. En otro bol, una taza de leche, un huevo y dos cucharadas de mantequilla derretida. Junta los dos y aquí va el truco. Mezcla solo hasta que no veas harina seca. Los grumos se quedan. Si bates de más, salen planos y duros como suela. Deja reposar la masa 10 minutos para que el polvo de hornear haga burbujas. Sartén a fuego medio bajo, un poquito de mantequilla y un cuarto de taza de masa. Cuando las burbujas revientan y se quedan abiertas, dale la vuelta. Un minuto más del otro lado y a la torre. Mantequilla, un chorro de miel y mira lo altos que quedan. Los grumos que te daban miedo eran el secreto. Sígueme para más recetas así, con miel o con chocolate.",
+  "segmentos": [
+   {
+    "inicio": 0.0,
+    "fin": 4.9,
+    "texto": "¿Por qué tus pancakes salen planos y los de la cafetería salen así de altos?"
+   },
+   {
+    "inicio": 5.4,
+    "fin": 8.8,
+    "texto": "El culpable es algo que casi todos hacemos con el batidor."
+   },
+   {
+    "inicio": 9.4,
+    "fin": 14.5,
+    "texto": "Para 8 pancakes, dos porciones, una taza de harina, una cucharada de azúcar,"
+   },
+   {
+    "inicio": 15.0,
+    "fin": 18.2,
+    "texto": "dos cucharaditas de polvo de hornear y una pizca de sal."
+   },
+   {
+    "inicio": 18.6,
+    "fin": 23.9,
+    "texto": "En otro bol, una taza de leche, un huevo y dos cucharadas de mantequilla derretida."
+   },
+   {
+    "inicio": 24.4,
+    "fin": 26.4,
+    "texto": "Junta los dos y aquí va el truco."
+   },
+   {
+    "inicio": 26.4,
+    "fin": 31.1,
+    "texto": "Mezcla solo hasta que no veas harina seca. Los grumos se quedan."
+   },
+   {
+    "inicio": 31.4,
+    "fin": 34.5,
+    "texto": "Si bates de más, salen planos y duros como suela."
+   },
+   {
+    "inicio": 35.0,
+    "fin": 39.3,
+    "texto": "Deja reposar la masa 10 minutos para que el polvo de hornear haga burbujas."
+   },
+   {
+    "inicio": 39.6,
+    "fin": 44.7,
+    "texto": "Sartén a fuego medio bajo, un poquito de mantequilla y un cuarto de taza de masa."
+   },
+   {
+    "inicio": 45.1,
+    "fin": 48.6,
+    "texto": "Cuando las burbujas revientan y se quedan abiertas, dale la vuelta."
+   },
+   {
+    "inicio": 48.9,
+    "fin": 51.4,
+    "texto": "Un minuto más del otro lado y a la torre."
+   },
+   {
+    "inicio": 51.8,
+    "fin": 55.6,
+    "texto": "Mantequilla, un chorro de miel y mira lo altos que quedan."
+   },
+   {
+    "inicio": 55.6,
+    "fin": 58.4,
+    "texto": "Los grumos que te daban miedo eran el secreto."
+   },
+   {
+    "inicio": 58.7,
+    "fin": 62.3,
+    "texto": "Sígueme para más recetas así, con miel o con chocolate."
+   }
+  ],
+  "descripcion": "",
+  "musica": "sonido original - Un Dato – Un Dato"
+ }
+}

@@ -1,0 +1,1031 @@
+{
+ "id": "vmy4n7scl9",
+ "url": "https://vm.tiktok.com/YG77wmY9w/",
+ "tiktok_id": "7714042076270202145",
+ "titulo": "Unas sirenas lucha por escapar de dos trampas inesperadas. #Sirenas #HistoriasAnimadas #HistoriasSorprendentes #AnimaciónIA #VideosVirales",
+ "cuenta": "@delirio.exe6",
+ "duracion": 70.0,
+ "ancho": 1080,
+ "alto": 1920,
+ "frames": 235,
+ "paso": 0.3,
+ "hojas": [
+  {
+   "file": "hoja-01.jpg",
+   "desde": 0.0,
+   "hasta": 4.5
+  },
+  {
+   "file": "hoja-02.jpg",
+   "desde": 4.8,
+   "hasta": 9.3
+  },
+  {
+   "file": "hoja-03.jpg",
+   "desde": 9.6,
+   "hasta": 14.1
+  },
+  {
+   "file": "hoja-04.jpg",
+   "desde": 14.4,
+   "hasta": 18.9
+  },
+  {
+   "file": "hoja-05.jpg",
+   "desde": 19.2,
+   "hasta": 23.7
+  },
+  {
+   "file": "hoja-06.jpg",
+   "desde": 24.0,
+   "hasta": 28.5
+  },
+  {
+   "file": "hoja-07.jpg",
+   "desde": 28.8,
+   "hasta": 33.3
+  },
+  {
+   "file": "hoja-08.jpg",
+   "desde": 33.6,
+   "hasta": 38.1
+  },
+  {
+   "file": "hoja-09.jpg",
+   "desde": 38.4,
+   "hasta": 42.9
+  },
+  {
+   "file": "hoja-10.jpg",
+   "desde": 43.2,
+   "hasta": 47.7
+  },
+  {
+   "file": "hoja-11.jpg",
+   "desde": 48.0,
+   "hasta": 52.5
+  },
+  {
+   "file": "hoja-12.jpg",
+   "desde": 52.8,
+   "hasta": 57.3
+  },
+  {
+   "file": "hoja-13.jpg",
+   "desde": 57.6,
+   "hasta": 62.1
+  },
+  {
+   "file": "hoja-14.jpg",
+   "desde": 62.4,
+   "hasta": 66.9
+  },
+  {
+   "file": "hoja-15.jpg",
+   "desde": 67.2,
+   "hasta": 70.2
+  }
+ ],
+ "portada": "portada.jpg",
+ "medidas": {
+  "cortes": [
+   0.32,
+   0.78,
+   20.1,
+   31.15,
+   31.48,
+   32.38,
+   34.55,
+   45.38,
+   45.9,
+   47.2,
+   47.95,
+   57.38,
+   63.48
+  ],
+  "n_cortes": 13,
+  "primer_corte_s": 0.32,
+  "cortes_por_10s": 1.86,
+  "plano_medio_s": 5.0,
+  "plano_mas_largo_s": 19.32,
+  "texto_pantalla": [
+   {
+    "desde": 0.0,
+    "hasta": 0.0,
+    "texto": "TAN",
+    "zona": "abajo"
+   },
+   {
+    "desde": 0.5,
+    "hasta": 0.5,
+    "texto": "COMO",
+    "zona": "abajo"
+   },
+   {
+    "desde": 1.0,
+    "hasta": 1.0,
+    "texto": "DISFRACe",
+    "zona": "abajo"
+   },
+   {
+    "desde": 1.5,
+    "hasta": 1.5,
+    "texto": "SIRENA",
+    "zona": "abajo"
+   },
+   {
+    "desde": 2.0,
+    "hasta": 2.0,
+    "texto": "SALTé",
+    "zona": "abajo"
+   },
+   {
+    "desde": 2.5,
+    "hasta": 2.5,
+    "texto": "ACUARIO",
+    "zona": "abajo"
+   },
+   {
+    "desde": 3.0,
+    "hasta": 3.0,
+    "texto": "ACTUAR",
+    "zona": "abajo"
+   },
+   {
+    "desde": 4.0,
+    "hasta": 4.0,
+    "texto": "CIENTOS",
+    "zona": "abajo"
+   },
+   {
+    "desde": 5.0,
+    "hasta": 5.0,
+    "texto": "Stfran / CENTRO",
+    "zona": "centro"
+   },
+   {
+    "desde": 5.5,
+    "hasta": 5.5,
+    "texto": "Streunix",
+    "zona": "arriba"
+   },
+   {
+    "desde": 6.0,
+    "hasta": 6.0,
+    "texto": "COMENCe",
+    "zona": "abajo"
+   },
+   {
+    "desde": 6.5,
+    "hasta": 6.5,
+    "texto": "QUEDARME",
+    "zona": "abajo"
+   },
+   {
+    "desde": 7.0,
+    "hasta": 7.0,
+    "texto": "AIRE",
+    "zona": "abajo"
+   },
+   {
+    "desde": 7.5,
+    "hasta": 7.5,
+    "texto": "PERO",
+    "zona": "abajo"
+   },
+   {
+    "desde": 8.0,
+    "hasta": 8.0,
+    "texto": "INTENTé",
+    "zona": "abajo"
+   },
+   {
+    "desde": 8.5,
+    "hasta": 8.5,
+    "texto": "REGRESAR",
+    "zona": "abajo"
+   },
+   {
+    "desde": 9.0,
+    "hasta": 9.0,
+    "texto": "SUPERFICIE",
+    "zona": "abajo"
+   },
+   {
+    "desde": 9.5,
+    "hasta": 9.5,
+    "texto": "MI",
+    "zona": "abajo"
+   },
+   {
+    "desde": 10.0,
+    "hasta": 10.0,
+    "texto": "DE",
+    "zona": "abajo"
+   },
+   {
+    "desde": 10.5,
+    "hasta": 10.5,
+    "texto": "QUEDO",
+    "zona": "abajo"
+   },
+   {
+    "desde": 11.0,
+    "hasta": 11.0,
+    "texto": "ATRAPADA",
+    "zona": "abajo"
+   },
+   {
+    "desde": 11.5,
+    "hasta": 11.5,
+    "texto": "ROCA",
+    "zona": "abajo"
+   },
+   {
+    "desde": 12.0,
+    "hasta": 12.0,
+    "texto": "ARTIFICIAL",
+    "zona": "abajo"
+   },
+   {
+    "desde": 13.0,
+    "hasta": 13.0,
+    "texto": "LIBERARME",
+    "zona": "abajo"
+   },
+   {
+    "desde": 13.5,
+    "hasta": 14.0,
+    "texto": "DESESPERADAMENTE",
+    "zona": "abajo"
+   },
+   {
+    "desde": 14.5,
+    "hasta": 14.5,
+    "texto": "POR",
+    "zona": "abajo"
+   },
+   {
+    "desde": 15.0,
+    "hasta": 15.0,
+    "texto": "QUE",
+    "zona": "abajo"
+   },
+   {
+    "desde": 15.5,
+    "hasta": 15.5,
+    "texto": "NADABA",
+    "zona": "abajo"
+   },
+   {
+    "desde": 16.0,
+    "hasta": 16.0,
+    "texto": "CONSEGUIA",
+    "zona": "abajo"
+   },
+   {
+    "desde": 16.5,
+    "hasta": 16.5,
+    "texto": "MOVERME",
+    "zona": "abajo"
+   },
+   {
+    "desde": 17.0,
+    "hasta": 17.0,
+    "texto": "MIENTRAS",
+    "zona": "abajo"
+   },
+   {
+    "desde": 17.5,
+    "hasta": 17.5,
+    "texto": "LA",
+    "zona": "abajo"
+   },
+   {
+    "desde": 18.0,
+    "hasta": 18.0,
+    "texto": "OBSERVABA",
+    "zona": "abajo"
+   },
+   {
+    "desde": 18.5,
+    "hasta": 19.0,
+    "texto": "ATERRORIZADA",
+    "zona": "abajo"
+   },
+   {
+    "desde": 19.5,
+    "hasta": 19.5,
+    "texto": "GRABABA",
+    "zona": "abajo"
+   },
+   {
+    "desde": 20.0,
+    "hasta": 20.0,
+    "texto": "TODO",
+    "zona": "abajo"
+   },
+   {
+    "desde": 20.5,
+    "hasta": 20.5,
+    "texto": "TELeFONOS",
+    "zona": "abajo"
+   },
+   {
+    "desde": 21.5,
+    "hasta": 21.5,
+    "texto": "SENTi",
+    "zona": "abajo"
+   },
+   {
+    "desde": 22.0,
+    "hasta": 22.0,
+    "texto": "NO",
+    "zona": "abajo"
+   },
+   {
+    "desde": 22.5,
+    "hasta": 22.5,
+    "texto": "AGUANTAR",
+    "zona": "abajo"
+   },
+   {
+    "desde": 23.5,
+    "hasta": 23.5,
+    "texto": "QUITARME",
+    "zona": "abajo"
+   },
+   {
+    "desde": 24.0,
+    "hasta": 24.0,
+    "texto": "COLA",
+    "zona": "abajo"
+   },
+   {
+    "desde": 24.5,
+    "hasta": 24.5,
+    "texto": "SIRENA",
+    "zona": "abajo"
+   },
+   {
+    "desde": 25.0,
+    "hasta": 25.0,
+    "texto": "NADé",
+    "zona": "abajo"
+   },
+   {
+    "desde": 25.5,
+    "hasta": 25.5,
+    "texto": "RaPIDAMENTE",
+    "zona": "abajo"
+   },
+   {
+    "desde": 26.0,
+    "hasta": 26.0,
+    "texto": "LA",
+    "zona": "abajo"
+   },
+   {
+    "desde": 27.5,
+    "hasta": 27.5,
+    "texto": "REALMENTE",
+    "zona": "abajo"
+   },
+   {
+    "desde": 28.0,
+    "hasta": 28.0,
+    "texto": "MAYAINK / SUCEDIO",
+    "zona": "centro"
+   },
+   {
+    "desde": 28.5,
+    "hasta": 28.5,
+    "texto": "MANIAINK / BUSCA",
+    "zona": "centro"
+   },
+   {
+    "desde": 29.0,
+    "hasta": 29.0,
+    "texto": "SIRENA",
+    "zona": "abajo"
+   },
+   {
+    "desde": 29.5,
+    "hasta": 29.5,
+    "texto": "ATRAPADA",
+    "zona": "abajo"
+   },
+   {
+    "desde": 30.0,
+    "hasta": 30.0,
+    "texto": "sirena / EATAT / ATRAPADA",
+    "zona": "centro"
+   },
+   {
+    "desde": 30.5,
+    "hasta": 30.5,
+    "texto": "sirenaatrapadaenunac / ERATAT / ACUARIO",
+    "zona": "centro"
+   },
+   {
+    "desde": 31.0,
+    "hasta": 31.0,
+    "texto": "AL",
+    "zona": "abajo"
+   },
+   {
+    "desde": 32.0,
+    "hasta": 32.0,
+    "texto": "YO",
+    "zona": "abajo"
+   },
+   {
+    "desde": 32.5,
+    "hasta": 32.5,
+    "texto": "ACTUANDO",
+    "zona": "abajo"
+   },
+   {
+    "desde": 33.0,
+    "hasta": 33.0,
+    "texto": "SIRENA",
+    "zona": "abajo"
+   },
+   {
+    "desde": 34.0,
+    "hasta": 34.0,
+    "texto": "SALUDANDO",
+    "zona": "abajo"
+   },
+   {
+    "desde": 34.5,
+    "hasta": 34.5,
+    "texto": "PUBLICO",
+    "zona": "abajo"
+   },
+   {
+    "desde": 35.0,
+    "hasta": 35.0,
+    "texto": "CUANDO",
+    "zona": "abajo"
+   },
+   {
+    "desde": 35.5,
+    "hasta": 35.5,
+    "texto": "ENORME",
+    "zona": "abajo"
+   },
+   {
+    "desde": 36.0,
+    "hasta": 36.5,
+    "texto": "DE",
+    "zona": "abajo"
+   },
+   {
+    "desde": 37.0,
+    "hasta": 37.0,
+    "texto": "COMENZO",
+    "zona": "abajo"
+   },
+   {
+    "desde": 37.5,
+    "hasta": 37.5,
+    "texto": "2m / NADAR",
+    "zona": "centro"
+   },
+   {
+    "desde": 38.0,
+    "hasta": 38.0,
+    "texto": "2m / DE",
+    "zona": "centro"
+   },
+   {
+    "desde": 38.5,
+    "hasta": 38.5,
+    "texto": "REPENTE",
+    "zona": "abajo"
+   },
+   {
+    "desde": 39.0,
+    "hasta": 39.0,
+    "texto": "ABRIO",
+    "zona": "abajo"
+   },
+   {
+    "desde": 39.5,
+    "hasta": 39.5,
+    "texto": "GIGANTESCA",
+    "zona": "abajo"
+   },
+   {
+    "desde": 40.0,
+    "hasta": 40.0,
+    "texto": "BOCA",
+    "zona": "abajo"
+   },
+   {
+    "desde": 40.5,
+    "hasta": 40.5,
+    "texto": "ATRAPO",
+    "zona": "abajo"
+   },
+   {
+    "desde": 41.0,
+    "hasta": 41.0,
+    "texto": "CABEZA",
+    "zona": "abajo"
+   },
+   {
+    "desde": 41.5,
+    "hasta": 41.5,
+    "texto": "COMPLETO",
+    "zona": "abajo"
+   },
+   {
+    "desde": 42.0,
+    "hasta": 42.0,
+    "texto": "COMENCe",
+    "zona": "abajo"
+   },
+   {
+    "desde": 42.5,
+    "hasta": 42.5,
+    "texto": "GOLPEARLO",
+    "zona": "abajo"
+   },
+   {
+    "desde": 43.0,
+    "hasta": 43.5,
+    "texto": "DESESPERADAMENTE",
+    "zona": "abajo"
+   },
+   {
+    "desde": 44.0,
+    "hasta": 44.0,
+    "texto": "SOLTARA",
+    "zona": "abajo"
+   },
+   {
+    "desde": 45.0,
+    "hasta": 45.0,
+    "texto": "DEMASIADO",
+    "zona": "abajo"
+   },
+   {
+    "desde": 45.5,
+    "hasta": 45.5,
+    "texto": "GRANDE",
+    "zona": "abajo"
+   },
+   {
+    "desde": 46.0,
+    "hasta": 46.0,
+    "texto": "GENTE",
+    "zona": "abajo"
+   },
+   {
+    "desde": 46.5,
+    "hasta": 46.5,
+    "texto": "COMENZO",
+    "zona": "abajo"
+   },
+   {
+    "desde": 47.0,
+    "hasta": 47.0,
+    "texto": "GRITAR",
+    "zona": "abajo"
+   },
+   {
+    "desde": 47.5,
+    "hasta": 47.5,
+    "texto": "GOLPEAR",
+    "zona": "abajo"
+   },
+   {
+    "desde": 48.0,
+    "hasta": 48.0,
+    "texto": "DEL",
+    "zona": "abajo"
+   },
+   {
+    "desde": 49.0,
+    "hasta": 49.0,
+    "texto": "DISTRAER",
+    "zona": "abajo"
+   },
+   {
+    "desde": 49.5,
+    "hasta": 49.5,
+    "texto": "AL",
+    "zona": "abajo"
+   },
+   {
+    "desde": 50.0,
+    "hasta": 50.0,
+    "texto": "MIENTRAS",
+    "zona": "abajo"
+   },
+   {
+    "desde": 50.5,
+    "hasta": 50.5,
+    "texto": "GRITABAN",
+    "zona": "abajo"
+   },
+   {
+    "desde": 51.0,
+    "hasta": 51.0,
+    "texto": "APRETARA",
+    "zona": "abajo"
+   },
+   {
+    "desde": 51.5,
+    "hasta": 51.5,
+    "texto": "LAS",
+    "zona": "abajo"
+   },
+   {
+    "desde": 52.0,
+    "hasta": 52.0,
+    "texto": "NASALES",
+    "zona": "abajo"
+   },
+   {
+    "desde": 53.0,
+    "hasta": 53.0,
+    "texto": "TIRé",
+    "zona": "abajo"
+   },
+   {
+    "desde": 54.0,
+    "hasta": 54.0,
+    "texto": "NASALES",
+    "zona": "abajo"
+   },
+   {
+    "desde": 54.5,
+    "hasta": 54.5,
+    "texto": "CONSIGUIENDO",
+    "zona": "abajo"
+   },
+   {
+    "desde": 55.0,
+    "hasta": 55.0,
+    "texto": "PEZ",
+    "zona": "abajo"
+   },
+   {
+    "desde": 55.5,
+    "hasta": 55.5,
+    "texto": "DESORIENTARA",
+    "zona": "abajo"
+   },
+   {
+    "desde": 56.5,
+    "hasta": 56.5,
+    "texto": "FINALMENTE",
+    "zona": "abajo"
+   },
+   {
+    "desde": 57.0,
+    "hasta": 57.0,
+    "texto": "SOLTARA",
+    "zona": "abajo"
+   },
+   {
+    "desde": 58.0,
+    "hasta": 58.0,
+    "texto": "COMPLETAMENTE",
+    "zona": "abajo"
+   },
+   {
+    "desde": 58.5,
+    "hasta": 58.5,
+    "texto": "ATERRORIZADA",
+    "zona": "abajo"
+   },
+   {
+    "desde": 59.0,
+    "hasta": 59.0,
+    "texto": "NADe",
+    "zona": "abajo"
+   },
+   {
+    "desde": 59.5,
+    "hasta": 59.5,
+    "texto": "RaPIDAMENTE",
+    "zona": "abajo"
+   },
+   {
+    "desde": 60.0,
+    "hasta": 60.0,
+    "texto": "LA",
+    "zona": "abajo"
+   },
+   {
+    "desde": 60.5,
+    "hasta": 60.5,
+    "texto": "SUPERFICIE",
+    "zona": "abajo"
+   },
+   {
+    "desde": 61.0,
+    "hasta": 61.0,
+    "texto": "DI",
+    "zona": "abajo"
+   },
+   {
+    "desde": 61.5,
+    "hasta": 61.5,
+    "texto": "TERMINADA",
+    "zona": "abajo"
+   },
+   {
+    "desde": 62.0,
+    "hasta": 62.0,
+    "texto": "ACTUACION",
+    "zona": "abajo"
+   },
+   {
+    "desde": 62.5,
+    "hasta": 62.5,
+    "texto": "AUNQUE",
+    "zona": "abajo"
+   },
+   {
+    "desde": 63.0,
+    "hasta": 63.0,
+    "texto": "LOCURA",
+    "zona": "abajo"
+   },
+   {
+    "desde": 64.0,
+    "hasta": 64.0,
+    "texto": "HISTORIAS",
+    "zona": "abajo"
+   },
+   {
+    "desde": 64.5,
+    "hasta": 64.5,
+    "texto": "INSPIRADAS",
+    "zona": "abajo"
+   },
+   {
+    "desde": 65.0,
+    "hasta": 65.0,
+    "texto": "EN",
+    "zona": "abajo"
+   },
+   {
+    "desde": 65.5,
+    "hasta": 65.5,
+    "texto": "SUCESOS",
+    "zona": "abajo"
+   },
+   {
+    "desde": 66.0,
+    "hasta": 66.0,
+    "texto": "REALES",
+    "zona": "abajo"
+   },
+   {
+    "desde": 66.5,
+    "hasta": 66.5,
+    "texto": "NO",
+    "zona": "abajo"
+   },
+   {
+    "desde": 67.0,
+    "hasta": 67.0,
+    "texto": "CREES",
+    "zona": "abajo"
+   },
+   {
+    "desde": 67.5,
+    "hasta": 67.5,
+    "texto": "FISH",
+    "zona": "abajo"
+   },
+   {
+    "desde": 68.0,
+    "hasta": 68.0,
+    "texto": "Fish Bi / BITES",
+    "zona": "centro"
+   },
+   {
+    "desde": 68.5,
+    "hasta": 68.5,
+    "texto": "FishBitesMermaid / MERMAID",
+    "zona": "centro"
+   },
+   {
+    "desde": 69.0,
+    "hasta": 69.0,
+    "texto": "FishBitesMermaid / ADIOS",
+    "zona": "centro"
+   },
+   {
+    "desde": 70.0,
+    "hasta": 70.0,
+    "texto": "AK",
+    "zona": "centro"
+   }
+  ],
+  "primer_texto_s": 0.0,
+  "texto_gancho": "TAN | COMO | DISFRACe | SIRENA | SALTé | ACUARIO",
+  "palabras_texto_gancho": 6,
+  "pct_tiempo_con_texto": 89,
+  "habla": {
+   "hay_voz": true,
+   "primera_palabra_s": 0.0,
+   "palabras": 225,
+   "palabras_por_seg": 3.21,
+   "palabras_por_seg_hablando": 3.51,
+   "palabras_primeros_3s": 12,
+   "frase_primeros_3s": "Tan pronto como me disfrazé de sirena y salté al acuario para"
+  },
+  "volumen": {
+   "integrado_lufs": -11.1,
+   "por_segundo": [
+    -43.7,
+    -11.7,
+    -11.1,
+    -11.7,
+    -11.4,
+    -10.6,
+    -10.9,
+    -11.6,
+    -11.7,
+    -11.5,
+    -10.4,
+    -9.7,
+    -12.2,
+    -10.8,
+    -11.1,
+    -10.0,
+    -10.5,
+    -12.5,
+    -11.8,
+    -11.4,
+    -10.9,
+    -12.5,
+    -10.2,
+    -11.1,
+    -10.8,
+    -11.3,
+    -13.1,
+    -11.1,
+    -11.4,
+    -11.0,
+    -11.0,
+    -11.2,
+    -10.9,
+    -10.8,
+    -10.7,
+    -9.6,
+    -10.9,
+    -10.4,
+    -11.4,
+    -11.6,
+    -11.9,
+    -12.0,
+    -11.2,
+    -11.1,
+    -11.4,
+    -10.2,
+    -11.4,
+    -11.0,
+    -11.9,
+    -10.8,
+    -12.4,
+    -11.3,
+    -12.8,
+    -10.3,
+    -12.1,
+    -11.6,
+    -11.3,
+    -12.1,
+    -11.0,
+    -10.3,
+    -12.1,
+    -11.4,
+    -12.8,
+    -11.3,
+    -10.8,
+    -10.6,
+    -11.7,
+    -12.3,
+    -10.7,
+    -12.8,
+    -32.8
+   ],
+   "silencios": []
+  }
+ },
+ "m": {
+  "vistas": 2700000,
+  "likes": 132100,
+  "coment": 270,
+  "compart": 2313,
+  "guard": 8660
+ },
+ "audio": {
+  "url": "https://vm.tiktok.com/YG77wmY9w/",
+  "idioma": "es",
+  "modelo": "small",
+  "texto": "Tan pronto como me disfrazé de sirena y salté al acuario para actuar frente a cientos de personas en un centro comercial. Comencé a quedarme sin aire, pero cuando intenté regresar a la superficie, mi cola de sirena quedó atrapada en una roca artificial. Intenté liberarme desesperadamente, pero por más que nadaba, no conseguía moverme. Mientras tanto, la gente observaba aterrorizada y grababa todo con sus teléfonos. Cuando sentí que ya no podía aguantar más, conseguí quitarme la cola de sirena y nadé rápidamente hacia la superficie. Sí, esto realmente sucedió. Solo busca sirena atrapada en un acuario. Pero al día siguiente, yo estaba actuando como sirena y saludando al público. Cuando un enorme pez de dos metros de largo comenzó a nadar cerca de mí. De repente, abrió su gigantesca boca y atrapó mi cabeza por completo. Comencé a golpearlo desesperadamente para que me soltara, pero era demasiado grande. La gente comenzó a gritar y golpear el cristal del acuario, intentando distraer al animal, mientras me gritaban que le apretara las fosas nasales. Así que tiré de una de sus fosas nasales, consiguiendo que el pez se desorientara. Y finalmente me soltara, completamente aterrorizada. Nadé rápidamente hacia la superficie y di por terminada mi actuación, aunque parezca una locura. Ambas historias están inspiradas en sucesos reales. Si no nos crees, busca Fishbites Mermaid. ¡Adiós!",
+  "segmentos": [
+   {
+    "inicio": 0.0,
+    "fin": 5.8,
+    "texto": "Tan pronto como me disfrazé de sirena y salté al acuario para actuar frente a cientos de personas en un centro comercial."
+   },
+   {
+    "inicio": 6.0,
+    "fin": 12.4,
+    "texto": "Comencé a quedarme sin aire, pero cuando intenté regresar a la superficie, mi cola de sirena quedó atrapada en una roca artificial."
+   },
+   {
+    "inicio": 12.6,
+    "fin": 16.8,
+    "texto": "Intenté liberarme desesperadamente, pero por más que nadaba, no conseguía moverme."
+   },
+   {
+    "inicio": 17.0,
+    "fin": 21.1,
+    "texto": "Mientras tanto, la gente observaba aterrorizada y grababa todo con sus teléfonos."
+   },
+   {
+    "inicio": 21.2,
+    "fin": 26.8,
+    "texto": "Cuando sentí que ya no podía aguantar más, conseguí quitarme la cola de sirena y nadé rápidamente hacia la superficie."
+   },
+   {
+    "inicio": 26.8,
+    "fin": 30.8,
+    "texto": "Sí, esto realmente sucedió. Solo busca sirena atrapada en un acuario."
+   },
+   {
+    "inicio": 31.1,
+    "fin": 34.8,
+    "texto": "Pero al día siguiente, yo estaba actuando como sirena y saludando al público."
+   },
+   {
+    "inicio": 35.1,
+    "fin": 38.2,
+    "texto": "Cuando un enorme pez de dos metros de largo comenzó a nadar cerca de mí."
+   },
+   {
+    "inicio": 38.3,
+    "fin": 41.8,
+    "texto": "De repente, abrió su gigantesca boca y atrapó mi cabeza por completo."
+   },
+   {
+    "inicio": 42.0,
+    "fin": 45.9,
+    "texto": "Comencé a golpearlo desesperadamente para que me soltara, pero era demasiado grande."
+   },
+   {
+    "inicio": 46.1,
+    "fin": 50.0,
+    "texto": "La gente comenzó a gritar y golpear el cristal del acuario, intentando distraer al animal,"
+   },
+   {
+    "inicio": 50.2,
+    "fin": 52.4,
+    "texto": "mientras me gritaban que le apretara las fosas nasales."
+   },
+   {
+    "inicio": 52.5,
+    "fin": 56.1,
+    "texto": "Así que tiré de una de sus fosas nasales, consiguiendo que el pez se desorientara."
+   },
+   {
+    "inicio": 56.1,
+    "fin": 58.9,
+    "texto": "Y finalmente me soltara, completamente aterrorizada."
+   },
+   {
+    "inicio": 59.1,
+    "fin": 63.5,
+    "texto": "Nadé rápidamente hacia la superficie y di por terminada mi actuación, aunque parezca una locura."
+   },
+   {
+    "inicio": 63.7,
+    "fin": 66.2,
+    "texto": "Ambas historias están inspiradas en sucesos reales."
+   },
+   {
+    "inicio": 66.4,
+    "fin": 68.7,
+    "texto": "Si no nos crees, busca Fishbites Mermaid."
+   },
+   {
+    "inicio": 69.0,
+    "fin": 69.5,
+    "texto": "¡Adiós!"
+   }
+  ],
+  "descripcion": "Unas sirenas lucha por escapar de dos trampas inesperadas. #Sirenas #HistoriasAnimadas #HistoriasSorprendentes #AnimaciónIA #VideosVirales",
+  "musica": "sonido original – Delirio.exe"
+ }
+}

@@ -1,0 +1,1565 @@
+{
+ "id": "vmy4pvrv812",
+ "url": "https://vm.tiktok.com/YG77wm2kx/",
+ "tiktok_id": "7615377189063675156",
+ "titulo": "¿Por qué tu perro te lame la cara? La ciencia lo explica ¿Pensabas que era solo un beso? La ciencia descubrió que cada lamido esconde cuatro razones c",
+ "cuenta": "@ciencia.de.estar.bien",
+ "duracion": 136.0,
+ "ancho": 1080,
+ "alto": 1920,
+ "frames": 456,
+ "paso": 0.3,
+ "hojas": [
+  {
+   "file": "hoja-01.jpg",
+   "desde": 0.0,
+   "hasta": 4.5
+  },
+  {
+   "file": "hoja-02.jpg",
+   "desde": 4.8,
+   "hasta": 9.3
+  },
+  {
+   "file": "hoja-03.jpg",
+   "desde": 9.6,
+   "hasta": 14.1
+  },
+  {
+   "file": "hoja-04.jpg",
+   "desde": 14.4,
+   "hasta": 18.9
+  },
+  {
+   "file": "hoja-05.jpg",
+   "desde": 19.2,
+   "hasta": 23.7
+  },
+  {
+   "file": "hoja-06.jpg",
+   "desde": 24.0,
+   "hasta": 28.5
+  },
+  {
+   "file": "hoja-07.jpg",
+   "desde": 28.8,
+   "hasta": 33.3
+  },
+  {
+   "file": "hoja-08.jpg",
+   "desde": 33.6,
+   "hasta": 38.1
+  },
+  {
+   "file": "hoja-09.jpg",
+   "desde": 38.4,
+   "hasta": 42.9
+  },
+  {
+   "file": "hoja-10.jpg",
+   "desde": 43.2,
+   "hasta": 47.7
+  },
+  {
+   "file": "hoja-11.jpg",
+   "desde": 48.0,
+   "hasta": 52.5
+  },
+  {
+   "file": "hoja-12.jpg",
+   "desde": 52.8,
+   "hasta": 57.3
+  },
+  {
+   "file": "hoja-13.jpg",
+   "desde": 57.6,
+   "hasta": 62.1
+  },
+  {
+   "file": "hoja-14.jpg",
+   "desde": 62.4,
+   "hasta": 66.9
+  },
+  {
+   "file": "hoja-15.jpg",
+   "desde": 67.2,
+   "hasta": 71.7
+  },
+  {
+   "file": "hoja-16.jpg",
+   "desde": 72.0,
+   "hasta": 76.5
+  },
+  {
+   "file": "hoja-17.jpg",
+   "desde": 76.8,
+   "hasta": 81.3
+  },
+  {
+   "file": "hoja-18.jpg",
+   "desde": 81.6,
+   "hasta": 86.1
+  },
+  {
+   "file": "hoja-19.jpg",
+   "desde": 86.4,
+   "hasta": 90.9
+  },
+  {
+   "file": "hoja-20.jpg",
+   "desde": 91.2,
+   "hasta": 95.7
+  },
+  {
+   "file": "hoja-21.jpg",
+   "desde": 96.0,
+   "hasta": 100.5
+  },
+  {
+   "file": "hoja-22.jpg",
+   "desde": 100.8,
+   "hasta": 105.3
+  },
+  {
+   "file": "hoja-23.jpg",
+   "desde": 105.6,
+   "hasta": 110.1
+  },
+  {
+   "file": "hoja-24.jpg",
+   "desde": 110.4,
+   "hasta": 114.9
+  },
+  {
+   "file": "hoja-25.jpg",
+   "desde": 115.2,
+   "hasta": 119.7
+  },
+  {
+   "file": "hoja-26.jpg",
+   "desde": 120.0,
+   "hasta": 124.5
+  },
+  {
+   "file": "hoja-27.jpg",
+   "desde": 124.8,
+   "hasta": 129.3
+  },
+  {
+   "file": "hoja-28.jpg",
+   "desde": 129.6,
+   "hasta": 134.1
+  },
+  {
+   "file": "hoja-29.jpg",
+   "desde": 134.4,
+   "hasta": 136.5
+  }
+ ],
+ "portada": "portada.jpg",
+ "medidas": {
+  "cortes": [
+   5.0,
+   15.6,
+   19.63,
+   20.2,
+   23.0,
+   23.33,
+   25.7,
+   37.83,
+   43.9,
+   49.97,
+   55.6,
+   61.67,
+   64.83,
+   70.9,
+   76.97,
+   83.03,
+   89.1,
+   95.17,
+   98.97,
+   105.03,
+   111.1,
+   117.17,
+   123.23,
+   129.3,
+   135.37
+  ],
+  "n_cortes": 25,
+  "primer_corte_s": 5.0,
+  "cortes_por_10s": 1.84,
+  "plano_medio_s": 5.23,
+  "plano_mas_largo_s": 12.13,
+  "texto_pantalla": [
+   {
+    "desde": 0.0,
+    "hasta": 0.5,
+    "texto": "TU PERRO",
+    "zona": "abajo"
+   },
+   {
+    "desde": 1.0,
+    "hasta": 1.5,
+    "texto": "Te lamE la CaRA",
+    "zona": "abajo"
+   },
+   {
+    "desde": 2.0,
+    "hasta": 2.0,
+    "texto": "Y SIEMPRE",
+    "zona": "abajo"
+   },
+   {
+    "desde": 2.5,
+    "hasta": 2.5,
+    "texto": "PENSASTE QUE",
+    "zona": "abajo"
+   },
+   {
+    "desde": 3.0,
+    "hasta": 4.0,
+    "texto": "ERA SOLO UN BESO",
+    "zona": "abajo"
+   },
+   {
+    "desde": 5.0,
+    "hasta": 5.0,
+    "texto": "LO QUE",
+    "zona": "abajo"
+   },
+   {
+    "desde": 5.5,
+    "hasta": 5.5,
+    "texto": "REALMENTE",
+    "zona": "abajo"
+   },
+   {
+    "desde": 6.0,
+    "hasta": 6.5,
+    "texto": "EST HACIENDO",
+    "zona": "abajo"
+   },
+   {
+    "desde": 7.0,
+    "hasta": 7.0,
+    "texto": "ES MUCHO MaS",
+    "zona": "abajo"
+   },
+   {
+    "desde": 7.5,
+    "hasta": 8.0,
+    "texto": "EXTRAORDINARIO",
+    "zona": "abajo"
+   },
+   {
+    "desde": 8.5,
+    "hasta": 10.0,
+    "texto": "QUE ESO QUéDATE",
+    "zona": "abajo"
+   },
+   {
+    "desde": 11.0,
+    "hasta": 11.0,
+    "texto": "DESPUeSDE ESTO",
+    "zona": "abajo"
+   },
+   {
+    "desde": 11.5,
+    "hasta": 11.5,
+    "texto": "DESPUeS DE ESTO",
+    "zona": "abajo"
+   },
+   {
+    "desde": 12.0,
+    "hasta": 12.0,
+    "texto": "DESPUESDE ESTO",
+    "zona": "abajo"
+   },
+   {
+    "desde": 12.5,
+    "hasta": 12.5,
+    "texto": "NUNCA MaS",
+    "zona": "abajo"
+   },
+   {
+    "desde": 13.0,
+    "hasta": 13.0,
+    "texto": "VAS A VER",
+    "zona": "abajo"
+   },
+   {
+    "desde": 13.5,
+    "hasta": 14.0,
+    "texto": "ESE MOMENTO",
+    "zona": "abajo"
+   },
+   {
+    "desde": 14.5,
+    "hasta": 14.5,
+    "texto": "IGUAL",
+    "zona": "abajo"
+   },
+   {
+    "desde": 15.5,
+    "hasta": 16.0,
+    "texto": "TU PERRO NO",
+    "zona": "abajo"
+   },
+   {
+    "desde": 16.5,
+    "hasta": 17.5,
+    "texto": "TE ESTa BESANDO",
+    "zona": "abajo"
+   },
+   {
+    "desde": 18.0,
+    "hasta": 18.5,
+    "texto": "TE EST LEYENDO",
+    "zona": "abajo"
+   },
+   {
+    "desde": 19.5,
+    "hasta": 19.5,
+    "texto": "STRESOLLETR:SO",
+    "zona": "arriba"
+   },
+   {
+    "desde": 20.0,
+    "hasta": 20.0,
+    "texto": "SU LENGUA TIENE",
+    "zona": "abajo"
+   },
+   {
+    "desde": 20.5,
+    "hasta": 21.0,
+    "texto": "RECEPTORES",
+    "zona": "abajo"
+   },
+   {
+    "desde": 21.5,
+    "hasta": 21.5,
+    "texto": "QUiMICOS",
+    "zona": "abajo"
+   },
+   {
+    "desde": 22.0,
+    "hasta": 22.5,
+    "texto": "TAN PRECISOS",
+    "zona": "abajo"
+   },
+   {
+    "desde": 23.0,
+    "hasta": 23.0,
+    "texto": "QuE En un SOLo",
+    "zona": "abajo"
+   },
+   {
+    "desde": 23.5,
+    "hasta": 23.5,
+    "texto": "LAMIDODETECTA",
+    "zona": "abajo"
+   },
+   {
+    "desde": 24.0,
+    "hasta": 24.0,
+    "texto": "ESSOLL / LAMIDO DETECTA",
+    "zona": "centro"
+   },
+   {
+    "desde": 24.5,
+    "hasta": 24.5,
+    "texto": "STRES SOL LEVEL:80 / TU NIVEL",
+    "zona": "centro"
+   },
+   {
+    "desde": 25.0,
+    "hasta": 25.0,
+    "texto": "STRES SOLLEVEL:80 / DE ESTReS",
+    "zona": "centro"
+   },
+   {
+    "desde": 25.5,
+    "hasta": 25.5,
+    "texto": "STRESS / HEALTH / NUTRITION FAYS / onoro / DE ESTReS",
+    "zona": "arriba"
+   },
+   {
+    "desde": 26.0,
+    "hasta": 26.0,
+    "texto": "EM EMVTOOIN / TU ESTADO",
+    "zona": "centro"
+   },
+   {
+    "desde": 26.5,
+    "hasta": 26.5,
+    "texto": "ENVTOON / TU ESTADO",
+    "zona": "centro"
+   },
+   {
+    "desde": 27.0,
+    "hasta": 27.0,
+    "texto": "340 / 2man / awlum / CTA / DE SALUD",
+    "zona": "centro"
+   },
+   {
+    "desde": 27.5,
+    "hasta": 27.5,
+    "texto": "190 HEAET GUTEUD / feawalo / LO QUE COMISTE",
+    "zona": "centro"
+   },
+   {
+    "desde": 28.0,
+    "hasta": 28.0,
+    "texto": "HEANTPATEUP / 4019 Pratrooinn / nr oin / LO QUE COMISTE",
+    "zona": "arriba"
+   },
+   {
+    "desde": 28.5,
+    "hasta": 28.5,
+    "texto": "HEARTRATEUP / Fouviantnn / Rony cawnndire / etncuino / Rnal oondion / gn Oarin / Aamon Poso / YCOmO",
+    "zona": "arriba"
+   },
+   {
+    "desde": 29.0,
+    "hasta": 29.0,
+    "texto": "1908 HEART RATEUP / Foumnntrun / Moy cotevndira / inumenno / onucytaoo / Patrroony / Chemaw / TE SIENTES",
+    "zona": "arriba"
+   },
+   {
+    "desde": 29.5,
+    "hasta": 30.0,
+    "texto": "EMOCIONALMENTE",
+    "zona": "abajo"
+   },
+   {
+    "desde": 31.0,
+    "hasta": 31.0,
+    "texto": "TODO",
+    "zona": "abajo"
+   },
+   {
+    "desde": 31.5,
+    "hasta": 32.0,
+    "texto": "EN UN SEGUNDO",
+    "zona": "abajo"
+   },
+   {
+    "desde": 33.5,
+    "hasta": 33.5,
+    "texto": "ESO ES SOLO",
+    "zona": "abajo"
+   },
+   {
+    "desde": 34.0,
+    "hasta": 34.0,
+    "texto": "12 / LA PRImERA RaZO",
+    "zona": "centro"
+   },
+   {
+    "desde": 34.5,
+    "hasta": 34.5,
+    "texto": "LA PRIMERA RAZO",
+    "zona": "abajo"
+   },
+   {
+    "desde": 35.5,
+    "hasta": 35.5,
+    "texto": "PORQUE",
+    "zona": "abajo"
+   },
+   {
+    "desde": 36.0,
+    "hasta": 36.0,
+    "texto": "LOS PERROS / LAMEN",
+    "zona": "abajo"
+   },
+   {
+    "desde": 36.5,
+    "hasta": 36.5,
+    "texto": "12. / POR AL MENOS",
+    "zona": "centro"
+   },
+   {
+    "desde": 37.0,
+    "hasta": 37.0,
+    "texto": "POR AL MENOS",
+    "zona": "abajo"
+   },
+   {
+    "desde": 37.5,
+    "hasta": 37.5,
+    "texto": "12 / CUATRO RAZONES",
+    "zona": "centro"
+   },
+   {
+    "desde": 38.0,
+    "hasta": 38.5,
+    "texto": "DISTINTAS",
+    "zona": "abajo"
+   },
+   {
+    "desde": 39.0,
+    "hasta": 39.0,
+    "texto": "Y CADA UNA DICE",
+    "zona": "abajo"
+   },
+   {
+    "desde": 39.5,
+    "hasta": 39.5,
+    "texto": "YCADA UNA DICE",
+    "zona": "abajo"
+   },
+   {
+    "desde": 40.0,
+    "hasta": 40.5,
+    "texto": "ALGO DIFERENTE",
+    "zona": "abajo"
+   },
+   {
+    "desde": 41.0,
+    "hasta": 41.0,
+    "texto": "SOBRE",
+    "zona": "abajo"
+   },
+   {
+    "desde": 41.5,
+    "hasta": 41.5,
+    "texto": "LO QUE SIENTE",
+    "zona": "abajo"
+   },
+   {
+    "desde": 42.0,
+    "hasta": 42.0,
+    "texto": "EN ESE MOMENTO",
+    "zona": "abajo"
+   },
+   {
+    "desde": 42.5,
+    "hasta": 42.5,
+    "texto": "ENLESE MOMENTO",
+    "zona": "abajo"
+   },
+   {
+    "desde": 44.0,
+    "hasta": 44.5,
+    "texto": "LA PrImERa RaZo",
+    "zona": "abajo"
+   },
+   {
+    "desde": 45.0,
+    "hasta": 45.5,
+    "texto": "ES COMUNICACION",
+    "zona": "abajo"
+   },
+   {
+    "desde": 46.0,
+    "hasta": 46.5,
+    "texto": "ANCESTRAL",
+    "zona": "abajo"
+   },
+   {
+    "desde": 47.0,
+    "hasta": 47.5,
+    "texto": "LOS CACHORROS",
+    "zona": "abajo"
+   },
+   {
+    "desde": 48.0,
+    "hasta": 48.0,
+    "texto": "LAMENLA BOCA",
+    "zona": "abajo"
+   },
+   {
+    "desde": 48.5,
+    "hasta": 48.5,
+    "texto": "DE SUMADRE",
+    "zona": "abajo"
+   },
+   {
+    "desde": 49.0,
+    "hasta": 49.0,
+    "texto": "DE SU MADRE",
+    "zona": "abajo"
+   },
+   {
+    "desde": 49.5,
+    "hasta": 49.5,
+    "texto": "PaRA PEDIRlE",
+    "zona": "abajo"
+   },
+   {
+    "desde": 50.0,
+    "hasta": 50.0,
+    "texto": "COMIDA",
+    "zona": "abajo"
+   },
+   {
+    "desde": 51.0,
+    "hasta": 51.5,
+    "texto": "ESE MISMO GESTO",
+    "zona": "abajo"
+   },
+   {
+    "desde": 52.0,
+    "hasta": 52.0,
+    "texto": "SOBREVIVIO",
+    "zona": "abajo"
+   },
+   {
+    "desde": 53.0,
+    "hasta": 53.0,
+    "texto": "QUINCE MIL",
+    "zona": "abajo"
+   },
+   {
+    "desde": 54.0,
+    "hasta": 55.0,
+    "texto": "DE EVOLUCION",
+    "zona": "abajo"
+   },
+   {
+    "desde": 55.5,
+    "hasta": 55.5,
+    "texto": "CUANDO TU PERRO",
+    "zona": "abajo"
+   },
+   {
+    "desde": 56.0,
+    "hasta": 56.5,
+    "texto": "TE LAME LA CARA",
+    "zona": "abajo"
+   },
+   {
+    "desde": 57.0,
+    "hasta": 57.5,
+    "texto": "EST TRATANDO",
+    "zona": "abajo"
+   },
+   {
+    "desde": 58.0,
+    "hasta": 58.0,
+    "texto": "EXACTAMENTE",
+    "zona": "abajo"
+   },
+   {
+    "desde": 58.5,
+    "hasta": 59.0,
+    "texto": "COMO TRATARIA",
+    "zona": "abajo"
+   },
+   {
+    "desde": 59.5,
+    "hasta": 59.5,
+    "texto": "A SU FIGURA",
+    "zona": "abajo"
+   },
+   {
+    "desde": 60.0,
+    "hasta": 60.0,
+    "texto": "MaSIMPORTANTE",
+    "zona": "abajo"
+   },
+   {
+    "desde": 60.5,
+    "hasta": 61.0,
+    "texto": "MaS IMPORTANTE",
+    "zona": "abajo"
+   },
+   {
+    "desde": 62.0,
+    "hasta": 62.5,
+    "texto": "LA SEGUNdA RaZo",
+    "zona": "abajo"
+   },
+   {
+    "desde": 63.0,
+    "hasta": 63.5,
+    "texto": "ES RECOLECCION",
+    "zona": "abajo"
+   },
+   {
+    "desde": 64.0,
+    "hasta": 64.5,
+    "texto": "DE INFORMACION",
+    "zona": "abajo"
+   },
+   {
+    "desde": 65.5,
+    "hasta": 66.0,
+    "texto": "TU PIEL LIBERA",
+    "zona": "abajo"
+   },
+   {
+    "desde": 66.5,
+    "hasta": 67.0,
+    "texto": "CONSTANTEMENTE",
+    "zona": "abajo"
+   },
+   {
+    "desde": 67.5,
+    "hasta": 68.0,
+    "texto": "MICROPARTiCULAS",
+    "zona": "abajo"
+   },
+   {
+    "desde": 68.5,
+    "hasta": 68.5,
+    "texto": "DE SUDOR",
+    "zona": "abajo"
+   },
+   {
+    "desde": 69.5,
+    "hasta": 69.5,
+    "texto": "HORMONAS",
+    "zona": "abajo"
+   },
+   {
+    "desde": 70.0,
+    "hasta": 70.5,
+    "texto": "CELULAS",
+    "zona": "abajo"
+   },
+   {
+    "desde": 71.5,
+    "hasta": 72.0,
+    "texto": "Para Tu PerrO",
+    "zona": "abajo"
+   },
+   {
+    "desde": 72.5,
+    "hasta": 72.5,
+    "texto": "TU CARA ES",
+    "zona": "abajo"
+   },
+   {
+    "desde": 73.0,
+    "hasta": 73.0,
+    "texto": "LA FUENTE",
+    "zona": "abajo"
+   },
+   {
+    "desde": 73.5,
+    "hasta": 73.5,
+    "texto": "DE INFORMACION",
+    "zona": "abajo"
+   },
+   {
+    "desde": 74.0,
+    "hasta": 74.5,
+    "texto": "MaS COMPLETA",
+    "zona": "abajo"
+   },
+   {
+    "desde": 75.0,
+    "hasta": 75.0,
+    "texto": "DE TU ESTADO",
+    "zona": "abajo"
+   },
+   {
+    "desde": 75.5,
+    "hasta": 76.0,
+    "texto": "ACTUAL",
+    "zona": "abajo"
+   },
+   {
+    "desde": 77.0,
+    "hasta": 77.0,
+    "texto": "CADA LAMIDO",
+    "zona": "abajo"
+   },
+   {
+    "desde": 77.5,
+    "hasta": 77.5,
+    "texto": "UALTRSTITIS / Lriionista / ES UNALECTURA",
+    "zona": "centro"
+   },
+   {
+    "desde": 78.0,
+    "hasta": 78.0,
+    "texto": "US / IL / ES UNA LECTURA",
+    "zona": "centro"
+   },
+   {
+    "desde": 78.5,
+    "hasta": 78.5,
+    "texto": "COMPLETA DE TI",
+    "zona": "abajo"
+   },
+   {
+    "desde": 79.0,
+    "hasta": 79.0,
+    "texto": "EMOTIONALSTATE / COMPLETE / HAPPINESS:LEVELS:HIGH / STRESS:MODERAT / ANXIETY: / COMPLETADE TI",
+    "zona": "centro"
+   },
+   {
+    "desde": 79.5,
+    "hasta": 79.5,
+    "texto": "STRESS CORTISOL / READINS / COMPLETE / CORTISOLLEVELS:[NUMERICALVALLE]",
+    "zona": "centro"
+   },
+   {
+    "desde": 80.0,
+    "hasta": 80.0,
+    "texto": "STREYS COFTSOL / READIN / COMPLE / CORTISOLLEVELS:[NUMERICALVALUE] / DECODED WITHPRECISION / STIVESTATTHP",
+    "zona": "centro"
+   },
+   {
+    "desde": 80.5,
+    "hasta": 80.5,
+    "texto": "NUTTRID TA / COMPLE / NUTRITION DAT / STIVES / LA TERCERARAZO",
+    "zona": "centro"
+   },
+   {
+    "desde": 81.0,
+    "hasta": 81.0,
+    "texto": "MPLET / COMPLETE / COMFHEENVE ING / LA TERCERA RAZO",
+    "zona": "centro"
+   },
+   {
+    "desde": 81.5,
+    "hasta": 81.5,
+    "texto": "COMFHEBNVE READING / LEMERYDMANSIUNDERSTOOD / ES REGULACION",
+    "zona": "centro"
+   },
+   {
+    "desde": 82.5,
+    "hasta": 82.5,
+    "texto": "EMOCIONAL",
+    "zona": "abajo"
+   },
+   {
+    "desde": 83.5,
+    "hasta": 83.5,
+    "texto": "EL ACTOIDE LAMER",
+    "zona": "abajo"
+   },
+   {
+    "desde": 84.0,
+    "hasta": 84.0,
+    "texto": "ELACTO DE LAMER",
+    "zona": "abajo"
+   },
+   {
+    "desde": 84.5,
+    "hasta": 85.0,
+    "texto": "LIBERA / OXITOCINA",
+    "zona": "abajo"
+   },
+   {
+    "desde": 86.0,
+    "hasta": 86.0,
+    "texto": "EN EL CEREBRO",
+    "zona": "abajo"
+   },
+   {
+    "desde": 86.5,
+    "hasta": 86.5,
+    "texto": "DEL PERRO",
+    "zona": "abajo"
+   },
+   {
+    "desde": 87.5,
+    "hasta": 88.0,
+    "texto": "LA MISMA / ·HORMONA",
+    "zona": "abajo"
+   },
+   {
+    "desde": 88.5,
+    "hasta": 88.5,
+    "texto": "DEL AMOR",
+    "zona": "abajo"
+   },
+   {
+    "desde": 89.0,
+    "hasta": 89.0,
+    "texto": "QUE SIENTES",
+    "zona": "abajo"
+   },
+   {
+    "desde": 89.5,
+    "hasta": 89.5,
+    "texto": "Tu CUANDO",
+    "zona": "abajo"
+   },
+   {
+    "desde": 90.0,
+    "hasta": 90.5,
+    "texto": "LO ABRAZAS",
+    "zona": "abajo"
+   },
+   {
+    "desde": 91.0,
+    "hasta": 91.0,
+    "texto": "NO SOLO",
+    "zona": "abajo"
+   },
+   {
+    "desde": 91.5,
+    "hasta": 91.5,
+    "texto": "TE ESTa LEYENDO",
+    "zona": "abajo"
+   },
+   {
+    "desde": 92.0,
+    "hasta": 92.0,
+    "texto": "TE EST LEYENDO",
+    "zona": "abajo"
+   },
+   {
+    "desde": 93.0,
+    "hasta": 93.5,
+    "texto": "SE ESTa / CALMANDO",
+    "zona": "abajo"
+   },
+   {
+    "desde": 94.0,
+    "hasta": 94.5,
+    "texto": "CONTIGO",
+    "zona": "abajo"
+   },
+   {
+    "desde": 95.5,
+    "hasta": 95.5,
+    "texto": "Yla cuarta",
+    "zona": "abajo"
+   },
+   {
+    "desde": 96.0,
+    "hasta": 97.0,
+    "texto": "RAzoN eS La maS",
+    "zona": "abajo"
+   },
+   {
+    "desde": 97.5,
+    "hasta": 97.5,
+    "texto": "DEVASTADORA",
+    "zona": "abajo"
+   },
+   {
+    "desde": 98.0,
+    "hasta": 98.5,
+    "texto": "DE TODAS",
+    "zona": "abajo"
+   },
+   {
+    "desde": 99.5,
+    "hasta": 99.5,
+    "texto": "CUANDO TU PERRO",
+    "zona": "abajo"
+   },
+   {
+    "desde": 100.0,
+    "hasta": 100.0,
+    "texto": "TE LAME",
+    "zona": "abajo"
+   },
+   {
+    "desde": 100.5,
+    "hasta": 100.5,
+    "texto": "LAS LaGRIMAS",
+    "zona": "abajo"
+   },
+   {
+    "desde": 101.5,
+    "hasta": 102.0,
+    "texto": "ESPECiFICAMENTE",
+    "zona": "abajo"
+   },
+   {
+    "desde": 102.5,
+    "hasta": 103.0,
+    "texto": "NO LO HACE",
+    "zona": "abajo"
+   },
+   {
+    "desde": 103.5,
+    "hasta": 103.5,
+    "texto": "POR INSTINTO",
+    "zona": "abajo"
+   },
+   {
+    "desde": 105.0,
+    "hasta": 105.0,
+    "texto": "LOS CIENTiFICOS",
+    "zona": "abajo"
+   },
+   {
+    "desde": 105.5,
+    "hasta": 106.0,
+    "texto": "Voluntary / Neural Activation / Confirmed / CONFIRMARON",
+    "zona": "abajo"
+   },
+   {
+    "desde": 106.5,
+    "hasta": 106.5,
+    "texto": "Voluntary / Neural Activation / Confirmed / Que LOS perrOS",
+    "zona": "abajo"
+   },
+   {
+    "desde": 107.0,
+    "hasta": 107.0,
+    "texto": "DeSeeking / Confimmed / Voluntary / Neural Activation / Confirmed / BUSCAN",
+    "zona": "centro"
+   },
+   {
+    "desde": 107.5,
+    "hasta": 107.5,
+    "texto": "Active Seeking / Confirmed / Voluntary / Neural Activation / Confirmed / ACTIVAMENTE",
+    "zona": "centro"
+   },
+   {
+    "desde": 108.0,
+    "hasta": 108.0,
+    "texto": "Active Seeking Conscious / Empathetic / Confirmed Confirmed / ACTIVAMENTE",
+    "zona": "centro"
+   },
+   {
+    "desde": 108.5,
+    "hasta": 108.5,
+    "texto": "Active Seeking Conscious / Confirmed Empathetic / Confirmed / EL SABOR",
+    "zona": "centro"
+   },
+   {
+    "desde": 109.0,
+    "hasta": 109.0,
+    "texto": "Active Seeking Conscious / Confirmed Empathetic / Confirmed / DEL LLANTO",
+    "zona": "centro"
+   },
+   {
+    "desde": 109.5,
+    "hasta": 109.5,
+    "texto": "Active Seeking Conscious / Confirmed Empathetic / Confirmed / HUMANO",
+    "zona": "centro"
+   },
+   {
+    "desde": 110.0,
+    "hasta": 110.0,
+    "texto": "ActiveSeeking Conscious / Confirmed Empathetic / Confirmed / COMO RESPUESTA",
+    "zona": "centro"
+   },
+   {
+    "desde": 110.5,
+    "hasta": 110.5,
+    "texto": "Active Seeking Conscious / Confirmed Empathetic / Confirmed / EMPaTICA",
+    "zona": "centro"
+   },
+   {
+    "desde": 111.0,
+    "hasta": 111.0,
+    "texto": "EMPaTICA",
+    "zona": "abajo"
+   },
+   {
+    "desde": 112.0,
+    "hasta": 112.5,
+    "texto": "NO ES ACCIDENTAL",
+    "zona": "abajo"
+   },
+   {
+    "desde": 113.0,
+    "hasta": 113.0,
+    "texto": "erendel chosy / intcer",
+    "zona": "centro"
+   },
+   {
+    "desde": 113.5,
+    "hasta": 113.5,
+    "texto": "onodce chooo / ES INTENCIONAL",
+    "zona": "centro"
+   },
+   {
+    "desde": 114.0,
+    "hasta": 114.0,
+    "texto": "ES INTENCIONAL",
+    "zona": "abajo"
+   },
+   {
+    "desde": 115.0,
+    "hasta": 115.5,
+    "texto": "ES CONSCIENTE",
+    "zona": "abajo"
+   },
+   {
+    "desde": 116.5,
+    "hasta": 116.5,
+    "texto": "omr / ES AMOR",
+    "zona": "centro"
+   },
+   {
+    "desde": 117.0,
+    "hasta": 117.5,
+    "texto": "EXPRESADO",
+    "zona": "abajo"
+   },
+   {
+    "desde": 118.0,
+    "hasta": 118.0,
+    "texto": "EN EL MNICO",
+    "zona": "abajo"
+   },
+   {
+    "desde": 118.5,
+    "hasta": 118.5,
+    "texto": "IDIOMA",
+    "zona": "abajo"
+   },
+   {
+    "desde": 119.0,
+    "hasta": 119.0,
+    "texto": "QUEITIENE",
+    "zona": "abajo"
+   },
+   {
+    "desde": 119.5,
+    "hasta": 120.0,
+    "texto": "DISPONIBLE",
+    "zona": "abajo"
+   },
+   {
+    "desde": 121.0,
+    "hasta": 121.0,
+    "texto": "LA PrOXIma VeZ",
+    "zona": "abajo"
+   },
+   {
+    "desde": 121.5,
+    "hasta": 121.5,
+    "texto": "QUE TU PERRO",
+    "zona": "abajo"
+   },
+   {
+    "desde": 122.0,
+    "hasta": 122.0,
+    "texto": "TE LAMA",
+    "zona": "abajo"
+   },
+   {
+    "desde": 122.5,
+    "hasta": 123.0,
+    "texto": "LA CARA / RECUERDA",
+    "zona": "abajo"
+   },
+   {
+    "desde": 123.5,
+    "hasta": 124.0,
+    "texto": "ESTO",
+    "zona": "abajo"
+   },
+   {
+    "desde": 124.5,
+    "hasta": 125.0,
+    "texto": "NO ES UN BESO",
+    "zona": "abajo"
+   },
+   {
+    "desde": 126.0,
+    "hasta": 127.0,
+    "texto": "Es la FOrma maS",
+    "zona": "abajo"
+   },
+   {
+    "desde": 127.5,
+    "hasta": 127.5,
+    "texto": "QUE EXISTE",
+    "zona": "abajo"
+   },
+   {
+    "desde": 128.0,
+    "hasta": 128.5,
+    "texto": "DE DECIRTE",
+    "zona": "abajo"
+   },
+   {
+    "desde": 129.0,
+    "hasta": 129.0,
+    "texto": "QUE ESTaS",
+    "zona": "abajo"
+   },
+   {
+    "desde": 129.5,
+    "hasta": 130.0,
+    "texto": "COMPLETAMENTE",
+    "zona": "abajo"
+   },
+   {
+    "desde": 130.5,
+    "hasta": 131.0,
+    "texto": "A SALVO CON éL",
+    "zona": "abajo"
+   },
+   {
+    "desde": 132.5,
+    "hasta": 133.0,
+    "texto": "SiGUEME PORQUE",
+    "zona": "abajo"
+   },
+   {
+    "desde": 133.5,
+    "hasta": 133.5,
+    "texto": "EL PROXIMO DATO",
+    "zona": "abajo"
+   },
+   {
+    "desde": 134.0,
+    "hasta": 134.5,
+    "texto": "SOBRE TU PERRO",
+    "zona": "abajo"
+   },
+   {
+    "desde": 135.0,
+    "hasta": 135.5,
+    "texto": "Te Va A DEJaR",
+    "zona": "abajo"
+   },
+   {
+    "desde": 136.0,
+    "hasta": 136.5,
+    "texto": "SIN PALABRAS",
+    "zona": "abajo"
+   }
+  ],
+  "primer_texto_s": 0.0,
+  "texto_gancho": "TU PERRO | Te lamE la CaRA | Y SIEMPRE | PENSASTE QUE",
+  "palabras_texto_gancho": 10,
+  "pct_tiempo_con_texto": 88,
+  "habla": {
+   "hay_voz": true,
+   "primera_palabra_s": 0.0,
+   "palabras": 334,
+   "palabras_por_seg": 2.46,
+   "palabras_por_seg_hablando": 3.12,
+   "palabras_primeros_3s": 11,
+   "frase_primeros_3s": "¿Tu perro te lame la cara y siempre pensaste que era"
+  },
+  "volumen": {
+   "integrado_lufs": -15.1,
+   "por_segundo": [
+    -45.3,
+    -17.0,
+    -15.6,
+    -15.3,
+    -26.7,
+    -13.4,
+    -16.3,
+    -15.8,
+    -18.1,
+    -25.6,
+    -21.6,
+    -14.3,
+    -15.2,
+    -16.4,
+    -19.9,
+    -26.1,
+    -15.3,
+    -25.2,
+    -16.3,
+    -29.5,
+    -13.3,
+    -16.3,
+    -15.1,
+    -14.0,
+    -16.5,
+    -15.6,
+    -18.4,
+    -19.4,
+    -14.9,
+    -15.2,
+    -22.5,
+    -19.5,
+    -21.2,
+    -21.0,
+    -14.9,
+    -22.3,
+    -14.8,
+    -14.8,
+    -16.1,
+    -18.4,
+    -16.5,
+    -16.1,
+    -16.6,
+    -31.0,
+    -15.5,
+    -15.6,
+    -18.1,
+    -17.2,
+    -16.3,
+    -16.0,
+    -24.0,
+    -16.4,
+    -16.2,
+    -15.2,
+    -23.6,
+    -18.7,
+    -16.0,
+    -15.5,
+    -15.8,
+    -16.3,
+    -16.2,
+    -27.2,
+    -14.7,
+    -16.4,
+    -17.6,
+    -20.0,
+    -14.3,
+    -15.6,
+    -16.8,
+    -18.9,
+    -19.0,
+    -19.8,
+    -15.6,
+    -16.2,
+    -14.0,
+    -17.1,
+    -29.6,
+    -14.0,
+    -15.2,
+    -22.9,
+    -19.9,
+    -15.3,
+    -15.2,
+    -20.2,
+    -15.4,
+    -13.9,
+    -17.3,
+    -22.2,
+    -14.6,
+    -13.2,
+    -18.7,
+    -15.5,
+    -23.4,
+    -16.4,
+    -19.3,
+    -22.8,
+    -14.7,
+    -13.9,
+    -19.4,
+    -20.3,
+    -13.2,
+    -16.4,
+    -15.7,
+    -15.7,
+    -30.1,
+    -12.7,
+    -14.3,
+    -14.3,
+    -13.9,
+    -14.9,
+    -15.1,
+    -23.5,
+    -15.8,
+    -20.6,
+    -21.3,
+    -14.3,
+    -23.0,
+    -13.5,
+    -12.9,
+    -15.7,
+    -26.5,
+    -13.0,
+    -14.5,
+    -15.0,
+    -23.2,
+    -19.6,
+    -16.0,
+    -14.3,
+    -14.9,
+    -15.8,
+    -14.5,
+    -23.8,
+    -20.2,
+    -16.7,
+    -14.6,
+    -15.5,
+    -16.6
+   ],
+   "silencios": []
+  }
+ },
+ "m": {
+  "vistas": 1500000,
+  "likes": 137400,
+  "coment": 711,
+  "compart": 39500,
+  "guard": 19312
+ },
+ "audio": {
+  "url": "https://vm.tiktok.com/YG77wm2kx/",
+  "idioma": "es",
+  "modelo": "small",
+  "texto": "¿Tu perro te lame la cara y siempre pensaste que era solo un beso? Lo que realmente está haciendo es mucho más extraordinario que eso. Quédate, porque después de esto nunca más vas a ver ese momento igual. Tu perro no te está besando, te está leyendo. Su lengua tiene receptores químicos tan precisos que en un solo lamido detecta tu nivel de estrés, tu estado de salud, lo que comiste y cómo te sientes emocionalmente. Todo, en un segundo. Pero eso es solo la primera razón, porque los perros lamen por al menos cuatro razones distintas y cada una dice algo diferente sobre lo que siente en ese momento. La primera razón es comunicación ancestral. Los cachorros lamen la boca de su madre para pedirle comida. Ese mismo gesto sobrevivió 15.000 años de evolución. Cuando tu perro te lame la cara, te está tratando exactamente como trataría a su figura más importante. La segunda razón es recolección de información. Tu piel libera constantemente micropartículas de sudor, hormonas y células. Para tu perro, tu cara es la fuente de información más completa de tu estado actual. Cada lamido es una lectura completa de ti. La tercera razón es regulación emocional. El acto del amér libera oxitocina en el cerebro del perro, la misma hormona del amor que sientes tú cuando lo abrazas. No solo te está leyendo, se está calmando contigo. Y la cuarta razón es la más devastadora de todas. Cuando tu perro te lame las lágrimas, específicamente no lo hace por instinto. Los científicos confirmaron que los perros buscan activamente el sabor del llanto humano como respuesta empática. No es accidental, es intencional, es consciente, es amor expresado en el único idioma que tiene disponible. La próxima vez que tu perro te llama la cara, recuerda esto, no es un beso. Es la forma más honesta que existe de decirte que estás completamente a salvo con él. Sígueme, porque el próximo dato sobre tu perro te va a dejar sin palabras.",
+  "segmentos": [
+   {
+    "inicio": 0.0,
+    "fin": 4.1,
+    "texto": "¿Tu perro te lame la cara y siempre pensaste que era solo un beso?"
+   },
+   {
+    "inicio": 4.9,
+    "fin": 8.9,
+    "texto": "Lo que realmente está haciendo es mucho más extraordinario que eso."
+   },
+   {
+    "inicio": 9.7,
+    "fin": 14.5,
+    "texto": "Quédate, porque después de esto nunca más vas a ver ese momento igual."
+   },
+   {
+    "inicio": 15.4,
+    "fin": 18.7,
+    "texto": "Tu perro no te está besando, te está leyendo."
+   },
+   {
+    "inicio": 19.7,
+    "fin": 22.7,
+    "texto": "Su lengua tiene receptores químicos tan precisos"
+   },
+   {
+    "inicio": 22.7,
+    "fin": 27.1,
+    "texto": "que en un solo lamido detecta tu nivel de estrés, tu estado de salud,"
+   },
+   {
+    "inicio": 27.1,
+    "fin": 30.3,
+    "texto": "lo que comiste y cómo te sientes emocionalmente."
+   },
+   {
+    "inicio": 30.7,
+    "fin": 32.3,
+    "texto": "Todo, en un segundo."
+   },
+   {
+    "inicio": 33.2,
+    "fin": 34.9,
+    "texto": "Pero eso es solo la primera razón,"
+   },
+   {
+    "inicio": 35.4,
+    "fin": 38.8,
+    "texto": "porque los perros lamen por al menos cuatro razones distintas"
+   },
+   {
+    "inicio": 38.8,
+    "fin": 42.8,
+    "texto": "y cada una dice algo diferente sobre lo que siente en ese momento."
+   },
+   {
+    "inicio": 44.0,
+    "fin": 46.4,
+    "texto": "La primera razón es comunicación ancestral."
+   },
+   {
+    "inicio": 47.1,
+    "fin": 50.2,
+    "texto": "Los cachorros lamen la boca de su madre para pedirle comida."
+   },
+   {
+    "inicio": 51.0,
+    "fin": 54.2,
+    "texto": "Ese mismo gesto sobrevivió 15.000 años de evolución."
+   },
+   {
+    "inicio": 54.9,
+    "fin": 56.5,
+    "texto": "Cuando tu perro te lame la cara,"
+   },
+   {
+    "inicio": 56.8,
+    "fin": 60.8,
+    "texto": "te está tratando exactamente como trataría a su figura más importante."
+   },
+   {
+    "inicio": 61.9,
+    "fin": 64.3,
+    "texto": "La segunda razón es recolección de información."
+   },
+   {
+    "inicio": 65.5,
+    "fin": 70.3,
+    "texto": "Tu piel libera constantemente micropartículas de sudor, hormonas y células."
+   },
+   {
+    "inicio": 71.4,
+    "fin": 75.9,
+    "texto": "Para tu perro, tu cara es la fuente de información más completa de tu estado actual."
+   },
+   {
+    "inicio": 76.7,
+    "fin": 79.3,
+    "texto": "Cada lamido es una lectura completa de ti."
+   },
+   {
+    "inicio": 80.1,
+    "fin": 82.6,
+    "texto": "La tercera razón es regulación emocional."
+   },
+   {
+    "inicio": 83.3,
+    "fin": 86.8,
+    "texto": "El acto del amér libera oxitocina en el cerebro del perro,"
+   },
+   {
+    "inicio": 87.3,
+    "fin": 90.6,
+    "texto": "la misma hormona del amor que sientes tú cuando lo abrazas."
+   },
+   {
+    "inicio": 91.1,
+    "fin": 94.5,
+    "texto": "No solo te está leyendo, se está calmando contigo."
+   },
+   {
+    "inicio": 95.3,
+    "fin": 98.3,
+    "texto": "Y la cuarta razón es la más devastadora de todas."
+   },
+   {
+    "inicio": 99.4,
+    "fin": 101.1,
+    "texto": "Cuando tu perro te lame las lágrimas,"
+   },
+   {
+    "inicio": 101.7,
+    "fin": 103.9,
+    "texto": "específicamente no lo hace por instinto."
+   },
+   {
+    "inicio": 104.7,
+    "fin": 106.9,
+    "texto": "Los científicos confirmaron que los perros"
+   },
+   {
+    "inicio": 106.9,
+    "fin": 111.1,
+    "texto": "buscan activamente el sabor del llanto humano como respuesta empática."
+   },
+   {
+    "inicio": 111.8,
+    "fin": 115.8,
+    "texto": "No es accidental, es intencional, es consciente,"
+   },
+   {
+    "inicio": 116.5,
+    "fin": 119.9,
+    "texto": "es amor expresado en el único idioma que tiene disponible."
+   },
+   {
+    "inicio": 120.7,
+    "fin": 125.4,
+    "texto": "La próxima vez que tu perro te llama la cara, recuerda esto, no es un beso."
+   },
+   {
+    "inicio": 126.0,
+    "fin": 131.2,
+    "texto": "Es la forma más honesta que existe de decirte que estás completamente a salvo con él."
+   },
+   {
+    "inicio": 132.2,
+    "fin": 136.4,
+    "texto": "Sígueme, porque el próximo dato sobre tu perro te va a dejar sin palabras."
+   }
+  ],
+  "descripcion": "¿Por qué tu perro te lame la cara? La ciencia lo explica ¿Pensabas que era solo un beso? La ciencia descubrió que cada lamido esconde cuatro razones completamente distintas, y la última lo cambia todo. No es un beso. Es la forma más honesta que existe de decirte que estás completamente a salvo con él. 🐾  #datoscuriosos#perros #parati #viral",
+  "musica": "sonido original - Lacienciadeestarbien – Lacienciadeestarbien"
+ }
+}

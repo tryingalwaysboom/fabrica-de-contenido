@@ -1,8 +1,8 @@
 # Vídeos estudiados
 
-277 vídeos completos en 12 categorías.
+277 vídeos completos en 13 categorías.
 
-## Datos curiosos (79)
+## Datos curiosos (78)
 
 | Vídeo | Vistas | Com/1K | Guard/1K | Compart/1K | Gancho |
 |---|---|---|---|---|---|
@@ -79,7 +79,6 @@
 | [@lacienciadetras.ia - Por qué tu](Datos%20curiosos/@lacienciadetras.ia%20-%20Por%20qué%20tu/estudio.md) | 861900 | 1.01 | 9.17 | 13.81 | 8 |
 | [@lacienciadetras.ia - Por qué tu (2)](Datos%20curiosos/@lacienciadetras.ia%20-%20Por%20qué%20tu%20%282%29/estudio.md) | 800900 | 1.64 | 7.45 | 10.96 | 8 |
 | [@perrovlogs - Por qué tu (3)](Datos%20curiosos/@perrovlogs%20-%20Por%20qué%20tu%20%283%29/estudio.md) | 774900 | 0.84 | 6.69 | 15.1 | 8 |
-| [@lagumiau.studio - Por Qué Tu](Datos%20curiosos/@lagumiau.studio%20-%20Por%20Qué%20Tu/estudio.md) | 771500 | 1.03 | 7.7 | 14.39 | 8 |
 | [@charly_curioso - Do you know](Datos%20curiosos/@charly_curioso%20-%20Do%20you%20know/estudio.md) | 705900 | 1.1 | 8.04 | 13.3 | 8 |
 | [@ciencia_animal01 - Por qué los](Datos%20curiosos/@ciencia_animal01%20-%20Por%20qué%20los/estudio.md) | 660800 | 0.32 | 7.27 | 12.13 | 8 |
 | [@miguel_ange02 - por que tu (2)](Datos%20curiosos/@miguel_ange02%20-%20por%20que%20tu%20%282%29/estudio.md) | 633600 | 1.16 | 11.7 | 12.64 | 8 |
@@ -338,3 +337,9 @@
 |---|---|---|---|---|---|
 | [@soyundato - Receta animada en](Recetas%20y%20comida/@soyundato%20-%20Receta%20animada%20en/estudio.md) | 3000000 | 0.24 | 48.12 | 15.6 | 8 |
 | [@dateunshortxtra - Por qué no](Recetas%20y%20comida/@dateunshortxtra%20-%20Por%20qué%20no/estudio.md) | 2100000 | 0.93 | 3.05 | 2.86 | 7 |
+
+## Otros (1)
+
+| Vídeo | Vistas | Com/1K | Guard/1K | Compart/1K | Gancho |
+|---|---|---|---|---|---|
+| [@lagumiau.studio - Por Qué Tu](Otros/@lagumiau.studio%20-%20Por%20Qué%20Tu/estudio.md) | 771500 | 1.03 | 7.7 | 14.39 | 8 |

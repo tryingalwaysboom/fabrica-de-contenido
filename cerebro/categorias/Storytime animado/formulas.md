@@ -1,7 +1,7 @@
 # Storytime animado
-_Cerebro de Storytime animado v2 · 21 vídeos · 2026-12-23T00:51:00Z_
+_Cerebro de Storytime animado v3 · 22 vídeos · 2026-12-26T17:30:00Z_
 
-El storytime animado es la categoría del like: 20 de 21 pasan la mediana de likes, con cortes cada 2 s y voz rápida. Lo que separa a los mejores es lo que hay después del like: una carencia universal del protagonista ('todos tienen pareja menos yo') trae compartidos, un CTA dicho en el vídeo con remate trae comentarios, y el caso real contado como tráiler trae guardados. La fábula 'En este pueblo [regla absurda]' da alcance (5,5-12,7 M) y likes, pero casi nunca se comparte (1 de 11).
+El storytime animado es la categoría del like: 21 de 22 pasan la mediana de likes, con cortes cada 2 s y voz rápida. Lo que separa a los mejores es lo que hay después del like: una carencia universal del protagonista ('todos tienen pareja menos yo') trae compartidos, un CTA dicho en el vídeo con remate trae comentarios, y el caso real contado como tráiler trae guardados. La fábula 'En este pueblo [regla absurda]' da alcance (5,5-12,7 M) y likes, pero casi nunca se comparte (1 de 12).
 
 **Frente al general:** Frente a las reglas generales: aquí se corta muchísimo más (mediana de 61 cortes frente a 8, 4,5 cortes por 10 s frente a 0,78, plano medio de 2,1 s frente a 10,8 s, primer corte a los 2,7 s), la voz va a 3,9 palabras/s (frente a 2,9) y el texto del gancho es corto (12 palabras frente a 16), con subtítulos de 1-3 palabras y la palabra clave en color. Los likes por 1.000 vistas son 1,5 veces los de la app (121,6 frente a 79,9) pero los compartidos están por debajo (4,2 frente a 5,8): el like es fácil, el envío hay que ganarlo con identificación.
 
@@ -11,11 +11,11 @@ El storytime animado es la categoría del like: 20 de 21 pasan la mediana de lik
 - **Caso real como tráiler con siembra explícita** (fuerza 8/10): 1) 0-15 s: '¿Sabías que…?' con el desenlace imposible y su cifra en contador ('3.000 metros', '40 balas · 5 le dieron'), 2-4 preguntas abiertas en rótulos. 2) Narración de 227-507 s, 37-109 cortes, 3,6-4,2 palabras/s. 3) Siembra en voz alta ('Acuérdate de esto', 'Guarda esa cifra') y pago con la misma palabra. 4) Pregunta bisagra cada 30-60 s y un falso final que abre otro peligro. 5) Cierre que repite el gancho sobre el mismo plano.
   - Visto en: @emptymind63, @emptymind63, @emptymind63, @amordeanimales1, @emptymind63, @emptymind63, @emptymind63
 - **Fábula 'En este pueblo [regla absurda]' con justicia poética** (fuerza 7/10): 1) Fotograma 0 con la regla visible ('la calle se traga la pelota', 'cada escalón te hace un año más grande'), 9-14 palabras de texto. 2) 4-6 ejemplos de la regla, un chiste por plano de 1-2 s (58-104 cortes). 3) Protagonista con apodo o defecto que resulta ser la llave; villano (alcalde) con manías sembradas a la vista. 4) Giro que explica las pistas y castigo del villano. 5) 'Dale like y suscríbete' + moraleja del pueblo.
-  - Visto en: @gelo2mc1, @gelo2mc1, @gelo2mc1, @gelo2mc1, @gelo2mc1, @nuko.yt
+  - Visto en: @gelo2mc1, @gelo2mc1, @gelo2mc1, @gelo2mc1, @gelo2mc1, @nuko.yt, @anatoly4953
 
 ## Ganchos
 - **Regla del mundo visible en el fotograma 0** (fuerza 8/10): 'En este pueblo / ciudad [regla imposible]' con la consecuencia ya en imagen (alguien se hunde en la calle, el niño que crece al subir). Una palabra o bloque corto por subtítulo, palabra clave en color.
-  - Visto en: @gelo2mc1, @nuko.yt, @gelo2mc1, @custerkcraft, @gelo2mc1
+  - Visto en: @gelo2mc1, @nuko.yt, @gelo2mc1, @custerkcraft, @gelo2mc1, @anatoly4953
 - **Tráiler '¿Sabías que…?' con el desenlace y una cifra en contador** (fuerza 8/10): 'Una chica de 17 años cayó desde 3 km sin paracaídas', 'A este hombre le pusieron los brazos de otra persona', 'el mundo contó un oxígeno que ya nadie respiraba'. Nota media 8,6.
   - Visto en: @emptymind63, @emptymind63, @emptymind63, @amordeanimales1
 - **'Todos… menos yo' con corte a la cara** (fuerza 7/10): La exclusión en 5-6 palabras y el primer plano del protagonista en 'menos'.
@@ -61,7 +61,7 @@ El storytime animado es la categoría del like: 20 de 21 pasan la mediana de lik
 
 ## Lo que no funciona
 - **Esperar compartidos de una alegoría colectiva** (fuerza 8/10): 'En este pueblo' sin un 'menos yo' ni un hábito del espectador: nadie piensa 'esto es para ti'. Compartidos 0,53-0,93x.
-  - Visto en: @gelo2mc1, @gelo2mc1, @gelo2mc1, @gelo2mc1, @custerkcraft
+  - Visto en: @gelo2mc1, @gelo2mc1, @gelo2mc1, @gelo2mc1, @custerkcraft, @anatoly4953
 - **Final abierto o pregunta retórica del personaje sin CTA** (fuerza 7/10): '¿Y los dos creen que me olvidé?', '¿A visitar a mamá?', '¿Queréis parte 2?' solo en la descripción: comentarios 0,38-0,52x.
   - Visto en: @gelo2mc1, @gelo2mc1, @nuko.yt, @gelo2mc1, @gelo2mc1
 - **Repetir la misma plantilla de fábula muchas veces** (fuerza 4/10): Mudanza 'un viernes', apodo, alcalde villano: en la misma cuenta los cuentos más repetidos interactúan menos (likes 0,9-1,18x frente a 1,5-1,8x).

@@ -1,6 +1,6 @@
 # Vídeos estudiados
 
-229 vídeos completos en 12 categorías.
+235 vídeos completos en 12 categorías.
 
 ## Salud cuerpo y belleza (53)
 
@@ -181,7 +181,7 @@
 | [@paralisisalldormir - Coges el último](Terror%20y%20misterio/@paralisisalldormir%20-%20Coges%20el%20último/estudio.md) | 1800000 | 0.63 | 9.78 | 5.27 | 8 |
 | [@agiladorada3 - Nunca dejes los](Terror%20y%20misterio/@agiladorada3%20-%20Nunca%20dejes%20los/estudio.md) | 1800000 | 0.38 | 5.69 | 22.72 | 9 |
 
-## Tutorial práctico (21)
+## Tutorial práctico (25)
 
 | Vídeo | Vistas | Com/1K | Guard/1K | Compart/1K | Gancho |
 |---|---|---|---|---|---|
@@ -200,14 +200,18 @@
 | [@desarmadoyoutube - Si te jala](Tutorial%20práctico/@desarmadoyoutube%20-%20Si%20te%20jala/estudio.md) | 3500000 | 0.34 | 11.3 | 25.71 | 8 |
 | [@importacrew - Bajar las ventanillas](Tutorial%20práctico/@importacrew%20-%20Bajar%20las%20ventanillas/estudio.md) | 2900000 | 0.13 | 5.56 | 6.93 | 7 |
 | [@importacrew - Si cambias solo](Tutorial%20práctico/@importacrew%20-%20Si%20cambias%20solo/estudio.md) | 2800000 | 0.31 | 4.14 | 4.82 | 7 |
+| [@nelito1mxn - Cuánto material lleva (2)](Tutorial%20práctico/@nelito1mxn%20-%20Cuánto%20material%20lleva%20%282%29/estudio.md) | 2700000 | 0.11 | 12.78 | 5.26 | 7 |
 | [@nelito1mxn - Cuánto material lleva](Tutorial%20práctico/@nelito1mxn%20-%20Cuánto%20material%20lleva/estudio.md) | 2600000 | 0.11 | 12.92 | 5.35 | 7 |
 | [@importacrew - Bajar en punto](Tutorial%20práctico/@importacrew%20-%20Bajar%20en%20punto/estudio.md) | 2600000 | 0.36 | 7.69 | 11.62 | 8 |
+| [@nelito1mxn - Un buzón con](Tutorial%20práctico/@nelito1mxn%20-%20Un%20buzón%20con/estudio.md) | 2500000 | 0.19 | 7.17 | 2.78 | 6 |
 | [@aloondra_tejeda - Así es como](Tutorial%20práctico/@aloondra_tejeda%20-%20Así%20es%20como/estudio.md) | 2400000 | 0.39 | 73.8 | 10.54 | 7 |
+| [@nelito1mxn - Con una bolsa](Tutorial%20práctico/@nelito1mxn%20-%20Con%20una%20bolsa/estudio.md) | 2200000 | 0.2 | 8.05 | 2.17 | 7 |
 | [@nelito1mxn - Cómo distribuir un](Tutorial%20práctico/@nelito1mxn%20-%20Cómo%20distribuir%20un/estudio.md) | 2100000 | 0.24 | 14.51 | 8.05 | 6 |
 | [@importacrew - Tu coche se](Tutorial%20práctico/@importacrew%20-%20Tu%20coche%20se/estudio.md) | 2100000 | 0.27 | 11.44 | 16.38 | 8 |
+| [@nelito1mxn - Cómo distribuir un (2)](Tutorial%20práctico/@nelito1mxn%20-%20Cómo%20distribuir%20un%20%282%29/estudio.md) | 2100000 | 0.24 | 14.73 | 8.14 | 7 |
 | [@tuqueeresinteligente - Sabías que la](Tutorial%20práctico/@tuqueeresinteligente%20-%20Sabías%20que%20la/estudio.md) | 1800000 | 0.17 | 12.29 | 5.67 | 6 |
 
-## Storytime animado (21)
+## Storytime animado (22)
 
 | Vídeo | Vistas | Com/1K | Guard/1K | Compart/1K | Gancho |
 |---|---|---|---|---|---|
@@ -231,6 +235,7 @@
 | [@gelo2mc1 - EN ESTE PUEBLO (5)](Storytime%20animado/@gelo2mc1%20-%20EN%20ESTE%20PUEBLO%20%285%29/estudio.md) | 5500000 | 0.14 | 5.9 | 3.33 | 8 |
 | [@emptymind63 - Multimillonarios pagaron 250](Storytime%20animado/@emptymind63%20-%20Multimillonarios%20pagaron%20250/estudio.md) | 5300000 | 0.27 | 8.34 | 3.85 | 9 |
 | [@aventurasen1minuto - Le puso neumáticos](Storytime%20animado/@aventurasen1minuto%20-%20Le%20puso%20neumáticos/estudio.md) | 3600000 | 0.05 | 3.04 | 0.7 | 6 |
+| [@anatoly4953 - EN ESTE MUNDO](Storytime%20animado/@anatoly4953%20-%20EN%20ESTE%20MUNDO/estudio.md) | 2000000 | 0.12 | 9.81 | 4.94 | 8 |
 | [@amordeanimales1 - La gorila Koko](Storytime%20animado/@amordeanimales1%20-%20La%20gorila%20Koko/estudio.md) | 1500000 | 0.43 | 11.55 | 9.87 | 8 |
 
 ## Relaciones y social (10)
@@ -285,8 +290,9 @@
 | [@homosapienstv - Si rompes la](Retos%20y%20recopilaciones/@homosapienstv%20-%20Si%20rompes%20la/estudio.md) | 28600000 | 0.16 | 6.65 | 0.14 | 8 |
 | [@soyundato - Busca del 1](Retos%20y%20recopilaciones/@soyundato%20-%20Busca%20del%201/estudio.md) | 3100000 | 3.48 | 4.38 | 1.6 | 8 |
 
-## Recetas y comida (1)
+## Recetas y comida (2)
 
 | Vídeo | Vistas | Com/1K | Guard/1K | Compart/1K | Gancho |
 |---|---|---|---|---|---|
+| [@soyundato - Receta animada en](Recetas%20y%20comida/@soyundato%20-%20Receta%20animada%20en/estudio.md) | 3000000 | 0.24 | 48.12 | 15.6 | 8 |
 | [@dateunshortxtra - Por qué no](Recetas%20y%20comida/@dateunshortxtra%20-%20Por%20qué%20no/estudio.md) | 2100000 | 0.93 | 3.05 | 2.86 | 7 |

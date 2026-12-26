@@ -1,0 +1,491 @@
+# Audio
+Música: original sound - Anatoly Best🔥 – Anatoly Best🔥
+
+Descripción: 😱 ¡EN ESTE MUNDO NADIE PUEDE DORMIR… ¡EXCEPTO YO! -parte 1 #Roblox #AnimaciónDeRoblox #HistoriasDeRoblox #RobloxEspañol
+
+- **0s** En este pueblo nadie puede dormir ni los abuelos ni los bebés ni siquiera los
+- **4s** gatos aquí la noche es otro día la escuela es de noche a las tres de la
+- **6.8s** mañana la plaza está llena y a las cuatro los niños se columpian todos
+- **9.4s** tienen ojeras pero ojeras de verdad les llegan hasta los cachetes las camas se
+- **13s** usan de mesa las canciones de cuna están prohibidas las almohadas están en
+- **15.8s** un museo detrás de un vidrio y las ovejas están presas porque contar las
+- **18.6s** funcionaba la campana de la torre suena cada hora toda la noche y la
+- **21.5s** guardia del desvelo recorre las calles con faroles y campanillas golpeando
+- **24.2s** ventana por ventana despierto y desde adentro siempre hay que contestar
+- **27.8s** lo mismo despierto y contento porque hace 30 años la noche de la gran
+- **32s** mudanza el sueño empezó a llevarse a la gente al que se duerme se lo lleva de su
+- **35.4s** cama y nunca vuelve como a simón tenía 15 años y tocaba la trompeta bastante mal
+- **39.4s** una noche la guardia golpeó su ventana despierto nadie contestó volvieron a
+- **43.6s** golpear despierto simón abrieron la puerta la cama estaba vacía en la
+- **48.3s** almohada quedaba el hueco de su cabeza todavía tibio se lo había llevado el
+- **51.3s** sueño por eso aquí nadie se acuesta ni un ratito ni un segundito y yo me
+- **54.4s** duermo en cualquier lado y la noche que me dormí del todo oí algo
+- **57.1s** imposible en el pueblo donde nadie puede dormir roncaban todos al mismo tiempo
+- **61.6s** nos mudamos un lunes y nadie nos avisó aunque a mí no me podían avisar nada
+- **65.6s** me dormí todo el viaje yo me duermo en cualquier lado en el auto encima de una
+- **69.4s** caja en la fila del banco una vez me dormí parado en la puerta de la
+- **72.1s** escuela y me despertó el timbre de la salida y una vez se durmió en el
+- **75.7s** dentista con la boca abierta eso sí el dentista estaba encantado esta vez
+- **81s** me despertó otra cosa despierto despierto pegado a la ventanilla de la
+- **84.9s** camioneta había un señor de uniforme con una luna tachada en la gorra un
+- **88.1s** farol en una mano y una campanilla en la otra tenía unas ojeras que le
+- **90.8s** llegaban hasta los cachetes si señor despierto se dice despierto y contento
+- **95.1s** sargento tolón de la guardia del desvelo bienvenidos afuera era de noche pero
+- **99.6s** la plaza estaba llena como un domingo al mediodía la gente compraba pan
+- **102.5s** paseaba al perro se saludaba de esquina a esquina y los niños se columpiaban
+- **105.8s** el reloj de la torre marcaba las tres de la mañana qué raro como llegamos
+- **109.3s** no me acuerdo de la última parte del camino yo tampoco será el
+- **113.9s** nos recibió una señora con un llavero enorme que sonaba como un sonajero
+- **117s** cada vez que caminaba despiertos despiertos y contentos aprenden rápido soy doña
+- **123.8s** renata yo cuido todo lo que está prohibido vengan que les muestro primero la
+- **129.1s** comisaría detrás de las rejas había ovejas 12 ovejas blancas con cara de
+- **132.6s** no haber hecho nada presas hace años mi hermana pura se puso a contarlas
+- **138s** llegó hasta la 312 y a la mañana su cama estaba vacía funcionaban demasiado
+- **144s** bien después el museo de la almohada adentro detrás de un vidrio había almohadas
+- **148.1s** solo eso y la gente las miraba como quien mira el mar son las últimas que hizo la
+- **152.2s** fábrica antes de cerrar este pueblo hacía las almohadas más blanditas del
+- **157s** mundo y por qué cerró hay tesoro de eso ya no se acuerda nadie en una
+- **161.6s** esquina un señor le hablaba a un farol le contaba de su día de su gato y de
+- **164.9s** su dolor de espalda don aurélio dice que el farol es el único que lo escucha
+- **169.3s** sin interrumpirlo en todas las paredes había un cartel con la cara del
+- **172.5s** alcalde sonriendo con el sombrero bien derecho lo miré dos veces la segunda vez
+- **176.1s** tenía el sombrero torcido y estaba despeinado volvía a mirar y estaba
+- **179s** perfecto otra vez pensé que era el sueño y la verdad tenía muchísimo la
+- **182.2s** voz de doña renata era tan suave y el llavero hacía un ruidito tan
+- **184.9s** tranquilo me dormí parado en el medio de la plaza a un niño se le
+- **188s** escapó el globo los columpios se frenaron en el aire don aurélio
+- **190.8s** dejó de hablarle al farol en toda la plaza no respiraba nadie un niño
+- **193.8s** dormido habrán paso despierto despierto y contento despierto y
+- **197.4s** contento la plaza entera volvió a respirar y entonces llegó el alto
+- **200.3s** contraje sombrero de copa y una banda dorada que decía alcalde
+- **203.4s** era el único del pueblo sin ojeras ni una fresco como una
+- **206.2s** lechuga despierto y contento queridos vecinos levantó el brazo para
+- **210.2s** saludar y la manga del traje se le subió un poquito debajo
+- **212.5s** asomaba un puño de pijama a rayas nadie más lo vio pensé el
+- **215.8s** alcalde se vistió apurado bienvenidos bienvenidos pero una
+- **219.2s** cosita jovencito en mi pueblo no se duerme ni un ratito porque el
+- **223s** que se duerme se va lo dijo sonriendo pero la sonrisa se le
+- **225.8s** quedó quieta como pegada con cinta y por un segundo me miró
+- **228.5s** como si yo ya me estuviera yendo en este pueblo nadie podía
+- **230.9s** dormir y yo no podía dejar de hacerlo nuestra casa nueva daba
+- **234.2s** a la plaza y en un pueblo donde nadie duerme las mudanzas no
+- **236.9s** terminan nunca les empacamos toda la mañana toda la tarde y
+- **239.3s** toda la noche papá armó su cama y doña Renata le puso un
+- **241.8s** mantel encima aquí las camas son mesas para qué otra cosa
+- **245.7s** iban a servir a la mañana mientras papá cargaba una
+- **248.2s** caja le cayó encima un balde de agua fría de la nada el
+- **250.9s** cielo estaba despejado sin una sola nube agua fría de un
+- **253.8s** cielo sin nubes y lo más raro en un segundo papá estaba seco
+- **256.8s** como si nunca le hubiera caído nada pasa pasa nadie sabe de
+- **260.8s** dónde viene a mí me cae los martes y los jueves me hacen
+- **264.6s** cosquillas en la nariz a la tarde mamá atarareó una
+- **267.2s** canción mientras guardaba los platos al segundo el sargento
+- **269.6s** tolón estaba golpeando la ventana señora eso era una
+- **272.1s** canción de cuna esto no no es una canción de lavar platos
+- **277s** esa noche la campana sonó cada hora y cada hora la
+- **279.4s** guardia golpeó nuestra ventana despiertos despiertos y
+- **283.3s** contentos yo me quedé mirando el reloj de la torre por la
+- **285.6s** ventana de mi cuarto quería ver las doce las doce de mi
+- **288s** primera noche once y cincuenta y ocho once y cincuenta y nueve
+- **290.7s** y de golpe las doce y uno me lo había perdido pensé que me
+- **293.6s** había dormido un minuto sin darme cuenta a mí me
+- **295.4s** pasa ya que se amanecía cuando me senté encima de una
+- **297.4s** caja un segundito nada más abrir los ojos estaba
+- **299.8s** acostado en un colchón en el piso en un cuarto vacío sin
+- **302.6s** cajas sin mis cosas con polvo por todos lados era mi
+- **305.1s** cuarto pero no era mi cuarto no sonaba la campana no
+- **307.1s** pasaba la guardia no se oía nada hasta que empecé a oírlo
+- **309.6s** ronquidos de todas las ventanas y todos al mismo tiempo como si
+- **312.4s** alguien les marcara el ritmo me asomé era la plaza pero
+- **314.9s** callada gris con polvo y unas enredaderas que trepaban por
+- **317.6s** las casas y se metían por las ventanas los columpios estaban
+- **319.9s** atados con plantas y el reloj de la torre parado en las
+- **322.2s** once y cincuenta y nueve justo el minuto antes del que me
+- **324.8s** había perdido por las ventanas de enfrente se veían
+- **326.7s** camas en cada cama alguien dormido con gorro de
+- **328.7s** dormir y en cada gorro una telaraña ahí estaba
+- **330.8s** doña Renata con el llavero en la mesita de noche
+- **332.8s** roncando al compás de todos hasta las ovejas roncaban
+- **335.5s** entonces vi la luz una vela cruzando la plaza
+- **337.8s** te llevaba alguien alto placo envuelto en una manta con
+- **340.4s** algo que brillaba debajo del brazo iba de ventana en ventana
+- **342.7s** se asomaba miraba a los que dormían y seguía en la
+- **345.2s** casa justo enfrente de la mía se quedó un rato largo
+- **347.2s** asomado a una ventana como si vigilar a alguien
+- **349.3s** después levantó la cabeza hacia mí me agaché y corría
+- **351.6s** al cuarto de mamá y papá estaban ahí dormidos en un
+- **353.8s** colchón en el piso vestidos y con los zapatos puestos
+- **355.9s** como cuando llegas tan cansado de un viaje que te
+- **357.8s** duermes sin desvestirte mamá papá despiérdense
+- **359.8s** los sacudí les grité no se despertaban
+- **361.9s** respiraban despacito tranquilos y sonreían como si
+- **364.5s** estuvieran soñando algo muy lindo pasos en la
+- **366.7s** escalera por debajo de la puerta apareció una
+- **368.5s** rayita de luz luz de vela y la puerta empezó a
+- **370.9s** abrirse despacito aprecié los ojos con todas mis
+- **373s** fuerzas que sea una pesadilla que sea una pesadilla
+- **374.9s** y como yo me duermo en cualquier lado me dormí
+- **377.1s** me desperté encima de la caja por la ventana
+- **378.8s** entraba el sol la campana sonaba y mamá golpeaba
+- **380.7s** mi puerta despierto despierto y contento
+- **383.5s** mamá estaba ahí papá estaba ahí poniendo la mesa
+- **385.6s** encima de su cama todo estaba bien fue una pesadilla
+- **387.8s** eso pensé la escuela empezaba las 9 de la noche
+- **391.1s** yo ya era famoso el niño que se había dormido
+- **393s** en la plaza me senté y toda la clase apartó
+- **395s** su banco un poquito la maestra olga tenía
+- **396.6s** tantas ojeras que parecía un panda a ver
+- **398.7s** que levante la mano el que esté dormido
+- **400.7s** nadie levantó la mano perfecto despiertos y
+- **404s** contentos en el banco de la ventana había
+- **406s** una niña con una boina roja los demás
+- **407.7s** me miraban con miedo ella me miraba
+- **409.2s** como si yo tuviera un superpoder se
+- **410.6s** llamaba gela quise decirle hola y me
+- **412.5s** salió buenas noches en este pueblo
+- **413.9s** eso es una mala palabra la primera clase
+- **415.7s** era historia del pueblo hace 30 años la
+- **418.6s** noche de la gran mudanza el sueño
+- **420.7s** empezó a llevarse a la gente y
+- **422.4s** desde entonces gracias a nuestro alcalde
+- **424.5s** este pueblo está despierto y contento
+- **426.9s** preguntas que fue la gran mudanza la noche
+- **429.8s** en que el sueño empezó a llevarse a la
+- **432.1s** gente si pero quien se mudaba la maestra
+- **434.5s** abrió la boca la cerró miro a la clase
+- **436.5s** nadie sabía pasemos a matemáticas a las
+- **439.7s** 2 de la mañana la maestra explicaba las
+- **441.2s** divisiones con una voz tan suave tan
+- **442.9s** suave que me dormí encima del
+- **444.3s** cuaderno despierto despierto y contento
+- **446.7s** a las cuatro en los columpios de la
+- **447.9s** plaza me rodearon todos como es
+- **449.5s** dormir duele que se siente no duele te
+- **452.6s** acuestas cierras los ojos respiras
+- **454s** despacito y te vas y la clase entera
+- **455.9s** cerró los ojos en fila respirando
+- **457.6s** despacito hasta la maestra olga que
+- **459s** pasaba por ahí cerró los ojos para
+- **460.3s** probar esperaron y esperaron nada ni
+- **462.7s** uno solo pudo habrían los ojos más
+- **464.1s** despiertos que antes en ese momento
+- **465.4s** llegó el alcalde fresco como una
+- **467.1s** lechuga que es esto ojos cerrados en
+- **469.5s** mi plaza todos abrieron los ojos de
+- **471.1s** golpe el alcalde me buscó entre la
+- **472.5s** gente y me señaló con el brazo
+- **473.8s** entero desde que llegaste mi pueblo
+- **475.7s** tiene sueño cuando se fue gela se
+- **477.4s** sentó en el columpio de al lado
+- **478.5s** yo no cerré los ojos ya sé que no
+- **480.7s** se puede lo intentó todas las noches
+- **482.8s** hace dos años es verdad que te
+- **484.7s** dormiste en la plaza y que no te
+- **486.4s** llevó el sueño no me llevó pero tuve
+- **488.4s** una pesadilla soñé con este pueblo
+- **489.8s** pero callado con polvo y alguien con
+- **491.4s** una vela gela dejó de columpiarse
+- **493s** alto flaco con una manta con algo
+- **495.3s** que brillaba como sabes mi hermano
+- **497.2s** simón era así siempre con la manta
+- **499.2s** de la abuela en los hombros y con
+- **500.9s** su trompeta me contó que una noche
+- **502.5s** el invierno pasado simón se puso a
+- **504s** tocar bajito en su cuarto la
+- **505.3s** canción de cuna que les cantaba a
+- **506.5s** su abuela gela lo escuchaba a
+- **507.8s** la pared y de pronto la
+- **509s** trompeta se cayó corría a su
+- **510.4s** cuarto no había nadie y la almohada
+- **512.4s** todavía estaba tibia justo
+- **513.9s** entonces muy lejos se oyó una
+- **515.9s** trompeta desafinada tocando una
+- **517.8s** canción de cuna como si sonara
+- **519.1s** debajo del agua toda la guardia
+- **520.4s** salió corriendo a buscarla sacudiendo
+- **521.9s** las campanillas para taparla como
+- **523.2s** todas las noches y como todas las
+- **524.6s** noches no la encontraron todas las
+- **526.1s** noches suena nadie sabe de dónde
+- **528s** yo sí es él esa noche decidí
+- **530.2s** volver a mi pesadilla a propósito
+- **531.7s** a las cinco ya en casa la guardia
+- **533.9s** golpeó mi ventana despierto despierto
+- **536.1s** y contento tenía una hora hasta
+- **537.7s** el próximo golpe me acosté cerré los
+- **539.2s** ojos y me dormí antes de terminar de
+- **540.8s** pensar me dormí el colchón en el
+- **542.1s** piso el polvo los ronquidos de todo el
+- **543.8s** pueblo al mismo tiempo no había sido
+- **545.1s** una pesadilla entonces me acordé de
+- **546.6s** algo la noche anterior yo me había
+- **548s** dormido en el cuarto de mamá y papá
+- **549.4s** y ahora estaba en el mío alguien me
+- **550.9s** había llevado salía a la plaza y
+- **552.4s** ahí estaba la vela otra vez en la
+- **553.8s** casa de enfrente pegada a la misma
+- **555.2s** ventana me acerqué por detrás sin
+- **556.7s** hacer ruido las enredaderas me
+- **558.1s** rosaban los brazos y vi quién dormía
+- **559.4s** del otro lado del vidrio gela con
+- **561.1s** la boina en la mesita de noche
+- **562.1s** sonriendo simón la figura se
+- **563.7s** giró de golpe la vela le iluminaba
+- **565.2s** la cara desde abajo era un muchacho
+- **566.7s** flaco despeinado con la manta de la
+- **568.1s** abuela en los hombros y una trompeta
+- **569.4s** debajo del brazo tú me ves eres el de
+- **571.8s** la ventana subí despacito para no
+- **574s** asustarte y ya te había dormido te
+- **576.1s** llevé a tu colchón cómo hiciste para
+- **578.1s** despertarte detrás de él se
+- **579.6s** encendieron más velas en las
+- **580.9s** puertas en las ventanas en la
+- **582.4s** esquina una señora de pelo blanco con
+- **584s** un plumero un señor con un balde
+- **585.4s** un abuelo con la cuerda de la
+- **586.5s** campana 10 personas con hojeras de
+- **588.1s** no dormir y cara de no poder
+- **589.3s** creerlo ustedes son los que se
+- **591s** llevó el sueño a nosotros no nos
+- **592.7s** llevó nadie nos dormimos y nos
+- **594.7s** despertamos aquí en nuestra cama
+- **596.9s** con polvo y una telaraña en el
+- **598.7s** pelo yo conté 312 ovejas y abrí
+- **602.7s** los ojos aquí ustedes la hermana de
+- **605.1s** doña renata desde que nos
+- **606.5s** despertamos tratamos de despertarlos
+- **608.9s** a todos con la trompeta con la
+- **610.8s** campana con plumas en la nariz y
+- **613s** con agua fría a tu papá le tiró un
+- **615.4s** balde todas las mañanas por eso le
+- **617.5s** cae agua del cielo pero nadie se
+- **618.9s** despertaba nunca sonreían y
+- **620.5s** seguían roncando y yo todas las
+- **622s** noches le toco a mi hermana la
+- **623.7s** canción de la abuela ella la
+- **625.1s** escucha allá en el pueblo dice
+- **626.7s** que desafinas simón se rió y
+- **628.4s** después se secó la cara con la
+- **629.6s** manta de la abuela y tú cómo
+- **631s** llegaste ven tienes que ver algo me
+- **633.3s** llevó hasta la entrada del pueblo y
+- **634.5s** ahí en la carretera había una
+- **635.6s** fila de camiones de mudanza
+- **637.4s** larguísima tan larga que no se
+- **638.6s** le veía el final los primeros eran
+- **639.8s** viejísimos cargados hasta el techo
+- **641.3s** con el polvo tan grueso que parecía
+- **642.6s** una manta las enredaderas los
+- **644s** envolvían como regalos después
+- **645.1s** venían otros más nuevos y otros
+- **646.6s** y otros 30 años de mudanzas y
+- **648.6s** el último no tenía polvo tenía una
+- **649.9s** bicicleta roja atada en el techo
+- **651.4s** mi bicicleta era nuestra camioneta
+- **653.1s** todas las familias llegan igual de
+- **655.1s** noche muertas de cansancio dejan el
+- **657.6s** camión detrás del último porque la
+- **659.4s** fila tapa la calle entran a su
+- **661.1s** casa nueva se acuestan y no se
+- **663.3s** despiertan más en la entrada había
+- **664.9s** un cartel viejo comido por las
+- **666.2s** plantas con la cara del alcalde
+- **667.4s** mucho más joven lo mide dos
+- **668.7s** veces y no cambió por lo menos
+- **669.9s** aquí los carteles se quedaban
+- **671s** quietos entonces entendí el
+- **672.6s** sueño no se llevaba a nadie los
+- **673.9s** que desaparecían de sus camas no
+- **675.2s** se perdían se despertaban aquí
+- **676.7s** y de este pueblo no se había ido
+- **678s** nunca nadie ni los de hace 30
+- **679.6s** años ni los que llegaron
+- **680.5s** después ni nosotros y ustedes la
+- **682.3s** carretera está ahí porque no se
+- **683.5s** van sin ellos yo tampoco me voy sin
+- **685.5s** los míos mamá y papá están allá
+- **686.7s** tengo que volver no lo hagas si te
+- **688.7s** duermes aquí vuelves allá y allá
+- **690.9s** dormir se cuesta años a mí me costó
+- **693.4s** más de uno por eso no dormimos por
+- **695.5s** eso las velas yo me duermo en
+- **696.9s** cualquier lado nadie se duerme en
+- **698.6s** cualquier lado una vez me dormí en
+- **700.2s** el dentista simón me miró con
+- **701.5s** muchísimo respeto entonces dile algo
+- **703.5s** ajela dile que estoy bien y que no
+- **705.8s** desafino que es ya me acompañó hasta
+- **708s** mi colchón con su vela lo último
+- **709.4s** que vi fue su cara iluminada
+- **710.7s** sonriendo por primera vez despierto
+- **712.7s** despierto y contento justo a tiempo pero
+- **714.6s** ya no estaba tan contento había dos
+- **715.9s** pueblos uno donde nadie podía dormir y
+- **717.7s** otro donde nadie se podía despertar y
+- **719.2s** mamá y papá estaban en los dos
+- **720.5s** cuáles eran los de verdad esa noche en
+- **722.9s** clase le pasé a jela un papelito por
+- **724.3s** debajo del banco le había dibujado a
+- **725.8s** su hermano con trompeta y todo jela
+- **727.4s** lo miró lo miró otra vez y me
+- **728.9s** miró rarísimo viste un elefante
+- **730.6s** mire el papel el chico de la
+- **732.1s** trompeta ahora era un elefante yo
+- **733.7s** dibujo mal pero no tanto en este
+- **735s** pueblo hasta los dibujos cambiaban si
+- **736.5s** los mirabas dos veces a tu hermano
+- **738.1s** vi a tu hermano en mi pesadilla que
+- **739.9s** no era una pesadilla silencio en el
+- **741.8s** fondo a la salida en los columpios le
+- **743.7s** conté todo el pueblo callado las velas
+- **745.6s** simón nadie vuelve del sueño nadie lo
+- **748.3s** inventaste para que no estuviera triste
+- **750.2s** me dijo que está bien y que no
+- **751.6s** desafina que es jazz jela se quedó
+- **753.4s** quieta después cerrió y se le
+- **754.7s** cayeron dos lágrimas una de cada
+- **755.9s** lado eso dice siempre siempre no
+- **758.3s** desafino es jazz se columpió un rato
+- **760.6s** sin decir nada arriba a la luna
+- **762.3s** abajo del pueblo entero despierto
+- **763.7s** comprando pan a las cuatro de la
+- **765.2s** mañana y desde muy lejos como todas
+- **766.8s** las noches llegó la trompeta
+- **768.4s** jela cerró los ojos y cantó bajito
+- **770.1s** tan bajito que la guardia no la
+- **771.3s** podía oír duérmete luna duérmete
+- **776.9s** sol cierra los ojos que no me voy era
+- **780.7s** la canción de su abuela la única
+- **782.1s** canción de cuna que quedaba en todo
+- **783.4s** el pueblo y simón se la tocaba desde
+- **784.9s** el otro lado jelo como es soñar no
+- **787.2s** te acuerdas hace dos años que no
+- **788.8s** duermo antes soñaba creo pero ya no
+- **790.9s** me acuerdo de cómo era nunca
+- **792.3s** nadie me había preguntado eso es
+- **793.9s** como una película pero tú estás
+- **795s** adentro a veces vuelas a veces
+- **796.5s** vas a la escuela en pijama y nadie
+- **797.7s** se da cuenta todo parece de verdad
+- **799.2s** y nunca sabes que estás soñando
+- **800.6s** hasta que te despiertas y con quién
+- **802.4s** sueñas tú me hice el dormido
+- **804.1s** por una vez de mentira gelo así no
+- **806.6s** roncas con con un perro que habla
+- **808.3s** jela sacó una libretita del bolsillo
+- **809.9s** estaba llena de dibujos son las
+- **811.5s** cosas que voy a soñar cuando pueda
+- **813.3s** dormir volar el mar mi hermano un
+- **816s** perro que habla mira ese lo
+- **817.7s** tenemos igual el último dibujo estaba
+- **819.4s** tachado tachadísimo solo se
+- **821s** asomaba un pedacito rojo y ese
+- **822.5s** ese no se mira y guardó la
+- **824.1s** libretita rapidísimo entonces le
+- **825.5s** pregunté algo que no me podía
+- **826.5s** sacar de la cabeza jela como
+- **827.7s** llegaste tú al pueblo en el auto con
+- **829.5s** mis papás y simón me acuerdo de la
+- **831.4s** carretera de simón tocando la
+- **832.9s** trompeta en el asiento de atrás y
+- **834.7s** después la plaza lo del medio no
+- **836.6s** les pregunté a todos los de los
+- **837.8s** columpios nadie se acordaba de
+- **839.3s** cómo había llegado ni uno quiero
+- **841.1s** ver a mi hermano enseñame a dormir
+- **842.8s** nos sentamos en un banco de la plaza
+- **844.4s** jela cerró los ojos yo le hablé
+- **845.9s** bajito respira despacio deja que te
+- **847.5s** pesen los brazos no pienses en nada
+- **848.8s** pasó un minuto pasaron cinco jela
+- **850.6s** abrió los ojos nada es como
+- **852.2s** empujar una puerta pintada en la
+- **853.7s** pared hay cosas que ayudan contar
+- **855.2s** ovejas una almohada blandita una
+- **856.9s** canción de cuna todo eso está
+- **858.5s** prohibido nos miramos y pensamos lo
+- **860.1s** mismo si lo habían prohibido era
+- **861.7s** porque funcionaba al otro día
+- **863.7s** antes de la escuela me subía mi
+- **865s** bicicleta la misma que del otro
+- **866.3s** lado estaba atada en el techo de
+- **867.7s** la camioneta aquí estaba en el
+- **869.1s** garaje como si nada quería ver si
+- **870.6s** aquí también estaba la fila de
+- **871.6s** camiones en la esquina había un
+- **872.9s** cartel con una flecha y una
+- **873.9s** carretera dibujada en la salida
+- **875.1s** seguí la flecha pasé la panadería
+- **876.5s** a la escuela la casa de doña
+- **877.5s** renata una calle larga una curva
+- **879s** y llegué a la plaza pensé que me
+- **880.4s** había equivocado volví al cartel
+- **881.8s** seguí la flecha más rápido la
+- **882.9s** panadería la escuela la curva y la
+- **884.5s** plaza otra vez la tercera vez
+- **886s** pedaleé con todas mis fuerzas sin
+- **887.4s** parar sin doblar con los ojos
+- **888.6s** fijos en el camino y frené en el
+- **890.2s** medio de la plaza al lado del
+- **891.4s** farol de don aurelio dice el
+- **893.1s** farol que es la tercera vez que
+- **895.9s** pasas mire el cartel de la
+- **897.5s** esquina la flecha ya no apuntaba a
+- **899s** la salida apuntaba a la plaza
+- **900.1s** mire otra vez y apuntaba para
+- **901.4s** arriba me dio un frío en la
+- **902.4s** espalda doña renata pasaba
+- **903.5s** con su llavero salir para que
+- **905.3s** tesoro aquí llega gente nueva
+- **907.4s** todo el tiempo pero irse en 30
+- **910.2s** años no se fue nadie si aquí
+- **912.6s** estamos despiertos y contentos
+- **915.1s** justo entonces en el medio de la
+- **916.4s** plaza apareció un camión de
+- **917.7s** mudanza no lo vi llegar por ninguna
+- **919.3s** calle estaba ahí como si siempre
+- **920.6s** hubiera estado del asiento de atrás
+- **922s** bajó un niño despeinado con la
+- **923.3s** marca de la ventanilla en el
+- **924.2s** cachete y el papá trascándose la
+- **925.6s** cabeza dijo lo mismo que el mío que
+- **926.9s** no se acordaba de la última parte
+- **928.1s** del camino pensé en la fila de
+- **929.4s** camiones del otro lado acababa de
+- **930.8s** crecer esa noche a la salida de la
+- **932.3s** escuela gela me esperaba en la puerta
+- **933.8s** de la comisaría con una idea si
+- **935.4s** contar ovejas funciona vamos a
+- **937.3s** contar ovejas el sargento tolón
+- **938.7s** estaba de ronda las doce ovejas nos
+- **940.3s** miraron por entre las rejas aburridísimas
+- **941.9s** nos sentamos en el piso frente a ellas
+- **943.3s** y gela empezó a contar 1 2 3 las
+- **946.5s** ovejas que hacía años que nadie las
+- **948s** contaba se pusieron contentísimas
+- **949.3s** empezaron a saltar por encima de un
+- **950.7s** banquito una detrás de otra como en
+- **952.2s** los dibujos 41 42 se le cerraban los
+- **955.5s** ojos se le aflojaban los brazos la
+- **957.2s** cabeza se le iba de costado hacia mi
+- **958.7s** hombro 47 y apollada en mi hombro se
+- **961.3s** empezó a borrar primero la boina
+- **962.7s** después las colitas como se te borra
+- **964.7s** un sueño cuando te despiertas se
+- **966.3s** estaba yendo igual que simón despierta
+- **968.3s** gela abrió los ojos de golpe y
+- **969.7s** volvió entera sólida y despeinada
+- **971.6s** para eso eran las campanillas para que
+- **973.1s** nadie terminara de irse la guardia
+- **974.6s** completa estaba en la puerta y detrás
+- **976.3s** con su sombrero de copa el alcalde
+- **977.9s** contando ovejas en mi pueblo a estas
+- **980s** horas señor alcalde aquí todas las
+- **981.6s** horas son estas horas desde que
+- **983.3s** llegaste hasta las ovejas tienen
+- **984.9s** visitas levantó el brazo para
+- **986.4s** señalarme y la manga se le subió
+- **987.8s** otra vez debajo del mismo puño de
+- **989.2s** pijama a rayas se giró para irse
+- **991.1s** pero antes miró la plaza las casas las

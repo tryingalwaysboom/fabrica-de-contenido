@@ -1,5 +1,5 @@
 # Salud, cuerpo y belleza
-_Cerebro de Salud, cuerpo y belleza v1 · 53 vídeos · 2026-12-23T00:17:25Z_
+_Cerebro de Salud, cuerpo y belleza v2 · 55 vídeos · 2026-12-26T18:16:23Z_
 
 En los 53 vídeos completos de salud el público comparte mucho y da pocos likes: la mediana de la categoría es 10,8 compartidos por 1.000 vistas (1,86x la general) y solo 54,6 likes (0,68x); 40 de 53 pasan la mediana general de compartidos y solo 15 de 53 la de likes. Lo que decide los compartidos es pedir el envío a un receptor nombrado (24 de 24 sobre la mediana, 21 de 24 sobre 2x, frente a 4 de 29 sobre 2x sin ese CTA), y lo que decide los comentarios es la pregunta tabú íntima con validación (9 de 11 sobre la mediana). La única vía a likes y guardados altos es la psicología que pone nombre a un hábito secreto o quita una culpa (3 de 3 con likes sobre 1,6x y guardados sobre 2,9x, entre ellas las 2 únicas con likes sobre 2x); el explicador 3D de gran alcance sin receptor (@homosapienstv, 9 vídeos, 24-88M de vistas) queda bajo la mediana en comentarios en 9 de 9 y en compartidos en 8 de 9.
 
@@ -36,16 +36,16 @@ En los 53 vídeos completos de salud el público comparte mucho y da pocos likes
   - Visto en: @primerosauxiliosoff, @primerosauxiliosoff, @primerosauxiliosoff, @primerosauxiliosoff, @primerosauxiliosoff
 - **Animación continua sin cortes con viaje al interior del cuerpo** (fuerza 7/10): Un solo plano animado (0 cortes) con muñeca o cuerpo 3D, rayos X y subtítulo palabra a palabra. No resta retención y suma conversación.
   - Visto en: @tuqueeresinteligente, @tuqueeresinteligente, @tuqueeresinteligente, @tuqueeresinteligente, @primerosauxiliosoff, @tuqueeresinteligente
-- **Lista numerada o capítulos rotulados con la peor al final** (fuerza 7/10): '6 hábitos…', '4 días de la menstruación', '3 diferencias', capítulos 'Lo que no debes hacer / Lo que sí'. Permite vídeos de 2-5 min sin perder compartidos.
-  - Visto en: @primerosauxiliosoff, @primerosauxiliosoff, @primerosauxiliosoff, @primerosauxiliosoff, @primerosauxiliosoff
+- **Lista numerada o capítulos rotulados con la peor al final** (fuerza 7/10): '6 hábitos…', '4 días de la menstruación', '3 diferencias', capítulos 'Lo que no debes hacer / Lo que sí'. Permite vídeos de 2-5 min sin perder compartidos. v2: las series cortas de @globix12 (75-83 s) rotulan 'CAPÍTULO N' y 'TRAMPA 1-3', pero solo pasa la mediana el capítulo que le pasa al espectador mientras mira (el celular).
+  - Visto en: @primerosauxiliosoff, @primerosauxiliosoff, @primerosauxiliosoff, @primerosauxiliosoff, @primerosauxiliosoff, @globix12, @globix12
 - **Validar y quitar culpa a mitad de vídeo** (fuerza 6/10): 'no estás exagerando', 'no es pereza', 'no te faltó sueño': frase que normaliza y reencuadra el problema como algo del cuerpo y no un fallo personal.
-  - Visto en: @tuqueeresinteligente, @tuqueeresinteligente, @psicologo_nicolassalcedo, @detrasdeloobvio1, @nuncateloexplicaron, @amordeanimales1
+  - Visto en: @tuqueeresinteligente, @tuqueeresinteligente, @psicologo_nicolassalcedo, @detrasdeloobvio1, @nuncateloexplicaron, @amordeanimales1, @globix12
 - **Experto con uniforme o presentadora a cámara + B-roll 3D** (fuerza 6/10): Autoridad visible (paramédico, médica) combinada con animación del daño. Da credibilidad al aviso, pero no likes.
   - Visto en: @primerosauxiliosoff, @primerosauxiliosoff, @primerosauxiliosoff, @primerosauxiliosoff
 
 ## Cierres
-- **Envío a un receptor con razón protectora o cariñosa** (fuerza 10/10): 'Mándale esta información por WhatsApp a las mujeres de tu familia…', 'Envíale esto a tu pareja para que por fin entienda tu reloj', 'Envíaselo a quien te pone los pies congelados encima…', 'Envíaselo a alguien que todavía carga con esa culpa'.
-  - Visto en: @primerosauxiliosoff, @primerosauxiliosoff, @nuncateloexplicaron, @amordeanimales1, @nuncateloexplicaron
+- **Envío a un receptor con razón protectora o cariñosa** (fuerza 10/10): 'Mándale esta información por WhatsApp a las mujeres de tu familia…', 'Envíale esto a tu pareja para que por fin entienda tu reloj', 'Envíaselo a quien te pone los pies congelados encima…', 'Envíaselo a alguien que todavía carga con esa culpa'. v2: 'Envíaselo a ese amigo que no suelta el celular ni para comer' (1,62x) frente a 'ese amigo que no perdona la chela con su pancita' (0,61x), mismo formato de @globix12.
+  - Visto en: @primerosauxiliosoff, @primerosauxiliosoff, @nuncateloexplicaron, @amordeanimales1, @nuncateloexplicaron, @globix12, @globix12
 - **'Guárdalo y mándaselo a…' con icono de marcador** (fuerza 6/10): CTA doble con receptor concreto ('a esa amiga que cada mes dice que nadie la toque'). Dispara compartidos y comentarios, no tanto guardados.
   - Visto en: @tuqueeresinteligente, @tuqueeresinteligente, @tuqueeresinteligente, @tuqueeresinteligente
 - **Pregunta de identificación ('¿A ti también te pasa?', '¿te has sentido así?')** (fuerza 5/10): Pregunta directa al final que pide un testimonio propio, no una opinión.
@@ -69,17 +69,19 @@ En los 53 vídeos completos de salud el público comparte mucho y da pocos likes
 - **Proteger o avisar a alguien de la familia** (fuerza 9/10): El vídeo se convierte en un mensaje de cuidado: 'para que se cuiden a tiempo', 'la prevención…'. El receptor tiene que estar dicho.
   - Visto en: @primerosauxiliosoff, @primerosauxiliosoff, @primerosauxiliosoff, @primerosauxiliosoff
 - **Mensaje indirecto a la pareja o a un amigo** (fuerza 7/10): 'para que por fin entienda tu reloj', 'a ese amigo que jura que aguanta…', 'a quien te pone los pies congelados encima'.
-  - Visto en: @primerosauxiliosoff, @primerosauxiliosoff, @nuncateloexplicaron, @nuncateloexplicaron, @tuqueeresinteligente
+  - Visto en: @primerosauxiliosoff, @primerosauxiliosoff, @nuncateloexplicaron, @nuncateloexplicaron, @tuqueeresinteligente, @globix12
 
 ## Lo que no funciona
 - **Explicador 3D espectacular sin receptor ni pregunta** (fuerza 9/10): Gancho visual en el fotograma 0 ('¿Cómo es una operación de ojo con láser en realidad?', 'Si cortas un quiste…') sin CTA ni nadie a quien mandarlo: alcance enorme y ratios bajos en todo. Los cortes rápidos (mediana de 12 cortes en 60 s) no lo arreglan.
   - Visto en: @homosapienstv, @homosapienstv, @homosapienstv, @homosapienstv, @homosapienstv, @homosapienstv, @homosapienstv, @homosapienstv
 - **Esperar likes de un aviso grave** (fuerza 8/10): Cáncer, alcohol, vesícula, diabetes o un niño ciego se comparten pero no reciben 'me gusta' (0,27-0,57x).
-  - Visto en: @primerosauxiliosoff, @primerosauxiliosoff, @primerosauxiliosoff, @primerosauxiliosoff
+  - Visto en: @primerosauxiliosoff, @primerosauxiliosoff, @primerosauxiliosoff, @primerosauxiliosoff, @globix12
 - **Mismo tema, sin CTA de envío** (fuerza 7/10): Quitar el receptor apaga los compartidos aunque el gancho sea igual: nariz que sangra 1,08x ('Sígueme') frente a 3,43x ('Comparte esta información con…'); lavado nasal sin CTA 0,94x.
   - Visto en: @soyundato, @primerosauxiliosoff, @primerosauxiliosoff
 
 ## Hipótesis por probar
+- **El hábito que el espectador está haciendo ahora mismo ('la tienes en la mano ahora mismo') supera al aviso de una enfermedad que quizá no tiene** (fuerza 4/10): @globix12, misma plantilla animada (teatro, capítulo, metáforas, checklist, 'Envíaselo a ese amigo que…'): el celular da comentarios 3,87x, guardados 1,90x, compartidos 1,62x y likes 1,31x; la gota, 0,49-0,61x en las cuatro. El celular además quita la culpa ('no es tu culpa: está diseñado para eso') y da una checklist para autodiagnosticarse.
+  - Visto en: @globix12, @globix12
 - **Acción de cuidado continua en pantalla mientras se cuenta una muerte evitable** (fuerza 2/10): Storytime de concienciación en primera persona sobre una tumba o una acción satisfactoria; 1,9x comentarios y 1,86x compartidos.
   - Visto en: @primerosauxiliosoff
 - **Orden que el espectador cumple con su propio cuerpo** (fuerza 2/10): 'Quítate un arete y huélelo': 1,3x comentarios con 'Cuéntame a qué te olió el tuyo'.

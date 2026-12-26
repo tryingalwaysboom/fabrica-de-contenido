@@ -1,0 +1,585 @@
+# Audio
+Música: original sound - Anatoly Best🔥 – Anatoly Best🔥
+
+Descripción: 😱 ¡SE RIERON DE MI PODER… ¡PERO EL APOCALIPSIS LOS HIZO ARREPENTIRSE! - parte 1 #Roblox #AnimaciónDeRoblox #HistoriasDeRoblox #RobloxEspañol
+
+- **0s** En un año se acaba el mundo, y cada quien escoge un poder para sobrevivir.
+- **4.3s** Todos escogieron fuego, hielo y rayos.
+- **7s** Yo escogí el dinero.
+- **8.2s** Todo empezó cuando apareció un reloj gigante en el cielo, contando hacia atrás 365 días.
+- **14.1s** En la plaza salieron cientos de esferas de pelea y sólo una dorada.
+- **17.8s** Todos se aventaron por las de pelea.
+- **19.4s** Bruno agarró la de fuego, Lia la de hielo, Tomás la de rayos.
+- **22.8s** Yo no veía las esferas, veía el reloj, porque en el reloj había algo que nadie más notó.
+- **27.6s** Caminea hasta el final de la fila y agarré la dorada. Silencio.
+- **30.8s** Y luego la carcajada más grande que he oído.
+- **33.8s** ¡Dinero?! ¡Cuando se acaba el mundo no va a haber tiendas!
+- **36.1s** Bruno se tiró al piso de la risa, y toda la plaza se rió con él.
+- **40.1s** Mi poder tenía una regla.
+- **41.8s** Apretaba la esfera, pensaba en algo, y una moneda salía de mi mano.
+- **45.6s** Se partía en el aire y ¡pum! aparecía.
+- **48.2s** Una pizza, una moneda, una cama, tres.
+- **51.1s** Pero la esfera solo me daba cinco monedas al día, así que no gasté ni una.
+- **55.1s** Un año entero llenando frascos, cajones y debajo de la cama.
+- **58.9s** Me decían el millonario pobre.
+- **60.8s** El reloj llegó a cero, y apareció enorme en el cielo una gota de agua.
+- **65s** Empezó a llover y no paró.
+- **66.7s** El mar se salió y la ciudad desapareció bajo el agua.
+- **69.7s** El fuego de Bruno no prendía nada mojado.
+- **72s** El hielo de Lia hacía placas donde la gente resbalaba.
+- **74.8s** Y al rayo de Tomás, metido en el agua, nadie se le acercaba.
+- **78.2s** Yo junté todas mis monedas.
+- **79.8s** Apreté la esfera con las dos manos y pensé en lo más grande que se me ocurrió.
+- **83.4s** Un remolino dorado se metió al mar.
+- **85.6s** Y de abajo subió una isla, con palmeras, con playa.
+- **89.1s** Y en medio, una casa de muros de metal tan altos que la lluvia rebotaba.
+- **92.9s** Me quedé en cero.
+- **93.8s** Esa noche tocaron la puerta.
+- **95.2s** Era Bruno, empapado.
+- **96.5s** Cúster, perdón por reírnos.
+- **98s** ¿Nos dejas entrar?
+- **98.7s** Y detrás de él venían cientos de personas remando en balsas, en puertas, en llantas.
+- **103.5s** En mi casa cabíamos 10.
+- **105s** Entonces, el reloj volvió a encenderse 30 días y traía un copo de nieve.
+- **109.1s** De abajo se prendieron más.
+- **110.2s** Un volcán, un tornado, una ola gigante y uno que nadie entendía.
+- **114.4s** Un ojo cerrado.
+- **115.3s** No era un fin del mundo.
+- **116.4s** Eran oleadas.
+- **117.3s** La gente ya se estaba subiendo a mis muros.
+- **119.3s** Y Bruno me vio y dijo despacio.
+- **121s** ¿Tú sabías lo del agua?
+- **122.3s** ¿Verdad?
+- **122.7s** No le contesté.
+- **123.5s** Porque en ese momento me cayó algo en la nariz.
+- **125.7s** Un copo de nieve.
+- **126.6s** Y otro.
+- **127s** En medio del mar, en plena isla de palmeras, empezó a nevar.
+- **130.4s** El copo del reloj iba creciendo.
+- **132.1s** Y con él, el frío.
+- **133.2s** Las palmeras se pusieron blancas.
+- **134.8s** Las olas se movían cada vez más lento,
+- **137.1s** como si el mar se estuviera durmiendo.
+- **138.6s** Y la gente de las balsas, que seguía colgada de mis muros,
+- **141.4s** empezó a temblar.
+- **142.3s** Abrí la puerta.
+- **143.1s** No les pregunté nada.
+- **144s** Entraron todos.
+- **144.9s** Fue como meter un estadio en un baño.
+- **146.6s** Había gente en la escalera, gente en latina,
+- **148.9s** gente dormida parada en la cocina.
+- **150.7s** Un señor se acomodó dentro de mi ropero y cerró la puerta.
+- **153.5s** Y todavía quedaba la mitad afuera,
+- **155.3s** en el patio, abrazados para no congelarse.
+- **157.6s** Yo tenía cinco monedas en la mano.
+- **159.4s** Las de ese día.
+- **160.1s** Y conté.
+- **160.6s** Una cobija, una moneda.
+- **161.9s** Éramos cientos.
+- **163s** Iba a tardar meses en tapar a todos.
+- **164.9s** Y el mar se congelaba en 30 días.
+- **166.7s** Mi primera idea fue tapar el patio.
+- **168.9s** Gasté tres monedas en una lona gigante.
+- **171.3s** De esas de circo.
+- **172.3s** Y entre 20 personas la amarramos de los muros para hacer un techo.
+- **175.6s** Por un momento funcionó.
+- **176.8s** La nieve dejó de caer adentro y la gente aplaudió.
+- **179.4s** Luego sopló el viento.
+- **180.8s** La lona se infló como un globo.
+- **182.5s** Se soltó de un lado y salió volando.
+- **184.5s** Y colgado de la última cuerda iba un señor.
+- **186.7s** El del ropero, que no la quiso soltar.
+- **188.6s** Subió tres metros.
+- **189.8s** Cinco.
+- **190.4s** Gritaba cosas que no se entendían.
+- **192.1s** Lia fue la única que reaccionó.
+- **193.6s** Estiró las manos hacia la cuerda y la congeló de punta a punta.
+- **197.1s** Hasta que se puso tieza como un palo y se quedó pegada al piso.
+- **200.3s** El señor bajó resbalando por el hielo y aterrizó sentado en la nieve.
+- **203.7s** Se levantó, se sacudió y se regresó a su ropero sin decir nada.
+- **207.2s** Lia se quedó viendo sus manos.
+- **208.9s** La cuerda seguía ahí, dura, quieta, sin moverse con el viento.
+- **212.3s** Lo que se congela no se lo lleva el aire, dijo.
+- **214.8s** ¿Y si hago casas de hielo?
+- **216.2s** Todos se rieron.
+- **217.1s** ¿Casas de hielo para no tener frío?
+- **219s** Pero Lia salió a la nieve.
+- **220.4s** Puso las manos en el piso y del suelo subieron bloques.
+- **223s** Uno sobre otro hasta formar un iglú.
+- **225.2s** Luego otro y otro.
+- **226.7s** En una tarde la isla se llenó de iglús alrededor de mi casa.
+- **229.9s** Y adentro no corría el viento.
+- **231.8s** Pero el hielo no calienta.
+- **233s** La gente seguía temblando dentro de los iglús.
+- **235.2s** Y ahí me acordé de alguien.
+- **236.6s** Bruno estaba sentado solo en una esquina.
+- **238.7s** Desde que empezó la lluvia no había prendido ni una chispa.
+- **241.6s** Se veía las manos como si fueran de otro.
+- **243.6s** Gasté dos monedas en una sola cosa.
+- **246s** Una chimenea de piedra.
+- **247.2s** Apareció en medio de la sala.
+- **248.8s** ¡Prendela! Bruno me vio.
+- **250s** Luego vio la chimenea.
+- **251s** Estiró la mano y salió un chorro de fuego que la llenó entera.
+- **254.5s** La sala se puso naranja.
+- **255.9s** Y por primera vez desde que se acabó el mundo, la gente dejó de temblar.
+- **259.4s** Bruno se quedó viendo el fuego.
+- **260.9s** Su poder, el que se veía tan inútil bajo la lluvia, estaba salvando a todos.
+- **264.9s** Y se le notaba en la cara.
+- **266s** Esa noche fue de casa en casa.
+- **267.6s** Entraba a cada iglú, prendía una fogata en medio y salía corriendo antes de que se derritiera.
+- **272.1s** Bueno, casi siempre.
+- **273.1s** En tres iglús llegó tarde y el techo se le cayó encima en forma de agua.
+- **276.5s** Lia lo perseguía por toda la isla rehaciendo techos.
+- **279.1s** Con las monedas de cada día compré lo que faltaba.
+- **281.5s** Hoyas de sopa, una moneda, calcetines gruesos, una moneda del par y gasté poco.
+- **286s** Porque había aprendido que con poco se aguanta mucho si alguien más pone lo que tú no tienes.
+- **290.5s** Pero el mar no esperaba.
+- **292.2s** Una tarde, ya casi de noche, un niño gritó desde la azotea.
+- **295.5s** Allá afuera, lejos, había una balsa que no había llegado.
+- **298.9s** Una señora y dos niños remando con las manos.
+- **301.5s** Y alrededor de ellos, el mar se estaba poniendo blanco.
+- **304.4s** Se les estaba congelando el agua encima.
+- **306.4s** Cada vez que remaban, el remo se quedaba pegado.
+- **308.6s** Lia corrió a la orilla e hizo un camino de hielo hacia ellos.
+- **311.8s** Se aventó encima y empezó a correr.
+- **313.7s** A los 20 pasos, crack.
+- **315.2s** El camino era muy delgado.
+- **316.8s** Se partió debajo de ella y se le hundió un pie en el agua helada.
+- **319.9s** Bruno la jaló de la chamarra antes de que se fuera completa.
+- **322.6s** La balsa estaba cada vez más lejos y el hielo cada vez más duro.
+- **326.4s** En unos minutos ya no iban a poder ni moverse.
+- **328.8s** Apreté la esfera.
+- **329.7s** Dos monedas.
+- **330.4s** Una cuerda larguísima y un trineo de madera.
+- **333s** Lia, no hagas un camino.
+- **334.5s** Haz el piso grueso, nada más donde yo voy pisando.
+- **337s** Me subí al trineo con la cuerda amarrada a la cintura
+- **339.7s** y la otra punta en las manos de toda la gente de la playa.
+- **342.6s** Lia iba detrás de mí, congelando el agua bajo el trineo,
+- **345.5s** capa sobre capa mientras yo avanzaba.
+- **347.5s** Pero ya era de noche, no se veía nada.
+- **349.9s** No sabía si iba hacia la balsa o hacia el mar abierto
+- **352.4s** y entonces se prendió una luz.
+- **354.4s** Era Tomás.
+- **355.1s** Estaba parado en la orilla, con las dos manos arriba
+- **357.4s** y sus rayos brillaban como un faro.
+- **359.5s** Nadie se le acercaba nunca por miedo a que les diera toque
+- **362s** y ahora todos estaban viendo hacia donde él alumbraba.
+- **364.7s** Ahí estaba la balsa.
+- **365.6s** Llegué, amarré la cuerda y grité.
+- **367.8s** Desde la playa 100 personas jalaron al mismo tiempo.
+- **370.7s** El trineo, la balsa, la señora, los niños, Lia y yo
+- **374.3s** regresamos deslizándonos sobre el hielo nuevo
+- **376.6s** y justo cuando tocamos la arena detrás de nosotros
+- **379.1s** el mar entero tronó y se cerró.
+- **381.4s** La señora abrazó a Tomás.
+- **382.8s** Tomás no supo qué hacer con los brazos.
+- **384.7s** Los dejó prendidos un rato más, por si acaso.
+- **386.9s** Al día siguiente salí y no había olas.
+- **389.3s** El mar entero estaba quieto, blanco, duro.
+- **392s** Se había congelado de aquí hasta donde se perdía la vista.
+- **394.5s** Por primera vez desde la gota, la isla ya no era una isla.
+- **398s** Era un punto en medio de una pista de hielo
+- **400s** y por esa pista venía alguien caminando.
+- **402.3s** Primero vi uno, luego 10.
+- **403.9s** Luego un grupo enorme que avanzaba sobre el mar congelado
+- **406.5s** y al frente un chavo grande que cada vez que pisaba
+- **409.2s** levantaba pedazos de piedra del hielo.
+- **411.1s** Se llamaba Rex.
+- **412.1s** Su esfera había sido la de piedra.
+- **413.8s** Separó frente a mis muros y gritó
+- **415.3s** Ya sabemos que tú tienes la esfera dorada.
+- **417.6s** Danos la isla y no te pasa nada.
+- **419.3s** Rex levantó los brazos.
+- **420.6s** Del hielo salió una mano de piedra gigante.
+- **422.8s** Se agarró de mi muro y lo empezó a jalar.
+- **424.9s** El metal crujió.
+- **425.8s** La gente de los iglus corrió a meterse a mi casa.
+- **428.1s** Tomás se subió a la azotea y le lanzó un rayo a la mano.
+- **430.5s** El rayo le pegó.
+- **431.4s** Chispo roteó y nada.
+- **432.7s** La piedra no siente los rayos, ni se movió.
+- **435s** Lia lo intentó después.
+- **436.3s** Le congeló los dedos a la mano de piedra para pegarlos al hielo.
+- **439.2s** Rex solo apretó el puño y el hielo se hizo polvo.
+- **441.9s** El muro se dobló otro poco.
+- **443.4s** Ya se veía el patio por la rendija.
+- **445.3s** Yo tenía en la bolsa 130 monedas.
+- **447.6s** Todo lo que había juntado desde el copo.
+- **449.3s** Y entonces, vi a Bruno parado en la azotea viendo el hielo.
+- **452.3s** Y tuve una idea.
+- **453.3s** Apreté la esfera y gasté 100 monedas en una sola cosa.
+- **456.7s** Una línea de carbón negro.
+- **458.1s** De esas que se usan para azar.
+- **459.5s** Que rodeó toda la isla por fuera de los muros.
+- **461.9s** Sobre el hielo.
+- **462.6s** Bruno, la línea.
+- **463.8s** Bruno entendió.
+- **464.7s** Se aventó desde la azotea a la nieve.
+- **466.4s** Puso las dos manos en el carbón y gritó.
+- **468.7s** El fuego corrió por la línea como una mecha.
+- **471.1s** Dio la vuelta completa a la isla en segundos
+- **473.1s** y se volvió un anillo de llamas.
+- **475.1s** El hielo empezó a tronar.
+- **476.7s** Salió vapor por todos lados.
+- **478.1s** Y de repente, crack.
+- **479.6s** El mar congelado se partió en un círculo perfecto alrededor de nosotros.
+- **483.5s** Rex y su grupo se quedaron parados en el pedazo de afuera.
+- **486.2s** Y ese pedazo empezó a alejarse.
+- **488s** Flotando, despacio.
+- **489.3s** Como una balsa gigante de hielo.
+- **491.3s** Rex golpeaba el piso y salían piedras.
+- **493.3s** Pero ninguna llegaba.
+- **494.4s** Los vimos irse hasta que fueron un punto.
+- **496.4s** La isla volvía a ser isla.
+- **498s** Bruno estaba sentado en la nieve.
+- **499.5s** Todo negro de carbón, riendose solo.
+- **501.7s** Esa noche, mientras todos dormían junto al fuego,
+- **504.3s** salía a ver el reloj.
+- **505.4s** El copo ya estaba lleno.
+- **506.6s** Brillando.
+- **507.4s** Y debajo, apenas, se empezaba a aprender el siguiente.
+- **510.1s** Era un volcán.
+- **511s** Y yo era el único que lo había visto.
+- **513.1s** El copo se apagó y la nieve se fue en una mañana.
+- **515.9s** Pero el mar no estaba tibio.
+- **517.2s** Estaba caliente.
+- **518.2s** Salía vapor del agua y los peces nadaban hacia afuera,
+- **521.2s** lejos de la isla.
+- **522.1s** No le dije a nadie lo que había visto.
+- **523.7s** Solo empecé a guardar monedas otra vez.
+- **525.5s** Cinco al día.
+- **526.4s** Ni una más, ni una menos.
+- **527.7s** Bruno se dio cuenta.
+- **528.7s** ¿Por qué ya no compras nada?
+- **529.8s** Porque viene algo.
+- **530.7s** ¿Cómo sabes?
+- **531.4s** No le contesté.
+- **532.2s** Y él se me quedó viendo más tiempo del normal.
+- **534.2s** Una tarde, el piso tembló.
+- **535.7s** Los vasos se cayeron de la mesa.
+- **537.4s** Corrimos a la playa y a unos 100 metros de la isla,
+- **540.1s** el mar empezó a hervir.
+- **541.4s** A hacer burbujas gigantes,
+- **543.2s** hasta que algo salió del agua.
+- **544.7s** Una montaña negra.
+- **546.1s** Subió y subió.
+- **547.5s** Echando humo.
+- **548.5s** Más alta que mis muros.
+- **549.9s** Más alta que las palmeras.
+- **551.3s** Un volcán.
+- **552.1s** Pegado a mi isla.
+- **553.3s** Y escupió.
+- **554.1s** Del cráter salieron piedras de fuego.
+- **556.1s** Del tamaño de una lavadora.
+- **557.7s** Que volaban por el cielo y caían por todos lados.
+- **560.2s** Una cayó en la playa y hizo un hoyo.
+- **562.1s** Otra cayó en un igloo y lo volvió charco.
+- **564.2s** La gente corrió a mi casa otra vez.
+- **566.2s** Pero ahora mi casa era el problema.
+- **568.1s** Los muros eran de metal.
+- **569.3s** Sí, pero el techo no.
+- **570.6s** Y una piedra de fuego cayó justo encima
+- **572.7s** y lo atravesó como si fuera de papel.
+- **574.9s** Yo tenía 90 monedas.
+- **576.6s** Un techo de metal para toda la casa costaba muchísimo más.
+- **579.9s** Hice las cuentas en voz alta y nadie dijo nada.
+- **582.5s** No alcanzaba.
+- **583.4s** Pero sí alcanzaba para un techo de metal delgado.
+- **585.7s** Uno que no aguantara una piedra entera.
+- **587.6s** Pero sí una que ya viniera fría.
+- **589.7s** Fui con Lía.
+- **590.3s** ¿Puedes congelar algo que va volando?
+- **592s** Nunca lo he intentado.
+- **592.9s** Hoy lo vas a intentar.
+- **594.3s** Compré el techo.
+- **595.1s** 80 monedas.
+- **596.2s** Apareció encima de la casa.
+- **597.8s** Brillante.
+- **598.5s** Delgado.
+- **599.1s** Y la primera piedra que le cayó,
+- **600.7s** lo dobló.
+- **601.3s** Todos voltearon a verme.
+- **602.6s** Entonces Lía subió a la azotea.
+- **604.3s** La siguiente piedra venía directo.
+- **606.1s** Roja.
+- **606.8s** Echando humo.
+- **607.6s** Lía estiró los brazos
+- **608.7s** y le lanzó un chorro de hielo.
+- **610.4s** Y falló.
+- **610.9s** El hielo pasó de lado
+- **611.9s** y la piedra le pegó al techo
+- **613.3s** y lo hundió otro poco.
+- **614.4s** Lía se tapó la cara.
+- **615.7s** La segunda también la falló.
+- **617.3s** Las piedras venían muy rápido
+- **618.7s** y no sabía de dónde iban a salir.
+- **620.5s** Tomás se subió junto a ella.
+- **621.7s** Se quedó viendo el cráter.
+- **623.1s** Y cada vez que el volcán iba a escupir
+- **624.8s** se veía un brillo rojo adentro.
+- **626.5s** Un segundo antes.
+- **627.6s** Izquierda.
+- **628.2s** Gritó Tomás.
+- **629.2s** Lía volteó a la izquierda.
+- **630.6s** Ahí venía.
+- **631.4s** Le lanzó el chorro.
+- **632.4s** La piedra se puso blanca en el aire.
+- **634.3s** Se hizo hielo con lava adentro.
+- **636.2s** Y cuando cayó al techo
+- **637.1s** rebotó con un glonk
+- **638.5s** y se partió en pedazos.
+- **640s** La gente gritó de emoción.
+- **641.6s** Derecha.
+- **642.3s** Arriba.
+- **642.9s** Dos juntas.
+- **643.7s** Lía estuvo toda esa tarde en la azotea.
+- **645.8s** Congelando piedras
+- **646.6s** como quien bate a pelotas.
+- **647.8s** Con Tomás a un lado
+- **648.6s** gritándole de dónde venían.
+- **650.1s** Bruno se encargaba de las que caían en la playa.
+- **652.3s** Con su fuego las hacía explotar en el aire
+- **654.2s** antes de tocar el piso.
+- **655.5s** Y salían chispas como fuegos artificiales.
+- **657.8s** Los niños aplaudían cada una.
+- **659.6s** Por primera vez
+- **660.3s** la isla funcionaba como equipo.
+- **661.9s** Y yo casi no había gastado.
+- **663.5s** Hasta que el volcán dejó de escupir piedras
+- **665.6s** y empezó a escupir lava.
+- **667.3s** Un río naranja bajó por la montaña.
+- **669.3s** Se metió al mar entre burbujas y vapor
+- **670.9s** y empezó a avanzar hacia nosotros.
+- **672.8s** Y no venía hacia la playa.
+- **674.2s** Venía hacia el tanque.
+- **675.8s** En la orilla de atrás
+- **676.6s** estaba el único tanque de agua
+- **678.3s** para tomar que teníamos.
+- **679.3s** Lo había comprado al principio
+- **680.5s** con lluvia de la primera oleada.
+- **682.3s** Si la lava lo tocaba
+- **683.2s** se iba a hervir y se iba a romper.
+- **685s** Y en medio de un mar caliente
+- **686.3s** sin agua para tomar
+- **687.5s** no íbamos a aguantar ni una semana.
+- **689.5s** Lía corrió a la orilla
+- **690.5s** y empezó a congelar la lava.
+- **692s** La lava se volvía a piedra negra.
+- **693.6s** Dura, fría,
+- **694.7s** pero atrás venía más.
+- **696s** Y más.
+- **696.7s** Lía congelaba un pedazo
+- **697.8s** y la lava se le subía encima.
+- **699.4s** Le temblaban los brazos.
+- **700.6s** Ya no le salía hielo.
+- **701.7s** Le salía escarcha.
+- **702.7s** Con precubetas.
+- **703.6s** Cinco monedas.
+- **704.5s** La gente hizo una fila del mar al tanque
+- **706.4s** y empezaron a echarle agua a la lava.
+- **709.3s** Con un ruido como de olla.
+- **710.7s** Y la lava ni se detenía.
+- **712.2s** El río Naranja ya estaba a 10 pasos del tanque.
+- **714.6s** Luego a 5
+- **715.2s** y del otro lado del volcán
+- **716.7s** alguien ya lo estaba viendo.
+- **718.3s** Rex llegó caminando sobre la lava
+- **720.1s** que Lía había enfriado.
+- **721.4s** Sin prisa,
+- **722.1s** con su grupo atrás.
+- **723s** Le vi la cara
+- **723.6s** y pensé que venía a terminarlo de la otra vez.
+- **725.8s** Pero no grito.
+- **726.5s** Se arrodilló junto a la lava,
+- **727.8s** metió las manos al piso
+- **729s** y la tierra se abrió.
+- **730.5s** Un canal de piedra.
+- **731.8s** Largo y hondo
+- **732.5s** se abrió desde la lava hasta el mar.
+- **734.5s** El río Naranja se fue por ahí
+- **735.9s** lejos del tanque
+- **736.9s** y cayó al agua
+- **737.6s** con una columna de vapor
+- **738.7s** que llegó hasta las nubes.
+- **740.4s** Rex se levantó
+- **741.1s** y se sacudió a las manos.
+- **742.4s** Vengo en paz.
+- **743.3s** Se nos derritió el hielo
+- **744.2s** y casi nos ahogamos.
+- **745.4s** Dejen de ayudar.
+- **746.2s** Yo no quería.
+- **746.9s** Pero en ese momento
+- **747.7s** otra piedra de fuego
+- **748.9s** venía directo a un grupo de niños en la playa.
+- **751.2s** Y Rex levantó un muro de piedra
+- **752.7s** del piso en un segundo.
+- **754s** La piedra se estrelló contra el muro
+- **755.5s** y los niños ni se movieron.
+- **757.1s** La gente lo aplaudió
+- **758s** y Rex entró a la isla.
+- **759.4s** Tengo que decirlo.
+- **760.3s** Ayudó mucho.
+- **761.3s** Levantó paredes de piedra
+- **762.5s** alrededor de los iglus.
+- **763.7s** Hizo bancas, escaleras,
+- **765.3s** un muelle.
+- **765.7s** En pocos días
+- **766.4s** la isla estaba más fuerte que nunca
+- **768.2s** y el volcán se fue quedando sin fuego
+- **769.9s** hasta que solo echaba un humo delgado.
+- **771.9s** Pero lia,
+- **772.7s** sin darse cuenta,
+- **773.7s** había construido otra cosa.
+- **775.5s** Con toda la lava que congeló
+- **776.9s** quedó un camino.
+- **777.8s** Un puente de piedra negra
+- **779.1s** que iba del volcán
+- **780.1s** a mi isla.
+- **781s** Por ahí había llegado Rex
+- **782.1s** y por ahí
+- **782.8s** podía llegar cualquiera.
+- **784s** Yo no le quitaba los ojos de encima a Rex
+- **786s** y no me di cuenta
+- **786.8s** de que Rex
+- **787.5s** tampoco me los quitaba a mí.
+- **789.2s** Cada noche,
+- **790s** cuando todos se dormían
+- **791s** yo salía a la playa
+- **792.3s** a ver el reloj.
+- **793s** Me sentaba en la arena
+- **793.9s** con una vara
+- **794.4s** y dibujaba lo que veía
+- **795.8s** para no olvidarlo.
+- **796.6s** Pensaba que estaba solo.
+- **797.8s** No estaba solo.
+- **798.7s** Esto lo supe mucho después
+- **800s** porque Bruno me lo contó.
+- **801.4s** Una de esas noches
+- **802.2s** Rex lo despertó.
+- **803.5s** Ven, quiero enseñarte algo.
+- **804.7s** Lo llevó detrás de las palmeras.
+- **806.1s** Desde ahí
+- **806.4s** me vieron sentado en la arena
+- **807.8s** viendo el cielo
+- **808.6s** haciendo dibujos con la vara.
+- **810.1s** Rex esperó a que me metiera a la casa
+- **811.7s** y luego
+- **812.2s** lo llevó a ver
+- **812.9s** lo que había dibujado.
+- **813.9s** Era un tornado.
+- **814.7s** Bruno volteó al cielo.
+- **815.9s** En el reloj
+- **816.5s** se veía el volcán.
+- **817.7s** Grande, brillando.
+- **818.8s** Nada más, ningún tornado.
+- **820.1s** Dibuja lo que todavía no sale.
+- **821.6s** Le dijo Rex.
+- **822.1s** Así fue con el volcán, ¿no?
+- **823.4s** Guardó monedas
+- **824.1s** antes de que te emblara.
+- **825.1s** Bruno no contestó.
+- **826.2s** Rex lo llevó a mi casa.
+- **827.4s** Despacio, sin hacer ruido.
+- **828.7s** Y le enseñó debajo de mi cama.
+- **830.1s** Frascos, llenos de monedas otra vez.
+- **832s** La gente come sopa aguada
+- **833.3s** y él guarda.
+- **834.2s** ¿Para qué guarda, Bruno?
+- **835.3s** ¿Para quién?
+- **835.9s** Bruno se quedó viendo los frascos.
+- **837.8s** Su casa es de metal.
+- **838.9s** Siguió Rex.
+- **839.7s** Adentro caben 10.
+- **840.8s** Cuando venga lo peor
+- **841.6s** va a cerrar la puerta.
+- **842.9s** ¿Y tú crees que vas a ser uno de los 10?
+- **845s** El que se rió de él en la plaza.
+- **846.6s** Eso fue lo que lo movió.
+- **847.6s** No el dibujo.
+- **848.4s** No los frascos.
+- **849.3s** Bruno se acordó de su risa en la plaza.
+- **851.1s** Del piso.
+- **851.7s** De toda la gente ríendose con él.
+- **853.4s** Y de que me preguntó dos veces
+- **854.9s** cómo sabía las cosas.
+- **856.3s** Y yo dos veces me quedé callado.
+- **858.1s** Esa noche Bruno no durmió.
+- **859.8s** Yo sí.
+- **860.2s** Y a la mañana siguiente,
+- **861.4s** cuando salí,
+- **862s** Bruno ya no me saludó.
+- **863.3s** Esa misma noche,
+- **864.4s** en el reloj,
+- **865.1s** el volcán se terminó de llenar.
+- **866.7s** Y debajo,
+- **867.3s** la figura que yo había dibujado en la arena
+- **869.2s** ya se veía clara.
+- **870.4s** Un tornado.
+- **871.2s** A la mañana siguiente,
+- **872.3s** junté a todos en la playa.
+- **873.6s** Escúchenme.
+- **874.2s** Viene un tornado.
+- **875.2s** Tenemos que amarrar todo.
+- **876.2s** Guardar la comida abajo y...
+- **878.1s** ¿Cómo sabes?
+- **878.8s** Dijo Rex,
+- **879.5s** cruzado de brazos.
+- **880.5s** Porque está en el reloj.
+- **881.6s** Todos voltearon al cielo.
+- **882.9s** El reloj seguía mostrando el volcán.
+- **884.9s** Nadie veía ningún tornado.
+- **886.5s** Y entonces,
+- **887.3s** Bruno dio un paso adelante.
+- **888.6s** Tenía la cara seria,
+- **889.7s** la que nunca le había visto.
+- **891.1s** Supíste lo del agua
+- **892s** antes que nadie.
+- **893s** Supíste lo del volcán
+- **894s** antes que nadie.
+- **895.1s** Te vi dibujar el tornado en la arena
+- **896.5s** antes de que existiera.
+- **897.9s** Y debajo de tu cama,
+- **899s** hay frascos llenos.
+- **900.2s** Se volteó hacia la gente.
+- **901.3s** Él puso el reloj.
+- **902.5s** Silencio.
+- **903s** Como en la plaza,
+- **903.8s** el día que agarré la esfera.
+- **905s** Pero esta vez,
+- **905.6s** nadie se rió.
+- **906.7s** Vi las caras.
+- **907.3s** La señora de la balsa
+- **908.2s** con sus dos niños.
+- **909.2s** Los niños de las piedras de fuego.
+- **910.7s** Tomás, que bajó las manos.
+- **912s** Lia, con la boca abierta.
+- **913.2s** Y ninguno me defendió.
+- **914.4s** Porque tenía sentido.
+- **915.5s** El único con el poder raro.
+- **917s** El único que guardaba monedas
+- **918.5s** antes de cada desastre.
+- **919.9s** El único que siempre sabía.
+- **922s** Y en ese momento,
+- **923.1s** arriba de nosotros,
+- **924.3s** el reloj se prendió.
+- **925.4s** El volcán se apagó.
+- **926.4s** Y el tornado se encendió
+- **927.5s** enorme en el cielo.
+- **929s** Justo como yo dije.
+- **930.2s** Y eso fue lo peor
+- **931.3s** que me pudo pasar.
+- **932.4s** Nadie gritó.
+- **933.3s** Nadie me empujó.
+- **934.3s** Solo me fueron rodeando.
+- **935.8s** Despacio.
+- **936.2s** Hasta que quedé con la espalda
+- **937.4s** contra el mar.
+- **938s** Rex habló por todos.
+- **939.4s** Si tu controlas el reloj,
+- **940.6s** sin ti se acaban las oleadas.
+- **942.1s** Te vas de la isla
+- **942.9s** y la esfera se queda.
+- **944.1s** Me abrió la mano
+- **944.8s** y me la...

@@ -1,8 +1,8 @@
 # Vídeos estudiados
 
-235 vídeos completos en 12 categorías.
+244 vídeos completos en 12 categorías.
 
-## Salud cuerpo y belleza (53)
+## Salud cuerpo y belleza (55)
 
 | Vídeo | Vistas | Com/1K | Guard/1K | Compart/1K | Gancho |
 |---|---|---|---|---|---|
@@ -56,7 +56,9 @@
 | [@ayy_bebaa - Las tuyas también](Salud%20cuerpo%20y%20belleza/@ayy_bebaa%20-%20Las%20tuyas%20también/estudio.md) | 4500000 | 0.3 | 8.32 | 6.31 | 7 |
 | [@ayy_bebaa - El SERUM que](Salud%20cuerpo%20y%20belleza/@ayy_bebaa%20-%20El%20SERUM%20que/estudio.md) | 3800000 | 0.24 | 17.65 | 4.76 | 8 |
 | [@soyundato - SORRY PERO...ESO LE](Salud%20cuerpo%20y%20belleza/@soyundato%20-%20SORRY%20PERO...ESO%20LE/estudio.md) | 3600000 | 0.34 | 7.53 | 20.81 | 9 |
+| [@globix12 - Las adicciones más](Salud%20cuerpo%20y%20belleza/@globix12%20-%20Las%20adicciones%20más/estudio.md) | 3500000 | 1.24 | 14.63 | 9.37 | 9 |
 | [@tuqueeresinteligente - Por qué te (2)](Salud%20cuerpo%20y%20belleza/@tuqueeresinteligente%20-%20Por%20qué%20te%20%282%29/estudio.md) | 3400000 | 0.46 | 5.95 | 9.26 | 6 |
+| [@globix12 - Los peores dolores](Salud%20cuerpo%20y%20belleza/@globix12%20-%20Los%20peores%20dolores/estudio.md) | 3100000 | 0.16 | 4.11 | 3.55 | 7 |
 | [@tuqueeresinteligente - Por qué te](Salud%20cuerpo%20y%20belleza/@tuqueeresinteligente%20-%20Por%20qué%20te/estudio.md) | 2500000 | 0.69 | 11.66 | 17.4 | 8 |
 | [@amordeanimales1 - Qué siente tu](Salud%20cuerpo%20y%20belleza/@amordeanimales1%20-%20Qué%20siente%20tu/estudio.md) | 1400000 | 3.45 | 36.66 | 19.0 | 9 |
 
@@ -148,6 +150,40 @@
 | [@dateunshortxtra - Por qué solo](Historia%20y%20geografía/@dateunshortxtra%20-%20Por%20qué%20solo/estudio.md) | 1400000 | 1.47 | 13.85 | 5.73 | 8 |
 | [@amordeanimales1 - Cómo murió de](Historia%20y%20geografía/@amordeanimales1%20-%20Cómo%20murió%20de/estudio.md) | 1400000 | 5.37 | 18.23 | 17.0 | 8 |
 
+## Storytime animado (29)
+
+| Vídeo | Vistas | Com/1K | Guard/1K | Compart/1K | Gancho |
+|---|---|---|---|---|---|
+| [@thevanroblox - En este pueblo](Storytime%20animado/@thevanroblox%20-%20En%20este%20pueblo/estudio.md) | 14800000 | 0.63 | 9.75 | 17.86 | 6 |
+| [@emptymind63 - La chica que](Storytime%20animado/@emptymind63%20-%20La%20chica%20que/estudio.md) | 13100000 | 0.5 | 7.91 | 6.29 | 9 |
+| [@nuko.yt - En esta ciudad](Storytime%20animado/@nuko.yt%20-%20En%20esta%20ciudad/estudio.md) | 12700000 | 0.13 | 4.46 | 4.78 | 8 |
+| [@gelo2mc1 - NADIE PISA LA](Storytime%20animado/@gelo2mc1%20-%20NADIE%20PISA%20LA/estudio.md) | 11800000 | 0.15 | 3.84 | 3.87 | 7 |
+| [@gelo2mc1 - EN ESTE PUEBLO](Storytime%20animado/@gelo2mc1%20-%20EN%20ESTE%20PUEBLO/estudio.md) | 10600000 | 0.1 | 3.7 | 3.08 | 7 |
+| [@gelo2mc1 - NADIE TIRA SU](Storytime%20animado/@gelo2mc1%20-%20NADIE%20TIRA%20SU/estudio.md) | 10300000 | 0.37 | 7.25 | 4.19 | 7 |
+| [@custerkcraft - CORRE](Storytime%20animado/@custerkcraft%20-%20CORRE/estudio.md) | 9600000 | 0.18 | 4.64 | 3.1 | 8 |
+| [@emptymind63 - Quedó atrapado 3](Storytime%20animado/@emptymind63%20-%20Quedó%20atrapado%203/estudio.md) | 8500000 | 0.32 | 7.95 | 5.78 | 9 |
+| [@delirio.exe6 - Una familia me](Storytime%20animado/@delirio.exe6%20-%20Una%20familia%20me/estudio.md) | 8500000 | 0.17 | 3.87 | 0.92 | 7 |
+| [@thevanroblox - En este pueblo (2)](Storytime%20animado/@thevanroblox%20-%20En%20este%20pueblo%20%282%29/estudio.md) | 8100000 | 0.83 | 13.12 | 23.56 | 6 |
+| [@emptymind63 - Bukele en Haití](Storytime%20animado/@emptymind63%20-%20Bukele%20en%20Haití/estudio.md) | 8000000 | 0.39 | 6.75 | 4.94 | 8 |
+| [@emptymind63 - Un soldado de](Storytime%20animado/@emptymind63%20-%20Un%20soldado%20de/estudio.md) | 7700000 | 0.33 | 10.48 | 4.19 | 8 |
+| [@emptymind63 - Esperó 23 años](Storytime%20animado/@emptymind63%20-%20Esperó%2023%20años/estudio.md) | 7400000 | 0.29 | 6.55 | 4.12 | 8 |
+| [@gelo2mc1 - EN ESTE PUEBLO (3)](Storytime%20animado/@gelo2mc1%20-%20EN%20ESTE%20PUEBLO%20%283%29/estudio.md) | 7300000 | 0.17 | 4.5 | 5.38 | 6 |
+| [@gelo2mc1 - EN ESTE PUEBLO (4)](Storytime%20animado/@gelo2mc1%20-%20EN%20ESTE%20PUEBLO%20%284%29/estudio.md) | 6800000 | 0.13 | 5.85 | 4.06 | 7 |
+| [@gelo2mc1 - EN ESTE PUEBLO (2)](Storytime%20animado/@gelo2mc1%20-%20EN%20ESTE%20PUEBLO%20%282%29/estudio.md) | 5900000 | 0.17 | 6.95 | 3.36 | 7 |
+| [@gelo2mc1 - NADIE CAMINA DERECHO](Storytime%20animado/@gelo2mc1%20-%20NADIE%20CAMINA%20DERECHO/estudio.md) | 5700000 | 0.46 | 7.47 | 6.7 | 7 |
+| [@gelo2mc1 - Fábula animada en](Storytime%20animado/@gelo2mc1%20-%20Fábula%20animada%20en/estudio.md) | 5600000 | 0.82 | 10.8 | 4.39 | 7 |
+| [@gelo2mc1 - EN ESTE PUEBLO (5)](Storytime%20animado/@gelo2mc1%20-%20EN%20ESTE%20PUEBLO%20%285%29/estudio.md) | 5500000 | 0.14 | 5.9 | 3.33 | 8 |
+| [@emptymind63 - Multimillonarios pagaron 250](Storytime%20animado/@emptymind63%20-%20Multimillonarios%20pagaron%20250/estudio.md) | 5300000 | 0.27 | 8.34 | 3.85 | 9 |
+| [@aventurasen1minuto - Le puso neumáticos](Storytime%20animado/@aventurasen1minuto%20-%20Le%20puso%20neumáticos/estudio.md) | 3600000 | 0.05 | 3.04 | 0.7 | 6 |
+| [@delirio.exe6 - Una historia increíble](Storytime%20animado/@delirio.exe6%20-%20Una%20historia%20increíble/estudio.md) | 3600000 | 0.12 | 2.38 | 1.07 | 6 |
+| [@delirio.exe6 - Unas sirenas lucha](Storytime%20animado/@delirio.exe6%20-%20Unas%20sirenas%20lucha/estudio.md) | 2700000 | 0.1 | 3.21 | 0.86 | 6 |
+| [@delirio.exe6 - El pulpo ladrón](Storytime%20animado/@delirio.exe6%20-%20El%20pulpo%20ladrón/estudio.md) | 2600000 | 0.17 | 2.21 | 0.8 | 6 |
+| [@anatoly4953 - EN ESTE MUNDO](Storytime%20animado/@anatoly4953%20-%20EN%20ESTE%20MUNDO/estudio.md) | 2000000 | 0.12 | 9.81 | 4.94 | 8 |
+| [@delirio.exe6 - Quería escapar pero](Storytime%20animado/@delirio.exe6%20-%20Quería%20escapar%20pero/estudio.md) | 2000000 | 0.14 | 3.87 | 1.42 | 7 |
+| [@anatoly4953 - SE RIERON DE](Storytime%20animado/@anatoly4953%20-%20SE%20RIERON%20DE/estudio.md) | 1900000 | 0.48 | 8.79 | 2.57 | 8 |
+| [@anatoly4953 - MI CRUSH ME](Storytime%20animado/@anatoly4953%20-%20MI%20CRUSH%20ME/estudio.md) | 1600000 | 0.89 | 19.38 | 3.23 | 9 |
+| [@amordeanimales1 - La gorila Koko](Storytime%20animado/@amordeanimales1%20-%20La%20gorila%20Koko/estudio.md) | 1500000 | 0.43 | 11.55 | 9.87 | 8 |
+
 ## Terror y misterio (28)
 
 | Vídeo | Vistas | Com/1K | Guard/1K | Compart/1K | Gancho |
@@ -210,33 +246,6 @@
 | [@importacrew - Tu coche se](Tutorial%20práctico/@importacrew%20-%20Tu%20coche%20se/estudio.md) | 2100000 | 0.27 | 11.44 | 16.38 | 8 |
 | [@nelito1mxn - Cómo distribuir un (2)](Tutorial%20práctico/@nelito1mxn%20-%20Cómo%20distribuir%20un%20%282%29/estudio.md) | 2100000 | 0.24 | 14.73 | 8.14 | 7 |
 | [@tuqueeresinteligente - Sabías que la](Tutorial%20práctico/@tuqueeresinteligente%20-%20Sabías%20que%20la/estudio.md) | 1800000 | 0.17 | 12.29 | 5.67 | 6 |
-
-## Storytime animado (22)
-
-| Vídeo | Vistas | Com/1K | Guard/1K | Compart/1K | Gancho |
-|---|---|---|---|---|---|
-| [@thevanroblox - En este pueblo](Storytime%20animado/@thevanroblox%20-%20En%20este%20pueblo/estudio.md) | 14800000 | 0.63 | 9.75 | 17.86 | 6 |
-| [@emptymind63 - La chica que](Storytime%20animado/@emptymind63%20-%20La%20chica%20que/estudio.md) | 13100000 | 0.5 | 7.91 | 6.29 | 9 |
-| [@nuko.yt - En esta ciudad](Storytime%20animado/@nuko.yt%20-%20En%20esta%20ciudad/estudio.md) | 12700000 | 0.13 | 4.46 | 4.78 | 8 |
-| [@gelo2mc1 - NADIE PISA LA](Storytime%20animado/@gelo2mc1%20-%20NADIE%20PISA%20LA/estudio.md) | 11800000 | 0.15 | 3.84 | 3.87 | 7 |
-| [@gelo2mc1 - EN ESTE PUEBLO](Storytime%20animado/@gelo2mc1%20-%20EN%20ESTE%20PUEBLO/estudio.md) | 10600000 | 0.1 | 3.7 | 3.08 | 7 |
-| [@gelo2mc1 - NADIE TIRA SU](Storytime%20animado/@gelo2mc1%20-%20NADIE%20TIRA%20SU/estudio.md) | 10300000 | 0.37 | 7.25 | 4.19 | 7 |
-| [@custerkcraft - CORRE](Storytime%20animado/@custerkcraft%20-%20CORRE/estudio.md) | 9600000 | 0.18 | 4.64 | 3.1 | 8 |
-| [@emptymind63 - Quedó atrapado 3](Storytime%20animado/@emptymind63%20-%20Quedó%20atrapado%203/estudio.md) | 8500000 | 0.32 | 7.95 | 5.78 | 9 |
-| [@thevanroblox - En este pueblo (2)](Storytime%20animado/@thevanroblox%20-%20En%20este%20pueblo%20%282%29/estudio.md) | 8100000 | 0.83 | 13.12 | 23.56 | 6 |
-| [@emptymind63 - Bukele en Haití](Storytime%20animado/@emptymind63%20-%20Bukele%20en%20Haití/estudio.md) | 8000000 | 0.39 | 6.75 | 4.94 | 8 |
-| [@emptymind63 - Un soldado de](Storytime%20animado/@emptymind63%20-%20Un%20soldado%20de/estudio.md) | 7700000 | 0.33 | 10.48 | 4.19 | 8 |
-| [@emptymind63 - Esperó 23 años](Storytime%20animado/@emptymind63%20-%20Esperó%2023%20años/estudio.md) | 7400000 | 0.29 | 6.55 | 4.12 | 8 |
-| [@gelo2mc1 - EN ESTE PUEBLO (3)](Storytime%20animado/@gelo2mc1%20-%20EN%20ESTE%20PUEBLO%20%283%29/estudio.md) | 7300000 | 0.17 | 4.5 | 5.38 | 6 |
-| [@gelo2mc1 - EN ESTE PUEBLO (4)](Storytime%20animado/@gelo2mc1%20-%20EN%20ESTE%20PUEBLO%20%284%29/estudio.md) | 6800000 | 0.13 | 5.85 | 4.06 | 7 |
-| [@gelo2mc1 - EN ESTE PUEBLO (2)](Storytime%20animado/@gelo2mc1%20-%20EN%20ESTE%20PUEBLO%20%282%29/estudio.md) | 5900000 | 0.17 | 6.95 | 3.36 | 7 |
-| [@gelo2mc1 - NADIE CAMINA DERECHO](Storytime%20animado/@gelo2mc1%20-%20NADIE%20CAMINA%20DERECHO/estudio.md) | 5700000 | 0.46 | 7.47 | 6.7 | 7 |
-| [@gelo2mc1 - Fábula animada en](Storytime%20animado/@gelo2mc1%20-%20Fábula%20animada%20en/estudio.md) | 5600000 | 0.82 | 10.8 | 4.39 | 7 |
-| [@gelo2mc1 - EN ESTE PUEBLO (5)](Storytime%20animado/@gelo2mc1%20-%20EN%20ESTE%20PUEBLO%20%285%29/estudio.md) | 5500000 | 0.14 | 5.9 | 3.33 | 8 |
-| [@emptymind63 - Multimillonarios pagaron 250](Storytime%20animado/@emptymind63%20-%20Multimillonarios%20pagaron%20250/estudio.md) | 5300000 | 0.27 | 8.34 | 3.85 | 9 |
-| [@aventurasen1minuto - Le puso neumáticos](Storytime%20animado/@aventurasen1minuto%20-%20Le%20puso%20neumáticos/estudio.md) | 3600000 | 0.05 | 3.04 | 0.7 | 6 |
-| [@anatoly4953 - EN ESTE MUNDO](Storytime%20animado/@anatoly4953%20-%20EN%20ESTE%20MUNDO/estudio.md) | 2000000 | 0.12 | 9.81 | 4.94 | 8 |
-| [@amordeanimales1 - La gorila Koko](Storytime%20animado/@amordeanimales1%20-%20La%20gorila%20Koko/estudio.md) | 1500000 | 0.43 | 11.55 | 9.87 | 8 |
 
 ## Relaciones y social (10)
 

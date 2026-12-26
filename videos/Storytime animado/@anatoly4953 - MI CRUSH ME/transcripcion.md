@@ -1,0 +1,400 @@
+# Audio
+Música: original sound - Anatoly Best🔥 – Anatoly Best🔥
+
+Descripción: 😈 ¡MI CRUSH ME CAMBIÓ POR EL HÉROE… ¡PERO AHORA SOY EL VILLANO MÁS PODEROSO DEL REINO! 🔥 parte 1 #Roblox #AnimaciónDeRoblox #HistoriasDeRoblox #RobloxEspañol
+
+- **0s** Mi crush me cambió por el héroe del reino, así que me volví el villano más fuerte.
+- **4.3s** Esa mañana, en el patio de la Academia Real, 400 aprendices de héroe veían el duelo.
+- **8.8s** Yo traía traje de villano, sombrero morado y rayos rojos saliendo de la mano.
+- **12.8s** En frente, Dorian, el héroe del reino, se doblaba hacia atrás con mi mano en el pecho.
+- **17.1s** Y Alba, mi crush, la que me cambió por él, corrió hacia nosotros con la mano estirada y gritó.
+- **21.4s** ¡Ya para!
+- **22.3s** Todo el patio pensó que me lo gritaba a mí, pero Alba guardaba un secreto que ni siquiera era suyo.
+- **26.7s** ¿Cómo terminé yo de villano?
+- **27.9s** Un mes antes, mi único poder era cargarle el escudo a Alba sin que se me cayera.
+- **32.4s** Esa mañana, todo el reino de Solaria estaba junto en la plaza mayor para el juramento del héroe.
+- **36.9s** En Solaria, el color de tu poder decidía quién eras.
+- **39.7s** El dorado era el color del héroe, y el héroe del reino era Dorian,
+- **42.8s** al que la espada dorada había elegido en esa misma plaza hacía un año.
+- **46.5s** El rojo era el color del villano, el que cada año perdía el duelo contra el héroe
+- **50s** dentro de un círculo, en la fiesta del héroe, cuando se llenaba la luna roja.
+- **53.6s** Yo no tenía color, y mi trabajo era cargar el escudo de Alba que pesaba 40 kilos.
+- **57.9s** Alba era la mejor aprendiz de la academia.
+- **60.3s** Su poder era Lila, y lo que tocaba con la mano sin guante se calmaba.
+- **63.6s** Siempre traía puestos unos guantes blancos con un solecito Lila bordado, y yo nunca supe por qué.
+- **68.3s** Antes del juramento, Alba me pidió su escudo, porque se juraba con escudo en mano.
+- **72.1s** Yo me quedé abajo con una frase que había ensayado 32 veces frente al sol Lila del escudo.
+- **76.6s** Alba, en la fiesta, me deja seguir cargando tu escudo?
+- **79.6s** No se la dije, cada vez que abría la boca, Alba subía otro escalón.
+- **82.9s** Entonces, sonó la trompeta del pregonero, que anunciaba con trompetazo hasta lo más chiquito.
+- **87.1s** Pueblo de Solaria, con ustedes, Dorian, el héroe dorado del reino, por Solaria.
+- **92.9s** Luego, salió la reina de Solaria, con su corona de sol.
+- **95.4s** Todo héroe necesita una guardiana, y este año, la guardiana será Alba.
+- **100.1s** Alba se quitó el guante derecho y le tomó la mano a Dorian delante de 400 aprendices.
+- **104.7s** Así, delante de todo el reino, mi crush me cambió por el héroe.
+- **107.9s** El héroe va solo, majestad.
+- **109.6s** La reina volteó hacia la capitana Greta, la jefa de la academia real,
+- **112.6s** que lo resolvió con una sola palabra.
+- **114.7s** Tradición.
+- **115.1s** Entonces, Alba soltó la mano de Dorian y bajó del templete, directo hacia mí, con el escudo.
+- **120.1s** Por un segundo, creí que me iba a decir algo bonito.
+- **122.6s** Perdón, ¡bam!
+- **123.9s** En ese mismo momento, arriba de nosotros, se reventó la cuerda del estandarte más grande del reino.
+- **128.8s** Debajo, había más de 100 personas.
+- **131s** No pensé en nada, solo levanté la mano.
+- **133.1s** De mi mano, salieron rayos rojos, y el estandarte se quedó quieto en el aire, a 2 metros de las cabezas.
+- **138.2s** Lo bajé en espacio hasta el piso, sin que se le cayera encima a nadie.
+- **141.5s** Era la primera vez que me salía un color, y me salió rojo.
+- **143.9s** ¡El rojo lo tiró!
+- **145.6s** Yo no lo tiré, lo detuve.
+- **147.4s** Nadie me oyó, porque todos ya volteaban hacia Greta.
+- **150s** Rojo, villano de la fiesta.
+- **152s** Villano? ¿Por qué yo?
+- **153.4s** Greta ni lo pensó.
+- **154.8s** Tradición.
+- **155.6s** Antes de irse, Greta agregó algo.
+- **157.5s** En 199 fiestas, el rojo nunca ha ganado.
+- **161.2s** Junto a mí, había una bufanda de rayas verde y naranja flotando sola, a la altura de un cuello.
+- **165.6s** Era Toby, mi compañero de fila en la academia, que no tenía color,
+- **168.5s** pero se volvía invisible solo cuando nadie lo estaba mirando.
+- **171.4s** En cuanto volteaba a verlo, ahí estaba.
+- **172.9s** ¡Estaba invisible! ¡Te lo juro!
+- **175.2s** ¡Y no! ¡No lo tiraste!
+- **177s** Yo vi todo, bueno, casi todo, porque estaba viendo a la reina.
+- **180s** Arriba, Alba ya estaba otra vez junto a Dorian,
+- **182.3s** quitándose el guante derecho para tomarle la mano.
+- **184.5s** Ni volteó a ver si yo estaba bien, o eso creí.
+- **186.9s** Ahí lo decidí, con el escudo en el brazo y la cara caliente.
+- **189.9s** Si iba a ser el villano, iba a ser el más fuerte, y el primero en ganar.
+- **193.5s** En 10 días iba a sostener un puente entero con 6 carretas encima,
+- **197.1s** y ver con mis propios ojos un dragón que todo el reino creía cuento.
+- **200.2s** Ese día, todo el reino se fue a su casa diciendo que el rojo había tirado el estandarte.
+- **204.7s** Al día siguiente, con una capa roja de práctica que me arrastraba medio metro,
+- **208.5s** fui a buscar un maestro de villanos.
+- **210.2s** Era la capa de los aprendices que hacían de villano de mentira
+- **212.7s** los años en que no salía ningún rojo.
+- **215.2s** Yo quería un maestro temible, de los que viven en una cueva y se ríen con eco.
+- **218.9s** Pregunté en toda la academia, y todos voltearon hacia la torre roja,
+- **222.4s** una torre de piedra al pie del castillo.
+- **224.5s** Abajo estaba la fragua, con la ventana tapada con tablas,
+- **227.4s** y adentro sonaba un martillo.
+- **228.9s** El maestro de villanos era Fermín, el herrero de la Academia Real,
+- **232.5s** el que forjaba las espadas doradas de los héroes.
+- **234.7s** Tenía las manos llenas de manchitas de pintura dorada,
+- **237.2s** y yo pensé que era de tanto hacer espadas.
+- **239.4s** Lo que me dejó con la boca abierta,
+- **240.9s** fue que la espada que martillaba flotaba en el aire,
+- **243.1s** en unos rayitos rojos que le salían de la mano.
+- **245.5s** Fermín era rojo, como yo.
+- **247.1s** El último villano rojo antes que tú.
+- **249.4s** Me paré en la puerta, abrí la capa y le dije mi juramento de villano,
+- **252.5s** que traía ensayado desde la noche anterior.
+- **254.4s** ¡Juro vengarme de todo el reino de Solaria!
+- **257.4s** ¡Tiemblen mortales!
+- **258.2s** Luego me acordé del estandarte y de la gente que estaba debajo.
+- **261.7s** Bueno, sin temblar mucho, que se caen.
+- **263.9s** Luego intenté mi risa de villano, y me salió como un hipo largo.
+- **267.4s** Fermín no se impresionó nada.
+- **269s** Sólo me puse sus tenazas largas en la mano.
+- **271.1s** Lo que se dobla se endereza.
+- **273s** Puso enfrente de mí una espada al rojo vivo,
+- **275.3s** y me dijo que la sostuviera en el aire sin que se doblara.
+- **277.8s** Al primer intento se me dobló la punta,
+- **279.7s** y al segundo se me dobló por la mitad.
+- **281.5s** Lo intenté siete veces,
+- **283s** y siete veces Fermín la enderezó sin decir nada.
+- **285.5s** A la octava, la espada se quedó flotando derecha
+- **288s** entre mis rayos rojos, sin doblarse nada.
+- **290.7s** Para Fermín, ese ruidito era casi un aplauso.
+- **293.7s** Luego fue a una repisa donde había una figurita de barro
+- **296.1s** de un villano con chistera,
+- **297.4s** y bajo de ahí una chistera morada de verdad, igualita.
+- **300.4s** Tenía una banda roja y un parche cuadrado en la copa,
+- **302.8s** y a mí me quedaba grande.
+- **304.2s** Pensé que la figurita era de algún villano de cuento,
+- **306.5s** y no pregunté.
+- **307.4s** Lo que sí le pregunté fue por qué forjaba oscuras,
+- **310s** con la ventana tapada.
+- **311.1s** Por el dragón de la montaña.
+- **313s** Si ve oro brillando, baja.
+- **314.8s** En Solaria, todos decían que el dragón era un cuento
+- **317.4s** para que nadie subiera solo a la montaña.
+- **319.4s** ¿Cuál dragón?
+- **320.3s** Por eso.
+- **321.1s** Fermín volvió a su martillo,
+- **322.3s** como si me hubiera explicado todo.
+- **323.9s** En la puerta apareció una bufanda de rayas verde y naranja,
+- **326.6s** flotando sola.
+- **327.6s** Fermín volvió, y ahí estaba Toby,
+- **329.3s** con una bolsa de pan para el camino.
+- **330.8s** ¡Estaba invisible, te lo juro!
+- **332.9s** Todo villano necesita un secuás,
+- **334.7s** y yo ya traigo bufanda.
+- **336.4s** Toby siempre contestaba preguntas que nadie le había hecho.
+- **339.3s** ¡Un secuás no necesita que lo vean!
+- **341.4s** ¡Solo que lo cuenten!
+- **342.5s** Así fuimos dos en la torre roja,
+- **343.8s** y Fermín no dijo que no.
+- **345.4s** Esa tarde, mientras barría las cenizas,
+- **347.2s** pensé en alba de la mano de Dorian,
+- **348.8s** con el guante fuera.
+- **349.8s** A la chistera le salió humo rojo por la copa,
+- **351.9s** como una chimenea.
+- **352.8s** ¡Tus sombrero esté echando humo!
+- **354.4s** Fermín miró el humo,
+- **355.5s** miró la ventana tapada,
+- **356.5s** y yo entendí solo
+- **357.3s** y metí la chistera en el balde de templar espadas.
+- **359.7s** Mañana subes a la estatua.
+- **361.6s** ¡Llévate las tenazas!
+- **363s** Al otro día, llegué a la plaza mayor con las tenazas,
+- **365.4s** listo para aprender mis primeros ataques de villano.
+- **367.9s** La gente de la plaza se hacía a un lado cuando yo pasaba,
+- **370.3s** y me rodeaba igual que a un charco.
+- **380.8s** Yo creí que allá arriba me iba a enseñar a lanzar rayos,
+- **383.6s** pero me puso a sostener las placas sueltas de la estatua
+- **385.8s** mientras él pintaba.
+- **387s** También le sostenía el bote de pintura en el aire,
+- **389.2s** para que él no tuviera que bajar por él.
+- **391s** Así nos pasamos seis días.
+- **392.7s** Él pintando y yo colgado de la estatua con los brazos arriba,
+- **395.4s** entre el olor a almendra quemada de la pintura dorada.
+- **397.8s** Cada vez que le preguntaba
+- **398.8s** cuándo íbamos a entrenar ataques,
+- **400.3s** Fermín me pasaba otra placa.
+- **401.8s** ¿Y cuándo aprendo a atacar?
+- **403.1s** Cuándo sé,
+- **404.5s** Para el sexto día ya sostenía seis placas a la vez,
+- **407.5s** y no se me torcía ninguna.
+- **409s** Un día ensayé mi risa de villano desde la cabeza del fundador,
+- **411.9s** y me salió tan mal que una paloma se me paró en la chistera.
+- **414.7s** Desde la nuca del fundador se veía todo solaria,
+- **417s** el castillo, el mercado y la montaña gris del dragón.
+- **419.9s** Ahí me fijé que la columna que sostenía el sol de atrás
+- **422.1s** tenía manos y tenía los brazos arriba, igual que yo.
+- **424.9s** Estuve un buen rato así, la columna y yo,
+- **427.3s** los dos con los brazos arriba sosteniendo algo.
+- **429.8s** En el talón de la columna,
+- **430.8s** donde se había caído la pintura,
+- **432.2s** se veía una escama roja.
+- **433.3s** ¡Fermín! Aquí abajo de la pintura hay rojo.
+- **436.1s** Fermín subió por la escalera, le pasó la brocha encima
+- **438.4s** y la tapó en un segundo.
+- **440s** Yo la pinto, no la leo.
+- **441.8s** Pensé que los cerreros eran así con todo lo que no era una espada.
+- **444.8s** El quinto día pasó por la plaza el desfile del héroe,
+- **447.4s** con tambores y estandartes azul marino.
+- **449.5s** Al bajar del carro, un guardia le ofreció la mano a Dorian para ayudarlo.
+- **452.5s** No necesitaba ayuda.
+- **454.1s** El guardia se quedó con el brazo estirado,
+- **456s** y yo pensé que así de fuerte era un héroe de verdad.
+- **458.6s** Alba iba un paso atrás de él, de la mano,
+- **460.6s** y en todo el desfile no volteó hacia la estatua.
+- **462.8s** Junto a la estatua estaba el puesto de Pina,
+- **464.9s** la que vendía recuerdos en la plaza y en el mercado.
+- **467.2s** ¡Lleve su espadita, dorada y bonita!
+- **469.8s** Tenía 80 muñequitos de Dorian, todos dorados, y ninguno del villano.
+- **473.5s** ¿Pina no tiene nada del villano?
+- **475.5s** Del villano no se vende nada, mi vida.
+- **478.2s** Lo dijo con cariño, como quien avisa que se acabó un sabor.
+- **480.8s** Al sexto día terminamos de pintar,
+- **482.5s** y la luna roja ya iba en cuarto, encima del castillo.
+- **485.3s** Esa tarde, al bajar de la estatua, volteé hacia la academia.
+- **488.2s** En la ventana más alta de la academia,
+- **490s** vi a Dorian pegarle a un muñeco de paja con chistera.
+- **492.3s** Al día siguiente, Fermín me miró la capa de práctica,
+- **495s** y negó con la cabeza.
+- **496.1s** Esa capa no.
+- **497.3s** Toby y yo bajamos al mercado a buscar a Vero,
+- **499.6s** la costurera, que me cocía los botones del uniforme desde siempre.
+- **502.6s** Le pedí un traje de villano negro,
+- **504.1s** con orillas rojas y un moño rojo.
+- **505.9s** El villano paga por adelantado.
+- **508s** Le ofrecí tres monedas, ella pidió ocho,
+- **510.2s** y le pagué ocho.
+- **511.1s** ¡Quieto, que te pico!
+- **512.7s** Vero me tomó 14 medidas,
+- **514.4s** y en cada una se le caía un alfiler.
+- **516.3s** A la chistera le coció un forro para que no se me fuera a los ojos,
+- **519s** y a Toby le hizo un brasalete rojo de secuaz,
+- **521.4s** que le cobró aparte.
+- **522.5s** Al otro día, cuando me vi en el espejo del taller,
+- **524.7s** con el traje negro, el moño rojo y los ojos rojos,
+- **527.5s** por fin parecía un villano de verdad.
+- **529.5s** Entonces, en la cuesta del mercado,
+- **531.4s** se soltó una carreta con 200 manzanas.
+- **533.8s** Yo quería sostenerlas todas,
+- **535.2s** así que levanté los dos brazos.
+- **537s** Se me quedaron 163 flotando en rayos rojos,
+- **539.8s** y 37 se reventaron en el piso.
+- **542s** Las manzanas eran de pina,
+- **543.3s** y pina sacó su libreta de cuentas.
+- **545.2s** ¡Manzana que se revienta, va a tu cuenta!
+- **547.5s** Fermín pasó con sus tenazas,
+- **549.3s** le enderezó a la carreta el eje doblado y siguió entre los puestos.
+- **552.3s** Del otro lado del puesto de pina,
+- **553.8s** de la mano de Dorian, estaba Alba.
+- **555.6s** Alba le soltó la mano a Dorian y dio dos pasos hacia mí.
+- **558.7s** ¡Bam! ¡There is muy villano!
+- **560.7s** Se me olvidó cómo se contestaba,
+- **562.1s** y me quedé con una manzana flotando junto a la oreja.
+- **564.5s** Antes de que yo dijera nada,
+- **565.7s** al toldo de pina le cayeron chispas doradas
+- **567.7s** y empezó a echar humo.
+- **569s** Alba se dio la vuelta,
+- **570.1s** corrió de regreso y le tomó la mano a Dorian.
+- **572.3s** Las chispas eran doradas.
+- **574.1s** Yo pensé que era el sol rebotando en los 80 muñequitos de pina.
+- **576.8s** Ya de noche, en la torre roja, me puse a pulir el escudo de Alba.
+- **580.4s** Alba me lo había devuelto en el juramento,
+- **582.2s** y yo lo seguía cargando a la espalda a todos lados.
+- **584.9s** Le pulí el sol lila del centro hasta que me vi la cara,
+- **587.3s** con los ojos rojos y la chistera.
+- **589.1s** Luego se me quedaron las manos quietas encima del sol,
+- **591.5s** y un rato no pude pulir más.
+- **593.2s** En la esquina, junto a la fragua,
+- **594.6s** una bufanda verde y naranja se estaba comiendo un pan sola.
+- **597.5s** ¿Quieres un pedazo? ¿Lo vas a usar en la fiesta?
+- **600s** Le dije que no y lo seguí puliendo.
+- **601.6s** Desde la fragua, sin dejar de martillar, Fermín habló.
+- **604.3s** Mañana el puente.
+- **605.5s** Al día siguiente, Fermín me llevó a las murallas del reino,
+- **608.4s** donde estaba el puente levadizo.
+- **610.2s** Yo quería saber cuánto aguantaba,
+- **611.8s** y ese puente pesaba más que todas las placas de la estatua juntas.
+- **615s** Fermín se sentó en una piedra con sus tenazas,
+- **617.1s** y no me dijo qué tenía que hacer.
+- **618.7s** Esa mañana entraban al reino seis carretas de leña,
+- **621.3s** una detrás de otra, sobre el puente.
+- **623.3s** Arriba, en la muralla, el pregonero ensayaba su anuncio para la fiesta.
+- **626.7s** ¡Ensayo del anuncio de la fiesta del héroe!
+- **629s** Al terminar, levantó su trompeta dorada al sol,
+- **631.4s** y la trompeta brilló como un espejo.
+- **633.2s** De la montaña, bajó una sombra enorme,
+- **635.6s** y la gente de la muralla dejó de hablar.
+- **637.6s** Era el dragón, el de Fermín, el que yo creía que era un cuento.
+- **640.8s** Era más grande que la torre roja,
+- **642.5s** y cada aleteo levantaba el polvo de la muralla.
+- **645.1s** Pasó rozando la muralla,
+- **646.5s** y con la cola, reventó la cadena del puente,
+- **648.6s** con las seis carretas encima.
+- **650.3s** El puente se la deó,
+- **651.1s** y las carretas empezaron a resbalar hacia el foso.
+- **654s** Fue la única vez que oía Fermín levantar la voz.
+- **656.9s** El pregonero metió la trompeta debajo de su jugón.
+- **659.2s** La trompeta dejó de brillar,
+- **660.4s** y el dragón dio una vuelta y se fue de regreso a la montaña.
+- **663.4s** Nadie entendió por qué se fue,
+- **664.9s** y yo ni me acordé de lo que dijo Fermín, porque estaba viendo el puente.
+- **668.1s** Me metí debajo, levanté los dos brazos y sostuve el puente entero,
+- **671.8s** con las seis carretas, los caballos y los carreteros arriba.
+- **674.9s** Los tablones crujían,
+- **676.1s** y a mí me temblaban las piernas como a una silla vieja.
+- **678.7s** Un carretero se asomó por la orilla,
+- **680.2s** me vio abajo con los ojos rojos y se agarró el sombrero.
+- **682.9s** Para bajarlo despacio, sin que se cayera nada,
+- **685.1s** tuve que poner una rodilla en el piso.
+- **687s** Lo bajé tablón por tablón,
+- **688.4s** hasta que el puente tocó la orilla,
+- **690s** y las seis carretas rodaron a salvo.
+- **692.1s** Arriba, en la muralla, Greta lo vio todo,
+- **694.1s** abrió el libro de la fiesta y escribió algo.
+- **696.4s** La gente de la muralla, la misma que se hacía a un lado cuando yo pasaba,
+- **699.3s** empezó a gritar mi nombre.
+- **702.1s** Un señor, que el día del juramento se había hecho a un lado,
+- **704.7s** bajó a darme la chistera, que se me había caído en el puente.
+- **707.2s** Entre la gente, ya había tres chisteras moradas de tela,
+- **709.7s** y las estaba vendiendo pina.
+- **711.3s** ¿Chistera morada? Que no se le cae nada.
+- **713.9s** Fermín se paró junto a mí, miró el puente,
+- **715.7s** y dijo algo que no era una regla.
+- **717.7s** Ni yo levanté eso.
+- **719.2s** El gusto me duró menos de un minuto.
+- **721.4s** Dorian y Alba llegaron corriendo, tarde,
+- **723.5s** y un guardia le dijo a Dorian que el villano ya había bajado el puente.
+- **726.7s** No necesitaba ayuda.
+- **728.2s** Greta bajó de la muralla con el libro bajo el brazo,
+- **730.4s** y se paró frente a mí.
+- **731.7s** Sostener no es de villano, tradición.
+- **734.3s** Alba me miró un segundo, como si quisiera decirme algo,
+- **736.9s** y luego se fue de la mano de Dorian.
+- **738.7s** La gente siguió gritando mi nombre un rato,
+- **740.5s** pero yo solo veía la espalda de Alba.
+- **742.6s** Me quedé en el puente, con polvo en la rodilla
+- **744.4s** y el escudo de Alba a la espalda.
+- **746.1s** Al atardecer, cuando ya no quedaba nadie en la muralla,
+- **748.7s** alguien subió la escalera.
+- **749.9s** Va, necesito decirte algo.
+- **752s** Alba estaba sola, con los dos guantes puestos,
+- **754.4s** por primera vez desde el juramento.
+- **756.1s** Se sentó en el borde de la muralla, a un metro de mí,
+- **758.4s** y estuvo callada tanto rato que los guardias
+- **760.2s** terminaron de arreglar la cadena.
+- **761.7s** Traía el broche de guardiana en el moño,
+- **763.4s** y no dejaba de darle vueltas con el guante.
+- **765.3s** Yo sé que tú no tiraste el estandarte.
+- **767.6s** En 10 días, nadie en todo el reino me lo había dicho.
+- **770.6s** ¿Tú lo viste? Alba dijo que sí con la cabeza,
+- **772.6s** y no dijo quién lo había tirado.
+- **774.3s** Se me aflojaron las piernas más que debajo del puente.
+- **776.8s** Alba miró el escudo que yo traía a la espalda,
+- **778.7s** pulido, con el sol lila brillando.
+- **780.7s** No dijo nada del escudo, pero se le apretó la boca
+- **782.7s** y tardó en voltear.
+- **783.9s** Le quise decir que no importaba, que ya se me había pasado,
+- **786.4s** pero no era cierto.
+- **787.6s** Entonces le hice la pregunta que llevaba 10 días cargando,
+- **790.5s** y pesaba más que el escudo.
+- **792s** ¿Es porque es el héroe? ¿Por eso te fuiste?
+- **794.2s** Alba abrió la boca, y los ojos se le fueron hacia la academia,
+- **797s** donde estaba Dorian.
+- **798s** No contestó, se levantó y bajó la escalera de la muralla, sola.
+- **800.9s** Me quedé solo en la muralla hasta que salieron las estrellas,
+- **803.6s** con el escudo en las piernas.
+- **805s** Yo entendí que sí, que era por eso,
+- **806.5s** y a la chistera le salió tanto humo rojo que se nubló la muralla.
+- **809.5s** Los días siguientes entrené solo en la fragua,
+- **811.5s** sosteniendo junques, barriles,
+- **813.2s** y una vez a Toby, que se había quedado dormido
+- **814.8s** invisible en una carretilla.
+- **816.3s** Fermín no me preguntó nada del humo, sólo me pasaba cosas
+- **818.9s** más pesadas cada día.
+- **820.4s** ¡Estaba invisible, te lo juro, pero dormido!
+- **823.4s** 5 días después llegó el desfile
+- **825s** de la fiesta, que daba la vuelta a la plaza mayor.
+- **827.2s** Adelante iba Dorian con la espada en alto,
+- **829.1s** Alba un paso atrás, y luego los 400 aprendices,
+- **832.3s** en filas.
+- **833.1s** Los aprendices llevaban escudos nuevos,
+- **834.9s** y yo llevaba el de Alba, pulido, a la espalda.
+- **837.5s** Greta sopló su silbato, y me dijo dónde me tocaba.
+- **839.9s** El villano desfila al final, solo.
+- **842s** Me formé al final, con mi traje negro
+- **843.5s** y la chistera, y pensé que la plaza iba a estar
+- **845.5s** vacía para cuando yo pasara.
+- **847s** Cuando entré a la plaza, estaba llena de chisteras moradas.
+- **849.9s** Había chisteras en las ventanas,
+- **851.4s** en los caballos, y en la cabeza de una señora
+- **853.2s** que me saludaba con su bastón.
+- **854.6s** Conté 112 antes de perder la cuenta,
+- **856.9s** y Pina estaba vendiendo la última que le quedaba.
+- **859.4s** La última, ¿eh?
+- **860.6s** Una aprendiz de la primera fila volteó a verme,
+- **862.8s** y en vez de hacerse a un lado, se quitó la chistera
+- **864.8s** y me saludó con ella.
+- **866.1s** Caminé derechito todo el desfile, como cuando cargaba el escudo sin tambalearme.
+- **869.9s** Yo todavía no sabía por qué Alba
+- **871.5s** siempre volvía a la mano de Dorian.
+- **873.2s** Y falta lo más fuerte, así que suscríbete.
+- **875.6s** Porque lo que Greta había escrito en el libro
+- **877.2s** El día del puente me iba a costar caro.
+- **879.5s** Al terminar el desfile, la luna roja
+- **881.2s** ya estaba a la mitad, encima del castillo.
+- **883.5s** Greta cerró la fila junto a mí,
+- **884.8s** con el libro bajo el brazo, sin mirarme.
+- **886.9s** Mañana, ensayo en las murallas.
+- **889s** Traigo el libro.
+- **890s** Al día siguiente, la capitana Greta nos subió a las murallas
+- **892.7s** con el libro de la fiesta bajo el brazo.
+- **894.6s** Sobre el castillo, la luna roja ya pasaba de la mitad,
+- **897.2s** aunque todavía era de día.

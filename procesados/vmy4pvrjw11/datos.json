@@ -1,0 +1,900 @@
+{
+ "id": "vmy4pvrjw11",
+ "url": "https://vm.tiktok.com/YG77wmMAN/",
+ "tiktok_id": "7614322818448198932",
+ "titulo": "¿Por qué tu Perrito duerme pegado a ti?",
+ "cuenta": "@perrovlogs",
+ "duracion": 79.0,
+ "ancho": 1080,
+ "alto": 1920,
+ "frames": 264,
+ "paso": 0.3,
+ "hojas": [
+  {
+   "file": "hoja-01.jpg",
+   "desde": 0.0,
+   "hasta": 4.5
+  },
+  {
+   "file": "hoja-02.jpg",
+   "desde": 4.8,
+   "hasta": 9.3
+  },
+  {
+   "file": "hoja-03.jpg",
+   "desde": 9.6,
+   "hasta": 14.1
+  },
+  {
+   "file": "hoja-04.jpg",
+   "desde": 14.4,
+   "hasta": 18.9
+  },
+  {
+   "file": "hoja-05.jpg",
+   "desde": 19.2,
+   "hasta": 23.7
+  },
+  {
+   "file": "hoja-06.jpg",
+   "desde": 24.0,
+   "hasta": 28.5
+  },
+  {
+   "file": "hoja-07.jpg",
+   "desde": 28.8,
+   "hasta": 33.3
+  },
+  {
+   "file": "hoja-08.jpg",
+   "desde": 33.6,
+   "hasta": 38.1
+  },
+  {
+   "file": "hoja-09.jpg",
+   "desde": 38.4,
+   "hasta": 42.9
+  },
+  {
+   "file": "hoja-10.jpg",
+   "desde": 43.2,
+   "hasta": 47.7
+  },
+  {
+   "file": "hoja-11.jpg",
+   "desde": 48.0,
+   "hasta": 52.5
+  },
+  {
+   "file": "hoja-12.jpg",
+   "desde": 52.8,
+   "hasta": 57.3
+  },
+  {
+   "file": "hoja-13.jpg",
+   "desde": 57.6,
+   "hasta": 62.1
+  },
+  {
+   "file": "hoja-14.jpg",
+   "desde": 62.4,
+   "hasta": 66.9
+  },
+  {
+   "file": "hoja-15.jpg",
+   "desde": 67.2,
+   "hasta": 71.7
+  },
+  {
+   "file": "hoja-16.jpg",
+   "desde": 72.0,
+   "hasta": 76.5
+  },
+  {
+   "file": "hoja-17.jpg",
+   "desde": 76.8,
+   "hasta": 78.9
+  }
+ ],
+ "portada": "portada.jpg",
+ "medidas": {
+  "cortes": [
+   6.07,
+   12.13,
+   18.2,
+   24.27,
+   30.33,
+   36.4,
+   42.47,
+   48.53,
+   54.6,
+   60.67,
+   66.73,
+   72.8
+  ],
+  "n_cortes": 12,
+  "primer_corte_s": 6.07,
+  "cortes_por_10s": 1.52,
+  "plano_medio_s": 6.08,
+  "plano_mas_largo_s": 6.2,
+  "texto_pantalla": [
+   {
+    "desde": 0.0,
+    "hasta": 1.0,
+    "texto": "TEHAS / DADOCUENTADE / ALGO",
+    "zona": "abajo"
+   },
+   {
+    "desde": 1.5,
+    "hasta": 2.0,
+    "texto": "TEACUESTAS / ADORMIR",
+    "zona": "abajo"
+   },
+   {
+    "desde": 3.0,
+    "hasta": 4.0,
+    "texto": "YTU / PERRITOSE / ACOMODA",
+    "zona": "abajo"
+   },
+   {
+    "desde": 4.5,
+    "hasta": 4.5,
+    "texto": "PERRY / JUSTOA / TULADO",
+    "zona": "centro"
+   },
+   {
+    "desde": 5.0,
+    "hasta": 5.0,
+    "texto": "PERRY",
+    "zona": "centro"
+   },
+   {
+    "desde": 5.5,
+    "hasta": 5.5,
+    "texto": "PERRY / AVECES / ENTUSPIES",
+    "zona": "centro"
+   },
+   {
+    "desde": 6.0,
+    "hasta": 6.0,
+    "texto": "AVECES / ENTUSPIES",
+    "zona": "abajo"
+   },
+   {
+    "desde": 6.5,
+    "hasta": 7.5,
+    "texto": "AVECES / PEGADOATU / ESPALDA",
+    "zona": "abajo"
+   },
+   {
+    "desde": 8.0,
+    "hasta": 8.0,
+    "texto": "AVECES / INCLUSOENCIMA / DETI",
+    "zona": "abajo"
+   },
+   {
+    "desde": 8.5,
+    "hasta": 8.5,
+    "texto": "AVECES / INCLUSO ENCIMA / DETI",
+    "zona": "abajo"
+   },
+   {
+    "desde": 9.0,
+    "hasta": 9.5,
+    "texto": "AVECES / INCLUSOENCIMA / DETI",
+    "zona": "abajo"
+   },
+   {
+    "desde": 10.0,
+    "hasta": 10.5,
+    "texto": "YAUNQUE / TEMUEVAS",
+    "zona": "abajo"
+   },
+   {
+    "desde": 11.0,
+    "hasta": 11.5,
+    "texto": "ELVUELVE / AACERCARSE",
+    "zona": "abajo"
+   },
+   {
+    "desde": 12.0,
+    "hasta": 12.0,
+    "texto": "PLXAR / ELVUELVE / AACERCARSE",
+    "zona": "centro"
+   },
+   {
+    "desde": 12.5,
+    "hasta": 12.5,
+    "texto": "LXAR / PERO",
+    "zona": "centro"
+   },
+   {
+    "desde": 13.0,
+    "hasta": 13.0,
+    "texto": "DXAR / SABESPOR / QUELOHACE",
+    "zona": "centro"
+   },
+   {
+    "desde": 13.5,
+    "hasta": 13.5,
+    "texto": "IXAR / SABESPOR / QUELOHACE",
+    "zona": "centro"
+   },
+   {
+    "desde": 14.0,
+    "hasta": 14.0,
+    "texto": "'LXAR",
+    "zona": "arriba"
+   },
+   {
+    "desde": 14.5,
+    "hasta": 14.5,
+    "texto": "TXAR / LARAZON / ESMASPROFUNDA",
+    "zona": "centro"
+   },
+   {
+    "desde": 15.0,
+    "hasta": 15.0,
+    "texto": "IXAR / LARAZON / ESMASPROFUNDA",
+    "zona": "centro"
+   },
+   {
+    "desde": 15.5,
+    "hasta": 15.5,
+    "texto": "'IXAR / DELO / QUEIMAGINAS",
+    "zona": "centro"
+   },
+   {
+    "desde": 16.0,
+    "hasta": 16.0,
+    "texto": "XAR / DELO / QUEIMAGINAS",
+    "zona": "centro"
+   },
+   {
+    "desde": 16.5,
+    "hasta": 16.5,
+    "texto": "XAR / PRIMERO",
+    "zona": "centro"
+   },
+   {
+    "desde": 17.0,
+    "hasta": 17.5,
+    "texto": "XAR / PORQUEPARA / TUPERROTUERES",
+    "zona": "centro"
+   },
+   {
+    "desde": 18.0,
+    "hasta": 18.5,
+    "texto": "PORQUEPARA / TUPERROTUERES",
+    "zona": "abajo"
+   },
+   {
+    "desde": 19.0,
+    "hasta": 19.0,
+    "texto": "SUMANADA",
+    "zona": "abajo"
+   },
+   {
+    "desde": 19.5,
+    "hasta": 20.5,
+    "texto": "ENLA / NATURALEZALOS / PERROS",
+    "zona": "abajo"
+   },
+   {
+    "desde": 21.0,
+    "hasta": 21.0,
+    "texto": "DUERMENJUNTOS",
+    "zona": "abajo"
+   },
+   {
+    "desde": 22.0,
+    "hasta": 23.0,
+    "texto": "DORMIRCERCA / SIGNIFICA / PROTECCION",
+    "zona": "abajo"
+   },
+   {
+    "desde": 24.5,
+    "hasta": 25.0,
+    "texto": "SIGNIFICA / SEGURIDAD",
+    "zona": "abajo"
+   },
+   {
+    "desde": 25.5,
+    "hasta": 26.5,
+    "texto": "CUANDOTU / PERRITOSEPEGA",
+    "zona": "abajo"
+   },
+   {
+    "desde": 27.0,
+    "hasta": 27.0,
+    "texto": "ATI / PARADORMIR",
+    "zona": "abajo"
+   },
+   {
+    "desde": 28.0,
+    "hasta": 29.0,
+    "texto": "SUINSTINTO / LEDICEQUE",
+    "zona": "abajo"
+   },
+   {
+    "desde": 29.5,
+    "hasta": 29.5,
+    "texto": "ESTAEN / ELLUGAR",
+    "zona": "abajo"
+   },
+   {
+    "desde": 30.0,
+    "hasta": 30.0,
+    "texto": "MASSEGURO / DELMUNDO",
+    "zona": "abajo"
+   },
+   {
+    "desde": 30.5,
+    "hasta": 30.5,
+    "texto": "ADVENTURES / MASSEGURO / DELMUNDO",
+    "zona": "centro"
+   },
+   {
+    "desde": 31.0,
+    "hasta": 31.0,
+    "texto": "AIZNTURRS / PEROHAY / ALGOAUNMAS / BONITO",
+    "zona": "centro"
+   },
+   {
+    "desde": 31.5,
+    "hasta": 31.5,
+    "texto": "AUNEMTURS / PEROHAY / ALGOAUNMAS / BONITO",
+    "zona": "centro"
+   },
+   {
+    "desde": 32.0,
+    "hasta": 32.0,
+    "texto": "AUNZ4TU4TS / PEROHAY / ALGO AUNMAS / BONITO",
+    "zona": "centro"
+   },
+   {
+    "desde": 32.5,
+    "hasta": 32.5,
+    "texto": "AUNZ4TUEES",
+    "zona": "arriba"
+   },
+   {
+    "desde": 33.0,
+    "hasta": 33.0,
+    "texto": "CONFIANZA",
+    "zona": "abajo"
+   },
+   {
+    "desde": 34.0,
+    "hasta": 35.5,
+    "texto": "CUANDOUN / PERRODUERME / PROFUNDAMENTE / JUNTO",
+    "zona": "abajo"
+   },
+   {
+    "desde": 36.0,
+    "hasta": 36.0,
+    "texto": "AALGUIEN",
+    "zona": "abajo"
+   },
+   {
+    "desde": 36.5,
+    "hasta": 38.0,
+    "texto": "ESTAMOSTRANDO / QUECONFIA / COMPLETAMENTE",
+    "zona": "abajo"
+   },
+   {
+    "desde": 39.0,
+    "hasta": 39.5,
+    "texto": "PORQUEMIENTRAS / DUERME",
+    "zona": "abajo"
+   },
+   {
+    "desde": 40.0,
+    "hasta": 40.5,
+    "texto": "BAJA SU / GUARDIA",
+    "zona": "abajo"
+   },
+   {
+    "desde": 41.0,
+    "hasta": 41.0,
+    "texto": "BAJASU / GUARDIA",
+    "zona": "abajo"
+   },
+   {
+    "desde": 41.5,
+    "hasta": 42.0,
+    "texto": "YSOLO / LOHACECUANDO",
+    "zona": "abajo"
+   },
+   {
+    "desde": 42.5,
+    "hasta": 43.5,
+    "texto": "SESIENTE / TOTALMENTE / PROTEGIDO",
+    "zona": "abajo"
+   },
+   {
+    "desde": 44.0,
+    "hasta": 44.0,
+    "texto": "YPARA",
+    "zona": "abajo"
+   },
+   {
+    "desde": 45.0,
+    "hasta": 45.5,
+    "texto": "ESAPERSONA / ERESTU",
+    "zona": "abajo"
+   },
+   {
+    "desde": 46.5,
+    "hasta": 47.5,
+    "texto": "TAMBIENHAY / UNA RAZON / EMOCIONAL",
+    "zona": "abajo"
+   },
+   {
+    "desde": 48.0,
+    "hasta": 49.0,
+    "texto": "TUOLOR / LOTRANQUILIZA",
+    "zona": "abajo"
+   },
+   {
+    "desde": 49.5,
+    "hasta": 49.5,
+    "texto": "TU RESPIRACION / LOCALMA",
+    "zona": "abajo"
+   },
+   {
+    "desde": 50.0,
+    "hasta": 50.0,
+    "texto": "TURESPIRACION / LOCALMA",
+    "zona": "abajo"
+   },
+   {
+    "desde": 50.5,
+    "hasta": 50.5,
+    "texto": "TU RESPIRACION / LOCALMA",
+    "zona": "abajo"
+   },
+   {
+    "desde": 51.0,
+    "hasta": 52.0,
+    "texto": "TUPRESENCIA / LOHACESENTIR",
+    "zona": "abajo"
+   },
+   {
+    "desde": 52.5,
+    "hasta": 52.5,
+    "texto": "ENPAZ",
+    "zona": "abajo"
+   },
+   {
+    "desde": 53.0,
+    "hasta": 54.0,
+    "texto": "PORESO / CUANDOTE / LEVANTAS",
+    "zona": "abajo"
+   },
+   {
+    "desde": 54.5,
+    "hasta": 54.5,
+    "texto": "PIXAR / MUCHASVECES / EL TAMBIEN / DESPIERTA",
+    "zona": "centro"
+   },
+   {
+    "desde": 55.0,
+    "hasta": 55.0,
+    "texto": "PIXAR / MUCHASVECES / ELTAMBIEN / DESPIERTA",
+    "zona": "centro"
+   },
+   {
+    "desde": 55.5,
+    "hasta": 55.5,
+    "texto": "PIXAR PIXAR / MUCHASVECES / ELTAMBIEN / DESPIERTA",
+    "zona": "centro"
+   },
+   {
+    "desde": 56.0,
+    "hasta": 56.0,
+    "texto": "PIXAR / MUCHASVECES / EL TAMBIEN / DESPIERTA",
+    "zona": "centro"
+   },
+   {
+    "desde": 56.5,
+    "hasta": 56.5,
+    "texto": "PIXAR / PORQUESU / DESCANSOESTA / CONECTADO / CONTIGO",
+    "zona": "centro"
+   },
+   {
+    "desde": 57.0,
+    "hasta": 57.0,
+    "texto": "PIX / PORQUESU / DESCANSOESTA / CONECTADO / CONTIGO",
+    "zona": "centro"
+   },
+   {
+    "desde": 57.5,
+    "hasta": 57.5,
+    "texto": "PORQUESU / DESCANSO ESTA / CONECTADO / CONTIGO",
+    "zona": "abajo"
+   },
+   {
+    "desde": 58.0,
+    "hasta": 58.0,
+    "texto": "PORQUESU / DESCANSOESTA / CONECTADO / CONTIGO",
+    "zona": "abajo"
+   },
+   {
+    "desde": 59.0,
+    "hasta": 59.0,
+    "texto": "MAUTC / TU PERRO / NOSABEQUE",
+    "zona": "centro"
+   },
+   {
+    "desde": 59.5,
+    "hasta": 59.5,
+    "texto": "MRDTC / TUPERRO / NO SABE QUE",
+    "zona": "centro"
+   },
+   {
+    "desde": 60.0,
+    "hasta": 60.0,
+    "texto": "DIKAO MRUTC / HORA ES",
+    "zona": "centro"
+   },
+   {
+    "desde": 60.5,
+    "hasta": 61.5,
+    "texto": "NOSABE / QUEDiAES",
+    "zona": "abajo"
+   },
+   {
+    "desde": 62.0,
+    "hasta": 62.0,
+    "texto": "NOSABE / CUANTOSANOS / PASARAN",
+    "zona": "abajo"
+   },
+   {
+    "desde": 62.5,
+    "hasta": 62.5,
+    "texto": "NOSABE / CUANTOS ANOS / PASARAN",
+    "zona": "abajo"
+   },
+   {
+    "desde": 63.0,
+    "hasta": 63.0,
+    "texto": "NOSABE / CUANTOSANOS / PASARAN",
+    "zona": "abajo"
+   },
+   {
+    "desde": 64.0,
+    "hasta": 65.0,
+    "texto": "PEROSi / SABEALGOMUY / IMPORTANTE",
+    "zona": "abajo"
+   },
+   {
+    "desde": 66.0,
+    "hasta": 67.0,
+    "texto": "QUECUANDO / DUERMEATULADO",
+    "zona": "abajo"
+   },
+   {
+    "desde": 67.5,
+    "hasta": 67.5,
+    "texto": "TODOESTA / BIEN",
+    "zona": "abajo"
+   },
+   {
+    "desde": 68.5,
+    "hasta": 69.0,
+    "texto": "ASiQUE / LAPROXIMAVEZ",
+    "zona": "abajo"
+   },
+   {
+    "desde": 69.5,
+    "hasta": 70.0,
+    "texto": "QUESIENTAS / ATUPERRITO",
+    "zona": "abajo"
+   },
+   {
+    "desde": 70.5,
+    "hasta": 72.0,
+    "texto": "PEGADOA / TIMIENTRAS / DUERMES",
+    "zona": "abajo"
+   },
+   {
+    "desde": 72.5,
+    "hasta": 73.0,
+    "texto": "NOLO / MUEVASDE / INMEDIATO",
+    "zona": "abajo"
+   },
+   {
+    "desde": 74.0,
+    "hasta": 74.5,
+    "texto": "RECUERDAESTO",
+    "zona": "abajo"
+   },
+   {
+    "desde": 75.0,
+    "hasta": 75.0,
+    "texto": "NOLO / HACEPOR / COMODIDAD",
+    "zona": "abajo"
+   },
+   {
+    "desde": 75.5,
+    "hasta": 76.0,
+    "texto": "O1ON / HACEPOR / COMODIDAD",
+    "zona": "abajo"
+   },
+   {
+    "desde": 76.5,
+    "hasta": 77.0,
+    "texto": "LOHACE / PORQUEPARAEL",
+    "zona": "abajo"
+   },
+   {
+    "desde": 77.5,
+    "hasta": 78.5,
+    "texto": "TUERES / SULUGARSEGURO",
+    "zona": "abajo"
+   }
+  ],
+  "primer_texto_s": 0.0,
+  "texto_gancho": "TEHAS / DADOCUENTADE / ALGO | TEACUESTAS / ADORMIR",
+  "palabras_texto_gancho": 5,
+  "pct_tiempo_con_texto": 91,
+  "habla": {
+   "hay_voz": true,
+   "primera_palabra_s": 0.0,
+   "palabras": 249,
+   "palabras_por_seg": 3.15,
+   "palabras_por_seg_hablando": 3.73,
+   "palabras_primeros_3s": 11,
+   "frase_primeros_3s": "Te has dado cuenta de algo, te acuestas a dormir y"
+  },
+  "volumen": {
+   "integrado_lufs": -15.8,
+   "por_segundo": [
+    -47.4,
+    -17.5,
+    -16.7,
+    -16.8,
+    -15.8,
+    -17.3,
+    -16.6,
+    -16.3,
+    -16.7,
+    -15.4,
+    -15.8,
+    -16.0,
+    -17.3,
+    -15.6,
+    -16.0,
+    -15.8,
+    -16.7,
+    -16.2,
+    -15.4,
+    -16.1,
+    -15.5,
+    -16.2,
+    -15.3,
+    -17.0,
+    -16.3,
+    -17.2,
+    -16.3,
+    -16.4,
+    -16.3,
+    -15.0,
+    -14.6,
+    -15.6,
+    -15.2,
+    -16.5,
+    -15.1,
+    -15.4,
+    -15.9,
+    -15.4,
+    -16.5,
+    -15.7,
+    -15.6,
+    -15.8,
+    -15.9,
+    -16.4,
+    -16.4,
+    -15.8,
+    -15.6,
+    -15.1,
+    -15.4,
+    -16.0,
+    -15.3,
+    -15.1,
+    -15.2,
+    -15.0,
+    -15.6,
+    -15.0,
+    -16.1,
+    -15.3,
+    -15.8,
+    -15.7,
+    -15.2,
+    -14.8,
+    -15.3,
+    -15.4,
+    -14.7,
+    -15.1,
+    -14.8,
+    -17.0,
+    -17.1,
+    -15.9,
+    -16.9,
+    -15.9,
+    -16.1,
+    -16.6,
+    -17.3,
+    -16.0,
+    -15.9,
+    -16.5,
+    -15.2,
+    -17.8
+   ],
+   "silencios": []
+  }
+ },
+ "m": {
+  "vistas": 1900000,
+  "likes": 143600,
+  "coment": 921,
+  "compart": 50500,
+  "guard": 11973
+ },
+ "audio": {
+  "url": "https://vm.tiktok.com/YG77wmMAN/",
+  "idioma": "es",
+  "modelo": "small",
+  "texto": "Te has dado cuenta de algo, te acuestas a dormir y tu perrito se acomoda justo a tu lado. A veces en tus pies, a veces pegado a tu espalda, a veces incluso encima de ti, y aunque te muevas, él vuelve a acercarse. Pero ¿sabes por qué lo hace? La razón es más profunda de lo que imaginas. Primero, porque para tu perro tú eres humanada. En la naturaleza los perros duermen juntos. Dormir cerca significa protección, significa seguridad. Cuando tu perrito se pega a ti para dormir, su instinto le dice que está en el lugar más seguro del mundo. Pero hay algo aún más bonito, confianza. Cuando un perro duerme profundamente junto a alguien. Está mostrando que confía completamente, porque mientras duerme, baja su guardia. Y solo lo hace cuando se siente totalmente protegido. Y para él, esa persona eres tú. También hay una razón emocional. Tu olor lo tranquiliza, tu respiración lo calma, tu presencia lo hace sentir en paz. Por eso cuando te levantas, muchas veces él también despierta, porque su descanso está conectado contigo. Tu perro no sabe qué hora es, no sabe qué día es, no sabe cuántos años pasarán. Pero sí sabe algo muy importante, que cuando duerme a tu lado, todo está bien. Así que la próxima vez que sientas a tu perrito pegado a ti mientras duermes, no lo muevas de inmediato. Recuerda esto, no lo hace por comodidad, lo hace porque para él, tú eres su lugar seguro.",
+  "segmentos": [
+   {
+    "inicio": 0.0,
+    "fin": 5.0,
+    "texto": "Te has dado cuenta de algo, te acuestas a dormir y tu perrito se acomoda justo a tu lado."
+   },
+   {
+    "inicio": 5.3,
+    "fin": 9.8,
+    "texto": "A veces en tus pies, a veces pegado a tu espalda, a veces incluso encima de ti,"
+   },
+   {
+    "inicio": 10.1,
+    "fin": 12.2,
+    "texto": "y aunque te muevas, él vuelve a acercarse."
+   },
+   {
+    "inicio": 12.6,
+    "fin": 14.0,
+    "texto": "Pero ¿sabes por qué lo hace?"
+   },
+   {
+    "inicio": 14.4,
+    "fin": 16.3,
+    "texto": "La razón es más profunda de lo que imaginas."
+   },
+   {
+    "inicio": 16.7,
+    "fin": 19.2,
+    "texto": "Primero, porque para tu perro tú eres humanada."
+   },
+   {
+    "inicio": 19.5,
+    "fin": 21.5,
+    "texto": "En la naturaleza los perros duermen juntos."
+   },
+   {
+    "inicio": 22.0,
+    "fin": 25.2,
+    "texto": "Dormir cerca significa protección, significa seguridad."
+   },
+   {
+    "inicio": 25.8,
+    "fin": 27.8,
+    "texto": "Cuando tu perrito se pega a ti para dormir,"
+   },
+   {
+    "inicio": 27.8,
+    "fin": 30.9,
+    "texto": "su instinto le dice que está en el lugar más seguro del mundo."
+   },
+   {
+    "inicio": 31.1,
+    "fin": 33.5,
+    "texto": "Pero hay algo aún más bonito, confianza."
+   },
+   {
+    "inicio": 33.9,
+    "fin": 36.3,
+    "texto": "Cuando un perro duerme profundamente junto a alguien."
+   },
+   {
+    "inicio": 36.6,
+    "fin": 38.4,
+    "texto": "Está mostrando que confía completamente,"
+   },
+   {
+    "inicio": 38.9,
+    "fin": 41.1,
+    "texto": "porque mientras duerme, baja su guardia."
+   },
+   {
+    "inicio": 41.4,
+    "fin": 43.9,
+    "texto": "Y solo lo hace cuando se siente totalmente protegido."
+   },
+   {
+    "inicio": 44.1,
+    "fin": 46.1,
+    "texto": "Y para él, esa persona eres tú."
+   },
+   {
+    "inicio": 46.4,
+    "fin": 47.8,
+    "texto": "También hay una razón emocional."
+   },
+   {
+    "inicio": 48.2,
+    "fin": 50.8,
+    "texto": "Tu olor lo tranquiliza, tu respiración lo calma,"
+   },
+   {
+    "inicio": 51.0,
+    "fin": 52.7,
+    "texto": "tu presencia lo hace sentir en paz."
+   },
+   {
+    "inicio": 53.0,
+    "fin": 56.4,
+    "texto": "Por eso cuando te levantas, muchas veces él también despierta,"
+   },
+   {
+    "inicio": 56.4,
+    "fin": 58.9,
+    "texto": "porque su descanso está conectado contigo."
+   },
+   {
+    "inicio": 59.0,
+    "fin": 61.8,
+    "texto": "Tu perro no sabe qué hora es, no sabe qué día es,"
+   },
+   {
+    "inicio": 62.1,
+    "fin": 63.7,
+    "texto": "no sabe cuántos años pasarán."
+   },
+   {
+    "inicio": 64.0,
+    "fin": 65.5,
+    "texto": "Pero sí sabe algo muy importante,"
+   },
+   {
+    "inicio": 65.9,
+    "fin": 68.1,
+    "texto": "que cuando duerme a tu lado, todo está bien."
+   },
+   {
+    "inicio": 68.4,
+    "fin": 72.2,
+    "texto": "Así que la próxima vez que sientas a tu perrito pegado a ti mientras duermes,"
+   },
+   {
+    "inicio": 72.4,
+    "fin": 73.6,
+    "texto": "no lo muevas de inmediato."
+   },
+   {
+    "inicio": 73.9,
+    "fin": 76.2,
+    "texto": "Recuerda esto, no lo hace por comodidad,"
+   },
+   {
+    "inicio": 76.4,
+    "fin": 78.8,
+    "texto": "lo hace porque para él, tú eres su lugar seguro."
+   }
+  ],
+  "descripcion": "¿Por qué tu Perrito duerme pegado a ti?",
+  "musica": "sonido original – PerroVlogs"
+ }
+}

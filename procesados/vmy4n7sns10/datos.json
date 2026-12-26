@@ -1,0 +1,977 @@
+{
+ "id": "vmy4n7sns10",
+ "url": "https://vm.tiktok.com/YG7Y7t1t2/",
+ "tiktok_id": "7721463128587881767",
+ "titulo": "Una historia increíble sobre una chica con una condición única: vivir sin huesos. 😳 #HistoriaReal #CasosImpactantes #Curiosidades #HistoriasSorprenden",
+ "cuenta": "@delirio.exe6",
+ "duracion": 68.0,
+ "ancho": 1080,
+ "alto": 1920,
+ "frames": 228,
+ "paso": 0.3,
+ "hojas": [
+  {
+   "file": "hoja-01.jpg",
+   "desde": 0.0,
+   "hasta": 4.5
+  },
+  {
+   "file": "hoja-02.jpg",
+   "desde": 4.8,
+   "hasta": 9.3
+  },
+  {
+   "file": "hoja-03.jpg",
+   "desde": 9.6,
+   "hasta": 14.1
+  },
+  {
+   "file": "hoja-04.jpg",
+   "desde": 14.4,
+   "hasta": 18.9
+  },
+  {
+   "file": "hoja-05.jpg",
+   "desde": 19.2,
+   "hasta": 23.7
+  },
+  {
+   "file": "hoja-06.jpg",
+   "desde": 24.0,
+   "hasta": 28.5
+  },
+  {
+   "file": "hoja-07.jpg",
+   "desde": 28.8,
+   "hasta": 33.3
+  },
+  {
+   "file": "hoja-08.jpg",
+   "desde": 33.6,
+   "hasta": 38.1
+  },
+  {
+   "file": "hoja-09.jpg",
+   "desde": 38.4,
+   "hasta": 42.9
+  },
+  {
+   "file": "hoja-10.jpg",
+   "desde": 43.2,
+   "hasta": 47.7
+  },
+  {
+   "file": "hoja-11.jpg",
+   "desde": 48.0,
+   "hasta": 52.5
+  },
+  {
+   "file": "hoja-12.jpg",
+   "desde": 52.8,
+   "hasta": 57.3
+  },
+  {
+   "file": "hoja-13.jpg",
+   "desde": 57.6,
+   "hasta": 62.1
+  },
+  {
+   "file": "hoja-14.jpg",
+   "desde": 62.4,
+   "hasta": 66.9
+  },
+  {
+   "file": "hoja-15.jpg",
+   "desde": 67.2,
+   "hasta": 68.1
+  }
+ ],
+ "portada": "portada.jpg",
+ "medidas": {
+  "cortes": [
+   10.05,
+   12.1,
+   14.1,
+   27.1,
+   42.1,
+   61.6
+  ],
+  "n_cortes": 6,
+  "primer_corte_s": 10.05,
+  "cortes_por_10s": 0.88,
+  "plano_medio_s": 9.71,
+  "plano_mas_largo_s": 19.5,
+  "texto_pantalla": [
+   {
+    "desde": 0.0,
+    "hasta": 0.0,
+    "texto": "IMAGINA",
+    "zona": "abajo"
+   },
+   {
+    "desde": 0.5,
+    "hasta": 0.5,
+    "texto": "VENIR",
+    "zona": "abajo"
+   },
+   {
+    "desde": 1.5,
+    "hasta": 1.5,
+    "texto": "UN",
+    "zona": "abajo"
+   },
+   {
+    "desde": 2.0,
+    "hasta": 2.5,
+    "texto": "HUESO",
+    "zona": "abajo"
+   },
+   {
+    "desde": 3.0,
+    "hasta": 3.0,
+    "texto": "CUERPO",
+    "zona": "abajo"
+   },
+   {
+    "desde": 4.0,
+    "hasta": 4.0,
+    "texto": "ES",
+    "zona": "abajo"
+   },
+   {
+    "desde": 4.5,
+    "hasta": 4.5,
+    "texto": "HISTORIA",
+    "zona": "abajo"
+   },
+   {
+    "desde": 5.0,
+    "hasta": 5.0,
+    "texto": "ME",
+    "zona": "abajo"
+   },
+   {
+    "desde": 5.5,
+    "hasta": 5.5,
+    "texto": "LUNA",
+    "zona": "abajo"
+   },
+   {
+    "desde": 6.5,
+    "hasta": 6.5,
+    "texto": "NACi",
+    "zona": "abajo"
+   },
+   {
+    "desde": 7.0,
+    "hasta": 7.5,
+    "texto": "MeDICOS",
+    "zona": "abajo"
+   },
+   {
+    "desde": 8.0,
+    "hasta": 8.0,
+    "texto": "QUEDARON",
+    "zona": "abajo"
+   },
+   {
+    "desde": 8.5,
+    "hasta": 8.5,
+    "texto": "COMPLETAMENTE",
+    "zona": "abajo"
+   },
+   {
+    "desde": 9.0,
+    "hasta": 9.5,
+    "texto": "DESCONCERTADOS",
+    "zona": "abajo"
+   },
+   {
+    "desde": 10.5,
+    "hasta": 10.5,
+    "texto": "PRINCIPIO",
+    "zona": "abajo"
+   },
+   {
+    "desde": 11.0,
+    "hasta": 11.0,
+    "texto": "QUE",
+    "zona": "abajo"
+   },
+   {
+    "desde": 11.5,
+    "hasta": 12.0,
+    "texto": "TRASTORNO",
+    "zona": "abajo"
+   },
+   {
+    "desde": 12.5,
+    "hasta": 12.5,
+    "texto": "FLEXIBILIDAD",
+    "zona": "abajo"
+   },
+   {
+    "desde": 13.0,
+    "hasta": 13.0,
+    "texto": "POCO",
+    "zona": "abajo"
+   },
+   {
+    "desde": 14.0,
+    "hasta": 14.0,
+    "texto": "ALGUNOS",
+    "zona": "abajo"
+   },
+   {
+    "desde": 14.5,
+    "hasta": 14.5,
+    "texto": "QUE",
+    "zona": "abajo"
+   },
+   {
+    "desde": 15.0,
+    "hasta": 15.5,
+    "texto": "SOBREVIVIRIA",
+    "zona": "abajo"
+   },
+   {
+    "desde": 16.0,
+    "hasta": 16.0,
+    "texto": "EL",
+    "zona": "abajo"
+   },
+   {
+    "desde": 16.5,
+    "hasta": 16.5,
+    "texto": "MiNIMO",
+    "zona": "abajo"
+   },
+   {
+    "desde": 17.0,
+    "hasta": 17.0,
+    "texto": "MOVIMIENTO",
+    "zona": "abajo"
+   },
+   {
+    "desde": 17.5,
+    "hasta": 17.5,
+    "texto": "PREOCUPABA",
+    "zona": "abajo"
+   },
+   {
+    "desde": 18.0,
+    "hasta": 18.0,
+    "texto": "TODOS",
+    "zona": "abajo"
+   },
+   {
+    "desde": 19.0,
+    "hasta": 19.0,
+    "texto": "PADRES",
+    "zona": "abajo"
+   },
+   {
+    "desde": 19.5,
+    "hasta": 19.5,
+    "texto": "MIEDO",
+    "zona": "abajo"
+   },
+   {
+    "desde": 20.0,
+    "hasta": 20.0,
+    "texto": "CARGARME",
+    "zona": "abajo"
+   },
+   {
+    "desde": 20.5,
+    "hasta": 20.5,
+    "texto": "BRAZOS",
+    "zona": "abajo"
+   },
+   {
+    "desde": 21.0,
+    "hasta": 21.0,
+    "texto": "SENTARME",
+    "zona": "abajo"
+   },
+   {
+    "desde": 21.5,
+    "hasta": 21.5,
+    "texto": "PONERME",
+    "zona": "abajo"
+   },
+   {
+    "desde": 22.0,
+    "hasta": 22.0,
+    "texto": "DE",
+    "zona": "abajo"
+   },
+   {
+    "desde": 22.5,
+    "hasta": 22.5,
+    "texto": "CAMINAR",
+    "zona": "abajo"
+   },
+   {
+    "desde": 23.5,
+    "hasta": 23.5,
+    "texto": "PARECIA",
+    "zona": "abajo"
+   },
+   {
+    "desde": 24.0,
+    "hasta": 24.0,
+    "texto": "PARA",
+    "zona": "abajo"
+   },
+   {
+    "desde": 25.0,
+    "hasta": 25.0,
+    "texto": "EMBARGO",
+    "zona": "abajo"
+   },
+   {
+    "desde": 25.5,
+    "hasta": 25.5,
+    "texto": "CAMBIO",
+    "zona": "abajo"
+   },
+   {
+    "desde": 26.0,
+    "hasta": 26.0,
+    "texto": "MEDIDA",
+    "zona": "abajo"
+   },
+   {
+    "desde": 26.5,
+    "hasta": 26.5,
+    "texto": "FUI",
+    "zona": "abajo"
+   },
+   {
+    "desde": 27.0,
+    "hasta": 27.0,
+    "texto": "CRECIENDO",
+    "zona": "abajo"
+   },
+   {
+    "desde": 27.5,
+    "hasta": 27.5,
+    "texto": "DESCUBRi",
+    "zona": "abajo"
+   },
+   {
+    "desde": 28.0,
+    "hasta": 28.0,
+    "texto": "PROPIA",
+    "zona": "abajo"
+   },
+   {
+    "desde": 28.5,
+    "hasta": 28.5,
+    "texto": "DE",
+    "zona": "abajo"
+   },
+   {
+    "desde": 29.5,
+    "hasta": 29.5,
+    "texto": "INCLUSO",
+    "zona": "abajo"
+   },
+   {
+    "desde": 30.0,
+    "hasta": 30.0,
+    "texto": "CORRER",
+    "zona": "abajo"
+   },
+   {
+    "desde": 30.5,
+    "hasta": 30.5,
+    "texto": "RETORCER",
+    "zona": "abajo"
+   },
+   {
+    "desde": 31.5,
+    "hasta": 31.5,
+    "texto": "MI",
+    "zona": "abajo"
+   },
+   {
+    "desde": 32.0,
+    "hasta": 32.0,
+    "texto": "DE",
+    "zona": "abajo"
+   },
+   {
+    "desde": 32.5,
+    "hasta": 32.5,
+    "texto": "INCREiBLES",
+    "zona": "abajo"
+   },
+   {
+    "desde": 33.5,
+    "hasta": 33.5,
+    "texto": "FINALMENTE",
+    "zona": "abajo"
+   },
+   {
+    "desde": 34.0,
+    "hasta": 34.0,
+    "texto": "Los",
+    "zona": "abajo"
+   },
+   {
+    "desde": 34.5,
+    "hasta": 35.0,
+    "texto": "DESCUBRIERON",
+    "zona": "abajo"
+   },
+   {
+    "desde": 35.5,
+    "hasta": 35.5,
+    "texto": "UNA",
+    "zona": "abajo"
+   },
+   {
+    "desde": 36.5,
+    "hasta": 36.5,
+    "texto": "CARACTERIZADA",
+    "zona": "abajo"
+   },
+   {
+    "desde": 37.0,
+    "hasta": 37.0,
+    "texto": "ANATOMICAL POSTER / Lmla / UNA",
+    "zona": "centro"
+   },
+   {
+    "desde": 37.5,
+    "hasta": 37.5,
+    "texto": "ANATOMICAL POSTER / HIPERMOVILIDAD",
+    "zona": "centro"
+   },
+   {
+    "desde": 38.0,
+    "hasta": 38.0,
+    "texto": "OMICALPOSTER",
+    "zona": "arriba"
+   },
+   {
+    "desde": 38.5,
+    "hasta": 38.5,
+    "texto": "ARTICULAR",
+    "zona": "abajo"
+   },
+   {
+    "desde": 39.5,
+    "hasta": 39.5,
+    "texto": "CONOCIDA",
+    "zona": "abajo"
+   },
+   {
+    "desde": 40.0,
+    "hasta": 40.0,
+    "texto": "ANATOV CAL POSTER / COMO",
+    "zona": "centro"
+   },
+   {
+    "desde": 40.5,
+    "hasta": 40.5,
+    "texto": "AATOMIOAPO / CUS / HUESOS",
+    "zona": "centro"
+   },
+   {
+    "desde": 41.0,
+    "hasta": 41.0,
+    "texto": "GELATINA",
+    "zona": "abajo"
+   },
+   {
+    "desde": 42.5,
+    "hasta": 42.5,
+    "texto": "ME",
+    "zona": "abajo"
+   },
+   {
+    "desde": 43.0,
+    "hasta": 43.0,
+    "texto": "DOBLANDO",
+    "zona": "abajo"
+   },
+   {
+    "desde": 43.5,
+    "hasta": 43.5,
+    "texto": "TODO",
+    "zona": "abajo"
+   },
+   {
+    "desde": 44.0,
+    "hasta": 44.0,
+    "texto": "POR",
+    "zona": "abajo"
+   },
+   {
+    "desde": 45.0,
+    "hasta": 45.0,
+    "texto": "ESTABA",
+    "zona": "abajo"
+   },
+   {
+    "desde": 45.5,
+    "hasta": 45.5,
+    "texto": "PIE",
+    "zona": "abajo"
+   },
+   {
+    "desde": 46.0,
+    "hasta": 46.0,
+    "texto": "PUENTE",
+    "zona": "abajo"
+   },
+   {
+    "desde": 46.5,
+    "hasta": 46.5,
+    "texto": "EL",
+    "zona": "abajo"
+   },
+   {
+    "desde": 47.0,
+    "hasta": 47.0,
+    "texto": "VOLVIO",
+    "zona": "abajo"
+   },
+   {
+    "desde": 47.5,
+    "hasta": 47.5,
+    "texto": "VIRAL",
+    "zona": "abajo"
+   },
+   {
+    "desde": 48.5,
+    "hasta": 48.5,
+    "texto": "DEJANDO",
+    "zona": "abajo"
+   },
+   {
+    "desde": 49.0,
+    "hasta": 49.0,
+    "texto": "MILLONES",
+    "zona": "abajo"
+   },
+   {
+    "desde": 49.5,
+    "hasta": 49.5,
+    "texto": "PERSONAS",
+    "zona": "abajo"
+   },
+   {
+    "desde": 50.0,
+    "hasta": 50.0,
+    "texto": "PALABRAS",
+    "zona": "abajo"
+   },
+   {
+    "desde": 50.5,
+    "hasta": 50.5,
+    "texto": "fms",
+    "zona": "centro"
+   },
+   {
+    "desde": 51.0,
+    "hasta": 51.0,
+    "texto": "GENTE",
+    "zona": "abajo"
+   },
+   {
+    "desde": 51.5,
+    "hasta": 51.5,
+    "texto": "PROPONERME",
+    "zona": "abajo"
+   },
+   {
+    "desde": 52.5,
+    "hasta": 52.5,
+    "texto": "DESAFiOS",
+    "zona": "abajo"
+   },
+   {
+    "desde": 53.0,
+    "hasta": 53.0,
+    "texto": "FLEXIBILIDAD",
+    "zona": "abajo"
+   },
+   {
+    "desde": 53.5,
+    "hasta": 53.5,
+    "texto": "VEZ",
+    "zona": "abajo"
+   },
+   {
+    "desde": 54.0,
+    "hasta": 54.0,
+    "texto": "EXTRANOS",
+    "zona": "abajo"
+   },
+   {
+    "desde": 54.5,
+    "hasta": 54.5,
+    "texto": "MAAAAAAA",
+    "zona": "arriba"
+   },
+   {
+    "desde": 55.0,
+    "hasta": 55.0,
+    "texto": "DESPUéS",
+    "zona": "abajo"
+   },
+   {
+    "desde": 55.5,
+    "hasta": 55.5,
+    "texto": "EL",
+    "zona": "abajo"
+   },
+   {
+    "desde": 56.0,
+    "hasta": 56.0,
+    "texto": "DE",
+    "zona": "abajo"
+   },
+   {
+    "desde": 56.5,
+    "hasta": 56.5,
+    "texto": "METERME",
+    "zona": "abajo"
+   },
+   {
+    "desde": 57.0,
+    "hasta": 57.0,
+    "texto": "CAJA",
+    "zona": "abajo"
+   },
+   {
+    "desde": 57.5,
+    "hasta": 57.5,
+    "texto": "HACIENDO",
+    "zona": "abajo"
+   },
+   {
+    "desde": 58.0,
+    "hasta": 58.0,
+    "texto": "CONTORSIONES",
+    "zona": "abajo"
+   },
+   {
+    "desde": 59.0,
+    "hasta": 59.0,
+    "texto": "COMENZARON",
+    "zona": "abajo"
+   },
+   {
+    "desde": 59.5,
+    "hasta": 59.5,
+    "texto": "LLAMARME",
+    "zona": "abajo"
+   },
+   {
+    "desde": 60.0,
+    "hasta": 60.0,
+    "texto": "LA",
+    "zona": "abajo"
+   },
+   {
+    "desde": 60.5,
+    "hasta": 60.5,
+    "texto": "SeW",
+    "zona": "abajo"
+   },
+   {
+    "desde": 61.5,
+    "hasta": 61.5,
+    "texto": "PLANETA",
+    "zona": "abajo"
+   },
+   {
+    "desde": 62.0,
+    "hasta": 62.0,
+    "texto": "PARECER",
+    "zona": "abajo"
+   },
+   {
+    "desde": 62.5,
+    "hasta": 62.5,
+    "texto": "INCREIBLE",
+    "zona": "abajo"
+   },
+   {
+    "desde": 63.0,
+    "hasta": 63.0,
+    "texto": "REALMENTE",
+    "zona": "abajo"
+   },
+   {
+    "desde": 63.5,
+    "hasta": 63.5,
+    "texto": "EXISTO",
+    "zona": "abajo"
+   },
+   {
+    "desde": 64.0,
+    "hasta": 64.0,
+    "texto": "PUEDES",
+    "zona": "abajo"
+   },
+   {
+    "desde": 64.5,
+    "hasta": 64.5,
+    "texto": "VIDEO",
+    "zona": "abajo"
+   },
+   {
+    "desde": 65.0,
+    "hasta": 65.0,
+    "texto": "BUSCANDO",
+    "zona": "abajo"
+   },
+   {
+    "desde": 65.5,
+    "hasta": 65.5,
+    "texto": "CHICA",
+    "zona": "abajo"
+   },
+   {
+    "desde": 66.0,
+    "hasta": 66.0,
+    "texto": "SIN",
+    "zona": "abajo"
+   },
+   {
+    "desde": 66.5,
+    "hasta": 66.5,
+    "texto": "HUESOS",
+    "zona": "abajo"
+   },
+   {
+    "desde": 67.0,
+    "hasta": 67.0,
+    "texto": "TIKTOK",
+    "zona": "abajo"
+   },
+   {
+    "desde": 67.5,
+    "hasta": 67.5,
+    "texto": "QUIEN",
+    "zona": "abajo"
+   }
+  ],
+  "primer_texto_s": 0.0,
+  "texto_gancho": "IMAGINA | VENIR | UN | HUESO",
+  "palabras_texto_gancho": 4,
+  "pct_tiempo_con_texto": 85,
+  "habla": {
+   "hay_voz": true,
+   "primera_palabra_s": 0.0,
+   "palabras": 212,
+   "palabras_por_seg": 3.12,
+   "palabras_por_seg_hablando": 3.36,
+   "palabras_primeros_3s": 11,
+   "frase_primeros_3s": "Imagina venir al mundo sin un solo hueso en tu cuerpo?"
+  },
+  "volumen": {
+   "integrado_lufs": -11.0,
+   "por_segundo": [
+    -43.0,
+    -8.8,
+    -9.9,
+    -11.6,
+    -10.3,
+    -9.8,
+    -11.2,
+    -10.3,
+    -10.5,
+    -11.6,
+    -13.0,
+    -10.9,
+    -11.8,
+    -11.2,
+    -10.4,
+    -10.8,
+    -10.2,
+    -11.0,
+    -11.4,
+    -10.0,
+    -10.2,
+    -11.4,
+    -11.3,
+    -10.9,
+    -11.2,
+    -11.2,
+    -10.7,
+    -12.8,
+    -10.5,
+    -11.2,
+    -11.3,
+    -10.4,
+    -10.7,
+    -12.3,
+    -11.5,
+    -10.9,
+    -11.3,
+    -10.1,
+    -10.4,
+    -11.3,
+    -10.1,
+    -12.0,
+    -11.1,
+    -10.9,
+    -12.8,
+    -11.5,
+    -12.4,
+    -9.7,
+    -13.6,
+    -10.7,
+    -10.8,
+    -11.7,
+    -11.8,
+    -10.8,
+    -12.6,
+    -12.0,
+    -11.2,
+    -11.7,
+    -12.7,
+    -10.7,
+    -10.5,
+    -12.6,
+    -12.0,
+    -11.0,
+    -10.5,
+    -11.9,
+    -11.8,
+    -12.1,
+    -15.8
+   ],
+   "silencios": []
+  }
+ },
+ "m": {
+  "vistas": 3600000,
+  "likes": 122300,
+  "coment": 415,
+  "compart": 3850,
+  "guard": 8551
+ },
+ "audio": {
+  "url": "https://vm.tiktok.com/YG7Y7t1t2/",
+  "idioma": "es",
+  "modelo": "small",
+  "texto": "Imagina venir al mundo sin un solo hueso en tu cuerpo? Pues bien, esa es mi historia. Me llamo Luna y cuando nací los médicos quedaron completamente desconcertados. Al principio creían que tenía un trastorno de flexibilidad poco común y algunos pensaban que no sobreviviría. Hasta el más mínimo movimiento preocupaba a todos. Mis padres tenían miedo de cargarme en brazos, sentarme, ponerme de pie y caminar parecía imposible para mí. Sin embargo, todo cambió a medida que fui creciendo. Descubrí mi propia manera de caminar e incluso de correr. Podía retorcer y doblar mi cuerpo de formas increíbles. Finalmente, los médicos descubrieron que tenía una condición caracterizada por una hipermovilidad articular extrema, conocida a veces como huesos de gelatina. Años después, un amigo me grabó doblando todo mi cuerpo por la mitad, mientras estaba de pie sobre un puente. El video se volvió viral en TikTok, dejando a millones de personas sin palabras. La gente comenzó a proponerme desafíos de flexibilidad cada vez más extraños. Después de completar el desafío de meterme dentro de una caja haciendo contorsiones, todos comenzaron a llamarme la chica más flexible del planeta. Puede parecer increíble, pero realmente existo. Puedes ver el video original buscando la chica que nació sin huesos en TikTok. ¿Sabes quién soy?",
+  "segmentos": [
+   {
+    "inicio": 0.0,
+    "fin": 4.8,
+    "texto": "Imagina venir al mundo sin un solo hueso en tu cuerpo? Pues bien, esa es mi historia."
+   },
+   {
+    "inicio": 5.1,
+    "fin": 9.9,
+    "texto": "Me llamo Luna y cuando nací los médicos quedaron completamente desconcertados."
+   },
+   {
+    "inicio": 10.1,
+    "fin": 13.5,
+    "texto": "Al principio creían que tenía un trastorno de flexibilidad poco común"
+   },
+   {
+    "inicio": 13.5,
+    "fin": 15.8,
+    "texto": "y algunos pensaban que no sobreviviría."
+   },
+   {
+    "inicio": 15.9,
+    "fin": 18.4,
+    "texto": "Hasta el más mínimo movimiento preocupaba a todos."
+   },
+   {
+    "inicio": 18.8,
+    "fin": 20.9,
+    "texto": "Mis padres tenían miedo de cargarme en brazos,"
+   },
+   {
+    "inicio": 21.1,
+    "fin": 24.7,
+    "texto": "sentarme, ponerme de pie y caminar parecía imposible para mí."
+   },
+   {
+    "inicio": 24.8,
+    "fin": 27.4,
+    "texto": "Sin embargo, todo cambió a medida que fui creciendo."
+   },
+   {
+    "inicio": 27.4,
+    "fin": 30.2,
+    "texto": "Descubrí mi propia manera de caminar e incluso de correr."
+   },
+   {
+    "inicio": 30.4,
+    "fin": 33.2,
+    "texto": "Podía retorcer y doblar mi cuerpo de formas increíbles."
+   },
+   {
+    "inicio": 33.6,
+    "fin": 36.9,
+    "texto": "Finalmente, los médicos descubrieron que tenía una condición caracterizada"
+   },
+   {
+    "inicio": 36.9,
+    "fin": 41.4,
+    "texto": "por una hipermovilidad articular extrema, conocida a veces como huesos de gelatina."
+   },
+   {
+    "inicio": 41.5,
+    "fin": 44.7,
+    "texto": "Años después, un amigo me grabó doblando todo mi cuerpo por la mitad,"
+   },
+   {
+    "inicio": 44.9,
+    "fin": 46.4,
+    "texto": "mientras estaba de pie sobre un puente."
+   },
+   {
+    "inicio": 46.6,
+    "fin": 50.6,
+    "texto": "El video se volvió viral en TikTok, dejando a millones de personas sin palabras."
+   },
+   {
+    "inicio": 51.0,
+    "fin": 54.5,
+    "texto": "La gente comenzó a proponerme desafíos de flexibilidad cada vez más extraños."
+   },
+   {
+    "inicio": 54.5,
+    "fin": 58.7,
+    "texto": "Después de completar el desafío de meterme dentro de una caja haciendo contorsiones,"
+   },
+   {
+    "inicio": 58.8,
+    "fin": 61.7,
+    "texto": "todos comenzaron a llamarme la chica más flexible del planeta."
+   },
+   {
+    "inicio": 61.9,
+    "fin": 63.9,
+    "texto": "Puede parecer increíble, pero realmente existo."
+   },
+   {
+    "inicio": 64.0,
+    "fin": 67.1,
+    "texto": "Puedes ver el video original buscando la chica que nació sin huesos en TikTok."
+   },
+   {
+    "inicio": 67.3,
+    "fin": 67.9,
+    "texto": "¿Sabes quién soy?"
+   }
+  ],
+  "descripcion": "Una historia increíble sobre una chica con una condición única: vivir sin huesos. 😳 #HistoriaReal #CasosImpactantes #Curiosidades #HistoriasSorprendentes #fyp ",
+  "musica": "sonido original – Delirio.exe"
+ }
+}

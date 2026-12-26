@@ -1,5 +1,5 @@
 # Por qué guardan
-_Cerebro v28 · 244 vídeos · 2026-12-26T18:16:23Z_
+_Cerebro v34 · 277 vídeos · 2026-12-26T19:12:21Z_
 
 - **Referencia o plantilla que se necesitará justo antes de actuar** (fuerza 9/10): Diseños de tríptico, trucos de cartulina, una chuleta de testigos del coche, una fórmula con ejemplo, la guía NO/SÍ de la garrapata con plazos, el TOTAL de material de un cuarto: 1,8-10,4x en 8 de 8. Ningún explicador de mapa o curiosidad pasa de 2,0x en guardados. También en psicología: la herramienta para la próxima conversación con los padres ('ten curiosidad por lo que estás protegiendo' + tarjetas 'Tu dignidad / Tus límites / Ser escuchado' + la respuesta modelo) da 4,1x. v24: la escala de calidad de vida con 6 preguntas y 'mejor una semana antes que un día tarde' (perro, 3,24x), la escala facial de dolor y la lista '¿come? ¿toma agua? ¿usa su arenero?' (gato, 4,77x) y los cuatro pasos 'si ves en las noticias…' con versículo (4,23x).
   - Visto en: @aloondra_tejeda, @aloondra_tejeda, @somos.clave0, @arqviscg, @primerosauxiliosoff, @ayy_bebaa, @nelito1mxn, @nelito1mxn, @psicologo_nicolassalcedo, @amordeanimales1, @amordeanimales1, @transmision.404, @soyundato, @nelito1mxn, @nelito1mxn

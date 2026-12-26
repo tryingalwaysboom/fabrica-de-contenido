@@ -1,6 +1,90 @@
 # Vídeos estudiados
 
-244 vídeos completos en 12 categorías.
+277 vídeos completos en 12 categorías.
+
+## Datos curiosos (79)
+
+| Vídeo | Vistas | Com/1K | Guard/1K | Compart/1K | Gancho |
+|---|---|---|---|---|---|
+| [@homosapienstv - Qué animal es](Datos%20curiosos/@homosapienstv%20-%20Qué%20animal%20es/estudio.md) | 84900000 | 0.12 | 1.34 | 1.44 | 8 |
+| [@homosapienstv - Qué pasa si](Datos%20curiosos/@homosapienstv%20-%20Qué%20pasa%20si/estudio.md) | 45500000 | 0.12 | 2.93 | 2.16 | 9 |
+| [@homosapienstv - Qué pasa si (2)](Datos%20curiosos/@homosapienstv%20-%20Qué%20pasa%20si%20%282%29/estudio.md) | 42400000 | 0.19 | 4.45 | 4.47 | 8 |
+| [@homosapienstv - Como sería tu](Datos%20curiosos/@homosapienstv%20-%20Como%20sería%20tu/estudio.md) | 30900000 | 0.16 | 4.29 | 4.6 | 8 |
+| [@homosapienstv - Qué pasa cuando](Datos%20curiosos/@homosapienstv%20-%20Qué%20pasa%20cuando/estudio.md) | 25100000 | 0.24 | 8.37 | 4.73 | 8 |
+| [@amordeanimales1 - Qué siente tu](Datos%20curiosos/@amordeanimales1%20-%20Qué%20siente%20tu/estudio.md) | 15700000 | 2.71 | 24.94 | 22.94 | 9 |
+| [@historias.trascendentes - Lo que los](Datos%20curiosos/@historias.trascendentes%20-%20Lo%20que%20los/estudio.md) | 15400000 | 1.42 | 14.19 | 34.92 | 9 |
+| [@desarmadoyoutube - Si te traga](Datos%20curiosos/@desarmadoyoutube%20-%20Si%20te%20traga/estudio.md) | 13700000 | 0.08 | 1.62 | 1.53 | 8 |
+| [@soyundato - Animación 3D de](Datos%20curiosos/@soyundato%20-%20Animación%203D%20de/estudio.md) | 10800000 | 1.25 | 20.79 | 12.06 | 9 |
+| [@dateunshortxtra - Por qué no](Datos%20curiosos/@dateunshortxtra%20-%20Por%20qué%20no/estudio.md) | 10200000 | 0.13 | 3.04 | 1.64 | 7 |
+| [@tuqueeresinteligente - Cómo un árbol](Datos%20curiosos/@tuqueeresinteligente%20-%20Cómo%20un%20árbol/estudio.md) | 7800000 | 2.22 | 10.71 | 34.42 | 9 |
+| [@psicologo_nicolassalcedo - Si caminas más](Datos%20curiosos/@psicologo_nicolassalcedo%20-%20Si%20caminas%20más/estudio.md) | 7700000 | 0.66 | 9.0 | 14.7 | 9 |
+| [@datos.animalesz - Descubre por qué](Datos%20curiosos/@datos.animalesz%20-%20Descubre%20por%20qué/estudio.md) | 7700000 | 0.3 | 4.08 | 9.79 | 7 |
+| [@soyundato - Una mano 3D](Datos%20curiosos/@soyundato%20-%20Una%20mano%203D/estudio.md) | 7000000 | 0.39 | 5.49 | 6.71 | 9 |
+| [@perrovlogs - Por qué tu](Datos%20curiosos/@perrovlogs%20-%20Por%20qué%20tu/estudio.md) | 7000000 | 0.72 | 8.13 | 42.09 | 9 |
+| [@thelastwork - LOS INVENTOS QUE](Datos%20curiosos/@thelastwork%20-%20LOS%20INVENTOS%20QUE/estudio.md) | 6800000 | 0.14 | 1.53 | 1.2 | 6 |
+| [@dateunshortxtra - Por qué quieren](Datos%20curiosos/@dateunshortxtra%20-%20Por%20qué%20quieren/estudio.md) | 6700000 | 0.31 | 7.3 | 2.52 | 8 |
+| [@fabuloso01 - Pequeños gestos que](Datos%20curiosos/@fabuloso01%20-%20Pequeños%20gestos%20que/estudio.md) | 6500000 | 2.92 | 21.12 | 9.6 | 7 |
+| [@desarmadoyoutube - La nutria marina](Datos%20curiosos/@desarmadoyoutube%20-%20La%20nutria%20marina/estudio.md) | 5700000 | 0.21 | 5.75 | 7.12 | 7 |
+| [@charly_curioso - Why your dog](Datos%20curiosos/@charly_curioso%20-%20Why%20your%20dog/estudio.md) | 5500000 | 0.77 | 9.39 | 8.02 | 8 |
+| [@dateunshortxtra - Por qué los](Datos%20curiosos/@dateunshortxtra%20-%20Por%20qué%20los/estudio.md) | 4900000 | 0.18 | 7.12 | 3.69 | 7 |
+| [@soyundato - Esto le ocurre](Datos%20curiosos/@soyundato%20-%20Esto%20le%20ocurre/estudio.md) | 4700000 | 0.41 | 9.16 | 26.32 | 9 |
+| [@desarmadoyoutube - Ese escalón NO](Datos%20curiosos/@desarmadoyoutube%20-%20Ese%20escalón%20NO/estudio.md) | 4300000 | 0.16 | 5.44 | 1.55 | 7 |
+| [@mundogaturrocat - SÍGUEME QUE ME](Datos%20curiosos/@mundogaturrocat%20-%20SÍGUEME%20QUE%20ME/estudio.md) | 4300000 | 0.31 | 10.66 | 24.86 | 8 |
+| [@dateunshortxtra - Por qué envejecemos](Datos%20curiosos/@dateunshortxtra%20-%20Por%20qué%20envejecemos/estudio.md) | 4200000 | 0.61 | 8.98 | 3.45 | 8 |
+| [@dateunshortxtra - Por qué una](Datos%20curiosos/@dateunshortxtra%20-%20Por%20qué%20una/estudio.md) | 3900000 | 0.87 | 6.49 | 3.23 | 8 |
+| [@soyundato - Por esto te](Datos%20curiosos/@soyundato%20-%20Por%20esto%20te/estudio.md) | 3900000 | 0.37 | 6.92 | 28.74 | 9 |
+| [@daxorioo - 2 Lunas para](Datos%20curiosos/@daxorioo%20-%202%20Lunas%20para/estudio.md) | 3800000 | 0.3 | 10.82 | 5.58 | 8 |
+| [@brayan_de_valeria - Descubre qué significa](Datos%20curiosos/@brayan_de_valeria%20-%20Descubre%20qué%20significa/estudio.md) | 3800000 | 0.37 | 3.72 | 10.79 | 7 |
+| [@comuna.cristera - Por qué Jesús](Datos%20curiosos/@comuna.cristera%20-%20Por%20qué%20Jesús/estudio.md) | 3700000 | 1.08 | 13.47 | 7.3 | 8 |
+| [@nuncateloexplicaron - Así se inventó](Datos%20curiosos/@nuncateloexplicaron%20-%20Así%20se%20inventó/estudio.md) | 3600000 | 0.1 | 2.63 | 1.65 | 6 |
+| [@dateunshortxtra - Por qué este](Datos%20curiosos/@dateunshortxtra%20-%20Por%20qué%20este/estudio.md) | 3500000 | 0.24 | 3.48 | 2.46 | 7 |
+| [@historias.trascendentes - La orca es](Datos%20curiosos/@historias.trascendentes%20-%20La%20orca%20es/estudio.md) | 3500000 | 0.3 | 3.89 | 1.73 | 7 |
+| [@tuqueeresinteligente - Así hiciste una](Datos%20curiosos/@tuqueeresinteligente%20-%20Así%20hiciste%20una/estudio.md) | 3500000 | 3.94 | 12.86 | 31.63 | 8 |
+| [@dateunshortxtra - La orca caza](Datos%20curiosos/@dateunshortxtra%20-%20La%20orca%20caza/estudio.md) | 3400000 | 0.76 | 4.42 | 2.32 | 8 |
+| [@soyundato - Animación 3D de (2)](Datos%20curiosos/@soyundato%20-%20Animación%203D%20de%20%282%29/estudio.md) | 3300000 | 0.31 | 2.73 | 1.05 | 7 |
+| [@perrovlogs - Por qué tu (2)](Datos%20curiosos/@perrovlogs%20-%20Por%20qué%20tu%20%282%29/estudio.md) | 3200000 | 0.93 | 6.7 | 18.03 | 8 |
+| [@lossecretosdelabiblia7 - Los 4 ángeles](Datos%20curiosos/@lossecretosdelabiblia7%20-%20Los%204%20ángeles/estudio.md) | 3000000 | 1.02 | 4.01 | 5.33 | 7 |
+| [@shirusekaii - Al parecer cuidar](Datos%20curiosos/@shirusekaii%20-%20Al%20parecer%20cuidar/estudio.md) | 2900000 | 1.41 | 10.44 | 16.1 | 8 |
+| [@charly_curioso - Ever wondered why](Datos%20curiosos/@charly_curioso%20-%20Ever%20wondered%20why/estudio.md) | 2900000 | 0.36 | 3.57 | 6.83 | 7 |
+| [@ampliatum - Por qué los](Datos%20curiosos/@ampliatum%20-%20Por%20qué%20los/estudio.md) | 2800000 | 0.57 | 4.8 | 15.79 | 8 |
+| [@daxorioo - Un planeta sin](Datos%20curiosos/@daxorioo%20-%20Un%20planeta%20sin/estudio.md) | 2800000 | 0.63 | 8.99 | 4.18 | 8 |
+| [@miguel_ange02 - por que tu](Datos%20curiosos/@miguel_ange02%20-%20por%20que%20tu/estudio.md) | 2600000 | 0.54 | 21.95 | 19.35 | 8 |
+| [@lossecretosdelabiblia7 - Por qué Dios](Datos%20curiosos/@lossecretosdelabiblia7%20-%20Por%20qué%20Dios/estudio.md) | 2500000 | 4.2 | 9.19 | 7.0 | 8 |
+| [@tu_atiende - Hace 800 años](Datos%20curiosos/@tu_atiende%20-%20Hace%20800%20años/estudio.md) | 2400000 | 4.83 | 13.85 | 33.08 | 8 |
+| [@nuncateloexplicaron - Llenar el depósito](Datos%20curiosos/@nuncateloexplicaron%20-%20Llenar%20el%20depósito/estudio.md) | 2300000 | 0.34 | 4.34 | 9.52 | 7 |
+| [@nuncateloexplicaron - Qué gasta realmente](Datos%20curiosos/@nuncateloexplicaron%20-%20Qué%20gasta%20realmente/estudio.md) | 2300000 | 0.1 | 4.02 | 2.93 | 6 |
+| [@datoscuriososx2027 - Desde ahora respiras](Datos%20curiosos/@datoscuriososx2027%20-%20Desde%20ahora%20respiras/estudio.md) | 2200000 | 2.31 | 20.47 | 95.18 | 9 |
+| [@datos.zip - Un jet privado](Datos%20curiosos/@datos.zip%20-%20Un%20jet%20privado/estudio.md) | 2200000 | 0.71 | 5.6 | 8.09 | 8 |
+| [@daxorioo - Júpiter es nuestra](Datos%20curiosos/@daxorioo%20-%20Júpiter%20es%20nuestra/estudio.md) | 2100000 | 0.38 | 8.65 | 4.71 | 8 |
+| [@perrovlogs - Por qué tu (4)](Datos%20curiosos/@perrovlogs%20-%20Por%20qué%20tu%20%284%29/estudio.md) | 2100000 | 0.43 | 9.09 | 27.71 | 9 |
+| [@learn.by.diego4 - sabias que es](Datos%20curiosos/@learn.by.diego4%20-%20sabias%20que%20es/estudio.md) | 2000000 | 1.06 | 10.22 | 13.85 | 9 |
+| [@dateunshortxtra - Por qué una (2)](Datos%20curiosos/@dateunshortxtra%20-%20Por%20qué%20una%20%282%29/estudio.md) | 1900000 | 0.66 | 7.71 | 4.93 | 8 |
+| [@clips.videos852 - muchas cosas en](Datos%20curiosos/@clips.videos852%20-%20muchas%20cosas%20en/estudio.md) | 1900000 | 1.29 | 25.71 | 31.84 | 8 |
+| [@perrovlogs - Por qué tu (5)](Datos%20curiosos/@perrovlogs%20-%20Por%20qué%20tu%20%285%29/estudio.md) | 1900000 | 0.48 | 6.3 | 26.58 | 8 |
+| [@shirusekaii - Por qué los](Datos%20curiosos/@shirusekaii%20-%20Por%20qué%20los/estudio.md) | 1800000 | 0.22 | 4.08 | 2.67 | 6 |
+| [@mascotas.datos - Sabías que el](Datos%20curiosos/@mascotas.datos%20-%20Sabías%20que%20el/estudio.md) | 1800000 | 0.65 | 8.64 | 19.61 | 8 |
+| [@secretosanimados0 - Por qué algunas](Datos%20curiosos/@secretosanimados0%20-%20Por%20qué%20algunas/estudio.md) | 1700000 | 0.7 | 9.74 | 18.35 | 8 |
+| [@datoscuriososx2027 - Cuando duermes a](Datos%20curiosos/@datoscuriososx2027%20-%20Cuando%20duermes%20a/estudio.md) | 1600000 | 1.33 | 13.61 | 7.19 | 8 |
+| [@ciencia.de.estar.bien - Por qué tu](Datos%20curiosos/@ciencia.de.estar.bien%20-%20Por%20qué%20tu/estudio.md) | 1500000 | 0.47 | 12.87 | 26.33 | 8 |
+| [@ciencia_animal01 - Por qué tu](Datos%20curiosos/@ciencia_animal01%20-%20Por%20qué%20tu/estudio.md) | 1400000 | 0.26 | 6.85 | 17.71 | 8 |
+| [@elporquediario - Por qué tu](Datos%20curiosos/@elporquediario%20-%20Por%20qué%20tu/estudio.md) | 1200000 | 0.26 | 4.35 | 18.75 | 7 |
+| [@mentegatuna1 - Si Tu Gato](Datos%20curiosos/@mentegatuna1%20-%20Si%20Tu%20Gato/estudio.md) | 1200000 | 0.61 | 8.43 | 22.5 | 8 |
+| [@perrovlogs - Por qué tu (6)](Datos%20curiosos/@perrovlogs%20-%20Por%20qué%20tu%20%286%29/estudio.md) | 1100000 | 0.97 | 8.01 | 40.55 | 9 |
+| [@curiomente855 - Por qué tu](Datos%20curiosos/@curiomente855%20-%20Por%20qué%20tu/estudio.md) | 1100000 | 0.36 | 6.52 | 13.55 | 8 |
+| [@piensalocuriosidades - Por qué los](Datos%20curiosos/@piensalocuriosidades%20-%20Por%20qué%20los/estudio.md) | 1000000 | 0.45 | 6.78 | 28.5 | 7 |
+| [@lacienciadetras.ia - Por qué casi](Datos%20curiosos/@lacienciadetras.ia%20-%20Por%20qué%20casi/estudio.md) | 980400 | 1.08 | 7.58 | 17.34 | 8 |
+| [@ciencia.de.estar.bien - Tu perro llora](Datos%20curiosos/@ciencia.de.estar.bien%20-%20Tu%20perro%20llora/estudio.md) | 979200 | 1.13 | 11.55 | 25.84 | 8 |
+| [@mundo.michis24 - Dormir con tu](Datos%20curiosos/@mundo.michis24%20-%20Dormir%20con%20tu/estudio.md) | 938100 | 1.55 | 13.78 | 42.43 | 8 |
+| [@mispelu2 - Ese gesto que](Datos%20curiosos/@mispelu2%20-%20Ese%20gesto%20que/estudio.md) | 914500 | 0.77 | 10.3 | 46.8 | 9 |
+| [@lacienciadetras.ia - Por qué tu](Datos%20curiosos/@lacienciadetras.ia%20-%20Por%20qué%20tu/estudio.md) | 861900 | 1.01 | 9.17 | 13.81 | 8 |
+| [@lacienciadetras.ia - Por qué tu (2)](Datos%20curiosos/@lacienciadetras.ia%20-%20Por%20qué%20tu%20%282%29/estudio.md) | 800900 | 1.64 | 7.45 | 10.96 | 8 |
+| [@perrovlogs - Por qué tu (3)](Datos%20curiosos/@perrovlogs%20-%20Por%20qué%20tu%20%283%29/estudio.md) | 774900 | 0.84 | 6.69 | 15.1 | 8 |
+| [@lagumiau.studio - Por Qué Tu](Datos%20curiosos/@lagumiau.studio%20-%20Por%20Qué%20Tu/estudio.md) | 771500 | 1.03 | 7.7 | 14.39 | 8 |
+| [@charly_curioso - Do you know](Datos%20curiosos/@charly_curioso%20-%20Do%20you%20know/estudio.md) | 705900 | 1.1 | 8.04 | 13.3 | 8 |
+| [@ciencia_animal01 - Por qué los](Datos%20curiosos/@ciencia_animal01%20-%20Por%20qué%20los/estudio.md) | 660800 | 0.32 | 7.27 | 12.13 | 8 |
+| [@miguel_ange02 - por que tu (2)](Datos%20curiosos/@miguel_ange02%20-%20por%20que%20tu%20%282%29/estudio.md) | 633600 | 1.16 | 11.7 | 12.64 | 8 |
+| [@entiendeatugatooficial - Por qué tu](Datos%20curiosos/@entiendeatugatooficial%20-%20Por%20qué%20tu/estudio.md) | 506800 | 0.94 | 8.51 | 14.62 | 8 |
+| [@lacienciadetras.ia - Por qué tu (3)](Datos%20curiosos/@lacienciadetras.ia%20-%20Por%20qué%20tu%20%283%29/estudio.md) | 479000 | 0.77 | 10.57 | 13.98 | 8 |
 
 ## Salud cuerpo y belleza (55)
 
@@ -61,58 +145,6 @@
 | [@globix12 - Los peores dolores](Salud%20cuerpo%20y%20belleza/@globix12%20-%20Los%20peores%20dolores/estudio.md) | 3100000 | 0.16 | 4.11 | 3.55 | 7 |
 | [@tuqueeresinteligente - Por qué te](Salud%20cuerpo%20y%20belleza/@tuqueeresinteligente%20-%20Por%20qué%20te/estudio.md) | 2500000 | 0.69 | 11.66 | 17.4 | 8 |
 | [@amordeanimales1 - Qué siente tu](Salud%20cuerpo%20y%20belleza/@amordeanimales1%20-%20Qué%20siente%20tu/estudio.md) | 1400000 | 3.45 | 36.66 | 19.0 | 9 |
-
-## Datos curiosos (47)
-
-| Vídeo | Vistas | Com/1K | Guard/1K | Compart/1K | Gancho |
-|---|---|---|---|---|---|
-| [@homosapienstv - Qué animal es](Datos%20curiosos/@homosapienstv%20-%20Qué%20animal%20es/estudio.md) | 84900000 | 0.12 | 1.34 | 1.44 | 8 |
-| [@homosapienstv - Qué pasa si](Datos%20curiosos/@homosapienstv%20-%20Qué%20pasa%20si/estudio.md) | 45500000 | 0.12 | 2.93 | 2.16 | 9 |
-| [@homosapienstv - Qué pasa si (2)](Datos%20curiosos/@homosapienstv%20-%20Qué%20pasa%20si%20%282%29/estudio.md) | 42400000 | 0.19 | 4.45 | 4.47 | 8 |
-| [@homosapienstv - Como sería tu](Datos%20curiosos/@homosapienstv%20-%20Como%20sería%20tu/estudio.md) | 30900000 | 0.16 | 4.29 | 4.6 | 8 |
-| [@homosapienstv - Qué pasa cuando](Datos%20curiosos/@homosapienstv%20-%20Qué%20pasa%20cuando/estudio.md) | 25100000 | 0.24 | 8.37 | 4.73 | 8 |
-| [@amordeanimales1 - Qué siente tu](Datos%20curiosos/@amordeanimales1%20-%20Qué%20siente%20tu/estudio.md) | 15700000 | 2.71 | 24.94 | 22.94 | 9 |
-| [@historias.trascendentes - Lo que los](Datos%20curiosos/@historias.trascendentes%20-%20Lo%20que%20los/estudio.md) | 15400000 | 1.42 | 14.19 | 34.92 | 9 |
-| [@desarmadoyoutube - Si te traga](Datos%20curiosos/@desarmadoyoutube%20-%20Si%20te%20traga/estudio.md) | 13700000 | 0.08 | 1.62 | 1.53 | 8 |
-| [@soyundato - Animación 3D de](Datos%20curiosos/@soyundato%20-%20Animación%203D%20de/estudio.md) | 10800000 | 1.25 | 20.79 | 12.06 | 9 |
-| [@dateunshortxtra - Por qué no](Datos%20curiosos/@dateunshortxtra%20-%20Por%20qué%20no/estudio.md) | 10200000 | 0.13 | 3.04 | 1.64 | 7 |
-| [@tuqueeresinteligente - Cómo un árbol](Datos%20curiosos/@tuqueeresinteligente%20-%20Cómo%20un%20árbol/estudio.md) | 7800000 | 2.22 | 10.71 | 34.42 | 9 |
-| [@psicologo_nicolassalcedo - Si caminas más](Datos%20curiosos/@psicologo_nicolassalcedo%20-%20Si%20caminas%20más/estudio.md) | 7700000 | 0.66 | 9.0 | 14.7 | 9 |
-| [@soyundato - Una mano 3D](Datos%20curiosos/@soyundato%20-%20Una%20mano%203D/estudio.md) | 7000000 | 0.39 | 5.49 | 6.71 | 9 |
-| [@thelastwork - LOS INVENTOS QUE](Datos%20curiosos/@thelastwork%20-%20LOS%20INVENTOS%20QUE/estudio.md) | 6800000 | 0.14 | 1.53 | 1.2 | 6 |
-| [@dateunshortxtra - Por qué quieren](Datos%20curiosos/@dateunshortxtra%20-%20Por%20qué%20quieren/estudio.md) | 6700000 | 0.31 | 7.3 | 2.52 | 8 |
-| [@fabuloso01 - Pequeños gestos que](Datos%20curiosos/@fabuloso01%20-%20Pequeños%20gestos%20que/estudio.md) | 6500000 | 2.92 | 21.12 | 9.6 | 7 |
-| [@desarmadoyoutube - La nutria marina](Datos%20curiosos/@desarmadoyoutube%20-%20La%20nutria%20marina/estudio.md) | 5700000 | 0.21 | 5.75 | 7.12 | 7 |
-| [@dateunshortxtra - Por qué los](Datos%20curiosos/@dateunshortxtra%20-%20Por%20qué%20los/estudio.md) | 4900000 | 0.18 | 7.12 | 3.69 | 7 |
-| [@soyundato - Esto le ocurre](Datos%20curiosos/@soyundato%20-%20Esto%20le%20ocurre/estudio.md) | 4700000 | 0.41 | 9.16 | 26.32 | 9 |
-| [@desarmadoyoutube - Ese escalón NO](Datos%20curiosos/@desarmadoyoutube%20-%20Ese%20escalón%20NO/estudio.md) | 4300000 | 0.16 | 5.44 | 1.55 | 7 |
-| [@dateunshortxtra - Por qué envejecemos](Datos%20curiosos/@dateunshortxtra%20-%20Por%20qué%20envejecemos/estudio.md) | 4200000 | 0.61 | 8.98 | 3.45 | 8 |
-| [@dateunshortxtra - Por qué una](Datos%20curiosos/@dateunshortxtra%20-%20Por%20qué%20una/estudio.md) | 3900000 | 0.87 | 6.49 | 3.23 | 8 |
-| [@soyundato - Por esto te](Datos%20curiosos/@soyundato%20-%20Por%20esto%20te/estudio.md) | 3900000 | 0.37 | 6.92 | 28.74 | 9 |
-| [@daxorioo - 2 Lunas para](Datos%20curiosos/@daxorioo%20-%202%20Lunas%20para/estudio.md) | 3800000 | 0.3 | 10.82 | 5.58 | 8 |
-| [@comuna.cristera - Por qué Jesús](Datos%20curiosos/@comuna.cristera%20-%20Por%20qué%20Jesús/estudio.md) | 3700000 | 1.08 | 13.47 | 7.3 | 8 |
-| [@nuncateloexplicaron - Así se inventó](Datos%20curiosos/@nuncateloexplicaron%20-%20Así%20se%20inventó/estudio.md) | 3600000 | 0.1 | 2.63 | 1.65 | 6 |
-| [@dateunshortxtra - Por qué este](Datos%20curiosos/@dateunshortxtra%20-%20Por%20qué%20este/estudio.md) | 3500000 | 0.24 | 3.48 | 2.46 | 7 |
-| [@historias.trascendentes - La orca es](Datos%20curiosos/@historias.trascendentes%20-%20La%20orca%20es/estudio.md) | 3500000 | 0.3 | 3.89 | 1.73 | 7 |
-| [@tuqueeresinteligente - Así hiciste una](Datos%20curiosos/@tuqueeresinteligente%20-%20Así%20hiciste%20una/estudio.md) | 3500000 | 3.94 | 12.86 | 31.63 | 8 |
-| [@dateunshortxtra - La orca caza](Datos%20curiosos/@dateunshortxtra%20-%20La%20orca%20caza/estudio.md) | 3400000 | 0.76 | 4.42 | 2.32 | 8 |
-| [@soyundato - Animación 3D de (2)](Datos%20curiosos/@soyundato%20-%20Animación%203D%20de%20%282%29/estudio.md) | 3300000 | 0.31 | 2.73 | 1.05 | 7 |
-| [@lossecretosdelabiblia7 - Los 4 ángeles](Datos%20curiosos/@lossecretosdelabiblia7%20-%20Los%204%20ángeles/estudio.md) | 3000000 | 1.02 | 4.01 | 5.33 | 7 |
-| [@shirusekaii - Al parecer cuidar](Datos%20curiosos/@shirusekaii%20-%20Al%20parecer%20cuidar/estudio.md) | 2900000 | 1.41 | 10.44 | 16.1 | 8 |
-| [@ampliatum - Por qué los](Datos%20curiosos/@ampliatum%20-%20Por%20qué%20los/estudio.md) | 2800000 | 0.57 | 4.8 | 15.79 | 8 |
-| [@daxorioo - Un planeta sin](Datos%20curiosos/@daxorioo%20-%20Un%20planeta%20sin/estudio.md) | 2800000 | 0.63 | 8.99 | 4.18 | 8 |
-| [@lossecretosdelabiblia7 - Por qué Dios](Datos%20curiosos/@lossecretosdelabiblia7%20-%20Por%20qué%20Dios/estudio.md) | 2500000 | 4.2 | 9.19 | 7.0 | 8 |
-| [@tu_atiende - Hace 800 años](Datos%20curiosos/@tu_atiende%20-%20Hace%20800%20años/estudio.md) | 2400000 | 4.83 | 13.85 | 33.08 | 8 |
-| [@nuncateloexplicaron - Llenar el depósito](Datos%20curiosos/@nuncateloexplicaron%20-%20Llenar%20el%20depósito/estudio.md) | 2300000 | 0.34 | 4.34 | 9.52 | 7 |
-| [@nuncateloexplicaron - Qué gasta realmente](Datos%20curiosos/@nuncateloexplicaron%20-%20Qué%20gasta%20realmente/estudio.md) | 2300000 | 0.1 | 4.02 | 2.93 | 6 |
-| [@datoscuriososx2027 - Desde ahora respiras](Datos%20curiosos/@datoscuriososx2027%20-%20Desde%20ahora%20respiras/estudio.md) | 2200000 | 2.31 | 20.47 | 95.18 | 9 |
-| [@datos.zip - Un jet privado](Datos%20curiosos/@datos.zip%20-%20Un%20jet%20privado/estudio.md) | 2200000 | 0.71 | 5.6 | 8.09 | 8 |
-| [@daxorioo - Júpiter es nuestra](Datos%20curiosos/@daxorioo%20-%20Júpiter%20es%20nuestra/estudio.md) | 2100000 | 0.38 | 8.65 | 4.71 | 8 |
-| [@learn.by.diego4 - sabias que es](Datos%20curiosos/@learn.by.diego4%20-%20sabias%20que%20es/estudio.md) | 2000000 | 1.06 | 10.22 | 13.85 | 9 |
-| [@dateunshortxtra - Por qué una (2)](Datos%20curiosos/@dateunshortxtra%20-%20Por%20qué%20una%20%282%29/estudio.md) | 1900000 | 0.66 | 7.71 | 4.93 | 8 |
-| [@clips.videos852 - muchas cosas en](Datos%20curiosos/@clips.videos852%20-%20muchas%20cosas%20en/estudio.md) | 1900000 | 1.29 | 25.71 | 31.84 | 8 |
-| [@shirusekaii - Por qué los](Datos%20curiosos/@shirusekaii%20-%20Por%20qué%20los/estudio.md) | 1800000 | 0.22 | 4.08 | 2.67 | 6 |
-| [@datoscuriososx2027 - Cuando duermes a](Datos%20curiosos/@datoscuriososx2027%20-%20Cuando%20duermes%20a/estudio.md) | 1600000 | 1.33 | 13.61 | 7.19 | 8 |
 
 ## Historia y geografía (31)
 
@@ -217,7 +249,7 @@
 | [@paralisisalldormir - Coges el último](Terror%20y%20misterio/@paralisisalldormir%20-%20Coges%20el%20último/estudio.md) | 1800000 | 0.63 | 9.78 | 5.27 | 8 |
 | [@agiladorada3 - Nunca dejes los](Terror%20y%20misterio/@agiladorada3%20-%20Nunca%20dejes%20los/estudio.md) | 1800000 | 0.38 | 5.69 | 22.72 | 9 |
 
-## Tutorial práctico (25)
+## Tutorial práctico (26)
 
 | Vídeo | Vistas | Com/1K | Guard/1K | Compart/1K | Gancho |
 |---|---|---|---|---|---|
@@ -246,6 +278,7 @@
 | [@importacrew - Tu coche se](Tutorial%20práctico/@importacrew%20-%20Tu%20coche%20se/estudio.md) | 2100000 | 0.27 | 11.44 | 16.38 | 8 |
 | [@nelito1mxn - Cómo distribuir un (2)](Tutorial%20práctico/@nelito1mxn%20-%20Cómo%20distribuir%20un%20%282%29/estudio.md) | 2100000 | 0.24 | 14.73 | 8.14 | 7 |
 | [@tuqueeresinteligente - Sabías que la](Tutorial%20práctico/@tuqueeresinteligente%20-%20Sabías%20que%20la/estudio.md) | 1800000 | 0.17 | 12.29 | 5.67 | 6 |
+| [@shirusekaii - Cuándo puede salir](Tutorial%20práctico/@shirusekaii%20-%20Cuándo%20puede%20salir/estudio.md) | 825200 | 0.5 | 12.64 | 20.0 | 8 |
 
 ## Relaciones y social (10)
 

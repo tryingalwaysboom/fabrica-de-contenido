@@ -1,0 +1,63 @@
+# Audio
+Música: sonido original - shirusekaii – shirusekaii
+
+Descripción: ¿Cuándo puede salir a pasear tu cachorro? 🐶🦠 ¿Por qué tu cachorro no puede pisar la acera el primer día? Porque ahí puede esperarlo el parvovirus: diminuto, invisible, y capaz de sobrevivir hasta un año en el suelo. La leche de mamá lo protege al principio, pero ese escudo se va apagando, y las vacunas se ponen en serie, cada pocas semanas, hasta las dieciséis. Mientras tanto: nada de parques ni pisos donde pasan otros perros, pero tampoco encerrarlo, porque es la edad en que aprende a no tenerle miedo al mundo. Cárgalo en brazos, juega en patios limpios, clases de cachorros con piso desinfectado… y cuando el veterinario lo diga, llega su primer paseo de verdad. Animación 3D hecha por Shirusekaii. Consulta siempre a tu veterinario para el calendario exacto de tu cachorro. #perros #cachorros #animacion #shorts
+
+- **0s** Si le pones la correa a tu nuevo cachorro y sales por la puerta principal,
+- **4s** ya tuvo su primer paseo.
+- **5.8s** Pero la acera es el único lugar que todavía no debería tocar.
+- **10.1s** El peligro es un virus diminuto llamado parvovirus.
+- **13.7s** Espera en el suelo donde alguna vez hizo popó un perro enfermo
+- **16.8s** y puede quedarse ahí hasta por un año.
+- **19.6s** A las ocho semanas recibe su primera vacuna.
+- **22.3s** Así que ya está protegido, ¿verdad?
+- **24.5s** Pero la leche de su mamá le dejó un escudo
+- **26.7s** y ese escudo puede bloquear la vacuna.
+- **29.2s** No puedes saber qué dosis logra pasar al final,
+- **32.1s** así que recibe una cada poca semanas.
+- **34.7s** Esa es la serie de vacunas.
+- **36.9s** Ahora ya tiene su vacuna y vas cargándolo frente al parque para perros.
+- **41.1s** Se retuerce, así que lo bajas solo por un segundo.
+- **44.2s** Olfatea el pasto.
+- **45.4s** El pasto se ve limpio,
+- **46.7s** pero un perro enfermo pasó por ahí hace meses y el virus nunca se fue.
+- **51.2s** Entonces piensas, está bien.
+- **53.2s** Se queda encerrado hasta que termine sus vacunas.
+- **55.8s** Gran error.
+- **56.5s** Sus primeros tres meses son cuando aprende que el mundo no da miedo.
+- **60.9s** Si lo encierras, un cachorro tímido puede crecer
+- **63.7s** y convertirse en un perro miedoso.
+- **66.1s** Así que necesita conocer el mundo,
+- **68.1s** solo que sin tocar el suelo.
+- **70.3s** Lo cargas a todas partes.
+- **72.2s** Ve a autos, escucha autobuses y conoce gente nueva.
+- **75.4s** Pero en cualquier lugar al que vayan otros perros,
+- **78.2s** parques, aceras, pisos de tiendas de mascotas,
+- **81.1s** sus patas van arriba.
+- **82.9s** Esa es la regla de patas arriba.
+- **85s** A las 10 semanas necesita correr y tus brazos ya se cansan.
+- **89.4s** Así que juega en tu propio patio o en el de un amigo
+- **91.9s** donde los perros estén sanos y vacunados.
+- **94.7s** Ese es el patio limpio.
+- **96.7s** A las 12 semanas,
+- **97.9s** todavía necesita aprender a jugar con otros cachorros.
+- **100.9s** Así que entra a una clase para cachorros
+- **103s** con otros perritos vacunados
+- **104.5s** y sobre un piso bien desinfectado.
+- **107.1s** Esa es la clase de cachorros.
+- **109.3s** A las 16 semanas,
+- **110.9s** recibe su última vacuna de cachorro.
+- **112.8s** Así que ahora ya puede salir, ¿cierto?
+- **115.5s** Todavía no.
+- **116.7s** La vacuna necesita unas dos semanas para empezar a hacer efecto.
+- **120.3s** Así que le preguntas a tu veterinario el día exacto
+- **123.3s** y lo anotas en el calendario.
+- **125.1s** Esa es la espera de dos semanas.
+- **127.8s** A las 18 semanas, correa puesta, patas al suelo.
+- **131.7s** Su primer paseo de verdad
+- **133.3s** y el parque para perros queda para el final.
+- **136.1s** Y si tu cachorro vomita o tiene diarrea
+- **138.1s** antes de terminar sus vacunas,
+- **140.1s** llamas al veterinario ese mismo día.
+- **142.3s** Un cachorro nuevo puede ver el mundo entero desde tus brazos.
+- **146.2s** Su primer paseo puede esperar.

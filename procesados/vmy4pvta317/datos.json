@@ -1,0 +1,1176 @@
+{
+ "id": "vmy4pvta317",
+ "url": "https://vm.tiktok.com/YG77wm25c/",
+ "tiktok_id": "7721043377319398676",
+ "titulo": "¿Por qué tu gato es más cariñoso con una sola persona? No es por la comida: elige a quien lo deja elegir 🐱 #gatos #comportamientofelino #datoscuriosos",
+ "cuenta": "@curiomente855",
+ "duracion": 72.0,
+ "ancho": 1080,
+ "alto": 1920,
+ "frames": 242,
+ "paso": 0.3,
+ "hojas": [
+  {
+   "file": "hoja-01.jpg",
+   "desde": 0.0,
+   "hasta": 4.5
+  },
+  {
+   "file": "hoja-02.jpg",
+   "desde": 4.8,
+   "hasta": 9.3
+  },
+  {
+   "file": "hoja-03.jpg",
+   "desde": 9.6,
+   "hasta": 14.1
+  },
+  {
+   "file": "hoja-04.jpg",
+   "desde": 14.4,
+   "hasta": 18.9
+  },
+  {
+   "file": "hoja-05.jpg",
+   "desde": 19.2,
+   "hasta": 23.7
+  },
+  {
+   "file": "hoja-06.jpg",
+   "desde": 24.0,
+   "hasta": 28.5
+  },
+  {
+   "file": "hoja-07.jpg",
+   "desde": 28.8,
+   "hasta": 33.3
+  },
+  {
+   "file": "hoja-08.jpg",
+   "desde": 33.6,
+   "hasta": 38.1
+  },
+  {
+   "file": "hoja-09.jpg",
+   "desde": 38.4,
+   "hasta": 42.9
+  },
+  {
+   "file": "hoja-10.jpg",
+   "desde": 43.2,
+   "hasta": 47.7
+  },
+  {
+   "file": "hoja-11.jpg",
+   "desde": 48.0,
+   "hasta": 52.5
+  },
+  {
+   "file": "hoja-12.jpg",
+   "desde": 52.8,
+   "hasta": 57.3
+  },
+  {
+   "file": "hoja-13.jpg",
+   "desde": 57.6,
+   "hasta": 62.1
+  },
+  {
+   "file": "hoja-14.jpg",
+   "desde": 62.4,
+   "hasta": 66.9
+  },
+  {
+   "file": "hoja-15.jpg",
+   "desde": 67.2,
+   "hasta": 71.7
+  },
+  {
+   "file": "hoja-16.jpg",
+   "desde": 72.0,
+   "hasta": 72.3
+  }
+ ],
+ "portada": "portada.jpg",
+ "medidas": {
+  "cortes": [
+   6.05,
+   20.85,
+   40.68,
+   45.68,
+   50.48,
+   58.97,
+   64.65
+  ],
+  "n_cortes": 7,
+  "primer_corte_s": 6.05,
+  "cortes_por_10s": 0.97,
+  "plano_medio_s": 9.0,
+  "plano_mas_largo_s": 19.83,
+  "texto_pantalla": [
+   {
+    "desde": 0.0,
+    "hasta": 0.0,
+    "texto": "Por que",
+    "zona": "arriba"
+   },
+   {
+    "desde": 0.5,
+    "hasta": 0.5,
+    "texto": "Por que tu gato es",
+    "zona": "arriba"
+   },
+   {
+    "desde": 1.0,
+    "hasta": 1.0,
+    "texto": "Por guetu gato es / carinoso",
+    "zona": "arriba"
+   },
+   {
+    "desde": 1.5,
+    "hasta": 1.5,
+    "texto": "con una",
+    "zona": "arriba"
+   },
+   {
+    "desde": 2.0,
+    "hasta": 2.0,
+    "texto": "con una sola persona",
+    "zona": "arriba"
+   },
+   {
+    "desde": 2.5,
+    "hasta": 2.5,
+    "texto": "con una sola persona / dela",
+    "zona": "arriba"
+   },
+   {
+    "desde": 3.0,
+    "hasta": 3.0,
+    "texto": "casa?",
+    "zona": "arriba"
+   },
+   {
+    "desde": 4.0,
+    "hasta": 4.0,
+    "texto": "no,",
+    "zona": "arriba"
+   },
+   {
+    "desde": 4.5,
+    "hasta": 4.5,
+    "texto": "Yno,noes",
+    "zona": "arriba"
+   },
+   {
+    "desde": 5.0,
+    "hasta": 5.5,
+    "texto": "comida.",
+    "zona": "arriba"
+   },
+   {
+    "desde": 6.0,
+    "hasta": 6.0,
+    "texto": "En un",
+    "zona": "arriba"
+   },
+   {
+    "desde": 6.5,
+    "hasta": 6.5,
+    "texto": "En un experimento",
+    "zona": "arriba"
+   },
+   {
+    "desde": 7.0,
+    "hasta": 7.0,
+    "texto": "En un experimento / pusieron",
+    "zona": "arriba"
+   },
+   {
+    "desde": 7.5,
+    "hasta": 7.5,
+    "texto": "gatosa",
+    "zona": "arriba"
+   },
+   {
+    "desde": 8.0,
+    "hasta": 8.0,
+    "texto": "gatos aelegir:",
+    "zona": "arriba"
+   },
+   {
+    "desde": 8.5,
+    "hasta": 8.5,
+    "texto": "gatos a elegir: / comida,",
+    "zona": "arriba"
+   },
+   {
+    "desde": 9.0,
+    "hasta": 9.0,
+    "texto": "gatos aelegir: / comida,",
+    "zona": "arriba"
+   },
+   {
+    "desde": 9.5,
+    "hasta": 10.0,
+    "texto": "juguetes,",
+    "zona": "arriba"
+   },
+   {
+    "desde": 10.5,
+    "hasta": 11.0,
+    "texto": "juguetes, olores...",
+    "zona": "arriba"
+   },
+   {
+    "desde": 11.5,
+    "hasta": 11.5,
+    "texto": "juguetes, olores... / una",
+    "zona": "arriba"
+   },
+   {
+    "desde": 12.0,
+    "hasta": 12.0,
+    "texto": "persona.",
+    "zona": "arriba"
+   },
+   {
+    "desde": 12.5,
+    "hasta": 12.5,
+    "texto": "La",
+    "zona": "arriba"
+   },
+   {
+    "desde": 13.0,
+    "hasta": 13.0,
+    "texto": "mitad",
+    "zona": "arriba"
+   },
+   {
+    "desde": 13.5,
+    "hasta": 13.5,
+    "texto": "La mitad eligio a",
+    "zona": "arriba"
+   },
+   {
+    "desde": 14.0,
+    "hasta": 14.0,
+    "texto": "La mitad eligio a / persona / 50",
+    "zona": "arriba"
+   },
+   {
+    "desde": 14.5,
+    "hasta": 14.5,
+    "texto": "antes / 50",
+    "zona": "arriba"
+   },
+   {
+    "desde": 15.0,
+    "hasta": 15.0,
+    "texto": "antes gue todo / 50",
+    "zona": "arriba"
+   },
+   {
+    "desde": 15.5,
+    "hasta": 15.5,
+    "texto": "antes gue todo / demas. / 50",
+    "zona": "arriba"
+   },
+   {
+    "desde": 16.0,
+    "hasta": 16.0,
+    "texto": "Incluso",
+    "zona": "arriba"
+   },
+   {
+    "desde": 16.5,
+    "hasta": 16.5,
+    "texto": "Incluso antet",
+    "zona": "arriba"
+   },
+   {
+    "desde": 17.0,
+    "hasta": 17.0,
+    "texto": "Incluso antes gue la",
+    "zona": "arriba"
+   },
+   {
+    "desde": 17.5,
+    "hasta": 17.5,
+    "texto": "Incluso antes que la / comida.",
+    "zona": "arriba"
+   },
+   {
+    "desde": 18.0,
+    "hasta": 18.5,
+    "texto": "Entonces,",
+    "zona": "arriba"
+   },
+   {
+    "desde": 19.0,
+    "hasta": 19.0,
+    "texto": "Entonces, a / 99",
+    "zona": "centro"
+   },
+   {
+    "desde": 19.5,
+    "hasta": 20.5,
+    "texto": "Entonces,a quien / elige?",
+    "zona": "arriba"
+   },
+   {
+    "desde": 21.0,
+    "hasta": 21.0,
+    "texto": "Imagina",
+    "zona": "arriba"
+   },
+   {
+    "desde": 21.5,
+    "hasta": 21.5,
+    "texto": "magina dos personas",
+    "zona": "arriba"
+   },
+   {
+    "desde": 22.0,
+    "hasta": 22.5,
+    "texto": "sillon.",
+    "zona": "arriba"
+   },
+   {
+    "desde": 23.0,
+    "hasta": 23.0,
+    "texto": "Caprimera",
+    "zona": "arriba"
+   },
+   {
+    "desde": 23.5,
+    "hasta": 24.0,
+    "texto": "mera / persigue,",
+    "zona": "arriba"
+   },
+   {
+    "desde": 24.5,
+    "hasta": 24.5,
+    "texto": "carga",
+    "zona": "arriba"
+   },
+   {
+    "desde": 25.0,
+    "hasta": 25.0,
+    "texto": "carga yloabraza",
+    "zona": "arriba"
+   },
+   {
+    "desde": 25.5,
+    "hasta": 25.5,
+    "texto": "carga lo abraza / aunque",
+    "zona": "arriba"
+   },
+   {
+    "desde": 26.0,
+    "hasta": 26.0,
+    "texto": "no",
+    "zona": "arriba"
+   },
+   {
+    "desde": 26.5,
+    "hasta": 26.5,
+    "texto": "no quiera.",
+    "zona": "arriba"
+   },
+   {
+    "desde": 27.0,
+    "hasta": 27.5,
+    "texto": "La segunda",
+    "zona": "arriba"
+   },
+   {
+    "desde": 28.0,
+    "hasta": 28.0,
+    "texto": "Lasegunda se gueda",
+    "zona": "arriba"
+   },
+   {
+    "desde": 28.5,
+    "hasta": 28.5,
+    "texto": "segunda se queda / quieta...",
+    "zona": "arriba"
+   },
+   {
+    "desde": 29.0,
+    "hasta": 29.0,
+    "texto": "La segunde se queda / quieta...",
+    "zona": "arriba"
+   },
+   {
+    "desde": 29.5,
+    "hasta": 30.0,
+    "texto": "espera.",
+    "zona": "arriba"
+   },
+   {
+    "desde": 30.5,
+    "hasta": 30.5,
+    "texto": "gato",
+    "zona": "arriba"
+   },
+   {
+    "desde": 31.0,
+    "hasta": 31.0,
+    "texto": "Elgat va",
+    "zona": "arriba"
+   },
+   {
+    "desde": 31.5,
+    "hasta": 31.5,
+    "texto": "gat va con la / segunda.",
+    "zona": "arriba"
+   },
+   {
+    "desde": 32.0,
+    "hasta": 32.0,
+    "texto": "Eloat va con la / segunda.",
+    "zona": "arriba"
+   },
+   {
+    "desde": 32.5,
+    "hasta": 32.5,
+    "texto": "Luand",
+    "zona": "arriba"
+   },
+   {
+    "desde": 33.0,
+    "hasta": 33.0,
+    "texto": "Cuahd es el gato",
+    "zona": "arriba"
+   },
+   {
+    "desde": 33.5,
+    "hasta": 33.5,
+    "texto": "acerca,",
+    "zona": "arriba"
+   },
+   {
+    "desde": 34.0,
+    "hasta": 34.0,
+    "texto": "se acerca",
+    "zona": "arriba"
+   },
+   {
+    "desde": 34.5,
+    "hasta": 34.5,
+    "texto": "se acerca, llosmimos",
+    "zona": "arriba"
+   },
+   {
+    "desde": 35.0,
+    "hasta": 35.0,
+    "texto": "mas.",
+    "zona": "arriba"
+   },
+   {
+    "desde": 36.0,
+    "hasta": 36.0,
+    "texto": "SI esa",
+    "zona": "arriba"
+   },
+   {
+    "desde": 36.5,
+    "hasta": 36.5,
+    "texto": "siesa persona / hace",
+    "zona": "arriba"
+   },
+   {
+    "desde": 37.0,
+    "hasta": 37.0,
+    "texto": "caso cuando",
+    "zona": "arriba"
+   },
+   {
+    "desde": 37.5,
+    "hasta": 37.5,
+    "texto": "caso cuando Ilega,",
+    "zona": "arriba"
+   },
+   {
+    "desde": 38.0,
+    "hasta": 38.0,
+    "texto": "caso cuando llega,se / queda",
+    "zona": "arriba"
+   },
+   {
+    "desde": 38.5,
+    "hasta": 38.5,
+    "texto": "suHlado",
+    "zona": "arriba"
+   },
+   {
+    "desde": 39.0,
+    "hasta": 39.0,
+    "texto": "su lado mucho",
+    "zona": "arriba"
+   },
+   {
+    "desde": 39.5,
+    "hasta": 40.0,
+    "texto": "su lado mucho mas / tiempo.",
+    "zona": "arriba"
+   },
+   {
+    "desde": 40.5,
+    "hasta": 40.5,
+    "texto": "Hay",
+    "zona": "arriba"
+   },
+   {
+    "desde": 41.0,
+    "hasta": 41.0,
+    "texto": "Hay una forma",
+    "zona": "arriba"
+   },
+   {
+    "desde": 41.5,
+    "hasta": 41.5,
+    "texto": "Hay una forma de / invitarlo",
+    "zona": "arriba"
+   },
+   {
+    "desde": 42.0,
+    "hasta": 42.5,
+    "texto": "su idioma:",
+    "zona": "arriba"
+   },
+   {
+    "desde": 43.0,
+    "hasta": 43.0,
+    "texto": "su idioma:mirarlo",
+    "zona": "arriba"
+   },
+   {
+    "desde": 43.5,
+    "hasta": 43.5,
+    "texto": "su idioma: mirarlo y",
+    "zona": "arriba"
+   },
+   {
+    "desde": 44.0,
+    "hasta": 44.0,
+    "texto": "los",
+    "zona": "arriba"
+   },
+   {
+    "desde": 44.5,
+    "hasta": 45.0,
+    "texto": "los ojos despacio.",
+    "zona": "arriba"
+   },
+   {
+    "desde": 45.5,
+    "hasta": 45.5,
+    "texto": "Lo",
+    "zona": "arriba"
+   },
+   {
+    "desde": 46.0,
+    "hasta": 46.0,
+    "texto": "LOK probaron:",
+    "zona": "arriba"
+   },
+   {
+    "desde": 46.5,
+    "hasta": 46.5,
+    "texto": "Lo probaron: despues",
+    "zona": "arriba"
+   },
+   {
+    "desde": 47.0,
+    "hasta": 47.0,
+    "texto": "Lo probaron:despues / deese",
+    "zona": "arriba"
+   },
+   {
+    "desde": 47.5,
+    "hasta": 47.5,
+    "texto": "parpadeo",
+    "zona": "arriba"
+   },
+   {
+    "desde": 48.0,
+    "hasta": 48.0,
+    "texto": "parpadeo lento,",
+    "zona": "arriba"
+   },
+   {
+    "desde": 48.5,
+    "hasta": 48.5,
+    "texto": "parpadeolento, los / gatos",
+    "zona": "arriba"
+   },
+   {
+    "desde": 49.0,
+    "hasta": 49.0,
+    "texto": "acercaban",
+    "zona": "arriba"
+   },
+   {
+    "desde": 49.5,
+    "hasta": 50.0,
+    "texto": "acercaban mas.",
+    "zona": "arriba"
+   },
+   {
+    "desde": 50.5,
+    "hasta": 50.5,
+    "texto": "cuando",
+    "zona": "arriba"
+   },
+   {
+    "desde": 51.0,
+    "hasta": 51.0,
+    "texto": "cuandq ya te eligi6,",
+    "zona": "arriba"
+   },
+   {
+    "desde": 51.5,
+    "hasta": 51.5,
+    "texto": "cuando ya te eligi6,",
+    "zona": "arriba"
+   },
+   {
+    "desde": 52.0,
+    "hasta": 52.0,
+    "texto": "frota",
+    "zona": "arriba"
+   },
+   {
+    "desde": 52.5,
+    "hasta": 52.5,
+    "texto": "frota contra ti",
+    "zona": "arriba"
+   },
+   {
+    "desde": 53.0,
+    "hasta": 53.0,
+    "texto": "Te",
+    "zona": "arriba"
+   },
+   {
+    "desde": 53.5,
+    "hasta": 53.5,
+    "texto": "Te esta dejando",
+    "zona": "arriba"
+   },
+   {
+    "desde": 54.0,
+    "hasta": 54.0,
+    "texto": "Te esta dejando su / olor,",
+    "zona": "arriba"
+   },
+   {
+    "desde": 55.0,
+    "hasta": 55.0,
+    "texto": "a los gatos",
+    "zona": "arriba"
+   },
+   {
+    "desde": 55.5,
+    "hasta": 56.0,
+    "texto": "a los gatos de su / grupo.",
+    "zona": "arriba"
+   },
+   {
+    "desde": 56.5,
+    "hasta": 56.5,
+    "texto": "Desdeese",
+    "zona": "arriba"
+   },
+   {
+    "desde": 57.0,
+    "hasta": 57.0,
+    "texto": "Desde ese momento,",
+    "zona": "arriba"
+   },
+   {
+    "desde": 57.5,
+    "hasta": 57.5,
+    "texto": "Desdeese momento / eres",
+    "zona": "arriba"
+   },
+   {
+    "desde": 58.0,
+    "hasta": 58.5,
+    "texto": "familia.",
+    "zona": "arriba"
+   },
+   {
+    "desde": 59.0,
+    "hasta": 59.0,
+    "texto": "eso,",
+    "zona": "arriba"
+   },
+   {
+    "desde": 59.5,
+    "hasta": 59.5,
+    "texto": "cuando",
+    "zona": "arriba"
+   },
+   {
+    "desde": 60.0,
+    "hasta": 60.0,
+    "texto": "cuando esa / persona",
+    "zona": "arriba"
+   },
+   {
+    "desde": 60.5,
+    "hasta": 60.5,
+    "texto": "uelve a casa,",
+    "zona": "arriba"
+   },
+   {
+    "desde": 61.0,
+    "hasta": 61.0,
+    "texto": "casa,",
+    "zona": "arriba"
+   },
+   {
+    "desde": 61.5,
+    "hasta": 61.5,
+    "texto": "a casa,la / saluda",
+    "zona": "arriba"
+   },
+   {
+    "desde": 62.0,
+    "hasta": 62.0,
+    "texto": "se",
+    "zona": "arriba"
+   },
+   {
+    "desde": 62.5,
+    "hasta": 62.5,
+    "texto": "calma,",
+    "zona": "arriba"
+   },
+   {
+    "desde": 63.0,
+    "hasta": 63.0,
+    "texto": "a. comoun",
+    "zona": "arriba"
+   },
+   {
+    "desde": 63.5,
+    "hasta": 63.5,
+    "texto": "su",
+    "zona": "arriba"
+   },
+   {
+    "desde": 64.0,
+    "hasta": 64.0,
+    "texto": "mama.",
+    "zona": "arriba"
+   },
+   {
+    "desde": 64.5,
+    "hasta": 64.5,
+    "texto": "Asi",
+    "zona": "arriba"
+   },
+   {
+    "desde": 65.0,
+    "hasta": 65.0,
+    "texto": "Asi gue tu gato",
+    "zona": "arriba"
+   },
+   {
+    "desde": 65.5,
+    "hasta": 65.5,
+    "texto": "Asi que tu gato no se",
+    "zona": "arriba"
+   },
+   {
+    "desde": 66.0,
+    "hasta": 66.0,
+    "texto": "queda con quien",
+    "zona": "arriba"
+   },
+   {
+    "desde": 66.5,
+    "hasta": 66.5,
+    "texto": "gueda con quien mas / lo",
+    "zona": "arriba"
+   },
+   {
+    "desde": 67.0,
+    "hasta": 67.0,
+    "texto": "queda con quien mas / quiere.",
+    "zona": "arriba"
+   },
+   {
+    "desde": 67.5,
+    "hasta": 67.5,
+    "texto": "queda",
+    "zona": "arriba"
+   },
+   {
+    "desde": 68.0,
+    "hasta": 68.0,
+    "texto": "Se gueda con",
+    "zona": "arriba"
+   },
+   {
+    "desde": 68.5,
+    "hasta": 68.5,
+    "texto": "Se queda con quien / deja",
+    "zona": "arriba"
+   },
+   {
+    "desde": 69.0,
+    "hasta": 69.5,
+    "texto": "elegir.",
+    "zona": "arriba"
+   },
+   {
+    "desde": 70.0,
+    "hasta": 70.0,
+    "texto": "Sigueme",
+    "zona": "arriba"
+   },
+   {
+    "desde": 70.5,
+    "hasta": 70.5,
+    "texto": "Sigueme para mas",
+    "zona": "arriba"
+   },
+   {
+    "desde": 71.0,
+    "hasta": 72.0,
+    "texto": "curiosos.",
+    "zona": "arriba"
+   }
+  ],
+  "primer_texto_s": 0.0,
+  "texto_gancho": "Por que | Por que tu gato es | Por guetu gato es / carinoso | con una | con una sola persona | con una sola persona / dela",
+  "palabras_texto_gancho": 23,
+  "pct_tiempo_con_texto": 99,
+  "habla": {
+   "hay_voz": true,
+   "primera_palabra_s": 0.0,
+   "palabras": 212,
+   "palabras_por_seg": 2.94,
+   "palabras_por_seg_hablando": 3.79,
+   "palabras_primeros_3s": 13,
+   "frase_primeros_3s": "¿Por qué tu gato es cariñoso con una sola persona de la casa?"
+  },
+  "volumen": {
+   "integrado_lufs": -21.1,
+   "por_segundo": [
+    -50.3,
+    -20.0,
+    -20.9,
+    -32.0,
+    -21.3,
+    -41.4,
+    -26.8,
+    -21.0,
+    -32.6,
+    -20.8,
+    -21.5,
+    -26.5,
+    -33.7,
+    -19.5,
+    -21.6,
+    -24.8,
+    -21.8,
+    -22.6,
+    -33.9,
+    -24.7,
+    -61.2,
+    -19.9,
+    -27.4,
+    -20.4,
+    -19.7,
+    -19.0,
+    -26.8,
+    -24.0,
+    -25.6,
+    -41.8,
+    -46.2,
+    -23.8,
+    -31.1,
+    -20.3,
+    -21.6,
+    -25.6,
+    -19.2,
+    -21.1,
+    -21.2,
+    -23.6,
+    -55.6,
+    -19.2,
+    -30.6,
+    -23.2,
+    -24.1,
+    -40.4,
+    -25.8,
+    -19.4,
+    -22.4,
+    -25.0,
+    -40.5,
+    -21.5,
+    -25.8,
+    -26.8,
+    -21.3,
+    -22.8,
+    -25.9,
+    -22.0,
+    -30.6,
+    -20.5,
+    -19.6,
+    -22.6,
+    -28.2,
+    -21.4,
+    -32.5,
+    -19.3,
+    -20.6,
+    -28.9,
+    -22.2,
+    -32.0,
+    -18.7,
+    -30.1,
+    -77.4
+   ],
+   "silencios": [
+    {
+     "desde": 3.2,
+     "hasta": 3.7
+    },
+    {
+     "desde": 5.4,
+     "hasta": 6.1
+    },
+    {
+     "desde": 8.2,
+     "hasta": 8.7
+    },
+    {
+     "desde": 11.0,
+     "hasta": 11.5
+    },
+    {
+     "desde": 12.2,
+     "hasta": 12.7
+    },
+    {
+     "desde": 17.7,
+     "hasta": 18.3
+    },
+    {
+     "desde": 19.9,
+     "hasta": 20.9
+    },
+    {
+     "desde": 22.5,
+     "hasta": 23.0
+    },
+    {
+     "desde": 28.7,
+     "hasta": 29.4
+    },
+    {
+     "desde": 29.8,
+     "hasta": 30.6
+    },
+    {
+     "desde": 32.1,
+     "hasta": 32.6
+    },
+    {
+     "desde": 39.8,
+     "hasta": 40.8
+    },
+    {
+     "desde": 42.4,
+     "hasta": 42.9
+    },
+    {
+     "desde": 45.1,
+     "hasta": 45.7
+    },
+    {
+     "desde": 49.9,
+     "hasta": 50.5
+    },
+    {
+     "desde": 58.5,
+     "hasta": 59.0
+    },
+    {
+     "desde": 64.1,
+     "hasta": 64.7
+    },
+    {
+     "desde": 67.1,
+     "hasta": 67.5
+    },
+    {
+     "desde": 69.4,
+     "hasta": 69.8
+    },
+    {
+     "desde": 71.6,
+     "hasta": 72.7
+    }
+   ]
+  }
+ },
+ "m": {
+  "vistas": 1100000,
+  "likes": 122900,
+  "coment": 392,
+  "compart": 15000,
+  "guard": 7178
+ },
+ "audio": {
+  "url": "https://vm.tiktok.com/YG77wm25c/",
+  "idioma": "es",
+  "modelo": "small",
+  "texto": "¿Por qué tu gato es cariñoso con una sola persona de la casa? Y no, no es por la comida. En un experimento pusieron a gatos a elegir. Comida, juguetes, olores o una persona. La mitad eligió a la persona antes que todo lo demás, incluso antes que la comida. Entonces, ¿a quién elige? Imagina dos personas en un sillón. La primera lo persigue, lo carga y lo abraza, aunque él no quiera. La segunda se queda quieta y espera. El gato va con la segunda. Cuando es el gato el que se acerca, los mimos duran más. Y si esa persona le hace caso cuando llega, se queda a su lado mucho más tiempo. Hay una forma de invitarlo en su idioma. Mirarlo y cerrar los ojos despacio. Lo probaron. Después de ese parpadeo lento, los gatos se acercaban más. Y cuando ya te eligió, se frota contra ti. Te está dejando su olor, como a los gatos de su grupo. Desde ese momento eres de su familia. Por eso, cuando esa persona vuelve a casa, la saludan y se calman, como un bebé con su mamá. Así que tu gato no se queda con quien más lo quiere. Se queda con quien lo deja elegir. Sígueme para más datos curiosos.",
+  "segmentos": [
+   {
+    "inicio": 0.0,
+    "fin": 3.1,
+    "texto": "¿Por qué tu gato es cariñoso con una sola persona de la casa?"
+   },
+   {
+    "inicio": 3.6,
+    "fin": 5.3,
+    "texto": "Y no, no es por la comida."
+   },
+   {
+    "inicio": 6.1,
+    "fin": 8.3,
+    "texto": "En un experimento pusieron a gatos a elegir."
+   },
+   {
+    "inicio": 8.7,
+    "fin": 12.1,
+    "texto": "Comida, juguetes, olores o una persona."
+   },
+   {
+    "inicio": 12.7,
+    "fin": 15.7,
+    "texto": "La mitad eligió a la persona antes que todo lo demás,"
+   },
+   {
+    "inicio": 16.1,
+    "fin": 17.7,
+    "texto": "incluso antes que la comida."
+   },
+   {
+    "inicio": 18.3,
+    "fin": 19.8,
+    "texto": "Entonces, ¿a quién elige?"
+   },
+   {
+    "inicio": 20.8,
+    "fin": 22.5,
+    "texto": "Imagina dos personas en un sillón."
+   },
+   {
+    "inicio": 23.0,
+    "fin": 25.6,
+    "texto": "La primera lo persigue, lo carga y lo abraza,"
+   },
+   {
+    "inicio": 25.6,
+    "fin": 26.6,
+    "texto": "aunque él no quiera."
+   },
+   {
+    "inicio": 26.6,
+    "fin": 29.7,
+    "texto": "La segunda se queda quieta y espera."
+   },
+   {
+    "inicio": 30.6,
+    "fin": 32.0,
+    "texto": "El gato va con la segunda."
+   },
+   {
+    "inicio": 32.5,
+    "fin": 35.3,
+    "texto": "Cuando es el gato el que se acerca, los mimos duran más."
+   },
+   {
+    "inicio": 35.7,
+    "fin": 37.7,
+    "texto": "Y si esa persona le hace caso cuando llega,"
+   },
+   {
+    "inicio": 38.1,
+    "fin": 39.9,
+    "texto": "se queda a su lado mucho más tiempo."
+   },
+   {
+    "inicio": 40.6,
+    "fin": 42.4,
+    "texto": "Hay una forma de invitarlo en su idioma."
+   },
+   {
+    "inicio": 42.9,
+    "fin": 45.1,
+    "texto": "Mirarlo y cerrar los ojos despacio."
+   },
+   {
+    "inicio": 45.6,
+    "fin": 46.1,
+    "texto": "Lo probaron."
+   },
+   {
+    "inicio": 46.6,
+    "fin": 49.9,
+    "texto": "Después de ese parpadeo lento, los gatos se acercaban más."
+   },
+   {
+    "inicio": 50.5,
+    "fin": 52.8,
+    "texto": "Y cuando ya te eligió, se frota contra ti."
+   },
+   {
+    "inicio": 53.2,
+    "fin": 55.7,
+    "texto": "Te está dejando su olor, como a los gatos de su grupo."
+   },
+   {
+    "inicio": 55.7,
+    "fin": 58.5,
+    "texto": "Desde ese momento eres de su familia."
+   },
+   {
+    "inicio": 59.0,
+    "fin": 61.0,
+    "texto": "Por eso, cuando esa persona vuelve a casa,"
+   },
+   {
+    "inicio": 61.3,
+    "fin": 64.4,
+    "texto": "la saludan y se calman, como un bebé con su mamá."
+   },
+   {
+    "inicio": 64.6,
+    "fin": 67.0,
+    "texto": "Así que tu gato no se queda con quien más lo quiere."
+   },
+   {
+    "inicio": 67.4,
+    "fin": 69.4,
+    "texto": "Se queda con quien lo deja elegir."
+   },
+   {
+    "inicio": 69.8,
+    "fin": 71.5,
+    "texto": "Sígueme para más datos curiosos."
+   }
+  ],
+  "descripcion": "¿Por qué tu gato es más cariñoso con una sola persona? No es por la comida: elige a quien lo deja elegir 🐱 #gatos #comportamientofelino #datoscuriosos #vidadegato #ciencia",
+  "musica": "sonido original - Curiomente – Curiomente"
+ }
+}

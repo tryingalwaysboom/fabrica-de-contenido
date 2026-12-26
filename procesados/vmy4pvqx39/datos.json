@@ -1,0 +1,729 @@
+{
+ "id": "vmy4pvqx39",
+ "url": "https://vm.tiktok.com/YG7YvMYcP/",
+ "tiktok_id": "7596575980689411346",
+ "titulo": "¿Por qué tu Perrito duerme contigo aunque tenga su cama?",
+ "cuenta": "@perrovlogs",
+ "duracion": 73.0,
+ "ancho": 1080,
+ "alto": 1920,
+ "frames": 246,
+ "paso": 0.3,
+ "hojas": [
+  {
+   "file": "hoja-01.jpg",
+   "desde": 0.0,
+   "hasta": 4.5
+  },
+  {
+   "file": "hoja-02.jpg",
+   "desde": 4.8,
+   "hasta": 9.3
+  },
+  {
+   "file": "hoja-03.jpg",
+   "desde": 9.6,
+   "hasta": 14.1
+  },
+  {
+   "file": "hoja-04.jpg",
+   "desde": 14.4,
+   "hasta": 18.9
+  },
+  {
+   "file": "hoja-05.jpg",
+   "desde": 19.2,
+   "hasta": 23.7
+  },
+  {
+   "file": "hoja-06.jpg",
+   "desde": 24.0,
+   "hasta": 28.5
+  },
+  {
+   "file": "hoja-07.jpg",
+   "desde": 28.8,
+   "hasta": 33.3
+  },
+  {
+   "file": "hoja-08.jpg",
+   "desde": 33.6,
+   "hasta": 38.1
+  },
+  {
+   "file": "hoja-09.jpg",
+   "desde": 38.4,
+   "hasta": 42.9
+  },
+  {
+   "file": "hoja-10.jpg",
+   "desde": 43.2,
+   "hasta": 47.7
+  },
+  {
+   "file": "hoja-11.jpg",
+   "desde": 48.0,
+   "hasta": 52.5
+  },
+  {
+   "file": "hoja-12.jpg",
+   "desde": 52.8,
+   "hasta": 57.3
+  },
+  {
+   "file": "hoja-13.jpg",
+   "desde": 57.6,
+   "hasta": 62.1
+  },
+  {
+   "file": "hoja-14.jpg",
+   "desde": 62.4,
+   "hasta": 66.9
+  },
+  {
+   "file": "hoja-15.jpg",
+   "desde": 67.2,
+   "hasta": 71.7
+  },
+  {
+   "file": "hoja-16.jpg",
+   "desde": 72.0,
+   "hasta": 73.5
+  }
+ ],
+ "portada": "portada.jpg",
+ "medidas": {
+  "cortes": [
+   6.07,
+   12.13,
+   18.2,
+   24.27,
+   30.33,
+   42.47,
+   48.53,
+   54.6,
+   60.67,
+   66.73,
+   71.4
+  ],
+  "n_cortes": 11,
+  "primer_corte_s": 6.07,
+  "cortes_por_10s": 1.51,
+  "plano_medio_s": 6.08,
+  "plano_mas_largo_s": 12.14,
+  "texto_pantalla": [
+   {
+    "desde": 0.0,
+    "hasta": 1.0,
+    "texto": "ALGUNAVEZ / TEPREGUNTASTE",
+    "zona": "centro"
+   },
+   {
+    "desde": 1.5,
+    "hasta": 2.0,
+    "texto": "PORQUE / TUPERRITO / PREFIERE",
+    "zona": "centro"
+   },
+   {
+    "desde": 2.5,
+    "hasta": 3.0,
+    "texto": "DORMIRCONTIGO",
+    "zona": "centro"
+   },
+   {
+    "desde": 3.5,
+    "hasta": 4.0,
+    "texto": "AUNQUETENGA / SUPROPIACAMA",
+    "zona": "centro"
+   },
+   {
+    "desde": 4.5,
+    "hasta": 4.5,
+    "texto": "AUNQUETENGA / SUPROPIA CAMA",
+    "zona": "centro"
+   },
+   {
+    "desde": 5.0,
+    "hasta": 5.5,
+    "texto": "NOES / COSTUMBRE",
+    "zona": "centro"
+   },
+   {
+    "desde": 6.5,
+    "hasta": 7.0,
+    "texto": "NOES / MALCRIANZA",
+    "zona": "centro"
+   },
+   {
+    "desde": 7.5,
+    "hasta": 8.0,
+    "texto": "ESINSTINTO",
+    "zona": "centro"
+   },
+   {
+    "desde": 9.0,
+    "hasta": 9.5,
+    "texto": "TUCAMA / HUELEATI",
+    "zona": "centro"
+   },
+   {
+    "desde": 10.0,
+    "hasta": 10.5,
+    "texto": "YPARA / TUPERRITO",
+    "zona": "centro"
+   },
+   {
+    "desde": 11.0,
+    "hasta": 12.0,
+    "texto": "TUOLOR / SIGNIFICA / SEGURIDAD",
+    "zona": "centro"
+   },
+   {
+    "desde": 13.0,
+    "hasta": 13.5,
+    "texto": "CALMAY / PROTECCION",
+    "zona": "centro"
+   },
+   {
+    "desde": 14.5,
+    "hasta": 15.0,
+    "texto": "ENLA / NATURALEZA",
+    "zona": "centro"
+   },
+   {
+    "desde": 15.5,
+    "hasta": 17.0,
+    "texto": "LOSPERROS / DUERMENJUNTOS / PARACUIDARSE",
+    "zona": "centro"
+   },
+   {
+    "desde": 17.5,
+    "hasta": 19.0,
+    "texto": "DORMIRSOLOS / ESPELIGRO",
+    "zona": "centro"
+   },
+   {
+    "desde": 19.5,
+    "hasta": 20.5,
+    "texto": "CUANDOTU / PERRITODUERME / CONTIGO",
+    "zona": "centro"
+   },
+   {
+    "desde": 21.5,
+    "hasta": 22.5,
+    "texto": "SUCUERPO / SERELAJAPORQUE",
+    "zona": "centro"
+   },
+   {
+    "desde": 23.0,
+    "hasta": 23.5,
+    "texto": "SABEQUE / NO ESTA SOLO",
+    "zona": "centro"
+   },
+   {
+    "desde": 24.0,
+    "hasta": 25.0,
+    "texto": "TURESPIRACION / LOTRANQUILIZA",
+    "zona": "centro"
+   },
+   {
+    "desde": 26.0,
+    "hasta": 26.5,
+    "texto": "TUCALOR / LORECONFORTA",
+    "zona": "centro"
+   },
+   {
+    "desde": 27.5,
+    "hasta": 28.5,
+    "texto": "TUPRESENCIA / LEDICEQUETODO",
+    "zona": "centro"
+   },
+   {
+    "desde": 29.5,
+    "hasta": 30.0,
+    "texto": "PORESO / SEACERCA",
+    "zona": "centro"
+   },
+   {
+    "desde": 30.5,
+    "hasta": 31.5,
+    "texto": "PORESO / SEACOMODA",
+    "zona": "centro"
+   },
+   {
+    "desde": 32.0,
+    "hasta": 33.0,
+    "texto": "PORESO / AUNQUESEMUEVA",
+    "zona": "centro"
+   },
+   {
+    "desde": 33.5,
+    "hasta": 34.5,
+    "texto": "SIEMPREBUSCA / TOCARTE",
+    "zona": "centro"
+   },
+   {
+    "desde": 35.0,
+    "hasta": 36.0,
+    "texto": "DORMIRCONTIGO / ESSUMANERA",
+    "zona": "centro"
+   },
+   {
+    "desde": 36.5,
+    "hasta": 37.5,
+    "texto": "DEDECIR / CONFIOENTI",
+    "zona": "centro"
+   },
+   {
+    "desde": 38.5,
+    "hasta": 39.5,
+    "texto": "TAMBIENES / UNAFORMADE / PROTEGERTE",
+    "zona": "centro"
+   },
+   {
+    "desde": 40.5,
+    "hasta": 41.5,
+    "texto": "MIENTRASTU / DUERMESEL / ESCUCHA",
+    "zona": "centro"
+   },
+   {
+    "desde": 42.5,
+    "hasta": 42.5,
+    "texto": "HUELE",
+    "zona": "centro"
+   },
+   {
+    "desde": 43.0,
+    "hasta": 43.0,
+    "texto": "VIGILA",
+    "zona": "centro"
+   },
+   {
+    "desde": 43.5,
+    "hasta": 44.0,
+    "texto": "NOPORQUE / TENGAMIEDO",
+    "zona": "centro"
+   },
+   {
+    "desde": 45.0,
+    "hasta": 45.0,
+    "texto": "SINO PORQUE / TEAMA",
+    "zona": "centro"
+   },
+   {
+    "desde": 45.5,
+    "hasta": 45.5,
+    "texto": "SINOPORQUE / TEAMA",
+    "zona": "centro"
+   },
+   {
+    "desde": 46.0,
+    "hasta": 47.0,
+    "texto": "PARATU / PERRITOTUNO",
+    "zona": "centro"
+   },
+   {
+    "desde": 47.5,
+    "hasta": 48.0,
+    "texto": "ERESSOLO / SUDUENO",
+    "zona": "centro"
+   },
+   {
+    "desde": 48.5,
+    "hasta": 49.0,
+    "texto": "ERESSU / MANADA",
+    "zona": "centro"
+   },
+   {
+    "desde": 49.5,
+    "hasta": 49.5,
+    "texto": "SUHOGAR",
+    "zona": "centro"
+   },
+   {
+    "desde": 50.0,
+    "hasta": 50.5,
+    "texto": "SULUGAR / SEGURO",
+    "zona": "centro"
+   },
+   {
+    "desde": 51.5,
+    "hasta": 51.5,
+    "texto": "PORESO",
+    "zona": "centro"
+   },
+   {
+    "desde": 52.0,
+    "hasta": 53.5,
+    "texto": "CUANDODUERME / CONTIGONOESTA / INVADIENDO",
+    "zona": "centro"
+   },
+   {
+    "desde": 54.0,
+    "hasta": 54.5,
+    "texto": "TUESPACIO",
+    "zona": "centro"
+   },
+   {
+    "desde": 55.0,
+    "hasta": 56.0,
+    "texto": "ESTA BUSCANDO / ELSUYO",
+    "zona": "centro"
+   },
+   {
+    "desde": 56.5,
+    "hasta": 57.0,
+    "texto": "YALGUN / DiA CUANDOYA",
+    "zona": "centro"
+   },
+   {
+    "desde": 57.5,
+    "hasta": 58.5,
+    "texto": "NOESTE / ESELUGAREN",
+    "zona": "centro"
+   },
+   {
+    "desde": 59.0,
+    "hasta": 59.0,
+    "texto": "LACAMA",
+    "zona": "centro"
+   },
+   {
+    "desde": 59.5,
+    "hasta": 60.5,
+    "texto": "SEVA / ASENTIRVACiO",
+    "zona": "centro"
+   },
+   {
+    "desde": 61.0,
+    "hasta": 62.5,
+    "texto": "PORESO / MIENTRASPUEDAS / ABRAZALO",
+    "zona": "centro"
+   },
+   {
+    "desde": 63.0,
+    "hasta": 63.5,
+    "texto": "DEJALOQUEDARSE",
+    "zona": "centro"
+   },
+   {
+    "desde": 64.5,
+    "hasta": 64.5,
+    "texto": "PORQUEPARA",
+    "zona": "centro"
+   },
+   {
+    "desde": 65.0,
+    "hasta": 65.0,
+    "texto": "DORMIR",
+    "zona": "centro"
+   },
+   {
+    "desde": 65.5,
+    "hasta": 66.0,
+    "texto": "CONTIGOES / UNODELOS",
+    "zona": "centro"
+   },
+   {
+    "desde": 66.5,
+    "hasta": 67.0,
+    "texto": "MOMENTOSMAS / FELICESDESUDIA",
+    "zona": "centro"
+   },
+   {
+    "desde": 67.5,
+    "hasta": 67.5,
+    "texto": "MOMENTOSMAS / FELICESDE SUDIA",
+    "zona": "centro"
+   },
+   {
+    "desde": 68.5,
+    "hasta": 69.5,
+    "texto": "SITU / PERRITODUERME / CONTIGO",
+    "zona": "centro"
+   },
+   {
+    "desde": 70.0,
+    "hasta": 71.0,
+    "texto": "NOLO / CORRASAGRADE / CELE",
+    "zona": "centro"
+   },
+   {
+    "desde": 72.0,
+    "hasta": 73.0,
+    "texto": "TEESTA / ELIGIENDOTODAS / LASNOCHES",
+    "zona": "centro"
+   }
+  ],
+  "primer_texto_s": 0.0,
+  "texto_gancho": "ALGUNAVEZ / TEPREGUNTASTE | PORQUE / TUPERRITO / PREFIERE | DORMIRCONTIGO",
+  "palabras_texto_gancho": 6,
+  "pct_tiempo_con_texto": 90,
+  "habla": {
+   "hay_voz": true,
+   "primera_palabra_s": 0.0,
+   "palabras": 215,
+   "palabras_por_seg": 2.95,
+   "palabras_por_seg_hablando": 3.42,
+   "palabras_primeros_3s": 11,
+   "frase_primeros_3s": "¿Alguna vez te preguntaste por qué tu perrito prefiere dormir contigo"
+  },
+  "volumen": {
+   "integrado_lufs": -15.9,
+   "por_segundo": [
+    -46.4,
+    -16.0,
+    -16.6,
+    -16.9,
+    -15.6,
+    -16.2,
+    -16.1,
+    -16.9,
+    -15.8,
+    -14.8,
+    -16.7,
+    -16.1,
+    -15.8,
+    -16.0,
+    -16.7,
+    -16.0,
+    -15.3,
+    -15.8,
+    -15.8,
+    -16.2,
+    -15.3,
+    -16.4,
+    -15.9,
+    -15.4,
+    -16.0,
+    -15.9,
+    -15.7,
+    -16.0,
+    -15.8,
+    -16.0,
+    -17.1,
+    -15.1,
+    -15.6,
+    -16.1,
+    -16.8,
+    -16.4,
+    -15.6,
+    -15.9,
+    -16.5,
+    -15.6,
+    -16.2,
+    -15.8,
+    -17.2,
+    -16.4,
+    -15.6,
+    -16.4,
+    -17.3,
+    -14.9,
+    -15.9,
+    -16.1,
+    -15.7,
+    -16.5,
+    -14.8,
+    -15.3,
+    -16.2,
+    -15.3,
+    -16.3,
+    -15.9,
+    -16.6,
+    -16.1,
+    -16.5,
+    -16.7,
+    -15.8,
+    -16.1,
+    -16.3,
+    -15.6,
+    -15.6,
+    -15.4,
+    -17.0,
+    -15.8,
+    -15.8,
+    -16.3,
+    -15.0,
+    -15.8
+   ],
+   "silencios": []
+  }
+ },
+ "m": {
+  "vistas": 2100000,
+  "likes": 174700,
+  "coment": 912,
+  "compart": 58200,
+  "guard": 19082
+ },
+ "audio": {
+  "url": "https://vm.tiktok.com/YG7YvMYcP/",
+  "idioma": "es",
+  "modelo": "small",
+  "texto": "¿Alguna vez te preguntaste por qué tu perrito prefiere dormir contigo aunque tenga su propia cama? No es costumbre, no es malcrianza, es instinto. Tu cama huele a ti y para tu perrito tu olor significa seguridad, calma y protección. En la naturaleza los perros duermen juntos para cuidarse. Dormir solos es peligro. Cuando tu perrito duerme contigo, su cuerpo se relaja porque sabe que no está solo. Tu respiración lo tranquiliza, tu calor lo reconforta, tu presencia le dice que todo está bien. Por eso se acerca, por eso se acomoda, por eso aunque se mueva siempre busca tocarte. Dormir contigo es su manera de decir confío en ti. También es una forma de protegerte mientras tu duermes, el escucha, huele, vigila. No porque tenga miedo, sino porque te ama. Para tu perrito, tu no eres solo su dueño. Eres humanada, su hogar, su lugar seguro. Por eso cuando duerme contigo no está invadiendo tu espacio, está buscando el suyo. Y algún día, cuando ya no esté, ese lugar en la cama se va a sentir vacío. Por eso, mientras puedas, abrázalo, déjalo quedarse. Porque para él, dormir contigo es uno de los momentos más felices de su día. Si tu perrito duerme contigo, no lo corras. Agradecele. Te está eligiendo todas las noches.",
+  "segmentos": [
+   {
+    "inicio": 0.0,
+    "fin": 2.2,
+    "texto": "¿Alguna vez te preguntaste por qué tu perrito"
+   },
+   {
+    "inicio": 2.2,
+    "fin": 4.9,
+    "texto": "prefiere dormir contigo aunque tenga su propia cama?"
+   },
+   {
+    "inicio": 5.2,
+    "fin": 8.6,
+    "texto": "No es costumbre, no es malcrianza, es instinto."
+   },
+   {
+    "inicio": 8.9,
+    "fin": 11.1,
+    "texto": "Tu cama huele a ti y para tu perrito"
+   },
+   {
+    "inicio": 11.1,
+    "fin": 14.2,
+    "texto": "tu olor significa seguridad, calma y protección."
+   },
+   {
+    "inicio": 14.5,
+    "fin": 17.4,
+    "texto": "En la naturaleza los perros duermen juntos para cuidarse."
+   },
+   {
+    "inicio": 17.7,
+    "fin": 19.2,
+    "texto": "Dormir solos es peligro."
+   },
+   {
+    "inicio": 19.5,
+    "fin": 21.1,
+    "texto": "Cuando tu perrito duerme contigo,"
+   },
+   {
+    "inicio": 21.3,
+    "fin": 23.8,
+    "texto": "su cuerpo se relaja porque sabe que no está solo."
+   },
+   {
+    "inicio": 24.1,
+    "fin": 27.2,
+    "texto": "Tu respiración lo tranquiliza, tu calor lo reconforta,"
+   },
+   {
+    "inicio": 27.3,
+    "fin": 29.2,
+    "texto": "tu presencia le dice que todo está bien."
+   },
+   {
+    "inicio": 29.2,
+    "fin": 31.8,
+    "texto": "Por eso se acerca, por eso se acomoda,"
+   },
+   {
+    "inicio": 32.0,
+    "fin": 34.8,
+    "texto": "por eso aunque se mueva siempre busca tocarte."
+   },
+   {
+    "inicio": 35.2,
+    "fin": 37.0,
+    "texto": "Dormir contigo es su manera de decir"
+   },
+   {
+    "inicio": 37.0,
+    "fin": 38.1,
+    "texto": "confío en ti."
+   },
+   {
+    "inicio": 38.4,
+    "fin": 40.0,
+    "texto": "También es una forma de protegerte"
+   },
+   {
+    "inicio": 40.0,
+    "fin": 43.4,
+    "texto": "mientras tu duermes, el escucha, huele, vigila."
+   },
+   {
+    "inicio": 43.8,
+    "fin": 45.8,
+    "texto": "No porque tenga miedo, sino porque te ama."
+   },
+   {
+    "inicio": 46.1,
+    "fin": 48.2,
+    "texto": "Para tu perrito, tu no eres solo su dueño."
+   },
+   {
+    "inicio": 48.4,
+    "fin": 51.0,
+    "texto": "Eres humanada, su hogar, su lugar seguro."
+   },
+   {
+    "inicio": 51.4,
+    "fin": 53.0,
+    "texto": "Por eso cuando duerme contigo"
+   },
+   {
+    "inicio": 53.0,
+    "fin": 54.6,
+    "texto": "no está invadiendo tu espacio,"
+   },
+   {
+    "inicio": 55.0,
+    "fin": 56.3,
+    "texto": "está buscando el suyo."
+   },
+   {
+    "inicio": 56.6,
+    "fin": 58.2,
+    "texto": "Y algún día, cuando ya no esté,"
+   },
+   {
+    "inicio": 58.2,
+    "fin": 60.4,
+    "texto": "ese lugar en la cama se va a sentir vacío."
+   },
+   {
+    "inicio": 60.9,
+    "fin": 62.3,
+    "texto": "Por eso, mientras puedas,"
+   },
+   {
+    "inicio": 62.4,
+    "fin": 63.9,
+    "texto": "abrázalo, déjalo quedarse."
+   },
+   {
+    "inicio": 64.2,
+    "fin": 65.8,
+    "texto": "Porque para él, dormir contigo"
+   },
+   {
+    "inicio": 65.8,
+    "fin": 68.1,
+    "texto": "es uno de los momentos más felices de su día."
+   },
+   {
+    "inicio": 68.4,
+    "fin": 70.7,
+    "texto": "Si tu perrito duerme contigo, no lo corras."
+   },
+   {
+    "inicio": 71.1,
+    "fin": 71.5,
+    "texto": "Agradecele."
+   },
+   {
+    "inicio": 71.7,
+    "fin": 73.7,
+    "texto": "Te está eligiendo todas las noches."
+   }
+  ],
+  "descripcion": "¿Por qué tu Perrito duerme contigo aunque tenga su cama?",
+  "musica": "sonido original – PerroVlogs"
+ }
+}

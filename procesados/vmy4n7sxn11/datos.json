@@ -1,0 +1,920 @@
+{
+ "id": "vmy4n7sxn11",
+ "url": "https://vm.tiktok.com/YG7Y7GENp/",
+ "tiktok_id": "7715530516543376679",
+ "titulo": "Quería escapar pero salió mal 😱😂 #CasosReales #HistoriasAnimadas #VideosVirales #HistoriasSorprendentes #fyp",
+ "cuenta": "@delirio.exe6",
+ "duracion": 62.0,
+ "ancho": 1080,
+ "alto": 1920,
+ "frames": 207,
+ "paso": 0.3,
+ "hojas": [
+  {
+   "file": "hoja-01.jpg",
+   "desde": 0.0,
+   "hasta": 4.5
+  },
+  {
+   "file": "hoja-02.jpg",
+   "desde": 4.8,
+   "hasta": 9.3
+  },
+  {
+   "file": "hoja-03.jpg",
+   "desde": 9.6,
+   "hasta": 14.1
+  },
+  {
+   "file": "hoja-04.jpg",
+   "desde": 14.4,
+   "hasta": 18.9
+  },
+  {
+   "file": "hoja-05.jpg",
+   "desde": 19.2,
+   "hasta": 23.7
+  },
+  {
+   "file": "hoja-06.jpg",
+   "desde": 24.0,
+   "hasta": 28.5
+  },
+  {
+   "file": "hoja-07.jpg",
+   "desde": 28.8,
+   "hasta": 33.3
+  },
+  {
+   "file": "hoja-08.jpg",
+   "desde": 33.6,
+   "hasta": 38.1
+  },
+  {
+   "file": "hoja-09.jpg",
+   "desde": 38.4,
+   "hasta": 42.9
+  },
+  {
+   "file": "hoja-10.jpg",
+   "desde": 43.2,
+   "hasta": 47.7
+  },
+  {
+   "file": "hoja-11.jpg",
+   "desde": 48.0,
+   "hasta": 52.5
+  },
+  {
+   "file": "hoja-12.jpg",
+   "desde": 52.8,
+   "hasta": 57.3
+  },
+  {
+   "file": "hoja-13.jpg",
+   "desde": 57.6,
+   "hasta": 61.8
+  }
+ ],
+ "portada": "portada.jpg",
+ "medidas": {
+  "cortes": [
+   17.77,
+   26.2,
+   27.3,
+   33.58,
+   44.23,
+   50.58,
+   58.08
+  ],
+  "n_cortes": 7,
+  "primer_corte_s": 17.77,
+  "cortes_por_10s": 1.13,
+  "plano_medio_s": 7.75,
+  "plano_mas_largo_s": 17.77,
+  "texto_pantalla": [
+   {
+    "desde": 0.0,
+    "hasta": 0.0,
+    "texto": "DECIDi",
+    "zona": "abajo"
+   },
+   {
+    "desde": 1.0,
+    "hasta": 1.0,
+    "texto": "LA",
+    "zona": "abajo"
+   },
+   {
+    "desde": 1.5,
+    "hasta": 1.5,
+    "texto": "ASi",
+    "zona": "abajo"
+   },
+   {
+    "desde": 2.0,
+    "hasta": 2.0,
+    "texto": "DISFRACé",
+    "zona": "abajo"
+   },
+   {
+    "desde": 2.5,
+    "hasta": 2.5,
+    "texto": "PROPIA",
+    "zona": "abajo"
+   },
+   {
+    "desde": 3.0,
+    "hasta": 3.0,
+    "texto": "DE",
+    "zona": "abajo"
+   },
+   {
+    "desde": 3.5,
+    "hasta": 3.5,
+    "texto": "Anos",
+    "zona": "abajo"
+   },
+   {
+    "desde": 4.0,
+    "hasta": 4.0,
+    "texto": "ME",
+    "zona": "abajo"
+   },
+   {
+    "desde": 4.5,
+    "hasta": 4.5,
+    "texto": "UNA",
+    "zona": "abajo"
+   },
+   {
+    "desde": 5.0,
+    "hasta": 5.5,
+    "texto": "SILICONA",
+    "zona": "abajo"
+   },
+   {
+    "desde": 6.0,
+    "hasta": 6.0,
+    "texto": "NEGRA",
+    "zona": "abajo"
+   },
+   {
+    "desde": 6.5,
+    "hasta": 6.5,
+    "texto": "CAMISETA",
+    "zona": "abajo"
+   },
+   {
+    "desde": 7.0,
+    "hasta": 7.0,
+    "texto": "ROJA",
+    "zona": "abajo"
+   },
+   {
+    "desde": 7.5,
+    "hasta": 7.5,
+    "texto": "SUPONiA",
+    "zona": "abajo"
+   },
+   {
+    "desde": 8.0,
+    "hasta": 8.0,
+    "texto": "PLAN",
+    "zona": "abajo"
+   },
+   {
+    "desde": 8.5,
+    "hasta": 8.5,
+    "texto": "ESCAPE",
+    "zona": "abajo"
+   },
+   {
+    "desde": 9.0,
+    "hasta": 9.0,
+    "texto": "PERFECTO",
+    "zona": "abajo"
+   },
+   {
+    "desde": 9.5,
+    "hasta": 9.5,
+    "texto": "ANTES",
+    "zona": "abajo"
+   },
+   {
+    "desde": 10.5,
+    "hasta": 10.5,
+    "texto": "PEDIRLE",
+    "zona": "abajo"
+   },
+   {
+    "desde": 11.0,
+    "hasta": 11.0,
+    "texto": "VINIERA",
+    "zona": "abajo"
+   },
+   {
+    "desde": 11.5,
+    "hasta": 11.5,
+    "texto": "VISITARME",
+    "zona": "abajo"
+   },
+   {
+    "desde": 12.5,
+    "hasta": 12.5,
+    "texto": "VESTIMENTA",
+    "zona": "abajo"
+   },
+   {
+    "desde": 13.0,
+    "hasta": 13.0,
+    "texto": "MIENTRAS",
+    "zona": "abajo"
+   },
+   {
+    "desde": 13.5,
+    "hasta": 13.5,
+    "texto": "AMANTE",
+    "zona": "abajo"
+   },
+   {
+    "desde": 14.0,
+    "hasta": 14.0,
+    "texto": "HABiA",
+    "zona": "abajo"
+   },
+   {
+    "desde": 14.5,
+    "hasta": 14.5,
+    "texto": "ENCARGADO",
+    "zona": "abajo"
+   },
+   {
+    "desde": 15.0,
+    "hasta": 15.0,
+    "texto": "CONSEGUIRME",
+    "zona": "abajo"
+   },
+   {
+    "desde": 16.0,
+    "hasta": 16.0,
+    "texto": "FESTIOON / MI",
+    "zona": "centro"
+   },
+   {
+    "desde": 16.5,
+    "hasta": 16.5,
+    "texto": "ESPERABA",
+    "zona": "abajo"
+   },
+   {
+    "desde": 17.0,
+    "hasta": 17.0,
+    "texto": "SALA",
+    "zona": "abajo"
+   },
+   {
+    "desde": 17.5,
+    "hasta": 17.5,
+    "texto": "VISITAS",
+    "zona": "abajo"
+   },
+   {
+    "desde": 18.0,
+    "hasta": 18.0,
+    "texto": "RESTROOM / EL",
+    "zona": "centro"
+   },
+   {
+    "desde": 18.5,
+    "hasta": 18.5,
+    "texto": "RESTROOM / HASTA",
+    "zona": "centro"
+   },
+   {
+    "desde": 19.0,
+    "hasta": 19.0,
+    "texto": "RESTROO / ASPECTO",
+    "zona": "centro"
+   },
+   {
+    "desde": 19.5,
+    "hasta": 19.5,
+    "texto": "SIMILAR",
+    "zona": "abajo"
+   },
+   {
+    "desde": 20.0,
+    "hasta": 20.0,
+    "texto": "SUYO",
+    "zona": "abajo"
+   },
+   {
+    "desde": 20.5,
+    "hasta": 20.5,
+    "texto": "JUNTO",
+    "zona": "abajo"
+   },
+   {
+    "desde": 21.0,
+    "hasta": 21.0,
+    "texto": "GUARDIA",
+    "zona": "abajo"
+   },
+   {
+    "desde": 22.0,
+    "hasta": 22.0,
+    "texto": "SOSPECHO",
+    "zona": "abajo"
+   },
+   {
+    "desde": 22.5,
+    "hasta": 22.5,
+    "texto": "QUE",
+    "zona": "abajo"
+   },
+   {
+    "desde": 23.0,
+    "hasta": 23.0,
+    "texto": "CAMINANDO",
+    "zona": "abajo"
+   },
+   {
+    "desde": 23.5,
+    "hasta": 23.5,
+    "texto": "LA",
+    "zona": "abajo"
+   },
+   {
+    "desde": 24.0,
+    "hasta": 24.0,
+    "texto": "VISITANTES",
+    "zona": "abajo"
+   },
+   {
+    "desde": 25.0,
+    "hasta": 25.0,
+    "texto": "MI",
+    "zona": "abajo"
+   },
+   {
+    "desde": 25.5,
+    "hasta": 25.5,
+    "texto": "VIO",
+    "zona": "abajo"
+   },
+   {
+    "desde": 26.0,
+    "hasta": 26.0,
+    "texto": "DEL",
+    "zona": "abajo"
+   },
+   {
+    "desde": 27.0,
+    "hasta": 27.0,
+    "texto": "EXPRESION",
+    "zona": "abajo"
+   },
+   {
+    "desde": 27.5,
+    "hasta": 27.5,
+    "texto": "ABSOLUTA",
+    "zona": "abajo"
+   },
+   {
+    "desde": 28.0,
+    "hasta": 28.0,
+    "texto": "SORPRESA",
+    "zona": "abajo"
+   },
+   {
+    "desde": 28.5,
+    "hasta": 28.5,
+    "texto": "PODIA",
+    "zona": "abajo"
+   },
+   {
+    "desde": 29.0,
+    "hasta": 29.0,
+    "texto": "QUE",
+    "zona": "abajo"
+   },
+   {
+    "desde": 30.0,
+    "hasta": 30.0,
+    "texto": "UNA",
+    "zona": "abajo"
+   },
+   {
+    "desde": 30.5,
+    "hasta": 30.5,
+    "texto": "QUE",
+    "zona": "abajo"
+   },
+   {
+    "desde": 31.0,
+    "hasta": 31.0,
+    "texto": "PERMANECIERA",
+    "zona": "abajo"
+   },
+   {
+    "desde": 31.5,
+    "hasta": 31.5,
+    "texto": "EXIT / TRANQUILA",
+    "zona": "centro"
+   },
+   {
+    "desde": 32.0,
+    "hasta": 32.0,
+    "texto": "EXIT / CONTINUe",
+    "zona": "centro"
+   },
+   {
+    "desde": 32.5,
+    "hasta": 32.5,
+    "texto": "EXIT / HACIA",
+    "zona": "centro"
+   },
+   {
+    "desde": 33.5,
+    "hasta": 33.5,
+    "texto": "EMBARGO",
+    "zona": "abajo"
+   },
+   {
+    "desde": 34.0,
+    "hasta": 34.0,
+    "texto": "PROBLEMA",
+    "zona": "abajo"
+   },
+   {
+    "desde": 34.5,
+    "hasta": 34.5,
+    "texto": "PRISION",
+    "zona": "abajo"
+   },
+   {
+    "desde": 35.0,
+    "hasta": 35.0,
+    "texto": "RODEADA",
+    "zona": "abajo"
+   },
+   {
+    "desde": 35.5,
+    "hasta": 35.5,
+    "texto": "TORRES",
+    "zona": "abajo"
+   },
+   {
+    "desde": 36.0,
+    "hasta": 36.0,
+    "texto": "VIGILANCIA",
+    "zona": "abajo"
+   },
+   {
+    "desde": 36.5,
+    "hasta": 36.5,
+    "texto": "ENORMES",
+    "zona": "abajo"
+   },
+   {
+    "desde": 37.0,
+    "hasta": 37.0,
+    "texto": "DE",
+    "zona": "abajo"
+   },
+   {
+    "desde": 38.0,
+    "hasta": 38.0,
+    "texto": "PuAS",
+    "zona": "abajo"
+   },
+   {
+    "desde": 38.5,
+    "hasta": 38.5,
+    "texto": "OPCION",
+    "zona": "abajo"
+   },
+   {
+    "desde": 39.0,
+    "hasta": 39.0,
+    "texto": "LA",
+    "zona": "abajo"
+   },
+   {
+    "desde": 39.5,
+    "hasta": 39.5,
+    "texto": "PRINCIPAL",
+    "zona": "abajo"
+   },
+   {
+    "desde": 40.0,
+    "hasta": 40.0,
+    "texto": "FUE",
+    "zona": "abajo"
+   },
+   {
+    "desde": 40.5,
+    "hasta": 40.5,
+    "texto": "COMENCE",
+    "zona": "abajo"
+   },
+   {
+    "desde": 41.0,
+    "hasta": 41.0,
+    "texto": "SUDAR",
+    "zona": "abajo"
+   },
+   {
+    "desde": 41.5,
+    "hasta": 41.5,
+    "texto": "FRiO",
+    "zona": "abajo"
+   },
+   {
+    "desde": 42.0,
+    "hasta": 42.0,
+    "texto": "NERVIOS",
+    "zona": "abajo"
+   },
+   {
+    "desde": 42.5,
+    "hasta": 42.5,
+    "texto": "LOS",
+    "zona": "abajo"
+   },
+   {
+    "desde": 43.0,
+    "hasta": 43.0,
+    "texto": "GUARDIAS",
+    "zona": "abajo"
+   },
+   {
+    "desde": 43.5,
+    "hasta": 43.5,
+    "texto": "ALGO",
+    "zona": "abajo"
+   },
+   {
+    "desde": 44.0,
+    "hasta": 44.0,
+    "texto": "CUANDO",
+    "zona": "abajo"
+   },
+   {
+    "desde": 44.5,
+    "hasta": 44.5,
+    "texto": "ORDENO",
+    "zona": "abajo"
+   },
+   {
+    "desde": 45.0,
+    "hasta": 45.0,
+    "texto": "DETUVIERA",
+    "zona": "abajo"
+   },
+   {
+    "desde": 45.5,
+    "hasta": 45.5,
+    "texto": "ENTRe",
+    "zona": "abajo"
+   },
+   {
+    "desde": 46.5,
+    "hasta": 46.5,
+    "texto": "DESESPERADAMENTE",
+    "zona": "abajo"
+   },
+   {
+    "desde": 47.0,
+    "hasta": 47.0,
+    "texto": "HACIA",
+    "zona": "abajo"
+   },
+   {
+    "desde": 48.5,
+    "hasta": 49.0,
+    "texto": "67M",
+    "zona": "abajo"
+   },
+   {
+    "desde": 49.5,
+    "hasta": 49.5,
+    "texto": "67 km / CONSEGUIR",
+    "zona": "centro"
+   },
+   {
+    "desde": 50.0,
+    "hasta": 50.0,
+    "texto": "67 km",
+    "zona": "arriba"
+   },
+   {
+    "desde": 50.5,
+    "hasta": 50.5,
+    "texto": "GUARDIA",
+    "zona": "abajo"
+   },
+   {
+    "desde": 51.0,
+    "hasta": 51.0,
+    "texto": "DERRIBO",
+    "zona": "abajo"
+   },
+   {
+    "desde": 51.5,
+    "hasta": 51.5,
+    "texto": "SUELO",
+    "zona": "abajo"
+   },
+   {
+    "desde": 52.0,
+    "hasta": 52.0,
+    "texto": "QUITARON",
+    "zona": "abajo"
+   },
+   {
+    "desde": 52.5,
+    "hasta": 52.5,
+    "texto": "MasCARA",
+    "zona": "abajo"
+   },
+   {
+    "desde": 53.0,
+    "hasta": 53.0,
+    "texto": "QUEDARON",
+    "zona": "abajo"
+   },
+   {
+    "desde": 53.5,
+    "hasta": 53.5,
+    "texto": "SORPRENDIDOS",
+    "zona": "abajo"
+   },
+   {
+    "desde": 54.0,
+    "hasta": 54.0,
+    "texto": "DESCUBRIR",
+    "zona": "abajo"
+   },
+   {
+    "desde": 54.5,
+    "hasta": 54.5,
+    "texto": "REALIDAD",
+    "zona": "abajo"
+   },
+   {
+    "desde": 55.0,
+    "hasta": 55.0,
+    "texto": "HOMBRE",
+    "zona": "abajo"
+   },
+   {
+    "desde": 56.0,
+    "hasta": 56.0,
+    "texto": "TRASLADADO",
+    "zona": "abajo"
+   },
+   {
+    "desde": 57.0,
+    "hasta": 57.0,
+    "texto": "PRISION",
+    "zona": "abajo"
+   },
+   {
+    "desde": 57.5,
+    "hasta": 57.5,
+    "texto": "SEGURIDAD",
+    "zona": "abajo"
+   },
+   {
+    "desde": 58.0,
+    "hasta": 58.5,
+    "texto": "ESTA",
+    "zona": "abajo"
+   },
+   {
+    "desde": 59.0,
+    "hasta": 59.0,
+    "texto": "EN",
+    "zona": "abajo"
+   },
+   {
+    "desde": 59.5,
+    "hasta": 59.5,
+    "texto": "REALES",
+    "zona": "abajo"
+   },
+   {
+    "desde": 60.5,
+    "hasta": 60.5,
+    "texto": "Co / CLAUDINO",
+    "zona": "abajo"
+   },
+   {
+    "desde": 61.0,
+    "hasta": 61.5,
+    "texto": "Clauvino / Da Silva",
+    "zona": "centro"
+   }
+  ],
+  "primer_texto_s": 0.0,
+  "texto_gancho": "DECIDi | LA | ASi | DISFRACé | PROPIA",
+  "palabras_texto_gancho": 5,
+  "pct_tiempo_con_texto": 87,
+  "habla": {
+   "hay_voz": true,
+   "primera_palabra_s": 0.0,
+   "palabras": 267,
+   "palabras_por_seg": 4.31,
+   "palabras_por_seg_hablando": 4.64,
+   "palabras_primeros_3s": 16,
+   "frase_primeros_3s": "Decidí que iba a escapar de la cárcel, así que me disfrazé de mi propia hija"
+  },
+  "volumen": {
+   "integrado_lufs": -12.7,
+   "por_segundo": [
+    -45.2,
+    -13.9,
+    -13.2,
+    -13.5,
+    -12.7,
+    -13.6,
+    -13.5,
+    -13.6,
+    -14.2,
+    -13.9,
+    -13.7,
+    -13.6,
+    -14.0,
+    -13.9,
+    -13.9,
+    -14.3,
+    -12.5,
+    -13.4,
+    -13.8,
+    -12.8,
+    -12.3,
+    -13.5,
+    -13.5,
+    -12.6,
+    -13.8,
+    -12.3,
+    -13.4,
+    -12.6,
+    -12.6,
+    -13.5,
+    -12.6,
+    -12.6,
+    -12.3,
+    -12.6,
+    -13.6,
+    -12.8,
+    -12.0,
+    -12.7,
+    -11.9,
+    -12.8,
+    -12.8,
+    -12.0,
+    -11.7,
+    -12.3,
+    -11.9,
+    -12.0,
+    -12.6,
+    -12.7,
+    -11.9,
+    -12.6,
+    -11.7,
+    -11.8,
+    -12.1,
+    -12.5,
+    -12.8,
+    -11.6,
+    -12.0,
+    -12.2,
+    -12.7,
+    -12.7,
+    -11.7,
+    -18.0
+   ],
+   "silencios": []
+  }
+ },
+ "m": {
+  "vistas": 2000000,
+  "likes": 108000,
+  "coment": 277,
+  "compart": 2847,
+  "guard": 7748
+ },
+ "audio": {
+  "url": "https://vm.tiktok.com/YG7Y7GENp/",
+  "idioma": "es",
+  "modelo": "small",
+  "texto": "Decidí que iba a escapar de la cárcel, así que me disfrazé de mi propia hija de 18 años. Me coloqué una máscara de silicona, una peluca negra y una camiseta roja. Se suponía que sería el plan de escape perfecto. Días antes, había llamado a mi hija para pedirle que viniera a visitarme con una vestimenta específica. Mientras que mi amante se había encargado de conseguirme el disfraz. Mientras mi hija esperaba en la sala de visitas, me coloqué el disfraz hasta conseguir un aspecto similar al suyo. Pase junto a un guardia que ni siquiera sospechó de mí, así que continué caminando hacia la salida de visitantes. Pero entonces mi hija me vio a través del cristal. Su expresión era de absoluta sorpresa y no podía creer lo que estaba viendo. Le hice una señal para que permaneciera tranquila y continué caminando hacia la salida. Sin embargo, había un problema. La prisión estaba rodeada de torres de vigilancia y enormes cercas de alambre de puas. Mi única opción era salir por la entrada principal. Fue entonces cuando comencé a sudar frío de los nervios y uno de los guardias notó que algo no estaba bien. Cuando ordenó que me detuviera, entré en pánico y corrí desesperadamente hacia la salida. Estaba a menos de 67 metros de conseguir mi libertad cuando un guardia me derribó al suelo. Después me quitaron la máscara y todos quedaron sorprendidos al descubrir que en realidad era un hombre. Finalmente, fui trasladado a una prisión de máxima seguridad. Esta historia está basada en hechos reales. ¿Sólo busca a Claudino da Silva?",
+  "segmentos": [
+   {
+    "inicio": 0.0,
+    "fin": 4.0,
+    "texto": "Decidí que iba a escapar de la cárcel, así que me disfrazé de mi propia hija de 18 años."
+   },
+   {
+    "inicio": 4.2,
+    "fin": 7.2,
+    "texto": "Me coloqué una máscara de silicona, una peluca negra y una camiseta roja."
+   },
+   {
+    "inicio": 7.3,
+    "fin": 9.1,
+    "texto": "Se suponía que sería el plan de escape perfecto."
+   },
+   {
+    "inicio": 9.2,
+    "fin": 13.1,
+    "texto": "Días antes, había llamado a mi hija para pedirle que viniera a visitarme con una vestimenta específica."
+   },
+   {
+    "inicio": 13.2,
+    "fin": 15.6,
+    "texto": "Mientras que mi amante se había encargado de conseguirme el disfraz."
+   },
+   {
+    "inicio": 15.8,
+    "fin": 20.2,
+    "texto": "Mientras mi hija esperaba en la sala de visitas, me coloqué el disfraz hasta conseguir un aspecto similar al suyo."
+   },
+   {
+    "inicio": 20.3,
+    "fin": 24.6,
+    "texto": "Pase junto a un guardia que ni siquiera sospechó de mí, así que continué caminando hacia la salida de visitantes."
+   },
+   {
+    "inicio": 24.8,
+    "fin": 26.6,
+    "texto": "Pero entonces mi hija me vio a través del cristal."
+   },
+   {
+    "inicio": 26.6,
+    "fin": 29.7,
+    "texto": "Su expresión era de absoluta sorpresa y no podía creer lo que estaba viendo."
+   },
+   {
+    "inicio": 29.8,
+    "fin": 33.3,
+    "texto": "Le hice una señal para que permaneciera tranquila y continué caminando hacia la salida."
+   },
+   {
+    "inicio": 33.4,
+    "fin": 34.4,
+    "texto": "Sin embargo, había un problema."
+   },
+   {
+    "inicio": 34.6,
+    "fin": 37.9,
+    "texto": "La prisión estaba rodeada de torres de vigilancia y enormes cercas de alambre de puas."
+   },
+   {
+    "inicio": 38.1,
+    "fin": 39.9,
+    "texto": "Mi única opción era salir por la entrada principal."
+   },
+   {
+    "inicio": 40.1,
+    "fin": 44.2,
+    "texto": "Fue entonces cuando comencé a sudar frío de los nervios y uno de los guardias notó que algo no estaba bien."
+   },
+   {
+    "inicio": 44.3,
+    "fin": 47.7,
+    "texto": "Cuando ordenó que me detuviera, entré en pánico y corrí desesperadamente hacia la salida."
+   },
+   {
+    "inicio": 47.8,
+    "fin": 51.6,
+    "texto": "Estaba a menos de 67 metros de conseguir mi libertad cuando un guardia me derribó al suelo."
+   },
+   {
+    "inicio": 51.7,
+    "fin": 55.4,
+    "texto": "Después me quitaron la máscara y todos quedaron sorprendidos al descubrir que en realidad era un hombre."
+   },
+   {
+    "inicio": 55.4,
+    "fin": 57.9,
+    "texto": "Finalmente, fui trasladado a una prisión de máxima seguridad."
+   },
+   {
+    "inicio": 58.1,
+    "fin": 59.8,
+    "texto": "Esta historia está basada en hechos reales."
+   },
+   {
+    "inicio": 59.9,
+    "fin": 61.0,
+    "texto": "¿Sólo busca a Claudino da Silva?"
+   }
+  ],
+  "descripcion": "Quería escapar pero salió mal 😱😂 #CasosReales #HistoriasAnimadas #VideosVirales #HistoriasSorprendentes #fyp ",
+  "musica": "sonido original – Delirio.exe"
+ }
+}

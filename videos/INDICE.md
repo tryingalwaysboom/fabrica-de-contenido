@@ -2,7 +2,7 @@
 
 277 vídeos completos en 13 categorías.
 
-## Datos curiosos (78)
+## Datos curiosos (73)
 
 | Vídeo | Vistas | Com/1K | Guard/1K | Compart/1K | Gancho |
 |---|---|---|---|---|---|
@@ -18,7 +18,6 @@
 | [@dateunshortxtra - Por qué no](Datos%20curiosos/@dateunshortxtra%20-%20Por%20qué%20no/estudio.md) | 10200000 | 0.13 | 3.04 | 1.64 | 7 |
 | [@tuqueeresinteligente - Cómo un árbol](Datos%20curiosos/@tuqueeresinteligente%20-%20Cómo%20un%20árbol/estudio.md) | 7800000 | 2.22 | 10.71 | 34.42 | 9 |
 | [@psicologo_nicolassalcedo - Si caminas más](Datos%20curiosos/@psicologo_nicolassalcedo%20-%20Si%20caminas%20más/estudio.md) | 7700000 | 0.66 | 9.0 | 14.7 | 9 |
-| [@datos.animalesz - Descubre por qué](Datos%20curiosos/@datos.animalesz%20-%20Descubre%20por%20qué/estudio.md) | 7700000 | 0.3 | 4.08 | 9.79 | 7 |
 | [@soyundato - Una mano 3D](Datos%20curiosos/@soyundato%20-%20Una%20mano%203D/estudio.md) | 7000000 | 0.39 | 5.49 | 6.71 | 9 |
 | [@perrovlogs - Por qué tu](Datos%20curiosos/@perrovlogs%20-%20Por%20qué%20tu/estudio.md) | 7000000 | 0.72 | 8.13 | 42.09 | 9 |
 | [@thelastwork - LOS INVENTOS QUE](Datos%20curiosos/@thelastwork%20-%20LOS%20INVENTOS%20QUE/estudio.md) | 6800000 | 0.14 | 1.53 | 1.2 | 6 |
@@ -62,13 +61,11 @@
 | [@clips.videos852 - muchas cosas en](Datos%20curiosos/@clips.videos852%20-%20muchas%20cosas%20en/estudio.md) | 1900000 | 1.29 | 25.71 | 31.84 | 8 |
 | [@perrovlogs - Por qué tu (5)](Datos%20curiosos/@perrovlogs%20-%20Por%20qué%20tu%20%285%29/estudio.md) | 1900000 | 0.48 | 6.3 | 26.58 | 8 |
 | [@shirusekaii - Por qué los](Datos%20curiosos/@shirusekaii%20-%20Por%20qué%20los/estudio.md) | 1800000 | 0.22 | 4.08 | 2.67 | 6 |
-| [@mascotas.datos - Sabías que el](Datos%20curiosos/@mascotas.datos%20-%20Sabías%20que%20el/estudio.md) | 1800000 | 0.65 | 8.64 | 19.61 | 8 |
 | [@secretosanimados0 - Por qué algunas](Datos%20curiosos/@secretosanimados0%20-%20Por%20qué%20algunas/estudio.md) | 1700000 | 0.7 | 9.74 | 18.35 | 8 |
 | [@datoscuriososx2027 - Cuando duermes a](Datos%20curiosos/@datoscuriososx2027%20-%20Cuando%20duermes%20a/estudio.md) | 1600000 | 1.33 | 13.61 | 7.19 | 8 |
 | [@ciencia.de.estar.bien - Por qué tu](Datos%20curiosos/@ciencia.de.estar.bien%20-%20Por%20qué%20tu/estudio.md) | 1500000 | 0.47 | 12.87 | 26.33 | 8 |
 | [@ciencia_animal01 - Por qué tu](Datos%20curiosos/@ciencia_animal01%20-%20Por%20qué%20tu/estudio.md) | 1400000 | 0.26 | 6.85 | 17.71 | 8 |
 | [@elporquediario - Por qué tu](Datos%20curiosos/@elporquediario%20-%20Por%20qué%20tu/estudio.md) | 1200000 | 0.26 | 4.35 | 18.75 | 7 |
-| [@mentegatuna1 - Si Tu Gato](Datos%20curiosos/@mentegatuna1%20-%20Si%20Tu%20Gato/estudio.md) | 1200000 | 0.61 | 8.43 | 22.5 | 8 |
 | [@perrovlogs - Por qué tu (6)](Datos%20curiosos/@perrovlogs%20-%20Por%20qué%20tu%20%286%29/estudio.md) | 1100000 | 0.97 | 8.01 | 40.55 | 9 |
 | [@curiomente855 - Por qué tu](Datos%20curiosos/@curiomente855%20-%20Por%20qué%20tu/estudio.md) | 1100000 | 0.36 | 6.52 | 13.55 | 8 |
 | [@piensalocuriosidades - Por qué los](Datos%20curiosos/@piensalocuriosidades%20-%20Por%20qué%20los/estudio.md) | 1000000 | 0.45 | 6.78 | 28.5 | 7 |
@@ -79,11 +76,9 @@
 | [@lacienciadetras.ia - Por qué tu](Datos%20curiosos/@lacienciadetras.ia%20-%20Por%20qué%20tu/estudio.md) | 861900 | 1.01 | 9.17 | 13.81 | 8 |
 | [@lacienciadetras.ia - Por qué tu (2)](Datos%20curiosos/@lacienciadetras.ia%20-%20Por%20qué%20tu%20%282%29/estudio.md) | 800900 | 1.64 | 7.45 | 10.96 | 8 |
 | [@perrovlogs - Por qué tu (3)](Datos%20curiosos/@perrovlogs%20-%20Por%20qué%20tu%20%283%29/estudio.md) | 774900 | 0.84 | 6.69 | 15.1 | 8 |
-| [@charly_curioso - Do you know](Datos%20curiosos/@charly_curioso%20-%20Do%20you%20know/estudio.md) | 705900 | 1.1 | 8.04 | 13.3 | 8 |
 | [@ciencia_animal01 - Por qué los](Datos%20curiosos/@ciencia_animal01%20-%20Por%20qué%20los/estudio.md) | 660800 | 0.32 | 7.27 | 12.13 | 8 |
 | [@miguel_ange02 - por que tu (2)](Datos%20curiosos/@miguel_ange02%20-%20por%20que%20tu%20%282%29/estudio.md) | 633600 | 1.16 | 11.7 | 12.64 | 8 |
 | [@entiendeatugatooficial - Por qué tu](Datos%20curiosos/@entiendeatugatooficial%20-%20Por%20qué%20tu/estudio.md) | 506800 | 0.94 | 8.51 | 14.62 | 8 |
-| [@lacienciadetras.ia - Por qué tu (3)](Datos%20curiosos/@lacienciadetras.ia%20-%20Por%20qué%20tu%20%283%29/estudio.md) | 479000 | 0.77 | 10.57 | 13.98 | 8 |
 
 ## Salud cuerpo y belleza (55)
 
@@ -305,6 +300,17 @@
 | [@lossecretosdelabiblia7 - Las personas que](Motivación%20y%20reflexión/@lossecretosdelabiblia7%20-%20Las%20personas%20que/estudio.md) | 2700000 | 8.7 | 4.35 | 5.59 | 8 |
 | [@lossecretosdelabiblia7 - Por qué la](Motivación%20y%20reflexión/@lossecretosdelabiblia7%20-%20Por%20qué%20la/estudio.md) | 1900000 | 21.42 | 18.63 | 43.63 | 8 |
 
+## Mascotas (6)
+
+| Vídeo | Vistas | Com/1K | Guard/1K | Compart/1K | Gancho |
+|---|---|---|---|---|---|
+| [@datos.animalesz - Descubre por qué](Mascotas/@datos.animalesz%20-%20Descubre%20por%20qué/estudio.md) | 7700000 | 0.3 | 4.08 | 9.79 | 7 |
+| [@mascotas.datos - Sabías que el](Mascotas/@mascotas.datos%20-%20Sabías%20que%20el/estudio.md) | 1800000 | 0.65 | 8.64 | 19.61 | 8 |
+| [@mentegatuna1 - Si Tu Gato](Mascotas/@mentegatuna1%20-%20Si%20Tu%20Gato/estudio.md) | 1200000 | 0.61 | 8.43 | 22.5 | 8 |
+| [@lagumiau.studio - Por Qué Tu](Mascotas/@lagumiau.studio%20-%20Por%20Qué%20Tu/estudio.md) | 771500 | 1.03 | 7.7 | 14.39 | 8 |
+| [@charly_curioso - Do you know](Mascotas/@charly_curioso%20-%20Do%20you%20know/estudio.md) | 705900 | 1.1 | 8.04 | 13.3 | 8 |
+| [@lacienciadetras.ia - Por qué tu](Mascotas/@lacienciadetras.ia%20-%20Por%20qué%20tu/estudio.md) | 479000 | 0.77 | 10.57 | 13.98 | 8 |
+
 ## Serie por partes (4)
 
 | Vídeo | Vistas | Com/1K | Guard/1K | Compart/1K | Gancho |
@@ -337,9 +343,3 @@
 |---|---|---|---|---|---|
 | [@soyundato - Receta animada en](Recetas%20y%20comida/@soyundato%20-%20Receta%20animada%20en/estudio.md) | 3000000 | 0.24 | 48.12 | 15.6 | 8 |
 | [@dateunshortxtra - Por qué no](Recetas%20y%20comida/@dateunshortxtra%20-%20Por%20qué%20no/estudio.md) | 2100000 | 0.93 | 3.05 | 2.86 | 7 |
-
-## Otros (1)
-
-| Vídeo | Vistas | Com/1K | Guard/1K | Compart/1K | Gancho |
-|---|---|---|---|---|---|
-| [@lagumiau.studio - Por Qué Tu](Otros/@lagumiau.studio%20-%20Por%20Qué%20Tu/estudio.md) | 771500 | 1.03 | 7.7 | 14.39 | 8 |

@@ -1,0 +1,918 @@
+{
+ "id": "vmy54zytj14",
+ "url": "https://vm.tiktok.com/YG7YvMNWD/",
+ "tiktok_id": "7693296395549232391",
+ "titulo": "¿Que hacer cuando tienes una uña encarnada? 😳 #homosapienstv #sabiasque",
+ "cuenta": "@homosapienstv",
+ "duracion": 60.0,
+ "ancho": 1080,
+ "alto": 1920,
+ "frames": 203,
+ "paso": 0.3,
+ "hojas": [
+  {
+   "file": "hoja-01.jpg",
+   "desde": 0.0,
+   "hasta": 4.5
+  },
+  {
+   "file": "hoja-02.jpg",
+   "desde": 4.8,
+   "hasta": 9.3
+  },
+  {
+   "file": "hoja-03.jpg",
+   "desde": 9.6,
+   "hasta": 14.1
+  },
+  {
+   "file": "hoja-04.jpg",
+   "desde": 14.4,
+   "hasta": 18.9
+  },
+  {
+   "file": "hoja-05.jpg",
+   "desde": 19.2,
+   "hasta": 23.7
+  },
+  {
+   "file": "hoja-06.jpg",
+   "desde": 24.0,
+   "hasta": 28.5
+  },
+  {
+   "file": "hoja-07.jpg",
+   "desde": 28.8,
+   "hasta": 33.3
+  },
+  {
+   "file": "hoja-08.jpg",
+   "desde": 33.6,
+   "hasta": 38.1
+  },
+  {
+   "file": "hoja-09.jpg",
+   "desde": 38.4,
+   "hasta": 42.9
+  },
+  {
+   "file": "hoja-10.jpg",
+   "desde": 43.2,
+   "hasta": 47.7
+  },
+  {
+   "file": "hoja-11.jpg",
+   "desde": 48.0,
+   "hasta": 52.5
+  },
+  {
+   "file": "hoja-12.jpg",
+   "desde": 52.8,
+   "hasta": 57.3
+  },
+  {
+   "file": "hoja-13.jpg",
+   "desde": 57.6,
+   "hasta": 60.6
+  }
+ ],
+ "portada": "portada.jpg",
+ "medidas": {
+  "cortes": [
+   23.49,
+   28.09
+  ],
+  "n_cortes": 2,
+  "primer_corte_s": 23.49,
+  "cortes_por_10s": 0.33,
+  "plano_medio_s": 20.0,
+  "plano_mas_largo_s": 31.91,
+  "texto_pantalla": [
+   {
+    "desde": 0.0,
+    "hasta": 0.0,
+    "texto": "Cuando / SAPIENS",
+    "zona": "abajo"
+   },
+   {
+    "desde": 0.5,
+    "hasta": 0.5,
+    "texto": "una una / SAPIENS",
+    "zona": "abajo"
+   },
+   {
+    "desde": 1.0,
+    "hasta": 1.0,
+    "texto": "encarnada / SAPIENS",
+    "zona": "abajo"
+   },
+   {
+    "desde": 1.5,
+    "hasta": 1.5,
+    "texto": "en el pie / SAPIENS",
+    "zona": "abajo"
+   },
+   {
+    "desde": 2.0,
+    "hasta": 2.0,
+    "texto": "en elpie / SAPIENS",
+    "zona": "abajo"
+   },
+   {
+    "desde": 2.5,
+    "hasta": 2.5,
+    "texto": "una esquina / SAPIENS",
+    "zona": "abajo"
+   },
+   {
+    "desde": 3.0,
+    "hasta": 3.0,
+    "texto": "de la una / SAPIENS",
+    "zona": "abajo"
+   },
+   {
+    "desde": 3.5,
+    "hasta": 3.5,
+    "texto": "empieza / SAPIENS",
+    "zona": "abajo"
+   },
+   {
+    "desde": 4.0,
+    "hasta": 4.0,
+    "texto": "crecer / SAPIENS",
+    "zona": "abajo"
+   },
+   {
+    "desde": 4.5,
+    "hasta": 4.5,
+    "texto": "directamente / SAPIENS",
+    "zona": "abajo"
+   },
+   {
+    "desde": 5.0,
+    "hasta": 5.5,
+    "texto": "lapiel / SAPIENS",
+    "zona": "abajo"
+   },
+   {
+    "desde": 6.0,
+    "hasta": 6.0,
+    "texto": "Cada vez / SAPIENS",
+    "zona": "abajo"
+   },
+   {
+    "desde": 6.5,
+    "hasta": 6.5,
+    "texto": "caminas / SAPIENS",
+    "zona": "abajo"
+   },
+   {
+    "desde": 7.0,
+    "hasta": 7.0,
+    "texto": "esa parte / SAPIENS",
+    "zona": "abajo"
+   },
+   {
+    "desde": 7.5,
+    "hasta": 7.5,
+    "texto": "presiona / SAPIENS",
+    "zona": "abajo"
+   },
+   {
+    "desde": 8.0,
+    "hasta": 8.0,
+    "texto": "mas / SAPIENS",
+    "zona": "abajo"
+   },
+   {
+    "desde": 8.5,
+    "hasta": 9.0,
+    "texto": "enterrandose / SAPIENS",
+    "zona": "abajo"
+   },
+   {
+    "desde": 9.5,
+    "hasta": 10.0,
+    "texto": "deltejido / SAPIENS",
+    "zona": "abajo"
+   },
+   {
+    "desde": 10.5,
+    "hasta": 10.5,
+    "texto": "Si sigue / SAPIENS",
+    "zona": "abajo"
+   },
+   {
+    "desde": 11.0,
+    "hasta": 11.0,
+    "texto": "avanzando / SAPIENS",
+    "zona": "abajo"
+   },
+   {
+    "desde": 11.5,
+    "hasta": 11.5,
+    "texto": "puede / SAPIENS",
+    "zona": "abajo"
+   },
+   {
+    "desde": 12.0,
+    "hasta": 12.0,
+    "texto": "abrirse / SAPIENS",
+    "zona": "abajo"
+   },
+   {
+    "desde": 12.5,
+    "hasta": 12.5,
+    "texto": "sangrar / SAPIENS",
+    "zona": "abajo"
+   },
+   {
+    "desde": 13.0,
+    "hasta": 13.0,
+    "texto": "yhasta / SAPIENS",
+    "zona": "abajo"
+   },
+   {
+    "desde": 13.5,
+    "hasta": 13.5,
+    "texto": "acumular / SAPIENS",
+    "zona": "abajo"
+   },
+   {
+    "desde": 14.0,
+    "hasta": 14.0,
+    "texto": "poruna / SAPIENS",
+    "zona": "abajo"
+   },
+   {
+    "desde": 14.5,
+    "hasta": 14.5,
+    "texto": "infeccion / SAPIENS",
+    "zona": "abajo"
+   },
+   {
+    "desde": 15.0,
+    "hasta": 15.0,
+    "texto": "evitarlo / SAPIENS",
+    "zona": "abajo"
+   },
+   {
+    "desde": 15.5,
+    "hasta": 15.5,
+    "texto": "Cnodebes / APIENS",
+    "zona": "abajo"
+   },
+   {
+    "desde": 16.0,
+    "hasta": 16.0,
+    "texto": "cortar / SAPIENS",
+    "zona": "abajo"
+   },
+   {
+    "desde": 16.5,
+    "hasta": 16.5,
+    "texto": "lasesquinas / SAPIENS",
+    "zona": "abajo"
+   },
+   {
+    "desde": 17.0,
+    "hasta": 17.0,
+    "texto": "las esquinas / SAPIENS",
+    "zona": "abajo"
+   },
+   {
+    "desde": 17.5,
+    "hasta": 17.5,
+    "texto": "la una / SAPIENS",
+    "zona": "abajo"
+   },
+   {
+    "desde": 18.0,
+    "hasta": 18.5,
+    "texto": "completamente / SAPIENS",
+    "zona": "abajo"
+   },
+   {
+    "desde": 19.0,
+    "hasta": 19.5,
+    "texto": "recta / SAPIENS",
+    "zona": "abajo"
+   },
+   {
+    "desde": 20.0,
+    "hasta": 20.0,
+    "texto": "yaesta / SAPIENS",
+    "zona": "abajo"
+   },
+   {
+    "desde": 20.5,
+    "hasta": 20.5,
+    "texto": "demasiado / SAPIENS",
+    "zona": "abajo"
+   },
+   {
+    "desde": 21.0,
+    "hasta": 21.0,
+    "texto": "clavada / SAPIENS",
+    "zona": "abajo"
+   },
+   {
+    "desde": 21.5,
+    "hasta": 21.5,
+    "texto": "un especialista / SAPIENS",
+    "zona": "abajo"
+   },
+   {
+    "desde": 22.0,
+    "hasta": 22.0,
+    "texto": "debe / SAPIENS",
+    "zona": "abajo"
+   },
+   {
+    "desde": 22.5,
+    "hasta": 22.5,
+    "texto": "anestesiar / SAPIENS",
+    "zona": "abajo"
+   },
+   {
+    "desde": 23.0,
+    "hasta": 23.0,
+    "texto": "SAPIENS",
+    "zona": "abajo"
+   },
+   {
+    "desde": 23.5,
+    "hasta": 23.5,
+    "texto": "ymeter / SAPIENS",
+    "zona": "abajo"
+   },
+   {
+    "desde": 24.0,
+    "hasta": 24.0,
+    "texto": "unapequena / SAPIENS",
+    "zona": "abajo"
+   },
+   {
+    "desde": 24.5,
+    "hasta": 24.5,
+    "texto": "herramienta / TSAPIENS",
+    "zona": "abajo"
+   },
+   {
+    "desde": 25.0,
+    "hasta": 25.0,
+    "texto": "debajo / SAPIENS",
+    "zona": "abajo"
+   },
+   {
+    "desde": 25.5,
+    "hasta": 25.5,
+    "texto": "dela una / SAPIENS",
+    "zona": "abajo"
+   },
+   {
+    "desde": 26.0,
+    "hasta": 26.0,
+    "texto": "de la una / SAPIENS",
+    "zona": "abajo"
+   },
+   {
+    "desde": 26.5,
+    "hasta": 26.5,
+    "texto": "separar / SAPIENS",
+    "zona": "abajo"
+   },
+   {
+    "desde": 27.0,
+    "hasta": 27.0,
+    "texto": "la parte / SAPIENS",
+    "zona": "abajo"
+   },
+   {
+    "desde": 27.5,
+    "hasta": 27.5,
+    "texto": "enterrada / SAPIENS",
+    "zona": "abajo"
+   },
+   {
+    "desde": 28.0,
+    "hasta": 28.0,
+    "texto": "Despues / SAPIENS",
+    "zona": "abajo"
+   },
+   {
+    "desde": 28.5,
+    "hasta": 28.5,
+    "texto": "corta / SAPIENS",
+    "zona": "abajo"
+   },
+   {
+    "desde": 29.0,
+    "hasta": 29.0,
+    "texto": "esa franja / SAPIENS",
+    "zona": "abajo"
+   },
+   {
+    "desde": 29.5,
+    "hasta": 29.5,
+    "texto": "la punta / SAPIENS",
+    "zona": "abajo"
+   },
+   {
+    "desde": 30.0,
+    "hasta": 30.0,
+    "texto": "hasta / SAPIENS",
+    "zona": "abajo"
+   },
+   {
+    "desde": 30.5,
+    "hasta": 30.5,
+    "texto": "la raiz / SAPIENS",
+    "zona": "abajo"
+   },
+   {
+    "desde": 31.0,
+    "hasta": 31.5,
+    "texto": "yla extrae / SAPIENS",
+    "zona": "abajo"
+   },
+   {
+    "desde": 32.0,
+    "hasta": 32.0,
+    "texto": "completa / SAPIENS",
+    "zona": "abajo"
+   },
+   {
+    "desde": 32.5,
+    "hasta": 32.5,
+    "texto": "de un tiron",
+    "zona": "abajo"
+   },
+   {
+    "desde": 33.0,
+    "hasta": 33.0,
+    "texto": "de un tiron / SAPIENS",
+    "zona": "abajo"
+   },
+   {
+    "desde": 33.5,
+    "hasta": 33.5,
+    "texto": "A diferencia / SAPIENS",
+    "zona": "abajo"
+   },
+   {
+    "desde": 34.0,
+    "hasta": 34.0,
+    "texto": "de cuando / SAPIENS",
+    "zona": "abajo"
+   },
+   {
+    "desde": 34.5,
+    "hasta": 34.5,
+    "texto": "elclasico / SAPIENS",
+    "zona": "abajo"
+   },
+   {
+    "desde": 35.0,
+    "hasta": 35.0,
+    "texto": "pellejito / SAPIENS",
+    "zona": "abajo"
+   },
+   {
+    "desde": 35.5,
+    "hasta": 35.5,
+    "texto": "junto / SAPIENS",
+    "zona": "abajo"
+   },
+   {
+    "desde": 36.0,
+    "hasta": 36.0,
+    "texto": "alauna / SAPIENS",
+    "zona": "abajo"
+   },
+   {
+    "desde": 36.5,
+    "hasta": 37.0,
+    "texto": "silojalas / SAPIENS",
+    "zona": "abajo"
+   },
+   {
+    "desde": 37.5,
+    "hasta": 37.5,
+    "texto": "como / SAPIENS",
+    "zona": "abajo"
+   },
+   {
+    "desde": 38.0,
+    "hasta": 38.0,
+    "texto": "esta / SAPIENS",
+    "zona": "abajo"
+   },
+   {
+    "desde": 38.5,
+    "hasta": 38.5,
+    "texto": "apiel / SAPIENS",
+    "zona": "abajo"
+   },
+   {
+    "desde": 39.0,
+    "hasta": 39.0,
+    "texto": "sana / SAPIENS",
+    "zona": "abajo"
+   },
+   {
+    "desde": 39.5,
+    "hasta": 39.5,
+    "texto": "puedes / SAPIENS",
+    "zona": "abajo"
+   },
+   {
+    "desde": 40.0,
+    "hasta": 40.0,
+    "texto": "arrancar / SAPIENS",
+    "zona": "abajo"
+   },
+   {
+    "desde": 40.5,
+    "hasta": 40.5,
+    "texto": "SAPIENS",
+    "zona": "abajo"
+   },
+   {
+    "desde": 41.0,
+    "hasta": 41.0,
+    "texto": "parece / SAPIENS",
+    "zona": "abajo"
+   },
+   {
+    "desde": 41.5,
+    "hasta": 41.5,
+    "texto": "ydejar / SAPIENS",
+    "zona": "abajo"
+   },
+   {
+    "desde": 42.0,
+    "hasta": 42.0,
+    "texto": "una pequena / SAPIENS",
+    "zona": "abajo"
+   },
+   {
+    "desde": 42.5,
+    "hasta": 42.5,
+    "texto": "herida / SAPIENS",
+    "zona": "abajo"
+   },
+   {
+    "desde": 43.0,
+    "hasta": 43.5,
+    "texto": "abierta / SAPIENS",
+    "zona": "abajo"
+   },
+   {
+    "desde": 44.0,
+    "hasta": 44.0,
+    "texto": "empieza / SAPIENS",
+    "zona": "abajo"
+   },
+   {
+    "desde": 44.5,
+    "hasta": 45.0,
+    "texto": "aarder / SSAPIENS",
+    "zona": "abajo"
+   },
+   {
+    "desde": 45.5,
+    "hasta": 45.5,
+    "texto": "sangrar / SAPIEN",
+    "zona": "abajo"
+   },
+   {
+    "desde": 46.0,
+    "hasta": 46.0,
+    "texto": "sangrar / SAPIENS",
+    "zona": "abajo"
+   },
+   {
+    "desde": 46.5,
+    "hasta": 46.5,
+    "texto": "bacterias / SAPIENS",
+    "zona": "abajo"
+   },
+   {
+    "desde": 47.0,
+    "hasta": 47.0,
+    "texto": "tienen / SAPIENS",
+    "zona": "abajo"
+   },
+   {
+    "desde": 47.5,
+    "hasta": 47.5,
+    "texto": "una entrada / SAPIENS",
+    "zona": "abajo"
+   },
+   {
+    "desde": 48.0,
+    "hasta": 48.0,
+    "texto": "directa / SAPIENS",
+    "zona": "abajo"
+   },
+   {
+    "desde": 48.5,
+    "hasta": 48.5,
+    "texto": "Lo mejor / SAPIENS",
+    "zona": "abajo"
+   },
+   {
+    "desde": 49.0,
+    "hasta": 49.0,
+    "texto": "esno / SAPIENS",
+    "zona": "abajo"
+   },
+   {
+    "desde": 49.5,
+    "hasta": 50.0,
+    "texto": "arrancarlo / SAPIENS",
+    "zona": "abajo"
+   },
+   {
+    "desde": 50.5,
+    "hasta": 50.5,
+    "texto": "Cortalo",
+    "zona": "abajo"
+   },
+   {
+    "desde": 51.0,
+    "hasta": 51.0,
+    "texto": "con cuidado / SAPIENS",
+    "zona": "abajo"
+   },
+   {
+    "desde": 51.5,
+    "hasta": 51.5,
+    "texto": "opuesn / SAPIENS",
+    "zona": "abajo"
+   },
+   {
+    "desde": 52.0,
+    "hasta": 52.0,
+    "texto": "un corta / SARIENS",
+    "zona": "abajo"
+   },
+   {
+    "desde": 52.5,
+    "hasta": 52.5,
+    "texto": "limpio / SARIENS",
+    "zona": "abajo"
+   },
+   {
+    "desde": 53.0,
+    "hasta": 53.0,
+    "texto": "ydespues / SAPIENS",
+    "zona": "abajo"
+   },
+   {
+    "desde": 53.5,
+    "hasta": 53.5,
+    "texto": "hidrata / SAPIENS",
+    "zona": "abajo"
+   },
+   {
+    "desde": 54.0,
+    "hasta": 54.0,
+    "texto": "la zona / SAPIENS",
+    "zona": "abajo"
+   },
+   {
+    "desde": 54.5,
+    "hasta": 54.5,
+    "texto": "evitar / SAPIENS",
+    "zona": "abajo"
+   },
+   {
+    "desde": 55.0,
+    "hasta": 55.0,
+    "texto": "quevuelva / APIENS",
+    "zona": "abajo"
+   },
+   {
+    "desde": 55.5,
+    "hasta": 56.0,
+    "texto": "aromperse / SAPIENS",
+    "zona": "abajo"
+   },
+   {
+    "desde": 56.5,
+    "hasta": 56.5,
+    "texto": "Recuerda / SAPIENS",
+    "zona": "abajo"
+   },
+   {
+    "desde": 57.0,
+    "hasta": 57.0,
+    "texto": "aunque / SAPIENS",
+    "zona": "abajo"
+   },
+   {
+    "desde": 57.5,
+    "hasta": 57.5,
+    "texto": "da tentacion / SAPIENS",
+    "zona": "abajo"
+   },
+   {
+    "desde": 58.0,
+    "hasta": 58.0,
+    "texto": "nolo / SAPIENS",
+    "zona": "abajo"
+   },
+   {
+    "desde": 58.5,
+    "hasta": 59.0,
+    "texto": "arranques / SAPIENS",
+    "zona": "abajo"
+   },
+   {
+    "desde": 59.5,
+    "hasta": 60.5,
+    "texto": "SAPIENS",
+    "zona": "abajo"
+   }
+  ],
+  "primer_texto_s": 0.0,
+  "texto_gancho": "Cuando / SAPIENS | una una / SAPIENS | encarnada / SAPIENS | en el pie / SAPIENS | en elpie / SAPIENS | una esquina / SAPIENS",
+  "palabras_texto_gancho": 17,
+  "pct_tiempo_con_texto": 100,
+  "habla": {
+   "hay_voz": true,
+   "primera_palabra_s": 0.0,
+   "palabras": 186,
+   "palabras_por_seg": 3.1,
+   "palabras_por_seg_hablando": 3.47,
+   "palabras_primeros_3s": 11,
+   "frase_primeros_3s": "Cuando tienes una uña encarnada en el pie, una esquina de"
+  },
+  "volumen": {
+   "integrado_lufs": -22.2,
+   "por_segundo": [
+    -50.4,
+    -19.9,
+    -21.8,
+    -22.5,
+    -23.5,
+    -23.4,
+    -21.9,
+    -22.6,
+    -22.6,
+    -23.4,
+    -23.2,
+    -22.3,
+    -22.2,
+    -23.1,
+    -24.0,
+    -21.6,
+    -22.2,
+    -21.9,
+    -22.5,
+    -24.0,
+    -22.1,
+    -22.4,
+    -21.2,
+    -21.5,
+    -22.3,
+    -22.0,
+    -22.3,
+    -22.8,
+    -22.9,
+    -22.9,
+    -22.9,
+    -20.1,
+    -21.8,
+    -24.0,
+    -22.8,
+    -23.6,
+    -22.5,
+    -23.1,
+    -21.9,
+    -22.6,
+    -21.9,
+    -22.9,
+    -22.6,
+    -22.8,
+    -22.5,
+    -23.2,
+    -22.4,
+    -22.1,
+    -23.0,
+    -21.2,
+    -23.2,
+    -21.4,
+    -21.6,
+    -22.0,
+    -22.8,
+    -22.8,
+    -22.3,
+    -20.9,
+    -20.3,
+    -27.1,
+    -26.2
+   ],
+   "silencios": []
+  }
+ },
+ "m": {
+  "vistas": 27800000,
+  "likes": 1100000,
+  "coment": 6159,
+  "compart": 108500,
+  "guard": 109520
+ },
+ "audio": {
+  "url": "https://vm.tiktok.com/YG7YvMNWD/",
+  "idioma": "es",
+  "modelo": "small",
+  "texto": "Cuando tienes una uña encarnada en el pie, una esquina de la uña empieza a crecer directamente contra la piel. Cada vez que caminas, esa parte presiona más y termina enterrándose dentro del tejido. Si sigue avanzando, la piel puede abrirse, sangrar y hasta acumular pus por una infección. Para evitarlo, no debes cortar las esquinas, corta la uña completamente recta. Pero si ya está demasiado clavada, un especialista debe anestesiar el dedo y meter una pequeña herramienta debajo de la uña para separar la parte enterrada. Después corta esa franja desde la punta hasta la raíz y la extrae completa de un tirón, a diferencia de cuando te sale el clásico pellejito junto a la uña. Si lo jalas, como todavía está unido a piel sana, puedes arrancar más de lo que parece y dejar una pequeña herida abierta, entonces empieza a arder, puedes sangrar y las bacterias tienen una entrada directa. Lo mejor es no arrancarlo, corta lo con cuidado usando un corta uñas limpio y después hidrata la zona para evitar que vuelva a romperse. Recuerda, aún que da tentación, no lo arranques.",
+  "segmentos": [
+   {
+    "inicio": 0.0,
+    "fin": 2.1,
+    "texto": "Cuando tienes una uña encarnada en el pie,"
+   },
+   {
+    "inicio": 2.4,
+    "fin": 5.6,
+    "texto": "una esquina de la uña empieza a crecer directamente contra la piel."
+   },
+   {
+    "inicio": 5.9,
+    "fin": 10.2,
+    "texto": "Cada vez que caminas, esa parte presiona más y termina enterrándose dentro del tejido."
+   },
+   {
+    "inicio": 10.5,
+    "fin": 14.8,
+    "texto": "Si sigue avanzando, la piel puede abrirse, sangrar y hasta acumular pus por una infección."
+   },
+   {
+    "inicio": 15.1,
+    "fin": 19.6,
+    "texto": "Para evitarlo, no debes cortar las esquinas, corta la uña completamente recta."
+   },
+   {
+    "inicio": 19.9,
+    "fin": 21.2,
+    "texto": "Pero si ya está demasiado clavada,"
+   },
+   {
+    "inicio": 21.6,
+    "fin": 26.1,
+    "texto": "un especialista debe anestesiar el dedo y meter una pequeña herramienta debajo de la uña"
+   },
+   {
+    "inicio": 26.1,
+    "fin": 27.8,
+    "texto": "para separar la parte enterrada."
+   },
+   {
+    "inicio": 27.8,
+    "fin": 33.2,
+    "texto": "Después corta esa franja desde la punta hasta la raíz y la extrae completa de un tirón,"
+   },
+   {
+    "inicio": 33.5,
+    "fin": 36.5,
+    "texto": "a diferencia de cuando te sale el clásico pellejito junto a la uña."
+   },
+   {
+    "inicio": 36.7,
+    "fin": 39.4,
+    "texto": "Si lo jalas, como todavía está unido a piel sana,"
+   },
+   {
+    "inicio": 39.7,
+    "fin": 43.5,
+    "texto": "puedes arrancar más de lo que parece y dejar una pequeña herida abierta,"
+   },
+   {
+    "inicio": 43.9,
+    "fin": 48.6,
+    "texto": "entonces empieza a arder, puedes sangrar y las bacterias tienen una entrada directa."
+   },
+   {
+    "inicio": 48.8,
+    "fin": 53.1,
+    "texto": "Lo mejor es no arrancarlo, corta lo con cuidado usando un corta uñas limpio"
+   },
+   {
+    "inicio": 53.1,
+    "fin": 56.1,
+    "texto": "y después hidrata la zona para evitar que vuelva a romperse."
+   },
+   {
+    "inicio": 56.1,
+    "fin": 59.0,
+    "texto": "Recuerda, aún que da tentación, no lo arranques."
+   }
+  ],
+  "descripcion": "¿Que hacer cuando tienes una uña encarnada? 😳 #homosapienstv #sabiasque ",
+  "musica": "original sound – homosapiens"
+ }
+}

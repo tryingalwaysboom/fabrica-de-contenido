@@ -1,0 +1,919 @@
+{
+ "id": "vmy54v4g30",
+ "url": "https://vm.tiktok.com/YG7YvMYy4/",
+ "tiktok_id": "7681450201478892807",
+ "titulo": "¿Por qué las gallinas comen piedras a veces? 🤔 #SabiasQue #homosapienstv #aprendeentiktok #cienciaentiktok",
+ "cuenta": "@homosapienstv",
+ "duracion": 61.0,
+ "ancho": 1080,
+ "alto": 1920,
+ "frames": 205,
+ "paso": 0.3,
+ "hojas": [
+  {
+   "file": "hoja-01.jpg",
+   "desde": 0.0,
+   "hasta": 4.5
+  },
+  {
+   "file": "hoja-02.jpg",
+   "desde": 4.8,
+   "hasta": 9.3
+  },
+  {
+   "file": "hoja-03.jpg",
+   "desde": 9.6,
+   "hasta": 14.1
+  },
+  {
+   "file": "hoja-04.jpg",
+   "desde": 14.4,
+   "hasta": 18.9
+  },
+  {
+   "file": "hoja-05.jpg",
+   "desde": 19.2,
+   "hasta": 23.7
+  },
+  {
+   "file": "hoja-06.jpg",
+   "desde": 24.0,
+   "hasta": 28.5
+  },
+  {
+   "file": "hoja-07.jpg",
+   "desde": 28.8,
+   "hasta": 33.3
+  },
+  {
+   "file": "hoja-08.jpg",
+   "desde": 33.6,
+   "hasta": 38.1
+  },
+  {
+   "file": "hoja-09.jpg",
+   "desde": 38.4,
+   "hasta": 42.9
+  },
+  {
+   "file": "hoja-10.jpg",
+   "desde": 43.2,
+   "hasta": 47.7
+  },
+  {
+   "file": "hoja-11.jpg",
+   "desde": 48.0,
+   "hasta": 52.5
+  },
+  {
+   "file": "hoja-12.jpg",
+   "desde": 52.8,
+   "hasta": 57.3
+  },
+  {
+   "file": "hoja-13.jpg",
+   "desde": 57.6,
+   "hasta": 61.2
+  }
+ ],
+ "portada": "portada.jpg",
+ "medidas": {
+  "cortes": [
+   1.99,
+   3.7,
+   5.59,
+   8.17,
+   25.13,
+   28.73,
+   32.47,
+   43.46,
+   49.6,
+   54.34,
+   57.09
+  ],
+  "n_cortes": 11,
+  "primer_corte_s": 1.99,
+  "cortes_por_10s": 1.8,
+  "plano_medio_s": 5.08,
+  "plano_mas_largo_s": 16.96,
+  "texto_pantalla": [
+   {
+    "desde": 0.0,
+    "hasta": 0.0,
+    "texto": "Cuando",
+    "zona": "abajo"
+   },
+   {
+    "desde": 0.5,
+    "hasta": 0.5,
+    "texto": "una gallina",
+    "zona": "abajo"
+   },
+   {
+    "desde": 1.0,
+    "hasta": 1.0,
+    "texto": "granos",
+    "zona": "abajo"
+   },
+   {
+    "desde": 1.5,
+    "hasta": 1.5,
+    "texto": "de maiz / APIE",
+    "zona": "abajo"
+   },
+   {
+    "desde": 2.0,
+    "hasta": 2.0,
+    "texto": "nopuede",
+    "zona": "abajo"
+   },
+   {
+    "desde": 2.5,
+    "hasta": 2.5,
+    "texto": "masticarlos",
+    "zona": "abajo"
+   },
+   {
+    "desde": 3.0,
+    "hasta": 3.0,
+    "texto": "notiene",
+    "zona": "abajo"
+   },
+   {
+    "desde": 3.5,
+    "hasta": 3.5,
+    "texto": "entonces / SAPIENG",
+    "zona": "abajo"
+   },
+   {
+    "desde": 4.0,
+    "hasta": 4.0,
+    "texto": "entonces / SAPIENS",
+    "zona": "abajo"
+   },
+   {
+    "desde": 4.5,
+    "hasta": 4.5,
+    "texto": "piedras / SAPIENS",
+    "zona": "abajo"
+   },
+   {
+    "desde": 5.0,
+    "hasta": 5.0,
+    "texto": "tambien / SAPIENS",
+    "zona": "abajo"
+   },
+   {
+    "desde": 5.5,
+    "hasta": 5.5,
+    "texto": "Estas / SAPIENS",
+    "zona": "abajo"
+   },
+   {
+    "desde": 6.0,
+    "hasta": 6.0,
+    "texto": "pequenas / SAPIENS",
+    "zona": "abajo"
+   },
+   {
+    "desde": 6.5,
+    "hasta": 6.5,
+    "texto": "piedras / SAPIENS",
+    "zona": "abajo"
+   },
+   {
+    "desde": 7.0,
+    "hasta": 7.0,
+    "texto": "hasta / SAPIENS",
+    "zona": "abajo"
+   },
+   {
+    "desde": 7.5,
+    "hasta": 7.5,
+    "texto": "la molleja / SAPIENS",
+    "zona": "abajo"
+   },
+   {
+    "desde": 8.0,
+    "hasta": 8.0,
+    "texto": "una parte / SAPIENS",
+    "zona": "abajo"
+   },
+   {
+    "desde": 8.5,
+    "hasta": 9.0,
+    "texto": "muy musculosa / SAPIENS",
+    "zona": "abajo"
+   },
+   {
+    "desde": 9.5,
+    "hasta": 10.0,
+    "texto": "estomago / SAPIENS",
+    "zona": "abajo"
+   },
+   {
+    "desde": 10.5,
+    "hasta": 10.5,
+    "texto": "se quedan / SAPIENS",
+    "zona": "abajo"
+   },
+   {
+    "desde": 11.0,
+    "hasta": 11.0,
+    "texto": "atrapadas / SAPIENS",
+    "zona": "abajo"
+   },
+   {
+    "desde": 11.5,
+    "hasta": 11.5,
+    "texto": "junto / SAPIENS",
+    "zona": "abajo"
+   },
+   {
+    "desde": 12.0,
+    "hasta": 12.0,
+    "texto": "conelmaiz / SAPIENS",
+    "zona": "abajo"
+   },
+   {
+    "desde": 12.5,
+    "hasta": 12.5,
+    "texto": "Cada vez / SAPIENS",
+    "zona": "abajo"
+   },
+   {
+    "desde": 13.0,
+    "hasta": 13.5,
+    "texto": "que la molleja / SAPIENS",
+    "zona": "abajo"
+   },
+   {
+    "desde": 14.0,
+    "hasta": 14.0,
+    "texto": "se aprieta / SAPIENS",
+    "zona": "abajo"
+   },
+   {
+    "desde": 14.5,
+    "hasta": 14.5,
+    "texto": "laspiedras / SAPIENS",
+    "zona": "abajo"
+   },
+   {
+    "desde": 15.0,
+    "hasta": 15.5,
+    "texto": "golpean / SAPIENS",
+    "zona": "abajo"
+   },
+   {
+    "desde": 16.0,
+    "hasta": 16.0,
+    "texto": "yaplastan / SAPIENS",
+    "zona": "abajo"
+   },
+   {
+    "desde": 16.5,
+    "hasta": 16.5,
+    "texto": "los granos / SAPIENS",
+    "zona": "abajo"
+   },
+   {
+    "desde": 17.0,
+    "hasta": 17.0,
+    "texto": "una / SAPIENS",
+    "zona": "abajo"
+   },
+   {
+    "desde": 17.5,
+    "hasta": 17.5,
+    "texto": "yotra / SAPIENS",
+    "zona": "abajo"
+   },
+   {
+    "desde": 18.0,
+    "hasta": 18.0,
+    "texto": "vez / SAPIENS",
+    "zona": "abajo"
+   },
+   {
+    "desde": 18.5,
+    "hasta": 18.5,
+    "texto": "basicamente / \"SAPIENS",
+    "zona": "abajo"
+   },
+   {
+    "desde": 19.0,
+    "hasta": 19.5,
+    "texto": "los estuvieran / SAPIENS",
+    "zona": "abajo"
+   },
+   {
+    "desde": 20.0,
+    "hasta": 20.0,
+    "texto": "licuando / SAPIENS",
+    "zona": "abajo"
+   },
+   {
+    "desde": 20.5,
+    "hasta": 20.5,
+    "texto": "Asi / SAPIENS",
+    "zona": "abajo"
+   },
+   {
+    "desde": 21.0,
+    "hasta": 21.0,
+    "texto": "termina / SAPIENS",
+    "zona": "abajo"
+   },
+   {
+    "desde": 21.5,
+    "hasta": 21.5,
+    "texto": "convertido / SAPIENS",
+    "zona": "abajo"
+   },
+   {
+    "desde": 22.0,
+    "hasta": 22.5,
+    "texto": "en pedazos / SAPIENS",
+    "zona": "abajo"
+   },
+   {
+    "desde": 23.0,
+    "hasta": 23.0,
+    "texto": "mas pequenos / SAPIENS",
+    "zona": "abajo"
+   },
+   {
+    "desde": 23.5,
+    "hasta": 23.5,
+    "texto": "y despues / SAPIENS",
+    "zona": "abajo"
+   },
+   {
+    "desde": 24.0,
+    "hasta": 24.0,
+    "texto": "el sistema / SAPIENS",
+    "zona": "abajo"
+   },
+   {
+    "desde": 24.5,
+    "hasta": 24.5,
+    "texto": "digestivo / SAPIENS",
+    "zona": "abajo"
+   },
+   {
+    "desde": 25.0,
+    "hasta": 25.0,
+    "texto": "puede / SAPIENS",
+    "zona": "abajo"
+   },
+   {
+    "desde": 25.5,
+    "hasta": 25.5,
+    "texto": "deshacerlo / SAPIENS",
+    "zona": "abajo"
+   },
+   {
+    "desde": 26.0,
+    "hasta": 26.0,
+    "texto": "y absorber / SAPIENS",
+    "zona": "abajo"
+   },
+   {
+    "desde": 26.5,
+    "hasta": 27.0,
+    "texto": "sus nutrientes / SAPIENS",
+    "zona": "abajo"
+   },
+   {
+    "desde": 27.5,
+    "hasta": 27.5,
+    "texto": "con mucha / SAPIENS",
+    "zona": "abajo"
+   },
+   {
+    "desde": 28.0,
+    "hasta": 28.0,
+    "texto": "mas facilidad / APIENS",
+    "zona": "abajo"
+   },
+   {
+    "desde": 28.5,
+    "hasta": 28.5,
+    "texto": "Algo / SAPIENS",
+    "zona": "abajo"
+   },
+   {
+    "desde": 29.0,
+    "hasta": 29.0,
+    "texto": "similar / SAPIENG",
+    "zona": "abajo"
+   },
+   {
+    "desde": 29.5,
+    "hasta": 29.5,
+    "texto": "pasa",
+    "zona": "abajo"
+   },
+   {
+    "desde": 30.0,
+    "hasta": 30.5,
+    "texto": "caballos",
+    "zona": "abajo"
+   },
+   {
+    "desde": 31.0,
+    "hasta": 31.0,
+    "texto": "animales",
+    "zona": "abajo"
+   },
+   {
+    "desde": 31.5,
+    "hasta": 31.5,
+    "texto": "nopueden",
+    "zona": "abajo"
+   },
+   {
+    "desde": 32.0,
+    "hasta": 32.0,
+    "texto": "vomitar",
+    "zona": "abajo"
+   },
+   {
+    "desde": 32.5,
+    "hasta": 32.5,
+    "texto": "pasa / SAPIENS",
+    "zona": "abajo"
+   },
+   {
+    "desde": 33.0,
+    "hasta": 33.0,
+    "texto": "la entrada / SAPIENS",
+    "zona": "abajo"
+   },
+   {
+    "desde": 33.5,
+    "hasta": 33.5,
+    "texto": "de su / SAPIENS",
+    "zona": "abajo"
+   },
+   {
+    "desde": 34.0,
+    "hasta": 34.0,
+    "texto": "funciona / SAPIENS",
+    "zona": "abajo"
+   },
+   {
+    "desde": 34.5,
+    "hasta": 34.5,
+    "texto": "como / SAPIENS",
+    "zona": "abajo"
+   },
+   {
+    "desde": 35.0,
+    "hasta": 35.0,
+    "texto": "una valvula / SAPIENS",
+    "zona": "abajo"
+   },
+   {
+    "desde": 35.5,
+    "hasta": 35.5,
+    "texto": "extremadamente / SAPIENS",
+    "zona": "abajo"
+   },
+   {
+    "desde": 36.0,
+    "hasta": 36.5,
+    "texto": "fuerte / SAPIENS",
+    "zona": "abajo"
+   },
+   {
+    "desde": 37.0,
+    "hasta": 37.0,
+    "texto": "la comida",
+    "zona": "abajo"
+   },
+   {
+    "desde": 37.5,
+    "hasta": 37.5,
+    "texto": "entra / ES",
+    "zona": "abajo"
+   },
+   {
+    "desde": 38.0,
+    "hasta": 38.0,
+    "texto": "esa zona / SAPIENS",
+    "zona": "abajo"
+   },
+   {
+    "desde": 38.5,
+    "hasta": 38.5,
+    "texto": "se cierra / SAPIENS",
+    "zona": "abajo"
+   },
+   {
+    "desde": 39.0,
+    "hasta": 39.0,
+    "texto": "contanta",
+    "zona": "abajo"
+   },
+   {
+    "desde": 39.5,
+    "hasta": 39.5,
+    "texto": "presion / SAPIENS",
+    "zona": "abajo"
+   },
+   {
+    "desde": 40.0,
+    "hasta": 40.0,
+    "texto": "presion",
+    "zona": "abajo"
+   },
+   {
+    "desde": 40.5,
+    "hasta": 40.5,
+    "texto": "nopermite / SAPIENS",
+    "zona": "abajo"
+   },
+   {
+    "desde": 41.0,
+    "hasta": 41.0,
+    "texto": "que / SAPIENS",
+    "zona": "abajo"
+   },
+   {
+    "desde": 41.5,
+    "hasta": 41.5,
+    "texto": "elcontenido / SAPIENS",
+    "zona": "abajo"
+   },
+   {
+    "desde": 42.0,
+    "hasta": 42.0,
+    "texto": "regrese / SAPIENS",
+    "zona": "abajo"
+   },
+   {
+    "desde": 42.5,
+    "hasta": 43.0,
+    "texto": "elesofago / SAPIENS",
+    "zona": "abajo"
+   },
+   {
+    "desde": 43.5,
+    "hasta": 44.0,
+    "texto": "si un caballo / SAPIENS",
+    "zona": "abajo"
+   },
+   {
+    "desde": 44.5,
+    "hasta": 44.5,
+    "texto": "allugar",
+    "zona": "abajo"
+   },
+   {
+    "desde": 45.0,
+    "hasta": 45.0,
+    "texto": "apuop",
+    "zona": "abajo"
+   },
+   {
+    "desde": 45.5,
+    "hasta": 46.0,
+    "texto": "elalimento",
+    "zona": "abajo"
+   },
+   {
+    "desde": 46.5,
+    "hasta": 46.5,
+    "texto": "ycome",
+    "zona": "abajo"
+   },
+   {
+    "desde": 47.0,
+    "hasta": 47.0,
+    "texto": "una cantidad",
+    "zona": "abajo"
+   },
+   {
+    "desde": 47.5,
+    "hasta": 47.5,
+    "texto": "enorme",
+    "zona": "abajo"
+   },
+   {
+    "desde": 48.0,
+    "hasta": 48.0,
+    "texto": "de maiz",
+    "zona": "abajo"
+   },
+   {
+    "desde": 48.5,
+    "hasta": 48.5,
+    "texto": "oavena",
+    "zona": "abajo"
+   },
+   {
+    "desde": 49.0,
+    "hasta": 49.0,
+    "texto": "opienso",
+    "zona": "abajo"
+   },
+   {
+    "desde": 49.5,
+    "hasta": 49.5,
+    "texto": "ese alimento / SAPIENS",
+    "zona": "abajo"
+   },
+   {
+    "desde": 50.0,
+    "hasta": 50.0,
+    "texto": "empieza / SAPIENS",
+    "zona": "abajo"
+   },
+   {
+    "desde": 50.5,
+    "hasta": 50.5,
+    "texto": "a fermentar / SAPIENS",
+    "zona": "abajo"
+   },
+   {
+    "desde": 51.0,
+    "hasta": 51.0,
+    "texto": "ypuede / SAPIENS",
+    "zona": "abajo"
+   },
+   {
+    "desde": 51.5,
+    "hasta": 51.5,
+    "texto": "producir / SAPIENS",
+    "zona": "abajo"
+   },
+   {
+    "desde": 52.0,
+    "hasta": 52.0,
+    "texto": "mucho gas / ISAPIENS",
+    "zona": "abajo"
+   },
+   {
+    "desde": 52.5,
+    "hasta": 52.5,
+    "texto": "mientras / SAPIENS",
+    "zona": "abajo"
+   },
+   {
+    "desde": 53.0,
+    "hasta": 53.0,
+    "texto": "elestomago / SAPIENS",
+    "zona": "abajo"
+   },
+   {
+    "desde": 53.5,
+    "hasta": 54.0,
+    "texto": "se distiende / SAPIENS",
+    "zona": "abajo"
+   },
+   {
+    "desde": 54.5,
+    "hasta": 54.5,
+    "texto": "el caballo / SAPIENS",
+    "zona": "abajo"
+   },
+   {
+    "desde": 55.0,
+    "hasta": 55.0,
+    "texto": "no puede / APIENS",
+    "zona": "abajo"
+   },
+   {
+    "desde": 55.5,
+    "hasta": 55.5,
+    "texto": "vomitar / PIENS",
+    "zona": "abajo"
+   },
+   {
+    "desde": 56.0,
+    "hasta": 56.0,
+    "texto": "para liberar",
+    "zona": "abajo"
+   },
+   {
+    "desde": 56.5,
+    "hasta": 56.5,
+    "texto": "esa presion",
+    "zona": "abajo"
+   },
+   {
+    "desde": 57.0,
+    "hasta": 57.0,
+    "texto": "elestomago / SA",
+    "zona": "abajo"
+   },
+   {
+    "desde": 57.5,
+    "hasta": 57.5,
+    "texto": "puede seguir / SA",
+    "zona": "abajo"
+   },
+   {
+    "desde": 58.0,
+    "hasta": 58.5,
+    "texto": "inflandose / SA",
+    "zona": "abajo"
+   },
+   {
+    "desde": 59.0,
+    "hasta": 59.0,
+    "texto": "hasta llegar / SA",
+    "zona": "abajo"
+   },
+   {
+    "desde": 59.5,
+    "hasta": 59.5,
+    "texto": "aromperse / SA",
+    "zona": "abajo"
+   },
+   {
+    "desde": 60.0,
+    "hasta": 60.0,
+    "texto": "lo cual / SA",
+    "zona": "abajo"
+   },
+   {
+    "desde": 60.5,
+    "hasta": 60.5,
+    "texto": "esmortal / SA",
+    "zona": "abajo"
+   },
+   {
+    "desde": 61.0,
+    "hasta": 61.0,
+    "texto": "es mortal / SA",
+    "zona": "abajo"
+   }
+  ],
+  "primer_texto_s": 0.0,
+  "texto_gancho": "Cuando | una gallina | granos | de maiz / APIE | nopuede | masticarlos",
+  "palabras_texto_gancho": 9,
+  "pct_tiempo_con_texto": 100,
+  "habla": {
+   "hay_voz": true,
+   "primera_palabra_s": 0.0,
+   "palabras": 197,
+   "palabras_por_seg": 3.23,
+   "palabras_por_seg_hablando": 3.52,
+   "palabras_primeros_3s": 11,
+   "frase_primeros_3s": "Cuando una gallina come granos de maíz, no puede masticarlos porque"
+  },
+  "volumen": {
+   "integrado_lufs": -16.1,
+   "por_segundo": [
+    -46.7,
+    -15.4,
+    -17.0,
+    -17.2,
+    -17.1,
+    -18.1,
+    -16.0,
+    -15.8,
+    -17.3,
+    -15.5,
+    -16.3,
+    -16.7,
+    -16.1,
+    -15.0,
+    -16.7,
+    -14.9,
+    -15.7,
+    -15.4,
+    -16.0,
+    -16.2,
+    -16.7,
+    -15.9,
+    -16.0,
+    -16.8,
+    -16.2,
+    -16.0,
+    -16.2,
+    -16.8,
+    -18.0,
+    -15.6,
+    -16.3,
+    -15.5,
+    -17.9,
+    -16.4,
+    -16.3,
+    -15.6,
+    -17.8,
+    -16.2,
+    -15.9,
+    -16.4,
+    -15.8,
+    -16.6,
+    -15.4,
+    -16.7,
+    -15.1,
+    -15.7,
+    -16.7,
+    -15.6,
+    -15.1,
+    -15.9,
+    -15.9,
+    -15.9,
+    -15.3,
+    -15.5,
+    -16.3,
+    -16.0,
+    -15.6,
+    -17.2,
+    -15.8,
+    -16.1,
+    -17.0,
+    -18.8
+   ],
+   "silencios": []
+  }
+ },
+ "m": {
+  "vistas": 33600000,
+  "likes": 1900000,
+  "coment": 4169,
+  "compart": 102200,
+  "guard": 115205
+ },
+ "audio": {
+  "url": "https://vm.tiktok.com/YG7YvMYy4/",
+  "idioma": "es",
+  "modelo": "small",
+  "texto": "Cuando una gallina come granos de maíz, no puede masticarlos porque no tiene dientes, entonces traga piedras también. Estas pequeñas piedras pasan hasta la molleja, una parte muy musculosa de su estómago. Ahí se quedan atrapadas junto con el maíz. Cada vez que la molleja se aprieta, las piedras golpean y aplastan los granos una y otra vez, básicamente como si los estuvieran licuando. Así el maíz termina convertido en pedazos, mucho más pequeños y después el sistema digestivo puede deshacerlo y absorber sus nutrientes con mucha más facilidad. Algo similar pasa con los caballos. Estos animales no pueden vomitar, esto pasa porque la entrada de su estómago funciona como una válvula extremadamente fuerte. Cuando la comida entra, esa zona se cierra con tanta presión que casi no permite que el contenido regrese hacia el esófago. Por eso si un caballo se mete al lugar donde guardan el alimento y come una cantidad enorme de maíz, avena o pienso, ese alimento empieza a fermentar y puede producir mucho gas mientras el estómago se distiende. Como el caballo no puede vomitar para liberar esa presión, el estómago puede seguir inflándose hasta llegar a romperse, lo cual es mortal.",
+  "segmentos": [
+   {
+    "inicio": 0.0,
+    "fin": 3.8,
+    "texto": "Cuando una gallina come granos de maíz, no puede masticarlos porque no tiene dientes,"
+   },
+   {
+    "inicio": 3.9,
+    "fin": 8.0,
+    "texto": "entonces traga piedras también. Estas pequeñas piedras pasan hasta la molleja,"
+   },
+   {
+    "inicio": 8.2,
+    "fin": 12.6,
+    "texto": "una parte muy musculosa de su estómago. Ahí se quedan atrapadas junto con el maíz."
+   },
+   {
+    "inicio": 12.8,
+    "fin": 18.4,
+    "texto": "Cada vez que la molleja se aprieta, las piedras golpean y aplastan los granos una y otra vez,"
+   },
+   {
+    "inicio": 18.6,
+    "fin": 22.8,
+    "texto": "básicamente como si los estuvieran licuando. Así el maíz termina convertido en pedazos,"
+   },
+   {
+    "inicio": 22.9,
+    "fin": 26.8,
+    "texto": "mucho más pequeños y después el sistema digestivo puede deshacerlo y absorber sus"
+   },
+   {
+    "inicio": 26.8,
+    "fin": 31.8,
+    "texto": "nutrientes con mucha más facilidad. Algo similar pasa con los caballos. Estos animales no pueden"
+   },
+   {
+    "inicio": 31.8,
+    "fin": 36.6,
+    "texto": "vomitar, esto pasa porque la entrada de su estómago funciona como una válvula extremadamente fuerte."
+   },
+   {
+    "inicio": 36.9,
+    "fin": 41.4,
+    "texto": "Cuando la comida entra, esa zona se cierra con tanta presión que casi no permite que el"
+   },
+   {
+    "inicio": 41.4,
+    "fin": 46.2,
+    "texto": "contenido regrese hacia el esófago. Por eso si un caballo se mete al lugar donde guardan el alimento"
+   },
+   {
+    "inicio": 46.2,
+    "fin": 51.4,
+    "texto": "y come una cantidad enorme de maíz, avena o pienso, ese alimento empieza a fermentar y puede"
+   },
+   {
+    "inicio": 51.4,
+    "fin": 55.7,
+    "texto": "producir mucho gas mientras el estómago se distiende. Como el caballo no puede vomitar"
+   },
+   {
+    "inicio": 55.7,
+    "fin": 61.1,
+    "texto": "para liberar esa presión, el estómago puede seguir inflándose hasta llegar a romperse, lo cual es mortal."
+   }
+  ],
+  "descripcion": "¿Por qué las gallinas comen piedras a veces? 🤔 #SabiasQue #homosapienstv #aprendeentiktok #cienciaentiktok ",
+  "musica": "original sound – homosapiens"
+ }
+}

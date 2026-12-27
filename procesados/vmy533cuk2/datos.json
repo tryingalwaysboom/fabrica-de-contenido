@@ -1,0 +1,962 @@
+{
+ "id": "vmy533cuk2",
+ "url": "https://vm.tiktok.com/YG7YvMjRf/",
+ "tiktok_id": "7565274653657206030",
+ "titulo": "#quotes #psicologia #relaciones #encanto #signos",
+ "cuenta": "@wise.ish110",
+ "duracion": 65.0,
+ "ancho": 1080,
+ "alto": 1920,
+ "frames": 218,
+ "paso": 0.3,
+ "hojas": [
+  {
+   "file": "hoja-01.jpg",
+   "desde": 0.0,
+   "hasta": 4.5
+  },
+  {
+   "file": "hoja-02.jpg",
+   "desde": 4.8,
+   "hasta": 9.3
+  },
+  {
+   "file": "hoja-03.jpg",
+   "desde": 9.6,
+   "hasta": 14.1
+  },
+  {
+   "file": "hoja-04.jpg",
+   "desde": 14.4,
+   "hasta": 18.9
+  },
+  {
+   "file": "hoja-05.jpg",
+   "desde": 19.2,
+   "hasta": 23.7
+  },
+  {
+   "file": "hoja-06.jpg",
+   "desde": 24.0,
+   "hasta": 28.5
+  },
+  {
+   "file": "hoja-07.jpg",
+   "desde": 28.8,
+   "hasta": 33.3
+  },
+  {
+   "file": "hoja-08.jpg",
+   "desde": 33.6,
+   "hasta": 38.1
+  },
+  {
+   "file": "hoja-09.jpg",
+   "desde": 38.4,
+   "hasta": 42.9
+  },
+  {
+   "file": "hoja-10.jpg",
+   "desde": 43.2,
+   "hasta": 47.7
+  },
+  {
+   "file": "hoja-11.jpg",
+   "desde": 48.0,
+   "hasta": 52.5
+  },
+  {
+   "file": "hoja-12.jpg",
+   "desde": 52.8,
+   "hasta": 57.3
+  },
+  {
+   "file": "hoja-13.jpg",
+   "desde": 57.6,
+   "hasta": 62.1
+  },
+  {
+   "file": "hoja-14.jpg",
+   "desde": 62.4,
+   "hasta": 65.1
+  }
+ ],
+ "portada": "portada.jpg",
+ "medidas": {
+  "cortes": [
+   65.12
+  ],
+  "n_cortes": 1,
+  "primer_corte_s": 65.12,
+  "cortes_por_10s": 0.15,
+  "plano_medio_s": 32.5,
+  "plano_mas_largo_s": 65.12,
+  "texto_pantalla": [
+   {
+    "desde": 0.0,
+    "hasta": 0.0,
+    "texto": "WISE.ISH11 2025 ALLRIGHTS RESERVED",
+    "zona": "abajo"
+   },
+   {
+    "desde": 0.5,
+    "hasta": 0.5,
+    "texto": "Segun / WISE.ISH11 2025ALLRIGHTSRESERVED",
+    "zona": "centro"
+   },
+   {
+    "desde": 1.0,
+    "hasta": 1.5,
+    "texto": "Segun la psicologia / WISE.ISH11 2025ALLRIGHTSRESERVED",
+    "zona": "centro"
+   },
+   {
+    "desde": 2.0,
+    "hasta": 2.0,
+    "texto": "Segun la psicologia / elmayor / WISE.ISH11 2025ALLRIGHTSRESERVED",
+    "zona": "centro"
+   },
+   {
+    "desde": 2.5,
+    "hasta": 2.5,
+    "texto": "para / WISE.ISH11 2025ALLRIGHTSRESERVED",
+    "zona": "centro"
+   },
+   {
+    "desde": 3.0,
+    "hasta": 3.0,
+    "texto": "parala gente / WISE.ISH11 2025ALLRIGHTSRESERVED",
+    "zona": "centro"
+   },
+   {
+    "desde": 3.5,
+    "hasta": 3.5,
+    "texto": "paralagente / quepiensa / WISE.ISH11 2025ALLRIGHTSRESERVED",
+    "zona": "centro"
+   },
+   {
+    "desde": 4.0,
+    "hasta": 4.0,
+    "texto": "paralagente / quepiensa demasiado / WISE.ISH11 2025ALLRIGHTSRESERVED",
+    "zona": "centro"
+   },
+   {
+    "desde": 4.5,
+    "hasta": 4.5,
+    "texto": "es / WISE.ISH11 2025ALLRIGHTSRESERVED",
+    "zona": "centro"
+   },
+   {
+    "desde": 5.0,
+    "hasta": 5.0,
+    "texto": "es que cuando / WISE.ISH11 2025ALLRIGHTSRESERVED",
+    "zona": "centro"
+   },
+   {
+    "desde": 5.5,
+    "hasta": 5.5,
+    "texto": "es que cuando / seapegan / WISE.ISH11 2025ALLRIGHTSRESERVED",
+    "zona": "centro"
+   },
+   {
+    "desde": 6.0,
+    "hasta": 6.0,
+    "texto": "es que cuando / seapeganprofundamente / WISE.ISH11 2025ALLRIGHTSRESERVED",
+    "zona": "centro"
+   },
+   {
+    "desde": 6.5,
+    "hasta": 6.5,
+    "texto": "a alguien / WISE.ISH11 2025ALLRIGHTSRESERVED",
+    "zona": "centro"
+   },
+   {
+    "desde": 7.0,
+    "hasta": 7.0,
+    "texto": "a alguien / todo / WISE.ISH11 2025ALLRIGHTSRESERVED",
+    "zona": "centro"
+   },
+   {
+    "desde": 7.5,
+    "hasta": 7.5,
+    "texto": "a alguien / todo su estado / WISE.ISH11 2025ALLRIGHTSRESERVED",
+    "zona": "centro"
+   },
+   {
+    "desde": 8.0,
+    "hasta": 8.0,
+    "texto": "de animo / WISE.ISH11 2025ALLRIGHTSRESERVED",
+    "zona": "centro"
+   },
+   {
+    "desde": 8.5,
+    "hasta": 8.5,
+    "texto": "de animo depende / WISE.ISH11 2025ALLRIGHTSRESERVED",
+    "zona": "centro"
+   },
+   {
+    "desde": 9.0,
+    "hasta": 9.0,
+    "texto": "de animo depende / de como / WISE.ISH11 2025ALLRIGHTSRESERVED",
+    "zona": "centro"
+   },
+   {
+    "desde": 9.5,
+    "hasta": 9.5,
+    "texto": "deanimo depende / decomoesa / WISE.ISH11 2025ALLRIGHTSRESERVED",
+    "zona": "centro"
+   },
+   {
+    "desde": 10.0,
+    "hasta": 10.0,
+    "texto": "les / WISE.ISH11 2025ALL RIGHTSRESERVED",
+    "zona": "centro"
+   },
+   {
+    "desde": 10.5,
+    "hasta": 10.5,
+    "texto": "lesresponde / WISE.ISH11 2025ALLRIGHTSRESERVED",
+    "zona": "centro"
+   },
+   {
+    "desde": 11.0,
+    "hasta": 11.0,
+    "texto": "Son / WISE.ISH11 2025ALLRIGHTSRESERVED",
+    "zona": "centro"
+   },
+   {
+    "desde": 11.5,
+    "hasta": 12.0,
+    "texto": "Son tan perceptivos / WISE.ISH11 2025ALLRIGHTSRESERVED",
+    "zona": "centro"
+   },
+   {
+    "desde": 12.5,
+    "hasta": 12.5,
+    "texto": "Son tan perceptivos / alasemociones / WISE.ISH11 2025ALLRIGHTSRESERVED",
+    "zona": "centro"
+   },
+   {
+    "desde": 13.0,
+    "hasta": 13.0,
+    "texto": "de / WISE.ISH11 2025ALLRIGHTSRESERVED",
+    "zona": "centro"
+   },
+   {
+    "desde": 13.5,
+    "hasta": 13.5,
+    "texto": "de losdemas / WISE.ISH11 2025ALLRIGHTSRESERVED",
+    "zona": "centro"
+   },
+   {
+    "desde": 14.0,
+    "hasta": 14.0,
+    "texto": "de los demas que / pueden / WISE.ISH11 2025ALLRIGHTSRESERVED",
+    "zona": "centro"
+   },
+   {
+    "desde": 14.5,
+    "hasta": 14.5,
+    "texto": "de los demas que / pueden notar / WISE.ISH11 2025ALLRIGHTSRESERVED",
+    "zona": "centro"
+   },
+   {
+    "desde": 15.0,
+    "hasta": 15.0,
+    "texto": "el cambio / WISE.ISH11 2025ALLRIGHTSRESERVED",
+    "zona": "centro"
+   },
+   {
+    "desde": 15.5,
+    "hasta": 15.5,
+    "texto": "elcambio mas / sutil / WISE.ISH11 2025ALLRIGHTSRESERVED",
+    "zona": "centro"
+   },
+   {
+    "desde": 16.0,
+    "hasta": 16.0,
+    "texto": "elcambio mas / sutilen / WISE.ISH11 2025ALLRIGHTSRESERVED",
+    "zona": "centro"
+   },
+   {
+    "desde": 16.5,
+    "hasta": 17.0,
+    "texto": "el cambiomas / sutilenelcomportamiento / WISE.ISH11 2025ALLRIGHTSRESERVED",
+    "zona": "centro"
+   },
+   {
+    "desde": 17.5,
+    "hasta": 17.5,
+    "texto": "de alguien / WISE.ISH11 2025ALLRIGHTSRESERVED",
+    "zona": "centro"
+   },
+   {
+    "desde": 18.0,
+    "hasta": 18.0,
+    "texto": "Esto / WISE.ISH11 2025ALLRIGHTSRESERVED",
+    "zona": "centro"
+   },
+   {
+    "desde": 18.5,
+    "hasta": 18.5,
+    "texto": "Esto suele estar / WISE.ISH11 2025ALLRIGHTSRESERVED",
+    "zona": "centro"
+   },
+   {
+    "desde": 19.0,
+    "hasta": 19.0,
+    "texto": "Esto suele estar / relacionado / WISE.ISH11 2025ALLRIGHTSRESERVED",
+    "zona": "centro"
+   },
+   {
+    "desde": 19.5,
+    "hasta": 19.5,
+    "texto": "con / WISE.ISH11 2025ALLRIGHTSRESERVED",
+    "zona": "centro"
+   },
+   {
+    "desde": 20.0,
+    "hasta": 20.0,
+    "texto": "conlasensibilidad / WISE.ISH11 2025ALLRIGHTSRESERVED",
+    "zona": "centro"
+   },
+   {
+    "desde": 20.5,
+    "hasta": 20.5,
+    "texto": "conlasensibilidad / al / WISE.ISH11 2025ALLRIGHTSRESERVED",
+    "zona": "centro"
+   },
+   {
+    "desde": 21.0,
+    "hasta": 21.0,
+    "texto": "conla sensibilidad / al rechazo / WISE.ISH11 2025ALLRIGHTSRESERVED",
+    "zona": "centro"
+   },
+   {
+    "desde": 21.5,
+    "hasta": 21.5,
+    "texto": "un miedo / WISE.ISH11 2025ALL RIGHTSRESERVED",
+    "zona": "centro"
+   },
+   {
+    "desde": 22.0,
+    "hasta": 22.0,
+    "texto": "un miedo intenso / WISE.ISH11 2025ALLRIGHTSRESERVED",
+    "zona": "centro"
+   },
+   {
+    "desde": 22.5,
+    "hasta": 22.5,
+    "texto": "un miedo intenso / aser / WISE.ISH11 2025ALLRIGHTSRESERVED",
+    "zona": "centro"
+   },
+   {
+    "desde": 23.0,
+    "hasta": 23.0,
+    "texto": "un miedo intenso / aserignorados / WISE.ISH11 2025ALLRIGHTSRESERVED",
+    "zona": "centro"
+   },
+   {
+    "desde": 23.5,
+    "hasta": 24.5,
+    "texto": "descartados / WISE.ISH11 2025ALLRIGHTSRESERVED",
+    "zona": "centro"
+   },
+   {
+    "desde": 25.0,
+    "hasta": 25.5,
+    "texto": "descartados / omalinterpretados / WISE.ISH11 2025ALLRIGHTSRESERVED",
+    "zona": "centro"
+   },
+   {
+    "desde": 26.0,
+    "hasta": 26.0,
+    "texto": "sobre / WISE.ISH11 2025ALLRIGHTSRESERVED",
+    "zona": "centro"
+   },
+   {
+    "desde": 26.5,
+    "hasta": 26.5,
+    "texto": "sobre todo por / WISE.ISH11 2025ALLRIGHTSRESERVED",
+    "zona": "centro"
+   },
+   {
+    "desde": 27.0,
+    "hasta": 27.0,
+    "texto": "sobre todo por / las personas / WISE.ISH11 2025ALLRIGHTSRESERVED",
+    "zona": "centro"
+   },
+   {
+    "desde": 27.5,
+    "hasta": 27.5,
+    "texto": "quemas / WISE.ISH11 2025ALLRIGHTSRESERVED",
+    "zona": "centro"
+   },
+   {
+    "desde": 28.0,
+    "hasta": 28.0,
+    "texto": "que mas les importan / WISE.ISH11 2025ALLRIGHTSRESERVED",
+    "zona": "centro"
+   },
+   {
+    "desde": 28.5,
+    "hasta": 28.5,
+    "texto": "Esdarle / WISE.ISH11 2025ALLRIGHTSRESERVED",
+    "zona": "centro"
+   },
+   {
+    "desde": 29.0,
+    "hasta": 29.0,
+    "texto": "Esdarlemil / WISE.ISH11 2025ALLRIGHTSRESERVED",
+    "zona": "centro"
+   },
+   {
+    "desde": 29.5,
+    "hasta": 29.5,
+    "texto": "Esdarlemil vueltas / WISE.ISH11 2025ALLRIGHTSRESERVED",
+    "zona": "centro"
+   },
+   {
+    "desde": 30.0,
+    "hasta": 30.5,
+    "texto": "Esdarlemil vueltas / aunaconversacion / WISE.ISH11 2025ALLRIGHTSRESERVED",
+    "zona": "centro"
+   },
+   {
+    "desde": 31.0,
+    "hasta": 31.5,
+    "texto": "de hacehoras / WISE.ISH11 2025ALLRIGHTSRESERVED",
+    "zona": "centro"
+   },
+   {
+    "desde": 32.0,
+    "hasta": 32.0,
+    "texto": "de hace horas / analizando / WISE.ISH11 2025ALLRIGHTSRESERVED",
+    "zona": "centro"
+   },
+   {
+    "desde": 32.5,
+    "hasta": 32.5,
+    "texto": "de hace horas / analizandocada / WISE.ISH11 2025ALLRIGHTSRESERVED",
+    "zona": "centro"
+   },
+   {
+    "desde": 33.0,
+    "hasta": 33.0,
+    "texto": "pausa / WISE.ISH11 2025ALLRIGHTSRESERVED",
+    "zona": "centro"
+   },
+   {
+    "desde": 33.5,
+    "hasta": 33.5,
+    "texto": "pausa / cada cambio / WISE.ISH11 2025ALLRIGHTSRESERVED",
+    "zona": "centro"
+   },
+   {
+    "desde": 34.0,
+    "hasta": 34.0,
+    "texto": "tono / WISE.ISH11 2025ALLRIGHTSRESERVED",
+    "zona": "centro"
+   },
+   {
+    "desde": 34.5,
+    "hasta": 34.5,
+    "texto": "tono / noporque / WISE.ISH11 2025ALLRIGHTSRESERVED",
+    "zona": "centro"
+   },
+   {
+    "desde": 35.0,
+    "hasta": 35.5,
+    "texto": "dramaticos / WISE.ISH11 2025ALLRIGHTSRESERVED",
+    "zona": "centro"
+   },
+   {
+    "desde": 36.0,
+    "hasta": 36.0,
+    "texto": "dramaticos / sino / WISE.ISH11 2025ALLRIGHTSRESERVED",
+    "zona": "centro"
+   },
+   {
+    "desde": 36.5,
+    "hasta": 36.5,
+    "texto": "WISE.ISH11 2025ALLRIGHTSRESERVED",
+    "zona": "abajo"
+   },
+   {
+    "desde": 37.0,
+    "hasta": 37.0,
+    "texto": "cerebroha / WISE.ISH11 2025ALLRIGHTSRESERVED",
+    "zona": "centro"
+   },
+   {
+    "desde": 37.5,
+    "hasta": 37.5,
+    "texto": "cerebroha aprendido / WISE.ISH11 2025ALLRIGHTSRESERVED",
+    "zona": "centro"
+   },
+   {
+    "desde": 38.0,
+    "hasta": 38.0,
+    "texto": "cerebroha aprendido / a estar / WISE.ISH11 2025ALLRIGHTSRESERVED",
+    "zona": "centro"
+   },
+   {
+    "desde": 38.5,
+    "hasta": 38.5,
+    "texto": "cerebroha aprendido / a estar alerta / WISE.ISH11 2025ALLRIGHTSRESERVED",
+    "zona": "centro"
+   },
+   {
+    "desde": 39.0,
+    "hasta": 39.0,
+    "texto": "a cualquier / WISE.ISH11 2025ALLRIGHTSRESERVED",
+    "zona": "centro"
+   },
+   {
+    "desde": 39.5,
+    "hasta": 39.5,
+    "texto": "a cualquier senal / de / WISE.ISH11 2025ALLRIGHTSRESERVED",
+    "zona": "centro"
+   },
+   {
+    "desde": 40.0,
+    "hasta": 40.0,
+    "texto": "a cualquier senal / de que esa conexion / WISE.ISH11 2025ALLRIGHTSRESERVED",
+    "zona": "centro"
+   },
+   {
+    "desde": 40.5,
+    "hasta": 40.5,
+    "texto": "se esta / WISE.ISH11 2025ALLRIGHTSRESERVED",
+    "zona": "centro"
+   },
+   {
+    "desde": 41.0,
+    "hasta": 41.0,
+    "texto": "se esta perdiendo / WISE.ISH11 2025ALLRIGHTSRESERVED",
+    "zona": "centro"
+   },
+   {
+    "desde": 41.5,
+    "hasta": 41.5,
+    "texto": "se esta perdiendo / incluso / WISE.ISH11 2025ALLRIGHTSRESERVED",
+    "zona": "centro"
+   },
+   {
+    "desde": 42.0,
+    "hasta": 42.0,
+    "texto": "no / WISE.ISH11 2025ALLRIGHTSRESERVED",
+    "zona": "centro"
+   },
+   {
+    "desde": 42.5,
+    "hasta": 42.5,
+    "texto": "no esverdad / WISE.ISH11 2025ALL RIGHTSRESERVED",
+    "zona": "centro"
+   },
+   {
+    "desde": 43.0,
+    "hasta": 43.0,
+    "texto": "Pero esta es / WISE.ISH11 2025ALL RIGHTSRESERVED",
+    "zona": "centro"
+   },
+   {
+    "desde": 43.5,
+    "hasta": 43.5,
+    "texto": "Pero esta esla / peor / WISE.ISH11 2025ALLRIGHTSRESERVED",
+    "zona": "centro"
+   },
+   {
+    "desde": 44.0,
+    "hasta": 44.0,
+    "texto": "La / WISE.ISH11 2025ALLRIGHTSRESERVED",
+    "zona": "centro"
+   },
+   {
+    "desde": 44.5,
+    "hasta": 44.5,
+    "texto": "La gente que / WISE.ISH11 2025ALLRIGHTSRESERVED",
+    "zona": "centro"
+   },
+   {
+    "desde": 45.0,
+    "hasta": 45.0,
+    "texto": "La gente que piensa / demasiado / WISE.ISH11 2025ALLRIGHTSRESERVED",
+    "zona": "centro"
+   },
+   {
+    "desde": 45.5,
+    "hasta": 45.5,
+    "texto": "La gente que piensa / demasiadono / WISE.ISH11 2025ALLRIGHTSRESERVED",
+    "zona": "centro"
+   },
+   {
+    "desde": 46.0,
+    "hasta": 46.0,
+    "texto": "solo analiza / WISE.ISH11 2025ALLRIGHTSRESERVED",
+    "zona": "centro"
+   },
+   {
+    "desde": 46.5,
+    "hasta": 46.5,
+    "texto": "solo analiza / tambien / WISE.ISH11 2025ALLRIGHTSRESERVED",
+    "zona": "centro"
+   },
+   {
+    "desde": 47.0,
+    "hasta": 47.0,
+    "texto": "solo analiza / tambien son muy / WISE.ISH11 2025ALLRIGHTSRESERVED",
+    "zona": "centro"
+   },
+   {
+    "desde": 47.5,
+    "hasta": 48.0,
+    "texto": "sensibles / WISE.ISH11 2025ALLRIGHTSRESERVED",
+    "zona": "centro"
+   },
+   {
+    "desde": 48.5,
+    "hasta": 48.5,
+    "texto": "sensibles / lo que significa / WISE.ISH11 2025ALLRIGHTSRESERVED",
+    "zona": "centro"
+   },
+   {
+    "desde": 49.0,
+    "hasta": 49.0,
+    "texto": "que / WISE.ISH11 2025ALLRIGHTSRESERVED",
+    "zona": "centro"
+   },
+   {
+    "desde": 49.5,
+    "hasta": 49.5,
+    "texto": "que cada pequeno / WISE.ISH11 2025ALLRIGHTSRESERVED",
+    "zona": "centro"
+   },
+   {
+    "desde": 50.0,
+    "hasta": 50.0,
+    "texto": "que cada pequeno / cambio / WISE.ISH11 2025ALLRIGHTSRESERVED",
+    "zona": "centro"
+   },
+   {
+    "desde": 50.5,
+    "hasta": 50.5,
+    "texto": "quecada pequeno / cambiono / WISE.ISH11 2025ALLRIGHTSRESERVED",
+    "zona": "centro"
+   },
+   {
+    "desde": 51.0,
+    "hasta": 51.5,
+    "texto": "lo registran / WISE.ISH11 2025ALLRIGHTSRESERVED",
+    "zona": "centro"
+   },
+   {
+    "desde": 52.0,
+    "hasta": 52.0,
+    "texto": "lo registran / sinoque / WISE.ISH11 2025ALLRIGHTSRESERVED",
+    "zona": "centro"
+   },
+   {
+    "desde": 52.5,
+    "hasta": 52.5,
+    "texto": "lo registran / sino quelosienten / WISE.ISH11 2025ALLRIGHTSRESERVED",
+    "zona": "centro"
+   },
+   {
+    "desde": 53.0,
+    "hasta": 53.0,
+    "texto": "Un suspiro / WISE.ISH11 2025ALLRIGHTSRESERVED",
+    "zona": "centro"
+   },
+   {
+    "desde": 53.5,
+    "hasta": 53.5,
+    "texto": "Unsuspiro / WISE.ISH11 2025ALLRIGHTSRESERVED",
+    "zona": "centro"
+   },
+   {
+    "desde": 54.0,
+    "hasta": 54.0,
+    "texto": "Un suspiro / una / WISE.ISH11 2025ALLRIGHTSRESERVED",
+    "zona": "centro"
+   },
+   {
+    "desde": 54.5,
+    "hasta": 54.5,
+    "texto": "Un suspiro / unapausa / WISE.ISH11 2025ALLRIGHTSRESERVED",
+    "zona": "centro"
+   },
+   {
+    "desde": 55.0,
+    "hasta": 55.0,
+    "texto": "Unsuspiro / unapausao / WISE.ISH11 2025ALLRIGHTSRESERVED",
+    "zona": "centro"
+   },
+   {
+    "desde": 55.5,
+    "hasta": 55.5,
+    "texto": "respuesta / WISE.ISH11 2025ALLRIGHTSRESERVED",
+    "zona": "centro"
+   },
+   {
+    "desde": 56.0,
+    "hasta": 56.0,
+    "texto": "respuesta tardia / WISE.ISH11 2025ALLRIGHTSRESERVED",
+    "zona": "centro"
+   },
+   {
+    "desde": 56.5,
+    "hasta": 56.5,
+    "texto": "respuesta tardia / puede / WISE.ISH11 2025ALLRIGHTSRESERVED",
+    "zona": "centro"
+   },
+   {
+    "desde": 57.0,
+    "hasta": 57.0,
+    "texto": "respuesta tardia / puede recorrerles / WISE.ISH11 2025ALLRIGHTSRESERVED",
+    "zona": "centro"
+   },
+   {
+    "desde": 57.5,
+    "hasta": 57.5,
+    "texto": "todo / WISE.ISH11 2025ALLRIGHTSRESERVED",
+    "zona": "centro"
+   },
+   {
+    "desde": 58.0,
+    "hasta": 58.0,
+    "texto": "todoel cuerpo / WISE.ISH11 2025ALLRIGHTSRESERVED",
+    "zona": "centro"
+   },
+   {
+    "desde": 58.5,
+    "hasta": 58.5,
+    "texto": "todoel cuerpo / como si / WISE.ISH11 2025ALLRIGHTSRESERVED",
+    "zona": "centro"
+   },
+   {
+    "desde": 59.0,
+    "hasta": 59.5,
+    "texto": "la confirmacion / WISE.ISH11 2025ALLRIGHTSRESERVED",
+    "zona": "centro"
+   },
+   {
+    "desde": 60.0,
+    "hasta": 60.0,
+    "texto": "la confirmacion / del rechazo / WISE.ISH11 2025ALLRIGHTSRESERVED",
+    "zona": "centro"
+   },
+   {
+    "desde": 60.5,
+    "hasta": 60.5,
+    "texto": "Se siente / WISE.ISH11 2025ALLRIGHTSRESERVED",
+    "zona": "centro"
+   },
+   {
+    "desde": 61.0,
+    "hasta": 61.0,
+    "texto": "Se siente casi / WISE.ISH11 2025ALLRIGHTSRESERVED",
+    "zona": "centro"
+   },
+   {
+    "desde": 61.5,
+    "hasta": 61.5,
+    "texto": "Se siente casi / como / WISE.ISH11 2025ALLRIGHTSRESERVED",
+    "zona": "centro"
+   },
+   {
+    "desde": 62.0,
+    "hasta": 62.0,
+    "texto": "Se siente casi / como estar atrapado / WISE.ISH11 2025ALLRIGHTSRESERVED",
+    "zona": "centro"
+   },
+   {
+    "desde": 62.5,
+    "hasta": 62.5,
+    "texto": "en una / WISE.ISH11 2025 RIGHTSRESERVED",
+    "zona": "centro"
+   },
+   {
+    "desde": 63.0,
+    "hasta": 63.0,
+    "texto": "enuna tormenta / WISE.ISH11 RIGL JRESERVED",
+    "zona": "centro"
+   },
+   {
+    "desde": 63.5,
+    "hasta": 63.5,
+    "texto": "en una tormenta / quenadie mas / WISE.ISH11 -5 ALL RIGHTS RESERVED",
+    "zona": "centro"
+   },
+   {
+    "desde": 64.0,
+    "hasta": 64.0,
+    "texto": "puedever / WISE.ISH11 2025 ESERVED",
+    "zona": "centro"
+   },
+   {
+    "desde": 64.5,
+    "hasta": 64.5,
+    "texto": "puede ver / WISE.ISH11 202F JRESERVED",
+    "zona": "centro"
+   }
+  ],
+  "primer_texto_s": 0.0,
+  "texto_gancho": "WISE.ISH11 2025 ALLRIGHTS RESERVED | Segun / WISE.ISH11 2025ALLRIGHTSRESERVED | Segun la psicologia / WISE.ISH11 2025ALLRIGHTSRESERVED | Segun la psicologia / elmayor / WISE.ISH11 2025ALLRIGHTSRESERVED | para / WISE.ISH11 2025ALLRIGHTSRESERVED",
+  "palabras_texto_gancho": 21,
+  "pct_tiempo_con_texto": 100,
+  "habla": {
+   "hay_voz": true,
+   "primera_palabra_s": 0.05,
+   "palabras": 192,
+   "palabras_por_seg": 2.95,
+   "palabras_por_seg_hablando": 3.16,
+   "palabras_primeros_3s": 9,
+   "frase_primeros_3s": "Según la psicología, el mayor reto para la gente"
+  },
+  "volumen": {
+   "integrado_lufs": -29.9,
+   "por_segundo": [
+    -58.0,
+    -30.2,
+    -30.1,
+    -31.6,
+    -31.7,
+    -30.5,
+    -30.3,
+    -30.5,
+    -29.8,
+    -30.6,
+    -31.6,
+    -30.8,
+    -31.3,
+    -29.9,
+    -29.5,
+    -30.6,
+    -31.7,
+    -30.4,
+    -30.7,
+    -30.1,
+    -30.7,
+    -30.7,
+    -29.1,
+    -30.6,
+    -30.8,
+    -32.1,
+    -30.0,
+    -30.7,
+    -30.6,
+    -28.4,
+    -29.8,
+    -29.4,
+    -29.2,
+    -28.9,
+    -28.5,
+    -29.5,
+    -28.1,
+    -29.2,
+    -30.5,
+    -30.5,
+    -30.8,
+    -28.7,
+    -29.9,
+    -29.3,
+    -31.1,
+    -30.5,
+    -30.9,
+    -29.9,
+    -29.4,
+    -29.6,
+    -27.7,
+    -29.5,
+    -27.6,
+    -30.4,
+    -30.8,
+    -30.4,
+    -30.8,
+    -31.4,
+    -30.6,
+    -29.9,
+    -33.0,
+    -31.4,
+    -31.6,
+    -30.5,
+    -29.9,
+    -28.7
+   ],
+   "silencios": []
+  }
+ },
+ "m": {
+  "vistas": 14200000,
+  "likes": 1600000,
+  "coment": 9416,
+  "compart": 164500,
+  "guard": 305299
+ },
+ "audio": {
+  "url": "https://vm.tiktok.com/YG7YvMjRf/",
+  "idioma": "es",
+  "modelo": "small",
+  "texto": "Según la psicología, el mayor reto para la gente que piensa demasiado es que cuando se apegan profundamente a alguien, todo su estado de ánimo depende de cómo esa persona les responde. Son tan perceptivos a las emociones de los demás que pueden notar el cambio más sutil en el comportamiento de alguien. Esto suele estar relacionado con la sensibilidad al rechazo, un miedo intenso a ser ignorados, descartados o malinterpretados, sobre todo por las personas que más les importan, es darle mil vueltas a una conversación de hace horas, analizando cada pausa, cada cambio de tono, no porque sean dramáticos, sino porque su cerebro ha aprendido a estar alerta a cualquier señal de que esa conexión se está perdiendo, incluso cuando no es verdad. Pero esta es la peor parte, la gente que piensa demasiado no solo analiza, también son muy sensibles, lo que significa que cada pequeño cambio no solo lo registra, sino que lo siente. Un suspiro, una pausa o una respuesta tardía puede recorrerles todo el cuerpo como si fuera la conformación del rechazo. Se siente casi como estar atrapado en una tormenta que nadie más puede ver.",
+  "segmentos": [
+   {
+    "inicio": 0.0,
+    "fin": 6.9,
+    "texto": "Según la psicología, el mayor reto para la gente que piensa demasiado es que cuando se apegan profundamente a alguien,"
+   },
+   {
+    "inicio": 7.1,
+    "fin": 10.9,
+    "texto": "todo su estado de ánimo depende de cómo esa persona les responde."
+   },
+   {
+    "inicio": 11.1,
+    "fin": 17.6,
+    "texto": "Son tan perceptivos a las emociones de los demás que pueden notar el cambio más sutil en el comportamiento de alguien."
+   },
+   {
+    "inicio": 18.0,
+    "fin": 25.7,
+    "texto": "Esto suele estar relacionado con la sensibilidad al rechazo, un miedo intenso a ser ignorados, descartados o malinterpretados,"
+   },
+   {
+    "inicio": 25.7,
+    "fin": 31.4,
+    "texto": "sobre todo por las personas que más les importan, es darle mil vueltas a una conversación de hace horas,"
+   },
+   {
+    "inicio": 31.6,
+    "fin": 35.6,
+    "texto": "analizando cada pausa, cada cambio de tono, no porque sean dramáticos,"
+   },
+   {
+    "inicio": 35.9,
+    "fin": 42.6,
+    "texto": "sino porque su cerebro ha aprendido a estar alerta a cualquier señal de que esa conexión se está perdiendo, incluso cuando no es verdad."
+   },
+   {
+    "inicio": 42.8,
+    "fin": 47.9,
+    "texto": "Pero esta es la peor parte, la gente que piensa demasiado no solo analiza, también son muy sensibles,"
+   },
+   {
+    "inicio": 47.9,
+    "fin": 52.8,
+    "texto": "lo que significa que cada pequeño cambio no solo lo registra, sino que lo siente."
+   },
+   {
+    "inicio": 53.0,
+    "fin": 60.4,
+    "texto": "Un suspiro, una pausa o una respuesta tardía puede recorrerles todo el cuerpo como si fuera la conformación del rechazo."
+   },
+   {
+    "inicio": 60.5,
+    "fin": 64.6,
+    "texto": "Se siente casi como estar atrapado en una tormenta que nadie más puede ver."
+   }
+  ],
+  "descripcion": "#quotes #psicologia #relaciones #encanto #signos  ",
+  "musica": "son original – 🌅🤍🫶🏻"
+ }
+}

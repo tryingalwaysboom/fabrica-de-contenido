@@ -1,0 +1,918 @@
+{
+ "id": "vmy54zvd70",
+ "url": "https://vm.tiktok.com/YG77wKDuE/",
+ "tiktok_id": "7619120159659281685",
+ "titulo": "¿Qué usaba la gente ANTES del primer Jabón? 🧼😳 #sabiasque #homosapienstv",
+ "cuenta": "@homosapienstv",
+ "duracion": 56.0,
+ "ancho": 1080,
+ "alto": 1920,
+ "frames": 187,
+ "paso": 0.3,
+ "hojas": [
+  {
+   "file": "hoja-01.jpg",
+   "desde": 0.0,
+   "hasta": 4.5
+  },
+  {
+   "file": "hoja-02.jpg",
+   "desde": 4.8,
+   "hasta": 9.3
+  },
+  {
+   "file": "hoja-03.jpg",
+   "desde": 9.6,
+   "hasta": 14.1
+  },
+  {
+   "file": "hoja-04.jpg",
+   "desde": 14.4,
+   "hasta": 18.9
+  },
+  {
+   "file": "hoja-05.jpg",
+   "desde": 19.2,
+   "hasta": 23.7
+  },
+  {
+   "file": "hoja-06.jpg",
+   "desde": 24.0,
+   "hasta": 28.5
+  },
+  {
+   "file": "hoja-07.jpg",
+   "desde": 28.8,
+   "hasta": 33.3
+  },
+  {
+   "file": "hoja-08.jpg",
+   "desde": 33.6,
+   "hasta": 38.1
+  },
+  {
+   "file": "hoja-09.jpg",
+   "desde": 38.4,
+   "hasta": 42.9
+  },
+  {
+   "file": "hoja-10.jpg",
+   "desde": 43.2,
+   "hasta": 47.7
+  },
+  {
+   "file": "hoja-11.jpg",
+   "desde": 48.0,
+   "hasta": 52.5
+  },
+  {
+   "file": "hoja-12.jpg",
+   "desde": 52.8,
+   "hasta": 55.8
+  }
+ ],
+ "portada": "portada.jpg",
+ "medidas": {
+  "cortes": [
+   0.57,
+   1.1,
+   1.77,
+   2.27,
+   4.6,
+   5.24,
+   9.21,
+   10.44,
+   17.02,
+   18.49,
+   21.79,
+   23.56,
+   25.96,
+   27.93,
+   28.93,
+   31.63,
+   34.83,
+   40.24,
+   42.01,
+   45.01,
+   47.21,
+   49.25,
+   52.39,
+   55.32
+  ],
+  "n_cortes": 24,
+  "primer_corte_s": 0.57,
+  "cortes_por_10s": 4.29,
+  "plano_medio_s": 2.24,
+  "plano_mas_largo_s": 6.58,
+  "texto_pantalla": [
+   {
+    "desde": 0.0,
+    "hasta": 0.0,
+    "texto": "se limpiaba",
+    "zona": "abajo"
+   },
+   {
+    "desde": 0.5,
+    "hasta": 0.5,
+    "texto": "la gente",
+    "zona": "abajo"
+   },
+   {
+    "desde": 1.0,
+    "hasta": 1.0,
+    "texto": "antes del",
+    "zona": "abajo"
+   },
+   {
+    "desde": 1.5,
+    "hasta": 1.5,
+    "texto": "primer",
+    "zona": "abajo"
+   },
+   {
+    "desde": 2.0,
+    "hasta": 2.0,
+    "texto": "jabon?",
+    "zona": "abajo"
+   },
+   {
+    "desde": 2.5,
+    "hasta": 3.0,
+    "texto": "SAPIENS / prehistoricos",
+    "zona": "centro"
+   },
+   {
+    "desde": 3.5,
+    "hasta": 3.5,
+    "texto": "SAPIENS / banarse",
+    "zona": "centro"
+   },
+   {
+    "desde": 4.0,
+    "hasta": 4.0,
+    "texto": "SAPIENS / significaba",
+    "zona": "centro"
+   },
+   {
+    "desde": 4.5,
+    "hasta": 4.5,
+    "texto": "SAPIENS / morir",
+    "zona": "centro"
+   },
+   {
+    "desde": 5.0,
+    "hasta": 5.5,
+    "texto": "SAPIENS / hipotermia",
+    "zona": "centro"
+   },
+   {
+    "desde": 6.0,
+    "hasta": 6.0,
+    "texto": "Laspersonas",
+    "zona": "abajo"
+   },
+   {
+    "desde": 6.5,
+    "hasta": 6.5,
+    "texto": "cubrian",
+    "zona": "abajo"
+   },
+   {
+    "desde": 7.0,
+    "hasta": 7.0,
+    "texto": "sus cuerpos",
+    "zona": "abajo"
+   },
+   {
+    "desde": 7.5,
+    "hasta": 7.5,
+    "texto": "gruesa",
+    "zona": "abajo"
+   },
+   {
+    "desde": 8.0,
+    "hasta": 8.0,
+    "texto": "animal",
+    "zona": "abajo"
+   },
+   {
+    "desde": 8.5,
+    "hasta": 8.5,
+    "texto": "SP / ymugre",
+    "zona": "centro"
+   },
+   {
+    "desde": 9.0,
+    "hasta": 9.0,
+    "texto": "para",
+    "zona": "abajo"
+   },
+   {
+    "desde": 9.5,
+    "hasta": 9.5,
+    "texto": "SAPIENS / protegerse",
+    "zona": "centro"
+   },
+   {
+    "desde": 10.0,
+    "hasta": 10.0,
+    "texto": "SAPIENS / del frio",
+    "zona": "centro"
+   },
+   {
+    "desde": 10.5,
+    "hasta": 10.5,
+    "texto": "SAPIENS / Enelantiguo",
+    "zona": "centro"
+   },
+   {
+    "desde": 11.0,
+    "hasta": 11.0,
+    "texto": "SAPIENS / Egipto",
+    "zona": "centro"
+   },
+   {
+    "desde": 11.5,
+    "hasta": 11.5,
+    "texto": "SAPIENS / los ricos",
+    "zona": "centro"
+   },
+   {
+    "desde": 12.0,
+    "hasta": 12.0,
+    "texto": "SAPIENS / frotaban",
+    "zona": "centro"
+   },
+   {
+    "desde": 12.5,
+    "hasta": 13.0,
+    "texto": "SAPIENS / con arcilla",
+    "zona": "centro"
+   },
+   {
+    "desde": 13.5,
+    "hasta": 13.5,
+    "texto": "SAPIENS / arena",
+    "zona": "centro"
+   },
+   {
+    "desde": 14.0,
+    "hasta": 14.0,
+    "texto": "SAPIENS / ygrasa",
+    "zona": "centro"
+   },
+   {
+    "desde": 14.5,
+    "hasta": 14.5,
+    "texto": "Luego",
+    "zona": "abajo"
+   },
+   {
+    "desde": 15.0,
+    "hasta": 15.0,
+    "texto": "NS / aceites",
+    "zona": "centro"
+   },
+   {
+    "desde": 15.5,
+    "hasta": 15.5,
+    "texto": "PIENSO / aromaticos",
+    "zona": "centro"
+   },
+   {
+    "desde": 16.0,
+    "hasta": 16.0,
+    "texto": "ENSO / estabas limpio",
+    "zona": "centro"
+   },
+   {
+    "desde": 16.5,
+    "hasta": 16.5,
+    "texto": "estabas limpio",
+    "zona": "abajo"
+   },
+   {
+    "desde": 17.0,
+    "hasta": 17.0,
+    "texto": "pero olias",
+    "zona": "abajo"
+   },
+   {
+    "desde": 17.5,
+    "hasta": 17.5,
+    "texto": "PENS / ligeramente",
+    "zona": "centro"
+   },
+   {
+    "desde": 18.0,
+    "hasta": 18.0,
+    "texto": "SARENS / bien",
+    "zona": "centro"
+   },
+   {
+    "desde": 18.5,
+    "hasta": 18.5,
+    "texto": "Losromanos",
+    "zona": "abajo"
+   },
+   {
+    "desde": 19.0,
+    "hasta": 19.0,
+    "texto": "uegesnou",
+    "zona": "abajo"
+   },
+   {
+    "desde": 19.5,
+    "hasta": 19.5,
+    "texto": "jabon",
+    "zona": "abajo"
+   },
+   {
+    "desde": 20.0,
+    "hasta": 20.0,
+    "texto": "Cubrian",
+    "zona": "abajo"
+   },
+   {
+    "desde": 20.5,
+    "hasta": 20.5,
+    "texto": "con",
+    "zona": "abajo"
+   },
+   {
+    "desde": 21.0,
+    "hasta": 21.0,
+    "texto": "aceite de",
+    "zona": "abajo"
+   },
+   {
+    "desde": 21.5,
+    "hasta": 21.5,
+    "texto": "obani",
+    "zona": "abajo"
+   },
+   {
+    "desde": 22.0,
+    "hasta": 22.0,
+    "texto": "raspaba",
+    "zona": "abajo"
+   },
+   {
+    "desde": 22.5,
+    "hasta": 22.5,
+    "texto": "aceite",
+    "zona": "abajo"
+   },
+   {
+    "desde": 23.0,
+    "hasta": 23.0,
+    "texto": "SAL",
+    "zona": "arriba"
+   },
+   {
+    "desde": 23.5,
+    "hasta": 23.5,
+    "texto": "SAPIENS / lasuciedad",
+    "zona": "centro"
+   },
+   {
+    "desde": 24.0,
+    "hasta": 24.0,
+    "texto": "SAPIENS / usandouna",
+    "zona": "centro"
+   },
+   {
+    "desde": 24.5,
+    "hasta": 24.5,
+    "texto": "SAPIENS / metalica",
+    "zona": "centro"
+   },
+   {
+    "desde": 25.0,
+    "hasta": 25.0,
+    "texto": "SAPIENS / llamada",
+    "zona": "centro"
+   },
+   {
+    "desde": 25.5,
+    "hasta": 25.5,
+    "texto": "SAPIENS / estrigill",
+    "zona": "centro"
+   },
+   {
+    "desde": 26.0,
+    "hasta": 26.0,
+    "texto": "SAPIENS / Ellos",
+    "zona": "centro"
+   },
+   {
+    "desde": 26.5,
+    "hasta": 26.5,
+    "texto": "SAPIENS / a eso",
+    "zona": "centro"
+   },
+   {
+    "desde": 27.0,
+    "hasta": 27.0,
+    "texto": "APIENS / \"banarse",
+    "zona": "centro"
+   },
+   {
+    "desde": 27.5,
+    "hasta": 27.5,
+    "texto": "PIENS / \"banarse",
+    "zona": "centro"
+   },
+   {
+    "desde": 28.0,
+    "hasta": 28.0,
+    "texto": "Enlaeuropa",
+    "zona": "abajo"
+   },
+   {
+    "desde": 28.5,
+    "hasta": 28.5,
+    "texto": "medieval",
+    "zona": "abajo"
+   },
+   {
+    "desde": 29.0,
+    "hasta": 29.0,
+    "texto": "Banarse",
+    "zona": "abajo"
+   },
+   {
+    "desde": 29.5,
+    "hasta": 29.5,
+    "texto": "SAPIENS / era",
+    "zona": "centro"
+   },
+   {
+    "desde": 30.0,
+    "hasta": 30.0,
+    "texto": "SAPIENS / considerado",
+    "zona": "centro"
+   },
+   {
+    "desde": 30.5,
+    "hasta": 30.5,
+    "texto": "SAPIENS / medicamente",
+    "zona": "centro"
+   },
+   {
+    "desde": 31.0,
+    "hasta": 31.0,
+    "texto": "SAPIENS / peligroso",
+    "zona": "centro"
+   },
+   {
+    "desde": 31.5,
+    "hasta": 31.5,
+    "texto": "SAPIENS / Creian que",
+    "zona": "centro"
+   },
+   {
+    "desde": 32.0,
+    "hasta": 32.0,
+    "texto": "SAPIENS / elagua",
+    "zona": "centro"
+   },
+   {
+    "desde": 32.5,
+    "hasta": 32.5,
+    "texto": "SAPIENS / los poros",
+    "zona": "centro"
+   },
+   {
+    "desde": 33.0,
+    "hasta": 33.0,
+    "texto": "SAPIE / permitiendo",
+    "zona": "centro"
+   },
+   {
+    "desde": 33.5,
+    "hasta": 33.5,
+    "texto": "SAPIENS / entrar",
+    "zona": "centro"
+   },
+   {
+    "desde": 34.0,
+    "hasta": 34.5,
+    "texto": "SAPIENS / alapeste",
+    "zona": "centro"
+   },
+   {
+    "desde": 35.0,
+    "hasta": 35.0,
+    "texto": "La aristocracia",
+    "zona": "abajo"
+   },
+   {
+    "desde": 35.5,
+    "hasta": 35.5,
+    "texto": "decidio",
+    "zona": "abajo"
+   },
+   {
+    "desde": 36.0,
+    "hasta": 36.0,
+    "texto": "ocultar",
+    "zona": "abajo"
+   },
+   {
+    "desde": 36.5,
+    "hasta": 36.5,
+    "texto": "los malos",
+    "zona": "abajo"
+   },
+   {
+    "desde": 37.0,
+    "hasta": 37.0,
+    "texto": "olores",
+    "zona": "abajo"
+   },
+   {
+    "desde": 37.5,
+    "hasta": 38.0,
+    "texto": "Usaban fuertes",
+    "zona": "abajo"
+   },
+   {
+    "desde": 38.5,
+    "hasta": 38.5,
+    "texto": "perfumes",
+    "zona": "abajo"
+   },
+   {
+    "desde": 39.0,
+    "hasta": 39.0,
+    "texto": "ypolvos",
+    "zona": "abajo"
+   },
+   {
+    "desde": 39.5,
+    "hasta": 39.5,
+    "texto": "que",
+    "zona": "abajo"
+   },
+   {
+    "desde": 40.0,
+    "hasta": 40.0,
+    "texto": "SAPIENS / la peste",
+    "zona": "centro"
+   },
+   {
+    "desde": 40.5,
+    "hasta": 40.5,
+    "texto": "lapeste",
+    "zona": "abajo"
+   },
+   {
+    "desde": 41.0,
+    "hasta": 41.0,
+    "texto": "limpieza",
+    "zona": "abajo"
+   },
+   {
+    "desde": 41.5,
+    "hasta": 41.5,
+    "texto": "pura",
+    "zona": "abajo"
+   },
+   {
+    "desde": 42.0,
+    "hasta": 42.0,
+    "texto": "Elperfume",
+    "zona": "abajo"
+   },
+   {
+    "desde": 42.5,
+    "hasta": 42.5,
+    "texto": "no ayudaba",
+    "zona": "abajo"
+   },
+   {
+    "desde": 43.0,
+    "hasta": 43.0,
+    "texto": "nada",
+    "zona": "abajo"
+   },
+   {
+    "desde": 43.5,
+    "hasta": 43.5,
+    "texto": "Soloera",
+    "zona": "abajo"
+   },
+   {
+    "desde": 44.0,
+    "hasta": 44.0,
+    "texto": "competencia",
+    "zona": "abajo"
+   },
+   {
+    "desde": 44.5,
+    "hasta": 44.5,
+    "texto": "para ver",
+    "zona": "abajo"
+   },
+   {
+    "desde": 45.0,
+    "hasta": 45.0,
+    "texto": "quien olia",
+    "zona": "abajo"
+   },
+   {
+    "desde": 45.5,
+    "hasta": 45.5,
+    "texto": "menos",
+    "zona": "abajo"
+   },
+   {
+    "desde": 46.0,
+    "hasta": 46.0,
+    "texto": "a cadaver",
+    "zona": "abajo"
+   },
+   {
+    "desde": 46.5,
+    "hasta": 46.5,
+    "texto": "0600: / podrido",
+    "zona": "centro"
+   },
+   {
+    "desde": 47.0,
+    "hasta": 47.0,
+    "texto": "Hoy",
+    "zona": "abajo"
+   },
+   {
+    "desde": 47.5,
+    "hasta": 47.5,
+    "texto": "SARIEN / tienes",
+    "zona": "centro"
+   },
+   {
+    "desde": 48.0,
+    "hasta": 48.0,
+    "texto": "jabon",
+    "zona": "abajo"
+   },
+   {
+    "desde": 48.5,
+    "hasta": 48.5,
+    "texto": "Esponjas",
+    "zona": "abajo"
+   },
+   {
+    "desde": 49.0,
+    "hasta": 49.0,
+    "texto": "SAPIENS / exfoliantes SMLE",
+    "zona": "centro"
+   },
+   {
+    "desde": 49.5,
+    "hasta": 49.5,
+    "texto": "SAPIENS / exfoliantes",
+    "zona": "centro"
+   },
+   {
+    "desde": 50.0,
+    "hasta": 50.0,
+    "texto": "SAPIENS / ON / desodorante",
+    "zona": "centro"
+   },
+   {
+    "desde": 50.5,
+    "hasta": 51.0,
+    "texto": "SAPIENS / potente",
+    "zona": "centro"
+   },
+   {
+    "desde": 51.5,
+    "hasta": 51.5,
+    "texto": "SAPIENS / apesar",
+    "zona": "centro"
+   },
+   {
+    "desde": 52.0,
+    "hasta": 52.0,
+    "texto": "SAPIENS / deeso",
+    "zona": "centro"
+   },
+   {
+    "desde": 52.5,
+    "hasta": 52.5,
+    "texto": "ICUIDABO CONSUS / PERTENENCIAS! / y miles",
+    "zona": "centro"
+   },
+   {
+    "desde": 53.0,
+    "hasta": 53.0,
+    "texto": "PROXINA ESTACIOI CENTRAL / ICUIDADO CONSUS / PERTENENCIAS! / de anos de",
+    "zona": "centro"
+   },
+   {
+    "desde": 53.5,
+    "hasta": 53.5,
+    "texto": "PROXIHN ESTACION:CENTRAL / CUIDABOCONSUS / PERTENENCIAS! / humana",
+    "zona": "centro"
+   },
+   {
+    "desde": 54.0,
+    "hasta": 54.0,
+    "texto": "PROXIMA ESTACION:CENTRAL / CUIDABOCONSUS / PERTENENCIAS! / hay personas",
+    "zona": "centro"
+   },
+   {
+    "desde": 54.5,
+    "hasta": 54.5,
+    "texto": "PROXIMA ESTACION:CENTRAL / CUIDABO CON SUS / PERTENENCIAS! / que aun",
+    "zona": "centro"
+   },
+   {
+    "desde": 55.0,
+    "hasta": 55.0,
+    "texto": "PROXIMA ESTACION: CENTRAL / CUIDABO CONSUS / PERTENENCIAS! / saben que",
+    "zona": "centro"
+   },
+   {
+    "desde": 55.5,
+    "hasta": 55.5,
+    "texto": "PROXIMA ESTACION:CENTRAL / es un jabon",
+    "zona": "centro"
+   }
+  ],
+  "primer_texto_s": 0.0,
+  "texto_gancho": "se limpiaba | la gente | antes del | primer | jabon? | SAPIENS / prehistoricos",
+  "palabras_texto_gancho": 10,
+  "pct_tiempo_con_texto": 100,
+  "habla": {
+   "hay_voz": true,
+   "primera_palabra_s": 0.0,
+   "palabras": 178,
+   "palabras_por_seg": 3.18,
+   "palabras_por_seg_hablando": 3.47,
+   "palabras_primeros_3s": 12,
+   "frase_primeros_3s": "¿Cómo se limpiaba la gente antes del primer jabón? En tiempos prehistóricos,"
+  },
+  "volumen": {
+   "integrado_lufs": -22.3,
+   "por_segundo": [
+    -51.0,
+    -22.4,
+    -22.2,
+    -21.9,
+    -21.8,
+    -23.9,
+    -22.3,
+    -21.9,
+    -21.2,
+    -22.7,
+    -22.2,
+    -23.6,
+    -22.7,
+    -21.7,
+    -22.0,
+    -22.3,
+    -23.4,
+    -22.4,
+    -22.3,
+    -22.0,
+    -22.6,
+    -21.9,
+    -21.3,
+    -22.3,
+    -22.5,
+    -23.1,
+    -22.0,
+    -21.4,
+    -20.9,
+    -21.9,
+    -22.3,
+    -22.9,
+    -21.6,
+    -22.8,
+    -23.0,
+    -22.2,
+    -22.5,
+    -21.7,
+    -22.0,
+    -21.9,
+    -23.6,
+    -23.7,
+    -22.9,
+    -23.1,
+    -22.9,
+    -22.3,
+    -23.2,
+    -22.4,
+    -22.9,
+    -22.7,
+    -22.9,
+    -22.6,
+    -22.1,
+    -23.4,
+    -23.5,
+    -24.2
+   ],
+   "silencios": []
+  }
+ },
+ "m": {
+  "vistas": 19600000,
+  "likes": 1200000,
+  "coment": 1555,
+  "compart": 54800,
+  "guard": 71912
+ },
+ "audio": {
+  "url": "https://vm.tiktok.com/YG77wKDuE/",
+  "idioma": "es",
+  "modelo": "small",
+  "texto": "¿Cómo se limpiaba la gente antes del primer jabón? En tiempos prehistóricos, bañarse significaba morir por hipotérmia. Las personas cubrían sus cuerpos usando gruesa grasa animal y mugre para protegerse del frío. En el antiguo Egipto, los ricos frotaban su piel con arsilla, arena y grasa. Luego untaban aceites aromáticos, no estabas limpio, pero olías ligeramente bien. Los romanos no usaban jabón, cubrían sus cuerpos con aceite de oliva, luego raspaban ese aceite y toda la suciedad usando una cuchilla metálica llamada estrígil. Ellos llamaban a eso bañarse. En la Europa medieval, bañarse era considerado médicamente peligroso. Creían que el agua abría los poros permitiendo entrar a la peste. La aristocracia decidió solo ocultar los malos olores. Usaban fuertes perfumes y polvos, creyendo que esconder la peste era limpieza pura. El perfume no ayudaba nada, solo era una competencia para ver quién olía menos a cada ver podrido. Hoy tienes jabón, esponjas exfoliantes y desodorante potente, pero a pesar de eso y miles de años de higiene humana, hay personas que aún no saben que es un jabón.",
+  "segmentos": [
+   {
+    "inicio": 0.0,
+    "fin": 2.1,
+    "texto": "¿Cómo se limpiaba la gente antes del primer jabón?"
+   },
+   {
+    "inicio": 2.3,
+    "fin": 5.8,
+    "texto": "En tiempos prehistóricos, bañarse significaba morir por hipotérmia."
+   },
+   {
+    "inicio": 6.0,
+    "fin": 10.4,
+    "texto": "Las personas cubrían sus cuerpos usando gruesa grasa animal y mugre para protegerse del frío."
+   },
+   {
+    "inicio": 10.6,
+    "fin": 14.4,
+    "texto": "En el antiguo Egipto, los ricos frotaban su piel con arsilla, arena y grasa."
+   },
+   {
+    "inicio": 14.6,
+    "fin": 18.3,
+    "texto": "Luego untaban aceites aromáticos, no estabas limpio, pero olías ligeramente bien."
+   },
+   {
+    "inicio": 18.5,
+    "fin": 21.6,
+    "texto": "Los romanos no usaban jabón, cubrían sus cuerpos con aceite de oliva,"
+   },
+   {
+    "inicio": 21.9,
+    "fin": 26.0,
+    "texto": "luego raspaban ese aceite y toda la suciedad usando una cuchilla metálica llamada estrígil."
+   },
+   {
+    "inicio": 26.2,
+    "fin": 27.8,
+    "texto": "Ellos llamaban a eso bañarse."
+   },
+   {
+    "inicio": 27.8,
+    "fin": 31.7,
+    "texto": "En la Europa medieval, bañarse era considerado médicamente peligroso."
+   },
+   {
+    "inicio": 31.7,
+    "fin": 34.7,
+    "texto": "Creían que el agua abría los poros permitiendo entrar a la peste."
+   },
+   {
+    "inicio": 34.9,
+    "fin": 37.5,
+    "texto": "La aristocracia decidió solo ocultar los malos olores."
+   },
+   {
+    "inicio": 37.7,
+    "fin": 41.9,
+    "texto": "Usaban fuertes perfumes y polvos, creyendo que esconder la peste era limpieza pura."
+   },
+   {
+    "inicio": 42.1,
+    "fin": 47.1,
+    "texto": "El perfume no ayudaba nada, solo era una competencia para ver quién olía menos a cada ver podrido."
+   },
+   {
+    "inicio": 47.3,
+    "fin": 51.2,
+    "texto": "Hoy tienes jabón, esponjas exfoliantes y desodorante potente,"
+   },
+   {
+    "inicio": 51.5,
+    "fin": 54.0,
+    "texto": "pero a pesar de eso y miles de años de higiene humana,"
+   },
+   {
+    "inicio": 54.0,
+    "fin": 55.9,
+    "texto": "hay personas que aún no saben que es un jabón."
+   }
+  ],
+  "descripcion": "¿Qué usaba la gente ANTES del primer Jabón? 🧼😳 #sabiasque #homosapienstv ",
+  "musica": "original sound – homosapiens"
+ }
+}

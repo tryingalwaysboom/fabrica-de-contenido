@@ -1,0 +1,924 @@
+{
+ "id": "vmy5501wd26",
+ "url": "https://vm.tiktok.com/YG7YvMFFo/",
+ "tiktok_id": "7574563055724465416",
+ "titulo": "¿Qué animal te aplasta si te Abraza? 🫂🤔 #sabiasque #homosapienstv",
+ "cuenta": "@homosapienstv",
+ "duracion": 61.0,
+ "ancho": 1080,
+ "alto": 1920,
+ "frames": 204,
+ "paso": 0.3,
+ "hojas": [
+  {
+   "file": "hoja-01.jpg",
+   "desde": 0.0,
+   "hasta": 4.5
+  },
+  {
+   "file": "hoja-02.jpg",
+   "desde": 4.8,
+   "hasta": 9.3
+  },
+  {
+   "file": "hoja-03.jpg",
+   "desde": 9.6,
+   "hasta": 14.1
+  },
+  {
+   "file": "hoja-04.jpg",
+   "desde": 14.4,
+   "hasta": 18.9
+  },
+  {
+   "file": "hoja-05.jpg",
+   "desde": 19.2,
+   "hasta": 23.7
+  },
+  {
+   "file": "hoja-06.jpg",
+   "desde": 24.0,
+   "hasta": 28.5
+  },
+  {
+   "file": "hoja-07.jpg",
+   "desde": 28.8,
+   "hasta": 33.3
+  },
+  {
+   "file": "hoja-08.jpg",
+   "desde": 33.6,
+   "hasta": 38.1
+  },
+  {
+   "file": "hoja-09.jpg",
+   "desde": 38.4,
+   "hasta": 42.9
+  },
+  {
+   "file": "hoja-10.jpg",
+   "desde": 43.2,
+   "hasta": 47.7
+  },
+  {
+   "file": "hoja-11.jpg",
+   "desde": 48.0,
+   "hasta": 52.5
+  },
+  {
+   "file": "hoja-12.jpg",
+   "desde": 52.8,
+   "hasta": 57.3
+  },
+  {
+   "file": "hoja-13.jpg",
+   "desde": 57.6,
+   "hasta": 60.9
+  }
+ ],
+ "portada": "portada.jpg",
+ "medidas": {
+  "cortes": [
+   2.74,
+   15.05,
+   27.73,
+   36.24,
+   45.88,
+   58.22
+  ],
+  "n_cortes": 6,
+  "primer_corte_s": 2.74,
+  "cortes_por_10s": 0.98,
+  "plano_medio_s": 8.71,
+  "plano_mas_largo_s": 12.68,
+  "texto_pantalla": [
+   {
+    "desde": 0.0,
+    "hasta": 0.0,
+    "texto": "animal",
+    "zona": "abajo"
+   },
+   {
+    "desde": 0.5,
+    "hasta": 0.5,
+    "texto": "podria",
+    "zona": "abajo"
+   },
+   {
+    "desde": 1.0,
+    "hasta": 1.5,
+    "texto": "reventarte",
+    "zona": "abajo"
+   },
+   {
+    "desde": 2.0,
+    "hasta": 2.0,
+    "texto": "abrazarte?",
+    "zona": "abajo"
+   },
+   {
+    "desde": 2.5,
+    "hasta": 2.5,
+    "texto": "Un panda",
+    "zona": "abajo"
+   },
+   {
+    "desde": 3.0,
+    "hasta": 3.5,
+    "texto": "normal",
+    "zona": "abajo"
+   },
+   {
+    "desde": 4.0,
+    "hasta": 4.0,
+    "texto": "grande",
+    "zona": "abajo"
+   },
+   {
+    "desde": 4.5,
+    "hasta": 4.5,
+    "texto": "torpe",
+    "zona": "abajo"
+   },
+   {
+    "desde": 5.0,
+    "hasta": 5.0,
+    "texto": "Su abrazo",
+    "zona": "abajo"
+   },
+   {
+    "desde": 5.5,
+    "hasta": 6.0,
+    "texto": "hace dano",
+    "zona": "abajo"
+   },
+   {
+    "desde": 6.5,
+    "hasta": 6.5,
+    "texto": "Sentirias",
+    "zona": "abajo"
+   },
+   {
+    "desde": 7.0,
+    "hasta": 7.0,
+    "texto": "fuerte",
+    "zona": "abajo"
+   },
+   {
+    "desde": 7.5,
+    "hasta": 7.5,
+    "texto": "pero",
+    "zona": "abajo"
+   },
+   {
+    "desde": 8.0,
+    "hasta": 8.0,
+    "texto": "tus costillas",
+    "zona": "abajo"
+   },
+   {
+    "desde": 8.5,
+    "hasta": 8.5,
+    "texto": "resistirian",
+    "zona": "abajo"
+   },
+   {
+    "desde": 9.0,
+    "hasta": 9.0,
+    "texto": "sin",
+    "zona": "abajo"
+   },
+   {
+    "desde": 9.5,
+    "hasta": 9.5,
+    "texto": "problema",
+    "zona": "abajo"
+   },
+   {
+    "desde": 10.0,
+    "hasta": 10.5,
+    "texto": "Un chimpance",
+    "zona": "abajo"
+   },
+   {
+    "desde": 11.0,
+    "hasta": 11.0,
+    "texto": "si",
+    "zona": "abajo"
+   },
+   {
+    "desde": 11.5,
+    "hasta": 11.5,
+    "texto": "te abraza",
+    "zona": "abajo"
+   },
+   {
+    "desde": 12.0,
+    "hasta": 12.0,
+    "texto": "varias de",
+    "zona": "abajo"
+   },
+   {
+    "desde": 12.5,
+    "hasta": 12.5,
+    "texto": "costillas",
+    "zona": "abajo"
+   },
+   {
+    "desde": 13.0,
+    "hasta": 13.0,
+    "texto": "comenzarian",
+    "zona": "abajo"
+   },
+   {
+    "desde": 13.5,
+    "hasta": 13.5,
+    "texto": "doblarse",
+    "zona": "abajo"
+   },
+   {
+    "desde": 14.0,
+    "hasta": 14.0,
+    "texto": "hacia",
+    "zona": "abajo"
+   },
+   {
+    "desde": 14.5,
+    "hasta": 14.5,
+    "texto": "adentro",
+    "zona": "abajo"
+   },
+   {
+    "desde": 15.0,
+    "hasta": 15.0,
+    "texto": "generando",
+    "zona": "abajo"
+   },
+   {
+    "desde": 15.5,
+    "hasta": 15.5,
+    "texto": "un dolor",
+    "zona": "abajo"
+   },
+   {
+    "desde": 16.0,
+    "hasta": 16.0,
+    "texto": "punzante",
+    "zona": "abajo"
+   },
+   {
+    "desde": 17.0,
+    "hasta": 17.0,
+    "texto": "XX / dejandote",
+    "zona": "centro"
+   },
+   {
+    "desde": 17.5,
+    "hasta": 18.0,
+    "texto": "XX / sin aire",
+    "zona": "centro"
+   },
+   {
+    "desde": 18.5,
+    "hasta": 18.5,
+    "texto": "XX / orangutan",
+    "zona": "centro"
+   },
+   {
+    "desde": 19.0,
+    "hasta": 20.0,
+    "texto": "XX / Sorprendentemente",
+    "zona": "centro"
+   },
+   {
+    "desde": 20.5,
+    "hasta": 20.5,
+    "texto": "XX / musculoso",
+    "zona": "centro"
+   },
+   {
+    "desde": 21.0,
+    "hasta": 21.0,
+    "texto": "XX / Si te rodea",
+    "zona": "centro"
+   },
+   {
+    "desde": 21.5,
+    "hasta": 21.5,
+    "texto": "XX / los brazos",
+    "zona": "centro"
+   },
+   {
+    "desde": 22.0,
+    "hasta": 22.0,
+    "texto": "XX / la presi6n",
+    "zona": "centro"
+   },
+   {
+    "desde": 22.5,
+    "hasta": 22.5,
+    "texto": "XX / doblaria",
+    "zona": "centro"
+   },
+   {
+    "desde": 23.0,
+    "hasta": 23.0,
+    "texto": "XX / costillas",
+    "zona": "centro"
+   },
+   {
+    "desde": 23.5,
+    "hasta": 23.5,
+    "texto": "XX / hacia",
+    "zona": "centro"
+   },
+   {
+    "desde": 24.0,
+    "hasta": 24.0,
+    "texto": "XX / yte",
+    "zona": "centro"
+   },
+   {
+    "desde": 24.5,
+    "hasta": 24.5,
+    "texto": "XX / costaria",
+    "zona": "centro"
+   },
+   {
+    "desde": 25.0,
+    "hasta": 25.0,
+    "texto": "XX / respirar",
+    "zona": "centro"
+   },
+   {
+    "desde": 25.5,
+    "hasta": 25.5,
+    "texto": "XX / Dolor",
+    "zona": "centro"
+   },
+   {
+    "desde": 26.0,
+    "hasta": 26.0,
+    "texto": "XX / extremo",
+    "zona": "centro"
+   },
+   {
+    "desde": 26.5,
+    "hasta": 26.5,
+    "texto": "XX / pero no",
+    "zona": "centro"
+   },
+   {
+    "desde": 27.0,
+    "hasta": 27.0,
+    "texto": "XXX / mortal",
+    "zona": "centro"
+   },
+   {
+    "desde": 27.5,
+    "hasta": 28.0,
+    "texto": "XXX / Un gorila",
+    "zona": "centro"
+   },
+   {
+    "desde": 28.5,
+    "hasta": 28.5,
+    "texto": "XXX / Un abrazo",
+    "zona": "centro"
+   },
+   {
+    "desde": 29.0,
+    "hasta": 29.0,
+    "texto": "XXX / suyo",
+    "zona": "centro"
+   },
+   {
+    "desde": 29.5,
+    "hasta": 29.5,
+    "texto": "XXX / colapsaria",
+    "zona": "centro"
+   },
+   {
+    "desde": 30.0,
+    "hasta": 30.0,
+    "texto": "XXX / tu pecho",
+    "zona": "centro"
+   },
+   {
+    "desde": 30.5,
+    "hasta": 30.5,
+    "texto": "XXX / una lata",
+    "zona": "centro"
+   },
+   {
+    "desde": 31.0,
+    "hasta": 31.5,
+    "texto": "XXX / fracturando",
+    "zona": "centro"
+   },
+   {
+    "desde": 32.0,
+    "hasta": 32.0,
+    "texto": "XXX / parte de",
+    "zona": "centro"
+   },
+   {
+    "desde": 32.5,
+    "hasta": 33.0,
+    "texto": "XXX / las costillas",
+    "zona": "centro"
+   },
+   {
+    "desde": 33.5,
+    "hasta": 33.5,
+    "texto": "XXX / anb",
+    "zona": "centro"
+   },
+   {
+    "desde": 34.0,
+    "hasta": 34.0,
+    "texto": "XXX / tus pulmones",
+    "zona": "centro"
+   },
+   {
+    "desde": 34.5,
+    "hasta": 34.5,
+    "texto": "XXX / comprima",
+    "zona": "centro"
+   },
+   {
+    "desde": 35.0,
+    "hasta": 35.0,
+    "texto": "XXXV / Violentamente",
+    "zona": "centro"
+   },
+   {
+    "desde": 35.5,
+    "hasta": 35.5,
+    "texto": "XXXV / Vlolentamente",
+    "zona": "centro"
+   },
+   {
+    "desde": 36.0,
+    "hasta": 36.0,
+    "texto": "AXXX / Un oso",
+    "zona": "centro"
+   },
+   {
+    "desde": 36.5,
+    "hasta": 36.5,
+    "texto": "PXXX / negro",
+    "zona": "centro"
+   },
+   {
+    "desde": 37.0,
+    "hasta": 37.0,
+    "texto": "XXX / La",
+    "zona": "centro"
+   },
+   {
+    "desde": 37.5,
+    "hasta": 37.5,
+    "texto": "AXXX / aplastaria",
+    "zona": "centro"
+   },
+   {
+    "desde": 38.0,
+    "hasta": 38.0,
+    "texto": "XXX / aplastaria",
+    "zona": "centro"
+   },
+   {
+    "desde": 38.5,
+    "hasta": 38.5,
+    "texto": "XXX / costillas",
+    "zona": "centro"
+   },
+   {
+    "desde": 39.0,
+    "hasta": 39.0,
+    "texto": "XXXJ / tus organos",
+    "zona": "centro"
+   },
+   {
+    "desde": 39.5,
+    "hasta": 39.5,
+    "texto": "AXXX / tus organos",
+    "zona": "centro"
+   },
+   {
+    "desde": 40.0,
+    "hasta": 40.0,
+    "texto": "XX / perforando",
+    "zona": "centro"
+   },
+   {
+    "desde": 40.5,
+    "hasta": 40.5,
+    "texto": "XX / pulmones",
+    "zona": "centro"
+   },
+   {
+    "desde": 41.0,
+    "hasta": 41.0,
+    "texto": "XXX / posiblemente",
+    "zona": "centro"
+   },
+   {
+    "desde": 41.5,
+    "hasta": 41.5,
+    "texto": "XXXJA / corazon",
+    "zona": "centro"
+   },
+   {
+    "desde": 42.0,
+    "hasta": 42.0,
+    "texto": "XXXAL / corazon",
+    "zona": "centro"
+   },
+   {
+    "desde": 42.5,
+    "hasta": 42.5,
+    "texto": "quieres",
+    "zona": "abajo"
+   },
+   {
+    "desde": 43.0,
+    "hasta": 43.0,
+    "texto": "aprendiendo",
+    "zona": "abajo"
+   },
+   {
+    "desde": 43.5,
+    "hasta": 44.0,
+    "texto": "estos videos",
+    "zona": "abajo"
+   },
+   {
+    "desde": 44.5,
+    "hasta": 44.5,
+    "texto": "olvides",
+    "zona": "abajo"
+   },
+   {
+    "desde": 45.0,
+    "hasta": 45.5,
+    "texto": "seguirnos",
+    "zona": "abajo"
+   },
+   {
+    "desde": 46.0,
+    "hasta": 46.0,
+    "texto": "XXXJU / el maximo",
+    "zona": "centro"
+   },
+   {
+    "desde": 46.5,
+    "hasta": 46.5,
+    "texto": "AAXXX / destructor",
+    "zona": "centro"
+   },
+   {
+    "desde": 47.0,
+    "hasta": 47.0,
+    "texto": "LAXXX / destructor",
+    "zona": "centro"
+   },
+   {
+    "desde": 47.5,
+    "hasta": 47.5,
+    "texto": "AAXXX / Eloso",
+    "zona": "centro"
+   },
+   {
+    "desde": 48.0,
+    "hasta": 48.0,
+    "texto": "XXXQN / grizzly",
+    "zona": "centro"
+   },
+   {
+    "desde": 48.5,
+    "hasta": 48.5,
+    "texto": "XXXQL / cierra",
+    "zona": "centro"
+   },
+   {
+    "desde": 49.0,
+    "hasta": 49.0,
+    "texto": "XXXJU / sus patas",
+    "zona": "centro"
+   },
+   {
+    "desde": 49.5,
+    "hasta": 49.5,
+    "texto": "XXXJU / alrededor de ti",
+    "zona": "centro"
+   },
+   {
+    "desde": 50.0,
+    "hasta": 50.0,
+    "texto": "XXXIJ / alrededor de ti",
+    "zona": "centro"
+   },
+   {
+    "desde": 50.5,
+    "hasta": 50.5,
+    "texto": "XXXJU / y aprieta",
+    "zona": "centro"
+   },
+   {
+    "desde": 51.0,
+    "hasta": 51.0,
+    "texto": "XXXIV / cientos de",
+    "zona": "centro"
+   },
+   {
+    "desde": 51.5,
+    "hasta": 51.5,
+    "texto": "XXXJL / kilos",
+    "zona": "centro"
+   },
+   {
+    "desde": 52.0,
+    "hasta": 52.0,
+    "texto": "XXXJJ / Tu caja toracica",
+    "zona": "centro"
+   },
+   {
+    "desde": 52.5,
+    "hasta": 52.5,
+    "texto": "AAXXX / Tu caja toracica",
+    "zona": "centro"
+   },
+   {
+    "desde": 53.0,
+    "hasta": 53.5,
+    "texto": "APXXX / revienta",
+    "zona": "centro"
+   },
+   {
+    "desde": 54.0,
+    "hasta": 54.0,
+    "texto": "AAXXX / en segundos",
+    "zona": "centro"
+   },
+   {
+    "desde": 54.5,
+    "hasta": 54.5,
+    "texto": "LAXXX / tus pulmones",
+    "zona": "centro"
+   },
+   {
+    "desde": 55.0,
+    "hasta": 55.0,
+    "texto": "XXXQJ / tus pulmones",
+    "zona": "centro"
+   },
+   {
+    "desde": 55.5,
+    "hasta": 55.5,
+    "texto": "AAXXX / colapsan",
+    "zona": "centro"
+   },
+   {
+    "desde": 56.0,
+    "hasta": 56.0,
+    "texto": "XXXJQ / tu columna",
+    "zona": "centro"
+   },
+   {
+    "desde": 56.5,
+    "hasta": 56.5,
+    "texto": "XXXIV / se parte",
+    "zona": "centro"
+   },
+   {
+    "desde": 57.0,
+    "hasta": 57.0,
+    "texto": "EAXXX / yla",
+    "zona": "centro"
+   },
+   {
+    "desde": 57.5,
+    "hasta": 57.5,
+    "texto": "FAAXXX / interna",
+    "zona": "centro"
+   },
+   {
+    "desde": 58.0,
+    "hasta": 58.0,
+    "texto": "ALPXXX / haria",
+    "zona": "centro"
+   },
+   {
+    "desde": 58.5,
+    "hasta": 58.5,
+    "texto": "AAPXXX / tus organos",
+    "zona": "centro"
+   },
+   {
+    "desde": 59.0,
+    "hasta": 59.0,
+    "texto": "AAPXXX / destruyan",
+    "zona": "centro"
+   },
+   {
+    "desde": 59.5,
+    "hasta": 59.5,
+    "texto": "AAPXXX / completo",
+    "zona": "centro"
+   },
+   {
+    "desde": 60.0,
+    "hasta": 60.0,
+    "texto": "ALPXXX / dentro",
+    "zona": "centro"
+   },
+   {
+    "desde": 60.5,
+    "hasta": 60.5,
+    "texto": "AAAXXX / cuerpo",
+    "zona": "centro"
+   },
+   {
+    "desde": 61.0,
+    "hasta": 61.0,
+    "texto": "ALPXXX",
+    "zona": "arriba"
+   }
+  ],
+  "primer_texto_s": 0.0,
+  "texto_gancho": "animal | podria | reventarte | abrazarte? | Un panda",
+  "palabras_texto_gancho": 6,
+  "pct_tiempo_con_texto": 100,
+  "habla": {
+   "hay_voz": true,
+   "primera_palabra_s": 0.0,
+   "palabras": 176,
+   "palabras_por_seg": 2.89,
+   "palabras_por_seg_hablando": 3.16,
+   "palabras_primeros_3s": 8,
+   "frase_primeros_3s": "¿Qué animal podría reventarte al abrazarte? Un panda"
+  },
+  "volumen": {
+   "integrado_lufs": -20.7,
+   "por_segundo": [
+    -48.5,
+    -19.7,
+    -22.3,
+    -20.0,
+    -20.9,
+    -19.7,
+    -19.9,
+    -20.1,
+    -21.3,
+    -19.9,
+    -20.7,
+    -19.6,
+    -20.0,
+    -19.4,
+    -20.0,
+    -19.3,
+    -19.6,
+    -19.6,
+    -20.4,
+    -22.1,
+    -21.4,
+    -21.0,
+    -21.2,
+    -22.1,
+    -22.1,
+    -22.2,
+    -19.8,
+    -21.0,
+    -20.3,
+    -21.8,
+    -22.7,
+    -21.0,
+    -22.0,
+    -23.1,
+    -23.1,
+    -22.2,
+    -22.0,
+    -21.7,
+    -23.6,
+    -22.4,
+    -21.2,
+    -21.4,
+    -21.7,
+    -21.1,
+    -20.3,
+    -20.6,
+    -19.8,
+    -20.3,
+    -19.7,
+    -19.6,
+    -20.8,
+    -22.1,
+    -22.0,
+    -20.8,
+    -20.3,
+    -20.5,
+    -20.6,
+    -20.3,
+    -20.6,
+    -22.8,
+    -22.7,
+    -22.9
+   ],
+   "silencios": []
+  }
+ },
+ "m": {
+  "vistas": 17600000,
+  "likes": 935600,
+  "coment": 2198,
+  "compart": 54000,
+  "guard": 48527
+ },
+ "audio": {
+  "url": "https://vm.tiktok.com/YG7YvMFFo/",
+  "idioma": "es",
+  "modelo": "small",
+  "texto": "¿Qué animal podría reventarte al abrazarte? Un panda normal, grande pero torpe. Su abrazo no hace daño, sentirías presión fuerte pero tus costillas resistirían sin problema. Un chimpancé. Si te abraza, varias de tus costillas comenzarían a doblarse hacia adentro, generando un dolor pulsante y dejándote sin aire. Un orangután sorprendentemente musculoso. Si te rodea con los brazos, la presión doblaría tus costillas hacia adentro y te costaría respirar. Dolor extremo pero no mortal. Un gorila. Un abrazo suyo colapsaría tu pecho como una lata, tracturando la mayor parte de las costillas y haciendo que tus pulmones se compriman violentamente. Un oso negro. La presión aplastaría tus costillas contra tus órganos perforando pulmones y posiblemente el corazón. Y si quieres seguir aprendiendo con estos vídeos, no olvides seguirnos. Y el máximo destructor, el oso Grizzly. Cierra sus patas delanteras alrededor de ti y aprieta con cientos de kilos. Tu caja torácica revienta en segundos, tus pulmones colapsan, tu columna se parte y la presión interna haría que tus órganos se destruyan por completo dentro del cuerpo.",
+  "segmentos": [
+   {
+    "inicio": 0.0,
+    "fin": 4.9,
+    "texto": "¿Qué animal podría reventarte al abrazarte? Un panda normal, grande pero torpe."
+   },
+   {
+    "inicio": 5.2,
+    "fin": 10.0,
+    "texto": "Su abrazo no hace daño, sentirías presión fuerte pero tus costillas resistirían sin problema."
+   },
+   {
+    "inicio": 10.3,
+    "fin": 14.8,
+    "texto": "Un chimpancé. Si te abraza, varias de tus costillas comenzarían a doblarse hacia adentro,"
+   },
+   {
+    "inicio": 14.9,
+    "fin": 18.0,
+    "texto": "generando un dolor pulsante y dejándote sin aire."
+   },
+   {
+    "inicio": 18.3,
+    "fin": 22.2,
+    "texto": "Un orangután sorprendentemente musculoso. Si te rodea con los brazos,"
+   },
+   {
+    "inicio": 22.3,
+    "fin": 25.7,
+    "texto": "la presión doblaría tus costillas hacia adentro y te costaría respirar."
+   },
+   {
+    "inicio": 25.7,
+    "fin": 27.5,
+    "texto": "Dolor extremo pero no mortal."
+   },
+   {
+    "inicio": 27.8,
+    "fin": 31.0,
+    "texto": "Un gorila. Un abrazo suyo colapsaría tu pecho como una lata,"
+   },
+   {
+    "inicio": 31.2,
+    "fin": 36.1,
+    "texto": "tracturando la mayor parte de las costillas y haciendo que tus pulmones se compriman violentamente."
+   },
+   {
+    "inicio": 36.3,
+    "fin": 42.2,
+    "texto": "Un oso negro. La presión aplastaría tus costillas contra tus órganos perforando pulmones y posiblemente el corazón."
+   },
+   {
+    "inicio": 42.4,
+    "fin": 45.6,
+    "texto": "Y si quieres seguir aprendiendo con estos vídeos, no olvides seguirnos."
+   },
+   {
+    "inicio": 45.9,
+    "fin": 48.4,
+    "texto": "Y el máximo destructor, el oso Grizzly."
+   },
+   {
+    "inicio": 48.7,
+    "fin": 51.8,
+    "texto": "Cierra sus patas delanteras alrededor de ti y aprieta con cientos de kilos."
+   },
+   {
+    "inicio": 51.8,
+    "fin": 56.9,
+    "texto": "Tu caja torácica revienta en segundos, tus pulmones colapsan, tu columna se parte"
+   },
+   {
+    "inicio": 56.9,
+    "fin": 61.0,
+    "texto": "y la presión interna haría que tus órganos se destruyan por completo dentro del cuerpo."
+   }
+  ],
+  "descripcion": "¿Qué animal te aplasta si te Abraza? 🫂🤔 #sabiasque #homosapienstv ",
+  "musica": "AURA – Majorzin"
+ }
+}

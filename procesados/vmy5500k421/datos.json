@@ -1,0 +1,135 @@
+{
+ "id": "vmy5500k421",
+ "url": "https://vm.tiktok.com/YG77wKDbh/",
+ "tiktok_id": "7147066915960229126",
+ "titulo": "Lo hicimos mal todo el tiempo 🤣🪡 #lifehack #trucos",
+ "cuenta": "@homosapienstv",
+ "duracion": 11.0,
+ "ancho": 720,
+ "alto": 1280,
+ "frames": 37,
+ "paso": 0.3,
+ "hojas": [
+  {
+   "file": "hoja-01.jpg",
+   "desde": 0.0,
+   "hasta": 4.5
+  },
+  {
+   "file": "hoja-02.jpg",
+   "desde": 4.8,
+   "hasta": 9.3
+  },
+  {
+   "file": "hoja-03.jpg",
+   "desde": 9.6,
+   "hasta": 10.8
+  }
+ ],
+ "portada": "portada.jpg",
+ "medidas": {
+  "cortes": [
+   7.87,
+   9.94
+  ],
+  "n_cortes": 2,
+  "primer_corte_s": 7.87,
+  "cortes_por_10s": 1.82,
+  "plano_medio_s": 3.67,
+  "plano_mas_largo_s": 7.87,
+  "texto_pantalla": [
+   {
+    "desde": 0.0,
+    "hasta": 0.0,
+    "texto": "Sabias",
+    "zona": "arriba"
+   },
+   {
+    "desde": 0.5,
+    "hasta": 0.5,
+    "texto": "que para",
+    "zona": "arriba"
+   },
+   {
+    "desde": 1.0,
+    "hasta": 1.0,
+    "texto": "meter el",
+    "zona": "arriba"
+   },
+   {
+    "desde": 1.5,
+    "hasta": 2.0,
+    "texto": "el agujero",
+    "zona": "arriba"
+   },
+   {
+    "desde": 10.5,
+    "hasta": 10.5,
+    "texto": "(00",
+    "zona": "arriba"
+   }
+  ],
+  "primer_texto_s": 0.0,
+  "texto_gancho": "Sabias | que para | meter el | el agujero",
+  "palabras_texto_gancho": 7,
+  "pct_tiempo_con_texto": 27,
+  "habla": {
+   "hay_voz": true,
+   "primera_palabra_s": 0.0,
+   "palabras": 29,
+   "palabras_por_seg": 2.64,
+   "palabras_por_seg_hablando": 3.3,
+   "palabras_primeros_3s": 12,
+   "frase_primeros_3s": "¿Sabías que para meter el hilo en el acujero solo basta con"
+  },
+  "volumen": {
+   "integrado_lufs": -16.8,
+   "por_segundo": [
+    -47.4,
+    -16.7,
+    -15.7,
+    -17.2,
+    -16.6,
+    -18.6,
+    -17.5,
+    -19.8,
+    -17.1,
+    -18.7,
+    -21.5
+   ],
+   "silencios": []
+  }
+ },
+ "m": {
+  "vistas": 15300000,
+  "likes": 983800,
+  "coment": 4290,
+  "compart": 26000,
+  "guard": 153183
+ },
+ "audio": {
+  "url": "https://vm.tiktok.com/YG77wKDbh/",
+  "idioma": "es",
+  "modelo": "small",
+  "texto": "¿Sabías que para meter el hilo en el acujero solo basta con frotarlo varias veces sobre este y solito va a terminar entrando? Vaya, siempre lo hemos hecho mal.",
+  "segmentos": [
+   {
+    "inicio": 0.0,
+    "fin": 5.3,
+    "texto": "¿Sabías que para meter el hilo en el acujero solo basta con frotarlo varias veces sobre este"
+   },
+   {
+    "inicio": 5.3,
+    "fin": 7.6,
+    "texto": "y solito va a terminar entrando?"
+   },
+   {
+    "inicio": 8.0,
+    "fin": 9.5,
+    "texto": "Vaya, siempre lo hemos hecho mal."
+   }
+  ],
+  "descripcion": "Lo hicimos mal todo el tiempo 🤣🪡 #lifehack #trucos ",
+  "musica": "OMG – White Gangster"
+ }
+}

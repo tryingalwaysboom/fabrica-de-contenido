@@ -1,0 +1,1366 @@
+{
+ "id": "vmy52vpvm9",
+ "url": "https://vm.tiktok.com/YG7YvMNfL/",
+ "tiktok_id": "7717105032780401953",
+ "titulo": "No ser la persona favorita de nadie es uno de los sentimientos más difíciles: aprendes a no esperar nada, a no pedir nada y a hacer como que no te imp",
+ "cuenta": "@psicologo_nicolassalcedo",
+ "duracion": 91.0,
+ "ancho": 1080,
+ "alto": 1920,
+ "frames": 303,
+ "paso": 0.3,
+ "hojas": [
+  {
+   "file": "hoja-01.jpg",
+   "desde": 0.0,
+   "hasta": 4.5
+  },
+  {
+   "file": "hoja-02.jpg",
+   "desde": 4.8,
+   "hasta": 9.3
+  },
+  {
+   "file": "hoja-03.jpg",
+   "desde": 9.6,
+   "hasta": 14.1
+  },
+  {
+   "file": "hoja-04.jpg",
+   "desde": 14.4,
+   "hasta": 18.9
+  },
+  {
+   "file": "hoja-05.jpg",
+   "desde": 19.2,
+   "hasta": 23.7
+  },
+  {
+   "file": "hoja-06.jpg",
+   "desde": 24.0,
+   "hasta": 28.5
+  },
+  {
+   "file": "hoja-07.jpg",
+   "desde": 28.8,
+   "hasta": 33.3
+  },
+  {
+   "file": "hoja-08.jpg",
+   "desde": 33.6,
+   "hasta": 38.1
+  },
+  {
+   "file": "hoja-09.jpg",
+   "desde": 38.4,
+   "hasta": 42.9
+  },
+  {
+   "file": "hoja-10.jpg",
+   "desde": 43.2,
+   "hasta": 47.7
+  },
+  {
+   "file": "hoja-11.jpg",
+   "desde": 48.0,
+   "hasta": 52.5
+  },
+  {
+   "file": "hoja-12.jpg",
+   "desde": 52.8,
+   "hasta": 57.3
+  },
+  {
+   "file": "hoja-13.jpg",
+   "desde": 57.6,
+   "hasta": 62.1
+  },
+  {
+   "file": "hoja-14.jpg",
+   "desde": 62.4,
+   "hasta": 66.9
+  },
+  {
+   "file": "hoja-15.jpg",
+   "desde": 67.2,
+   "hasta": 71.7
+  },
+  {
+   "file": "hoja-16.jpg",
+   "desde": 72.0,
+   "hasta": 76.5
+  },
+  {
+   "file": "hoja-17.jpg",
+   "desde": 76.8,
+   "hasta": 81.3
+  },
+  {
+   "file": "hoja-18.jpg",
+   "desde": 81.6,
+   "hasta": 86.1
+  },
+  {
+   "file": "hoja-19.jpg",
+   "desde": 86.4,
+   "hasta": 90.6
+  }
+ ],
+ "portada": "portada.jpg",
+ "medidas": {
+  "cortes": [
+   5.13,
+   8.68,
+   15.37,
+   39.15,
+   42.23,
+   46.82,
+   50.68,
+   67.18,
+   73.4
+  ],
+  "n_cortes": 9,
+  "primer_corte_s": 5.13,
+  "cortes_por_10s": 0.99,
+  "plano_medio_s": 9.1,
+  "plano_mas_largo_s": 23.78,
+  "texto_pantalla": [
+   {
+    "desde": 0.0,
+    "hasta": 0.0,
+    "texto": "Cosas",
+    "zona": "arriba"
+   },
+   {
+    "desde": 0.5,
+    "hasta": 0.5,
+    "texto": "Cosas que hacen",
+    "zona": "arriba"
+   },
+   {
+    "desde": 1.0,
+    "hasta": 1.0,
+    "texto": "Cosas que hacen las / personas",
+    "zona": "arriba"
+   },
+   {
+    "desde": 1.5,
+    "hasta": 2.0,
+    "texto": "acostumbradas",
+    "zona": "arriba"
+   },
+   {
+    "desde": 2.5,
+    "hasta": 2.5,
+    "texto": "acostumbradas a no",
+    "zona": "arriba"
+   },
+   {
+    "desde": 3.0,
+    "hasta": 3.0,
+    "texto": "persona",
+    "zona": "arriba"
+   },
+   {
+    "desde": 3.5,
+    "hasta": 3.5,
+    "texto": "persona favorita",
+    "zona": "arriba"
+   },
+   {
+    "desde": 4.0,
+    "hasta": 4.5,
+    "texto": "persona favorita de / nadie.",
+    "zona": "arriba"
+   },
+   {
+    "desde": 5.0,
+    "hasta": 5.0,
+    "texto": "Este",
+    "zona": "arriba"
+   },
+   {
+    "desde": 5.5,
+    "hasta": 5.5,
+    "texto": "Este tiene que ser",
+    "zona": "arriba"
+   },
+   {
+    "desde": 6.0,
+    "hasta": 6.0,
+    "texto": "Este tiene que ser uno / de",
+    "zona": "arriba"
+   },
+   {
+    "desde": 6.5,
+    "hasta": 6.5,
+    "texto": "los peores",
+    "zona": "arriba"
+   },
+   {
+    "desde": 7.0,
+    "hasta": 7.0,
+    "texto": "los peores / sentimientos",
+    "zona": "arriba"
+   },
+   {
+    "desde": 7.5,
+    "hasta": 7.5,
+    "texto": "los peores / sentimientos del",
+    "zona": "arriba"
+   },
+   {
+    "desde": 8.0,
+    "hasta": 8.0,
+    "texto": "mundo.",
+    "zona": "arriba"
+   },
+   {
+    "desde": 8.5,
+    "hasta": 8.5,
+    "texto": "Es / Cena de aniversario",
+    "zona": "centro"
+   },
+   {
+    "desde": 9.0,
+    "hasta": 9.0,
+    "texto": "Es muy / Cena de aniversario",
+    "zona": "centro"
+   },
+   {
+    "desde": 9.5,
+    "hasta": 9.5,
+    "texto": "Es muy dificil ver / Cena de aniversario",
+    "zona": "centro"
+   },
+   {
+    "desde": 10.0,
+    "hasta": 10.0,
+    "texto": "Es muy dificil ver como / otras / Cena de aniversario",
+    "zona": "centro"
+   },
+   {
+    "desde": 10.5,
+    "hasta": 10.5,
+    "texto": "personas, / Cena de aniversario",
+    "zona": "centro"
+   },
+   {
+    "desde": 11.0,
+    "hasta": 11.0,
+    "texto": "personas, en / Cena de aniversario / Sorpresa",
+    "zona": "centro"
+   },
+   {
+    "desde": 11.5,
+    "hasta": 11.5,
+    "texto": "personas, en tu vida / Cena de aniversario / Sorpresa",
+    "zona": "centro"
+   },
+   {
+    "desde": 12.0,
+    "hasta": 12.0,
+    "texto": "personas, en tu vida 0 / fuera / Cena de aniversario / Sorpresa",
+    "zona": "centro"
+   },
+   {
+    "desde": 12.5,
+    "hasta": 12.5,
+    "texto": "de ella, / Sorpresa / Atardeceres contigo",
+    "zona": "centro"
+   },
+   {
+    "desde": 13.0,
+    "hasta": 13.0,
+    "texto": "de ella, tienen / Atardeceres contigo",
+    "zona": "centro"
+   },
+   {
+    "desde": 13.5,
+    "hasta": 13.5,
+    "texto": "de ella, tienen a / Atardeceres contigo / iDijo que si!",
+    "zona": "centro"
+   },
+   {
+    "desde": 14.0,
+    "hasta": 15.0,
+    "texto": "persona\". / Atardeceres contigo / iDijo que si!",
+    "zona": "centro"
+   },
+   {
+    "desde": 15.5,
+    "hasta": 15.5,
+    "texto": "Y sentir",
+    "zona": "arriba"
+   },
+   {
+    "desde": 16.0,
+    "hasta": 16.0,
+    "texto": "sentir que a alguien / mas / iiiii",
+    "zona": "arriba"
+   },
+   {
+    "desde": 16.5,
+    "hasta": 16.5,
+    "texto": "siempre / iiii",
+    "zona": "arriba"
+   },
+   {
+    "desde": 17.0,
+    "hasta": 17.5,
+    "texto": "siempre lo eligen,",
+    "zona": "arriba"
+   },
+   {
+    "desde": 18.0,
+    "hasta": 18.0,
+    "texto": "siempre lo eligen, y / que a",
+    "zona": "arriba"
+   },
+   {
+    "desde": 18.5,
+    "hasta": 18.5,
+    "texto": "ti no",
+    "zona": "arriba"
+   },
+   {
+    "desde": 19.0,
+    "hasta": 19.0,
+    "texto": "ti no te elige",
+    "zona": "arriba"
+   },
+   {
+    "desde": 19.5,
+    "hasta": 19.5,
+    "texto": "ti no te elige nadie.",
+    "zona": "arriba"
+   },
+   {
+    "desde": 20.0,
+    "hasta": 20.0,
+    "texto": "Nunca esperas",
+    "zona": "arriba"
+   },
+   {
+    "desde": 20.5,
+    "hasta": 20.5,
+    "texto": "Nunca esperas que / alguien",
+    "zona": "arriba"
+   },
+   {
+    "desde": 21.0,
+    "hasta": 21.0,
+    "texto": "ahi",
+    "zona": "arriba"
+   },
+   {
+    "desde": 21.5,
+    "hasta": 22.0,
+    "texto": "ahi para ti.",
+    "zona": "arriba"
+   },
+   {
+    "desde": 22.5,
+    "hasta": 22.5,
+    "texto": "eso es",
+    "zona": "arriba"
+   },
+   {
+    "desde": 23.0,
+    "hasta": 23.5,
+    "texto": "eso es muy triste,",
+    "zona": "arriba"
+   },
+   {
+    "desde": 24.0,
+    "hasta": 24.0,
+    "texto": "intentas",
+    "zona": "arriba"
+   },
+   {
+    "desde": 24.5,
+    "hasta": 25.0,
+    "texto": "intentas convencerte / No me importa",
+    "zona": "arriba"
+   },
+   {
+    "desde": 25.5,
+    "hasta": 25.5,
+    "texto": "realidad / No me importa",
+    "zona": "arriba"
+   },
+   {
+    "desde": 26.0,
+    "hasta": 26.0,
+    "texto": "realidad no / No me importa",
+    "zona": "arriba"
+   },
+   {
+    "desde": 26.5,
+    "hasta": 26.5,
+    "texto": "realidad no te importa / No me importa",
+    "zona": "arriba"
+   },
+   {
+    "desde": 27.0,
+    "hasta": 27.0,
+    "texto": "dejen / No me importa",
+    "zona": "arriba"
+   },
+   {
+    "desde": 27.5,
+    "hasta": 27.5,
+    "texto": "dejen fuera.",
+    "zona": "arriba"
+   },
+   {
+    "desde": 28.0,
+    "hasta": 28.0,
+    "texto": "Aunque",
+    "zona": "arriba"
+   },
+   {
+    "desde": 28.5,
+    "hasta": 29.0,
+    "texto": "Aunque si te importa,",
+    "zona": "arriba"
+   },
+   {
+    "desde": 29.5,
+    "hasta": 29.5,
+    "texto": "Aunque si te importa, y / te",
+    "zona": "arriba"
+   },
+   {
+    "desde": 30.0,
+    "hasta": 30.0,
+    "texto": "duele en",
+    "zona": "arriba"
+   },
+   {
+    "desde": 30.5,
+    "hasta": 30.5,
+    "texto": "duele en lomas",
+    "zona": "arriba"
+   },
+   {
+    "desde": 31.0,
+    "hasta": 31.0,
+    "texto": "duele en lo mas / profundo.",
+    "zona": "arriba"
+   },
+   {
+    "desde": 32.0,
+    "hasta": 32.0,
+    "texto": "cuando por",
+    "zona": "arriba"
+   },
+   {
+    "desde": 32.5,
+    "hasta": 32.5,
+    "texto": "cuando por fin / sientes",
+    "zona": "arriba"
+   },
+   {
+    "desde": 33.0,
+    "hasta": 33.5,
+    "texto": "te eligen, / EVienes?",
+    "zona": "arriba"
+   },
+   {
+    "desde": 34.0,
+    "hasta": 34.5,
+    "texto": "te eligen, te sorprende / EVienes?",
+    "zona": "arriba"
+   },
+   {
+    "desde": 35.0,
+    "hasta": 35.0,
+    "texto": "que te / EVienes?",
+    "zona": "arriba"
+   },
+   {
+    "desde": 35.5,
+    "hasta": 35.5,
+    "texto": "que te sacude",
+    "zona": "arriba"
+   },
+   {
+    "desde": 36.0,
+    "hasta": 36.0,
+    "texto": "que te sacude por / dentro.",
+    "zona": "arriba"
+   },
+   {
+    "desde": 36.5,
+    "hasta": 36.5,
+    "texto": "Esos",
+    "zona": "arriba"
+   },
+   {
+    "desde": 37.0,
+    "hasta": 37.0,
+    "texto": "Esos momentos / Lucia / Quedamosmanana?",
+    "zona": "centro"
+   },
+   {
+    "desde": 37.5,
+    "hasta": 37.5,
+    "texto": "Esos momentos / significan / Lucia / Quedamosmanana?",
+    "zona": "centro"
+   },
+   {
+    "desde": 38.0,
+    "hasta": 38.0,
+    "texto": "muchisimo / Luoin / .Quedam",
+    "zona": "centro"
+   },
+   {
+    "desde": 38.5,
+    "hasta": 38.5,
+    "texto": "muchisimo para",
+    "zona": "arriba"
+   },
+   {
+    "desde": 39.0,
+    "hasta": 39.0,
+    "texto": "Tu",
+    "zona": "arriba"
+   },
+   {
+    "desde": 39.5,
+    "hasta": 39.5,
+    "texto": "Tu deseo",
+    "zona": "arriba"
+   },
+   {
+    "desde": 40.0,
+    "hasta": 40.0,
+    "texto": "Tu deseo mas / profundo",
+    "zona": "arriba"
+   },
+   {
+    "desde": 40.5,
+    "hasta": 40.5,
+    "texto": "Tu deseo mas / profundo es",
+    "zona": "arriba"
+   },
+   {
+    "desde": 41.5,
+    "hasta": 42.0,
+    "texto": "a <tu persona>.",
+    "zona": "arriba"
+   },
+   {
+    "desde": 42.5,
+    "hasta": 42.5,
+    "texto": "Porque sientes",
+    "zona": "arriba"
+   },
+   {
+    "desde": 43.0,
+    "hasta": 43.0,
+    "texto": "Porque sientes que tu",
+    "zona": "arriba"
+   },
+   {
+    "desde": 43.5,
+    "hasta": 43.5,
+    "texto": "Porque sientes que tu / sihas",
+    "zona": "arriba"
+   },
+   {
+    "desde": 44.0,
+    "hasta": 44.0,
+    "texto": "tenido a tu",
+    "zona": "arriba"
+   },
+   {
+    "desde": 44.5,
+    "hasta": 44.5,
+    "texto": "tenido a tu persona,",
+    "zona": "arriba"
+   },
+   {
+    "desde": 45.0,
+    "hasta": 45.0,
+    "texto": "tenido a tu persona, / pero",
+    "zona": "arriba"
+   },
+   {
+    "desde": 45.5,
+    "hasta": 45.5,
+    "texto": "nunca hn",
+    "zona": "arriba"
+   },
+   {
+    "desde": 46.0,
+    "hasta": 46.5,
+    "texto": "nunca ha sido / reciproco.",
+    "zona": "arriba"
+   },
+   {
+    "desde": 47.0,
+    "hasta": 47.0,
+    "texto": "Has aprendido",
+    "zona": "arriba"
+   },
+   {
+    "desde": 47.5,
+    "hasta": 47.5,
+    "texto": "Has aprendido a ser",
+    "zona": "arriba"
+   },
+   {
+    "desde": 48.0,
+    "hasta": 48.5,
+    "texto": "independiente",
+    "zona": "arriba"
+   },
+   {
+    "desde": 49.0,
+    "hasta": 49.0,
+    "texto": "independiente y a / entretenerte",
+    "zona": "arriba"
+   },
+   {
+    "desde": 49.5,
+    "hasta": 49.5,
+    "texto": "por tu",
+    "zona": "arriba"
+   },
+   {
+    "desde": 50.0,
+    "hasta": 50.0,
+    "texto": "por tu cuenta.",
+    "zona": "arriba"
+   },
+   {
+    "desde": 50.5,
+    "hasta": 50.5,
+    "texto": "Pero",
+    "zona": "arriba"
+   },
+   {
+    "desde": 51.0,
+    "hasta": 51.0,
+    "texto": "Pero a la vez",
+    "zona": "arriba"
+   },
+   {
+    "desde": 51.5,
+    "hasta": 51.5,
+    "texto": "Pero a la vez tienes",
+    "zona": "arriba"
+   },
+   {
+    "desde": 52.0,
+    "hasta": 52.0,
+    "texto": "pequeno",
+    "zona": "arriba"
+   },
+   {
+    "desde": 52.5,
+    "hasta": 53.0,
+    "texto": "pequeno deseo...",
+    "zona": "arriba"
+   },
+   {
+    "desde": 53.5,
+    "hasta": 53.5,
+    "texto": "pequeno deseo... / bueno,",
+    "zona": "arriba"
+   },
+   {
+    "desde": 54.0,
+    "hasta": 54.0,
+    "texto": "pequeno deseo... / bueno, un",
+    "zona": "arriba"
+   },
+   {
+    "desde": 54.5,
+    "hasta": 54.5,
+    "texto": "enorme",
+    "zona": "arriba"
+   },
+   {
+    "desde": 55.0,
+    "hasta": 55.5,
+    "texto": "enorme deseo",
+    "zona": "arriba"
+   },
+   {
+    "desde": 56.0,
+    "hasta": 56.0,
+    "texto": "enorme deseo de tener",
+    "zona": "arriba"
+   },
+   {
+    "desde": 56.5,
+    "hasta": 56.5,
+    "texto": "alguien.",
+    "zona": "arriba"
+   },
+   {
+    "desde": 57.0,
+    "hasta": 57.0,
+    "texto": "Aunque",
+    "zona": "arriba"
+   },
+   {
+    "desde": 57.5,
+    "hasta": 57.5,
+    "texto": "Aunque tambien",
+    "zona": "arriba"
+   },
+   {
+    "desde": 58.0,
+    "hasta": 58.0,
+    "texto": "Aunque tambien ya",
+    "zona": "arriba"
+   },
+   {
+    "desde": 58.5,
+    "hasta": 58.5,
+    "texto": "rendido",
+    "zona": "arriba"
+   },
+   {
+    "desde": 59.0,
+    "hasta": 59.0,
+    "texto": "rendido con esa",
+    "zona": "arriba"
+   },
+   {
+    "desde": 59.5,
+    "hasta": 59.5,
+    "texto": "rendido con esa idea.",
+    "zona": "arriba"
+   },
+   {
+    "desde": 60.0,
+    "hasta": 60.0,
+    "texto": "Y te hus",
+    "zona": "arriba"
+   },
+   {
+    "desde": 60.5,
+    "hasta": 60.5,
+    "texto": "Y te has vuelto alguien / ENecesitas algo?",
+    "zona": "arriba"
+   },
+   {
+    "desde": 61.0,
+    "hasta": 61.0,
+    "texto": "casi / ENecesitas algo?",
+    "zona": "arriba"
+   },
+   {
+    "desde": 61.5,
+    "hasta": 61.5,
+    "texto": "casi no pide / No, estoy bien",
+    "zona": "arriba"
+   },
+   {
+    "desde": 62.0,
+    "hasta": 62.0,
+    "texto": "casi no pide nada, / No, estoy bien",
+    "zona": "arriba"
+   },
+   {
+    "desde": 62.5,
+    "hasta": 62.5,
+    "texto": "casi no pide nada, / porque / No, estoy bien",
+    "zona": "arriba"
+   },
+   {
+    "desde": 63.0,
+    "hasta": 63.0,
+    "texto": "quieres / No, estoy bien",
+    "zona": "arriba"
+   },
+   {
+    "desde": 63.5,
+    "hasta": 63.5,
+    "texto": "quieres que nadie / No, estoy bien",
+    "zona": "arriba"
+   },
+   {
+    "desde": 64.0,
+    "hasta": 64.0,
+    "texto": "quieres que nadie / sienta que / No, estoy bien",
+    "zona": "arriba"
+   },
+   {
+    "desde": 64.5,
+    "hasta": 64.5,
+    "texto": "estar cerca",
+    "zona": "arriba"
+   },
+   {
+    "desde": 65.0,
+    "hasta": 65.0,
+    "texto": "estar cerca de ti es",
+    "zona": "arriba"
+   },
+   {
+    "desde": 65.5,
+    "hasta": 66.5,
+    "texto": "responsabilidad. / UNA CARGA",
+    "zona": "centro"
+   },
+   {
+    "desde": 67.0,
+    "hasta": 67.0,
+    "texto": "Pero",
+    "zona": "arriba"
+   },
+   {
+    "desde": 67.5,
+    "hasta": 67.5,
+    "texto": "Pero quiero decirte",
+    "zona": "arriba"
+   },
+   {
+    "desde": 68.0,
+    "hasta": 68.5,
+    "texto": "Pero quiero decirte / algo:",
+    "zona": "arriba"
+   },
+   {
+    "desde": 69.0,
+    "hasta": 69.0,
+    "texto": "construir / Seguridad",
+    "zona": "arriba"
+   },
+   {
+    "desde": 69.5,
+    "hasta": 69.5,
+    "texto": "construir seguridad / Seguridad",
+    "zona": "centro"
+   },
+   {
+    "desde": 70.0,
+    "hasta": 70.5,
+    "texto": "independencia / Independencia / Seguridad",
+    "zona": "centro"
+   },
+   {
+    "desde": 71.0,
+    "hasta": 71.0,
+    "texto": "independencia a partir / Independencia / Seguridad",
+    "zona": "centro"
+   },
+   {
+    "desde": 71.5,
+    "hasta": 71.5,
+    "texto": "independencia a partir / de esto / Independencia / Seguridad",
+    "zona": "centro"
+   },
+   {
+    "desde": 72.0,
+    "hasta": 72.0,
+    "texto": "no es algo / Independencia / Seguridad",
+    "zona": "centro"
+   },
+   {
+    "desde": 72.5,
+    "hasta": 73.0,
+    "texto": "no es algo malo. / Independencia / Seguridad",
+    "zona": "centro"
+   },
+   {
+    "desde": 73.5,
+    "hasta": 73.5,
+    "texto": "Todo lo que",
+    "zona": "arriba"
+   },
+   {
+    "desde": 74.0,
+    "hasta": 74.0,
+    "texto": "Todo lo que te ensene",
+    "zona": "arriba"
+   },
+   {
+    "desde": 74.5,
+    "hasta": 74.5,
+    "texto": "hacer las cosas",
+    "zona": "arriba"
+   },
+   {
+    "desde": 75.0,
+    "hasta": 75.0,
+    "texto": "hacer las cosas por tu",
+    "zona": "arriba"
+   },
+   {
+    "desde": 75.5,
+    "hasta": 75.5,
+    "texto": "hacer las cosas por tu / cuenta",
+    "zona": "arriba"
+   },
+   {
+    "desde": 76.0,
+    "hasta": 76.5,
+    "texto": "suma.",
+    "zona": "arriba"
+   },
+   {
+    "desde": 77.0,
+    "hasta": 77.0,
+    "texto": "Un dia,",
+    "zona": "arriba"
+   },
+   {
+    "desde": 77.5,
+    "hasta": 77.5,
+    "texto": "Un dia,las personas",
+    "zona": "arriba"
+   },
+   {
+    "desde": 78.0,
+    "hasta": 78.0,
+    "texto": "Un dia, las personas / correctas",
+    "zona": "arriba"
+   },
+   {
+    "desde": 78.5,
+    "hasta": 78.5,
+    "texto": "van",
+    "zona": "arriba"
+   },
+   {
+    "desde": 79.0,
+    "hasta": 79.0,
+    "texto": "van a llegar a",
+    "zona": "arriba"
+   },
+   {
+    "desde": 79.5,
+    "hasta": 79.5,
+    "texto": "van a llegar a tu vida.",
+    "zona": "arriba"
+   },
+   {
+    "desde": 80.0,
+    "hasta": 80.0,
+    "texto": "Mientras",
+    "zona": "arriba"
+   },
+   {
+    "desde": 80.5,
+    "hasta": 81.0,
+    "texto": "Mientras tanto,",
+    "zona": "arriba"
+   },
+   {
+    "desde": 81.5,
+    "hasta": 81.5,
+    "texto": "construyendo",
+    "zona": "arriba"
+   },
+   {
+    "desde": 82.0,
+    "hasta": 82.0,
+    "texto": "construyendo tu / Identidad",
+    "zona": "centro"
+   },
+   {
+    "desde": 82.5,
+    "hasta": 82.5,
+    "texto": "construyendo tu / identidad, / Identidad",
+    "zona": "centro"
+   },
+   {
+    "desde": 83.0,
+    "hasta": 83.0,
+    "texto": "construyendo tu / identidad, tu / Seguridad / ldentidad",
+    "zona": "centro"
+   },
+   {
+    "desde": 83.5,
+    "hasta": 83.5,
+    "texto": "seguridad / Seguridad / ldentidad",
+    "zona": "centro"
+   },
+   {
+    "desde": 84.0,
+    "hasta": 85.0,
+    "texto": "seguridady autonomia. / Autonomia / Seguridad / Identidad",
+    "zona": "centro"
+   },
+   {
+    "desde": 85.5,
+    "hasta": 85.5,
+    "texto": "Porque cuando",
+    "zona": "arriba"
+   },
+   {
+    "desde": 86.0,
+    "hasta": 86.0,
+    "texto": "Porque cuando llegue / esa",
+    "zona": "arriba"
+   },
+   {
+    "desde": 86.5,
+    "hasta": 86.5,
+    "texto": "persona,",
+    "zona": "arriba"
+   },
+   {
+    "desde": 87.0,
+    "hasta": 87.0,
+    "texto": "persona, estaras",
+    "zona": "arriba"
+   },
+   {
+    "desde": 87.5,
+    "hasta": 87.5,
+    "texto": "persona, estaras mas",
+    "zona": "arriba"
+   },
+   {
+    "desde": 88.0,
+    "hasta": 88.5,
+    "texto": "preparado.",
+    "zona": "arriba"
+   },
+   {
+    "desde": 89.0,
+    "hasta": 89.0,
+    "texto": "Espero",
+    "zona": "arriba"
+   },
+   {
+    "desde": 89.5,
+    "hasta": 90.5,
+    "texto": "Espero que te ayude.",
+    "zona": "arriba"
+   }
+  ],
+  "primer_texto_s": 0.0,
+  "texto_gancho": "Cosas | Cosas que hacen | Cosas que hacen las / personas | acostumbradas | acostumbradas a no",
+  "palabras_texto_gancho": 13,
+  "pct_tiempo_con_texto": 99,
+  "habla": {
+   "hay_voz": true,
+   "primera_palabra_s": 0.0,
+   "palabras": 267,
+   "palabras_por_seg": 2.93,
+   "palabras_por_seg_hablando": 3.51,
+   "palabras_primeros_3s": 10,
+   "frase_primeros_3s": "Cosas que hacen las personas acostumbradas a no ser la"
+  },
+  "volumen": {
+   "integrado_lufs": -20.6,
+   "por_segundo": [
+    -49.1,
+    -20.8,
+    -19.2,
+    -20.3,
+    -33.7,
+    -33.8,
+    -18.2,
+    -19.3,
+    -34.0,
+    -19.0,
+    -20.3,
+    -22.7,
+    -19.5,
+    -23.5,
+    -33.6,
+    -39.9,
+    -18.9,
+    -24.6,
+    -25.2,
+    -22.9,
+    -19.5,
+    -27.1,
+    -35.7,
+    -27.9,
+    -20.3,
+    -19.9,
+    -21.6,
+    -25.7,
+    -23.9,
+    -33.0,
+    -23.3,
+    -27.8,
+    -19.1,
+    -23.0,
+    -20.1,
+    -20.5,
+    -23.7,
+    -21.2,
+    -26.4,
+    -20.8,
+    -21.0,
+    -23.9,
+    -22.4,
+    -19.9,
+    -29.0,
+    -20.8,
+    -26.8,
+    -18.2,
+    -19.6,
+    -22.7,
+    -42.8,
+    -22.8,
+    -26.3,
+    -41.4,
+    -18.3,
+    -21.5,
+    -46.3,
+    -22.3,
+    -20.3,
+    -32.8,
+    -19.3,
+    -21.0,
+    -27.4,
+    -19.9,
+    -22.5,
+    -24.0,
+    -56.5,
+    -21.6,
+    -41.4,
+    -18.9,
+    -20.8,
+    -20.3,
+    -38.3,
+    -20.0,
+    -21.7,
+    -23.0,
+    -37.2,
+    -20.3,
+    -20.8,
+    -34.0,
+    -22.7,
+    -19.9,
+    -23.6,
+    -21.5,
+    -39.7,
+    -20.2,
+    -23.2,
+    -21.6,
+    -46.6,
+    -27.5,
+    -73.0
+   ],
+   "silencios": [
+    {
+     "desde": 4.5,
+     "hasta": 5.3
+    },
+    {
+     "desde": 8.3,
+     "hasta": 8.8
+    },
+    {
+     "desde": 12.8,
+     "hasta": 13.2
+    },
+    {
+     "desde": 14.5,
+     "hasta": 15.3
+    },
+    {
+     "desde": 21.7,
+     "hasta": 22.4
+    },
+    {
+     "desde": 29.0,
+     "hasta": 29.4
+    },
+    {
+     "desde": 44.5,
+     "hasta": 45.0
+    },
+    {
+     "desde": 50.0,
+     "hasta": 50.7
+    },
+    {
+     "desde": 52.9,
+     "hasta": 53.5
+    },
+    {
+     "desde": 56.3,
+     "hasta": 57.0
+    },
+    {
+     "desde": 62.0,
+     "hasta": 62.4
+    },
+    {
+     "desde": 66.0,
+     "hasta": 66.8
+    },
+    {
+     "desde": 67.8,
+     "hasta": 68.6
+    },
+    {
+     "desde": 72.4,
+     "hasta": 73.1
+    },
+    {
+     "desde": 75.9,
+     "hasta": 76.7
+    },
+    {
+     "desde": 79.4,
+     "hasta": 79.9
+    },
+    {
+     "desde": 84.4,
+     "hasta": 85.0
+    },
+    {
+     "desde": 88.1,
+     "hasta": 88.8
+    },
+    {
+     "desde": 89.8,
+     "hasta": 91.0
+    }
+   ]
+  }
+ },
+ "m": {
+  "vistas": 2700000,
+  "likes": 614800,
+  "coment": 8883,
+  "compart": 28500,
+  "guard": 102909
+ },
+ "audio": {
+  "url": "https://vm.tiktok.com/YG7YvMNfL/",
+  "idioma": "es",
+  "modelo": "small",
+  "texto": "Cosas que hacen las personas acostumbradas a no ser la persona favorita de nadie. Este tiene que ser uno de los peores sentimientos del mundo. Es muy difícil ver cómo otras personas, en tu vida o fuera de ella, tienen a su persona. Y sentir que alguien más siempre lo eligen y que a ti no te eligen nadie. Nunca esperas que alguien esté ahí para ti. Y eso es muy triste, porque intentas convencerte de que en realidad no te importa que te dejen fuera, aunque sí te importa y te duele en lo más profundo. Y cuando por fin sientes que te eligen, te sorprende tanto que te sacude por dentro. Esos momentos significan muchísimo para ti. Tu deseo más profundo es tener a tu persona. Porque sientes que tú sí has tenido a tu persona, pero nunca has sido recíproco. Has aprendido a ser muy independiente y a entretenerte por tu cuenta, pero a la vez tienes un pequeño deseo. Bueno, un enorme deseo de tener a alguien. Aunque también ya te has rendido con esa idea. Y te has vuelto alguien que casi no pide nada, porque no quieres que nadie sienta que estar cerca de ti es una responsabilidad. Pero quiero decirte algo. Construir seguridad e independencia a partir de esto no es algo malo. Todo lo que te enseña a hacer las cosas por tu cuenta suma. Un día, las personas correctas van a llegar a tu vida. Mientras tanto, sigue construyendo tu identidad, tu seguridad y autonomía. Porque cuando llegue esa persona, estarás más que preparado. Espero que te ayude.",
+  "segmentos": [
+   {
+    "inicio": 0.0,
+    "fin": 4.5,
+    "texto": "Cosas que hacen las personas acostumbradas a no ser la persona favorita de nadie."
+   },
+   {
+    "inicio": 5.1,
+    "fin": 8.2,
+    "texto": "Este tiene que ser uno de los peores sentimientos del mundo."
+   },
+   {
+    "inicio": 8.7,
+    "fin": 14.5,
+    "texto": "Es muy difícil ver cómo otras personas, en tu vida o fuera de ella, tienen a su persona."
+   },
+   {
+    "inicio": 15.3,
+    "fin": 19.5,
+    "texto": "Y sentir que alguien más siempre lo eligen y que a ti no te eligen nadie."
+   },
+   {
+    "inicio": 19.7,
+    "fin": 21.6,
+    "texto": "Nunca esperas que alguien esté ahí para ti."
+   },
+   {
+    "inicio": 22.3,
+    "fin": 27.4,
+    "texto": "Y eso es muy triste, porque intentas convencerte de que en realidad no te importa que te dejen fuera,"
+   },
+   {
+    "inicio": 27.4,
+    "fin": 31.3,
+    "texto": "aunque sí te importa y te duele en lo más profundo."
+   },
+   {
+    "inicio": 31.6,
+    "fin": 36.1,
+    "texto": "Y cuando por fin sientes que te eligen, te sorprende tanto que te sacude por dentro."
+   },
+   {
+    "inicio": 36.4,
+    "fin": 38.8,
+    "texto": "Esos momentos significan muchísimo para ti."
+   },
+   {
+    "inicio": 39.1,
+    "fin": 41.9,
+    "texto": "Tu deseo más profundo es tener a tu persona."
+   },
+   {
+    "inicio": 42.1,
+    "fin": 46.5,
+    "texto": "Porque sientes que tú sí has tenido a tu persona, pero nunca has sido recíproco."
+   },
+   {
+    "inicio": 46.7,
+    "fin": 50.0,
+    "texto": "Has aprendido a ser muy independiente y a entretenerte por tu cuenta,"
+   },
+   {
+    "inicio": 50.5,
+    "fin": 52.9,
+    "texto": "pero a la vez tienes un pequeño deseo."
+   },
+   {
+    "inicio": 53.6,
+    "fin": 56.4,
+    "texto": "Bueno, un enorme deseo de tener a alguien."
+   },
+   {
+    "inicio": 56.9,
+    "fin": 59.2,
+    "texto": "Aunque también ya te has rendido con esa idea."
+   },
+   {
+    "inicio": 59.6,
+    "fin": 61.9,
+    "texto": "Y te has vuelto alguien que casi no pide nada,"
+   },
+   {
+    "inicio": 62.4,
+    "fin": 66.0,
+    "texto": "porque no quieres que nadie sienta que estar cerca de ti es una responsabilidad."
+   },
+   {
+    "inicio": 66.7,
+    "fin": 67.9,
+    "texto": "Pero quiero decirte algo."
+   },
+   {
+    "inicio": 68.6,
+    "fin": 72.5,
+    "texto": "Construir seguridad e independencia a partir de esto no es algo malo."
+   },
+   {
+    "inicio": 73.0,
+    "fin": 75.9,
+    "texto": "Todo lo que te enseña a hacer las cosas por tu cuenta suma."
+   },
+   {
+    "inicio": 76.6,
+    "fin": 79.3,
+    "texto": "Un día, las personas correctas van a llegar a tu vida."
+   },
+   {
+    "inicio": 79.8,
+    "fin": 84.4,
+    "texto": "Mientras tanto, sigue construyendo tu identidad, tu seguridad y autonomía."
+   },
+   {
+    "inicio": 84.4,
+    "fin": 88.2,
+    "texto": "Porque cuando llegue esa persona, estarás más que preparado."
+   },
+   {
+    "inicio": 88.8,
+    "fin": 89.6,
+    "texto": "Espero que te ayude."
+   }
+  ],
+  "descripcion": "No ser la persona favorita de nadie es uno de los sentimientos más difíciles: aprendes a no esperar nada, a no pedir nada y a hacer como que no te importa quedarte fuera. Pero todo lo que te enseñó a hacer las cosas por tu cuenta suma. Sigue construyendo tu identidad, tu seguridad y tu autonomía. Cuando lleguen las personas correctas, estarás más que preparado.",
+  "musica": "original sound – Psicólogo Nicolás Salcedo 🧠"
+ }
+}

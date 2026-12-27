@@ -1,0 +1,638 @@
+{
+ "id": "vmy533enr9",
+ "url": "https://vm.tiktok.com/YG77wKDHr/",
+ "tiktok_id": "7624944375180561686",
+ "titulo": "Cómo destruir el ego de alguien con psicología oscura 🧠🖤 Esta técnica de manipulación emocional hace que alguien no pueda sacarte de su cabeza. Primer",
+ "cuenta": "@senal.interna",
+ "duracion": 40.0,
+ "ancho": 1080,
+ "alto": 1920,
+ "frames": 135,
+ "paso": 0.3,
+ "hojas": [
+  {
+   "file": "hoja-01.jpg",
+   "desde": 0.0,
+   "hasta": 4.5
+  },
+  {
+   "file": "hoja-02.jpg",
+   "desde": 4.8,
+   "hasta": 9.3
+  },
+  {
+   "file": "hoja-03.jpg",
+   "desde": 9.6,
+   "hasta": 14.1
+  },
+  {
+   "file": "hoja-04.jpg",
+   "desde": 14.4,
+   "hasta": 18.9
+  },
+  {
+   "file": "hoja-05.jpg",
+   "desde": 19.2,
+   "hasta": 23.7
+  },
+  {
+   "file": "hoja-06.jpg",
+   "desde": 24.0,
+   "hasta": 28.5
+  },
+  {
+   "file": "hoja-07.jpg",
+   "desde": 28.8,
+   "hasta": 33.3
+  },
+  {
+   "file": "hoja-08.jpg",
+   "desde": 33.6,
+   "hasta": 38.1
+  },
+  {
+   "file": "hoja-09.jpg",
+   "desde": 38.4,
+   "hasta": 40.2
+  }
+ ],
+ "portada": "portada.jpg",
+ "medidas": {
+  "cortes": [
+   0.17,
+   1.73,
+   4.07,
+   6.17,
+   9.23,
+   11.1,
+   13.93,
+   15.13,
+   16.47,
+   19.17,
+   21.67,
+   25.13,
+   27.1,
+   28.57,
+   30.2,
+   32.1,
+   38.33
+  ],
+  "n_cortes": 17,
+  "primer_corte_s": 0.17,
+  "cortes_por_10s": 4.25,
+  "plano_medio_s": 2.22,
+  "plano_mas_largo_s": 6.23,
+  "texto_pantalla": [
+   {
+    "desde": 0.0,
+    "hasta": 0.0,
+    "texto": "como",
+    "zona": "centro"
+   },
+   {
+    "desde": 0.5,
+    "hasta": 0.5,
+    "texto": "destruir",
+    "zona": "centro"
+   },
+   {
+    "desde": 1.0,
+    "hasta": 1.0,
+    "texto": "ego",
+    "zona": "centro"
+   },
+   {
+    "desde": 2.0,
+    "hasta": 2.0,
+    "texto": "hacer",
+    "zona": "centro"
+   },
+   {
+    "desde": 2.5,
+    "hasta": 2.5,
+    "texto": "nunca",
+    "zona": "centro"
+   },
+   {
+    "desde": 3.0,
+    "hasta": 3.0,
+    "texto": "onbes",
+    "zona": "centro"
+   },
+   {
+    "desde": 3.5,
+    "hasta": 3.5,
+    "texto": "su",
+    "zona": "centro"
+   },
+   {
+    "desde": 4.0,
+    "hasta": 4.5,
+    "texto": "usando",
+    "zona": "centro"
+   },
+   {
+    "desde": 5.0,
+    "hasta": 5.0,
+    "texto": "psicologia",
+    "zona": "centro"
+   },
+   {
+    "desde": 5.5,
+    "hasta": 5.5,
+    "texto": "oscura",
+    "zona": "centro"
+   },
+   {
+    "desde": 6.0,
+    "hasta": 6.0,
+    "texto": "primero",
+    "zona": "centro"
+   },
+   {
+    "desde": 6.5,
+    "hasta": 7.0,
+    "texto": "necesitas",
+    "zona": "centro"
+   },
+   {
+    "desde": 7.5,
+    "hasta": 7.5,
+    "texto": "que",
+    "zona": "centro"
+   },
+   {
+    "desde": 8.0,
+    "hasta": 8.0,
+    "texto": "persona",
+    "zona": "centro"
+   },
+   {
+    "desde": 8.5,
+    "hasta": 8.5,
+    "texto": "sienta",
+    "zona": "centro"
+   },
+   {
+    "desde": 9.0,
+    "hasta": 9.0,
+    "texto": "importante",
+    "zona": "centro"
+   },
+   {
+    "desde": 10.0,
+    "hasta": 10.0,
+    "texto": "dile",
+    "zona": "centro"
+   },
+   {
+    "desde": 10.5,
+    "hasta": 10.5,
+    "texto": "buenas",
+    "zona": "centro"
+   },
+   {
+    "desde": 11.0,
+    "hasta": 11.0,
+    "texto": "alabala",
+    "zona": "centro"
+   },
+   {
+    "desde": 11.5,
+    "hasta": 11.5,
+    "texto": "haz",
+    "zona": "centro"
+   },
+   {
+    "desde": 12.0,
+    "hasta": 12.0,
+    "texto": "piense",
+    "zona": "centro"
+   },
+   {
+    "desde": 12.5,
+    "hasta": 12.5,
+    "texto": "que",
+    "zona": "centro"
+   },
+   {
+    "desde": 13.0,
+    "hasta": 13.0,
+    "texto": "mejor",
+    "zona": "centro"
+   },
+   {
+    "desde": 13.5,
+    "hasta": 13.5,
+    "texto": "demas",
+    "zona": "centro"
+   },
+   {
+    "desde": 14.0,
+    "hasta": 14.0,
+    "texto": "es",
+    "zona": "centro"
+   },
+   {
+    "desde": 14.5,
+    "hasta": 14.5,
+    "texto": "especial",
+    "zona": "centro"
+   },
+   {
+    "desde": 15.0,
+    "hasta": 15.0,
+    "texto": "que",
+    "zona": "centro"
+   },
+   {
+    "desde": 15.5,
+    "hasta": 15.5,
+    "texto": "importa",
+    "zona": "centro"
+   },
+   {
+    "desde": 16.5,
+    "hasta": 16.5,
+    "texto": "luego",
+    "zona": "centro"
+   },
+   {
+    "desde": 17.0,
+    "hasta": 17.0,
+    "texto": "repente",
+    "zona": "centro"
+   },
+   {
+    "desde": 17.5,
+    "hasta": 17.5,
+    "texto": "deja",
+    "zona": "centro"
+   },
+   {
+    "desde": 18.0,
+    "hasta": 18.0,
+    "texto": "prestarle",
+    "zona": "centro"
+   },
+   {
+    "desde": 18.5,
+    "hasta": 18.5,
+    "texto": "atencion",
+    "zona": "centro"
+   },
+   {
+    "desde": 19.0,
+    "hasta": 19.0,
+    "texto": "sé",
+    "zona": "centro"
+   },
+   {
+    "desde": 19.5,
+    "hasta": 19.5,
+    "texto": "frio",
+    "zona": "centro"
+   },
+   {
+    "desde": 20.0,
+    "hasta": 20.0,
+    "texto": "responde",
+    "zona": "centro"
+   },
+   {
+    "desde": 20.5,
+    "hasta": 20.5,
+    "texto": "con",
+    "zona": "centro"
+   },
+   {
+    "desde": 21.0,
+    "hasta": 21.0,
+    "texto": "palabras",
+    "zona": "centro"
+   },
+   {
+    "desde": 21.5,
+    "hasta": 21.5,
+    "texto": "mira",
+    "zona": "centro"
+   },
+   {
+    "desde": 22.0,
+    "hasta": 22.0,
+    "texto": "Otras",
+    "zona": "centro"
+   },
+   {
+    "desde": 23.5,
+    "hasta": 23.5,
+    "texto": "mas",
+    "zona": "centro"
+   },
+   {
+    "desde": 24.0,
+    "hasta": 24.0,
+    "texto": "interesantes",
+    "zona": "centro"
+   },
+   {
+    "desde": 24.5,
+    "hasta": 24.5,
+    "texto": "que",
+    "zona": "centro"
+   },
+   {
+    "desde": 25.0,
+    "hasta": 25.0,
+    "texto": "eso",
+    "zona": "centro"
+   },
+   {
+    "desde": 25.5,
+    "hasta": 26.0,
+    "texto": "confundira",
+    "zona": "centro"
+   },
+   {
+    "desde": 26.5,
+    "hasta": 26.5,
+    "texto": "cabeza",
+    "zona": "centro"
+   },
+   {
+    "desde": 27.0,
+    "hasta": 27.0,
+    "texto": "querra",
+    "zona": "centro"
+   },
+   {
+    "desde": 27.5,
+    "hasta": 27.5,
+    "texto": "saber",
+    "zona": "centro"
+   },
+   {
+    "desde": 28.0,
+    "hasta": 28.0,
+    "texto": "hizo",
+    "zona": "centro"
+   },
+   {
+    "desde": 28.5,
+    "hasta": 28.5,
+    "texto": "tratara",
+    "zona": "centro"
+   },
+   {
+    "desde": 29.0,
+    "hasta": 29.0,
+    "texto": "lamar",
+    "zona": "centro"
+   },
+   {
+    "desde": 29.5,
+    "hasta": 29.5,
+    "texto": "tu",
+    "zona": "centro"
+   },
+   {
+    "desde": 30.0,
+    "hasta": 30.5,
+    "texto": "pensara",
+    "zona": "centro"
+   },
+   {
+    "desde": 31.0,
+    "hasta": 31.0,
+    "texto": "dtib",
+    "zona": "centro"
+   },
+   {
+    "desde": 31.5,
+    "hasta": 31.5,
+    "texto": "(21 / tiempo",
+    "zona": "centro"
+   },
+   {
+    "desde": 32.5,
+    "hasta": 32.5,
+    "texto": "importa",
+    "zona": "centro"
+   },
+   {
+    "desde": 33.0,
+    "hasta": 33.5,
+    "texto": "intente",
+    "zona": "centro"
+   },
+   {
+    "desde": 34.0,
+    "hasta": 34.0,
+    "texto": "dlvidarte",
+    "zona": "centro"
+   },
+   {
+    "desde": 34.5,
+    "hasta": 34.5,
+    "texto": "podra",
+    "zona": "centro"
+   },
+   {
+    "desde": 35.0,
+    "hasta": 35.0,
+    "texto": "porgue",
+    "zona": "centro"
+   },
+   {
+    "desde": 35.5,
+    "hasta": 35.5,
+    "texto": "fuiste",
+    "zona": "centro"
+   },
+   {
+    "desde": 36.5,
+    "hasta": 36.5,
+    "texto": "primero",
+    "zona": "centro"
+   },
+   {
+    "desde": 37.0,
+    "hasta": 37.0,
+    "texto": "hizo",
+    "zona": "centro"
+   },
+   {
+    "desde": 37.5,
+    "hasta": 37.5,
+    "texto": "Ven",
+    "zona": "centro"
+   },
+   {
+    "desde": 38.5,
+    "hasta": 38.5,
+    "texto": "la",
+    "zona": "centro"
+   },
+   {
+    "desde": 39.0,
+    "hasta": 39.0,
+    "texto": "derrib?",
+    "zona": "centro"
+   },
+   {
+    "desde": 39.5,
+    "hasta": 39.5,
+    "texto": "Sin",
+    "zona": "centro"
+   },
+   {
+    "desde": 40.0,
+    "hasta": 40.0,
+    "texto": "previo",
+    "zona": "centro"
+   }
+  ],
+  "primer_texto_s": 0.0,
+  "texto_gancho": "como | destruir | ego | hacer | nunca",
+  "palabras_texto_gancho": 5,
+  "pct_tiempo_con_texto": 91,
+  "habla": {
+   "hay_voz": true,
+   "primera_palabra_s": 0.0,
+   "palabras": 120,
+   "palabras_por_seg": 3.0,
+   "palabras_por_seg_hablando": 3.33,
+   "palabras_primeros_3s": 12,
+   "frase_primeros_3s": "como destruir el ego de alguien y hacer que nunca te saque"
+  },
+  "volumen": {
+   "integrado_lufs": -15.3,
+   "por_segundo": [
+    -46.0,
+    -15.4,
+    -15.6,
+    -16.2,
+    -16.1,
+    -17.6,
+    -14.4,
+    -15.4,
+    -15.3,
+    -16.6,
+    -14.9,
+    -16.5,
+    -15.6,
+    -18.9,
+    -17.0,
+    -15.7,
+    -14.5,
+    -15.6,
+    -17.9,
+    -16.1,
+    -15.3,
+    -15.1,
+    -15.4,
+    -16.9,
+    -19.1,
+    -16.4,
+    -16.9,
+    -14.4,
+    -15.0,
+    -15.5,
+    -14.8,
+    -15.3,
+    -14.0,
+    -15.7,
+    -16.2,
+    -14.8,
+    -15.8,
+    -16.2,
+    -13.7,
+    -16.1,
+    -20.5
+   ],
+   "silencios": []
+  }
+ },
+ "m": {
+  "vistas": 2300000,
+  "likes": 220700,
+  "coment": 981,
+  "compart": 11600,
+  "guard": 55214
+ },
+ "audio": {
+  "url": "https://vm.tiktok.com/YG77wKDHr/",
+  "idioma": "es",
+  "modelo": "small",
+  "texto": "como destruir el ego de alguien y hacer que nunca te saque de su cabeza, usando psicología oscura. Primero, necesitas hacer que esa persona se sienta muy importante. Dile cosas buenas, alábala, haz que piense que es mejor que los demás, que es especial, que te importa mucho. Luego de repente deja de prestarle atención. Se frío, responde con pocas palabras. Mira a otras personas como si fueran más interesantes que ella. Eso confundirá su cabeza. Querrás saber qué hizo mal, tratará de llamar tu atención. Pensará en ti todo el tiempo. Y no importa cuánto intente olvidarte, no podrás. Porque tú fuiste la persona que primero la hizo sentir en la cima y luego la derribó sin previo aviso.",
+  "segmentos": [
+   {
+    "inicio": 0.0,
+    "fin": 5.9,
+    "texto": "como destruir el ego de alguien y hacer que nunca te saque de su cabeza, usando psicología oscura."
+   },
+   {
+    "inicio": 6.1,
+    "fin": 9.6,
+    "texto": "Primero, necesitas hacer que esa persona se sienta muy importante."
+   },
+   {
+    "inicio": 10.0,
+    "fin": 13.6,
+    "texto": "Dile cosas buenas, alábala, haz que piense que es mejor que los demás,"
+   },
+   {
+    "inicio": 13.9,
+    "fin": 16.2,
+    "texto": "que es especial, que te importa mucho."
+   },
+   {
+    "inicio": 16.4,
+    "fin": 18.8,
+    "texto": "Luego de repente deja de prestarle atención."
+   },
+   {
+    "inicio": 19.2,
+    "fin": 21.3,
+    "texto": "Se frío, responde con pocas palabras."
+   },
+   {
+    "inicio": 21.7,
+    "fin": 24.9,
+    "texto": "Mira a otras personas como si fueran más interesantes que ella."
+   },
+   {
+    "inicio": 25.1,
+    "fin": 26.8,
+    "texto": "Eso confundirá su cabeza."
+   },
+   {
+    "inicio": 26.8,
+    "fin": 29.9,
+    "texto": "Querrás saber qué hizo mal, tratará de llamar tu atención."
+   },
+   {
+    "inicio": 30.2,
+    "fin": 31.8,
+    "texto": "Pensará en ti todo el tiempo."
+   },
+   {
+    "inicio": 32.1,
+    "fin": 34.9,
+    "texto": "Y no importa cuánto intente olvidarte, no podrás."
+   },
+   {
+    "inicio": 35.0,
+    "fin": 38.1,
+    "texto": "Porque tú fuiste la persona que primero la hizo sentir en la cima"
+   },
+   {
+    "inicio": 38.1,
+    "fin": 40.3,
+    "texto": "y luego la derribó sin previo aviso."
+   }
+  ],
+  "descripcion": "Cómo destruir el ego de alguien con psicología oscura 🧠🖤 Esta técnica de manipulación emocional hace que alguien no pueda sacarte de su cabeza. Primero lo elevas, luego lo ignoras. El contraste emocional es tan fuerte que la otra persona queda enganchada sin entender por qué. #controlmental #inteligenciaemocional #lenguajecorporal #manipulacion #psicologiaoscura ",
+  "musica": "Me and the Devil – Soap&Skin"
+ }
+}

@@ -1,0 +1,869 @@
+{
+ "id": "vmy54zx2u7",
+ "url": "https://vm.tiktok.com/YG7YvMjDv/",
+ "tiktok_id": "7713441579012230420",
+ "titulo": "¿Como se quita un Lunar? 😳 #sabiasque #homosapienstv",
+ "cuenta": "@homosapienstv",
+ "duracion": 60.0,
+ "ancho": 1080,
+ "alto": 1920,
+ "frames": 200,
+ "paso": 0.3,
+ "hojas": [
+  {
+   "file": "hoja-01.jpg",
+   "desde": 0.0,
+   "hasta": 4.5
+  },
+  {
+   "file": "hoja-02.jpg",
+   "desde": 4.8,
+   "hasta": 9.3
+  },
+  {
+   "file": "hoja-03.jpg",
+   "desde": 9.6,
+   "hasta": 14.1
+  },
+  {
+   "file": "hoja-04.jpg",
+   "desde": 14.4,
+   "hasta": 18.9
+  },
+  {
+   "file": "hoja-05.jpg",
+   "desde": 19.2,
+   "hasta": 23.7
+  },
+  {
+   "file": "hoja-06.jpg",
+   "desde": 24.0,
+   "hasta": 28.5
+  },
+  {
+   "file": "hoja-07.jpg",
+   "desde": 28.8,
+   "hasta": 33.3
+  },
+  {
+   "file": "hoja-08.jpg",
+   "desde": 33.6,
+   "hasta": 38.1
+  },
+  {
+   "file": "hoja-09.jpg",
+   "desde": 38.4,
+   "hasta": 42.9
+  },
+  {
+   "file": "hoja-10.jpg",
+   "desde": 43.2,
+   "hasta": 47.7
+  },
+  {
+   "file": "hoja-11.jpg",
+   "desde": 48.0,
+   "hasta": 52.5
+  },
+  {
+   "file": "hoja-12.jpg",
+   "desde": 52.8,
+   "hasta": 57.3
+  },
+  {
+   "file": "hoja-13.jpg",
+   "desde": 57.6,
+   "hasta": 59.7
+  }
+ ],
+ "portada": "portada.jpg",
+ "medidas": {
+  "cortes": [
+   19.7,
+   21.93,
+   24.27,
+   26.23,
+   37.53
+  ],
+  "n_cortes": 5,
+  "primer_corte_s": 19.7,
+  "cortes_por_10s": 0.83,
+  "plano_medio_s": 10.0,
+  "plano_mas_largo_s": 22.47,
+  "texto_pantalla": [
+   {
+    "desde": 0.0,
+    "hasta": 0.0,
+    "texto": "&Quépasa / SAPIENS",
+    "zona": "abajo"
+   },
+   {
+    "desde": 0.5,
+    "hasta": 0.5,
+    "texto": "cuando / SAPIENS",
+    "zona": "abajo"
+   },
+   {
+    "desde": 1.0,
+    "hasta": 1.0,
+    "texto": "te quitan / SAPIENS",
+    "zona": "abajo"
+   },
+   {
+    "desde": 1.5,
+    "hasta": 1.5,
+    "texto": "un lunar? / SAPIENS",
+    "zona": "abajo"
+   },
+   {
+    "desde": 2.0,
+    "hasta": 2.0,
+    "texto": "primero / SAPIENS",
+    "zona": "abajo"
+   },
+   {
+    "desde": 2.5,
+    "hasta": 2.5,
+    "texto": "adormecen / SAPIENS",
+    "zona": "abajo"
+   },
+   {
+    "desde": 3.0,
+    "hasta": 3.0,
+    "texto": "la zona / SAPIENS",
+    "zona": "abajo"
+   },
+   {
+    "desde": 3.5,
+    "hasta": 3.5,
+    "texto": "con anestesia / SAPIENS",
+    "zona": "abajo"
+   },
+   {
+    "desde": 4.0,
+    "hasta": 4.0,
+    "texto": "local / SAPIENS",
+    "zona": "abajo"
+   },
+   {
+    "desde": 4.5,
+    "hasta": 4.5,
+    "texto": "para que / SAPIENS",
+    "zona": "abajo"
+   },
+   {
+    "desde": 5.0,
+    "hasta": 5.0,
+    "texto": "20 / no sientas / SAPIENS",
+    "zona": "centro"
+   },
+   {
+    "desde": 5.5,
+    "hasta": 5.5,
+    "texto": "20 / SAPIENS",
+    "zona": "centro"
+   },
+   {
+    "desde": 6.0,
+    "hasta": 6.0,
+    "texto": "siellunar / SAPIENS",
+    "zona": "abajo"
+   },
+   {
+    "desde": 6.5,
+    "hasta": 6.5,
+    "texto": "sobresale / SAPIENS",
+    "zona": "abajo"
+   },
+   {
+    "desde": 7.0,
+    "hasta": 7.0,
+    "texto": "elmedico / SAPIENS",
+    "zona": "abajo"
+   },
+   {
+    "desde": 7.5,
+    "hasta": 7.5,
+    "texto": "and / SAPIENS",
+    "zona": "abajo"
+   },
+   {
+    "desde": 8.0,
+    "hasta": 8.0,
+    "texto": "cortarlo / SAPIENS",
+    "zona": "abajo"
+   },
+   {
+    "desde": 8.5,
+    "hasta": 8.5,
+    "texto": "alras / SAPIENS",
+    "zona": "abajo"
+   },
+   {
+    "desde": 9.0,
+    "hasta": 9.0,
+    "texto": "SAPIENS",
+    "zona": "abajo"
+   },
+   {
+    "desde": 9.5,
+    "hasta": 9.5,
+    "texto": "conuna / SAPIENS",
+    "zona": "abajo"
+   },
+   {
+    "desde": 10.0,
+    "hasta": 10.0,
+    "texto": "pequena / SAPIENS",
+    "zona": "abajo"
+   },
+   {
+    "desde": 10.5,
+    "hasta": 10.5,
+    "texto": "cuchilla / SAPIENS",
+    "zona": "abajo"
+   },
+   {
+    "desde": 11.0,
+    "hasta": 11.0,
+    "texto": "pero / SAPIENS",
+    "zona": "abajo"
+   },
+   {
+    "desde": 11.5,
+    "hasta": 11.5,
+    "texto": "retirarlo / SAPIENS",
+    "zona": "abajo"
+   },
+   {
+    "desde": 12.0,
+    "hasta": 12.5,
+    "texto": "completo / SAPIENS",
+    "zona": "abajo"
+   },
+   {
+    "desde": 13.0,
+    "hasta": 13.0,
+    "texto": "hace / SAPIENS",
+    "zona": "abajo"
+   },
+   {
+    "desde": 13.5,
+    "hasta": 13.5,
+    "texto": "un corte / SAPIENS",
+    "zona": "abajo"
+   },
+   {
+    "desde": 14.0,
+    "hasta": 14.0,
+    "texto": "alrededor / SAPIENS",
+    "zona": "abajo"
+   },
+   {
+    "desde": 14.5,
+    "hasta": 14.5,
+    "texto": "yextrae / SAPIENS",
+    "zona": "abajo"
+   },
+   {
+    "desde": 15.0,
+    "hasta": 15.0,
+    "texto": "tambien / SAPIENS",
+    "zona": "abajo"
+   },
+   {
+    "desde": 15.5,
+    "hasta": 15.5,
+    "texto": "una pequena / SAPIENS",
+    "zona": "abajo"
+   },
+   {
+    "desde": 16.0,
+    "hasta": 16.0,
+    "texto": "parte / SAPIENS",
+    "zona": "abajo"
+   },
+   {
+    "desde": 16.5,
+    "hasta": 16.5,
+    "texto": "SAPIENS",
+    "zona": "abajo"
+   },
+   {
+    "desde": 17.0,
+    "hasta": 17.0,
+    "texto": "pordebajo / SAPIENS",
+    "zona": "abajo"
+   },
+   {
+    "desde": 17.5,
+    "hasta": 17.5,
+    "texto": "despues / SAPIENS",
+    "zona": "abajo"
+   },
+   {
+    "desde": 18.0,
+    "hasta": 18.0,
+    "texto": "cierra / SAPIENS",
+    "zona": "abajo"
+   },
+   {
+    "desde": 18.5,
+    "hasta": 18.5,
+    "texto": "la herida / SAPIENS",
+    "zona": "abajo"
+   },
+   {
+    "desde": 19.0,
+    "hasta": 19.0,
+    "texto": "con puntos / SAPIENS",
+    "zona": "abajo"
+   },
+   {
+    "desde": 19.5,
+    "hasta": 19.5,
+    "texto": "muchas / SAR",
+    "zona": "abajo"
+   },
+   {
+    "desde": 20.0,
+    "hasta": 20.0,
+    "texto": "veces / SAR",
+    "zona": "abajo"
+   },
+   {
+    "desde": 20.5,
+    "hasta": 20.5,
+    "texto": "elllunar / SAR",
+    "zona": "abajo"
+   },
+   {
+    "desde": 21.0,
+    "hasta": 21.0,
+    "texto": "seenvia / SAR",
+    "zona": "abajo"
+   },
+   {
+    "desde": 21.5,
+    "hasta": 21.5,
+    "texto": "laboratorio / SAR",
+    "zona": "abajo"
+   },
+   {
+    "desde": 22.0,
+    "hasta": 22.0,
+    "texto": "donde / SAPIENS",
+    "zona": "abajo"
+   },
+   {
+    "desde": 22.5,
+    "hasta": 22.5,
+    "texto": "loanalizan",
+    "zona": "abajo"
+   },
+   {
+    "desde": 23.0,
+    "hasta": 23.5,
+    "texto": "microscopio",
+    "zona": "abajo"
+   },
+   {
+    "desde": 24.0,
+    "hasta": 24.0,
+    "texto": "comprobar",
+    "zona": "abajo"
+   },
+   {
+    "desde": 24.5,
+    "hasta": 24.5,
+    "texto": "celulas / SAPIENS",
+    "zona": "abajo"
+   },
+   {
+    "desde": 25.0,
+    "hasta": 25.0,
+    "texto": "sean / SAPIENS",
+    "zona": "abajo"
+   },
+   {
+    "desde": 25.5,
+    "hasta": 25.5,
+    "texto": "normales / SAPIENS",
+    "zona": "abajo"
+   },
+   {
+    "desde": 26.0,
+    "hasta": 26.5,
+    "texto": "finalmente / SAPIENS",
+    "zona": "abajo"
+   },
+   {
+    "desde": 27.0,
+    "hasta": 27.5,
+    "texto": "cicatriza / SAPIENS",
+    "zona": "abajo"
+   },
+   {
+    "desde": 28.0,
+    "hasta": 28.0,
+    "texto": "SAPIENS",
+    "zona": "abajo"
+   },
+   {
+    "desde": 28.5,
+    "hasta": 28.5,
+    "texto": "quedar / SAPIENS",
+    "zona": "abajo"
+   },
+   {
+    "desde": 29.0,
+    "hasta": 29.0,
+    "texto": "una pequena / SAPIENS",
+    "zona": "abajo"
+   },
+   {
+    "desde": 29.5,
+    "hasta": 29.5,
+    "texto": "marca / SAPIENS",
+    "zona": "abajo"
+   },
+   {
+    "desde": 30.0,
+    "hasta": 30.0,
+    "texto": "algo / SAPIENS",
+    "zona": "abajo"
+   },
+   {
+    "desde": 30.5,
+    "hasta": 30.5,
+    "texto": "similar / SAPIENS",
+    "zona": "abajo"
+   },
+   {
+    "desde": 31.0,
+    "hasta": 31.0,
+    "texto": "con los / SAPIENS",
+    "zona": "abajo"
+   },
+   {
+    "desde": 31.5,
+    "hasta": 32.0,
+    "texto": "acrocordones / SAPIENS",
+    "zona": "abajo"
+   },
+   {
+    "desde": 32.5,
+    "hasta": 32.5,
+    "texto": "pequenas / SAPIENS",
+    "zona": "abajo"
+   },
+   {
+    "desde": 33.0,
+    "hasta": 33.0,
+    "texto": "bolitas / SAPIENS",
+    "zona": "abajo"
+   },
+   {
+    "desde": 33.5,
+    "hasta": 33.5,
+    "texto": "SAPIENS",
+    "zona": "abajo"
+   },
+   {
+    "desde": 34.0,
+    "hasta": 34.5,
+    "texto": "delcuello / SAPIENS",
+    "zona": "abajo"
+   },
+   {
+    "desde": 35.0,
+    "hasta": 35.0,
+    "texto": "axilas / SAPIENS",
+    "zona": "abajo"
+   },
+   {
+    "desde": 35.5,
+    "hasta": 36.0,
+    "texto": "oparpados / SAPIENS",
+    "zona": "abajo"
+   },
+   {
+    "desde": 36.5,
+    "hasta": 36.5,
+    "texto": "sison / SAPIENS",
+    "zona": "abajo"
+   },
+   {
+    "desde": 37.0,
+    "hasta": 37.0,
+    "texto": "pequenos / SAPIENS",
+    "zona": "abajo"
+   },
+   {
+    "desde": 37.5,
+    "hasta": 37.5,
+    "texto": "ellmedico / SAPIENS",
+    "zona": "abajo"
+   },
+   {
+    "desde": 38.0,
+    "hasta": 38.0,
+    "texto": "SAPIENS",
+    "zona": "abajo"
+   },
+   {
+    "desde": 38.5,
+    "hasta": 38.5,
+    "texto": "sujetarlos / SAPIENS",
+    "zona": "abajo"
+   },
+   {
+    "desde": 39.0,
+    "hasta": 39.0,
+    "texto": "con unas / SAPIENS",
+    "zona": "abajo"
+   },
+   {
+    "desde": 39.5,
+    "hasta": 39.5,
+    "texto": "pinzas / SAPIENS",
+    "zona": "abajo"
+   },
+   {
+    "desde": 40.0,
+    "hasta": 40.0,
+    "texto": "ycortarlos / SAPIENS",
+    "zona": "abajo"
+   },
+   {
+    "desde": 40.5,
+    "hasta": 41.0,
+    "texto": "la base / SAPIENS",
+    "zona": "abajo"
+   },
+   {
+    "desde": 41.5,
+    "hasta": 41.5,
+    "texto": "con elpaso / SAPIENS",
+    "zona": "abajo"
+   },
+   {
+    "desde": 42.0,
+    "hasta": 42.0,
+    "texto": "de losdias / SAPIENS",
+    "zona": "abajo"
+   },
+   {
+    "desde": 42.5,
+    "hasta": 42.5,
+    "texto": "la herida / SAPIENS",
+    "zona": "abajo"
+   },
+   {
+    "desde": 43.0,
+    "hasta": 43.5,
+    "texto": "se cierra / SAPIENS",
+    "zona": "abajo"
+   },
+   {
+    "desde": 44.0,
+    "hasta": 44.0,
+    "texto": "otra opcion / SAPIENS",
+    "zona": "abajo"
+   },
+   {
+    "desde": 44.5,
+    "hasta": 44.5,
+    "texto": "esamarrar / SAPIENS",
+    "zona": "abajo"
+   },
+   {
+    "desde": 45.0,
+    "hasta": 45.5,
+    "texto": "fuertemente / SAPIENS",
+    "zona": "abajo"
+   },
+   {
+    "desde": 46.0,
+    "hasta": 46.5,
+    "texto": "para cortar / SAPIENS",
+    "zona": "abajo"
+   },
+   {
+    "desde": 47.0,
+    "hasta": 47.5,
+    "texto": "la circulacion / SAPIENS",
+    "zona": "abajo"
+   },
+   {
+    "desde": 48.0,
+    "hasta": 48.0,
+    "texto": "algunas / SAPIENS",
+    "zona": "abajo"
+   },
+   {
+    "desde": 48.5,
+    "hasta": 48.5,
+    "texto": "personas / SAPIENS",
+    "zona": "abajo"
+   },
+   {
+    "desde": 49.0,
+    "hasta": 49.5,
+    "texto": "un cabello / SAPIENS",
+    "zona": "abajo"
+   },
+   {
+    "desde": 50.0,
+    "hasta": 50.0,
+    "texto": "yamarran / SAPIENS",
+    "zona": "abajo"
+   },
+   {
+    "desde": 50.5,
+    "hasta": 50.5,
+    "texto": "bolita / SAPIENS",
+    "zona": "abajo"
+   },
+   {
+    "desde": 51.0,
+    "hasta": 51.0,
+    "texto": "para / SAPIENS",
+    "zona": "abajo"
+   },
+   {
+    "desde": 51.5,
+    "hasta": 51.5,
+    "texto": "ahogarla / SAPIENS",
+    "zona": "abajo"
+   },
+   {
+    "desde": 52.0,
+    "hasta": 52.5,
+    "texto": "sin sangre / SAPIENS",
+    "zona": "abajo"
+   },
+   {
+    "desde": 53.0,
+    "hasta": 53.0,
+    "texto": "eltejido / SAPIENS",
+    "zona": "abajo"
+   },
+   {
+    "desde": 53.5,
+    "hasta": 53.5,
+    "texto": "seseca / SAPIENS",
+    "zona": "abajo"
+   },
+   {
+    "desde": 54.0,
+    "hasta": 54.5,
+    "texto": "se oscurece / SAPIENS",
+    "zona": "abajo"
+   },
+   {
+    "desde": 55.0,
+    "hasta": 55.0,
+    "texto": "ytermina / SAPIENS",
+    "zona": "abajo"
+   },
+   {
+    "desde": 55.5,
+    "hasta": 55.5,
+    "texto": "desprendiendose / SAPIENS",
+    "zona": "abajo"
+   },
+   {
+    "desde": 56.0,
+    "hasta": 56.5,
+    "texto": "solo / SAPIENS",
+    "zona": "abajo"
+   },
+   {
+    "desde": 57.0,
+    "hasta": 57.5,
+    "texto": "despues / SAPIENS",
+    "zona": "abajo"
+   },
+   {
+    "desde": 58.0,
+    "hasta": 58.0,
+    "texto": "aunque / SAPIENS",
+    "zona": "abajo"
+   },
+   {
+    "desde": 58.5,
+    "hasta": 58.5,
+    "texto": "noes / SAPIENS",
+    "zona": "abajo"
+   },
+   {
+    "desde": 59.0,
+    "hasta": 59.5,
+    "texto": "recomendable / SAPIENS",
+    "zona": "abajo"
+   }
+  ],
+  "primer_texto_s": 0.0,
+  "texto_gancho": "&Quépasa / SAPIENS | cuando / SAPIENS | te quitan / SAPIENS | un lunar? / SAPIENS | primero / SAPIENS | adormecen / SAPIENS",
+  "palabras_texto_gancho": 14,
+  "pct_tiempo_con_texto": 100,
+  "habla": {
+   "hay_voz": true,
+   "primera_palabra_s": 0.0,
+   "palabras": 178,
+   "palabras_por_seg": 2.97,
+   "palabras_por_seg_hablando": 3.42,
+   "palabras_primeros_3s": 11,
+   "frase_primeros_3s": "¿Qué pasa cuando te quitan un lunar? Primero adormes en la"
+  },
+  "volumen": {
+   "integrado_lufs": -20.6,
+   "por_segundo": [
+    -49.5,
+    -20.5,
+    -19.4,
+    -20.0,
+    -20.9,
+    -20.2,
+    -19.2,
+    -21.3,
+    -20.4,
+    -20.5,
+    -23.1,
+    -19.1,
+    -19.8,
+    -21.0,
+    -20.5,
+    -21.2,
+    -21.8,
+    -21.9,
+    -19.5,
+    -24.4,
+    -18.7,
+    -18.7,
+    -21.1,
+    -20.9,
+    -21.6,
+    -20.3,
+    -21.4,
+    -20.6,
+    -21.8,
+    -23.1,
+    -21.3,
+    -22.4,
+    -23.2,
+    -21.3,
+    -20.3,
+    -20.8,
+    -25.7,
+    -20.9,
+    -20.9,
+    -20.6,
+    -20.6,
+    -24.6,
+    -20.6,
+    -23.6,
+    -21.8,
+    -21.8,
+    -21.7,
+    -23.4,
+    -22.2,
+    -19.9,
+    -20.4,
+    -21.2,
+    -23.4,
+    -21.9,
+    -21.4,
+    -21.8,
+    -19.2,
+    -21.9,
+    -20.5,
+    -23.1
+   ],
+   "silencios": []
+  }
+ },
+ "m": {
+  "vistas": 23100000,
+  "likes": 1200000,
+  "coment": 4573,
+  "compart": 55800,
+  "guard": 99252
+ },
+ "audio": {
+  "url": "https://vm.tiktok.com/YG7YvMjDv/",
+  "idioma": "es",
+  "modelo": "small",
+  "texto": "¿Qué pasa cuando te quitan un lunar? Primero adormes en la zona con anestesia local para que no sientas dolor. Si el lunar sobresale, el médico puede cortarlo al ras de la piel con una pequeña cuchilla. Pero, si necesita retirarlo completo, hace un corte alrededor y extrae también una pequeña parte de tejido por debajo. Después, cierra la herida con puntos. Muchas veces, el lunar se envía a un laboratorio donde lo analizan al microscopio para comprobar que sus células sean normales. Finalmente, la piel cicatrisa y puede quedar una pequeña marca. Algo similar pasa con los acrocordones, esas pequeñas bolitas de piel que cuelgan del cuello, axilas o párpados. Si son pequeños, el médico puede sujetarlos con unas pinzas y cortarlos desde la base. Con el paso de los días, la herida se cierra. Otra opción es amarrar fuertemente la base para cortar la circulación. Algunas personas colocan un cabello y amarran la bolita para ahogarla. Sin sangre, el tejido se seca, se oscurece y termina desprendiéndose solo días después, aunque no es lo más recomendable.",
+  "segmentos": [
+   {
+    "inicio": 0.0,
+    "fin": 1.7,
+    "texto": "¿Qué pasa cuando te quitan un lunar?"
+   },
+   {
+    "inicio": 2.0,
+    "fin": 5.7,
+    "texto": "Primero adormes en la zona con anestesia local para que no sientas dolor."
+   },
+   {
+    "inicio": 6.1,
+    "fin": 10.7,
+    "texto": "Si el lunar sobresale, el médico puede cortarlo al ras de la piel con una pequeña cuchilla."
+   },
+   {
+    "inicio": 11.0,
+    "fin": 17.3,
+    "texto": "Pero, si necesita retirarlo completo, hace un corte alrededor y extrae también una pequeña parte de tejido por debajo."
+   },
+   {
+    "inicio": 17.6,
+    "fin": 19.3,
+    "texto": "Después, cierra la herida con puntos."
+   },
+   {
+    "inicio": 19.8,
+    "fin": 26.1,
+    "texto": "Muchas veces, el lunar se envía a un laboratorio donde lo analizan al microscopio para comprobar que sus células sean normales."
+   },
+   {
+    "inicio": 26.1,
+    "fin": 29.7,
+    "texto": "Finalmente, la piel cicatrisa y puede quedar una pequeña marca."
+   },
+   {
+    "inicio": 30.1,
+    "fin": 36.3,
+    "texto": "Algo similar pasa con los acrocordones, esas pequeñas bolitas de piel que cuelgan del cuello, axilas o párpados."
+   },
+   {
+    "inicio": 36.8,
+    "fin": 41.1,
+    "texto": "Si son pequeños, el médico puede sujetarlos con unas pinzas y cortarlos desde la base."
+   },
+   {
+    "inicio": 41.5,
+    "fin": 43.5,
+    "texto": "Con el paso de los días, la herida se cierra."
+   },
+   {
+    "inicio": 44.1,
+    "fin": 47.7,
+    "texto": "Otra opción es amarrar fuertemente la base para cortar la circulación."
+   },
+   {
+    "inicio": 48.1,
+    "fin": 51.9,
+    "texto": "Algunas personas colocan un cabello y amarran la bolita para ahogarla."
+   },
+   {
+    "inicio": 51.9,
+    "fin": 59.7,
+    "texto": "Sin sangre, el tejido se seca, se oscurece y termina desprendiéndose solo días después, aunque no es lo más recomendable."
+   }
+  ],
+  "descripcion": "¿Como se quita un Lunar? 😳 #sabiasque #homosapienstv ",
+  "musica": "original sound – homosapiens"
+ }
+}

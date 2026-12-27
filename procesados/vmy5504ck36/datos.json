@@ -1,0 +1,966 @@
+{
+ "id": "vmy5504ck36",
+ "url": "https://vm.tiktok.com/YG77wKDPB/",
+ "tiktok_id": "7573877068757224711",
+ "titulo": "¿Qué animal podría ARRANCARTE la cara de un arañazo? 😳 #sabiasque",
+ "cuenta": "@homosapienstv",
+ "duracion": 62.0,
+ "ancho": 1080,
+ "alto": 1920,
+ "frames": 209,
+ "paso": 0.3,
+ "hojas": [
+  {
+   "file": "hoja-01.jpg",
+   "desde": 0.0,
+   "hasta": 4.5
+  },
+  {
+   "file": "hoja-02.jpg",
+   "desde": 4.8,
+   "hasta": 9.3
+  },
+  {
+   "file": "hoja-03.jpg",
+   "desde": 9.6,
+   "hasta": 14.1
+  },
+  {
+   "file": "hoja-04.jpg",
+   "desde": 14.4,
+   "hasta": 18.9
+  },
+  {
+   "file": "hoja-05.jpg",
+   "desde": 19.2,
+   "hasta": 23.7
+  },
+  {
+   "file": "hoja-06.jpg",
+   "desde": 24.0,
+   "hasta": 28.5
+  },
+  {
+   "file": "hoja-07.jpg",
+   "desde": 28.8,
+   "hasta": 33.3
+  },
+  {
+   "file": "hoja-08.jpg",
+   "desde": 33.6,
+   "hasta": 38.1
+  },
+  {
+   "file": "hoja-09.jpg",
+   "desde": 38.4,
+   "hasta": 42.9
+  },
+  {
+   "file": "hoja-10.jpg",
+   "desde": 43.2,
+   "hasta": 47.7
+  },
+  {
+   "file": "hoja-11.jpg",
+   "desde": 48.0,
+   "hasta": 52.5
+  },
+  {
+   "file": "hoja-12.jpg",
+   "desde": 52.8,
+   "hasta": 57.3
+  },
+  {
+   "file": "hoja-13.jpg",
+   "desde": 57.6,
+   "hasta": 62.1
+  },
+  {
+   "file": "hoja-14.jpg",
+   "desde": 62.4,
+   "hasta": 62.4
+  }
+ ],
+ "portada": "portada.jpg",
+ "medidas": {
+  "cortes": [
+   15.32,
+   35.97,
+   44.71,
+   50.15,
+   57.16,
+   60.49
+  ],
+  "n_cortes": 6,
+  "primer_corte_s": 15.32,
+  "cortes_por_10s": 0.97,
+  "plano_medio_s": 8.86,
+  "plano_mas_largo_s": 20.65,
+  "texto_pantalla": [
+   {
+    "desde": 0.0,
+    "hasta": 0.0,
+    "texto": "Animal",
+    "zona": "abajo"
+   },
+   {
+    "desde": 0.5,
+    "hasta": 0.5,
+    "texto": "Podria",
+    "zona": "abajo"
+   },
+   {
+    "desde": 1.0,
+    "hasta": 1.0,
+    "texto": "arrancarte",
+    "zona": "abajo"
+   },
+   {
+    "desde": 1.5,
+    "hasta": 1.5,
+    "texto": "lacara",
+    "zona": "abajo"
+   },
+   {
+    "desde": 2.0,
+    "hasta": 2.0,
+    "texto": "solo aranazo?",
+    "zona": "abajo"
+   },
+   {
+    "desde": 2.5,
+    "hasta": 2.5,
+    "texto": "soloaranazo?",
+    "zona": "abajo"
+   },
+   {
+    "desde": 3.0,
+    "hasta": 3.0,
+    "texto": "Ungato",
+    "zona": "abajo"
+   },
+   {
+    "desde": 3.5,
+    "hasta": 3.5,
+    "texto": "domestico",
+    "zona": "abajo"
+   },
+   {
+    "desde": 4.0,
+    "hasta": 4.5,
+    "texto": "esinocente",
+    "zona": "abajo"
+   },
+   {
+    "desde": 5.0,
+    "hasta": 5.0,
+    "texto": "rapido",
+    "zona": "abajo"
+   },
+   {
+    "desde": 5.5,
+    "hasta": 5.5,
+    "texto": "Su",
+    "zona": "abajo"
+   },
+   {
+    "desde": 6.0,
+    "hasta": 6.0,
+    "texto": "aranazo",
+    "zona": "abajo"
+   },
+   {
+    "desde": 6.5,
+    "hasta": 6.5,
+    "texto": "corte la",
+    "zona": "abajo"
+   },
+   {
+    "desde": 7.0,
+    "hasta": 7.0,
+    "texto": "@Sapiens / superficial",
+    "zona": "centro"
+   },
+   {
+    "desde": 7.5,
+    "hasta": 7.5,
+    "texto": "@Sapiens / dejando",
+    "zona": "centro"
+   },
+   {
+    "desde": 8.0,
+    "hasta": 8.0,
+    "texto": "@Sapiens / marcas",
+    "zona": "centro"
+   },
+   {
+    "desde": 8.5,
+    "hasta": 8.5,
+    "texto": "@Sapiens / delgadas",
+    "zona": "centro"
+   },
+   {
+    "desde": 9.0,
+    "hasta": 9.5,
+    "texto": "@Sapiens / yrojas",
+    "zona": "centro"
+   },
+   {
+    "desde": 10.0,
+    "hasta": 10.0,
+    "texto": "@Sapiens / Pero",
+    "zona": "centro"
+   },
+   {
+    "desde": 10.5,
+    "hasta": 10.5,
+    "texto": "@Sapiens / nada",
+    "zona": "centro"
+   },
+   {
+    "desde": 11.0,
+    "hasta": 11.0,
+    "texto": "@Sapiens / grave",
+    "zona": "centro"
+   },
+   {
+    "desde": 11.5,
+    "hasta": 11.5,
+    "texto": "@Sapiens / Un mapache",
+    "zona": "centro"
+   },
+   {
+    "desde": 12.0,
+    "hasta": 12.0,
+    "texto": "@Sapiens / esmas",
+    "zona": "centro"
+   },
+   {
+    "desde": 12.5,
+    "hasta": 12.5,
+    "texto": "@Sapiens / fuerte",
+    "zona": "centro"
+   },
+   {
+    "desde": 13.0,
+    "hasta": 13.0,
+    "texto": "@Sapiens / parece",
+    "zona": "centro"
+   },
+   {
+    "desde": 13.5,
+    "hasta": 13.5,
+    "texto": "@Sapiens / Sugarra",
+    "zona": "centro"
+   },
+   {
+    "desde": 14.0,
+    "hasta": 14.0,
+    "texto": "@Sapiens / curva",
+    "zona": "centro"
+   },
+   {
+    "desde": 14.5,
+    "hasta": 14.5,
+    "texto": "desgarra",
+    "zona": "abajo"
+   },
+   {
+    "desde": 15.0,
+    "hasta": 15.0,
+    "texto": "@Sapiens / una capa",
+    "zona": "centro"
+   },
+   {
+    "desde": 15.5,
+    "hasta": 15.5,
+    "texto": "completa",
+    "zona": "abajo"
+   },
+   {
+    "desde": 16.0,
+    "hasta": 16.0,
+    "texto": "de piel",
+    "zona": "abajo"
+   },
+   {
+    "desde": 16.5,
+    "hasta": 16.5,
+    "texto": "como si",
+    "zona": "abajo"
+   },
+   {
+    "desde": 17.0,
+    "hasta": 17.0,
+    "texto": "arrancara",
+    "zona": "abajo"
+   },
+   {
+    "desde": 17.5,
+    "hasta": 17.5,
+    "texto": "una tira",
+    "zona": "abajo"
+   },
+   {
+    "desde": 18.0,
+    "hasta": 18.0,
+    "texto": "arranca",
+    "zona": "abajo"
+   },
+   {
+    "desde": 18.5,
+    "hasta": 19.0,
+    "texto": "la cara",
+    "zona": "abajo"
+   },
+   {
+    "desde": 19.5,
+    "hasta": 19.5,
+    "texto": "marca",
+    "zona": "abajo"
+   },
+   {
+    "desde": 20.0,
+    "hasta": 20.0,
+    "texto": "@Sapiens / XX / surcos",
+    "zona": "arriba"
+   },
+   {
+    "desde": 20.5,
+    "hasta": 21.0,
+    "texto": "@Sapiens / XX / profundos",
+    "zona": "arriba"
+   },
+   {
+    "desde": 21.5,
+    "hasta": 22.0,
+    "texto": "@Sapiens / XX / Unlince",
+    "zona": "arriba"
+   },
+   {
+    "desde": 22.5,
+    "hasta": 22.5,
+    "texto": "@Sapiens / XX / Unsolo",
+    "zona": "arriba"
+   },
+   {
+    "desde": 23.0,
+    "hasta": 23.5,
+    "texto": "@Sapiens / XX / manotazo",
+    "zona": "arriba"
+   },
+   {
+    "desde": 24.0,
+    "hasta": 24.0,
+    "texto": "@Sapiens / XX / lapiel",
+    "zona": "arriba"
+   },
+   {
+    "desde": 24.5,
+    "hasta": 25.0,
+    "texto": "@Sapiens / XX / una navaja",
+    "zona": "arriba"
+   },
+   {
+    "desde": 25.5,
+    "hasta": 25.5,
+    "texto": "@Sapiens / XX / Levanta",
+    "zona": "arriba"
+   },
+   {
+    "desde": 26.0,
+    "hasta": 26.0,
+    "texto": "@Sapiens / XX / un",
+    "zona": "arriba"
+   },
+   {
+    "desde": 26.5,
+    "hasta": 27.0,
+    "texto": "@Sapiens / XX / completo",
+    "zona": "arriba"
+   },
+   {
+    "desde": 27.5,
+    "hasta": 27.5,
+    "texto": "@Sapiens / XX / piel",
+    "zona": "arriba"
+   },
+   {
+    "desde": 28.0,
+    "hasta": 28.0,
+    "texto": "@Sapiens / XX / ydeja",
+    "zona": "arriba"
+   },
+   {
+    "desde": 28.5,
+    "hasta": 28.5,
+    "texto": "@Sapiens / XXX / elpomulo",
+    "zona": "arriba"
+   },
+   {
+    "desde": 29.0,
+    "hasta": 29.5,
+    "texto": "@Sapiens / XXXM / expuesto",
+    "zona": "arriba"
+   },
+   {
+    "desde": 30.0,
+    "hasta": 30.5,
+    "texto": "aSapie / XXX",
+    "zona": "arriba"
+   },
+   {
+    "desde": 31.0,
+    "hasta": 31.0,
+    "texto": "aSapii / XXX / golpea",
+    "zona": "arriba"
+   },
+   {
+    "desde": 31.5,
+    "hasta": 31.5,
+    "texto": "XXX / todala",
+    "zona": "centro"
+   },
+   {
+    "desde": 32.0,
+    "hasta": 32.5,
+    "texto": "XXX / pata",
+    "zona": "centro"
+   },
+   {
+    "desde": 33.0,
+    "hasta": 33.0,
+    "texto": "@Sapiens / XXX / Elimpacto",
+    "zona": "arriba"
+   },
+   {
+    "desde": 33.5,
+    "hasta": 33.5,
+    "texto": "apiens / desgarra",
+    "zona": "centro"
+   },
+   {
+    "desde": 34.0,
+    "hasta": 34.0,
+    "texto": "@Saprens / cara",
+    "zona": "centro"
+   },
+   {
+    "desde": 34.5,
+    "hasta": 34.5,
+    "texto": "@sar / levanta",
+    "zona": "centro"
+   },
+   {
+    "desde": 35.0,
+    "hasta": 35.0,
+    "texto": "@Sapiens / como si",
+    "zona": "centro"
+   },
+   {
+    "desde": 35.5,
+    "hasta": 35.5,
+    "texto": "@Sapiens / plastilina",
+    "zona": "centro"
+   },
+   {
+    "desde": 36.0,
+    "hasta": 36.0,
+    "texto": "XXX / plastilina",
+    "zona": "centro"
+   },
+   {
+    "desde": 36.5,
+    "hasta": 36.5,
+    "texto": "XXX / dejando",
+    "zona": "centro"
+   },
+   {
+    "desde": 37.0,
+    "hasta": 37.0,
+    "texto": "XXX / parte",
+    "zona": "centro"
+   },
+   {
+    "desde": 37.5,
+    "hasta": 37.5,
+    "texto": "XXX / hueso",
+    "zona": "centro"
+   },
+   {
+    "desde": 38.0,
+    "hasta": 38.5,
+    "texto": "XXX / expuesto",
+    "zona": "centro"
+   },
+   {
+    "desde": 39.0,
+    "hasta": 39.0,
+    "texto": "@Sapiens / XXX / Untigre",
+    "zona": "arriba"
+   },
+   {
+    "desde": 39.5,
+    "hasta": 40.0,
+    "texto": "@Sapiens / XXX / bengala",
+    "zona": "arriba"
+   },
+   {
+    "desde": 40.5,
+    "hasta": 40.5,
+    "texto": "@Sapiens / XXX / Un solo",
+    "zona": "arriba"
+   },
+   {
+    "desde": 41.0,
+    "hasta": 41.0,
+    "texto": "@sapien / XXX / manotazo",
+    "zona": "arriba"
+   },
+   {
+    "desde": 41.5,
+    "hasta": 41.5,
+    "texto": "XXX / arranca",
+    "zona": "centro"
+   },
+   {
+    "desde": 42.0,
+    "hasta": 42.0,
+    "texto": "osag / XXX / todala",
+    "zona": "arriba"
+   },
+   {
+    "desde": 42.5,
+    "hasta": 42.5,
+    "texto": "XXX / mejilla",
+    "zona": "centro"
+   },
+   {
+    "desde": 43.0,
+    "hasta": 43.0,
+    "texto": "XXX / parte delojo",
+    "zona": "centro"
+   },
+   {
+    "desde": 43.5,
+    "hasta": 43.5,
+    "texto": "XXX / ylo",
+    "zona": "centro"
+   },
+   {
+    "desde": 44.0,
+    "hasta": 44.0,
+    "texto": "XXX / que queda",
+    "zona": "centro"
+   },
+   {
+    "desde": 44.5,
+    "hasta": 44.5,
+    "texto": "XXX / cavidad",
+    "zona": "centro"
+   },
+   {
+    "desde": 45.0,
+    "hasta": 45.0,
+    "texto": "XXX / hundida",
+    "zona": "centro"
+   },
+   {
+    "desde": 45.5,
+    "hasta": 46.0,
+    "texto": "XXX / destruida",
+    "zona": "centro"
+   },
+   {
+    "desde": 46.5,
+    "hasta": 46.5,
+    "texto": "Ysi",
+    "zona": "abajo"
+   },
+   {
+    "desde": 47.0,
+    "hasta": 47.0,
+    "texto": "@Sapiens / seguir",
+    "zona": "centro"
+   },
+   {
+    "desde": 47.5,
+    "hasta": 47.5,
+    "texto": "@Sapiens / aprendiendo",
+    "zona": "centro"
+   },
+   {
+    "desde": 48.0,
+    "hasta": 48.0,
+    "texto": "@Sapiens / estosvideos",
+    "zona": "centro"
+   },
+   {
+    "desde": 48.5,
+    "hasta": 48.5,
+    "texto": "@Sapiens / olvides",
+    "zona": "centro"
+   },
+   {
+    "desde": 49.0,
+    "hasta": 49.5,
+    "texto": "@Sapiens / seguirnos",
+    "zona": "centro"
+   },
+   {
+    "desde": 50.0,
+    "hasta": 50.0,
+    "texto": "XXX/4 / Yel",
+    "zona": "centro"
+   },
+   {
+    "desde": 50.5,
+    "hasta": 50.5,
+    "texto": "@Sapiens / XXXV4 / maximo",
+    "zona": "arriba"
+   },
+   {
+    "desde": 51.0,
+    "hasta": 51.0,
+    "texto": "@Sapiens / XXXV / ganador",
+    "zona": "arriba"
+   },
+   {
+    "desde": 51.5,
+    "hasta": 51.5,
+    "texto": "@Sapiens / XXXVV / ganador",
+    "zona": "arriba"
+   },
+   {
+    "desde": 52.0,
+    "hasta": 52.0,
+    "texto": "@Sapiens / XXXVA / eloso",
+    "zona": "arriba"
+   },
+   {
+    "desde": 52.5,
+    "hasta": 52.5,
+    "texto": "@Sapiens / XXXVA / grizzly",
+    "zona": "arriba"
+   },
+   {
+    "desde": 53.0,
+    "hasta": 53.0,
+    "texto": "@Sapiens / XXXVQ / garra de",
+    "zona": "arriba"
+   },
+   {
+    "desde": 53.5,
+    "hasta": 53.5,
+    "texto": "@Sapiens / XXXVQ",
+    "zona": "arriba"
+   },
+   {
+    "desde": 54.0,
+    "hasta": 54.0,
+    "texto": "@Sapiens / XXXVV / centimetros",
+    "zona": "arriba"
+   },
+   {
+    "desde": 54.5,
+    "hasta": 54.5,
+    "texto": "@Sapiens / XXXVA / como",
+    "zona": "arriba"
+   },
+   {
+    "desde": 55.0,
+    "hasta": 55.0,
+    "texto": "@Sapiens / XXXVV / un gancho",
+    "zona": "arriba"
+   },
+   {
+    "desde": 55.5,
+    "hasta": 55.5,
+    "texto": "@Sapiens / XXXV4 / Elgolpe",
+    "zona": "arriba"
+   },
+   {
+    "desde": 56.0,
+    "hasta": 56.0,
+    "texto": "@Sapiens / XXXV4 / arranca",
+    "zona": "arriba"
+   },
+   {
+    "desde": 56.5,
+    "hasta": 56.5,
+    "texto": "@Sapiens / XXXVAV / todala",
+    "zona": "arriba"
+   },
+   {
+    "desde": 57.0,
+    "hasta": 57.0,
+    "texto": "@Sapiens / XXXVAA / mitadde",
+    "zona": "arriba"
+   },
+   {
+    "desde": 57.5,
+    "hasta": 57.5,
+    "texto": "@Sapiens / rAAXXX / la cara",
+    "zona": "arriba"
+   },
+   {
+    "desde": 58.0,
+    "hasta": 58.0,
+    "texto": "@Sapiens / XXXVAV / frente",
+    "zona": "arriba"
+   },
+   {
+    "desde": 58.5,
+    "hasta": 58.5,
+    "texto": "@sapiens / XXXVAV / hastala",
+    "zona": "arriba"
+   },
+   {
+    "desde": 59.0,
+    "hasta": 59.0,
+    "texto": "@papiens / XXXVQ / mandibula",
+    "zona": "arriba"
+   },
+   {
+    "desde": 59.5,
+    "hasta": 59.5,
+    "texto": "@saplens / Deja",
+    "zona": "centro"
+   },
+   {
+    "desde": 60.0,
+    "hasta": 60.0,
+    "texto": "XXA / elcraneo",
+    "zona": "centro"
+   },
+   {
+    "desde": 60.5,
+    "hasta": 60.5,
+    "texto": "@Sapiens / XXXVA / expuesto",
+    "zona": "arriba"
+   },
+   {
+    "desde": 61.0,
+    "hasta": 61.0,
+    "texto": "@Sapiens / XXXVAA / expuesto",
+    "zona": "arriba"
+   },
+   {
+    "desde": 61.5,
+    "hasta": 61.5,
+    "texto": "@Sapiens / AAAXXX / irreconocible",
+    "zona": "arriba"
+   },
+   {
+    "desde": 62.0,
+    "hasta": 62.0,
+    "texto": "@Sapiens / XXXVAV / irreconocible",
+    "zona": "arriba"
+   }
+  ],
+  "primer_texto_s": 0.0,
+  "texto_gancho": "Animal | Podria | arrancarte | lacara | solo aranazo? | soloaranazo?",
+  "palabras_texto_gancho": 7,
+  "pct_tiempo_con_texto": 100,
+  "habla": {
+   "hay_voz": true,
+   "primera_palabra_s": 0.0,
+   "palabras": 185,
+   "palabras_por_seg": 2.98,
+   "palabras_por_seg_hablando": 3.35,
+   "palabras_primeros_3s": 10,
+   "frase_primeros_3s": "¿Qué animal podría arrancarte la cara de un solo arañazo?"
+  },
+  "volumen": {
+   "integrado_lufs": -20.2,
+   "por_segundo": [
+    -49.4,
+    -19.8,
+    -19.4,
+    -20.7,
+    -19.8,
+    -21.9,
+    -20.1,
+    -20.2,
+    -20.3,
+    -19.7,
+    -19.7,
+    -20.5,
+    -20.3,
+    -21.2,
+    -19.8,
+    -20.7,
+    -20.6,
+    -20.6,
+    -20.1,
+    -20.5,
+    -21.4,
+    -21.4,
+    -19.9,
+    -19.9,
+    -20.4,
+    -20.6,
+    -20.5,
+    -21.1,
+    -20.0,
+    -21.2,
+    -20.8,
+    -20.4,
+    -20.5,
+    -20.4,
+    -19.8,
+    -20.9,
+    -19.8,
+    -20.2,
+    -20.7,
+    -19.9,
+    -19.3,
+    -20.1,
+    -21.1,
+    -21.0,
+    -19.5,
+    -19.4,
+    -20.4,
+    -21.7,
+    -21.6,
+    -20.7,
+    -19.9,
+    -19.1,
+    -19.9,
+    -19.3,
+    -20.2,
+    -20.2,
+    -20.0,
+    -20.0,
+    -20.0,
+    -20.4,
+    -20.1,
+    -20.0,
+    -21.3
+   ],
+   "silencios": []
+  }
+ },
+ "m": {
+  "vistas": 15900000,
+  "likes": 806200,
+  "coment": 3542,
+  "compart": 42100,
+  "guard": 51251
+ },
+ "audio": {
+  "url": "https://vm.tiktok.com/YG77wKDPB/",
+  "idioma": "es",
+  "modelo": "small",
+  "texto": "¿Qué animal podría arrancarte la cara de un solo arañazo? Un gato doméstico es inocente pero rápido. Su arañazo corta la piel superficial, dejando marcas delgadas y rojas, pero nada grave. Un mapache es más fuerte de lo que parece. Su garra curva desgarra una capa completa de piel, como si arrancara una tira. No arranca la cara, pero marca surcos profundos. Un lince, un solo manotazo abre la piel como una navaja, levanta un pedazo completo de la piel, y deja el pómulo casi expuesto. Un leopardo golpea con toda la pata. El impacto desgarra media cara, levanta la piel, como si fuera plastilina blanda, dejando una parte del hueso expuesto. Un tigre de vengala, un solo manotazo arranca toda la mejilla y parte del ojo, y lo que queda es una cavidad hundida y destruida. Y si quieres seguir aprendiendo con estos vídeos, no olvides seguirnos. Y el máximo ganador, el oso Grizzly. Su garra de 10 centímetros entra como un gancho, el golpe arranca toda la mitad de la cara, desde la frente hasta la mandíbula. Deja el cráneo expuesto e irreconocible.",
+  "segmentos": [
+   {
+    "inicio": 0.0,
+    "fin": 2.9,
+    "texto": "¿Qué animal podría arrancarte la cara de un solo arañazo?"
+   },
+   {
+    "inicio": 3.2,
+    "fin": 5.5,
+    "texto": "Un gato doméstico es inocente pero rápido."
+   },
+   {
+    "inicio": 5.8,
+    "fin": 7.6,
+    "texto": "Su arañazo corta la piel superficial,"
+   },
+   {
+    "inicio": 7.8,
+    "fin": 11.1,
+    "texto": "dejando marcas delgadas y rojas, pero nada grave."
+   },
+   {
+    "inicio": 11.3,
+    "fin": 13.5,
+    "texto": "Un mapache es más fuerte de lo que parece."
+   },
+   {
+    "inicio": 13.8,
+    "fin": 16.5,
+    "texto": "Su garra curva desgarra una capa completa de piel,"
+   },
+   {
+    "inicio": 16.6,
+    "fin": 17.7,
+    "texto": "como si arrancara una tira."
+   },
+   {
+    "inicio": 17.9,
+    "fin": 21.4,
+    "texto": "No arranca la cara, pero marca surcos profundos."
+   },
+   {
+    "inicio": 21.7,
+    "fin": 25.4,
+    "texto": "Un lince, un solo manotazo abre la piel como una navaja,"
+   },
+   {
+    "inicio": 25.8,
+    "fin": 27.8,
+    "texto": "levanta un pedazo completo de la piel,"
+   },
+   {
+    "inicio": 27.8,
+    "fin": 29.8,
+    "texto": "y deja el pómulo casi expuesto."
+   },
+   {
+    "inicio": 30.2,
+    "fin": 32.6,
+    "texto": "Un leopardo golpea con toda la pata."
+   },
+   {
+    "inicio": 32.9,
+    "fin": 35.2,
+    "texto": "El impacto desgarra media cara, levanta la piel,"
+   },
+   {
+    "inicio": 35.3,
+    "fin": 38.6,
+    "texto": "como si fuera plastilina blanda, dejando una parte del hueso expuesto."
+   },
+   {
+    "inicio": 38.9,
+    "fin": 43.7,
+    "texto": "Un tigre de vengala, un solo manotazo arranca toda la mejilla y parte del ojo,"
+   },
+   {
+    "inicio": 43.8,
+    "fin": 46.5,
+    "texto": "y lo que queda es una cavidad hundida y destruida."
+   },
+   {
+    "inicio": 46.7,
+    "fin": 49.8,
+    "texto": "Y si quieres seguir aprendiendo con estos vídeos, no olvides seguirnos."
+   },
+   {
+    "inicio": 50.2,
+    "fin": 52.7,
+    "texto": "Y el máximo ganador, el oso Grizzly."
+   },
+   {
+    "inicio": 53.0,
+    "fin": 55.6,
+    "texto": "Su garra de 10 centímetros entra como un gancho,"
+   },
+   {
+    "inicio": 55.6,
+    "fin": 59.4,
+    "texto": "el golpe arranca toda la mitad de la cara, desde la frente hasta la mandíbula."
+   },
+   {
+    "inicio": 59.6,
+    "fin": 62.3,
+    "texto": "Deja el cráneo expuesto e irreconocible."
+   }
+  ],
+  "descripcion": "¿Qué animal podría ARRANCARTE la cara de un arañazo? 😳 #sabiasque ",
+  "musica": "AURA – Majorzin"
+ }
+}

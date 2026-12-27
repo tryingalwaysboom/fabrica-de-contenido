@@ -1,0 +1,1250 @@
+{
+ "id": "vmy54vai224",
+ "url": "https://vm.tiktok.com/YG7YvMYJb/",
+ "tiktok_id": "7598313162915515656",
+ "titulo": "¿Qué le Pasa a tu Perro si SIEMPRE duerme en el suelo? 😳 @Napets #SabiasQue #homosapienstv",
+ "cuenta": "@homosapienstv",
+ "duracion": 82.0,
+ "ancho": 1080,
+ "alto": 1920,
+ "frames": 275,
+ "paso": 0.3,
+ "hojas": [
+  {
+   "file": "hoja-01.jpg",
+   "desde": 0.0,
+   "hasta": 4.5
+  },
+  {
+   "file": "hoja-02.jpg",
+   "desde": 4.8,
+   "hasta": 9.3
+  },
+  {
+   "file": "hoja-03.jpg",
+   "desde": 9.6,
+   "hasta": 14.1
+  },
+  {
+   "file": "hoja-04.jpg",
+   "desde": 14.4,
+   "hasta": 18.9
+  },
+  {
+   "file": "hoja-05.jpg",
+   "desde": 19.2,
+   "hasta": 23.7
+  },
+  {
+   "file": "hoja-06.jpg",
+   "desde": 24.0,
+   "hasta": 28.5
+  },
+  {
+   "file": "hoja-07.jpg",
+   "desde": 28.8,
+   "hasta": 33.3
+  },
+  {
+   "file": "hoja-08.jpg",
+   "desde": 33.6,
+   "hasta": 38.1
+  },
+  {
+   "file": "hoja-09.jpg",
+   "desde": 38.4,
+   "hasta": 42.9
+  },
+  {
+   "file": "hoja-10.jpg",
+   "desde": 43.2,
+   "hasta": 47.7
+  },
+  {
+   "file": "hoja-11.jpg",
+   "desde": 48.0,
+   "hasta": 52.5
+  },
+  {
+   "file": "hoja-12.jpg",
+   "desde": 52.8,
+   "hasta": 57.3
+  },
+  {
+   "file": "hoja-13.jpg",
+   "desde": 57.6,
+   "hasta": 62.1
+  },
+  {
+   "file": "hoja-14.jpg",
+   "desde": 62.4,
+   "hasta": 66.9
+  },
+  {
+   "file": "hoja-15.jpg",
+   "desde": 67.2,
+   "hasta": 71.7
+  },
+  {
+   "file": "hoja-16.jpg",
+   "desde": 72.0,
+   "hasta": 76.5
+  },
+  {
+   "file": "hoja-17.jpg",
+   "desde": 76.8,
+   "hasta": 81.3
+  },
+  {
+   "file": "hoja-18.jpg",
+   "desde": 81.6,
+   "hasta": 82.2
+  }
+ ],
+ "portada": "portada.jpg",
+ "medidas": {
+  "cortes": [
+   1.74,
+   2.44,
+   16.18,
+   24.86,
+   36.27,
+   54.19,
+   56.69,
+   59.26,
+   62.13,
+   65.0,
+   67.5,
+   68.7,
+   78.11
+  ],
+  "n_cortes": 13,
+  "primer_corte_s": 1.74,
+  "cortes_por_10s": 1.59,
+  "plano_medio_s": 5.86,
+  "plano_mas_largo_s": 17.92,
+  "texto_pantalla": [
+   {
+    "desde": 0.0,
+    "hasta": 0.0,
+    "texto": "&Quélepasa",
+    "zona": "abajo"
+   },
+   {
+    "desde": 0.5,
+    "hasta": 0.5,
+    "texto": "atuperro",
+    "zona": "abajo"
+   },
+   {
+    "desde": 1.0,
+    "hasta": 1.0,
+    "texto": "sisiempre",
+    "zona": "abajo"
+   },
+   {
+    "desde": 1.5,
+    "hasta": 2.0,
+    "texto": "el piso duro?",
+    "zona": "abajo"
+   },
+   {
+    "desde": 2.5,
+    "hasta": 2.5,
+    "texto": "mes / ano / 10 / 1Mes",
+    "zona": "centro"
+   },
+   {
+    "desde": 3.0,
+    "hasta": 3.5,
+    "texto": "mes / ano / 10 / Oproblemas",
+    "zona": "centro"
+   },
+   {
+    "desde": 4.0,
+    "hasta": 4.0,
+    "texto": "mes / ano / 10 / Duerme",
+    "zona": "centro"
+   },
+   {
+    "desde": 4.5,
+    "hasta": 4.5,
+    "texto": "mes / ano / 10 / profundo",
+    "zona": "centro"
+   },
+   {
+    "desde": 5.0,
+    "hasta": 5.0,
+    "texto": "mes / ano / 10 / yparece",
+    "zona": "centro"
+   },
+   {
+    "desde": 5.5,
+    "hasta": 6.0,
+    "texto": "mes / ano / 10 / inofensivo",
+    "zona": "centro"
+   },
+   {
+    "desde": 6.5,
+    "hasta": 6.5,
+    "texto": "mes / ano / 10 / 1 Ano",
+    "zona": "centro"
+   },
+   {
+    "desde": 7.0,
+    "hasta": 7.0,
+    "texto": "mes / ano / 10 / pareciendo",
+    "zona": "centro"
+   },
+   {
+    "desde": 7.5,
+    "hasta": 7.5,
+    "texto": "mes / ano / 10 / inmune",
+    "zona": "centro"
+   },
+   {
+    "desde": 8.0,
+    "hasta": 8.0,
+    "texto": "mes / ano / 10 / Sucuerpo",
+    "zona": "centro"
+   },
+   {
+    "desde": 8.5,
+    "hasta": 8.5,
+    "texto": "mes / ano / 10 / joven",
+    "zona": "centro"
+   },
+   {
+    "desde": 9.0,
+    "hasta": 9.0,
+    "texto": "mes / ano / 10 / resiste",
+    "zona": "centro"
+   },
+   {
+    "desde": 9.5,
+    "hasta": 9.5,
+    "texto": "mes / ano / 10 / una trampa",
+    "zona": "centro"
+   },
+   {
+    "desde": 10.0,
+    "hasta": 10.5,
+    "texto": "mes / ano / 10 / silenciosa",
+    "zona": "centro"
+   },
+   {
+    "desde": 11.0,
+    "hasta": 11.0,
+    "texto": "mes / ano / 10 / Noche",
+    "zona": "centro"
+   },
+   {
+    "desde": 11.5,
+    "hasta": 11.5,
+    "texto": "mes / ano / 10 / trasnoche",
+    "zona": "centro"
+   },
+   {
+    "desde": 12.0,
+    "hasta": 12.0,
+    "texto": "mes / ano / 10 / lagravedad",
+    "zona": "centro"
+   },
+   {
+    "desde": 12.5,
+    "hasta": 12.5,
+    "texto": "mes / ano / 10 / empuja",
+    "zona": "centro"
+   },
+   {
+    "desde": 13.0,
+    "hasta": 13.0,
+    "texto": "mes / ano / 10 / sus huesos",
+    "zona": "centro"
+   },
+   {
+    "desde": 13.5,
+    "hasta": 13.5,
+    "texto": "mes / ano / 10 / contra el",
+    "zona": "centro"
+   },
+   {
+    "desde": 14.0,
+    "hasta": 14.0,
+    "texto": "mes / ano / 10 / concreto",
+    "zona": "centro"
+   },
+   {
+    "desde": 14.5,
+    "hasta": 14.5,
+    "texto": "mes / ano / 10 / preparando",
+    "zona": "centro"
+   },
+   {
+    "desde": 15.0,
+    "hasta": 15.0,
+    "texto": "mes / ano / 10 / el dano",
+    "zona": "centro"
+   },
+   {
+    "desde": 15.5,
+    "hasta": 15.5,
+    "texto": "mes / ano / 10 / invisible",
+    "zona": "centro"
+   },
+   {
+    "desde": 16.0,
+    "hasta": 16.0,
+    "texto": "mes / ano / 10 / 5 Anos",
+    "zona": "centro"
+   },
+   {
+    "desde": 16.5,
+    "hasta": 16.5,
+    "texto": "mes / ano / N5 / 10 / 5 Anos",
+    "zona": "centro"
+   },
+   {
+    "desde": 17.0,
+    "hasta": 17.0,
+    "texto": "mes / ano / N5 / 10 / Empieza",
+    "zona": "centro"
+   },
+   {
+    "desde": 17.5,
+    "hasta": 17.5,
+    "texto": "mes / ano / N5 / 10 / eldolor",
+    "zona": "centro"
+   },
+   {
+    "desde": 18.0,
+    "hasta": 18.0,
+    "texto": "mes / ano / N5 / 10 / La pielde",
+    "zona": "centro"
+   },
+   {
+    "desde": 18.5,
+    "hasta": 18.5,
+    "texto": "mes / oue / N5 / 10 / sus codos",
+    "zona": "centro"
+   },
+   {
+    "desde": 19.0,
+    "hasta": 19.0,
+    "texto": "mes / oue / N5 / 10 / sevuelve",
+    "zona": "centro"
+   },
+   {
+    "desde": 19.5,
+    "hasta": 20.0,
+    "texto": "mes / ano / 15 / 10 / sin pelo",
+    "zona": "centro"
+   },
+   {
+    "desde": 20.5,
+    "hasta": 20.5,
+    "texto": "mes / ano / 10 / ydura",
+    "zona": "centro"
+   },
+   {
+    "desde": 21.0,
+    "hasta": 21.0,
+    "texto": "mes / ano / N5 / 10 / comolja",
+    "zona": "centro"
+   },
+   {
+    "desde": 21.5,
+    "hasta": 21.5,
+    "texto": "mes / oue / 10 / comolja",
+    "zona": "centro"
+   },
+   {
+    "desde": 22.0,
+    "hasta": 22.0,
+    "texto": "mes / ano / 15 / 10 / por dentro",
+    "zona": "centro"
+   },
+   {
+    "desde": 22.5,
+    "hasta": 22.5,
+    "texto": "mes / ano / 15 / 10 / El cartilago",
+    "zona": "centro"
+   },
+   {
+    "desde": 23.0,
+    "hasta": 23.0,
+    "texto": "mes / ano / 15 / 10 / protector",
+    "zona": "centro"
+   },
+   {
+    "desde": 23.5,
+    "hasta": 23.5,
+    "texto": "mes / ano / 10 / ha desgastado",
+    "zona": "centro"
+   },
+   {
+    "desde": 24.0,
+    "hasta": 24.0,
+    "texto": "mes / ano / N5 / 10 / ha desgastado",
+    "zona": "centro"
+   },
+   {
+    "desde": 24.5,
+    "hasta": 24.5,
+    "texto": "mes / ano / 15 / 10 / Notas",
+    "zona": "centro"
+   },
+   {
+    "desde": 25.0,
+    "hasta": 25.0,
+    "texto": "mes / ano / N5 / 10 / queal",
+    "zona": "centro"
+   },
+   {
+    "desde": 25.5,
+    "hasta": 25.5,
+    "texto": "mes / ano / N5 / 10 / despertar",
+    "zona": "centro"
+   },
+   {
+    "desde": 26.0,
+    "hasta": 26.0,
+    "texto": "mes / ano / N5 / 10",
+    "zona": "centro"
+   },
+   {
+    "desde": 26.5,
+    "hasta": 26.5,
+    "texto": "mes / ano / 10",
+    "zona": "centro"
+   },
+   {
+    "desde": 27.0,
+    "hasta": 27.0,
+    "texto": "mes / oue / 10 Anos",
+    "zona": "centro"
+   },
+   {
+    "desde": 27.5,
+    "hasta": 27.5,
+    "texto": "mes / ano / 10 Anos",
+    "zona": "centro"
+   },
+   {
+    "desde": 28.0,
+    "hasta": 28.0,
+    "texto": "mes / oue / tarde",
+    "zona": "centro"
+   },
+   {
+    "desde": 28.5,
+    "hasta": 28.5,
+    "texto": "mes / ano / Tuperrito",
+    "zona": "centro"
+   },
+   {
+    "desde": 29.0,
+    "hasta": 29.0,
+    "texto": "mes / oue / OL / ahora",
+    "zona": "centro"
+   },
+   {
+    "desde": 29.5,
+    "hasta": 29.5,
+    "texto": "mes / ano / OL / tiene",
+    "zona": "centro"
+   },
+   {
+    "desde": 30.0,
+    "hasta": 30.0,
+    "texto": "mes / ano / artrosis",
+    "zona": "centro"
+   },
+   {
+    "desde": 30.5,
+    "hasta": 30.5,
+    "texto": "mes / ano / canina",
+    "zona": "centro"
+   },
+   {
+    "desde": 31.0,
+    "hasta": 31.0,
+    "texto": "mes / ano / Miralo",
+    "zona": "centro"
+   },
+   {
+    "desde": 31.5,
+    "hasta": 31.5,
+    "texto": "mes / ano / OL / pordentro",
+    "zona": "centro"
+   },
+   {
+    "desde": 32.0,
+    "hasta": 32.0,
+    "texto": "mes / oue / OL / por dentro",
+    "zona": "centro"
+   },
+   {
+    "desde": 32.5,
+    "hasta": 32.5,
+    "texto": "mes / ano / OL / choca",
+    "zona": "centro"
+   },
+   {
+    "desde": 33.0,
+    "hasta": 33.0,
+    "texto": "mes / ano / OL / contra",
+    "zona": "centro"
+   },
+   {
+    "desde": 33.5,
+    "hasta": 33.5,
+    "texto": "mes / oue / OL / hueso",
+    "zona": "centro"
+   },
+   {
+    "desde": 34.0,
+    "hasta": 34.0,
+    "texto": "mes / ano / OL / amortiguacion",
+    "zona": "centro"
+   },
+   {
+    "desde": 34.5,
+    "hasta": 34.5,
+    "texto": "mes / ano / amortiguaci6n",
+    "zona": "centro"
+   },
+   {
+    "desde": 35.0,
+    "hasta": 35.0,
+    "texto": "mes / ano / OL / Eldolor",
+    "zona": "centro"
+   },
+   {
+    "desde": 35.5,
+    "hasta": 35.5,
+    "texto": "mes / oue / OL / opnbesa",
+    "zona": "centro"
+   },
+   {
+    "desde": 36.0,
+    "hasta": 36.0,
+    "texto": "mes / ano / esagudo",
+    "zona": "centro"
+   },
+   {
+    "desde": 36.5,
+    "hasta": 36.5,
+    "texto": "mes / ano / Intentalevantarse",
+    "zona": "centro"
+   },
+   {
+    "desde": 37.0,
+    "hasta": 37.0,
+    "texto": "mes / ano / asaludarte",
+    "zona": "centro"
+   },
+   {
+    "desde": 37.5,
+    "hasta": 37.5,
+    "texto": "mes / ano / OL / asaludarte",
+    "zona": "centro"
+   },
+   {
+    "desde": 38.0,
+    "hasta": 38.0,
+    "texto": "mes / ano / sus caderas",
+    "zona": "centro"
+   },
+   {
+    "desde": 38.5,
+    "hasta": 38.5,
+    "texto": "mes / ano / fallany",
+    "zona": "centro"
+   },
+   {
+    "desde": 39.0,
+    "hasta": 39.0,
+    "texto": "mes / ano / colapsa",
+    "zona": "centro"
+   },
+   {
+    "desde": 39.5,
+    "hasta": 39.5,
+    "texto": "mes / oue / enel",
+    "zona": "centro"
+   },
+   {
+    "desde": 40.0,
+    "hasta": 40.0,
+    "texto": "mes / ano / OL",
+    "zona": "centro"
+   },
+   {
+    "desde": 40.5,
+    "hasta": 40.5,
+    "texto": "mes / ano / llorando",
+    "zona": "centro"
+   },
+   {
+    "desde": 41.0,
+    "hasta": 41.0,
+    "texto": "Esto?",
+    "zona": "abajo"
+   },
+   {
+    "desde": 41.5,
+    "hasta": 41.5,
+    "texto": "NO",
+    "zona": "abajo"
+   },
+   {
+    "desde": 42.0,
+    "hasta": 42.0,
+    "texto": "porlaedad",
+    "zona": "abajo"
+   },
+   {
+    "desde": 42.5,
+    "hasta": 42.5,
+    "texto": "sino por",
+    "zona": "abajo"
+   },
+   {
+    "desde": 43.0,
+    "hasta": 43.5,
+    "texto": "la superficie",
+    "zona": "abajo"
+   },
+   {
+    "desde": 44.0,
+    "hasta": 44.0,
+    "texto": "que duerme",
+    "zona": "abajo"
+   },
+   {
+    "desde": 44.5,
+    "hasta": 45.0,
+    "texto": "Porejemplo",
+    "zona": "abajo"
+   },
+   {
+    "desde": 45.5,
+    "hasta": 45.5,
+    "texto": "estaqueves",
+    "zona": "abajo"
+   },
+   {
+    "desde": 46.0,
+    "hasta": 46.0,
+    "texto": "esunacama",
+    "zona": "abajo"
+   },
+   {
+    "desde": 46.5,
+    "hasta": 47.0,
+    "texto": "paraperros",
+    "zona": "abajo"
+   },
+   {
+    "desde": 47.5,
+    "hasta": 47.5,
+    "texto": "disenada",
+    "zona": "abajo"
+   },
+   {
+    "desde": 48.0,
+    "hasta": 48.0,
+    "texto": "opet / precisamente",
+    "zona": "centro"
+   },
+   {
+    "desde": 48.5,
+    "hasta": 49.0,
+    "texto": "evitaresto",
+    "zona": "abajo"
+   },
+   {
+    "desde": 49.5,
+    "hasta": 49.5,
+    "texto": "Sitomamos",
+    "zona": "abajo"
+   },
+   {
+    "desde": 50.0,
+    "hasta": 50.5,
+    "texto": "atuperrito",
+    "zona": "abajo"
+   },
+   {
+    "desde": 51.0,
+    "hasta": 51.0,
+    "texto": "Jnbe",
+    "zona": "abajo"
+   },
+   {
+    "desde": 51.5,
+    "hasta": 51.5,
+    "texto": "notaras",
+    "zona": "abajo"
+   },
+   {
+    "desde": 52.0,
+    "hasta": 52.0,
+    "texto": "como",
+    "zona": "abajo"
+   },
+   {
+    "desde": 52.5,
+    "hasta": 52.5,
+    "texto": "sushuesos",
+    "zona": "abajo"
+   },
+   {
+    "desde": 53.0,
+    "hasta": 53.0,
+    "texto": "nunca tocan",
+    "zona": "abajo"
+   },
+   {
+    "desde": 53.5,
+    "hasta": 53.5,
+    "texto": "elsuelo",
+    "zona": "abajo"
+   },
+   {
+    "desde": 54.0,
+    "hasta": 54.0,
+    "texto": "Yno soloeso",
+    "zona": "abajo"
+   },
+   {
+    "desde": 54.5,
+    "hasta": 54.5,
+    "texto": "Y no solo eso",
+    "zona": "abajo"
+   },
+   {
+    "desde": 55.0,
+    "hasta": 55.0,
+    "texto": "la cama",
+    "zona": "abajo"
+   },
+   {
+    "desde": 55.5,
+    "hasta": 55.5,
+    "texto": "seamolda",
+    "zona": "abajo"
+   },
+   {
+    "desde": 56.0,
+    "hasta": 56.0,
+    "texto": "a su figura",
+    "zona": "abajo"
+   },
+   {
+    "desde": 56.5,
+    "hasta": 56.5,
+    "texto": "La clavede",
+    "zona": "abajo"
+   },
+   {
+    "desde": 57.0,
+    "hasta": 57.0,
+    "texto": "estoesta",
+    "zona": "abajo"
+   },
+   {
+    "desde": 57.5,
+    "hasta": 58.0,
+    "texto": "rellenode",
+    "zona": "abajo"
+   },
+   {
+    "desde": 58.5,
+    "hasta": 58.5,
+    "texto": "MemoryFoam",
+    "zona": "abajo"
+   },
+   {
+    "desde": 59.0,
+    "hasta": 59.0,
+    "texto": "un escudo real",
+    "zona": "abajo"
+   },
+   {
+    "desde": 59.5,
+    "hasta": 59.5,
+    "texto": "un escudoreal",
+    "zona": "abajo"
+   },
+   {
+    "desde": 60.0,
+    "hasta": 60.0,
+    "texto": "que",
+    "zona": "abajo"
+   },
+   {
+    "desde": 60.5,
+    "hasta": 60.5,
+    "texto": "loprotege",
+    "zona": "abajo"
+   },
+   {
+    "desde": 61.0,
+    "hasta": 61.0,
+    "texto": "cadavez que",
+    "zona": "abajo"
+   },
+   {
+    "desde": 61.5,
+    "hasta": 61.5,
+    "texto": "seacuesta",
+    "zona": "abajo"
+   },
+   {
+    "desde": 62.0,
+    "hasta": 62.0,
+    "texto": "Tambien",
+    "zona": "abajo"
+   },
+   {
+    "desde": 62.5,
+    "hasta": 62.5,
+    "texto": "elestres",
+    "zona": "abajo"
+   },
+   {
+    "desde": 63.0,
+    "hasta": 63.0,
+    "texto": "Napet / elruido",
+    "zona": "abajo"
+   },
+   {
+    "desde": 63.5,
+    "hasta": 64.0,
+    "texto": "ylosfuegos",
+    "zona": "abajo"
+   },
+   {
+    "desde": 64.5,
+    "hasta": 64.5,
+    "texto": "artifciales",
+    "zona": "abajo"
+   },
+   {
+    "desde": 65.0,
+    "hasta": 65.0,
+    "texto": "Yademas",
+    "zona": "abajo"
+   },
+   {
+    "desde": 65.5,
+    "hasta": 65.5,
+    "texto": "esanti-olores",
+    "zona": "abajo"
+   },
+   {
+    "desde": 66.0,
+    "hasta": 66.0,
+    "texto": "Napats / esanti-olores",
+    "zona": "abajo"
+   },
+   {
+    "desde": 66.5,
+    "hasta": 67.0,
+    "texto": "ysufunda",
+    "zona": "abajo"
+   },
+   {
+    "desde": 67.5,
+    "hasta": 67.5,
+    "texto": "PatonrCao PVLS / AOSaSFUEA / se lava",
+    "zona": "arriba"
+   },
+   {
+    "desde": 68.0,
+    "hasta": 68.0,
+    "texto": "Sutan vutid PVLS / 81Gru / Euwig wNhtee Shret Gits / AOES3SAPUEASO / An / en segundos",
+    "zona": "arriba"
+   },
+   {
+    "desde": 68.5,
+    "hasta": 68.5,
+    "texto": "Eslacama",
+    "zona": "abajo"
+   },
+   {
+    "desde": 69.0,
+    "hasta": 69.0,
+    "texto": "Esla cama",
+    "zona": "abajo"
+   },
+   {
+    "desde": 69.5,
+    "hasta": 69.5,
+    "texto": "perritos",
+    "zona": "abajo"
+   },
+   {
+    "desde": 70.0,
+    "hasta": 70.0,
+    "texto": "Nspats",
+    "zona": "centro"
+   },
+   {
+    "desde": 70.5,
+    "hasta": 70.5,
+    "texto": "Napets",
+    "zona": "arriba"
+   },
+   {
+    "desde": 71.0,
+    "hasta": 71.0,
+    "texto": "Napets / Nunca",
+    "zona": "centro"
+   },
+   {
+    "desde": 71.5,
+    "hasta": 71.5,
+    "texto": "Napets / recomendamos",
+    "zona": "centro"
+   },
+   {
+    "desde": 72.0,
+    "hasta": 72.0,
+    "texto": "Napets / algo",
+    "zona": "centro"
+   },
+   {
+    "desde": 72.5,
+    "hasta": 72.5,
+    "texto": "Napets / peroeneste",
+    "zona": "abajo"
+   },
+   {
+    "desde": 73.0,
+    "hasta": 73.0,
+    "texto": "Napets / loharemos",
+    "zona": "abajo"
+   },
+   {
+    "desde": 73.5,
+    "hasta": 73.5,
+    "texto": "Napets / porque",
+    "zona": "abajo"
+   },
+   {
+    "desde": 74.0,
+    "hasta": 74.0,
+    "texto": "Napets / realmente",
+    "zona": "abajo"
+   },
+   {
+    "desde": 74.5,
+    "hasta": 74.5,
+    "texto": "Napets / es un buen",
+    "zona": "abajo"
+   },
+   {
+    "desde": 75.0,
+    "hasta": 75.0,
+    "texto": "Napets / producto",
+    "zona": "abajo"
+   },
+   {
+    "desde": 75.5,
+    "hasta": 75.5,
+    "texto": "yresuelve",
+    "zona": "abajo"
+   },
+   {
+    "desde": 76.0,
+    "hasta": 76.0,
+    "texto": "un problema",
+    "zona": "abajo"
+   },
+   {
+    "desde": 76.5,
+    "hasta": 76.5,
+    "texto": "anb",
+    "zona": "abajo"
+   },
+   {
+    "desde": 77.0,
+    "hasta": 77.0,
+    "texto": "normalmente",
+    "zona": "abajo"
+   },
+   {
+    "desde": 77.5,
+    "hasta": 77.5,
+    "texto": "novemos",
+    "zona": "abajo"
+   },
+   {
+    "desde": 78.0,
+    "hasta": 78.0,
+    "texto": "Napets",
+    "zona": "centro"
+   },
+   {
+    "desde": 78.5,
+    "hasta": 78.5,
+    "texto": "Napets.mx / Napels",
+    "zona": "centro"
+   },
+   {
+    "desde": 79.0,
+    "hasta": 79.0,
+    "texto": "Napets.mx / Napets / sufra",
+    "zona": "centro"
+   },
+   {
+    "desde": 79.5,
+    "hasta": 79.5,
+    "texto": "Napets.mx / Napets / cuandosea",
+    "zona": "centro"
+   },
+   {
+    "desde": 80.0,
+    "hasta": 80.0,
+    "texto": "Napets.mx / Napets / viejito",
+    "zona": "centro"
+   },
+   {
+    "desde": 80.5,
+    "hasta": 80.5,
+    "texto": "Napets.mx / Napets\" / yhaz",
+    "zona": "centro"
+   },
+   {
+    "desde": 81.0,
+    "hasta": 81.0,
+    "texto": "Napets.mx / Napets / quetedure",
+    "zona": "centro"
+   },
+   {
+    "desde": 81.5,
+    "hasta": 81.5,
+    "texto": "Napets.mx / Napets / muchosanosmas",
+    "zona": "centro"
+   },
+   {
+    "desde": 82.0,
+    "hasta": 82.0,
+    "texto": "Napets.mx / Napets / muchosanos mas",
+    "zona": "centro"
+   }
+  ],
+  "primer_texto_s": 0.0,
+  "texto_gancho": "&Quélepasa | atuperro | sisiempre | el piso duro? | mes / ano / 10 / 1Mes",
+  "palabras_texto_gancho": 10,
+  "pct_tiempo_con_texto": 100,
+  "habla": {
+   "hay_voz": true,
+   "primera_palabra_s": 0.0,
+   "palabras": 269,
+   "palabras_por_seg": 3.28,
+   "palabras_por_seg_hablando": 3.74,
+   "palabras_primeros_3s": 15,
+   "frase_primeros_3s": "¿Qué le pasa a tu perro si siempre duerme en el piso duro? Un mes,"
+  },
+  "volumen": {
+   "integrado_lufs": -22.5,
+   "por_segundo": [
+    -51.4,
+    -21.1,
+    -21.7,
+    -21.8,
+    -22.3,
+    -24.0,
+    -23.3,
+    -21.9,
+    -23.2,
+    -23.1,
+    -23.9,
+    -23.2,
+    -23.1,
+    -23.1,
+    -24.2,
+    -22.6,
+    -22.4,
+    -23.1,
+    -23.4,
+    -22.4,
+    -22.5,
+    -23.9,
+    -23.6,
+    -22.7,
+    -22.5,
+    -23.7,
+    -23.8,
+    -21.4,
+    -22.7,
+    -22.5,
+    -22.4,
+    -21.7,
+    -22.5,
+    -21.9,
+    -20.5,
+    -22.1,
+    -22.8,
+    -22.2,
+    -22.4,
+    -22.1,
+    -22.3,
+    -22.5,
+    -23.1,
+    -24.4,
+    -24.1,
+    -23.8,
+    -21.4,
+    -23.9,
+    -23.7,
+    -25.0,
+    -23.9,
+    -23.9,
+    -22.9,
+    -23.9,
+    -22.5,
+    -22.1,
+    -23.2,
+    -22.0,
+    -22.2,
+    -22.7,
+    -23.0,
+    -22.7,
+    -22.4,
+    -22.5,
+    -22.8,
+    -22.3,
+    -21.3,
+    -20.9,
+    -22.1,
+    -22.1,
+    -21.4,
+    -22.1,
+    -22.6,
+    -21.9,
+    -23.4,
+    -23.4,
+    -22.4,
+    -22.0,
+    -22.6,
+    -21.9,
+    -22.2,
+    -21.4,
+    -22.0
+   ],
+   "silencios": []
+  }
+ },
+ "m": {
+  "vistas": 23700000,
+  "likes": 1400000,
+  "coment": 7616,
+  "compart": 268700,
+  "guard": 135699
+ },
+ "audio": {
+  "url": "https://vm.tiktok.com/YG7YvMYJb/",
+  "idioma": "es",
+  "modelo": "small",
+  "texto": "¿Qué le pasa a tu perro si siempre duerme en el piso duro? Un mes, cero problemas, duerme profundo y parece inofensivo. Un año, sigue pareciendo inmune, su cuerpo joven resiste, pero es una trampa silenciosa. Noche tras noche, la gravedad empuja sus huesos contra el concreto, preparando el daño invisible. Cinco años, empieza el dolor, la piel de sus codos se vuelve gris, sin pelo y dura como lija. Por dentro, el cartílago protector se ha desgastado, notas que al despertar camina rígido. 10 años, demasiado tarde, tu perrito ahora tiene artrosis canina, míralo por dentro, hueso choca contra hueso sin amortiguación, el dolor es agudo, intenta levantarse a saludarte, pero sus caderas fallan y colapsa en el suelo, llorando. Esto no es por la edad, sino por la superficie en la que duerme. Por ejemplo, esta que ves aquí es una cama para perros, diseñada precisamente para evitar esto. Si tomamos a tu perrito y lo ponemos aquí, notarás como sus huesos nunca tocan el suelo, y no solo eso, la cama se amolda a su figura. La clave de esto está en su relleno de memory foam, un escudo real que lo protege cada vez que se acuesta. También alivia el estrés del ruido y los fuegos artificiales y además, es antiolores y su funda se lava en segundos. Es la cama para perritos de napeds. Nunca recomendamos algo, pero en este vídeo lo haremos porque realmente es un buen producto y resuelve un problema que normalmente no vemos. No dejes que tu perrito sufre cuando seas viejito y haz que te dure muchos años más.",
+  "segmentos": [
+   {
+    "inicio": 0.0,
+    "fin": 2.3,
+    "texto": "¿Qué le pasa a tu perro si siempre duerme en el piso duro?"
+   },
+   {
+    "inicio": 2.5,
+    "fin": 6.2,
+    "texto": "Un mes, cero problemas, duerme profundo y parece inofensivo."
+   },
+   {
+    "inicio": 6.4,
+    "fin": 10.9,
+    "texto": "Un año, sigue pareciendo inmune, su cuerpo joven resiste, pero es una trampa silenciosa."
+   },
+   {
+    "inicio": 11.2,
+    "fin": 15.7,
+    "texto": "Noche tras noche, la gravedad empuja sus huesos contra el concreto, preparando el daño invisible."
+   },
+   {
+    "inicio": 16.3,
+    "fin": 21.7,
+    "texto": "Cinco años, empieza el dolor, la piel de sus codos se vuelve gris, sin pelo y dura como lija."
+   },
+   {
+    "inicio": 22.0,
+    "fin": 26.7,
+    "texto": "Por dentro, el cartílago protector se ha desgastado, notas que al despertar camina rígido."
+   },
+   {
+    "inicio": 26.7,
+    "fin": 31.1,
+    "texto": "10 años, demasiado tarde, tu perrito ahora tiene artrosis canina,"
+   },
+   {
+    "inicio": 31.3,
+    "fin": 36.2,
+    "texto": "míralo por dentro, hueso choca contra hueso sin amortiguación, el dolor es agudo,"
+   },
+   {
+    "inicio": 36.4,
+    "fin": 40.9,
+    "texto": "intenta levantarse a saludarte, pero sus caderas fallan y colapsa en el suelo, llorando."
+   },
+   {
+    "inicio": 41.2,
+    "fin": 45.2,
+    "texto": "Esto no es por la edad, sino por la superficie en la que duerme. Por ejemplo,"
+   },
+   {
+    "inicio": 45.5,
+    "fin": 49.5,
+    "texto": "esta que ves aquí es una cama para perros, diseñada precisamente para evitar esto."
+   },
+   {
+    "inicio": 49.7,
+    "fin": 54.0,
+    "texto": "Si tomamos a tu perrito y lo ponemos aquí, notarás como sus huesos nunca tocan el suelo,"
+   },
+   {
+    "inicio": 54.0,
+    "fin": 59.0,
+    "texto": "y no solo eso, la cama se amolda a su figura. La clave de esto está en su relleno de memory foam,"
+   },
+   {
+    "inicio": 59.3,
+    "fin": 64.0,
+    "texto": "un escudo real que lo protege cada vez que se acuesta. También alivia el estrés del ruido y los"
+   },
+   {
+    "inicio": 64.0,
+    "fin": 69.7,
+    "texto": "fuegos artificiales y además, es antiolores y su funda se lava en segundos. Es la cama para"
+   },
+   {
+    "inicio": 69.7,
+    "fin": 74.7,
+    "texto": "perritos de napeds. Nunca recomendamos algo, pero en este vídeo lo haremos porque realmente es"
+   },
+   {
+    "inicio": 74.7,
+    "fin": 79.1,
+    "texto": "un buen producto y resuelve un problema que normalmente no vemos. No dejes que tu perrito"
+   },
+   {
+    "inicio": 79.1,
+    "fin": 82.2,
+    "texto": "sufre cuando seas viejito y haz que te dure muchos años más."
+   }
+  ],
+  "descripcion": "¿Qué le Pasa a tu Perro si SIEMPRE duerme en el suelo? 😳 @Napets #SabiasQue #homosapienstv  ",
+  "musica": "original sound – homosapiens"
+ }
+}

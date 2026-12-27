@@ -1,0 +1,988 @@
+{
+ "id": "vmy4pvwd528",
+ "url": "https://vm.tiktok.com/YG7YvM2kg/",
+ "tiktok_id": "7688437575513558304",
+ "titulo": "Do you know what your cat actually thinks when you kiss them? #CatPsychology #CatLovers #PetBehavior #CatLife #pets",
+ "cuenta": "@charly_curioso",
+ "duracion": 65.0,
+ "ancho": 1920,
+ "alto": 1080,
+ "frames": 217,
+ "paso": 0.3,
+ "hojas": [
+  {
+   "file": "hoja-01.jpg",
+   "desde": 0.0,
+   "hasta": 4.5
+  },
+  {
+   "file": "hoja-02.jpg",
+   "desde": 4.8,
+   "hasta": 9.3
+  },
+  {
+   "file": "hoja-03.jpg",
+   "desde": 9.6,
+   "hasta": 14.1
+  },
+  {
+   "file": "hoja-04.jpg",
+   "desde": 14.4,
+   "hasta": 18.9
+  },
+  {
+   "file": "hoja-05.jpg",
+   "desde": 19.2,
+   "hasta": 23.7
+  },
+  {
+   "file": "hoja-06.jpg",
+   "desde": 24.0,
+   "hasta": 28.5
+  },
+  {
+   "file": "hoja-07.jpg",
+   "desde": 28.8,
+   "hasta": 33.3
+  },
+  {
+   "file": "hoja-08.jpg",
+   "desde": 33.6,
+   "hasta": 38.1
+  },
+  {
+   "file": "hoja-09.jpg",
+   "desde": 38.4,
+   "hasta": 42.9
+  },
+  {
+   "file": "hoja-10.jpg",
+   "desde": 43.2,
+   "hasta": 47.7
+  },
+  {
+   "file": "hoja-11.jpg",
+   "desde": 48.0,
+   "hasta": 52.5
+  },
+  {
+   "file": "hoja-12.jpg",
+   "desde": 52.8,
+   "hasta": 57.3
+  },
+  {
+   "file": "hoja-13.jpg",
+   "desde": 57.6,
+   "hasta": 62.1
+  },
+  {
+   "file": "hoja-14.jpg",
+   "desde": 62.4,
+   "hasta": 64.8
+  }
+ ],
+ "portada": "portada.jpg",
+ "medidas": {
+  "cortes": [
+   6.67,
+   8.9,
+   9.77,
+   12.33,
+   14.0,
+   20.17,
+   26.33,
+   34.33,
+   36.9,
+   38.57,
+   42.6,
+   47.33,
+   50.0,
+   53.27,
+   54.73,
+   59.47
+  ],
+  "n_cortes": 16,
+  "primer_corte_s": 6.67,
+  "cortes_por_10s": 2.46,
+  "plano_medio_s": 3.82,
+  "plano_mas_largo_s": 8.0,
+  "texto_pantalla": [
+   {
+    "desde": 0.0,
+    "hasta": 0.0,
+    "texto": "VEZ",
+    "zona": "abajo"
+   },
+   {
+    "desde": 0.5,
+    "hasta": 0.5,
+    "texto": "BESAS",
+    "zona": "abajo"
+   },
+   {
+    "desde": 1.0,
+    "hasta": 1.0,
+    "texto": "GATO",
+    "zona": "abajo"
+   },
+   {
+    "desde": 1.5,
+    "hasta": 1.5,
+    "texto": "TIENE",
+    "zona": "abajo"
+   },
+   {
+    "desde": 2.0,
+    "hasta": 2.0,
+    "texto": "0.43 / IDEA",
+    "zona": "centro"
+   },
+   {
+    "desde": 2.5,
+    "hasta": 2.5,
+    "texto": "ESTAS",
+    "zona": "abajo"
+   },
+   {
+    "desde": 3.5,
+    "hasta": 3.5,
+    "texto": "REACCION",
+    "zona": "abajo"
+   },
+   {
+    "desde": 4.0,
+    "hasta": 4.0,
+    "texto": "REVELA",
+    "zona": "abajo"
+   },
+   {
+    "desde": 4.5,
+    "hasta": 4.5,
+    "texto": "TODO",
+    "zona": "abajo"
+   },
+   {
+    "desde": 5.5,
+    "hasta": 5.5,
+    "texto": "GATOS",
+    "zona": "abajo"
+   },
+   {
+    "desde": 6.0,
+    "hasta": 6.0,
+    "texto": "BESAN",
+    "zona": "abajo"
+   },
+   {
+    "desde": 6.5,
+    "hasta": 6.5,
+    "texto": "NI",
+    "zona": "abajo"
+   },
+   {
+    "desde": 7.0,
+    "hasta": 7.0,
+    "texto": "ELLOS",
+    "zona": "abajo"
+   },
+   {
+    "desde": 7.5,
+    "hasta": 7.5,
+    "texto": "NADIE",
+    "zona": "abajo"
+   },
+   {
+    "desde": 8.5,
+    "hasta": 8.5,
+    "texto": "POR",
+    "zona": "abajo"
+   },
+   {
+    "desde": 9.0,
+    "hasta": 9.0,
+    "texto": "TU",
+    "zona": "abajo"
+   },
+   {
+    "desde": 9.5,
+    "hasta": 9.5,
+    "texto": "SE",
+    "zona": "abajo"
+   },
+   {
+    "desde": 10.0,
+    "hasta": 10.0,
+    "texto": "8.54, / ACERCA",
+    "zona": "abajo"
+   },
+   {
+    "desde": 10.5,
+    "hasta": 10.5,
+    "texto": "HACIA",
+    "zona": "abajo"
+   },
+   {
+    "desde": 11.5,
+    "hasta": 11.5,
+    "texto": "PRESIONA",
+    "zona": "abajo"
+   },
+   {
+    "desde": 12.0,
+    "hasta": 12.0,
+    "texto": "SU",
+    "zona": "abajo"
+   },
+   {
+    "desde": 13.0,
+    "hasta": 13.0,
+    "texto": "CEREBRO",
+    "zona": "abajo"
+   },
+   {
+    "desde": 13.5,
+    "hasta": 13.5,
+    "texto": "REGISTRA",
+    "zona": "abajo"
+   },
+   {
+    "desde": 14.0,
+    "hasta": 14.0,
+    "texto": "SOLA",
+    "zona": "abajo"
+   },
+   {
+    "desde": 14.5,
+    "hasta": 14.5,
+    "texto": "COSA",
+    "zona": "abajo"
+   },
+   {
+    "desde": 15.0,
+    "hasta": 15.0,
+    "texto": "INVASION",
+    "zona": "abajo"
+   },
+   {
+    "desde": 15.5,
+    "hasta": 15.5,
+    "texto": "DD",
+    "zona": "abajo"
+   },
+   {
+    "desde": 16.0,
+    "hasta": 16.0,
+    "texto": "ALGO",
+    "zona": "abajo"
+   },
+   {
+    "desde": 16.5,
+    "hasta": 16.5,
+    "texto": "DE",
+    "zona": "abajo"
+   },
+   {
+    "desde": 17.0,
+    "hasta": 17.0,
+    "texto": "MI",
+    "zona": "abajo"
+   },
+   {
+    "desde": 17.5,
+    "hasta": 17.5,
+    "texto": "PERSONAL",
+    "zona": "abajo"
+   },
+   {
+    "desde": 18.0,
+    "hasta": 18.0,
+    "texto": "PERMISO",
+    "zona": "abajo"
+   },
+   {
+    "desde": 19.0,
+    "hasta": 19.0,
+    "texto": "OBSERVA",
+    "zona": "abajo"
+   },
+   {
+    "desde": 19.5,
+    "hasta": 19.5,
+    "texto": "OCURRE",
+    "zona": "abajo"
+   },
+   {
+    "desde": 20.0,
+    "hasta": 20.0,
+    "texto": "JUSTO",
+    "zona": "abajo"
+   },
+   {
+    "desde": 20.5,
+    "hasta": 20.5,
+    "texto": "BESARLO",
+    "zona": "abajo"
+   },
+   {
+    "desde": 21.0,
+    "hasta": 21.0,
+    "texto": "SE",
+    "zona": "abajo"
+   },
+   {
+    "desde": 21.5,
+    "hasta": 21.5,
+    "texto": "POCO",
+    "zona": "abajo"
+   },
+   {
+    "desde": 22.0,
+    "hasta": 22.0,
+    "texto": "ATRAS",
+    "zona": "abajo"
+   },
+   {
+    "desde": 22.5,
+    "hasta": 22.5,
+    "texto": "SE",
+    "zona": "abajo"
+   },
+   {
+    "desde": 23.0,
+    "hasta": 23.0,
+    "texto": "LAME",
+    "zona": "abajo"
+   },
+   {
+    "desde": 23.5,
+    "hasta": 23.5,
+    "texto": "EN",
+    "zona": "abajo"
+   },
+   {
+    "desde": 24.5,
+    "hasta": 24.5,
+    "texto": "PORQUE",
+    "zona": "abajo"
+   },
+   {
+    "desde": 25.0,
+    "hasta": 25.0,
+    "texto": "SUCIO",
+    "zona": "abajo"
+   },
+   {
+    "desde": 25.5,
+    "hasta": 25.5,
+    "texto": "SINO",
+    "zona": "abajo"
+   },
+   {
+    "desde": 26.0,
+    "hasta": 26.0,
+    "texto": "LENGUAJE",
+    "zona": "abajo"
+   },
+   {
+    "desde": 26.5,
+    "hasta": 26.5,
+    "texto": "FELINO",
+    "zona": "abajo"
+   },
+   {
+    "desde": 27.0,
+    "hasta": 27.0,
+    "texto": "LAMER",
+    "zona": "abajo"
+   },
+   {
+    "desde": 27.5,
+    "hasta": 27.5,
+    "texto": "SE",
+    "zona": "abajo"
+   },
+   {
+    "desde": 28.0,
+    "hasta": 28.0,
+    "texto": "RESTAURA",
+    "zona": "abajo"
+   },
+   {
+    "desde": 28.5,
+    "hasta": 28.5,
+    "texto": "PERTENENCIA",
+    "zona": "abajo"
+   },
+   {
+    "desde": 29.0,
+    "hasta": 29.0,
+    "texto": "ESE",
+    "zona": "abajo"
+   },
+   {
+    "desde": 29.5,
+    "hasta": 29.5,
+    "texto": "VUELVE",
+    "zona": "abajo"
+   },
+   {
+    "desde": 30.5,
+    "hasta": 30.5,
+    "texto": "0.27. / ME",
+    "zona": "centro"
+   },
+   {
+    "desde": 31.0,
+    "hasta": 31.0,
+    "texto": "0.19, / DE",
+    "zona": "abajo"
+   },
+   {
+    "desde": 31.5,
+    "hasta": 31.5,
+    "texto": "POR",
+    "zona": "abajo"
+   },
+   {
+    "desde": 33.0,
+    "hasta": 33.0,
+    "texto": "TIEMPO / 0.26",
+    "zona": "abajo"
+   },
+   {
+    "desde": 33.5,
+    "hasta": 33.5,
+    "texto": "GATO",
+    "zona": "abajo"
+   },
+   {
+    "desde": 34.0,
+    "hasta": 34.0,
+    "texto": "RELACIONAR",
+    "zona": "abajo"
+   },
+   {
+    "desde": 34.5,
+    "hasta": 34.5,
+    "texto": "ESA",
+    "zona": "abajo"
+   },
+   {
+    "desde": 35.5,
+    "hasta": 35.5,
+    "texto": "INVASION",
+    "zona": "abajo"
+   },
+   {
+    "desde": 36.0,
+    "hasta": 36.0,
+    "texto": "MAS",
+    "zona": "abajo"
+   },
+   {
+    "desde": 36.5,
+    "hasta": 36.5,
+    "texto": "CALOR",
+    "zona": "abajo"
+   },
+   {
+    "desde": 37.0,
+    "hasta": 37.0,
+    "texto": "OLOR",
+    "zona": "abajo"
+   },
+   {
+    "desde": 37.5,
+    "hasta": 37.5,
+    "texto": "FORMA",
+    "zona": "abajo"
+   },
+   {
+    "desde": 38.0,
+    "hasta": 38.0,
+    "texto": "QUE",
+    "zona": "abajo"
+   },
+   {
+    "desde": 38.5,
+    "hasta": 38.5,
+    "texto": "VOz",
+    "zona": "abajo"
+   },
+   {
+    "desde": 39.0,
+    "hasta": 39.0,
+    "texto": "ANTES",
+    "zona": "abajo"
+   },
+   {
+    "desde": 39.5,
+    "hasta": 39.5,
+    "texto": "SUCEDA",
+    "zona": "abajo"
+   },
+   {
+    "desde": 40.5,
+    "hasta": 41.0,
+    "texto": "POCO",
+    "zona": "abajo"
+   },
+   {
+    "desde": 41.5,
+    "hasta": 41.5,
+    "texto": "BESO",
+    "zona": "abajo"
+   },
+   {
+    "desde": 42.0,
+    "hasta": 42.0,
+    "texto": "DE",
+    "zona": "abajo"
+   },
+   {
+    "desde": 42.5,
+    "hasta": 42.5,
+    "texto": "COMO",
+    "zona": "abajo"
+   },
+   {
+    "desde": 43.0,
+    "hasta": 43.0,
+    "texto": "TrANSGRESION",
+    "zona": "abajo"
+   },
+   {
+    "desde": 44.5,
+    "hasta": 44.5,
+    "texto": "COMO",
+    "zona": "abajo"
+   },
+   {
+    "desde": 45.0,
+    "hasta": 45.0,
+    "texto": "TU",
+    "zona": "abajo"
+   },
+   {
+    "desde": 45.5,
+    "hasta": 45.5,
+    "texto": "EL",
+    "zona": "abajo"
+   },
+   {
+    "desde": 46.0,
+    "hasta": 46.0,
+    "texto": "8.57,0. / 8.53,8.4 61 / TIEMPO",
+    "zona": "centro"
+   },
+   {
+    "desde": 46.5,
+    "hasta": 46.5,
+    "texto": "9.55,8.359,8.0 / 598.45 / GATOS",
+    "zona": "centro"
+   },
+   {
+    "desde": 47.0,
+    "hasta": 47.0,
+    "texto": "68,6.28 / 0.53,0. / 9.54, / 0.54 8.43 / INCLUSO",
+    "zona": "centro"
+   },
+   {
+    "desde": 47.5,
+    "hasta": 47.5,
+    "texto": "LOS",
+    "zona": "abajo"
+   },
+   {
+    "desde": 48.0,
+    "hasta": 48.0,
+    "texto": "SE",
+    "zona": "abajo"
+   },
+   {
+    "desde": 48.5,
+    "hasta": 48.5,
+    "texto": "INCLINAN",
+    "zona": "abajo"
+   },
+   {
+    "desde": 49.0,
+    "hasta": 49.0,
+    "texto": "TI",
+    "zona": "abajo"
+   },
+   {
+    "desde": 49.5,
+    "hasta": 49.5,
+    "texto": "PORQUE",
+    "zona": "abajo"
+   },
+   {
+    "desde": 50.0,
+    "hasta": 50.0,
+    "texto": "8.78, / 0.66,0.09 / APRENDIDO",
+    "zona": "centro"
+   },
+   {
+    "desde": 50.5,
+    "hasta": 50.5,
+    "texto": "0.69, / 6.78, / UN",
+    "zona": "centro"
+   },
+   {
+    "desde": 51.0,
+    "hasta": 51.0,
+    "texto": "77,0.22 / BESO / 9.78,9.89",
+    "zona": "abajo"
+   },
+   {
+    "desde": 51.5,
+    "hasta": 52.0,
+    "texto": "APRENDIERON",
+    "zona": "abajo"
+   },
+   {
+    "desde": 52.5,
+    "hasta": 52.5,
+    "texto": "SIGNIFICA",
+    "zona": "abajo"
+   },
+   {
+    "desde": 53.0,
+    "hasta": 53.0,
+    "texto": "CUANDO",
+    "zona": "abajo"
+   },
+   {
+    "desde": 53.5,
+    "hasta": 53.5,
+    "texto": "DE",
+    "zona": "abajo"
+   },
+   {
+    "desde": 54.0,
+    "hasta": 54.0,
+    "texto": "TI",
+    "zona": "abajo"
+   },
+   {
+    "desde": 54.5,
+    "hasta": 54.5,
+    "texto": "GATO",
+    "zona": "abajo"
+   },
+   {
+    "desde": 55.0,
+    "hasta": 55.0,
+    "texto": "ENTENDIO",
+    "zona": "abajo"
+   },
+   {
+    "desde": 55.5,
+    "hasta": 55.5,
+    "texto": "BESO",
+    "zona": "abajo"
+   },
+   {
+    "desde": 56.0,
+    "hasta": 56.0,
+    "texto": "DIA",
+    "zona": "abajo"
+   },
+   {
+    "desde": 56.5,
+    "hasta": 56.5,
+    "texto": "YAO / DECIDIO",
+    "zona": "abajo"
+   },
+   {
+    "desde": 57.0,
+    "hasta": 57.0,
+    "texto": "CONFIAR",
+    "zona": "abajo"
+   },
+   {
+    "desde": 58.0,
+    "hasta": 58.0,
+    "texto": "MODOS",
+    "zona": "abajo"
+   },
+   {
+    "desde": 59.0,
+    "hasta": 59.0,
+    "texto": "VEZ",
+    "zona": "abajo"
+   },
+   {
+    "desde": 59.5,
+    "hasta": 59.5,
+    "texto": "CONSISTE",
+    "zona": "abajo"
+   },
+   {
+    "desde": 60.0,
+    "hasta": 60.0,
+    "texto": "EL",
+    "zona": "abajo"
+   },
+   {
+    "desde": 60.5,
+    "hasta": 60.5,
+    "texto": "VERDADERO",
+    "zona": "abajo"
+   },
+   {
+    "desde": 61.0,
+    "hasta": 61.0,
+    "texto": "EN",
+    "zona": "abajo"
+   },
+   {
+    "desde": 61.5,
+    "hasta": 61.5,
+    "texto": "ENTENDERLO",
+    "zona": "abajo"
+   },
+   {
+    "desde": 62.5,
+    "hasta": 62.5,
+    "texto": "CONFIAR",
+    "zona": "abajo"
+   },
+   {
+    "desde": 63.0,
+    "hasta": 63.0,
+    "texto": "QUIEN",
+    "zona": "abajo"
+   },
+   {
+    "desde": 64.0,
+    "hasta": 64.0,
+    "texto": "AHi",
+    "zona": "abajo"
+   }
+  ],
+  "primer_texto_s": 0.0,
+  "texto_gancho": "VEZ | BESAS | GATO | TIENE | 0.43 / IDEA | ESTAS",
+  "palabras_texto_gancho": 7,
+  "pct_tiempo_con_texto": 85,
+  "habla": {
+   "hay_voz": true,
+   "primera_palabra_s": 0.0,
+   "palabras": 246,
+   "palabras_por_seg": 3.78,
+   "palabras_por_seg_hablando": 4.32,
+   "palabras_primeros_3s": 17,
+   "frase_primeros_3s": "Cada vez que besas a tu gato, él no tiene ni idea de lo que estás haciendo"
+  },
+  "volumen": {
+   "integrado_lufs": -22.0,
+   "por_segundo": [
+    -52.0,
+    -22.2,
+    -22.2,
+    -22.8,
+    -22.8,
+    -23.1,
+    -22.3,
+    -21.6,
+    -23.2,
+    -20.8,
+    -22.2,
+    -21.8,
+    -22.5,
+    -21.5,
+    -22.9,
+    -23.0,
+    -22.1,
+    -21.7,
+    -23.2,
+    -21.7,
+    -21.9,
+    -21.9,
+    -21.0,
+    -21.4,
+    -22.1,
+    -22.1,
+    -21.6,
+    -21.2,
+    -21.7,
+    -22.4,
+    -22.0,
+    -21.7,
+    -24.9,
+    -22.2,
+    -22.4,
+    -22.2,
+    -22.9,
+    -22.1,
+    -22.2,
+    -22.2,
+    -23.7,
+    -22.5,
+    -23.1,
+    -22.2,
+    -22.6,
+    -23.3,
+    -21.6,
+    -21.1,
+    -21.6,
+    -22.1,
+    -21.7,
+    -21.8,
+    -21.4,
+    -21.0,
+    -23.8,
+    -21.3,
+    -22.3,
+    -21.9,
+    -24.0,
+    -21.8,
+    -22.0,
+    -22.1,
+    -22.6,
+    -21.3,
+    -22.8,
+    -29.3
+   ],
+   "silencios": []
+  }
+ },
+ "m": {
+  "vistas": 706000,
+  "likes": 98800,
+  "coment": 781,
+  "compart": 9386,
+  "guard": 5680
+ },
+ "audio": {
+  "url": "https://vm.tiktok.com/YG7YvM2kg/",
+  "idioma": "es",
+  "modelo": "small",
+  "texto": "Cada vez que besas a tu gato, él no tiene ni idea de lo que estás haciendo y su reacción lo revela todo. Los gatos no se besan, ni entre ellos, ni a nadie más. Por eso, cuando tu rostro se acerca de repente hacia ellos y se presiona contra su pelaje, su cerebro registra una sola cosa. Una invasión. Algo acaba de entrar en mi espacio personal sin permiso. Observa lo que ocurre justo después de besarlo. Se echa un poco hacia atrás y luego se lame exactamente en ese punto. No porque es te sucio, sino porque en el lenguaje felino la merce restaura la pertenencia. Ese lugar vuelve a ser mí. Me lo acabas de reclamar por un segundo. Con el tiempo, tu gato empieza a relacionar esa extraña invasión con algo más. Tu calor, tu olor, la forma en que suena tu voz justo antes de que suceda. Y poco a poco, ese beso deja de sentirse como una transgresión y empieza a sentirse como tú. Con el tiempo, algunos gatos incluso cierran los ojos y se inclinan hacia ti. No porque hayan aprendido lo que es un beso, sino porque aprendieron lo que significa cuando viene de ti. Tu gato no entendió tu beso desde el primer día, pero decidió confiar en él de todos modos. Y tal vez en eso consiste el amor verdadero. No en entenderlo todo, sino en confiar en quien nunca deja de estar ahí para ti.",
+  "segmentos": [
+   {
+    "inicio": 0.0,
+    "fin": 3.1,
+    "texto": "Cada vez que besas a tu gato, él no tiene ni idea de lo que estás haciendo"
+   },
+   {
+    "inicio": 3.1,
+    "fin": 4.7,
+    "texto": "y su reacción lo revela todo."
+   },
+   {
+    "inicio": 5.3,
+    "fin": 8.0,
+    "texto": "Los gatos no se besan, ni entre ellos, ni a nadie más."
+   },
+   {
+    "inicio": 8.5,
+    "fin": 11.1,
+    "texto": "Por eso, cuando tu rostro se acerca de repente hacia ellos"
+   },
+   {
+    "inicio": 11.1,
+    "fin": 14.4,
+    "texto": "y se presiona contra su pelaje, su cerebro registra una sola cosa."
+   },
+   {
+    "inicio": 14.8,
+    "fin": 15.4,
+    "texto": "Una invasión."
+   },
+   {
+    "inicio": 16.1,
+    "fin": 18.5,
+    "texto": "Algo acaba de entrar en mi espacio personal sin permiso."
+   },
+   {
+    "inicio": 18.9,
+    "fin": 21.0,
+    "texto": "Observa lo que ocurre justo después de besarlo."
+   },
+   {
+    "inicio": 21.2,
+    "fin": 24.3,
+    "texto": "Se echa un poco hacia atrás y luego se lame exactamente en ese punto."
+   },
+   {
+    "inicio": 24.4,
+    "fin": 27.0,
+    "texto": "No porque es te sucio, sino porque en el lenguaje felino"
+   },
+   {
+    "inicio": 27.0,
+    "fin": 28.8,
+    "texto": "la merce restaura la pertenencia."
+   },
+   {
+    "inicio": 28.8,
+    "fin": 30.3,
+    "texto": "Ese lugar vuelve a ser mí."
+   },
+   {
+    "inicio": 30.6,
+    "fin": 32.2,
+    "texto": "Me lo acabas de reclamar por un segundo."
+   },
+   {
+    "inicio": 32.7,
+    "fin": 36.2,
+    "texto": "Con el tiempo, tu gato empieza a relacionar esa extraña invasión con algo más."
+   },
+   {
+    "inicio": 36.5,
+    "fin": 40.1,
+    "texto": "Tu calor, tu olor, la forma en que suena tu voz justo antes de que suceda."
+   },
+   {
+    "inicio": 40.3,
+    "fin": 43.6,
+    "texto": "Y poco a poco, ese beso deja de sentirse como una transgresión"
+   },
+   {
+    "inicio": 43.6,
+    "fin": 45.0,
+    "texto": "y empieza a sentirse como tú."
+   },
+   {
+    "inicio": 45.5,
+    "fin": 49.1,
+    "texto": "Con el tiempo, algunos gatos incluso cierran los ojos y se inclinan hacia ti."
+   },
+   {
+    "inicio": 49.3,
+    "fin": 51.2,
+    "texto": "No porque hayan aprendido lo que es un beso,"
+   },
+   {
+    "inicio": 51.2,
+    "fin": 53.9,
+    "texto": "sino porque aprendieron lo que significa cuando viene de ti."
+   },
+   {
+    "inicio": 54.4,
+    "fin": 56.4,
+    "texto": "Tu gato no entendió tu beso desde el primer día,"
+   },
+   {
+    "inicio": 56.5,
+    "fin": 58.5,
+    "texto": "pero decidió confiar en él de todos modos."
+   },
+   {
+    "inicio": 58.5,
+    "fin": 61.0,
+    "texto": "Y tal vez en eso consiste el amor verdadero."
+   },
+   {
+    "inicio": 61.1,
+    "fin": 64.7,
+    "texto": "No en entenderlo todo, sino en confiar en quien nunca deja de estar ahí para ti."
+   }
+  ],
+  "descripcion": "Do you know what your cat actually thinks when you kiss them? #CatPsychology #CatLovers #PetBehavior #CatLife #pets ",
+  "musica": "sonido original – Charly Curioso (:"
+ }
+}

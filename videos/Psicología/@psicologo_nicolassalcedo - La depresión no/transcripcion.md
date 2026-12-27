@@ -1,0 +1,51 @@
+# Audio
+Música: original sound – Psicólogo Nicolás Salcedo 🧠
+
+Descripción: La depresión no siempre empieza con tristeza. A veces empieza con irritabilidad, cansancio o ganas de no ver a nadie. Estas son 6 señales a las que vale la pena prestar atención. Ninguna por sí sola es un diagnóstico, pero si te reconoces en varias y duran más de dos semanas, busca ayuda profesional. En nuestra terapia podemos acompañarte: tienes el enlace en mi perfil.
+
+- **0s** Seis señales de que podrías estar entrando en una depresión, según la psicología.
+- **4.9s** Seis.
+- **5.6s** Estás más irritable de lo normal.
+- **8.1s** Haz una pregunta simple y le respondes más brusco de lo que querías, que antes dejabas
+- **12.8s** pasar de repente te sacan de quicio.
+- **15.4s** Después te sientes mal, porque quieres a esas personas y no entiendes por qué tienes
+- **19.6s** tan poca paciencia.
+- **21.1s** Número cinco.
+- **22.3s** No te puedes concentrar como antes.
+- **24.7s** Lees el mismo párrafo varias veces y aún así no se te queda.
+- **28.3s** Una tarea que normalmente hacía sin mucho problema, ahora te toma mucho más tiempo.
+- **33.5s** Intentas enfocarte, pero pierdes el hilo de lo que estás haciendo.
+- **37.1s** Y eso empieza a hacerte dudar de ti.
+- **39.2s** Número cuatro.
+- **40.2s** Tu sueño cambia.
+- **41.7s** Puedes pasar horas despierto en la cama o dormir mucho más de lo normal y aún así
+- **46.4s** te cuesta levantarte.
+- **47.9s** Incluso después de descansar, las tareas del día a día pueden agotarte.
+- **52s** Algo tan básico como bañarte, empieza a sentirse como algo para lo que tienes
+- **56.1s** que juntar energía.
+- **57.7s** Número tres.
+- **58.7s** Te alejas porque tienes miedo al rechazo.
+- **61.4s** Piensas en escribirle a alguien.
+- **63s** Luego te preocupa que no quieres estar contigo cuando te sientes así.
+- **66.5s** Te dice que ya lo verás cuando te sientas mejor.
+- **69.2s** Quedarte en casa empieza a sentirse más seguro, aunque extraña a las personas que
+- **73.5s** estás evitando.
+- **74.7s** Número dos.
+- **75.9s** Ya no disfrutas las cosas como antes.
+- **78.3s** Por fin tienes tiempo para algo que normalmente esperabas con ganas y casi no te
+- **82.8s** interesa.
+- **83.3s** Incluso cuando te obligas a participar, te descubres esperando a que se termine.
+- **87.8s** Puede doler darte cuenta de lo poco que te dan ahora cosas que antes significaban
+- **91.9s** tanto para ti.
+- **93.1s** Con esta última señal, empiezas a asumir que como las cosas han sido
+- **96.8s** difíciles, lo van a seguir siendo.
+- **99.1s** Hacer planes parece no tener sentido, porque esperas sentirte igual también
+- **103.1s** entonces.
+- **104.1s** Cómo te sientes hoy, empieza a parecer una predicción del resto de tu vida.
+- **108.3s** Así que la número uno es, estás perdiendo la esperanza.
+- **112s** Si te reconoces en varias de estas señales y duran más de dos semanas,
+- **116.4s** busca ayuda profesional.
+- **117.9s** En nuestra terapia podemos acompañarte.
+- **119.9s** Tienes el enlace en mi perfil.
+- **121.6s** Que hoy duela no significa que siempre vaya a doler.
+- **124.9s** Espero que te ayude.

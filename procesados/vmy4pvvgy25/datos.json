@@ -1,0 +1,906 @@
+{
+ "id": "vmy4pvvgy25",
+ "url": "https://vm.tiktok.com/YG77wmMft/",
+ "tiktok_id": "7685538300878277921",
+ "titulo": "Ever wondered why your cat sleeps at your feet instead of near your head? #catpsychology #catsleeping #catfacts #catbehavior #catlovers",
+ "cuenta": "@charly_curioso",
+ "duracion": 61.0,
+ "ancho": 1024,
+ "alto": 576,
+ "frames": 203,
+ "paso": 0.3,
+ "hojas": [
+  {
+   "file": "hoja-01.jpg",
+   "desde": 0.0,
+   "hasta": 4.5
+  },
+  {
+   "file": "hoja-02.jpg",
+   "desde": 4.8,
+   "hasta": 9.3
+  },
+  {
+   "file": "hoja-03.jpg",
+   "desde": 9.6,
+   "hasta": 14.1
+  },
+  {
+   "file": "hoja-04.jpg",
+   "desde": 14.4,
+   "hasta": 18.9
+  },
+  {
+   "file": "hoja-05.jpg",
+   "desde": 19.2,
+   "hasta": 23.7
+  },
+  {
+   "file": "hoja-06.jpg",
+   "desde": 24.0,
+   "hasta": 28.5
+  },
+  {
+   "file": "hoja-07.jpg",
+   "desde": 28.8,
+   "hasta": 33.3
+  },
+  {
+   "file": "hoja-08.jpg",
+   "desde": 33.6,
+   "hasta": 38.1
+  },
+  {
+   "file": "hoja-09.jpg",
+   "desde": 38.4,
+   "hasta": 42.9
+  },
+  {
+   "file": "hoja-10.jpg",
+   "desde": 43.2,
+   "hasta": 47.7
+  },
+  {
+   "file": "hoja-11.jpg",
+   "desde": 48.0,
+   "hasta": 52.5
+  },
+  {
+   "file": "hoja-12.jpg",
+   "desde": 52.8,
+   "hasta": 57.3
+  },
+  {
+   "file": "hoja-13.jpg",
+   "desde": 57.6,
+   "hasta": 60.6
+  }
+ ],
+ "portada": "portada.jpg",
+ "medidas": {
+  "cortes": [
+   1.1,
+   4.33,
+   9.37,
+   13.83,
+   21.0,
+   21.77,
+   28.13,
+   32.37,
+   34.0,
+   39.43,
+   44.8,
+   52.73,
+   60.73
+  ],
+  "n_cortes": 13,
+  "primer_corte_s": 1.1,
+  "cortes_por_10s": 2.13,
+  "plano_medio_s": 4.36,
+  "plano_mas_largo_s": 8.0,
+  "texto_pantalla": [
+   {
+    "desde": 0.0,
+    "hasta": 0.0,
+    "texto": "ALGUNA",
+    "zona": "abajo"
+   },
+   {
+    "desde": 0.5,
+    "hasta": 0.5,
+    "texto": "HAS",
+    "zona": "abajo"
+   },
+   {
+    "desde": 1.0,
+    "hasta": 1.0,
+    "texto": "QUE",
+    "zona": "abajo"
+   },
+   {
+    "desde": 1.5,
+    "hasta": 1.5,
+    "texto": "SIEMPRE",
+    "zona": "abajo"
+   },
+   {
+    "desde": 2.5,
+    "hasta": 2.5,
+    "texto": "PIES",
+    "zona": "abajo"
+   },
+   {
+    "desde": 3.0,
+    "hasta": 3.0,
+    "texto": "LADO",
+    "zona": "abajo"
+   },
+   {
+    "desde": 3.5,
+    "hasta": 3.5,
+    "texto": "8.17 / 0.47:8.57 / CABEZA",
+    "zona": "centro"
+   },
+   {
+    "desde": 4.0,
+    "hasta": 4.0,
+    "texto": "NO",
+    "zona": "abajo"
+   },
+   {
+    "desde": 4.5,
+    "hasta": 4.5,
+    "texto": "ALEATORIO",
+    "zona": "abajo"
+   },
+   {
+    "desde": 5.5,
+    "hasta": 5.5,
+    "texto": "PSICOLOGIA",
+    "zona": "abajo"
+   },
+   {
+    "desde": 6.5,
+    "hasta": 6.5,
+    "texto": "FELINA",
+    "zona": "abajo"
+   },
+   {
+    "desde": 7.0,
+    "hasta": 7.0,
+    "texto": "CONFIANZA",
+    "zona": "abajo"
+   },
+   {
+    "desde": 7.5,
+    "hasta": 7.5,
+    "texto": "MEZCLADA",
+    "zona": "abajo"
+   },
+   {
+    "desde": 8.0,
+    "hasta": 8.0,
+    "texto": "CONTROL",
+    "zona": "abajo"
+   },
+   {
+    "desde": 9.0,
+    "hasta": 9.0,
+    "texto": "GATOS",
+    "zona": "abajo"
+   },
+   {
+    "desde": 9.5,
+    "hasta": 9.5,
+    "texto": "DOS",
+    "zona": "abajo"
+   },
+   {
+    "desde": 10.0,
+    "hasta": 10.0,
+    "texto": "MIENTES",
+    "zona": "abajo"
+   },
+   {
+    "desde": 10.5,
+    "hasta": 10.5,
+    "texto": "EXTREMADAMENTE",
+    "zona": "abajo"
+   },
+   {
+    "desde": 11.0,
+    "hasta": 11.0,
+    "texto": "ALERTAS",
+    "zona": "abajo"
+   },
+   {
+    "desde": 11.5,
+    "hasta": 11.5,
+    "texto": "SE",
+    "zona": "abajo"
+   },
+   {
+    "desde": 12.0,
+    "hasta": 12.0,
+    "texto": "UBICAN",
+    "zona": "abajo"
+   },
+   {
+    "desde": 12.5,
+    "hasta": 12.5,
+    "texto": "SU",
+    "zona": "abajo"
+   },
+   {
+    "desde": 13.0,
+    "hasta": 13.0,
+    "texto": "SEGURIDAD",
+    "zona": "abajo"
+   },
+   {
+    "desde": 13.5,
+    "hasta": 13.5,
+    "texto": "TUS",
+    "zona": "abajo"
+   },
+   {
+    "desde": 14.0,
+    "hasta": 14.0,
+    "texto": "EL",
+    "zona": "abajo"
+   },
+   {
+    "desde": 14.5,
+    "hasta": 14.5,
+    "texto": "ALEJADO",
+    "zona": "abajo"
+   },
+   {
+    "desde": 15.0,
+    "hasta": 15.0,
+    "texto": "DEL",
+    "zona": "abajo"
+   },
+   {
+    "desde": 16.0,
+    "hasta": 16.0,
+    "texto": "SALIDA",
+    "zona": "abajo"
+   },
+   {
+    "desde": 16.5,
+    "hasta": 16.5,
+    "texto": "EMERGENCIA",
+    "zona": "abajo"
+   },
+   {
+    "desde": 17.5,
+    "hasta": 17.5,
+    "texto": "SALE 52",
+    "zona": "abajo"
+   },
+   {
+    "desde": 18.0,
+    "hasta": 18.0,
+    "texto": "MSONC",
+    "zona": "abajo"
+   },
+   {
+    "desde": 18.5,
+    "hasta": 18.5,
+    "texto": "PERO",
+    "zona": "abajo"
+   },
+   {
+    "desde": 19.0,
+    "hasta": 19.0,
+    "texto": "SOLO",
+    "zona": "abajo"
+   },
+   {
+    "desde": 19.5,
+    "hasta": 19.5,
+    "texto": "ESTRATEGIA",
+    "zona": "abajo"
+   },
+   {
+    "desde": 20.0,
+    "hasta": 20.0,
+    "texto": "DISTANCIA",
+    "zona": "abajo"
+   },
+   {
+    "desde": 20.5,
+    "hasta": 20.5,
+    "texto": "EMOCIONAL",
+    "zona": "abajo"
+   },
+   {
+    "desde": 21.0,
+    "hasta": 21.0,
+    "texto": "Los",
+    "zona": "abajo"
+   },
+   {
+    "desde": 21.5,
+    "hasta": 21.5,
+    "texto": "TE",
+    "zona": "abajo"
+   },
+   {
+    "desde": 22.0,
+    "hasta": 22.0,
+    "texto": "PERO",
+    "zona": "abajo"
+   },
+   {
+    "desde": 22.5,
+    "hasta": 22.5,
+    "texto": "MAS",
+    "zona": "abajo"
+   },
+   {
+    "desde": 23.0,
+    "hasta": 23.0,
+    "texto": "AUTONOMIA",
+    "zona": "abajo"
+   },
+   {
+    "desde": 23.5,
+    "hasta": 23.5,
+    "texto": "DORMIR",
+    "zona": "abajo"
+   },
+   {
+    "desde": 24.0,
+    "hasta": 24.0,
+    "texto": "CERCA",
+    "zona": "abajo"
+   },
+   {
+    "desde": 24.5,
+    "hasta": 24.5,
+    "texto": "PIES",
+    "zona": "abajo"
+   },
+   {
+    "desde": 25.0,
+    "hasta": 25.5,
+    "texto": "CERCANIA",
+    "zona": "abajo"
+   },
+   {
+    "desde": 26.0,
+    "hasta": 26.5,
+    "texto": "VULNERABILIDAD",
+    "zona": "abajo"
+   },
+   {
+    "desde": 27.0,
+    "hasta": 27.0,
+    "texto": "PUEDEN",
+    "zona": "abajo"
+   },
+   {
+    "desde": 27.5,
+    "hasta": 27.5,
+    "texto": "SENTIR",
+    "zona": "abajo"
+   },
+   {
+    "desde": 28.0,
+    "hasta": 28.0,
+    "texto": "MOVIMIENTOS",
+    "zona": "abajo"
+   },
+   {
+    "desde": 28.5,
+    "hasta": 28.5,
+    "texto": "TU",
+    "zona": "abajo"
+   },
+   {
+    "desde": 29.0,
+    "hasta": 29.0,
+    "texto": "TEMPERATURA",
+    "zona": "abajo"
+   },
+   {
+    "desde": 29.5,
+    "hasta": 29.5,
+    "texto": "INCLUSO",
+    "zona": "abajo"
+   },
+   {
+    "desde": 30.0,
+    "hasta": 30.0,
+    "texto": "SUENOS",
+    "zona": "abajo"
+   },
+   {
+    "desde": 31.0,
+    "hasta": 31.0,
+    "texto": "LAS",
+    "zona": "abajo"
+   },
+   {
+    "desde": 31.5,
+    "hasta": 31.5,
+    "texto": "VIBRACIONES",
+    "zona": "abajo"
+   },
+   {
+    "desde": 32.0,
+    "hasta": 32.0,
+    "texto": "TE",
+    "zona": "abajo"
+   },
+   {
+    "desde": 32.5,
+    "hasta": 32.5,
+    "texto": "MUEVES",
+    "zona": "abajo"
+   },
+   {
+    "desde": 33.0,
+    "hasta": 33.0,
+    "texto": "DESPIERTAN",
+    "zona": "abajo"
+   },
+   {
+    "desde": 33.5,
+    "hasta": 33.5,
+    "texto": "CUANDO",
+    "zona": "abajo"
+   },
+   {
+    "desde": 34.0,
+    "hasta": 34.0,
+    "texto": "0.51, / 8.40.0.5 / CALMAS",
+    "zona": "centro"
+   },
+   {
+    "desde": 34.5,
+    "hasta": 34.5,
+    "texto": "0.50.0.0 / DESCANSAN",
+    "zona": "centro"
+   },
+   {
+    "desde": 35.0,
+    "hasta": 35.0,
+    "texto": "DESCANSAN",
+    "zona": "abajo"
+   },
+   {
+    "desde": 35.5,
+    "hasta": 35.5,
+    "texto": "MUNDO",
+    "zona": "abajo"
+   },
+   {
+    "desde": 36.0,
+    "hasta": 36.0,
+    "texto": "DORMIR",
+    "zona": "abajo"
+   },
+   {
+    "desde": 36.5,
+    "hasta": 36.5,
+    "texto": "QUEDARSE",
+    "zona": "abajo"
+   },
+   {
+    "desde": 37.0,
+    "hasta": 37.0,
+    "texto": "INMOVIl",
+    "zona": "abajo"
+   },
+   {
+    "desde": 37.5,
+    "hasta": 37.5,
+    "texto": "ES",
+    "zona": "abajo"
+   },
+   {
+    "desde": 38.0,
+    "hasta": 38.0,
+    "texto": "2'T1 SINCRONIZACION",
+    "zona": "abajo"
+   },
+   {
+    "desde": 39.0,
+    "hasta": 39.0,
+    "texto": "PERMANECEN",
+    "zona": "abajo"
+   },
+   {
+    "desde": 39.5,
+    "hasta": 39.5,
+    "texto": "LO",
+    "zona": "abajo"
+   },
+   {
+    "desde": 40.0,
+    "hasta": 40.0,
+    "texto": "SUFICIENTEMENTE",
+    "zona": "abajo"
+   },
+   {
+    "desde": 40.5,
+    "hasta": 40.5,
+    "texto": "PARA",
+    "zona": "abajo"
+   },
+   {
+    "desde": 41.0,
+    "hasta": 41.0,
+    "texto": "PROTEGERTE",
+    "zona": "abajo"
+   },
+   {
+    "desde": 41.5,
+    "hasta": 41.5,
+    "texto": "LO",
+    "zona": "abajo"
+   },
+   {
+    "desde": 42.0,
+    "hasta": 42.0,
+    "texto": "SUFICIENTEMENTE",
+    "zona": "abajo"
+   },
+   {
+    "desde": 42.5,
+    "hasta": 42.5,
+    "texto": "LEJOS",
+    "zona": "abajo"
+   },
+   {
+    "desde": 43.0,
+    "hasta": 43.0,
+    "texto": "PROTEGERSE",
+    "zona": "abajo"
+   },
+   {
+    "desde": 44.0,
+    "hasta": 44.0,
+    "texto": "MISMOS",
+    "zona": "abajo"
+   },
+   {
+    "desde": 44.5,
+    "hasta": 44.5,
+    "texto": "ES",
+    "zona": "abajo"
+   },
+   {
+    "desde": 45.0,
+    "hasta": 45.0,
+    "texto": "AFECTO",
+    "zona": "abajo"
+   },
+   {
+    "desde": 45.5,
+    "hasta": 45.5,
+    "texto": "COMO",
+    "zona": "abajo"
+   },
+   {
+    "desde": 46.0,
+    "hasta": 46.0,
+    "texto": "INSTINTO",
+    "zona": "abajo"
+   },
+   {
+    "desde": 46.5,
+    "hasta": 46.5,
+    "texto": "EQUILIBRIO",
+    "zona": "abajo"
+   },
+   {
+    "desde": 47.0,
+    "hasta": 47.0,
+    "texto": "SILENCIOSO",
+    "zona": "abajo"
+   },
+   {
+    "desde": 47.5,
+    "hasta": 47.5,
+    "texto": "BAJO",
+    "zona": "abajo"
+   },
+   {
+    "desde": 48.0,
+    "hasta": 48.0,
+    "texto": "VIVEN",
+    "zona": "abajo"
+   },
+   {
+    "desde": 48.5,
+    "hasta": 48.5,
+    "texto": "GATOS",
+    "zona": "abajo"
+   },
+   {
+    "desde": 49.5,
+    "hasta": 49.5,
+    "texto": "CUANDO",
+    "zona": "abajo"
+   },
+   {
+    "desde": 50.0,
+    "hasta": 50.0,
+    "texto": "SE",
+    "zona": "abajo"
+   },
+   {
+    "desde": 50.5,
+    "hasta": 50.5,
+    "texto": "ACURRUCA",
+    "zona": "abajo"
+   },
+   {
+    "desde": 51.0,
+    "hasta": 51.0,
+    "texto": "CERCA",
+    "zona": "abajo"
+   },
+   {
+    "desde": 51.5,
+    "hasta": 51.5,
+    "texto": "PIES",
+    "zona": "abajo"
+   },
+   {
+    "desde": 52.0,
+    "hasta": 52.0,
+    "texto": "DISTANCIA",
+    "zona": "abajo"
+   },
+   {
+    "desde": 52.5,
+    "hasta": 52.5,
+    "texto": "ES",
+    "zona": "abajo"
+   },
+   {
+    "desde": 53.0,
+    "hasta": 53.0,
+    "texto": "DEVOCION",
+    "zona": "abajo"
+   },
+   {
+    "desde": 54.0,
+    "hasta": 54.0,
+    "texto": "MANERA",
+    "zona": "abajo"
+   },
+   {
+    "desde": 55.0,
+    "hasta": 55.0,
+    "texto": "SIGUEME",
+    "zona": "abajo"
+   },
+   {
+    "desde": 55.5,
+    "hasta": 55.5,
+    "texto": "VIDEOS",
+    "zona": "abajo"
+   },
+   {
+    "desde": 56.0,
+    "hasta": 56.0,
+    "texto": "PSICOLOGIA",
+    "zona": "abajo"
+   },
+   {
+    "desde": 56.5,
+    "hasta": 56.5,
+    "texto": "ANIMAL",
+    "zona": "abajo"
+   },
+   {
+    "desde": 57.0,
+    "hasta": 57.0,
+    "texto": "EXPLICA",
+    "zona": "abajo"
+   },
+   {
+    "desde": 57.5,
+    "hasta": 57.5,
+    "texto": "LAS",
+    "zona": "abajo"
+   },
+   {
+    "desde": 58.5,
+    "hasta": 58.5,
+    "texto": "QUE",
+    "zona": "abajo"
+   },
+   {
+    "desde": 59.0,
+    "hasta": 59.0,
+    "texto": "MANIFIESTA",
+    "zona": "abajo"
+   },
+   {
+    "desde": 59.5,
+    "hasta": 59.5,
+    "texto": "AMOR",
+    "zona": "abajo"
+   }
+  ],
+  "primer_texto_s": 0.0,
+  "texto_gancho": "ALGUNA | HAS | QUE | SIEMPRE | PIES",
+  "palabras_texto_gancho": 5,
+  "pct_tiempo_con_texto": 88,
+  "habla": {
+   "hay_voz": true,
+   "primera_palabra_s": 0.0,
+   "palabras": 192,
+   "palabras_por_seg": 3.15,
+   "palabras_por_seg_hablando": 3.61,
+   "palabras_primeros_3s": 14,
+   "frase_primeros_3s": "¿Alguna vez has notado que tu gato siempre duerme en tus pies y no"
+  },
+  "volumen": {
+   "integrado_lufs": -21.8,
+   "por_segundo": [
+    -50.7,
+    -21.6,
+    -21.6,
+    -21.1,
+    -21.1,
+    -23.2,
+    -21.3,
+    -21.4,
+    -24.2,
+    -20.5,
+    -21.8,
+    -22.1,
+    -21.8,
+    -23.5,
+    -21.1,
+    -21.1,
+    -21.4,
+    -21.6,
+    -24.4,
+    -22.2,
+    -21.5,
+    -22.4,
+    -21.6,
+    -22.4,
+    -22.3,
+    -21.6,
+    -23.0,
+    -22.8,
+    -21.9,
+    -21.1,
+    -21.2,
+    -21.3,
+    -21.4,
+    -22.3,
+    -21.5,
+    -21.8,
+    -21.5,
+    -21.4,
+    -22.2,
+    -21.4,
+    -22.0,
+    -22.2,
+    -21.9,
+    -22.1,
+    -23.4,
+    -21.6,
+    -22.4,
+    -21.5,
+    -22.3,
+    -23.4,
+    -22.3,
+    -21.7,
+    -22.2,
+    -21.4,
+    -22.9,
+    -21.3,
+    -21.4,
+    -22.1,
+    -22.3,
+    -22.4,
+    -30.2
+   ],
+   "silencios": []
+  }
+ },
+ "m": {
+  "vistas": 2900000,
+  "likes": 178100,
+  "coment": 1053,
+  "compart": 19800,
+  "guard": 10363
+ },
+ "audio": {
+  "url": "https://vm.tiktok.com/YG77wmMft/",
+  "idioma": "es",
+  "modelo": "small",
+  "texto": "¿Alguna vez has notado que tu gato siempre duerme en tus pies y no al lado de tu cabeza? No es algo aleatorio. En la psicología felina eso es confianza mezclada con control. Los gatos son durmientes extremadamente alertas, siempre se ubican buscando su seguridad. Tus pies son el punto más alejado del peligro y la primera salida de emergencia si algo sale mal. Pero no es solo estrategia, es distancia emocional. Los gatos te aman, pero aman más su autonomía. Dormir cerca de tus pies les da cercanía sin vulnerabilidad. Pueden sentir tus movimientos, tu temperatura e incluso tus sueños a través de las vibraciones. Cuando te mueves se despiertan, cuando te calmas descansan. En su mundo dormir no es quedarse inmóvil, es sincronización. Permanecen lo suficientemente cerca para protegerte, pero lo suficientemente lejos para protegerse a sí mismos. Es tanto afecto como instinto, el equilibrio silencioso bajo el cual viven los gatos. Por eso cuando tu gato se acurruca cerca de tus pies no es distancia, es devoción hecha a su manera. Sígueme para más videos de Psicología Animal que explica las extrañas formas en que se manifiesta el amor.",
+  "segmentos": [
+   {
+    "inicio": 0.0,
+    "fin": 3.8,
+    "texto": "¿Alguna vez has notado que tu gato siempre duerme en tus pies y no al lado de tu cabeza?"
+   },
+   {
+    "inicio": 4.1,
+    "fin": 5.0,
+    "texto": "No es algo aleatorio."
+   },
+   {
+    "inicio": 5.5,
+    "fin": 8.4,
+    "texto": "En la psicología felina eso es confianza mezclada con control."
+   },
+   {
+    "inicio": 8.8,
+    "fin": 13.1,
+    "texto": "Los gatos son durmientes extremadamente alertas, siempre se ubican buscando su seguridad."
+   },
+   {
+    "inicio": 13.6,
+    "fin": 18.0,
+    "texto": "Tus pies son el punto más alejado del peligro y la primera salida de emergencia si algo sale mal."
+   },
+   {
+    "inicio": 18.4,
+    "fin": 20.9,
+    "texto": "Pero no es solo estrategia, es distancia emocional."
+   },
+   {
+    "inicio": 21.2,
+    "fin": 23.4,
+    "texto": "Los gatos te aman, pero aman más su autonomía."
+   },
+   {
+    "inicio": 23.7,
+    "fin": 26.7,
+    "texto": "Dormir cerca de tus pies les da cercanía sin vulnerabilidad."
+   },
+   {
+    "inicio": 26.7,
+    "fin": 31.7,
+    "texto": "Pueden sentir tus movimientos, tu temperatura e incluso tus sueños a través de las vibraciones."
+   },
+   {
+    "inicio": 31.9,
+    "fin": 35.0,
+    "texto": "Cuando te mueves se despiertan, cuando te calmas descansan."
+   },
+   {
+    "inicio": 35.3,
+    "fin": 38.5,
+    "texto": "En su mundo dormir no es quedarse inmóvil, es sincronización."
+   },
+   {
+    "inicio": 38.9,
+    "fin": 44.2,
+    "texto": "Permanecen lo suficientemente cerca para protegerte, pero lo suficientemente lejos para protegerse a sí mismos."
+   },
+   {
+    "inicio": 44.6,
+    "fin": 48.7,
+    "texto": "Es tanto afecto como instinto, el equilibrio silencioso bajo el cual viven los gatos."
+   },
+   {
+    "inicio": 49.2,
+    "fin": 54.2,
+    "texto": "Por eso cuando tu gato se acurruca cerca de tus pies no es distancia, es devoción hecha a su manera."
+   },
+   {
+    "inicio": 54.2,
+    "fin": 59.7,
+    "texto": "Sígueme para más videos de Psicología Animal que explica las extrañas formas en que se manifiesta el amor."
+   }
+  ],
+  "descripcion": "Ever wondered why your cat sleeps at your feet instead of near your head? #catpsychology #catsleeping #catfacts #catbehavior #catlovers ",
+  "musica": "sonido original – Charly Curioso (:"
+ }
+}

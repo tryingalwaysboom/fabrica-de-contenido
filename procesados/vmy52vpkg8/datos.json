@@ -1,0 +1,1193 @@
+{
+ "id": "vmy52vpkg8",
+ "url": "https://vm.tiktok.com/YG77wKPtc/",
+ "tiktok_id": "7717074318982663457",
+ "titulo": "Ser amigo de todos, pero el favorito de nadie. Si en tu grupo siempre eres quien pregunta «¿qué pasó?», quien camina un paso detrás o quien no tiene a",
+ "cuenta": "@psicologo_nicolassalcedo",
+ "duracion": 78.0,
+ "ancho": 1080,
+ "alto": 1920,
+ "frames": 260,
+ "paso": 0.3,
+ "hojas": [
+  {
+   "file": "hoja-01.jpg",
+   "desde": 0.0,
+   "hasta": 4.5
+  },
+  {
+   "file": "hoja-02.jpg",
+   "desde": 4.8,
+   "hasta": 9.3
+  },
+  {
+   "file": "hoja-03.jpg",
+   "desde": 9.6,
+   "hasta": 14.1
+  },
+  {
+   "file": "hoja-04.jpg",
+   "desde": 14.4,
+   "hasta": 18.9
+  },
+  {
+   "file": "hoja-05.jpg",
+   "desde": 19.2,
+   "hasta": 23.7
+  },
+  {
+   "file": "hoja-06.jpg",
+   "desde": 24.0,
+   "hasta": 28.5
+  },
+  {
+   "file": "hoja-07.jpg",
+   "desde": 28.8,
+   "hasta": 33.3
+  },
+  {
+   "file": "hoja-08.jpg",
+   "desde": 33.6,
+   "hasta": 38.1
+  },
+  {
+   "file": "hoja-09.jpg",
+   "desde": 38.4,
+   "hasta": 42.9
+  },
+  {
+   "file": "hoja-10.jpg",
+   "desde": 43.2,
+   "hasta": 47.7
+  },
+  {
+   "file": "hoja-11.jpg",
+   "desde": 48.0,
+   "hasta": 52.5
+  },
+  {
+   "file": "hoja-12.jpg",
+   "desde": 52.8,
+   "hasta": 57.3
+  },
+  {
+   "file": "hoja-13.jpg",
+   "desde": 57.6,
+   "hasta": 62.1
+  },
+  {
+   "file": "hoja-14.jpg",
+   "desde": 62.4,
+   "hasta": 66.9
+  },
+  {
+   "file": "hoja-15.jpg",
+   "desde": 67.2,
+   "hasta": 71.7
+  },
+  {
+   "file": "hoja-16.jpg",
+   "desde": 72.0,
+   "hasta": 76.5
+  },
+  {
+   "file": "hoja-17.jpg",
+   "desde": 76.8,
+   "hasta": 77.7
+  }
+ ],
+ "portada": "portada.jpg",
+ "medidas": {
+  "cortes": [
+   46.35
+  ],
+  "n_cortes": 1,
+  "primer_corte_s": 46.35,
+  "cortes_por_10s": 0.13,
+  "plano_medio_s": 39.0,
+  "plano_mas_largo_s": 46.35,
+  "texto_pantalla": [
+   {
+    "desde": 0.0,
+    "hasta": 0.0,
+    "texto": "Las personas",
+    "zona": "arriba"
+   },
+   {
+    "desde": 0.5,
+    "hasta": 0.5,
+    "texto": "Las personas que",
+    "zona": "arriba"
+   },
+   {
+    "desde": 1.0,
+    "hasta": 1.0,
+    "texto": "Las personas que / siempre se",
+    "zona": "arriba"
+   },
+   {
+    "desde": 1.5,
+    "hasta": 2.0,
+    "texto": "sienten excluidas",
+    "zona": "arriba"
+   },
+   {
+    "desde": 2.5,
+    "hasta": 2.5,
+    "texto": "sienten excluidas en su / grupo",
+    "zona": "arriba"
+   },
+   {
+    "desde": 3.0,
+    "hasta": 3.0,
+    "texto": "de amigos,",
+    "zona": "arriba"
+   },
+   {
+    "desde": 3.5,
+    "hasta": 3.5,
+    "texto": "de amigos, aunque",
+    "zona": "arriba"
+   },
+   {
+    "desde": 4.0,
+    "hasta": 4.0,
+    "texto": "de amigos, aunque se / lleven",
+    "zona": "arriba"
+   },
+   {
+    "desde": 4.5,
+    "hasta": 5.0,
+    "texto": "bien con todos,",
+    "zona": "arriba"
+   },
+   {
+    "desde": 5.5,
+    "hasta": 5.5,
+    "texto": "bien con todos, suelen / VIvir",
+    "zona": "arriba"
+   },
+   {
+    "desde": 6.0,
+    "hasta": 6.0,
+    "texto": "el efecto",
+    "zona": "arriba"
+   },
+   {
+    "desde": 6.5,
+    "hasta": 6.5,
+    "texto": "el efectodel",
+    "zona": "arriba"
+   },
+   {
+    "desde": 7.0,
+    "hasta": 8.0,
+    "texto": "el efecto del amigo / flotante:",
+    "zona": "arriba"
+   },
+   {
+    "desde": 8.5,
+    "hasta": 8.5,
+    "texto": "ser amigo de",
+    "zona": "arriba"
+   },
+   {
+    "desde": 9.0,
+    "hasta": 9.0,
+    "texto": "ser amigo de todos,",
+    "zona": "arriba"
+   },
+   {
+    "desde": 9.5,
+    "hasta": 9.5,
+    "texto": "ser amigo de todos, / pero",
+    "zona": "arriba"
+   },
+   {
+    "desde": 10.0,
+    "hasta": 10.0,
+    "texto": "favorito",
+    "zona": "arriba"
+   },
+   {
+    "desde": 10.5,
+    "hasta": 11.0,
+    "texto": "favorito de nadie.",
+    "zona": "arriba"
+   },
+   {
+    "desde": 11.5,
+    "hasta": 11.5,
+    "texto": "Se nota",
+    "zona": "arriba"
+   },
+   {
+    "desde": 12.0,
+    "hasta": 12.0,
+    "texto": "Se nota en que / siempre",
+    "zona": "arriba"
+   },
+   {
+    "desde": 12.5,
+    "hasta": 12.5,
+    "texto": "Se nota en que / siempre estas",
+    "zona": "arriba"
+   },
+   {
+    "desde": 13.0,
+    "hasta": 13.0,
+    "texto": "preguntando:",
+    "zona": "arriba"
+   },
+   {
+    "desde": 13.5,
+    "hasta": 13.5,
+    "texto": "preguntando: 《Espera, / Espera,que paso?",
+    "zona": "arriba"
+   },
+   {
+    "desde": 14.0,
+    "hasta": 14.0,
+    "texto": "preguntando: 《Espera, / tque / Espera, ique paso?",
+    "zona": "arriba"
+   },
+   {
+    "desde": 14.5,
+    "hasta": 14.5,
+    "texto": "paso?\". / Espera, qué paso?",
+    "zona": "arriba"
+   },
+   {
+    "desde": 15.0,
+    "hasta": 15.0,
+    "texto": "paso?\". / Espera, ique paso?",
+    "zona": "arriba"
+   },
+   {
+    "desde": 15.5,
+    "hasta": 15.5,
+    "texto": "En caminar",
+    "zona": "arriba"
+   },
+   {
+    "desde": 16.0,
+    "hasta": 16.0,
+    "texto": "En caminar detras de",
+    "zona": "arriba"
+   },
+   {
+    "desde": 16.5,
+    "hasta": 16.5,
+    "texto": "el",
+    "zona": "arriba"
+   },
+   {
+    "desde": 17.0,
+    "hasta": 17.0,
+    "texto": "el pasillo,",
+    "zona": "arriba"
+   },
+   {
+    "desde": 17.5,
+    "hasta": 17.5,
+    "texto": "el pasillo, con",
+    "zona": "arriba"
+   },
+   {
+    "desde": 18.0,
+    "hasta": 18.0,
+    "texto": "el pasillo, con la / sensacion",
+    "zona": "arriba"
+   },
+   {
+    "desde": 18.5,
+    "hasta": 18.5,
+    "texto": "de que siempre",
+    "zona": "arriba"
+   },
+   {
+    "desde": 19.0,
+    "hasta": 19.0,
+    "texto": "de que siempre vas",
+    "zona": "arriba"
+   },
+   {
+    "desde": 19.5,
+    "hasta": 19.5,
+    "texto": "de que siempre vas / alcanzando",
+    "zona": "arriba"
+   },
+   {
+    "desde": 20.0,
+    "hasta": 20.0,
+    "texto": "algo",
+    "zona": "arriba"
+   },
+   {
+    "desde": 20.5,
+    "hasta": 20.5,
+    "texto": "algo de lo que nunca",
+    "zona": "arriba"
+   },
+   {
+    "desde": 21.0,
+    "hasta": 21.0,
+    "texto": "algo de lo que nunca / fuiste / YYN",
+    "zona": "centro"
+   },
+   {
+    "desde": 21.5,
+    "hasta": 21.5,
+    "texto": "parte / WW",
+    "zona": "centro"
+   },
+   {
+    "desde": 22.0,
+    "hasta": 22.0,
+    "texto": "parte del todo. / YAN",
+    "zona": "centro"
+   },
+   {
+    "desde": 22.5,
+    "hasta": 22.5,
+    "texto": "Es",
+    "zona": "arriba"
+   },
+   {
+    "desde": 23.0,
+    "hasta": 23.0,
+    "texto": "Es reirte de",
+    "zona": "arriba"
+   },
+   {
+    "desde": 23.5,
+    "hasta": 23.5,
+    "texto": "Es reirte de bromas / internas / Lo del pato, jajaja",
+    "zona": "arriba"
+   },
+   {
+    "desde": 24.0,
+    "hasta": 24.0,
+    "texto": "que no / Lo del pato, jajaja",
+    "zona": "arriba"
+   },
+   {
+    "desde": 24.5,
+    "hasta": 25.0,
+    "texto": "que no viviste, / Lo del pato, jajaja",
+    "zona": "arriba"
+   },
+   {
+    "desde": 25.5,
+    "hasta": 25.5,
+    "texto": "llegar con / Lo del pato, jajaja",
+    "zona": "arriba"
+   },
+   {
+    "desde": 26.0,
+    "hasta": 26.0,
+    "texto": "llegar con calidez",
+    "zona": "arriba"
+   },
+   {
+    "desde": 26.5,
+    "hasta": 27.0,
+    "texto": "presencia,",
+    "zona": "arriba"
+   },
+   {
+    "desde": 27.5,
+    "hasta": 27.5,
+    "texto": "presencia, pero irte",
+    "zona": "arriba"
+   },
+   {
+    "desde": 28.0,
+    "hasta": 28.0,
+    "texto": "sensacion",
+    "zona": "arriba"
+   },
+   {
+    "desde": 28.5,
+    "hasta": 28.5,
+    "texto": "sensacion de",
+    "zona": "arriba"
+   },
+   {
+    "desde": 29.0,
+    "hasta": 29.0,
+    "texto": "sensacion de que / nadie",
+    "zona": "arriba"
+   },
+   {
+    "desde": 29.5,
+    "hasta": 29.5,
+    "texto": "sensacion de que / nadie te vio",
+    "zona": "arriba"
+   },
+   {
+    "desde": 30.0,
+    "hasta": 30.0,
+    "texto": "de verdad.",
+    "zona": "arriba"
+   },
+   {
+    "desde": 30.5,
+    "hasta": 30.5,
+    "texto": "Se / Los de la uni / 23participantes / Vale / &Quienvieneelviernes? / Dani / Yooo",
+    "zona": "centro"
+   },
+   {
+    "desde": 31.0,
+    "hasta": 31.0,
+    "texto": "Se nota en que / Los de la uni / 23participantes / Vale / Quienvieneel viernes? / Dani / Yooo / Obvio jajaja / iYo tambien!",
+    "zona": "centro"
+   },
+   {
+    "desde": 31.5,
+    "hasta": 31.5,
+    "texto": "Los de la uni / 23participantes / Vale / Quienviene elviernes? / Dani / Yooo / Lu / Obvio jajaja / iYotambien! / Marta / Lo deanoche / Dani / JAJAJA nopuedo",
+    "zona": "centro"
+   },
+   {
+    "desde": 32.0,
+    "hasta": 32.0,
+    "texto": "un grupo de chat / Los de la uni / 23participantes / Vale / EQuien viene el viernes? / Dani / Yooo / Lu / Obvio jajaja / iYo tambien! / Marta / Lo deanoche / Dani / JAJAJA nopuedo / Lu / Teniasqueestarahi",
+    "zona": "centro"
+   },
+   {
+    "desde": 32.5,
+    "hasta": 32.5,
+    "texto": "un grupo de chat a / otro, / Iuni Futbol lo / ntes 14participar / ernes? / iYotambien! / hi Javi / Falta uno para el n",
+    "zona": "centro"
+   },
+   {
+    "desde": 33.0,
+    "hasta": 33.0,
+    "texto": "un grupo de chat a / otro, / Futbol losmartes / 14participantes / lavi / Faltaunoparaelmartes / iCuenta conmigo! / Ruben / Crack",
+    "zona": "centro"
+   },
+   {
+    "desde": 33.5,
+    "hasta": 33.5,
+    "texto": "pero no tienes / Primos / 9participantes / Sofi / iFotosdelcumple! / Quebonitas / iQue lindo todo!",
+    "zona": "centro"
+   },
+   {
+    "desde": 34.0,
+    "hasta": 34.0,
+    "texto": "pero no tienes a una / sola / Primos / 9participantes / Sofi / iFotosdelcumple! / Tio Rail / Que bonitas / iQue lindo todo! / Te extranamos,Leh?",
+    "zona": "centro"
+   },
+   {
+    "desde": 34.5,
+    "hasta": 34.5,
+    "texto": "persona / Contactos / Andrea / Bruno / Camila / Carlos / Dani / Elena / Javi / Laura",
+    "zona": "centro"
+   },
+   {
+    "desde": 35.0,
+    "hasta": 35.0,
+    "texto": "persona a quien llamar / Contactos / Elena / Javi / Laura / Lu / Marta / Pablo / Ruben / Sofi",
+    "zona": "centro"
+   },
+   {
+    "desde": 35.5,
+    "hasta": 35.5,
+    "texto": "persona a quien llamar / cuando / Contactos / Elena / Javi / Laura / Lu / Marta / Pablo / Ruben / Sofi",
+    "zona": "centro"
+   },
+   {
+    "desde": 36.0,
+    "hasta": 36.0,
+    "texto": "todo / Contactos / Elena / Javi / Laura / Lu / Marta / Pablo / Ruben / Sofi",
+    "zona": "centro"
+   },
+   {
+    "desde": 36.5,
+    "hasta": 36.5,
+    "texto": "todo se derrumba. / Contactos / Elena / Javi / Laura / Marta / Pablo / Ruben / Sofi",
+    "zona": "centro"
+   },
+   {
+    "desde": 37.0,
+    "hasta": 37.0,
+    "texto": "todo se derrumba.",
+    "zona": "arriba"
+   },
+   {
+    "desde": 37.5,
+    "hasta": 37.5,
+    "texto": "Las / nTn",
+    "zona": "centro"
+   },
+   {
+    "desde": 38.0,
+    "hasta": 38.0,
+    "texto": "Las personas que / nrn",
+    "zona": "centro"
+   },
+   {
+    "desde": 38.5,
+    "hasta": 38.5,
+    "texto": "Las personas que caen / en el",
+    "zona": "arriba"
+   },
+   {
+    "desde": 39.0,
+    "hasta": 39.0,
+    "texto": "rol del amigo / nTn",
+    "zona": "centro"
+   },
+   {
+    "desde": 39.5,
+    "hasta": 39.5,
+    "texto": "rol del amigo flotante",
+    "zona": "arriba"
+   },
+   {
+    "desde": 40.0,
+    "hasta": 40.0,
+    "texto": "rol del amigo flotante / suelen",
+    "zona": "arriba"
+   },
+   {
+    "desde": 40.5,
+    "hasta": 40.5,
+    "texto": "tener / nTn",
+    "zona": "centro"
+   },
+   {
+    "desde": 41.0,
+    "hasta": 41.0,
+    "texto": "tener una gran / ntn",
+    "zona": "centro"
+   },
+   {
+    "desde": 41.5,
+    "hasta": 41.5,
+    "texto": "tener una gran / habilidad",
+    "zona": "arriba"
+   },
+   {
+    "desde": 42.0,
+    "hasta": 42.5,
+    "texto": "social:",
+    "zona": "arriba"
+   },
+   {
+    "desde": 43.0,
+    "hasta": 43.5,
+    "texto": "saben adaptarse,",
+    "zona": "arriba"
+   },
+   {
+    "desde": 44.0,
+    "hasta": 44.0,
+    "texto": "saben adaptarse, leer / el",
+    "zona": "arriba"
+   },
+   {
+    "desde": 44.5,
+    "hasta": 44.5,
+    "texto": "ambiente",
+    "zona": "arriba"
+   },
+   {
+    "desde": 45.0,
+    "hasta": 45.0,
+    "texto": "ambiente y mantener",
+    "zona": "arriba"
+   },
+   {
+    "desde": 45.5,
+    "hasta": 45.5,
+    "texto": "armonia.",
+    "zona": "arriba"
+   },
+   {
+    "desde": 46.0,
+    "hasta": 46.0,
+    "texto": "armonia. / mii",
+    "zona": "centro"
+   },
+   {
+    "desde": 46.5,
+    "hasta": 46.5,
+    "texto": "Pero esa",
+    "zona": "arriba"
+   },
+   {
+    "desde": 47.0,
+    "hasta": 47.0,
+    "texto": "Pero esa misma / habilidad",
+    "zona": "arriba"
+   },
+   {
+    "desde": 47.5,
+    "hasta": 47.5,
+    "texto": "Pero esa misma / habilidad tiene",
+    "zona": "arriba"
+   },
+   {
+    "desde": 48.0,
+    "hasta": 48.5,
+    "texto": "trampa:",
+    "zona": "arriba"
+   },
+   {
+    "desde": 49.0,
+    "hasta": 49.0,
+    "texto": "trampa: te adaptas",
+    "zona": "arriba"
+   },
+   {
+    "desde": 49.5,
+    "hasta": 49.5,
+    "texto": "trampa: te adaptas / tanto",
+    "zona": "arriba"
+   },
+   {
+    "desde": 50.0,
+    "hasta": 50.0,
+    "texto": "cada",
+    "zona": "arriba"
+   },
+   {
+    "desde": 50.5,
+    "hasta": 50.5,
+    "texto": "cada grupo / mtin",
+    "zona": "centro"
+   },
+   {
+    "desde": 51.0,
+    "hasta": 51.0,
+    "texto": "cada grupo que nadie / min",
+    "zona": "centro"
+   },
+   {
+    "desde": 51.5,
+    "hasta": 51.5,
+    "texto": "cada grupo que nadie / llega a",
+    "zona": "arriba"
+   },
+   {
+    "desde": 52.0,
+    "hasta": 52.0,
+    "texto": "conocerte / Mn",
+    "zona": "centro"
+   },
+   {
+    "desde": 52.5,
+    "hasta": 52.5,
+    "texto": "conocerte de verdad.",
+    "zona": "arriba"
+   },
+   {
+    "desde": 53.0,
+    "hasta": 53.0,
+    "texto": "El cambio",
+    "zona": "arriba"
+   },
+   {
+    "desde": 53.5,
+    "hasta": 53.5,
+    "texto": "El cambio no requiere",
+    "zona": "arriba"
+   },
+   {
+    "desde": 54.0,
+    "hasta": 54.0,
+    "texto": "amistades",
+    "zona": "arriba"
+   },
+   {
+    "desde": 54.5,
+    "hasta": 55.0,
+    "texto": "amistades mas / ruidosas",
+    "zona": "arriba"
+   },
+   {
+    "desde": 55.5,
+    "hasta": 55.5,
+    "texto": "limites",
+    "zona": "arriba"
+   },
+   {
+    "desde": 56.0,
+    "hasta": 56.5,
+    "texto": "limites forzados.",
+    "zona": "arriba"
+   },
+   {
+    "desde": 57.0,
+    "hasta": 57.0,
+    "texto": "Empieza",
+    "zona": "arriba"
+   },
+   {
+    "desde": 57.5,
+    "hasta": 57.5,
+    "texto": "Empieza con / decisiones",
+    "zona": "arriba"
+   },
+   {
+    "desde": 58.0,
+    "hasta": 59.0,
+    "texto": "silenciosas:",
+    "zona": "arriba"
+   },
+   {
+    "desde": 59.5,
+    "hasta": 59.5,
+    "texto": "silenciosas: elegir / fijarte",
+    "zona": "arriba"
+   },
+   {
+    "desde": 60.0,
+    "hasta": 60.0,
+    "texto": "silenciosas: elegir / fijarte en",
+    "zona": "arriba"
+   },
+   {
+    "desde": 60.5,
+    "hasta": 60.5,
+    "texto": "quien se",
+    "zona": "arriba"
+   },
+   {
+    "desde": 61.0,
+    "hasta": 61.0,
+    "texto": "quien se acuerda de",
+    "zona": "arriba"
+   },
+   {
+    "desde": 61.5,
+    "hasta": 61.5,
+    "texto": "que",
+    "zona": "arriba"
+   },
+   {
+    "desde": 62.0,
+    "hasta": 62.5,
+    "texto": "que se lo recuerdes,",
+    "zona": "arriba"
+   },
+   {
+    "desde": 63.0,
+    "hasta": 63.0,
+    "texto": "quien",
+    "zona": "arriba"
+   },
+   {
+    "desde": 63.5,
+    "hasta": 63.5,
+    "texto": "quien te busca / EComo estas?",
+    "zona": "arriba"
+   },
+   {
+    "desde": 64.0,
+    "hasta": 64.0,
+    "texto": "quien te busca sin que / EComo estas?",
+    "zona": "arriba"
+   },
+   {
+    "desde": 64.5,
+    "hasta": 64.5,
+    "texto": "des / Ecomo estas?",
+    "zona": "arriba"
+   },
+   {
+    "desde": 65.0,
+    "hasta": 65.0,
+    "texto": "des el primer paso, / EComo estas?",
+    "zona": "arriba"
+   },
+   {
+    "desde": 65.5,
+    "hasta": 65.5,
+    "texto": "des el primer paso, / iComo estas?",
+    "zona": "arriba"
+   },
+   {
+    "desde": 66.0,
+    "hasta": 66.0,
+    "texto": "des el primer paso, / quien",
+    "zona": "arriba"
+   },
+   {
+    "desde": 66.5,
+    "hasta": 66.5,
+    "texto": "acompana",
+    "zona": "arriba"
+   },
+   {
+    "desde": 67.0,
+    "hasta": 67.5,
+    "texto": "acompana sin / necesitar",
+    "zona": "arriba"
+   },
+   {
+    "desde": 68.0,
+    "hasta": 68.5,
+    "texto": "motivo.",
+    "zona": "arriba"
+   },
+   {
+    "desde": 69.0,
+    "hasta": 69.0,
+    "texto": "EI",
+    "zona": "arriba"
+   },
+   {
+    "desde": 69.5,
+    "hasta": 69.5,
+    "texto": "El tiempo y la",
+    "zona": "arriba"
+   },
+   {
+    "desde": 70.0,
+    "hasta": 70.0,
+    "texto": "El tiempo y la / presencia",
+    "zona": "arriba"
+   },
+   {
+    "desde": 70.5,
+    "hasta": 70.5,
+    "texto": "son",
+    "zona": "arriba"
+   },
+   {
+    "desde": 71.0,
+    "hasta": 71.0,
+    "texto": "son algo que",
+    "zona": "arriba"
+   },
+   {
+    "desde": 71.5,
+    "hasta": 71.5,
+    "texto": "son algo que se regala",
+    "zona": "arriba"
+   },
+   {
+    "desde": 72.0,
+    "hasta": 72.5,
+    "texto": "si.",
+    "zona": "arriba"
+   },
+   {
+    "desde": 73.0,
+    "hasta": 73.0,
+    "texto": "Quedate",
+    "zona": "arriba"
+   },
+   {
+    "desde": 73.5,
+    "hasta": 74.0,
+    "texto": "Quedatedondete / extranan",
+    "zona": "arriba"
+   },
+   {
+    "desde": 74.5,
+    "hasta": 74.5,
+    "texto": "cuando no",
+    "zona": "arriba"
+   },
+   {
+    "desde": 75.0,
+    "hasta": 75.5,
+    "texto": "cuando no estas.",
+    "zona": "arriba"
+   },
+   {
+    "desde": 76.0,
+    "hasta": 76.0,
+    "texto": "Espero",
+    "zona": "arriba"
+   },
+   {
+    "desde": 76.5,
+    "hasta": 77.5,
+    "texto": "Espero que te ayude.",
+    "zona": "arriba"
+   }
+  ],
+  "primer_texto_s": 0.0,
+  "texto_gancho": "Las personas | Las personas que | Las personas que / siempre se | sienten excluidas | sienten excluidas en su / grupo",
+  "palabras_texto_gancho": 17,
+  "pct_tiempo_con_texto": 100,
+  "habla": {
+   "hay_voz": true,
+   "primera_palabra_s": 0.0,
+   "palabras": 232,
+   "palabras_por_seg": 2.97,
+   "palabras_por_seg_hablando": 3.61,
+   "palabras_primeros_3s": 12,
+   "frase_primeros_3s": "Las personas que siempre se sienten excluidas en su grupo de amigos,"
+  },
+  "volumen": {
+   "integrado_lufs": -20.3,
+   "por_segundo": [
+    -49.9,
+    -19.5,
+    -19.7,
+    -23.4,
+    -19.2,
+    -23.5,
+    -18.7,
+    -25.4,
+    -32.7,
+    -22.4,
+    -21.5,
+    -27.2,
+    -19.3,
+    -21.0,
+    -25.0,
+    -36.3,
+    -18.8,
+    -23.7,
+    -20.4,
+    -20.0,
+    -19.9,
+    -22.4,
+    -26.2,
+    -17.9,
+    -20.1,
+    -28.9,
+    -19.1,
+    -21.9,
+    -20.8,
+    -20.6,
+    -24.4,
+    -18.6,
+    -20.3,
+    -26.7,
+    -20.1,
+    -20.9,
+    -25.0,
+    -44.5,
+    -19.1,
+    -18.8,
+    -20.3,
+    -19.3,
+    -36.0,
+    -20.5,
+    -20.0,
+    -19.3,
+    -23.6,
+    -18.8,
+    -32.6,
+    -25.6,
+    -20.4,
+    -19.8,
+    -25.0,
+    -20.5,
+    -18.5,
+    -17.9,
+    -25.5,
+    -20.9,
+    -25.3,
+    -30.3,
+    -20.2,
+    -21.4,
+    -27.9,
+    -30.3,
+    -21.5,
+    -32.7,
+    -29.5,
+    -21.1,
+    -47.4,
+    -27.1,
+    -19.6,
+    -20.9,
+    -45.0,
+    -22.7,
+    -21.7,
+    -45.2,
+    -31.5,
+    -33.6
+   ],
+   "silencios": [
+    {
+     "desde": 7.7,
+     "hasta": 8.3
+    },
+    {
+     "desde": 14.8,
+     "hasta": 15.4
+    },
+    {
+     "desde": 24.9,
+     "hasta": 25.4
+    },
+    {
+     "desde": 37.0,
+     "hasta": 37.8
+    },
+    {
+     "desde": 42.3,
+     "hasta": 42.9
+    },
+    {
+     "desde": 48.5,
+     "hasta": 49.1
+    },
+    {
+     "desde": 58.8,
+     "hasta": 59.3
+    },
+    {
+     "desde": 62.7,
+     "hasta": 63.3
+    },
+    {
+     "desde": 65.5,
+     "hasta": 66.2
+    },
+    {
+     "desde": 68.3,
+     "hasta": 69.2
+    },
+    {
+     "desde": 72.3,
+     "hasta": 73.1
+    },
+    {
+     "desde": 75.3,
+     "hasta": 76.1
+    },
+    {
+     "desde": 77.6,
+     "hasta": 78.0
+    }
+   ]
+  }
+ },
+ "m": {
+  "vistas": 3900000,
+  "likes": 613800,
+  "coment": 3294,
+  "compart": 33400,
+  "guard": 83202
+ },
+ "audio": {
+  "url": "https://vm.tiktok.com/YG77wKPtc/",
+  "idioma": "es",
+  "modelo": "small",
+  "texto": "Las personas que siempre se sienten excluidas en su grupo de amigos, aunque se lleven bien con todos, suelen vivir el efecto del amigo flotante, ser amigo de todos, pero el favorito de nadie. Se nota en que siempre estás preguntando, espera, ¿qué pasó? En caminar detrás de ellos por el pasillo, con la sensación de que siempre vas alcanzando algo de lo que nunca fuiste parte del todo. Es reírte de bromas internas que no viviste, llegar con calidez y presencia, pero irte con la sensación de que nadie te vio de verdad. Se nota en que pasas de un grupo de chat a otro, pero no tienes a una sola persona a quien llamar cuando todo se derrumba. Las personas que caen en el rol del amigo flotante suelen tener una gran habilidad social. Saben adaptarse, leer el ambiente y mantener la armonía. Pero esa misma habilidad tiene trampa. Te adaptas tanto a cada grupo que nadie llega a conocerte de verdad. El cambio no requiere amistades más ruidosas ni límites forzados. Empieza con decisiones silenciosas. Elegir fijarte en quién se acuerda de ti sin que se lo recuerdes. Quién te busca sin que tú des el primer paso. Quién te acompaña sin necesitar un motivo. El tiempo y la presencia no son algo que se regala porque sí. Quédate donde te extrañan cuando no estás. Espero que te ayude.",
+  "segmentos": [
+   {
+    "inicio": 0.0,
+    "fin": 4.5,
+    "texto": "Las personas que siempre se sienten excluidas en su grupo de amigos, aunque se lleven bien"
+   },
+   {
+    "inicio": 4.5,
+    "fin": 10.5,
+    "texto": "con todos, suelen vivir el efecto del amigo flotante, ser amigo de todos, pero el favorito"
+   },
+   {
+    "inicio": 10.5,
+    "fin": 10.9,
+    "texto": "de nadie."
+   },
+   {
+    "inicio": 11.4,
+    "fin": 14.7,
+    "texto": "Se nota en que siempre estás preguntando, espera, ¿qué pasó?"
+   },
+   {
+    "inicio": 15.4,
+    "fin": 19.9,
+    "texto": "En caminar detrás de ellos por el pasillo, con la sensación de que siempre vas alcanzando"
+   },
+   {
+    "inicio": 19.9,
+    "fin": 22.4,
+    "texto": "algo de lo que nunca fuiste parte del todo."
+   },
+   {
+    "inicio": 22.6,
+    "fin": 27.7,
+    "texto": "Es reírte de bromas internas que no viviste, llegar con calidez y presencia, pero"
+   },
+   {
+    "inicio": 27.7,
+    "fin": 30.3,
+    "texto": "irte con la sensación de que nadie te vio de verdad."
+   },
+   {
+    "inicio": 30.6,
+    "fin": 35.2,
+    "texto": "Se nota en que pasas de un grupo de chat a otro, pero no tienes a una sola persona a quien"
+   },
+   {
+    "inicio": 35.2,
+    "fin": 36.9,
+    "texto": "llamar cuando todo se derrumba."
+   },
+   {
+    "inicio": 37.7,
+    "fin": 42.2,
+    "texto": "Las personas que caen en el rol del amigo flotante suelen tener una gran habilidad social."
+   },
+   {
+    "inicio": 42.8,
+    "fin": 46.2,
+    "texto": "Saben adaptarse, leer el ambiente y mantener la armonía."
+   },
+   {
+    "inicio": 46.6,
+    "fin": 48.5,
+    "texto": "Pero esa misma habilidad tiene trampa."
+   },
+   {
+    "inicio": 49.0,
+    "fin": 52.8,
+    "texto": "Te adaptas tanto a cada grupo que nadie llega a conocerte de verdad."
+   },
+   {
+    "inicio": 53.1,
+    "fin": 56.5,
+    "texto": "El cambio no requiere amistades más ruidosas ni límites forzados."
+   },
+   {
+    "inicio": 56.5,
+    "fin": 59.0,
+    "texto": "Empieza con decisiones silenciosas."
+   },
+   {
+    "inicio": 59.2,
+    "fin": 62.7,
+    "texto": "Elegir fijarte en quién se acuerda de ti sin que se lo recuerdes."
+   },
+   {
+    "inicio": 63.2,
+    "fin": 65.5,
+    "texto": "Quién te busca sin que tú des el primer paso."
+   },
+   {
+    "inicio": 66.2,
+    "fin": 68.3,
+    "texto": "Quién te acompaña sin necesitar un motivo."
+   },
+   {
+    "inicio": 69.2,
+    "fin": 72.3,
+    "texto": "El tiempo y la presencia no son algo que se regala porque sí."
+   },
+   {
+    "inicio": 73.0,
+    "fin": 75.1,
+    "texto": "Quédate donde te extrañan cuando no estás."
+   },
+   {
+    "inicio": 76.1,
+    "fin": 76.9,
+    "texto": "Espero que te ayude."
+   }
+  ],
+  "descripcion": "Ser amigo de todos, pero el favorito de nadie. Si en tu grupo siempre eres quien pregunta «¿qué pasó?», quien camina un paso detrás o quien no tiene a nadie a quien llamar cuando todo se derrumba, puede que estés viviendo el efecto del amigo flotante. Tu tiempo y tu presencia son limitados. Fíjate en quién se acuerda de ti sin que se lo recuerdes, en quién te busca primero y en quién te acompaña sin necesitar un motivo. Ahí es donde vale la pena quedarse.",
+  "musica": "original sound – Psicólogo Nicolás Salcedo 🧠"
+ }
+}

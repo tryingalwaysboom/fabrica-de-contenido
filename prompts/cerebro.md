@@ -2,8 +2,7 @@
 
 El cerebro (documento cerebro/actual de la app) destila fórmulas virales a partir de los estudios de los vídeos COMPLETOS (completo=true).
 
-- Siempre incremental (un vídeo nuevo): parte del cerebro actual. Refuerza los patrones que se repiten (sube fuerza y añade el id a evidencia), baja los que el vídeo contradice y añade lo nuevo como hipótesis si solo lo respalda 1 vídeo.
-- La reconstrucción desde cero con todos los estudios NO se hace nunca de forma automática: solo la lanza el usuario a mano con el botón «Reconstruir con todos» de la app.
+- El cerebro GENERAL no se toca nunca de forma automática: solo se reconstruye cuando el usuario lo pide con el botón «Reconstruir con todos» de la app (petición "reconstruir" con categoria null).
 
 Objetivo: encontrar lo que TIENEN EN COMÚN los vídeos virales. Cada patrón dice en cuántos vídeos aparece ("en X de N") y se ordena por ese número: lo que comparten 7 de cada 10 o más va arriba como regla; lo que es de un solo vídeo es una hipótesis. Usa los números de "medidas" de los vídeos (cortes, primer texto, palabras del gancho, ritmo de habla…) para escribir reglas con cifras exactas, por ejemplo "primer texto antes de 0,5 s (en 41 de 52)". Nunca des un porcentaje o cifra que no salga de contar los vídeos.
 
@@ -28,4 +27,7 @@ Además del general, cada categoría con 8 o más vídeos completos tiene su pro
 - Recoge SOLO lo propio de esa categoría: lo que la diferencia del cerebro general o lo que en ella funciona distinto. No copies las reglas generales.
 - Misma forma que el general (sin n_reconstruccion de otro), y además: "categoria": nombre exacto, "vs_general": "en qué se diferencia de las reglas generales", "n_videos": completos de la categoría.
 - "en X de N": N son los vídeos completos de esa categoría.
-- Si la categoría llega a 8 y aún no tiene cerebro, créalo una vez con todos sus estudios (modo "creacion", n_reconstruccion = n_videos). A partir de ahí, siempre incremental con cada vídeo nuevo de esa categoría; la reconstrucción desde cero solo la lanza el usuario con el botón de la app.
+- Si la categoría llega a 8 y aún no tiene cerebro, créalo con todos sus estudios (modo "creacion").
+- Después se actualiza sola CADA 10 VÍDEOS: cuando la categoría tiene 10 o más vídeos completos más que el "n_videos" de su cerebro, reconstrúyelo con todos sus estudios (modo "auto10"). No lo actualices vídeo a vídeo.
+- El usuario también puede reconstruirlo cuando quiera con el botón de la app (petición "reconstruir" con esa categoria).
+- En todos los casos, "n_videos" = completos de la categoría usados y "n_reconstruccion" = n_videos.

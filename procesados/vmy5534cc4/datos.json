@@ -1,0 +1,962 @@
+{
+ "id": "vmy5534cc4",
+ "url": "https://vm.tiktok.com/YG77wKy3y/",
+ "tiktok_id": "7600558819655027976",
+ "titulo": "¿Por qué NO debes jalar a una Garrapata? 😳 #homosapienstv #sabiasque",
+ "cuenta": "@homosapienstv",
+ "duracion": 61.0,
+ "ancho": 1080,
+ "alto": 1920,
+ "frames": 203,
+ "paso": 0.3,
+ "hojas": [
+  {
+   "file": "hoja-01.jpg",
+   "desde": 0.0,
+   "hasta": 4.5
+  },
+  {
+   "file": "hoja-02.jpg",
+   "desde": 4.8,
+   "hasta": 9.3
+  },
+  {
+   "file": "hoja-03.jpg",
+   "desde": 9.6,
+   "hasta": 14.1
+  },
+  {
+   "file": "hoja-04.jpg",
+   "desde": 14.4,
+   "hasta": 18.9
+  },
+  {
+   "file": "hoja-05.jpg",
+   "desde": 19.2,
+   "hasta": 23.7
+  },
+  {
+   "file": "hoja-06.jpg",
+   "desde": 24.0,
+   "hasta": 28.5
+  },
+  {
+   "file": "hoja-07.jpg",
+   "desde": 28.8,
+   "hasta": 33.3
+  },
+  {
+   "file": "hoja-08.jpg",
+   "desde": 33.6,
+   "hasta": 38.1
+  },
+  {
+   "file": "hoja-09.jpg",
+   "desde": 38.4,
+   "hasta": 42.9
+  },
+  {
+   "file": "hoja-10.jpg",
+   "desde": 43.2,
+   "hasta": 47.7
+  },
+  {
+   "file": "hoja-11.jpg",
+   "desde": 48.0,
+   "hasta": 52.5
+  },
+  {
+   "file": "hoja-12.jpg",
+   "desde": 52.8,
+   "hasta": 57.3
+  },
+  {
+   "file": "hoja-13.jpg",
+   "desde": 57.6,
+   "hasta": 60.6
+  }
+ ],
+ "portada": "portada.jpg",
+ "medidas": {
+  "cortes": [
+   5.71,
+   8.64,
+   11.41,
+   16.72,
+   20.19,
+   25.09,
+   28.6,
+   32.33,
+   37.6,
+   46.95,
+   55.62,
+   60.89
+  ],
+  "n_cortes": 12,
+  "primer_corte_s": 5.71,
+  "cortes_por_10s": 1.97,
+  "plano_medio_s": 4.69,
+  "plano_mas_largo_s": 9.35,
+  "texto_pantalla": [
+   {
+    "desde": 0.0,
+    "hasta": 0.0,
+    "texto": "Porque",
+    "zona": "abajo"
+   },
+   {
+    "desde": 0.5,
+    "hasta": 0.5,
+    "texto": "nunca",
+    "zona": "abajo"
+   },
+   {
+    "desde": 1.0,
+    "hasta": 1.0,
+    "texto": "arrancar",
+    "zona": "abajo"
+   },
+   {
+    "desde": 1.5,
+    "hasta": 1.5,
+    "texto": "garrapata",
+    "zona": "abajo"
+   },
+   {
+    "desde": 2.0,
+    "hasta": 2.5,
+    "texto": "alafuerza?",
+    "zona": "abajo"
+   },
+   {
+    "desde": 3.0,
+    "hasta": 3.0,
+    "texto": "SAPIENS / Sinadamas",
+    "zona": "centro"
+   },
+   {
+    "desde": 3.5,
+    "hasta": 3.5,
+    "texto": "SAPIENS / lajalas",
+    "zona": "centro"
+   },
+   {
+    "desde": 4.0,
+    "hasta": 4.0,
+    "texto": "SAPIENS / Cometes",
+    "zona": "centro"
+   },
+   {
+    "desde": 4.5,
+    "hasta": 4.5,
+    "texto": "SAPIENS / un error",
+    "zona": "centro"
+   },
+   {
+    "desde": 5.0,
+    "hasta": 5.0,
+    "texto": "SAPIENS / terrible",
+    "zona": "centro"
+   },
+   {
+    "desde": 5.5,
+    "hasta": 5.5,
+    "texto": "SAPIENS / Noes",
+    "zona": "centro"
+   },
+   {
+    "desde": 6.0,
+    "hasta": 6.0,
+    "texto": "SAPIENS / un simple",
+    "zona": "centro"
+   },
+   {
+    "desde": 6.5,
+    "hasta": 6.5,
+    "texto": "SAPIENS / piquete",
+    "zona": "centro"
+   },
+   {
+    "desde": 7.0,
+    "hasta": 7.0,
+    "texto": "SAPIENS / Primero",
+    "zona": "centro"
+   },
+   {
+    "desde": 7.5,
+    "hasta": 8.0,
+    "texto": "SAPIENS / garrapata",
+    "zona": "centro"
+   },
+   {
+    "desde": 8.5,
+    "hasta": 8.5,
+    "texto": "SAPIENS / usa dos",
+    "zona": "centro"
+   },
+   {
+    "desde": 9.0,
+    "hasta": 9.0,
+    "texto": "SAPIENS / cuchillas",
+    "zona": "centro"
+   },
+   {
+    "desde": 9.5,
+    "hasta": 9.5,
+    "texto": "SAPIENS / en su boca",
+    "zona": "centro"
+   },
+   {
+    "desde": 10.0,
+    "hasta": 10.5,
+    "texto": "SAPIENS / para cortar",
+    "zona": "centro"
+   },
+   {
+    "desde": 11.0,
+    "hasta": 11.0,
+    "texto": "SAPIENS / tupiel",
+    "zona": "centro"
+   },
+   {
+    "desde": 11.5,
+    "hasta": 11.5,
+    "texto": "SAPIENS / Mientras",
+    "zona": "centro"
+   },
+   {
+    "desde": 12.0,
+    "hasta": 12.0,
+    "texto": "SAPIENS / entra",
+    "zona": "centro"
+   },
+   {
+    "desde": 12.5,
+    "hasta": 12.5,
+    "texto": "SAPIENS / escupe",
+    "zona": "centro"
+   },
+   {
+    "desde": 13.0,
+    "hasta": 13.0,
+    "texto": "SAPIENS / saliva",
+    "zona": "centro"
+   },
+   {
+    "desde": 13.5,
+    "hasta": 13.5,
+    "texto": "SAPIENS / anestesia",
+    "zona": "centro"
+   },
+   {
+    "desde": 14.0,
+    "hasta": 14.0,
+    "texto": "SAPIENS / Poreso",
+    "zona": "centro"
+   },
+   {
+    "desde": 14.5,
+    "hasta": 14.5,
+    "texto": "SAPIENS / jamas",
+    "zona": "centro"
+   },
+   {
+    "desde": 15.0,
+    "hasta": 15.0,
+    "texto": "SAPIENS / sientes",
+    "zona": "centro"
+   },
+   {
+    "desde": 15.5,
+    "hasta": 15.5,
+    "texto": "SAPIENS / la picadura",
+    "zona": "centro"
+   },
+   {
+    "desde": 16.0,
+    "hasta": 16.0,
+    "texto": "SAPIENS / cuando sucede",
+    "zona": "centro"
+   },
+   {
+    "desde": 16.5,
+    "hasta": 17.0,
+    "texto": "SAPIENS / Luego",
+    "zona": "centro"
+   },
+   {
+    "desde": 17.5,
+    "hasta": 17.5,
+    "texto": "SAPIENS / entierra",
+    "zona": "centro"
+   },
+   {
+    "desde": 18.0,
+    "hasta": 18.0,
+    "texto": "SAPIENS / suarma",
+    "zona": "centro"
+   },
+   {
+    "desde": 18.5,
+    "hasta": 18.5,
+    "texto": "SAPIENS / principal",
+    "zona": "centro"
+   },
+   {
+    "desde": 19.0,
+    "hasta": 19.0,
+    "texto": "SAPIENS / El Hipostoma",
+    "zona": "centro"
+   },
+   {
+    "desde": 19.5,
+    "hasta": 19.5,
+    "texto": "SAPIENS / EI Hipostoma",
+    "zona": "centro"
+   },
+   {
+    "desde": 20.0,
+    "hasta": 20.0,
+    "texto": "SAPIENS / Imagina",
+    "zona": "centro"
+   },
+   {
+    "desde": 20.5,
+    "hasta": 20.5,
+    "texto": "SAPIENS / una espada",
+    "zona": "centro"
+   },
+   {
+    "desde": 21.0,
+    "hasta": 21.0,
+    "texto": "SAPIENG / una espada",
+    "zona": "centro"
+   },
+   {
+    "desde": 21.5,
+    "hasta": 21.5,
+    "texto": "SAPIENS / de",
+    "zona": "centro"
+   },
+   {
+    "desde": 22.0,
+    "hasta": 22.0,
+    "texto": "motosierra",
+    "zona": "abajo"
+   },
+   {
+    "desde": 22.5,
+    "hasta": 22.5,
+    "texto": "cubierta de",
+    "zona": "abajo"
+   },
+   {
+    "desde": 23.0,
+    "hasta": 23.0,
+    "texto": "SAPIENS / ganchos",
+    "zona": "centro"
+   },
+   {
+    "desde": 23.5,
+    "hasta": 23.5,
+    "texto": "APIENS / afilados",
+    "zona": "centro"
+   },
+   {
+    "desde": 24.0,
+    "hasta": 24.0,
+    "texto": "que apuntan",
+    "zona": "abajo"
+   },
+   {
+    "desde": 24.5,
+    "hasta": 24.5,
+    "texto": "PIENS / hacia atras",
+    "zona": "centro"
+   },
+   {
+    "desde": 25.0,
+    "hasta": 25.0,
+    "texto": "SAPIENS / Hace",
+    "zona": "centro"
+   },
+   {
+    "desde": 25.5,
+    "hasta": 25.5,
+    "texto": "funcion que",
+    "zona": "abajo"
+   },
+   {
+    "desde": 26.0,
+    "hasta": 26.0,
+    "texto": "un anzuelo",
+    "zona": "abajo"
+   },
+   {
+    "desde": 26.5,
+    "hasta": 26.5,
+    "texto": "SAPIENS / un anzuelo",
+    "zona": "centro"
+   },
+   {
+    "desde": 27.0,
+    "hasta": 27.0,
+    "texto": "SAPIENS / de pesca",
+    "zona": "centro"
+   },
+   {
+    "desde": 27.5,
+    "hasta": 27.5,
+    "texto": "SARIENS / Situ",
+    "zona": "centro"
+   },
+   {
+    "desde": 28.0,
+    "hasta": 28.0,
+    "texto": "SAPIENS / jalas hacia",
+    "zona": "centro"
+   },
+   {
+    "desde": 28.5,
+    "hasta": 28.5,
+    "texto": "SAPIENS / fuera",
+    "zona": "centro"
+   },
+   {
+    "desde": 29.0,
+    "hasta": 29.0,
+    "texto": "SAPIENS / esosganchos",
+    "zona": "centro"
+   },
+   {
+    "desde": 29.5,
+    "hasta": 29.5,
+    "texto": "SAPIENS / seclavan",
+    "zona": "centro"
+   },
+   {
+    "desde": 30.0,
+    "hasta": 30.0,
+    "texto": "SAPIENS / con mas",
+    "zona": "centro"
+   },
+   {
+    "desde": 30.5,
+    "hasta": 30.5,
+    "texto": "SAPIENS / fuerza en",
+    "zona": "centro"
+   },
+   {
+    "desde": 31.0,
+    "hasta": 31.0,
+    "texto": "SAPIENS / para no",
+    "zona": "centro"
+   },
+   {
+    "desde": 31.5,
+    "hasta": 32.0,
+    "texto": "SAPIENS / soltarse",
+    "zona": "centro"
+   },
+   {
+    "desde": 32.5,
+    "hasta": 32.5,
+    "texto": "SAPIENS / rematar",
+    "zona": "centro"
+   },
+   {
+    "desde": 33.0,
+    "hasta": 33.5,
+    "texto": "SAPIENS / sueltan un",
+    "zona": "centro"
+   },
+   {
+    "desde": 34.0,
+    "hasta": 34.0,
+    "texto": "SAPIENS / pegamento",
+    "zona": "centro"
+   },
+   {
+    "desde": 34.5,
+    "hasta": 34.5,
+    "texto": "SAPIENS / especial",
+    "zona": "centro"
+   },
+   {
+    "desde": 35.0,
+    "hasta": 35.0,
+    "texto": "SAPIENS / quelas",
+    "zona": "centro"
+   },
+   {
+    "desde": 35.5,
+    "hasta": 36.0,
+    "texto": "SAPIENS / soldadas",
+    "zona": "centro"
+   },
+   {
+    "desde": 36.5,
+    "hasta": 36.5,
+    "texto": "SAPIENS / mientras",
+    "zona": "centro"
+   },
+   {
+    "desde": 37.0,
+    "hasta": 37.0,
+    "texto": "SAPIENS / comen",
+    "zona": "centro"
+   },
+   {
+    "desde": 37.5,
+    "hasta": 37.5,
+    "texto": "SAPIENS / Aljalar",
+    "zona": "centro"
+   },
+   {
+    "desde": 38.0,
+    "hasta": 38.0,
+    "texto": "SAPIENS / elcuerpo",
+    "zona": "centro"
+   },
+   {
+    "desde": 38.5,
+    "hasta": 38.5,
+    "texto": "SAPIENS / elcuello",
+    "zona": "centro"
+   },
+   {
+    "desde": 39.0,
+    "hasta": 39.0,
+    "texto": "SAPIEN / noaguanta",
+    "zona": "centro"
+   },
+   {
+    "desde": 39.5,
+    "hasta": 40.0,
+    "texto": "SAPIENS / yserompe",
+    "zona": "centro"
+   },
+   {
+    "desde": 40.5,
+    "hasta": 40.5,
+    "texto": "SAPIENS / la cabeza",
+    "zona": "centro"
+   },
+   {
+    "desde": 41.0,
+    "hasta": 41.5,
+    "texto": "SAPIENS / se decapita",
+    "zona": "centro"
+   },
+   {
+    "desde": 42.0,
+    "hasta": 42.0,
+    "texto": "SAPIENS / yse queda",
+    "zona": "centro"
+   },
+   {
+    "desde": 42.5,
+    "hasta": 42.5,
+    "texto": "SAPIENS / atorada",
+    "zona": "centro"
+   },
+   {
+    "desde": 43.0,
+    "hasta": 43.0,
+    "texto": "SAPIENS / dentro",
+    "zona": "centro"
+   },
+   {
+    "desde": 43.5,
+    "hasta": 43.5,
+    "texto": "SAPIENS / piel",
+    "zona": "centro"
+   },
+   {
+    "desde": 44.0,
+    "hasta": 44.5,
+    "texto": "SAPIENS / pudriendose",
+    "zona": "centro"
+   },
+   {
+    "desde": 45.0,
+    "hasta": 45.0,
+    "texto": "SAPIENS / ahi mismo",
+    "zona": "centro"
+   },
+   {
+    "desde": 45.5,
+    "hasta": 45.5,
+    "texto": "SAPIENS / causando",
+    "zona": "centro"
+   },
+   {
+    "desde": 46.0,
+    "hasta": 46.0,
+    "texto": "SAPIENS / infeccion",
+    "zona": "centro"
+   },
+   {
+    "desde": 46.5,
+    "hasta": 46.5,
+    "texto": "SAPIENS / grave",
+    "zona": "centro"
+   },
+   {
+    "desde": 47.0,
+    "hasta": 47.0,
+    "texto": "Sives un",
+    "zona": "abajo"
+   },
+   {
+    "desde": 47.5,
+    "hasta": 47.5,
+    "texto": "anillorojo",
+    "zona": "abajo"
+   },
+   {
+    "desde": 48.0,
+    "hasta": 48.0,
+    "texto": "en la zona",
+    "zona": "abajo"
+   },
+   {
+    "desde": 48.5,
+    "hasta": 48.5,
+    "texto": "corre",
+    "zona": "abajo"
+   },
+   {
+    "desde": 49.0,
+    "hasta": 49.0,
+    "texto": "almedico",
+    "zona": "abajo"
+   },
+   {
+    "desde": 49.5,
+    "hasta": 49.5,
+    "texto": "Lomas",
+    "zona": "abajo"
+   },
+   {
+    "desde": 50.0,
+    "hasta": 50.0,
+    "texto": "SAPIENS / seguro",
+    "zona": "centro"
+   },
+   {
+    "desde": 50.5,
+    "hasta": 51.0,
+    "texto": "SAPIENS / agarrarla",
+    "zona": "centro"
+   },
+   {
+    "desde": 51.5,
+    "hasta": 52.0,
+    "texto": "SAPIENS / de lacabeza",
+    "zona": "centro"
+   },
+   {
+    "desde": 52.5,
+    "hasta": 52.5,
+    "texto": "SAPIENS / ynunca",
+    "zona": "centro"
+   },
+   {
+    "desde": 53.0,
+    "hasta": 53.5,
+    "texto": "SAPIENS / delcuerpo",
+    "zona": "centro"
+   },
+   {
+    "desde": 54.0,
+    "hasta": 54.0,
+    "texto": "SAPIENS / suavemente",
+    "zona": "centro"
+   },
+   {
+    "desde": 54.5,
+    "hasta": 54.5,
+    "texto": "SAPIENS / hacia",
+    "zona": "centro"
+   },
+   {
+    "desde": 55.0,
+    "hasta": 55.5,
+    "texto": "SAPIENS / sin torcer",
+    "zona": "centro"
+   },
+   {
+    "desde": 56.0,
+    "hasta": 56.0,
+    "texto": "SAPIENS / salir",
+    "zona": "centro"
+   },
+   {
+    "desde": 56.5,
+    "hasta": 56.5,
+    "texto": "SAPIENS / completa",
+    "zona": "centro"
+   },
+   {
+    "desde": 57.0,
+    "hasta": 57.5,
+    "texto": "SAPIENS / No olvides",
+    "zona": "centro"
+   },
+   {
+    "desde": 58.0,
+    "hasta": 58.0,
+    "texto": "SAPIENS / seguirnos",
+    "zona": "centro"
+   },
+   {
+    "desde": 58.5,
+    "hasta": 58.5,
+    "texto": "SAPIENS / Publicamos",
+    "zona": "centro"
+   },
+   {
+    "desde": 59.0,
+    "hasta": 59.0,
+    "texto": "SAPIENS / videos",
+    "zona": "centro"
+   },
+   {
+    "desde": 59.5,
+    "hasta": 59.5,
+    "texto": "SAPIENS / interesantes",
+    "zona": "centro"
+   },
+   {
+    "desde": 60.0,
+    "hasta": 60.0,
+    "texto": "SAPIENS / todos",
+    "zona": "centro"
+   },
+   {
+    "desde": 60.5,
+    "hasta": 60.5,
+    "texto": "SAPIENS / los dias",
+    "zona": "centro"
+   }
+  ],
+  "primer_texto_s": 0.0,
+  "texto_gancho": "Porque | nunca | arrancar | garrapata | alafuerza?",
+  "palabras_texto_gancho": 5,
+  "pct_tiempo_con_texto": 100,
+  "habla": {
+   "hay_voz": true,
+   "primera_palabra_s": 0.0,
+   "palabras": 192,
+   "palabras_por_seg": 3.15,
+   "palabras_por_seg_hablando": 3.59,
+   "palabras_primeros_3s": 10,
+   "frase_primeros_3s": "¿Por qué nunca debes arrancar una garrapata a la fuerza?"
+  },
+  "volumen": {
+   "integrado_lufs": -22.4,
+   "por_segundo": [
+    -51.7,
+    -21.4,
+    -22.1,
+    -21.1,
+    -22.2,
+    -23.3,
+    -22.3,
+    -22.1,
+    -22.9,
+    -23.1,
+    -23.8,
+    -23.1,
+    -23.1,
+    -22.3,
+    -22.4,
+    -22.6,
+    -22.5,
+    -22.1,
+    -21.9,
+    -23.9,
+    -22.1,
+    -22.4,
+    -21.8,
+    -22.6,
+    -22.7,
+    -22.1,
+    -22.6,
+    -23.0,
+    -21.2,
+    -22.3,
+    -22.6,
+    -23.7,
+    -23.2,
+    -22.5,
+    -21.8,
+    -22.4,
+    -22.2,
+    -22.8,
+    -22.2,
+    -22.5,
+    -24.7,
+    -23.4,
+    -23.0,
+    -23.4,
+    -22.4,
+    -22.3,
+    -22.6,
+    -22.4,
+    -22.2,
+    -22.2,
+    -21.5,
+    -23.1,
+    -22.1,
+    -23.3,
+    -21.4,
+    -22.0,
+    -23.3,
+    -22.9,
+    -22.9,
+    -22.7,
+    -23.1
+   ],
+   "silencios": []
+  }
+ },
+ "m": {
+  "vistas": 33000000,
+  "likes": 671000,
+  "coment": 3616,
+  "compart": 99900,
+  "guard": 56635
+ },
+ "audio": {
+  "url": "https://vm.tiktok.com/YG77wKy3y/",
+  "idioma": "es",
+  "modelo": "small",
+  "texto": "¿Por qué nunca debes arrancar una garrapata a la fuerza? Si nada más la jala se comete un error terrible. No es un simple piquete. Primero, la garrapata usa dos pequeñas cuchillas en su boca para cortar y abrir tu piel. Mientras entra, escupe saliva con anestesia. Por eso jamás sientes la picadura cuando sucede. Luego, entierra su arma principal, el hipostoma. Imagina una espada con forma de motosierra cubierta de ganchos afilados que apuntan hacia atrás. Hace la misma función que un anzuelo de pesca. Si tu jalas hacia afuera, esos ganchos se clavan con más fuerza en tu carne para no soltarse. Y para rematar, sueltan un pegamento especial, que las dejas soldadas a ti mientras comen. Al jalar el cuerpo, el cuello no aguanta y se rompe. La cabeza se decapita y se queda atorada dentro de tu piel, pudriéndose ahí mismo y causando una infección grave. Si ves un anillo rojo en la zona, corre al médico. Lo más seguro es agarrarla directo de la cabeza y nunca del cuerpo. Jala suavemente hacia arriba, sin torcer y debería salir No olvides seguirnos. Públicamos vídeos interesantes todos los días.",
+  "segmentos": [
+   {
+    "inicio": 0.0,
+    "fin": 2.6,
+    "texto": "¿Por qué nunca debes arrancar una garrapata a la fuerza?"
+   },
+   {
+    "inicio": 3.0,
+    "fin": 5.5,
+    "texto": "Si nada más la jala se comete un error terrible."
+   },
+   {
+    "inicio": 5.8,
+    "fin": 7.0,
+    "texto": "No es un simple piquete."
+   },
+   {
+    "inicio": 7.2,
+    "fin": 10.2,
+    "texto": "Primero, la garrapata usa dos pequeñas cuchillas en su boca"
+   },
+   {
+    "inicio": 10.2,
+    "fin": 11.6,
+    "texto": "para cortar y abrir tu piel."
+   },
+   {
+    "inicio": 11.8,
+    "fin": 14.2,
+    "texto": "Mientras entra, escupe saliva con anestesia."
+   },
+   {
+    "inicio": 14.4,
+    "fin": 16.6,
+    "texto": "Por eso jamás sientes la picadura cuando sucede."
+   },
+   {
+    "inicio": 16.9,
+    "fin": 20.0,
+    "texto": "Luego, entierra su arma principal, el hipostoma."
+   },
+   {
+    "inicio": 20.2,
+    "fin": 23.3,
+    "texto": "Imagina una espada con forma de motosierra cubierta de ganchos"
+   },
+   {
+    "inicio": 23.3,
+    "fin": 24.9,
+    "texto": "afilados que apuntan hacia atrás."
+   },
+   {
+    "inicio": 25.1,
+    "fin": 27.4,
+    "texto": "Hace la misma función que un anzuelo de pesca."
+   },
+   {
+    "inicio": 27.4,
+    "fin": 30.6,
+    "texto": "Si tu jalas hacia afuera, esos ganchos se clavan con más fuerza"
+   },
+   {
+    "inicio": 30.6,
+    "fin": 32.2,
+    "texto": "en tu carne para no soltarse."
+   },
+   {
+    "inicio": 32.4,
+    "fin": 34.9,
+    "texto": "Y para rematar, sueltan un pegamento especial,"
+   },
+   {
+    "inicio": 35.2,
+    "fin": 37.4,
+    "texto": "que las dejas soldadas a ti mientras comen."
+   },
+   {
+    "inicio": 37.7,
+    "fin": 40.6,
+    "texto": "Al jalar el cuerpo, el cuello no aguanta y se rompe."
+   },
+   {
+    "inicio": 40.8,
+    "fin": 43.9,
+    "texto": "La cabeza se decapita y se queda atorada dentro de tu piel,"
+   },
+   {
+    "inicio": 44.3,
+    "fin": 46.8,
+    "texto": "pudriéndose ahí mismo y causando una infección grave."
+   },
+   {
+    "inicio": 47.0,
+    "fin": 49.5,
+    "texto": "Si ves un anillo rojo en la zona, corre al médico."
+   },
+   {
+    "inicio": 49.9,
+    "fin": 52.9,
+    "texto": "Lo más seguro es agarrarla directo de la cabeza y nunca"
+   },
+   {
+    "inicio": 52.9,
+    "fin": 53.7,
+    "texto": "del cuerpo."
+   },
+   {
+    "inicio": 53.9,
+    "fin": 56.4,
+    "texto": "Jala suavemente hacia arriba, sin torcer y debería salir"
+   },
+   {
+    "inicio": 57.1,
+    "fin": 58.4,
+    "texto": "No olvides seguirnos."
+   },
+   {
+    "inicio": 58.6,
+    "fin": 60.7,
+    "texto": "Públicamos vídeos interesantes todos los días."
+   }
+  ],
+  "descripcion": "¿Por qué NO debes jalar a una Garrapata? 😳 #homosapienstv #sabiasque ",
+  "musica": "original sound – homosapiens"
+ }
+}

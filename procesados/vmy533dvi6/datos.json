@@ -1,0 +1,802 @@
+{
+ "id": "vmy533dvi6",
+ "url": "https://vm.tiktok.com/YG7YvMjQA/",
+ "tiktok_id": "7721136902623055125",
+ "titulo": "Sabías esto? 🧏🏻‍♂️🗣️ #amor #pareja #psicologia #aprende",
+ "cuenta": "@psicoamor38",
+ "duracion": 54.0,
+ "ancho": 1080,
+ "alto": 1920,
+ "frames": 183,
+ "paso": 0.3,
+ "hojas": [
+  {
+   "file": "hoja-01.jpg",
+   "desde": 0.0,
+   "hasta": 4.5
+  },
+  {
+   "file": "hoja-02.jpg",
+   "desde": 4.8,
+   "hasta": 9.3
+  },
+  {
+   "file": "hoja-03.jpg",
+   "desde": 9.6,
+   "hasta": 14.1
+  },
+  {
+   "file": "hoja-04.jpg",
+   "desde": 14.4,
+   "hasta": 18.9
+  },
+  {
+   "file": "hoja-05.jpg",
+   "desde": 19.2,
+   "hasta": 23.7
+  },
+  {
+   "file": "hoja-06.jpg",
+   "desde": 24.0,
+   "hasta": 28.5
+  },
+  {
+   "file": "hoja-07.jpg",
+   "desde": 28.8,
+   "hasta": 33.3
+  },
+  {
+   "file": "hoja-08.jpg",
+   "desde": 33.6,
+   "hasta": 38.1
+  },
+  {
+   "file": "hoja-09.jpg",
+   "desde": 38.4,
+   "hasta": 42.9
+  },
+  {
+   "file": "hoja-10.jpg",
+   "desde": 43.2,
+   "hasta": 47.7
+  },
+  {
+   "file": "hoja-11.jpg",
+   "desde": 48.0,
+   "hasta": 52.5
+  },
+  {
+   "file": "hoja-12.jpg",
+   "desde": 52.8,
+   "hasta": 54.6
+  }
+ ],
+ "portada": "portada.jpg",
+ "medidas": {
+  "cortes": [],
+  "n_cortes": 0,
+  "primer_corte_s": null,
+  "cortes_por_10s": 0.0,
+  "plano_medio_s": 54.0,
+  "plano_mas_largo_s": 54.0,
+  "texto_pantalla": [
+   {
+    "desde": 0.0,
+    "hasta": 0.0,
+    "texto": "Entre",
+    "zona": "arriba"
+   },
+   {
+    "desde": 0.5,
+    "hasta": 0.5,
+    "texto": "Entre mas te",
+    "zona": "arriba"
+   },
+   {
+    "desde": 1.0,
+    "hasta": 1.0,
+    "texto": "Entre mas te ama un",
+    "zona": "arriba"
+   },
+   {
+    "desde": 1.5,
+    "hasta": 1.5,
+    "texto": "mas",
+    "zona": "arriba"
+   },
+   {
+    "desde": 2.0,
+    "hasta": 2.0,
+    "texto": "mas se comporta",
+    "zona": "arriba"
+   },
+   {
+    "desde": 2.5,
+    "hasta": 2.5,
+    "texto": "mas se comporta como",
+    "zona": "arriba"
+   },
+   {
+    "desde": 3.0,
+    "hasta": 3.0,
+    "texto": "mas se comporta como nino / chiguito",
+    "zona": "arriba"
+   },
+   {
+    "desde": 3.5,
+    "hasta": 3.5,
+    "texto": "mas se comporta como nino / chiquito.",
+    "zona": "arriba"
+   },
+   {
+    "desde": 4.5,
+    "hasta": 4.5,
+    "texto": "Y si el tuyo",
+    "zona": "arriba"
+   },
+   {
+    "desde": 5.0,
+    "hasta": 5.0,
+    "texto": "Ysi el tuyo hace",
+    "zona": "arriba"
+   },
+   {
+    "desde": 6.0,
+    "hasta": 6.0,
+    "texto": "ya no tiene",
+    "zona": "arriba"
+   },
+   {
+    "desde": 6.5,
+    "hasta": 7.0,
+    "texto": "ya no tiene salvacion.",
+    "zona": "arriba"
+   },
+   {
+    "desde": 7.5,
+    "hasta": 7.5,
+    "texto": "Afuera",
+    "zona": "arriba"
+   },
+   {
+    "desde": 8.0,
+    "hasta": 8.5,
+    "texto": "Afuera es serio,",
+    "zona": "arriba"
+   },
+   {
+    "desde": 9.0,
+    "hasta": 9.0,
+    "texto": "Afuera es serio, trabaja,",
+    "zona": "arriba"
+   },
+   {
+    "desde": 9.5,
+    "hasta": 9.5,
+    "texto": "Afuera es serio, trabaja, / resuelve",
+    "zona": "arriba"
+   },
+   {
+    "desde": 10.0,
+    "hasta": 10.0,
+    "texto": "Afuera es serio, trabaja, / resuelve todo,",
+    "zona": "arriba"
+   },
+   {
+    "desde": 11.0,
+    "hasta": 11.0,
+    "texto": "nadie lo",
+    "zona": "arriba"
+   },
+   {
+    "desde": 11.5,
+    "hasta": 12.0,
+    "texto": "nadie lo ve llorar.",
+    "zona": "arriba"
+   },
+   {
+    "desde": 12.5,
+    "hasta": 12.5,
+    "texto": "Pero llega",
+    "zona": "arriba"
+   },
+   {
+    "desde": 13.0,
+    "hasta": 13.0,
+    "texto": "Pero llega contigo",
+    "zona": "arriba"
+   },
+   {
+    "desde": 13.5,
+    "hasta": 13.5,
+    "texto": "Pero llega contigo y de / repente",
+    "zona": "arriba"
+   },
+   {
+    "desde": 14.0,
+    "hasta": 14.0,
+    "texto": "Pero llega contigo y de / repente ehabla",
+    "zona": "arriba"
+   },
+   {
+    "desde": 14.5,
+    "hasta": 15.0,
+    "texto": "vocecita,",
+    "zona": "arriba"
+   },
+   {
+    "desde": 15.5,
+    "hasta": 15.5,
+    "texto": "vocecita, te pide que",
+    "zona": "arriba"
+   },
+   {
+    "desde": 16.0,
+    "hasta": 16.0,
+    "texto": "vocecita, te pide que le / rasques",
+    "zona": "arriba"
+   },
+   {
+    "desde": 16.5,
+    "hasta": 16.5,
+    "texto": "vocecita, te pide que le / rasques la espalda",
+    "zona": "arriba"
+   },
+   {
+    "desde": 17.0,
+    "hasta": 17.0,
+    "texto": "y se enoja",
+    "zona": "arriba"
+   },
+   {
+    "desde": 17.5,
+    "hasta": 17.5,
+    "texto": "y se enoja si",
+    "zona": "arriba"
+   },
+   {
+    "desde": 18.0,
+    "hasta": 18.0,
+    "texto": "y se enoja si no le das",
+    "zona": "arriba"
+   },
+   {
+    "desde": 18.5,
+    "hasta": 18.5,
+    "texto": "comida.",
+    "zona": "arriba"
+   },
+   {
+    "desde": 19.0,
+    "hasta": 19.0,
+    "texto": "tu comida.",
+    "zona": "arriba"
+   },
+   {
+    "desde": 19.5,
+    "hasta": 19.5,
+    "texto": "Te persigue",
+    "zona": "arriba"
+   },
+   {
+    "desde": 20.0,
+    "hasta": 20.0,
+    "texto": "Te persigue por toda",
+    "zona": "arriba"
+   },
+   {
+    "desde": 20.5,
+    "hasta": 20.5,
+    "texto": "Te persigue por toda la casa,",
+    "zona": "arriba"
+   },
+   {
+    "desde": 21.0,
+    "hasta": 21.0,
+    "texto": "se esconde",
+    "zona": "arriba"
+   },
+   {
+    "desde": 21.5,
+    "hasta": 21.5,
+    "texto": "se esconde para",
+    "zona": "arriba"
+   },
+   {
+    "desde": 22.0,
+    "hasta": 22.5,
+    "texto": "se esconde para asustarte,",
+    "zona": "arriba"
+   },
+   {
+    "desde": 23.0,
+    "hasta": 23.0,
+    "texto": "se esconde para asustarte, te / pide",
+    "zona": "arriba"
+   },
+   {
+    "desde": 23.5,
+    "hasta": 23.5,
+    "texto": "se esconde para asustarte, te / pide besos",
+    "zona": "arriba"
+   },
+   {
+    "desde": 24.5,
+    "hasta": 24.5,
+    "texto": "si fueran",
+    "zona": "arriba"
+   },
+   {
+    "desde": 25.0,
+    "hasta": 25.0,
+    "texto": "si fueran dulces",
+    "zona": "arriba"
+   },
+   {
+    "desde": 25.5,
+    "hasta": 25.5,
+    "texto": "si fueran dulces cuando se",
+    "zona": "arriba"
+   },
+   {
+    "desde": 26.0,
+    "hasta": 26.0,
+    "texto": "si fueran dulces cuando se / enferma,",
+    "zona": "arriba"
+   },
+   {
+    "desde": 26.5,
+    "hasta": 26.5,
+    "texto": "se pone",
+    "zona": "arriba"
+   },
+   {
+    "desde": 27.0,
+    "hasta": 27.0,
+    "texto": "se pone peor que un",
+    "zona": "arriba"
+   },
+   {
+    "desde": 27.5,
+    "hasta": 27.5,
+    "texto": "se pone peor que un bebe.",
+    "zona": "arriba"
+   },
+   {
+    "desde": 28.5,
+    "hasta": 28.5,
+    "texto": "no es que",
+    "zona": "arriba"
+   },
+   {
+    "desde": 29.0,
+    "hasta": 29.5,
+    "texto": "Y no es que sea inmaduro.",
+    "zona": "arriba"
+   },
+   {
+    "desde": 30.0,
+    "hasta": 30.0,
+    "texto": "Es que",
+    "zona": "arriba"
+   },
+   {
+    "desde": 30.5,
+    "hasta": 30.5,
+    "texto": "Es que contigo",
+    "zona": "arriba"
+   },
+   {
+    "desde": 31.0,
+    "hasta": 31.0,
+    "texto": "Es que contigo se siente",
+    "zona": "arriba"
+   },
+   {
+    "desde": 31.5,
+    "hasta": 31.5,
+    "texto": "Es que contigo se siente tan / seguro",
+    "zona": "arriba"
+   },
+   {
+    "desde": 32.0,
+    "hasta": 32.0,
+    "texto": "deja",
+    "zona": "arriba"
+   },
+   {
+    "desde": 32.5,
+    "hasta": 32.5,
+    "texto": "deja de fingir",
+    "zona": "arriba"
+   },
+   {
+    "desde": 33.0,
+    "hasta": 33.0,
+    "texto": "deja de fingir que es",
+    "zona": "arriba"
+   },
+   {
+    "desde": 33.5,
+    "hasta": 33.5,
+    "texto": "deja de fingir que es fuerte / todo",
+    "zona": "arriba"
+   },
+   {
+    "desde": 34.0,
+    "hasta": 34.5,
+    "texto": "tiempo.",
+    "zona": "arriba"
+   },
+   {
+    "desde": 35.0,
+    "hasta": 35.0,
+    "texto": "Contigo",
+    "zona": "arriba"
+   },
+   {
+    "desde": 35.5,
+    "hasta": 35.5,
+    "texto": "Contigo puede",
+    "zona": "arriba"
+   },
+   {
+    "desde": 36.0,
+    "hasta": 36.0,
+    "texto": "Contigo puede ser el nino",
+    "zona": "arriba"
+   },
+   {
+    "desde": 36.5,
+    "hasta": 36.5,
+    "texto": "Contigo puede ser el nino que / nadie",
+    "zona": "arriba"
+   },
+   {
+    "desde": 37.0,
+    "hasta": 37.5,
+    "texto": "conoce",
+    "zona": "arriba"
+   },
+   {
+    "desde": 38.0,
+    "hasta": 38.0,
+    "texto": "Porque",
+    "zona": "arriba"
+   },
+   {
+    "desde": 38.5,
+    "hasta": 38.5,
+    "texto": "Porque un hombre",
+    "zona": "arriba"
+   },
+   {
+    "desde": 39.0,
+    "hasta": 39.0,
+    "texto": "Porque un hombre no se hace",
+    "zona": "arriba"
+   },
+   {
+    "desde": 39.5,
+    "hasta": 39.5,
+    "texto": "Porque un hombre no se hace / chiquito",
+    "zona": "arriba"
+   },
+   {
+    "desde": 40.0,
+    "hasta": 40.5,
+    "texto": "cualquiera.",
+    "zona": "arriba"
+   },
+   {
+    "desde": 41.0,
+    "hasta": 41.0,
+    "texto": "Se hace",
+    "zona": "arriba"
+   },
+   {
+    "desde": 41.5,
+    "hasta": 41.5,
+    "texto": "Se hace chiquito",
+    "zona": "arriba"
+   },
+   {
+    "desde": 42.0,
+    "hasta": 42.0,
+    "texto": "Se hace chiquito con la / persona",
+    "zona": "arriba"
+   },
+   {
+    "desde": 42.5,
+    "hasta": 42.5,
+    "texto": "Se hace chiquito con la / persona que",
+    "zona": "arriba"
+   },
+   {
+    "desde": 43.0,
+    "hasta": 43.0,
+    "texto": "como",
+    "zona": "arriba"
+   },
+   {
+    "desde": 43.5,
+    "hasta": 44.0,
+    "texto": "como su casa.",
+    "zona": "arriba"
+   },
+   {
+    "desde": 44.5,
+    "hasta": 44.5,
+    "texto": "Asi que",
+    "zona": "arriba"
+   },
+   {
+    "desde": 45.0,
+    "hasta": 45.0,
+    "texto": "Asi que si tu novio",
+    "zona": "arriba"
+   },
+   {
+    "desde": 45.5,
+    "hasta": 45.5,
+    "texto": "Asi que si tu novio se porta",
+    "zona": "arriba"
+   },
+   {
+    "desde": 46.0,
+    "hasta": 46.0,
+    "texto": "nino",
+    "zona": "arriba"
+   },
+   {
+    "desde": 46.5,
+    "hasta": 47.0,
+    "texto": "nino contigo,",
+    "zona": "arriba"
+   },
+   {
+    "desde": 47.5,
+    "hasta": 47.5,
+    "texto": "nino contigo, cuidalo.",
+    "zona": "arriba"
+   },
+   {
+    "desde": 48.5,
+    "hasta": 49.0,
+    "texto": "Te esta ensenando",
+    "zona": "arriba"
+   },
+   {
+    "desde": 49.5,
+    "hasta": 49.5,
+    "texto": "Te esta ensenando lo que a / nadie",
+    "zona": "arriba"
+   },
+   {
+    "desde": 50.5,
+    "hasta": 50.5,
+    "texto": "le ensena.",
+    "zona": "arriba"
+   },
+   {
+    "desde": 51.0,
+    "hasta": 51.0,
+    "texto": "Si",
+    "zona": "arriba"
+   },
+   {
+    "desde": 51.5,
+    "hasta": 51.5,
+    "texto": "Si tu novio",
+    "zona": "arriba"
+   },
+   {
+    "desde": 52.0,
+    "hasta": 52.0,
+    "texto": "Si tu novio tambien es un",
+    "zona": "arriba"
+   },
+   {
+    "desde": 52.5,
+    "hasta": 52.5,
+    "texto": "Si tu novio tambien es un nino / chiquito",
+    "zona": "arriba"
+   },
+   {
+    "desde": 53.0,
+    "hasta": 53.0,
+    "texto": "contigo,",
+    "zona": "arriba"
+   },
+   {
+    "desde": 53.5,
+    "hasta": 53.5,
+    "texto": "contigo, / Seguir",
+    "zona": "centro"
+   },
+   {
+    "desde": 54.0,
+    "hasta": 54.0,
+    "texto": "contigo, sigueme. / Seguir",
+    "zona": "centro"
+   },
+   {
+    "desde": 54.5,
+    "hasta": 54.5,
+    "texto": "contigo, sigueme. / Siguiendo",
+    "zona": "centro"
+   }
+  ],
+  "primer_texto_s": 0.0,
+  "texto_gancho": "Entre | Entre mas te | Entre mas te ama un | mas | mas se comporta | mas se comporta como",
+  "palabras_texto_gancho": 17,
+  "pct_tiempo_con_texto": 95,
+  "habla": {
+   "hay_voz": true,
+   "primera_palabra_s": 0.0,
+   "palabras": 168,
+   "palabras_por_seg": 3.11,
+   "palabras_por_seg_hablando": 3.71,
+   "palabras_primeros_3s": 11,
+   "frase_primeros_3s": "Entre más te ama un hombre, más se comporta como niño"
+  },
+  "volumen": {
+   "integrado_lufs": -10.4,
+   "por_segundo": [
+    -43.3,
+    -9.2,
+    -10.7,
+    -12.0,
+    -10.3,
+    -10.5,
+    -10.6,
+    -11.5,
+    -12.2,
+    -10.7,
+    -10.5,
+    -10.6,
+    -12.3,
+    -8.5,
+    -9.5,
+    -11.3,
+    -11.2,
+    -9.2,
+    -9.9,
+    -11.7,
+    -10.6,
+    -12.8,
+    -12.6,
+    -9.6,
+    -9.1,
+    -10.4,
+    -11.4,
+    -11.0,
+    -11.1,
+    -12.9,
+    -9.9,
+    -9.5,
+    -10.1,
+    -10.4,
+    -13.1,
+    -10.4,
+    -8.6,
+    -13.1,
+    -10.5,
+    -10.8,
+    -14.2,
+    -11.7,
+    -10.6,
+    -12.6,
+    -13.5,
+    -10.7,
+    -11.2,
+    -12.6,
+    -12.8,
+    -10.0,
+    -13.5,
+    -11.0,
+    -8.2,
+    -10.3,
+    -13.7
+   ],
+   "silencios": []
+  }
+ },
+ "m": {
+  "vistas": 1800000,
+  "likes": 314500,
+  "coment": 1649,
+  "compart": 122200,
+  "guard": 37383
+ },
+ "audio": {
+  "url": "https://vm.tiktok.com/YG7YvMjQA/",
+  "idioma": "es",
+  "modelo": "small",
+  "texto": "Entre más te ama un hombre, más se comporta como niño chiquito. Y si el tuyo hace esto, ya no tiene salvación. Afuera es serio, trabaja, resuelve todo, nadie lo ve llorar. Pero llega contigo y de repente habla con vocecita. Te pide que le rasques la espalda y se enoja si no le das de tu comida. Te persigue por toda la casa. Se esconde para asustarte, te pide besos como si fueran dulces y cuando se enferma, se pone peor que un bebé. Y no es que sea inmaduro. Es que contigo se siente tan seguro que deja de fingir que es fuerte todo el tiempo. Contigo puede ser el niño que nadie más conoce. Porque un hombre no se hace chiquito con cualquiera. Se hace chiquito con la persona que siente como su casa. Así que si tu novio se porta como niño contigo, cuídalo. Te está enseñando lo que a nadie más le enseña. Si tu novio también es un niño chiquito contigo, sígueme.",
+  "segmentos": [
+   {
+    "inicio": 0.0,
+    "fin": 3.7,
+    "texto": "Entre más te ama un hombre, más se comporta como niño chiquito."
+   },
+   {
+    "inicio": 4.1,
+    "fin": 6.9,
+    "texto": "Y si el tuyo hace esto, ya no tiene salvación."
+   },
+   {
+    "inicio": 7.5,
+    "fin": 11.7,
+    "texto": "Afuera es serio, trabaja, resuelve todo, nadie lo ve llorar."
+   },
+   {
+    "inicio": 12.2,
+    "fin": 15.0,
+    "texto": "Pero llega contigo y de repente habla con vocecita."
+   },
+   {
+    "inicio": 15.4,
+    "fin": 18.9,
+    "texto": "Te pide que le rasques la espalda y se enoja si no le das de tu comida."
+   },
+   {
+    "inicio": 19.3,
+    "fin": 21.0,
+    "texto": "Te persigue por toda la casa."
+   },
+   {
+    "inicio": 21.4,
+    "fin": 24.7,
+    "texto": "Se esconde para asustarte, te pide besos como si fueran dulces"
+   },
+   {
+    "inicio": 24.7,
+    "fin": 27.7,
+    "texto": "y cuando se enferma, se pone peor que un bebé."
+   },
+   {
+    "inicio": 28.1,
+    "fin": 29.3,
+    "texto": "Y no es que sea inmaduro."
+   },
+   {
+    "inicio": 29.3,
+    "fin": 34.3,
+    "texto": "Es que contigo se siente tan seguro que deja de fingir que es fuerte todo el tiempo."
+   },
+   {
+    "inicio": 34.9,
+    "fin": 37.7,
+    "texto": "Contigo puede ser el niño que nadie más conoce."
+   },
+   {
+    "inicio": 38.2,
+    "fin": 40.5,
+    "texto": "Porque un hombre no se hace chiquito con cualquiera."
+   },
+   {
+    "inicio": 40.9,
+    "fin": 43.7,
+    "texto": "Se hace chiquito con la persona que siente como su casa."
+   },
+   {
+    "inicio": 44.2,
+    "fin": 47.7,
+    "texto": "Así que si tu novio se porta como niño contigo, cuídalo."
+   },
+   {
+    "inicio": 48.1,
+    "fin": 50.7,
+    "texto": "Te está enseñando lo que a nadie más le enseña."
+   },
+   {
+    "inicio": 51.0,
+    "fin": 54.5,
+    "texto": "Si tu novio también es un niño chiquito contigo, sígueme."
+   }
+  ],
+  "descripcion": "Sabías esto? 🧏🏻‍♂️🗣️ #amor #pareja #psicologia #aprende ",
+  "musica": "original sound – PsicoAmor"
+ }
+}

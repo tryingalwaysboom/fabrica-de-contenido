@@ -1,0 +1,947 @@
+{
+ "id": "vmy54v9kj20",
+ "url": "https://vm.tiktok.com/YG7YvMNq6/",
+ "tiktok_id": "7711194090678848769",
+ "titulo": "¿Que es ese agujero que tienes en el ojo? 🤔 #sabiasque #homosapienstv",
+ "cuenta": "@homosapienstv",
+ "duracion": 61.0,
+ "ancho": 1080,
+ "alto": 1920,
+ "frames": 204,
+ "paso": 0.3,
+ "hojas": [
+  {
+   "file": "hoja-01.jpg",
+   "desde": 0.0,
+   "hasta": 4.5
+  },
+  {
+   "file": "hoja-02.jpg",
+   "desde": 4.8,
+   "hasta": 9.3
+  },
+  {
+   "file": "hoja-03.jpg",
+   "desde": 9.6,
+   "hasta": 14.1
+  },
+  {
+   "file": "hoja-04.jpg",
+   "desde": 14.4,
+   "hasta": 18.9
+  },
+  {
+   "file": "hoja-05.jpg",
+   "desde": 19.2,
+   "hasta": 23.7
+  },
+  {
+   "file": "hoja-06.jpg",
+   "desde": 24.0,
+   "hasta": 28.5
+  },
+  {
+   "file": "hoja-07.jpg",
+   "desde": 28.8,
+   "hasta": 33.3
+  },
+  {
+   "file": "hoja-08.jpg",
+   "desde": 33.6,
+   "hasta": 38.1
+  },
+  {
+   "file": "hoja-09.jpg",
+   "desde": 38.4,
+   "hasta": 42.9
+  },
+  {
+   "file": "hoja-10.jpg",
+   "desde": 43.2,
+   "hasta": 47.7
+  },
+  {
+   "file": "hoja-11.jpg",
+   "desde": 48.0,
+   "hasta": 52.5
+  },
+  {
+   "file": "hoja-12.jpg",
+   "desde": 52.8,
+   "hasta": 57.3
+  },
+  {
+   "file": "hoja-13.jpg",
+   "desde": 57.6,
+   "hasta": 60.9
+  }
+ ],
+ "portada": "portada.jpg",
+ "medidas": {
+  "cortes": [
+   3.07,
+   4.73,
+   6.87,
+   9.93,
+   12.0,
+   13.87,
+   15.23,
+   18.03,
+   21.63,
+   26.03,
+   28.13,
+   30.37,
+   32.6,
+   36.7,
+   43.4,
+   46.97,
+   50.7,
+   54.8,
+   56.97,
+   57.93
+  ],
+  "n_cortes": 20,
+  "primer_corte_s": 3.07,
+  "cortes_por_10s": 3.28,
+  "plano_medio_s": 2.9,
+  "plano_mas_largo_s": 6.7,
+  "texto_pantalla": [
+   {
+    "desde": 0.0,
+    "hasta": 0.0,
+    "texto": "iQuees / SAPIENS",
+    "zona": "abajo"
+   },
+   {
+    "desde": 0.5,
+    "hasta": 0.5,
+    "texto": "ese pequeno / SAPIENS",
+    "zona": "abajo"
+   },
+   {
+    "desde": 1.0,
+    "hasta": 1.0,
+    "texto": "agujero / SAPIENS",
+    "zona": "abajo"
+   },
+   {
+    "desde": 1.5,
+    "hasta": 1.5,
+    "texto": "tienes / SAPIENS",
+    "zona": "abajo"
+   },
+   {
+    "desde": 2.0,
+    "hasta": 2.0,
+    "texto": "en la esquina / SAPIENS",
+    "zona": "abajo"
+   },
+   {
+    "desde": 2.5,
+    "hasta": 2.5,
+    "texto": "SAPIENS",
+    "zona": "abajo"
+   },
+   {
+    "desde": 3.0,
+    "hasta": 3.0,
+    "texto": "Sellama / SAPIEN",
+    "zona": "abajo"
+   },
+   {
+    "desde": 3.5,
+    "hasta": 3.5,
+    "texto": "punto / SAPI",
+    "zona": "abajo"
+   },
+   {
+    "desde": 4.0,
+    "hasta": 4.0,
+    "texto": "lagrimal / SAPIE",
+    "zona": "abajo"
+   },
+   {
+    "desde": 4.5,
+    "hasta": 5.0,
+    "texto": "yfunciona / SAPIENS",
+    "zona": "abajo"
+   },
+   {
+    "desde": 5.5,
+    "hasta": 5.5,
+    "texto": "un pequeno / SAPIENS",
+    "zona": "abajo"
+   },
+   {
+    "desde": 6.0,
+    "hasta": 6.5,
+    "texto": "drenaje / SAPIENS",
+    "zona": "abajo"
+   },
+   {
+    "desde": 7.0,
+    "hasta": 7.0,
+    "texto": "anb / SAPIENS",
+    "zona": "abajo"
+   },
+   {
+    "desde": 7.5,
+    "hasta": 7.5,
+    "texto": "parpadeas / SAPIENS",
+    "zona": "abajo"
+   },
+   {
+    "desde": 8.0,
+    "hasta": 8.0,
+    "texto": "las / SAPIENS",
+    "zona": "abajo"
+   },
+   {
+    "desde": 8.5,
+    "hasta": 8.5,
+    "texto": "se reparten / SAPIENS",
+    "zona": "abajo"
+   },
+   {
+    "desde": 9.0,
+    "hasta": 9.0,
+    "texto": "sobre / SAPIENS",
+    "zona": "abajo"
+   },
+   {
+    "desde": 9.5,
+    "hasta": 9.5,
+    "texto": "elojo / SAPIENS",
+    "zona": "abajo"
+   },
+   {
+    "desde": 10.0,
+    "hasta": 10.0,
+    "texto": "mantenerlo / SAPIENS",
+    "zona": "abajo"
+   },
+   {
+    "desde": 10.5,
+    "hasta": 10.5,
+    "texto": "humedo / SAPIENS",
+    "zona": "abajo"
+   },
+   {
+    "desde": 11.0,
+    "hasta": 11.5,
+    "texto": "yprotegido / SAPIENS",
+    "zona": "abajo"
+   },
+   {
+    "desde": 12.0,
+    "hasta": 12.0,
+    "texto": "despues / SAPIENS",
+    "zona": "abajo"
+   },
+   {
+    "desde": 12.5,
+    "hasta": 12.5,
+    "texto": "el exceso / SAPIENS",
+    "zona": "abajo"
+   },
+   {
+    "desde": 13.0,
+    "hasta": 13.0,
+    "texto": "entra / SAPIENS",
+    "zona": "abajo"
+   },
+   {
+    "desde": 13.5,
+    "hasta": 13.5,
+    "texto": "porese / SAPIENS",
+    "zona": "abajo"
+   },
+   {
+    "desde": 14.0,
+    "hasta": 14.0,
+    "texto": "diminuto / SAPIENS",
+    "zona": "abajo"
+   },
+   {
+    "desde": 14.5,
+    "hasta": 14.5,
+    "texto": "agujero / SAPIENS",
+    "zona": "abajo"
+   },
+   {
+    "desde": 15.0,
+    "hasta": 15.0,
+    "texto": "yviaja / SAPIENS",
+    "zona": "abajo"
+   },
+   {
+    "desde": 15.5,
+    "hasta": 15.5,
+    "texto": "porunos",
+    "zona": "abajo"
+   },
+   {
+    "desde": 16.0,
+    "hasta": 16.0,
+    "texto": "conductos",
+    "zona": "abajo"
+   },
+   {
+    "desde": 16.5,
+    "hasta": 16.5,
+    "texto": "hasta",
+    "zona": "abajo"
+   },
+   {
+    "desde": 17.0,
+    "hasta": 17.0,
+    "texto": "a la nariz / SAPIEN",
+    "zona": "abajo"
+   },
+   {
+    "desde": 17.5,
+    "hasta": 17.5,
+    "texto": "ala nariz / SAPIENS",
+    "zona": "abajo"
+   },
+   {
+    "desde": 18.0,
+    "hasta": 18.0,
+    "texto": "por eso / NS",
+    "zona": "abajo"
+   },
+   {
+    "desde": 18.5,
+    "hasta": 18.5,
+    "texto": "cuando / SAPIENS",
+    "zona": "abajo"
+   },
+   {
+    "desde": 19.0,
+    "hasta": 19.0,
+    "texto": "mucho / SAPIENS",
+    "zona": "abajo"
+   },
+   {
+    "desde": 19.5,
+    "hasta": 19.5,
+    "texto": "tambien / SAPIENS",
+    "zona": "abajo"
+   },
+   {
+    "desde": 20.0,
+    "hasta": 20.0,
+    "texto": "empieza / SAPIENS",
+    "zona": "abajo"
+   },
+   {
+    "desde": 20.5,
+    "hasta": 20.5,
+    "texto": "a escurrirte / SAPIENS",
+    "zona": "abajo"
+   },
+   {
+    "desde": 21.0,
+    "hasta": 21.0,
+    "texto": "la nariz / SAPIENS",
+    "zona": "abajo"
+   },
+   {
+    "desde": 21.5,
+    "hasta": 21.5,
+    "texto": "Ysi / SAPIENS",
+    "zona": "abajo"
+   },
+   {
+    "desde": 22.0,
+    "hasta": 22.0,
+    "texto": "ese conducto / SAPIENS",
+    "zona": "abajo"
+   },
+   {
+    "desde": 22.5,
+    "hasta": 23.0,
+    "texto": "sebloquea / SAPIENS",
+    "zona": "abajo"
+   },
+   {
+    "desde": 23.5,
+    "hasta": 23.5,
+    "texto": "las lagrimas / SAPIENS",
+    "zona": "abajo"
+   },
+   {
+    "desde": 24.0,
+    "hasta": 24.0,
+    "texto": "yano / SAPIENS",
+    "zona": "abajo"
+   },
+   {
+    "desde": 24.5,
+    "hasta": 24.5,
+    "texto": "drenar / SAPIENS",
+    "zona": "abajo"
+   },
+   {
+    "desde": 25.0,
+    "hasta": 25.5,
+    "texto": "correctamente / SAPIENS",
+    "zona": "abajo"
+   },
+   {
+    "desde": 26.0,
+    "hasta": 26.0,
+    "texto": "wWWW / asique / SAPIENS",
+    "zona": "centro"
+   },
+   {
+    "desde": 26.5,
+    "hasta": 26.5,
+    "texto": "elojo / SAPIENS",
+    "zona": "abajo"
+   },
+   {
+    "desde": 27.0,
+    "hasta": 27.0,
+    "texto": "mantenerse / SAPIENS",
+    "zona": "abajo"
+   },
+   {
+    "desde": 27.5,
+    "hasta": 27.5,
+    "texto": "lloroso / SAPIENS",
+    "zona": "abajo"
+   },
+   {
+    "desde": 28.0,
+    "hasta": 28.5,
+    "texto": "irritarse / SAPIEN",
+    "zona": "abajo"
+   },
+   {
+    "desde": 29.0,
+    "hasta": 29.0,
+    "texto": "oincluso / SAPIEN",
+    "zona": "abajo"
+   },
+   {
+    "desde": 29.5,
+    "hasta": 30.0,
+    "texto": "inflamarse / SAPIENS",
+    "zona": "abajo"
+   },
+   {
+    "desde": 30.5,
+    "hasta": 30.5,
+    "texto": "similar / SAPIENS",
+    "zona": "abajo"
+   },
+   {
+    "desde": 31.0,
+    "hasta": 31.0,
+    "texto": "ocurre / SAPIENS",
+    "zona": "abajo"
+   },
+   {
+    "desde": 31.5,
+    "hasta": 31.5,
+    "texto": "debajo / SAPIENS",
+    "zona": "abajo"
+   },
+   {
+    "desde": 32.0,
+    "hasta": 32.0,
+    "texto": "de tulengua / SAPIENS",
+    "zona": "abajo"
+   },
+   {
+    "desde": 32.5,
+    "hasta": 32.5,
+    "texto": "Ahitienes / SAPIENS",
+    "zona": "abajo"
+   },
+   {
+    "desde": 33.0,
+    "hasta": 33.0,
+    "texto": "unas / SAPIENS",
+    "zona": "abajo"
+   },
+   {
+    "desde": 33.5,
+    "hasta": 34.0,
+    "texto": "diminutas / SAPIENS",
+    "zona": "abajo"
+   },
+   {
+    "desde": 34.5,
+    "hasta": 34.5,
+    "texto": "funcionan / SAPIENS",
+    "zona": "abajo"
+   },
+   {
+    "desde": 35.0,
+    "hasta": 35.5,
+    "texto": "salidas / SAPIENS",
+    "zona": "abajo"
+   },
+   {
+    "desde": 36.0,
+    "hasta": 36.0,
+    "texto": "la saliva / SAPIENS",
+    "zona": "abajo"
+   },
+   {
+    "desde": 36.5,
+    "hasta": 36.5,
+    "texto": "estan",
+    "zona": "abajo"
+   },
+   {
+    "desde": 37.0,
+    "hasta": 37.0,
+    "texto": "conectadas",
+    "zona": "abajo"
+   },
+   {
+    "desde": 37.5,
+    "hasta": 37.5,
+    "texto": "a glandulas",
+    "zona": "abajo"
+   },
+   {
+    "desde": 38.0,
+    "hasta": 38.0,
+    "texto": "salivales",
+    "zona": "abajo"
+   },
+   {
+    "desde": 38.5,
+    "hasta": 38.5,
+    "texto": "producen / SAPIENS",
+    "zona": "abajo"
+   },
+   {
+    "desde": 39.0,
+    "hasta": 39.0,
+    "texto": "opinb / SAPIENS",
+    "zona": "abajo"
+   },
+   {
+    "desde": 39.5,
+    "hasta": 40.0,
+    "texto": "constantemente / SAPIENS",
+    "zona": "abajo"
+   },
+   {
+    "desde": 40.5,
+    "hasta": 40.5,
+    "texto": "ylo envian / SAPIENS",
+    "zona": "abajo"
+   },
+   {
+    "desde": 41.0,
+    "hasta": 41.0,
+    "texto": "por pequenos / SAPIENS",
+    "zona": "abajo"
+   },
+   {
+    "desde": 41.5,
+    "hasta": 41.5,
+    "texto": "porpequenos / SAPIENS",
+    "zona": "abajo"
+   },
+   {
+    "desde": 42.0,
+    "hasta": 42.0,
+    "texto": "conductos / SAPIENS",
+    "zona": "abajo"
+   },
+   {
+    "desde": 42.5,
+    "hasta": 43.0,
+    "texto": "tu boca / SAPIENS",
+    "zona": "abajo"
+   },
+   {
+    "desde": 43.5,
+    "hasta": 44.0,
+    "texto": "quecomes / SAPIENS",
+    "zona": "abajo"
+   },
+   {
+    "desde": 44.5,
+    "hasta": 45.0,
+    "texto": "comida / SAPIENS",
+    "zona": "abajo"
+   },
+   {
+    "desde": 45.5,
+    "hasta": 45.5,
+    "texto": "oincluso / SAPIENS",
+    "zona": "abajo"
+   },
+   {
+    "desde": 46.0,
+    "hasta": 46.0,
+    "texto": "piensas / SAPIENS",
+    "zona": "abajo"
+   },
+   {
+    "desde": 46.5,
+    "hasta": 46.5,
+    "texto": "en ella / SAPIENS",
+    "zona": "abajo"
+   },
+   {
+    "desde": 47.0,
+    "hasta": 47.0,
+    "texto": "esas glandulas / SAPIENS",
+    "zona": "abajo"
+   },
+   {
+    "desde": 47.5,
+    "hasta": 47.5,
+    "texto": "pueden / SAPIENS",
+    "zona": "abajo"
+   },
+   {
+    "desde": 48.0,
+    "hasta": 48.0,
+    "texto": "activarse / SAPIENS",
+    "zona": "abajo"
+   },
+   {
+    "desde": 48.5,
+    "hasta": 48.5,
+    "texto": "yproducir / SAPIENS",
+    "zona": "abajo"
+   },
+   {
+    "desde": 49.0,
+    "hasta": 49.5,
+    "texto": "todavia mas / SAPIENS",
+    "zona": "abajo"
+   },
+   {
+    "desde": 50.0,
+    "hasta": 50.0,
+    "texto": "saliva / SAPIENS",
+    "zona": "abajo"
+   },
+   {
+    "desde": 50.5,
+    "hasta": 51.0,
+    "texto": "poreso / SAPIENS",
+    "zona": "abajo"
+   },
+   {
+    "desde": 51.5,
+    "hasta": 51.5,
+    "texto": "aveces / SAPIENS",
+    "zona": "abajo"
+   },
+   {
+    "desde": 52.0,
+    "hasta": 52.0,
+    "texto": "si mueves / SAPIENS",
+    "zona": "abajo"
+   },
+   {
+    "desde": 52.5,
+    "hasta": 52.5,
+    "texto": "la lengua / SAPIENS",
+    "zona": "abajo"
+   },
+   {
+    "desde": 53.0,
+    "hasta": 53.0,
+    "texto": "ohaces / SAPIENS",
+    "zona": "abajo"
+   },
+   {
+    "desde": 53.5,
+    "hasta": 53.5,
+    "texto": "de cierta / SAPIEN",
+    "zona": "abajo"
+   },
+   {
+    "desde": 54.0,
+    "hasta": 54.5,
+    "texto": "forma / SAPIEN",
+    "zona": "abajo"
+   },
+   {
+    "desde": 55.0,
+    "hasta": 55.0,
+    "texto": "hacer / SAPIENS",
+    "zona": "abajo"
+   },
+   {
+    "desde": 55.5,
+    "hasta": 55.5,
+    "texto": "un pequeno / SAPIENS",
+    "zona": "abajo"
+   },
+   {
+    "desde": 56.0,
+    "hasta": 56.5,
+    "texto": "chorro / SAPIEN",
+    "zona": "abajo"
+   },
+   {
+    "desde": 57.0,
+    "hasta": 57.5,
+    "texto": "no esagua / SAPIENS",
+    "zona": "abajo"
+   },
+   {
+    "desde": 58.0,
+    "hasta": 58.0,
+    "texto": "es saliva / SAPIENS",
+    "zona": "abajo"
+   },
+   {
+    "desde": 58.5,
+    "hasta": 58.5,
+    "texto": "saliendo / SAPIENS",
+    "zona": "abajo"
+   },
+   {
+    "desde": 59.0,
+    "hasta": 59.0,
+    "texto": "directamente / SAPIENS",
+    "zona": "abajo"
+   },
+   {
+    "desde": 59.5,
+    "hasta": 59.5,
+    "texto": "poresos / SAPIENS",
+    "zona": "abajo"
+   },
+   {
+    "desde": 60.0,
+    "hasta": 60.5,
+    "texto": "conductos / SAPIENS",
+    "zona": "abajo"
+   }
+  ],
+  "primer_texto_s": 0.0,
+  "texto_gancho": "iQuees / SAPIENS | ese pequeno / SAPIENS | agujero / SAPIENS | tienes / SAPIENS | en la esquina / SAPIENS | SAPIENS",
+  "palabras_texto_gancho": 14,
+  "pct_tiempo_con_texto": 100,
+  "habla": {
+   "hay_voz": true,
+   "primera_palabra_s": 0.0,
+   "palabras": 179,
+   "palabras_por_seg": 2.93,
+   "palabras_por_seg_hablando": 3.35,
+   "palabras_primeros_3s": 12,
+   "frase_primeros_3s": "¿Qué es ese pequeño agujero que tienes en la esquina del ojo?"
+  },
+  "volumen": {
+   "integrado_lufs": -20.6,
+   "por_segundo": [
+    -49.8,
+    -20.1,
+    -19.2,
+    -20.4,
+    -22.4,
+    -20.1,
+    -22.2,
+    -19.6,
+    -22.1,
+    -21.4,
+    -21.1,
+    -24.3,
+    -21.7,
+    -19.8,
+    -21.0,
+    -20.9,
+    -22.1,
+    -20.0,
+    -21.3,
+    -20.9,
+    -20.4,
+    -21.3,
+    -19.8,
+    -21.9,
+    -20.7,
+    -22.8,
+    -21.5,
+    -21.0,
+    -21.9,
+    -21.7,
+    -21.2,
+    -20.2,
+    -23.2,
+    -19.4,
+    -20.0,
+    -19.7,
+    -21.6,
+    -20.0,
+    -21.4,
+    -21.3,
+    -20.2,
+    -20.5,
+    -21.7,
+    -22.3,
+    -21.8,
+    -20.4,
+    -20.2,
+    -20.4,
+    -21.9,
+    -21.9,
+    -23.5,
+    -20.0,
+    -20.2,
+    -21.4,
+    -22.1,
+    -20.7,
+    -23.7,
+    -20.5,
+    -20.8,
+    -21.1,
+    -23.5,
+    -32.3
+   ],
+   "silencios": []
+  }
+ },
+ "m": {
+  "vistas": 27300000,
+  "likes": 1500000,
+  "coment": 8749,
+  "compart": 144000,
+  "guard": 182127
+ },
+ "audio": {
+  "url": "https://vm.tiktok.com/YG7YvMNq6/",
+  "idioma": "es",
+  "modelo": "small",
+  "texto": "¿Qué es ese pequeño agujero que tienes en la esquina del ojo? Se llama punto lagrimal y funciona como un pequeño drenaje. Cada vez que parpadeas, las lágrimas se reparten sobre el ojo para mantenerlo húmedo y protegido. Después, el exceso entra por ese diminuto agujero y viaja por unos conductos hasta llegar a la nariz. Por eso, cuando lloras mucho, también empieza a escurrirte la nariz. Y si ese conducto se bloquea, las lágrimas ya no pueden drenar correctamente. Así que el ojo puede mantenerse lloroso, irritarse o incluso inflamarse. Algo similar ocurre debajo de tu lengua. Ahí tienes unas aberturas diminutas que funcionan como salidas para la saliva. Están conectadas a glándulas salivales que producen líquido constantemente y lo envían por pequeños conductos hasta tu boca. Cada vez que comes, hueles comida o incluso piensas en ella, esas glándulas pueden activarse y producir todavía más saliva. Por eso, a veces, si mueves la lengua o haces presión de cierta forma, puedes hacer que salga un pequeño chorro. No es agua, es saliva saliendo directamente por esos conductos.",
+  "segmentos": [
+   {
+    "inicio": 0.0,
+    "fin": 2.8,
+    "texto": "¿Qué es ese pequeño agujero que tienes en la esquina del ojo?"
+   },
+   {
+    "inicio": 3.0,
+    "fin": 6.7,
+    "texto": "Se llama punto lagrimal y funciona como un pequeño drenaje."
+   },
+   {
+    "inicio": 6.9,
+    "fin": 9.8,
+    "texto": "Cada vez que parpadeas, las lágrimas se reparten sobre el ojo"
+   },
+   {
+    "inicio": 9.8,
+    "fin": 11.8,
+    "texto": "para mantenerlo húmedo y protegido."
+   },
+   {
+    "inicio": 12.1,
+    "fin": 15.0,
+    "texto": "Después, el exceso entra por ese diminuto agujero"
+   },
+   {
+    "inicio": 15.0,
+    "fin": 17.7,
+    "texto": "y viaja por unos conductos hasta llegar a la nariz."
+   },
+   {
+    "inicio": 18.1,
+    "fin": 21.4,
+    "texto": "Por eso, cuando lloras mucho, también empieza a escurrirte la nariz."
+   },
+   {
+    "inicio": 21.7,
+    "fin": 23.2,
+    "texto": "Y si ese conducto se bloquea,"
+   },
+   {
+    "inicio": 23.5,
+    "fin": 25.8,
+    "texto": "las lágrimas ya no pueden drenar correctamente."
+   },
+   {
+    "inicio": 26.0,
+    "fin": 28.0,
+    "texto": "Así que el ojo puede mantenerse lloroso,"
+   },
+   {
+    "inicio": 28.0,
+    "fin": 30.1,
+    "texto": "irritarse o incluso inflamarse."
+   },
+   {
+    "inicio": 30.5,
+    "fin": 32.4,
+    "texto": "Algo similar ocurre debajo de tu lengua."
+   },
+   {
+    "inicio": 32.7,
+    "fin": 34.4,
+    "texto": "Ahí tienes unas aberturas diminutas"
+   },
+   {
+    "inicio": 34.4,
+    "fin": 36.3,
+    "texto": "que funcionan como salidas para la saliva."
+   },
+   {
+    "inicio": 36.8,
+    "fin": 38.5,
+    "texto": "Están conectadas a glándulas salivales"
+   },
+   {
+    "inicio": 38.5,
+    "fin": 40.4,
+    "texto": "que producen líquido constantemente"
+   },
+   {
+    "inicio": 40.4,
+    "fin": 43.0,
+    "texto": "y lo envían por pequeños conductos hasta tu boca."
+   },
+   {
+    "inicio": 43.4,
+    "fin": 46.7,
+    "texto": "Cada vez que comes, hueles comida o incluso piensas en ella,"
+   },
+   {
+    "inicio": 47.1,
+    "fin": 48.2,
+    "texto": "esas glándulas pueden activarse"
+   },
+   {
+    "inicio": 48.5,
+    "fin": 50.3,
+    "texto": "y producir todavía más saliva."
+   },
+   {
+    "inicio": 50.7,
+    "fin": 52.9,
+    "texto": "Por eso, a veces, si mueves la lengua"
+   },
+   {
+    "inicio": 52.9,
+    "fin": 54.5,
+    "texto": "o haces presión de cierta forma,"
+   },
+   {
+    "inicio": 54.9,
+    "fin": 56.7,
+    "texto": "puedes hacer que salga un pequeño chorro."
+   },
+   {
+    "inicio": 56.7,
+    "fin": 60.8,
+    "texto": "No es agua, es saliva saliendo directamente por esos conductos."
+   }
+  ],
+  "descripcion": "¿Que es ese agujero que tienes en el ojo? 🤔 #sabiasque #homosapienstv ",
+  "musica": "original sound – homosapiens"
+ }
+}

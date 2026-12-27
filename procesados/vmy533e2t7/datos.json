@@ -1,0 +1,860 @@
+{
+ "id": "vmy533e2t7",
+ "url": "https://vm.tiktok.com/YG77wKy3Q/",
+ "tiktok_id": "7535509914001657110",
+ "titulo": "Detrás del silencio... hay una intensidad que pocos están listos para ver.  #datospsicologicos #psicologiahumana #filtroemocional  #emocionesreales  #",
+ "cuenta": "@fabuloso01",
+ "duracion": 81.0,
+ "ancho": 1080,
+ "alto": 1920,
+ "frames": 272,
+ "paso": 0.3,
+ "hojas": [
+  {
+   "file": "hoja-01.jpg",
+   "desde": 0.0,
+   "hasta": 4.5
+  },
+  {
+   "file": "hoja-02.jpg",
+   "desde": 4.8,
+   "hasta": 9.3
+  },
+  {
+   "file": "hoja-03.jpg",
+   "desde": 9.6,
+   "hasta": 14.1
+  },
+  {
+   "file": "hoja-04.jpg",
+   "desde": 14.4,
+   "hasta": 18.9
+  },
+  {
+   "file": "hoja-05.jpg",
+   "desde": 19.2,
+   "hasta": 23.7
+  },
+  {
+   "file": "hoja-06.jpg",
+   "desde": 24.0,
+   "hasta": 28.5
+  },
+  {
+   "file": "hoja-07.jpg",
+   "desde": 28.8,
+   "hasta": 33.3
+  },
+  {
+   "file": "hoja-08.jpg",
+   "desde": 33.6,
+   "hasta": 38.1
+  },
+  {
+   "file": "hoja-09.jpg",
+   "desde": 38.4,
+   "hasta": 42.9
+  },
+  {
+   "file": "hoja-10.jpg",
+   "desde": 43.2,
+   "hasta": 47.7
+  },
+  {
+   "file": "hoja-11.jpg",
+   "desde": 48.0,
+   "hasta": 52.5
+  },
+  {
+   "file": "hoja-12.jpg",
+   "desde": 52.8,
+   "hasta": 57.3
+  },
+  {
+   "file": "hoja-13.jpg",
+   "desde": 57.6,
+   "hasta": 62.1
+  },
+  {
+   "file": "hoja-14.jpg",
+   "desde": 62.4,
+   "hasta": 66.9
+  },
+  {
+   "file": "hoja-15.jpg",
+   "desde": 67.2,
+   "hasta": 71.7
+  },
+  {
+   "file": "hoja-16.jpg",
+   "desde": 72.0,
+   "hasta": 76.5
+  },
+  {
+   "file": "hoja-17.jpg",
+   "desde": 76.8,
+   "hasta": 81.3
+  }
+ ],
+ "portada": "portada.jpg",
+ "medidas": {
+  "cortes": [
+   4.3,
+   20.63
+  ],
+  "n_cortes": 2,
+  "primer_corte_s": 4.3,
+  "cortes_por_10s": 0.25,
+  "plano_medio_s": 27.0,
+  "plano_mas_largo_s": 60.37,
+  "texto_pantalla": [
+   {
+    "desde": 0.0,
+    "hasta": 0.5,
+    "texto": "Sabias que las",
+    "zona": "centro"
+   },
+   {
+    "desde": 1.0,
+    "hasta": 1.5,
+    "texto": "personas que aparentan",
+    "zona": "centro"
+   },
+   {
+    "desde": 2.0,
+    "hasta": 2.0,
+    "texto": "ser serias",
+    "zona": "centro"
+   },
+   {
+    "desde": 3.0,
+    "hasta": 3.5,
+    "texto": "calladas o timidas..",
+    "zona": "centro"
+   },
+   {
+    "desde": 5.0,
+    "hasta": 5.0,
+    "texto": "muchas veces son",
+    "zona": "centro"
+   },
+   {
+    "desde": 5.5,
+    "hasta": 6.0,
+    "texto": "todo lo contrario",
+    "zona": "centro"
+   },
+   {
+    "desde": 7.0,
+    "hasta": 7.0,
+    "texto": "no es que",
+    "zona": "centro"
+   },
+   {
+    "desde": 7.5,
+    "hasta": 7.5,
+    "texto": "no sepan hablar",
+    "zona": "centro"
+   },
+   {
+    "desde": 8.5,
+    "hasta": 8.5,
+    "texto": "o no tengan",
+    "zona": "centro"
+   },
+   {
+    "desde": 9.0,
+    "hasta": 9.5,
+    "texto": "ganas de socializar",
+    "zona": "centro"
+   },
+   {
+    "desde": 10.5,
+    "hasta": 10.5,
+    "texto": "lo que pasa",
+    "zona": "centro"
+   },
+   {
+    "desde": 11.0,
+    "hasta": 11.0,
+    "texto": "es que no",
+    "zona": "centro"
+   },
+   {
+    "desde": 11.5,
+    "hasta": 11.5,
+    "texto": "lo hacen con",
+    "zona": "centro"
+   },
+   {
+    "desde": 12.0,
+    "hasta": 12.0,
+    "texto": "cualquiera",
+    "zona": "centro"
+   },
+   {
+    "desde": 13.0,
+    "hasta": 13.0,
+    "texto": "su energia no",
+    "zona": "centro"
+   },
+   {
+    "desde": 13.5,
+    "hasta": 14.0,
+    "texto": "esta disponible para",
+    "zona": "centro"
+   },
+   {
+    "desde": 14.5,
+    "hasta": 15.0,
+    "texto": "todo el mundo",
+    "zona": "centro"
+   },
+   {
+    "desde": 16.0,
+    "hasta": 16.5,
+    "texto": "porque su forma",
+    "zona": "centro"
+   },
+   {
+    "desde": 17.0,
+    "hasta": 17.0,
+    "texto": "de conectar no",
+    "zona": "centro"
+   },
+   {
+    "desde": 17.5,
+    "hasta": 18.0,
+    "texto": "es superficial",
+    "zona": "centro"
+   },
+   {
+    "desde": 19.0,
+    "hasta": 19.5,
+    "texto": "necesitan sentir algo",
+    "zona": "centro"
+   },
+   {
+    "desde": 20.0,
+    "hasta": 20.0,
+    "texto": "real",
+    "zona": "centro"
+   },
+   {
+    "desde": 20.5,
+    "hasta": 21.0,
+    "texto": "y cuando lo",
+    "zona": "centro"
+   },
+   {
+    "desde": 21.5,
+    "hasta": 22.5,
+    "texto": "sienten cuando confian",
+    "zona": "centro"
+   },
+   {
+    "desde": 23.5,
+    "hasta": 24.0,
+    "texto": "se transforman por",
+    "zona": "centro"
+   },
+   {
+    "desde": 24.5,
+    "hasta": 24.5,
+    "texto": "completo",
+    "zona": "centro"
+   },
+   {
+    "desde": 25.5,
+    "hasta": 25.5,
+    "texto": "hablan sin parar",
+    "zona": "centro"
+   },
+   {
+    "desde": 26.5,
+    "hasta": 28.0,
+    "texto": "rien fuerte hacen",
+    "zona": "centro"
+   },
+   {
+    "desde": 28.5,
+    "hasta": 29.5,
+    "texto": "bromas se abren",
+    "zona": "centro"
+   },
+   {
+    "desde": 30.0,
+    "hasta": 30.0,
+    "texto": "sin miedo",
+    "zona": "centro"
+   },
+   {
+    "desde": 30.5,
+    "hasta": 31.0,
+    "texto": "pero si no",
+    "zona": "centro"
+   },
+   {
+    "desde": 31.5,
+    "hasta": 32.0,
+    "texto": "sienten esa conexi6n",
+    "zona": "centro"
+   },
+   {
+    "desde": 32.5,
+    "hasta": 33.5,
+    "texto": "se guardan no",
+    "zona": "centro"
+   },
+   {
+    "desde": 34.0,
+    "hasta": 34.5,
+    "texto": "por orgullo sino",
+    "zona": "centro"
+   },
+   {
+    "desde": 35.0,
+    "hasta": 35.5,
+    "texto": "por protecci6n",
+    "zona": "centro"
+   },
+   {
+    "desde": 36.0,
+    "hasta": 36.0,
+    "texto": "MW",
+    "zona": "centro"
+   },
+   {
+    "desde": 36.5,
+    "hasta": 36.5,
+    "texto": "son de esas",
+    "zona": "centro"
+   },
+   {
+    "desde": 37.0,
+    "hasta": 37.5,
+    "texto": "personas que pueden",
+    "zona": "centro"
+   },
+   {
+    "desde": 38.0,
+    "hasta": 38.0,
+    "texto": "pasar",
+    "zona": "centro"
+   },
+   {
+    "desde": 38.5,
+    "hasta": 39.0,
+    "texto": "desapercibidas en un",
+    "zona": "centro"
+   },
+   {
+    "desde": 39.5,
+    "hasta": 39.5,
+    "texto": "MM / desapercibidas en un",
+    "zona": "centro"
+   },
+   {
+    "desde": 40.0,
+    "hasta": 40.0,
+    "texto": "grupo grande",
+    "zona": "centro"
+   },
+   {
+    "desde": 40.5,
+    "hasta": 40.5,
+    "texto": "MW",
+    "zona": "centro"
+   },
+   {
+    "desde": 41.5,
+    "hasta": 41.5,
+    "texto": "pero que cuando",
+    "zona": "centro"
+   },
+   {
+    "desde": 42.0,
+    "hasta": 42.0,
+    "texto": "estan con los",
+    "zona": "centro"
+   },
+   {
+    "desde": 42.5,
+    "hasta": 42.5,
+    "texto": "suyos",
+    "zona": "centro"
+   },
+   {
+    "desde": 43.5,
+    "hasta": 45.0,
+    "texto": "brillan se entregan",
+    "zona": "centro"
+   },
+   {
+    "desde": 45.5,
+    "hasta": 45.5,
+    "texto": "y sorprenden",
+    "zona": "centro"
+   },
+   {
+    "desde": 46.5,
+    "hasta": 46.5,
+    "texto": "porque no se",
+    "zona": "centro"
+   },
+   {
+    "desde": 47.0,
+    "hasta": 47.5,
+    "texto": "trata de ser",
+    "zona": "centro"
+   },
+   {
+    "desde": 48.0,
+    "hasta": 48.0,
+    "texto": "timido",
+    "zona": "centro"
+   },
+   {
+    "desde": 48.5,
+    "hasta": 48.5,
+    "texto": "se trata de",
+    "zona": "centro"
+   },
+   {
+    "desde": 49.0,
+    "hasta": 49.5,
+    "texto": "tener un filtro",
+    "zona": "centro"
+   },
+   {
+    "desde": 50.0,
+    "hasta": 50.5,
+    "texto": "emocional muy fino",
+    "zona": "centro"
+   },
+   {
+    "desde": 51.5,
+    "hasta": 51.5,
+    "texto": "uno que no",
+    "zona": "centro"
+   },
+   {
+    "desde": 52.0,
+    "hasta": 52.5,
+    "texto": "deja entrar a",
+    "zona": "centro"
+   },
+   {
+    "desde": 53.0,
+    "hasta": 53.0,
+    "texto": "cualquiera",
+    "zona": "centro"
+   },
+   {
+    "desde": 54.0,
+    "hasta": 54.0,
+    "texto": "uno que protege",
+    "zona": "centro"
+   },
+   {
+    "desde": 54.5,
+    "hasta": 55.0,
+    "texto": "10 mas valioso",
+    "zona": "centro"
+   },
+   {
+    "desde": 55.5,
+    "hasta": 55.5,
+    "texto": "que tienen",
+    "zona": "centro"
+   },
+   {
+    "desde": 57.0,
+    "hasta": 57.5,
+    "texto": "su mundo interno",
+    "zona": "centro"
+   },
+   {
+    "desde": 58.5,
+    "hasta": 58.5,
+    "texto": "no todos lo",
+    "zona": "centro"
+   },
+   {
+    "desde": 59.0,
+    "hasta": 59.0,
+    "texto": "entienden",
+    "zona": "centro"
+   },
+   {
+    "desde": 60.0,
+    "hasta": 60.0,
+    "texto": "y por eso",
+    "zona": "centro"
+   },
+   {
+    "desde": 60.5,
+    "hasta": 61.0,
+    "texto": "los juzgan",
+    "zona": "centro"
+   },
+   {
+    "desde": 61.5,
+    "hasta": 62.0,
+    "texto": "los llaman frios",
+    "zona": "centro"
+   },
+   {
+    "desde": 62.5,
+    "hasta": 63.5,
+    "texto": "aburridos o dificiles",
+    "zona": "centro"
+   },
+   {
+    "desde": 64.0,
+    "hasta": 64.5,
+    "texto": "pero quienes logran",
+    "zona": "centro"
+   },
+   {
+    "desde": 65.0,
+    "hasta": 65.5,
+    "texto": "conocerlos bien",
+    "zona": "centro"
+   },
+   {
+    "desde": 66.5,
+    "hasta": 67.0,
+    "texto": "descubren a alguien",
+    "zona": "centro"
+   },
+   {
+    "desde": 67.5,
+    "hasta": 68.5,
+    "texto": "intenso sensible prof undo",
+    "zona": "centro"
+   },
+   {
+    "desde": 69.0,
+    "hasta": 69.0,
+    "texto": "intenso sensible profundo",
+    "zona": "centro"
+   },
+   {
+    "desde": 70.0,
+    "hasta": 71.0,
+    "texto": "y autentico si",
+    "zona": "centro"
+   },
+   {
+    "desde": 71.5,
+    "hasta": 72.0,
+    "texto": "tu también eres",
+    "zona": "centro"
+   },
+   {
+    "desde": 72.5,
+    "hasta": 72.5,
+    "texto": "asi",
+    "zona": "centro"
+   },
+   {
+    "desde": 73.0,
+    "hasta": 73.5,
+    "texto": "deja un presente",
+    "zona": "centro"
+   },
+   {
+    "desde": 74.0,
+    "hasta": 74.5,
+    "texto": "en los comentarios",
+    "zona": "centro"
+   },
+   {
+    "desde": 75.5,
+    "hasta": 76.0,
+    "texto": "porque estar callado",
+    "zona": "centro"
+   },
+   {
+    "desde": 76.5,
+    "hasta": 77.0,
+    "texto": "no significa estar",
+    "zona": "centro"
+   },
+   {
+    "desde": 77.5,
+    "hasta": 78.5,
+    "texto": "vacio a veces",
+    "zona": "centro"
+   },
+   {
+    "desde": 79.5,
+    "hasta": 79.5,
+    "texto": "es sefial de",
+    "zona": "centro"
+   },
+   {
+    "desde": 80.0,
+    "hasta": 80.0,
+    "texto": "es senial de",
+    "zona": "centro"
+   },
+   {
+    "desde": 80.5,
+    "hasta": 80.5,
+    "texto": "que hay demasiado",
+    "zona": "centro"
+   },
+   {
+    "desde": 81.0,
+    "hasta": 81.0,
+    "texto": "dentro.",
+    "zona": "centro"
+   }
+  ],
+  "primer_texto_s": 0.0,
+  "texto_gancho": "Sabias que las | personas que aparentan | ser serias",
+  "palabras_texto_gancho": 8,
+  "pct_tiempo_con_texto": 85,
+  "habla": {
+   "hay_voz": true,
+   "primera_palabra_s": 0.0,
+   "palabras": 208,
+   "palabras_por_seg": 2.57,
+   "palabras_por_seg_hablando": 3.1,
+   "palabras_primeros_3s": 9,
+   "frase_primeros_3s": "¿Sabías que las personas que aparentan ser serias, calladas"
+  },
+  "volumen": {
+   "integrado_lufs": -20.7,
+   "por_segundo": [
+    -50.4,
+    -21.2,
+    -20.7,
+    -23.4,
+    -19.4,
+    -20.4,
+    -21.4,
+    -14.8,
+    -17.2,
+    -19.8,
+    -21.1,
+    -20.6,
+    -22.0,
+    -20.1,
+    -21.2,
+    -22.4,
+    -21.5,
+    -21.4,
+    -22.9,
+    -20.1,
+    -21.5,
+    -19.6,
+    -21.5,
+    -22.2,
+    -21.7,
+    -22.6,
+    -23.8,
+    -23.1,
+    -22.1,
+    -22.8,
+    -23.9,
+    -20.7,
+    -23.6,
+    -19.9,
+    -15.8,
+    -17.6,
+    -19.6,
+    -22.4,
+    -22.2,
+    -24.2,
+    -23.8,
+    -22.8,
+    -22.9,
+    -24.1,
+    -22.2,
+    -23.0,
+    -23.3,
+    -20.6,
+    -23.7,
+    -23.1,
+    -25.2,
+    -24.3,
+    -21.2,
+    -23.9,
+    -21.3,
+    -23.3,
+    -24.6,
+    -21.3,
+    -16.6,
+    -16.8,
+    -18.6,
+    -21.0,
+    -21.4,
+    -23.5,
+    -22.1,
+    -21.3,
+    -22.5,
+    -22.3,
+    -23.6,
+    -23.1,
+    -25.2,
+    -25.0,
+    -19.8,
+    -20.1,
+    -21.9,
+    -24.0,
+    -21.8,
+    -23.8,
+    -23.7,
+    -22.9,
+    -21.9,
+    -22.3
+   ],
+   "silencios": []
+  }
+ },
+ "m": {
+  "vistas": 2000000,
+  "likes": 236400,
+  "coment": 4054,
+  "compart": 15300,
+  "guard": 52475
+ },
+ "audio": {
+  "url": "https://vm.tiktok.com/YG77wKy3Q/",
+  "idioma": "es",
+  "modelo": "small",
+  "texto": "¿Sabías que las personas que aparentan ser serias, calladas o tímidas? Muchas veces son todo lo contrario. No es que no sepan hablar o no tengan ganas de socializar. Lo que pasa es que no lo hacen con cualquiera. Su energía no está disponible para todo el mundo, porque su forma de conectar no es superficial. Necesitan sentir algo real. Y cuando lo sienten, cuando confían, se transforman por completo. Hablan sin parar, ríen fuerte, hacen bromas, se abren sin miedo. Pero si no sienten esa conexión, se guardan. No por orgullo, sino por protección. Son de esas personas que pueden pasar desapercibidas en un grupo grande, pero que cuando están con los suyos, brillan, se entregan y sorprenden. Porque no se trata de ser tímido, se trata de tener un filtro emocional muy fino. Uno que no deja entrar a cualquiera, uno que protege lo más valioso que tienen. Su mundo interno. No todos lo entienden y por eso los juzgan. Los llaman fríos, aburridos o difíciles, pero quienes logran conocerlos bien descubren a alguien intenso, sensible, profundo y auténtico. Si tú también eres así, deja un presente en los comentarios, porque estar callado no significa estar vacío. A veces es señal de que hay demasiado dentro.",
+  "segmentos": [
+   {
+    "inicio": 0.0,
+    "fin": 4.1,
+    "texto": "¿Sabías que las personas que aparentan ser serias, calladas o tímidas?"
+   },
+   {
+    "inicio": 4.6,
+    "fin": 6.4,
+    "texto": "Muchas veces son todo lo contrario."
+   },
+   {
+    "inicio": 6.8,
+    "fin": 9.9,
+    "texto": "No es que no sepan hablar o no tengan ganas de socializar."
+   },
+   {
+    "inicio": 10.4,
+    "fin": 12.3,
+    "texto": "Lo que pasa es que no lo hacen con cualquiera."
+   },
+   {
+    "inicio": 12.8,
+    "fin": 15.4,
+    "texto": "Su energía no está disponible para todo el mundo,"
+   },
+   {
+    "inicio": 15.7,
+    "fin": 18.2,
+    "texto": "porque su forma de conectar no es superficial."
+   },
+   {
+    "inicio": 18.9,
+    "fin": 20.3,
+    "texto": "Necesitan sentir algo real."
+   },
+   {
+    "inicio": 20.8,
+    "fin": 24.8,
+    "texto": "Y cuando lo sienten, cuando confían, se transforman por completo."
+   },
+   {
+    "inicio": 25.4,
+    "fin": 27.3,
+    "texto": "Hablan sin parar, ríen fuerte,"
+   },
+   {
+    "inicio": 27.3,
+    "fin": 30.3,
+    "texto": "hacen bromas, se abren sin miedo."
+   },
+   {
+    "inicio": 30.5,
+    "fin": 33.5,
+    "texto": "Pero si no sienten esa conexión, se guardan."
+   },
+   {
+    "inicio": 33.6,
+    "fin": 35.9,
+    "texto": "No por orgullo, sino por protección."
+   },
+   {
+    "inicio": 36.4,
+    "fin": 40.7,
+    "texto": "Son de esas personas que pueden pasar desapercibidas en un grupo grande,"
+   },
+   {
+    "inicio": 41.0,
+    "fin": 46.3,
+    "texto": "pero que cuando están con los suyos, brillan, se entregan y sorprenden."
+   },
+   {
+    "inicio": 46.5,
+    "fin": 51.1,
+    "texto": "Porque no se trata de ser tímido, se trata de tener un filtro emocional muy fino."
+   },
+   {
+    "inicio": 51.6,
+    "fin": 53.3,
+    "texto": "Uno que no deja entrar a cualquiera,"
+   },
+   {
+    "inicio": 53.9,
+    "fin": 56.0,
+    "texto": "uno que protege lo más valioso que tienen."
+   },
+   {
+    "inicio": 56.0,
+    "fin": 58.2,
+    "texto": "Su mundo interno."
+   },
+   {
+    "inicio": 58.4,
+    "fin": 61.1,
+    "texto": "No todos lo entienden y por eso los juzgan."
+   },
+   {
+    "inicio": 61.5,
+    "fin": 64.1,
+    "texto": "Los llaman fríos, aburridos o difíciles,"
+   },
+   {
+    "inicio": 64.4,
+    "fin": 65.9,
+    "texto": "pero quienes logran conocerlos bien"
+   },
+   {
+    "inicio": 65.9,
+    "fin": 71.1,
+    "texto": "descubren a alguien intenso, sensible, profundo y auténtico."
+   },
+   {
+    "inicio": 71.6,
+    "fin": 75.0,
+    "texto": "Si tú también eres así, deja un presente en los comentarios,"
+   },
+   {
+    "inicio": 75.7,
+    "fin": 78.2,
+    "texto": "porque estar callado no significa estar vacío."
+   },
+   {
+    "inicio": 78.5,
+    "fin": 81.2,
+    "texto": "A veces es señal de que hay demasiado dentro."
+   }
+  ],
+  "descripcion": "Detrás del silencio... hay una intensidad que pocos están listos para ver.  #datospsicologicos #psicologiahumana #filtroemocional  #emocionesreales  #fabulosamente ",
+  "musica": "sonido original – Fabulosamente"
+ }
+}

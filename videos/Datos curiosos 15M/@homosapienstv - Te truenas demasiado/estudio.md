@@ -5,13 +5,13 @@ Explicador 3D de 23 s de @homosapienstv sobre por qué truenan los dedos: burbuj
 - Formato: Explicador 3D / mito desmontado
 - Emoción: Curiosidad con alivio (se responde a la duda '¿es malo?')
 - Disparadores: curiosidad, identificación (yo lo hago), alivio, mito desmentido
-- Duración: 23.0 s
+- Duración: 23 s
 - Enlace: https://vm.tiktok.com/YG7YvMFVT/
 
 ## Medido (exacto)
 - Cortes: 1 (0.43 cada 10 s), primero a los 5.9 s, plano medio 11.5 s
-- Texto en pantalla: primero a los 0.0 s, 98% del vídeo; gancho: «SAPIE / Por que | truenan | AT / cuando | jalas? | Este | sonido»
-- Habla: primera palabra a los 0.0 s, 3.22 palabras/s; 3 primeros s: «¿Qué los dedos truenan cuando los jalas? Este sonido proviene»
+- Texto en pantalla: primero a los 0 s, 98% del vídeo; gancho: «SAPIE / Por que | truenan | AT / cuando | jalas? | Este | sonido»
+- Habla: primera palabra a los 0 s, 3.22 palabras/s; 3 primeros s: «¿Qué los dedos truenan cuando los jalas? Este sonido proviene»
 - Volumen: -24.2 LUFS, 0 silencios
 
 ## Gancho 0-2.1s · 6/10

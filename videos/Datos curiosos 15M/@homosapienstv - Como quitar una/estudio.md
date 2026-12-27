@@ -5,13 +5,13 @@ Explicador 3D de 22 s de @homosapienstv que enseña cómo sacar una grapa clavad
 - Formato: Tutorial / explicador 3D de primeros auxilios
 - Emoción: Grima (dolor imaginado) que se convierte en alivio práctico
 - Disparadores: grima, identificación (me ha pasado), utilidad práctica, curiosidad por ver dentro de la piel
-- Duración: 22.0 s
+- Duración: 22 s
 - Enlace: https://vm.tiktok.com/YG77wKfHj/
 
 ## Medido (exacto)
 - Cortes: 6 (2.73 cada 10 s), primero a los 2.67 s, plano medio 3.14 s
-- Texto en pantalla: primero a los 0.0 s, 100% del vídeo; gancho: «SA / como | SAP / quitar | SAPIE / una grapa | SAPIENS / ap | SAPIENS / opop | Bueno»
-- Habla: primera palabra a los 0.0 s, 3.58 palabras/s; 3 primeros s: «¿Cómo quitar una grapa de tu dedo? Bueno,»
+- Texto en pantalla: primero a los 0 s, 100% del vídeo; gancho: «SA / como | SAP / quitar | SAPIE / una grapa | SAPIENS / ap | SAPIENS / opop | Bueno»
+- Habla: primera palabra a los 0 s, 3.58 palabras/s; 3 primeros s: «¿Cómo quitar una grapa de tu dedo? Bueno,»
 - Volumen: -25.4 LUFS, 0 silencios
 
 ## Gancho 0-2.7s · 7/10

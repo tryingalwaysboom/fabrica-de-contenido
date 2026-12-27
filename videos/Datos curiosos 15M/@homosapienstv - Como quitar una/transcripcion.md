@@ -3,7 +3,7 @@ Música: drowning (slowed + reverb) – Vague003
 
 Descripción: Como quitar una grapa de tu dedo? #viral #terror #interesante 
 
-- **0.0s** ¿Cómo quitar una grapa de tu dedo?
+- **0s** ¿Cómo quitar una grapa de tu dedo?
 - **2.7s** Bueno, si te has grapado el dedo,
 - **4.4s** empieza utilizando un par de pinzas o alicates de punta fina.
 - **7.2s** Si la grapa sólo está incrustada en tu dedo,

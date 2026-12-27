@@ -5,13 +5,13 @@ Storytime 3D de 39 s de @homosapienstv sobre Tsutomu Yamaguchi, que sobrevivió 
 - Formato: Storytime histórico animado en 3D
 - Emoción: Asombro con compasión ('no puede ser, otra vez')
 - Disparadores: asombro, compasión, ironía dramática, incredulidad
-- Duración: 39.0 s
+- Duración: 39 s
 - Enlace: https://vm.tiktok.com/YG7YvM2e9/
 
 ## Medido (exacto)
 - Cortes: 6 (1.54 cada 10 s), primero a los 7.9 s, plano medio 5.57 s
-- Texto en pantalla: primero a los 0.0 s, 81% del vídeo; gancho: «En 1945 | Tsutomu | Yamaguchi»
-- Habla: primera palabra a los 0.0 s, 2.83 palabras/s; 3 primeros s: «En 1945, Tsutomu Yamaguchi se»
+- Texto en pantalla: primero a los 0 s, 81% del vídeo; gancho: «En 1945 | Tsutomu | Yamaguchi»
+- Habla: primera palabra a los 0 s, 2.83 palabras/s; 3 primeros s: «En 1945, Tsutomu Yamaguchi se»
 - Volumen: -22.7 LUFS, 0 silencios
 
 ## Gancho 0-5.2s · 7/10

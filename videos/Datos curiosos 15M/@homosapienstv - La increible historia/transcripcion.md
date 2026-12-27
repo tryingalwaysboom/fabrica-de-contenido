@@ -3,7 +3,7 @@ Música: original sound – homosapiens
 
 Descripción: La increible historia de Tsutomu Yamaguchi 🥹😳 #miedo #viral 
 
-- **0.0s** En 1945, Tsutomu Yamaguchi se encontraba en un viaje de trabajo en Hiroshima,
+- **0s** En 1945, Tsutomu Yamaguchi se encontraba en un viaje de trabajo en Hiroshima,
 - **5.6s** cuando de pronto, una devastadora explosión lo lanzó al suelo.
 - **9.1s** Había sido una bomba atómica.
 - **11.4s** Milagrosamente, Yamaguchi sobrevivió a pesar de que su cuerpo estaba lleno de quemaduras severas.

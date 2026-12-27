@@ -1,0 +1,859 @@
+{
+ "id": "vmy54zxjt9",
+ "url": "https://vm.tiktok.com/YG7YvMYAF/",
+ "tiktok_id": "7678159302384782600",
+ "titulo": "¿Como Hacen Para Cambiar el Color de tus Ojos? 😳 #sabiasque #homosapienstv #3D",
+ "cuenta": "@homosapienstv",
+ "duracion": 60.0,
+ "ancho": 1080,
+ "alto": 1920,
+ "frames": 200,
+ "paso": 0.3,
+ "hojas": [
+  {
+   "file": "hoja-01.jpg",
+   "desde": 0.0,
+   "hasta": 4.5
+  },
+  {
+   "file": "hoja-02.jpg",
+   "desde": 4.8,
+   "hasta": 9.3
+  },
+  {
+   "file": "hoja-03.jpg",
+   "desde": 9.6,
+   "hasta": 14.1
+  },
+  {
+   "file": "hoja-04.jpg",
+   "desde": 14.4,
+   "hasta": 18.9
+  },
+  {
+   "file": "hoja-05.jpg",
+   "desde": 19.2,
+   "hasta": 23.7
+  },
+  {
+   "file": "hoja-06.jpg",
+   "desde": 24.0,
+   "hasta": 28.5
+  },
+  {
+   "file": "hoja-07.jpg",
+   "desde": 28.8,
+   "hasta": 33.3
+  },
+  {
+   "file": "hoja-08.jpg",
+   "desde": 33.6,
+   "hasta": 38.1
+  },
+  {
+   "file": "hoja-09.jpg",
+   "desde": 38.4,
+   "hasta": 42.9
+  },
+  {
+   "file": "hoja-10.jpg",
+   "desde": 43.2,
+   "hasta": 47.7
+  },
+  {
+   "file": "hoja-11.jpg",
+   "desde": 48.0,
+   "hasta": 52.5
+  },
+  {
+   "file": "hoja-12.jpg",
+   "desde": 52.8,
+   "hasta": 57.3
+  },
+  {
+   "file": "hoja-13.jpg",
+   "desde": 57.6,
+   "hasta": 59.7
+  }
+ ],
+ "portada": "portada.jpg",
+ "medidas": {
+  "cortes": [
+   1.65,
+   4.39,
+   6.92,
+   7.89,
+   10.99,
+   14.31,
+   17.08,
+   19.54,
+   21.89,
+   24.09,
+   25.78,
+   26.84,
+   29.71,
+   32.1,
+   36.04,
+   39.57,
+   48.5,
+   50.38,
+   53.84
+  ],
+  "n_cortes": 19,
+  "primer_corte_s": 1.65,
+  "cortes_por_10s": 3.17,
+  "plano_medio_s": 3.0,
+  "plano_mas_largo_s": 8.93,
+  "texto_pantalla": [
+   {
+    "desde": 0.0,
+    "hasta": 0.0,
+    "texto": "Para / SAPIENS",
+    "zona": "abajo"
+   },
+   {
+    "desde": 0.5,
+    "hasta": 0.5,
+    "texto": "ellcolor / SAPIENS",
+    "zona": "abajo"
+   },
+   {
+    "desde": 1.0,
+    "hasta": 1.0,
+    "texto": "de tus ojos / SAPIENS",
+    "zona": "abajo"
+   },
+   {
+    "desde": 1.5,
+    "hasta": 1.5,
+    "texto": "el doctor / SAPIENS",
+    "zona": "abajo"
+   },
+   {
+    "desde": 2.0,
+    "hasta": 2.0,
+    "texto": "una gota / SAPIENS",
+    "zona": "abajo"
+   },
+   {
+    "desde": 2.5,
+    "hasta": 2.5,
+    "texto": "deanestesia / APIENS",
+    "zona": "abajo"
+   },
+   {
+    "desde": 3.0,
+    "hasta": 3.0,
+    "texto": "deanestesia / PIENS",
+    "zona": "abajo"
+   },
+   {
+    "desde": 3.5,
+    "hasta": 4.0,
+    "texto": "enelojo",
+    "zona": "abajo"
+   },
+   {
+    "desde": 4.5,
+    "hasta": 4.5,
+    "texto": "despues / SAPIENS",
+    "zona": "abajo"
+   },
+   {
+    "desde": 5.0,
+    "hasta": 5.0,
+    "texto": "una pequena / SAPIENS",
+    "zona": "abajo"
+   },
+   {
+    "desde": 5.5,
+    "hasta": 5.5,
+    "texto": "capa / SAPIENS",
+    "zona": "abajo"
+   },
+   {
+    "desde": 6.0,
+    "hasta": 6.0,
+    "texto": "de la cornea / SAPIENS",
+    "zona": "abajo"
+   },
+   {
+    "desde": 6.5,
+    "hasta": 6.5,
+    "texto": "usando / SAPIENS",
+    "zona": "abajo"
+   },
+   {
+    "desde": 7.0,
+    "hasta": 7.5,
+    "texto": "un laser / SAPIENS",
+    "zona": "abajo"
+   },
+   {
+    "desde": 8.0,
+    "hasta": 8.0,
+    "texto": "Luego / SAPIENS",
+    "zona": "abajo"
+   },
+   {
+    "desde": 8.5,
+    "hasta": 8.5,
+    "texto": "un tunel / SAPIENS",
+    "zona": "abajo"
+   },
+   {
+    "desde": 9.0,
+    "hasta": 9.0,
+    "texto": "circular / SAPIENS",
+    "zona": "abajo"
+   },
+   {
+    "desde": 9.5,
+    "hasta": 9.5,
+    "texto": "alrededor / SAPIENS",
+    "zona": "abajo"
+   },
+   {
+    "desde": 10.0,
+    "hasta": 10.5,
+    "texto": "de la pupila / SAPIENS",
+    "zona": "abajo"
+   },
+   {
+    "desde": 11.0,
+    "hasta": 11.5,
+    "texto": "Cuidadosamente / SAPIENS",
+    "zona": "abajo"
+   },
+   {
+    "desde": 12.0,
+    "hasta": 12.0,
+    "texto": "un pigmento / SAPIENS",
+    "zona": "abajo"
+   },
+   {
+    "desde": 12.5,
+    "hasta": 12.5,
+    "texto": "un pigmento / PIENS",
+    "zona": "abajo"
+   },
+   {
+    "desde": 13.0,
+    "hasta": 13.0,
+    "texto": "que la / IENS",
+    "zona": "abajo"
+   },
+   {
+    "desde": 13.5,
+    "hasta": 13.5,
+    "texto": "elija / IENS",
+    "zona": "abajo"
+   },
+   {
+    "desde": 14.0,
+    "hasta": 14.0,
+    "texto": "elija / PIENS",
+    "zona": "abajo"
+   },
+   {
+    "desde": 14.5,
+    "hasta": 14.5,
+    "texto": "14 / Ese pigmento / SAPIENS",
+    "zona": "centro"
+   },
+   {
+    "desde": 15.0,
+    "hasta": 15.0,
+    "texto": "14 / queda / SAPIENS",
+    "zona": "centro"
+   },
+   {
+    "desde": 15.5,
+    "hasta": 15.5,
+    "texto": "dentro / SAPIENS",
+    "zona": "abajo"
+   },
+   {
+    "desde": 16.0,
+    "hasta": 16.0,
+    "texto": "de la cornea / SAPIENS",
+    "zona": "abajo"
+   },
+   {
+    "desde": 16.5,
+    "hasta": 16.5,
+    "texto": "yhace / SAPIENS",
+    "zona": "abajo"
+   },
+   {
+    "desde": 17.0,
+    "hasta": 17.0,
+    "texto": "que elojo / SAPIENS",
+    "zona": "abajo"
+   },
+   {
+    "desde": 17.5,
+    "hasta": 17.5,
+    "texto": "de otro / SAPIENS",
+    "zona": "abajo"
+   },
+   {
+    "desde": 18.0,
+    "hasta": 18.0,
+    "texto": "color / SAPIENS",
+    "zona": "abajo"
+   },
+   {
+    "desde": 18.5,
+    "hasta": 19.0,
+    "texto": "alinstante / SAPIENS",
+    "zona": "abajo"
+   },
+   {
+    "desde": 19.5,
+    "hasta": 19.5,
+    "texto": "Pero / SAPIENS",
+    "zona": "abajo"
+   },
+   {
+    "desde": 20.0,
+    "hasta": 20.0,
+    "texto": "suene / SAPIENS",
+    "zona": "abajo"
+   },
+   {
+    "desde": 20.5,
+    "hasta": 20.5,
+    "texto": "simple / SAPIENS",
+    "zona": "abajo"
+   },
+   {
+    "desde": 21.0,
+    "hasta": 21.5,
+    "texto": "riesgoso / SAPIENS",
+    "zona": "abajo"
+   },
+   {
+    "desde": 22.0,
+    "hasta": 22.0,
+    "texto": "yprovocar / SAPIENS",
+    "zona": "abajo"
+   },
+   {
+    "desde": 22.5,
+    "hasta": 22.5,
+    "texto": "permanente / SAPIENS",
+    "zona": "abajo"
+   },
+   {
+    "desde": 23.0,
+    "hasta": 23.5,
+    "texto": "en la cornea / SAPIENS",
+    "zona": "abajo"
+   },
+   {
+    "desde": 24.0,
+    "hasta": 24.5,
+    "texto": "Algo similar / SAPIENS",
+    "zona": "abajo"
+   },
+   {
+    "desde": 25.0,
+    "hasta": 25.0,
+    "texto": "con la cirugia / SAPIENS",
+    "zona": "abajo"
+   },
+   {
+    "desde": 25.5,
+    "hasta": 25.5,
+    "texto": "de cambio / SAPIENS",
+    "zona": "abajo"
+   },
+   {
+    "desde": 26.0,
+    "hasta": 26.0,
+    "texto": "devoz / SAPIENS",
+    "zona": "abajo"
+   },
+   {
+    "desde": 26.5,
+    "hasta": 26.5,
+    "texto": "de voz / SAPIENS",
+    "zona": "abajo"
+   },
+   {
+    "desde": 27.0,
+    "hasta": 27.0,
+    "texto": "El doctor / SAPIEN",
+    "zona": "abajo"
+   },
+   {
+    "desde": 27.5,
+    "hasta": 27.5,
+    "texto": "introduce / SAPIEN",
+    "zona": "abajo"
+   },
+   {
+    "desde": 28.0,
+    "hasta": 28.0,
+    "texto": "un tubo / SAPIE",
+    "zona": "abajo"
+   },
+   {
+    "desde": 28.5,
+    "hasta": 28.5,
+    "texto": "rigido / SAPIEN",
+    "zona": "abajo"
+   },
+   {
+    "desde": 29.0,
+    "hasta": 29.0,
+    "texto": "llamado / SAPIENS",
+    "zona": "abajo"
+   },
+   {
+    "desde": 29.5,
+    "hasta": 30.5,
+    "texto": "laringoscopio / SAPIENS",
+    "zona": "abajo"
+   },
+   {
+    "desde": 31.0,
+    "hasta": 31.0,
+    "texto": "hasta tener / SAPIENS",
+    "zona": "abajo"
+   },
+   {
+    "desde": 31.5,
+    "hasta": 31.5,
+    "texto": "acceso / SAPIENS",
+    "zona": "abajo"
+   },
+   {
+    "desde": 32.0,
+    "hasta": 32.0,
+    "texto": "a las cuerdas / SAPIENS",
+    "zona": "abajo"
+   },
+   {
+    "desde": 32.5,
+    "hasta": 32.5,
+    "texto": "vocales / SAPIENS",
+    "zona": "abajo"
+   },
+   {
+    "desde": 33.0,
+    "hasta": 33.0,
+    "texto": "Despues / SAPIENS",
+    "zona": "abajo"
+   },
+   {
+    "desde": 33.5,
+    "hasta": 33.5,
+    "texto": "utilizando / SAPIENS",
+    "zona": "abajo"
+   },
+   {
+    "desde": 34.0,
+    "hasta": 34.0,
+    "texto": "instrumentos / SAPIENS",
+    "zona": "abajo"
+   },
+   {
+    "desde": 34.5,
+    "hasta": 34.5,
+    "texto": "quirurgicos / SAPIENS",
+    "zona": "abajo"
+   },
+   {
+    "desde": 35.0,
+    "hasta": 35.5,
+    "texto": "muy pequenos / SAPIENS",
+    "zona": "abajo"
+   },
+   {
+    "desde": 36.0,
+    "hasta": 36.0,
+    "texto": "modifica / SAPIENS",
+    "zona": "abajo"
+   },
+   {
+    "desde": 36.5,
+    "hasta": 36.5,
+    "texto": "fisicamente / ADII",
+    "zona": "abajo"
+   },
+   {
+    "desde": 37.0,
+    "hasta": 37.0,
+    "texto": "lascuerdas / SAPIENS",
+    "zona": "abajo"
+   },
+   {
+    "desde": 37.5,
+    "hasta": 37.5,
+    "texto": "las cuerdas / SAPIENS",
+    "zona": "abajo"
+   },
+   {
+    "desde": 38.0,
+    "hasta": 38.0,
+    "texto": "para cambiar / SAPIENS",
+    "zona": "abajo"
+   },
+   {
+    "desde": 38.5,
+    "hasta": 38.5,
+    "texto": "comovibran / SAPIENS",
+    "zona": "abajo"
+   },
+   {
+    "desde": 39.0,
+    "hasta": 39.0,
+    "texto": "como vibran / SAPIENS",
+    "zona": "abajo"
+   },
+   {
+    "desde": 39.5,
+    "hasta": 39.5,
+    "texto": "Para hacer / SAPIENS",
+    "zona": "abajo"
+   },
+   {
+    "desde": 40.0,
+    "hasta": 40.5,
+    "texto": "mas aguda / SAPIENS",
+    "zona": "abajo"
+   },
+   {
+    "desde": 41.0,
+    "hasta": 41.0,
+    "texto": "porejemplo / 'SAPIENS",
+    "zona": "abajo"
+   },
+   {
+    "desde": 41.5,
+    "hasta": 41.5,
+    "texto": "puede unir / ·SAPIENS",
+    "zona": "abajo"
+   },
+   {
+    "desde": 42.0,
+    "hasta": 42.0,
+    "texto": "con puntos / ·SAPIENS",
+    "zona": "abajo"
+   },
+   {
+    "desde": 42.5,
+    "hasta": 42.5,
+    "texto": "una parte / ·SAPIENS",
+    "zona": "abajo"
+   },
+   {
+    "desde": 43.0,
+    "hasta": 43.0,
+    "texto": "de ambas / ·SAPIENS",
+    "zona": "abajo"
+   },
+   {
+    "desde": 43.5,
+    "hasta": 43.5,
+    "texto": "cuerdas / ·SAPIENS",
+    "zona": "abajo"
+   },
+   {
+    "desde": 44.0,
+    "hasta": 44.0,
+    "texto": "haciendoque / SAPIENS",
+    "zona": "abajo"
+   },
+   {
+    "desde": 44.5,
+    "hasta": 44.5,
+    "texto": "la seccion / SAPIENS",
+    "zona": "abajo"
+   },
+   {
+    "desde": 45.0,
+    "hasta": 45.0,
+    "texto": "quepuede / APIEN",
+    "zona": "abajo"
+   },
+   {
+    "desde": 45.5,
+    "hasta": 45.5,
+    "texto": "vibrar sea / APIENS",
+    "zona": "abajo"
+   },
+   {
+    "desde": 46.0,
+    "hasta": 46.5,
+    "texto": "mas corta / SAPIENS",
+    "zona": "abajo"
+   },
+   {
+    "desde": 47.0,
+    "hasta": 47.0,
+    "texto": "yproduzca / APIENS",
+    "zona": "abajo"
+   },
+   {
+    "desde": 47.5,
+    "hasta": 47.5,
+    "texto": "mas alto / PIEN",
+    "zona": "abajo"
+   },
+   {
+    "desde": 48.0,
+    "hasta": 48.0,
+    "texto": "mas alto / APIENS",
+    "zona": "abajo"
+   },
+   {
+    "desde": 48.5,
+    "hasta": 48.5,
+    "texto": "Despues",
+    "zona": "abajo"
+   },
+   {
+    "desde": 49.0,
+    "hasta": 49.5,
+    "texto": "cicatrizar",
+    "zona": "abajo"
+   },
+   {
+    "desde": 50.0,
+    "hasta": 50.0,
+    "texto": "ynormalmente",
+    "zona": "abajo"
+   },
+   {
+    "desde": 50.5,
+    "hasta": 50.5,
+    "texto": "se necesita / SAPIENS",
+    "zona": "abajo"
+   },
+   {
+    "desde": 51.0,
+    "hasta": 51.0,
+    "texto": "terapia / SAPIENS",
+    "zona": "abajo"
+   },
+   {
+    "desde": 51.5,
+    "hasta": 51.5,
+    "texto": "devoz / SAPIENS",
+    "zona": "abajo"
+   },
+   {
+    "desde": 52.0,
+    "hasta": 52.0,
+    "texto": "al fnalizar / SAPIENS",
+    "zona": "abajo"
+   },
+   {
+    "desde": 52.5,
+    "hasta": 52.5,
+    "texto": "al finalizar / SAPIENS",
+    "zona": "abajo"
+   },
+   {
+    "desde": 53.0,
+    "hasta": 53.5,
+    "texto": "elpaciente / SAPIENS",
+    "zona": "abajo"
+   },
+   {
+    "desde": 54.0,
+    "hasta": 54.0,
+    "texto": "aprenda / SAPIENS",
+    "zona": "abajo"
+   },
+   {
+    "desde": 54.5,
+    "hasta": 54.5,
+    "texto": "a usar / SAPIENS",
+    "zona": "abajo"
+   },
+   {
+    "desde": 55.0,
+    "hasta": 55.5,
+    "texto": "VOZ / SAPIENS",
+    "zona": "abajo"
+   },
+   {
+    "desde": 56.0,
+    "hasta": 59.5,
+    "texto": "SAPIENS",
+    "zona": "abajo"
+   }
+  ],
+  "primer_texto_s": 0.0,
+  "texto_gancho": "Para / SAPIENS | ellcolor / SAPIENS | de tus ojos / SAPIENS | el doctor / SAPIENS | una gota / SAPIENS | deanestesia / APIENS",
+  "palabras_texto_gancho": 16,
+  "pct_tiempo_con_texto": 100,
+  "habla": {
+   "hay_voz": true,
+   "primera_palabra_s": 0.0,
+   "palabras": 179,
+   "palabras_por_seg": 2.98,
+   "palabras_por_seg_hablando": 3.61,
+   "palabras_primeros_3s": 14,
+   "frase_primeros_3s": "Para cambiar el color de tus ojos, el doctor coloca una gota de anestesia"
+  },
+  "volumen": {
+   "integrado_lufs": -16.9,
+   "por_segundo": [
+    -47.5,
+    -16.2,
+    -16.6,
+    -16.5,
+    -18.3,
+    -18.7,
+    -17.6,
+    -16.4,
+    -16.9,
+    -15.9,
+    -17.6,
+    -17.2,
+    -16.8,
+    -17.1,
+    -18.2,
+    -17.4,
+    -16.8,
+    -17.6,
+    -17.2,
+    -18.4,
+    -17.0,
+    -16.5,
+    -17.9,
+    -17.9,
+    -17.1,
+    -17.5,
+    -17.8,
+    -16.9,
+    -17.4,
+    -16.4,
+    -16.4,
+    -16.6,
+    -16.3,
+    -16.9,
+    -16.5,
+    -17.3,
+    -16.8,
+    -16.2,
+    -16.7,
+    -17.3,
+    -16.2,
+    -17.3,
+    -18.0,
+    -17.4,
+    -16.7,
+    -16.3,
+    -17.3,
+    -16.5,
+    -17.4,
+    -15.5,
+    -16.0,
+    -16.9,
+    -17.3,
+    -17.8,
+    -16.7,
+    -18.7,
+    -20.0,
+    -17.6,
+    -17.2,
+    -22.9,
+    -32.4
+   ],
+   "silencios": []
+  }
+ },
+ "m": {
+  "vistas": 12700000,
+  "likes": 1100000,
+  "coment": 5077,
+  "compart": 53900,
+  "guard": 81403
+ },
+ "audio": {
+  "url": "https://vm.tiktok.com/YG7YvMYAF/",
+  "idioma": "es",
+  "modelo": "small",
+  "texto": "Para cambiar el color de tus ojos, el doctor coloca una gota de anestesia en el ojo. Después corta una pequeña capa dentro de la cornea usando un láser. Luego, crea un túnel circular alrededor de la pupila. Cuidadosamente, introduce un pigmento del color que la persona elija. Ese pigmento queda atrapado dentro de la cornea y hace que el ojo parezca de otro color casi al instante. Pero, aunque suene simple, puede ser riesgoso y provocar daño permanente en la cornea. Algo similar pasa con la cirugía de cambio de voz. El doctor introduce por la boca un tubo rígido llamado laringoscopio hasta tener acceso a las cuerdas vocales. Después, utilizando instrumentos quirúrgicos muy pequeños, modifica físicamente las cuerdas para cambiar cómo vibran. Para hacer la voz más aguda, por ejemplo, puede unir con puntos una parte de ambas cuerdas, haciendo que la sección que puede vibrar se amas corta y produzca un sonido más alto. Después, deben cicatrizar y normalmente se necesita terapia de voz. Al finalizar, para que el paciente aprenda a usar su nueva voz.",
+  "segmentos": [
+   {
+    "inicio": 0.0,
+    "fin": 4.2,
+    "texto": "Para cambiar el color de tus ojos, el doctor coloca una gota de anestesia en el ojo."
+   },
+   {
+    "inicio": 4.4,
+    "fin": 7.7,
+    "texto": "Después corta una pequeña capa dentro de la cornea usando un láser."
+   },
+   {
+    "inicio": 8.0,
+    "fin": 10.7,
+    "texto": "Luego, crea un túnel circular alrededor de la pupila."
+   },
+   {
+    "inicio": 11.2,
+    "fin": 14.0,
+    "texto": "Cuidadosamente, introduce un pigmento del color que la persona elija."
+   },
+   {
+    "inicio": 14.4,
+    "fin": 19.1,
+    "texto": "Ese pigmento queda atrapado dentro de la cornea y hace que el ojo parezca de otro color casi al instante."
+   },
+   {
+    "inicio": 19.5,
+    "fin": 23.8,
+    "texto": "Pero, aunque suene simple, puede ser riesgoso y provocar daño permanente en la cornea."
+   },
+   {
+    "inicio": 24.2,
+    "fin": 26.5,
+    "texto": "Algo similar pasa con la cirugía de cambio de voz."
+   },
+   {
+    "inicio": 26.5,
+    "fin": 30.9,
+    "texto": "El doctor introduce por la boca un tubo rígido llamado laringoscopio"
+   },
+   {
+    "inicio": 30.9,
+    "fin": 32.9,
+    "texto": "hasta tener acceso a las cuerdas vocales."
+   },
+   {
+    "inicio": 33.2,
+    "fin": 39.3,
+    "texto": "Después, utilizando instrumentos quirúrgicos muy pequeños, modifica físicamente las cuerdas para cambiar cómo vibran."
+   },
+   {
+    "inicio": 39.6,
+    "fin": 43.8,
+    "texto": "Para hacer la voz más aguda, por ejemplo, puede unir con puntos una parte de ambas cuerdas,"
+   },
+   {
+    "inicio": 44.0,
+    "fin": 48.2,
+    "texto": "haciendo que la sección que puede vibrar se amas corta y produzca un sonido más alto."
+   },
+   {
+    "inicio": 48.8,
+    "fin": 51.8,
+    "texto": "Después, deben cicatrizar y normalmente se necesita terapia de voz."
+   },
+   {
+    "inicio": 52.1,
+    "fin": 55.4,
+    "texto": "Al finalizar, para que el paciente aprenda a usar su nueva voz."
+   }
+  ],
+  "descripcion": "¿Como Hacen Para Cambiar el Color de tus Ojos? 😳 #sabiasque #homosapienstv #3D ",
+  "musica": "original sound – homosapiens"
+ }
+}

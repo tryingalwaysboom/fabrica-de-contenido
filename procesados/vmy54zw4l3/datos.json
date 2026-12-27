@@ -1,0 +1,929 @@
+{
+ "id": "vmy54zw4l3",
+ "url": "https://vm.tiktok.com/YG77wKPQU/",
+ "tiktok_id": "7711926409438022933",
+ "titulo": "¿Como se quitan las cicatrices? 😳 #sabiasque #homosapienstv",
+ "cuenta": "@homosapienstv",
+ "duracion": 64.0,
+ "ancho": 1080,
+ "alto": 1920,
+ "frames": 214,
+ "paso": 0.3,
+ "hojas": [
+  {
+   "file": "hoja-01.jpg",
+   "desde": 0.0,
+   "hasta": 4.5
+  },
+  {
+   "file": "hoja-02.jpg",
+   "desde": 4.8,
+   "hasta": 9.3
+  },
+  {
+   "file": "hoja-03.jpg",
+   "desde": 9.6,
+   "hasta": 14.1
+  },
+  {
+   "file": "hoja-04.jpg",
+   "desde": 14.4,
+   "hasta": 18.9
+  },
+  {
+   "file": "hoja-05.jpg",
+   "desde": 19.2,
+   "hasta": 23.7
+  },
+  {
+   "file": "hoja-06.jpg",
+   "desde": 24.0,
+   "hasta": 28.5
+  },
+  {
+   "file": "hoja-07.jpg",
+   "desde": 28.8,
+   "hasta": 33.3
+  },
+  {
+   "file": "hoja-08.jpg",
+   "desde": 33.6,
+   "hasta": 38.1
+  },
+  {
+   "file": "hoja-09.jpg",
+   "desde": 38.4,
+   "hasta": 42.9
+  },
+  {
+   "file": "hoja-10.jpg",
+   "desde": 43.2,
+   "hasta": 47.7
+  },
+  {
+   "file": "hoja-11.jpg",
+   "desde": 48.0,
+   "hasta": 52.5
+  },
+  {
+   "file": "hoja-12.jpg",
+   "desde": 52.8,
+   "hasta": 57.3
+  },
+  {
+   "file": "hoja-13.jpg",
+   "desde": 57.6,
+   "hasta": 62.1
+  },
+  {
+   "file": "hoja-14.jpg",
+   "desde": 62.4,
+   "hasta": 63.9
+  }
+ ],
+ "portada": "portada.jpg",
+ "medidas": {
+  "cortes": [
+   17.87,
+   18.2,
+   19.37,
+   42.97,
+   45.07
+  ],
+  "n_cortes": 5,
+  "primer_corte_s": 17.87,
+  "cortes_por_10s": 0.78,
+  "plano_medio_s": 10.67,
+  "plano_mas_largo_s": 23.6,
+  "texto_pantalla": [
+   {
+    "desde": 0.0,
+    "hasta": 0.0,
+    "texto": "como / SAPIENS",
+    "zona": "abajo"
+   },
+   {
+    "desde": 0.5,
+    "hasta": 0.5,
+    "texto": "una / SAPIENS",
+    "zona": "abajo"
+   },
+   {
+    "desde": 1.0,
+    "hasta": 1.0,
+    "texto": "cicatriz / SAPIENS",
+    "zona": "abajo"
+   },
+   {
+    "desde": 1.5,
+    "hasta": 1.5,
+    "texto": "elevada / SAPIENS",
+    "zona": "abajo"
+   },
+   {
+    "desde": 2.0,
+    "hasta": 2.5,
+    "texto": "SAPIENS",
+    "zona": "abajo"
+   },
+   {
+    "desde": 3.0,
+    "hasta": 3.0,
+    "texto": "un queloide / SAPIENS",
+    "zona": "abajo"
+   },
+   {
+    "desde": 3.5,
+    "hasta": 3.5,
+    "texto": "aparece / SAPIENS",
+    "zona": "abajo"
+   },
+   {
+    "desde": 4.0,
+    "hasta": 4.0,
+    "texto": "cuando / SAPIENS",
+    "zona": "abajo"
+   },
+   {
+    "desde": 4.5,
+    "hasta": 4.5,
+    "texto": "despues / SAPIENS",
+    "zona": "abajo"
+   },
+   {
+    "desde": 5.0,
+    "hasta": 5.0,
+    "texto": "herida / SAPIENS",
+    "zona": "abajo"
+   },
+   {
+    "desde": 5.5,
+    "hasta": 5.5,
+    "texto": "tucuerpo / SAPIENS",
+    "zona": "abajo"
+   },
+   {
+    "desde": 6.0,
+    "hasta": 6.0,
+    "texto": "produce / SAPIENS",
+    "zona": "abajo"
+   },
+   {
+    "desde": 6.5,
+    "hasta": 6.5,
+    "texto": "demasiado / SAPIENS",
+    "zona": "abajo"
+   },
+   {
+    "desde": 7.0,
+    "hasta": 7.5,
+    "texto": "colageno / SAPIENS",
+    "zona": "abajo"
+   },
+   {
+    "desde": 8.0,
+    "hasta": 8.0,
+    "texto": "ylacicatriz / SAPIENS",
+    "zona": "abajo"
+   },
+   {
+    "desde": 8.5,
+    "hasta": 8.5,
+    "texto": "sigue / SAPIENS",
+    "zona": "abajo"
+   },
+   {
+    "desde": 9.0,
+    "hasta": 9.0,
+    "texto": "creciendo / SAPIENS",
+    "zona": "abajo"
+   },
+   {
+    "desde": 9.5,
+    "hasta": 9.5,
+    "texto": "porencima / SAPIENS",
+    "zona": "abajo"
+   },
+   {
+    "desde": 10.0,
+    "hasta": 10.0,
+    "texto": "SAPIENS",
+    "zona": "abajo"
+   },
+   {
+    "desde": 10.5,
+    "hasta": 10.5,
+    "texto": "para / SAPIENS",
+    "zona": "abajo"
+   },
+   {
+    "desde": 11.0,
+    "hasta": 11.0,
+    "texto": "reducirlo / SAPIENS",
+    "zona": "abajo"
+   },
+   {
+    "desde": 11.5,
+    "hasta": 11.5,
+    "texto": "muchas / SAPIENS",
+    "zona": "abajo"
+   },
+   {
+    "desde": 12.0,
+    "hasta": 12.0,
+    "texto": "empiezan / SAPIENS",
+    "zona": "abajo"
+   },
+   {
+    "desde": 12.5,
+    "hasta": 12.5,
+    "texto": "inyectando / SAPIENS",
+    "zona": "abajo"
+   },
+   {
+    "desde": 13.0,
+    "hasta": 13.5,
+    "texto": "corticoides / SAPIENS",
+    "zona": "abajo"
+   },
+   {
+    "desde": 14.0,
+    "hasta": 14.5,
+    "texto": "directamente / SAPIENS",
+    "zona": "abajo"
+   },
+   {
+    "desde": 15.0,
+    "hasta": 15.0,
+    "texto": "dela / SAPIENS",
+    "zona": "abajo"
+   },
+   {
+    "desde": 15.5,
+    "hasta": 15.5,
+    "texto": "cicatriz / SAPIENS",
+    "zona": "abajo"
+   },
+   {
+    "desde": 16.0,
+    "hasta": 16.0,
+    "texto": "Estos / APIENS",
+    "zona": "abajo"
+   },
+   {
+    "desde": 16.5,
+    "hasta": 16.5,
+    "texto": "medicamentos / APIENS",
+    "zona": "abajo"
+   },
+   {
+    "desde": 17.0,
+    "hasta": 17.0,
+    "texto": "frenan",
+    "zona": "abajo"
+   },
+   {
+    "desde": 17.5,
+    "hasta": 17.5,
+    "texto": "parte / SAPIENS",
+    "zona": "abajo"
+   },
+   {
+    "desde": 18.0,
+    "hasta": 18.0,
+    "texto": "produccion",
+    "zona": "abajo"
+   },
+   {
+    "desde": 18.5,
+    "hasta": 18.5,
+    "texto": "de colageno / SAPIENS",
+    "zona": "abajo"
+   },
+   {
+    "desde": 19.0,
+    "hasta": 19.0,
+    "texto": "de colageno",
+    "zona": "abajo"
+   },
+   {
+    "desde": 19.5,
+    "hasta": 19.5,
+    "texto": "yconvarias / SAPIENS",
+    "zona": "abajo"
+   },
+   {
+    "desde": 20.0,
+    "hasta": 20.0,
+    "texto": "jmmml / sesiones / SAPIENS",
+    "zona": "centro"
+   },
+   {
+    "desde": 20.5,
+    "hasta": 20.5,
+    "texto": "mmml / sesiones / SAPIENS",
+    "zona": "centro"
+   },
+   {
+    "desde": 21.0,
+    "hasta": 21.0,
+    "texto": "hacer que",
+    "zona": "abajo"
+   },
+   {
+    "desde": 21.5,
+    "hasta": 21.5,
+    "texto": "sevuelva / SAPIENS",
+    "zona": "abajo"
+   },
+   {
+    "desde": 22.0,
+    "hasta": 22.0,
+    "texto": "masplana / SAPIENS",
+    "zona": "abajo"
+   },
+   {
+    "desde": 22.5,
+    "hasta": 22.5,
+    "texto": "ymenos / SAPIENS",
+    "zona": "abajo"
+   },
+   {
+    "desde": 23.0,
+    "hasta": 23.5,
+    "texto": "dura / SAPIENS",
+    "zona": "abajo"
+   },
+   {
+    "desde": 24.0,
+    "hasta": 24.0,
+    "texto": "sitodavia / SAPIENS",
+    "zona": "abajo"
+   },
+   {
+    "desde": 24.5,
+    "hasta": 24.5,
+    "texto": "sobresale / SAPIENS",
+    "zona": "abajo"
+   },
+   {
+    "desde": 25.0,
+    "hasta": 25.0,
+    "texto": "demasiado / SAPIENS",
+    "zona": "abajo"
+   },
+   {
+    "desde": 25.5,
+    "hasta": 25.5,
+    "texto": "tambien / SAPIENS",
+    "zona": "abajo"
+   },
+   {
+    "desde": 26.0,
+    "hasta": 26.0,
+    "texto": "pueden / SAPIENS",
+    "zona": "abajo"
+   },
+   {
+    "desde": 26.5,
+    "hasta": 26.5,
+    "texto": "laser / SAPIENS",
+    "zona": "abajo"
+   },
+   {
+    "desde": 27.0,
+    "hasta": 27.0,
+    "texto": "para / SAPIENS",
+    "zona": "abajo"
+   },
+   {
+    "desde": 27.5,
+    "hasta": 27.5,
+    "texto": "reducir / SAPIENS",
+    "zona": "abajo"
+   },
+   {
+    "desde": 28.0,
+    "hasta": 28.5,
+    "texto": "ellenrojecimiento / SAPIENS",
+    "zona": "abajo"
+   },
+   {
+    "desde": 29.0,
+    "hasta": 29.0,
+    "texto": "ymejorar / SAPIENS",
+    "zona": "abajo"
+   },
+   {
+    "desde": 29.5,
+    "hasta": 29.5,
+    "texto": "sutextura / SAPIENS",
+    "zona": "abajo"
+   },
+   {
+    "desde": 30.0,
+    "hasta": 30.0,
+    "texto": "en casos / SAPIENS",
+    "zona": "abajo"
+   },
+   {
+    "desde": 30.5,
+    "hasta": 31.0,
+    "texto": "grandes / SAPIENS",
+    "zona": "abajo"
+   },
+   {
+    "desde": 31.5,
+    "hasta": 31.5,
+    "texto": "ellmedico / SAPIENS",
+    "zona": "abajo"
+   },
+   {
+    "desde": 32.0,
+    "hasta": 32.0,
+    "texto": "cortar / SAPIENS",
+    "zona": "abajo"
+   },
+   {
+    "desde": 32.5,
+    "hasta": 32.5,
+    "texto": "elqueloide / SAPIENS",
+    "zona": "abajo"
+   },
+   {
+    "desde": 33.0,
+    "hasta": 33.0,
+    "texto": "con bistur? / SAPIENS",
+    "zona": "abajo"
+   },
+   {
+    "desde": 33.5,
+    "hasta": 33.5,
+    "texto": "yvolver / SAPIENS",
+    "zona": "abajo"
+   },
+   {
+    "desde": 34.0,
+    "hasta": 34.0,
+    "texto": "a cerrar / SAPIENS",
+    "zona": "abajo"
+   },
+   {
+    "desde": 34.5,
+    "hasta": 34.5,
+    "texto": "SAPIENS",
+    "zona": "abajo"
+   },
+   {
+    "desde": 35.0,
+    "hasta": 35.5,
+    "texto": "con puntos / SAPIENS",
+    "zona": "abajo"
+   },
+   {
+    "desde": 36.0,
+    "hasta": 36.0,
+    "texto": "Inbe / SAPIENS",
+    "zona": "abajo"
+   },
+   {
+    "desde": 36.5,
+    "hasta": 37.0,
+    "texto": "elproblema / SAPIENS",
+    "zona": "abajo"
+   },
+   {
+    "desde": 37.5,
+    "hasta": 37.5,
+    "texto": "quitarlo / SAPIENS",
+    "zona": "abajo"
+   },
+   {
+    "desde": 38.0,
+    "hasta": 38.5,
+    "texto": "no significa / SAPIENS",
+    "zona": "abajo"
+   },
+   {
+    "desde": 39.0,
+    "hasta": 39.0,
+    "texto": "desaparezca / SAPIENS",
+    "zona": "abajo"
+   },
+   {
+    "desde": 39.5,
+    "hasta": 39.5,
+    "texto": "para / SAPIENS",
+    "zona": "abajo"
+   },
+   {
+    "desde": 40.0,
+    "hasta": 40.0,
+    "texto": "siempre / SAPIENS",
+    "zona": "abajo"
+   },
+   {
+    "desde": 40.5,
+    "hasta": 40.5,
+    "texto": "sisolo / SAPIENS",
+    "zona": "abajo"
+   },
+   {
+    "desde": 41.0,
+    "hasta": 41.5,
+    "texto": "lo cortan / SAPIENS",
+    "zona": "abajo"
+   },
+   {
+    "desde": 42.0,
+    "hasta": 42.0,
+    "texto": "puede / SAPIENS",
+    "zona": "abajo"
+   },
+   {
+    "desde": 42.5,
+    "hasta": 42.5,
+    "texto": "volver / SAPIENS",
+    "zona": "abajo"
+   },
+   {
+    "desde": 43.0,
+    "hasta": 43.0,
+    "texto": "aproducir / SAPIENS",
+    "zona": "abajo"
+   },
+   {
+    "desde": 43.5,
+    "hasta": 43.5,
+    "texto": "demasiado",
+    "zona": "abajo"
+   },
+   {
+    "desde": 44.0,
+    "hasta": 44.0,
+    "texto": "tejido",
+    "zona": "abajo"
+   },
+   {
+    "desde": 44.5,
+    "hasta": 44.5,
+    "texto": "yformar / SAPIEN",
+    "zona": "abajo"
+   },
+   {
+    "desde": 45.0,
+    "hasta": 45.0,
+    "texto": "otro / SAPIENS",
+    "zona": "abajo"
+   },
+   {
+    "desde": 45.5,
+    "hasta": 45.5,
+    "texto": "queloide / SAPIENS",
+    "zona": "abajo"
+   },
+   {
+    "desde": 46.0,
+    "hasta": 46.0,
+    "texto": "incluso / SAPIENS",
+    "zona": "abajo"
+   },
+   {
+    "desde": 46.5,
+    "hasta": 47.0,
+    "texto": "mas grande / SAPIENS",
+    "zona": "abajo"
+   },
+   {
+    "desde": 47.5,
+    "hasta": 48.0,
+    "texto": "poreso / SAPIENS",
+    "zona": "abajo"
+   },
+   {
+    "desde": 48.5,
+    "hasta": 48.5,
+    "texto": "dela cirugia / SAPIENS",
+    "zona": "abajo"
+   },
+   {
+    "desde": 49.0,
+    "hasta": 49.0,
+    "texto": "suelen / SAPIENS",
+    "zona": "abajo"
+   },
+   {
+    "desde": 49.5,
+    "hasta": 49.5,
+    "texto": "combinar / SAPIENS",
+    "zona": "abajo"
+   },
+   {
+    "desde": 50.0,
+    "hasta": 50.5,
+    "texto": "inyecciones / SAPIENS",
+    "zona": "abajo"
+   },
+   {
+    "desde": 51.0,
+    "hasta": 51.0,
+    "texto": "laser / SAPIENS",
+    "zona": "abajo"
+   },
+   {
+    "desde": 51.5,
+    "hasta": 52.0,
+    "texto": "presion / SAPIENS",
+    "zona": "abajo"
+   },
+   {
+    "desde": 52.5,
+    "hasta": 52.5,
+    "texto": "olminas / SAPIENS",
+    "zona": "abajo"
+   },
+   {
+    "desde": 53.0,
+    "hasta": 53.0,
+    "texto": "desilicona / SAPIENS",
+    "zona": "abajo"
+   },
+   {
+    "desde": 53.5,
+    "hasta": 53.5,
+    "texto": "poreso / SAPIENS",
+    "zona": "abajo"
+   },
+   {
+    "desde": 54.0,
+    "hasta": 54.0,
+    "texto": "eltratamiento / SAPIENS",
+    "zona": "abajo"
+   },
+   {
+    "desde": 54.5,
+    "hasta": 54.5,
+    "texto": "puede durar / SAPIENS",
+    "zona": "abajo"
+   },
+   {
+    "desde": 55.0,
+    "hasta": 55.5,
+    "texto": "meses / SAPIENS",
+    "zona": "abajo"
+   },
+   {
+    "desde": 56.0,
+    "hasta": 56.0,
+    "texto": "yrequiere / SAPIENS",
+    "zona": "abajo"
+   },
+   {
+    "desde": 56.5,
+    "hasta": 57.5,
+    "texto": "cuidadosamente / SAPIENS",
+    "zona": "abajo"
+   },
+   {
+    "desde": 58.0,
+    "hasta": 58.0,
+    "texto": "responde",
+    "zona": "abajo"
+   },
+   {
+    "desde": 58.5,
+    "hasta": 59.0,
+    "texto": "la cicatriz",
+    "zona": "abajo"
+   },
+   {
+    "desde": 59.5,
+    "hasta": 59.5,
+    "texto": "la meta / SAPIENS",
+    "zona": "abajo"
+   },
+   {
+    "desde": 60.0,
+    "hasta": 60.0,
+    "texto": "no es solo / SAPIENS",
+    "zona": "abajo"
+   },
+   {
+    "desde": 60.5,
+    "hasta": 60.5,
+    "texto": "quitar / SAPIENS",
+    "zona": "abajo"
+   },
+   {
+    "desde": 61.0,
+    "hasta": 61.5,
+    "texto": "la cicatriz / SAPIENS",
+    "zona": "abajo"
+   },
+   {
+    "desde": 62.0,
+    "hasta": 62.5,
+    "texto": "sino evitar / SAPIENS",
+    "zona": "abajo"
+   },
+   {
+    "desde": 63.0,
+    "hasta": 63.0,
+    "texto": "quevuelva / SAPIENS",
+    "zona": "abajo"
+   },
+   {
+    "desde": 63.5,
+    "hasta": 63.5,
+    "texto": "acrecer",
+    "zona": "abajo"
+   }
+  ],
+  "primer_texto_s": 0.0,
+  "texto_gancho": "como / SAPIENS | una / SAPIENS | cicatriz / SAPIENS | elevada / SAPIENS | SAPIENS",
+  "palabras_texto_gancho": 9,
+  "pct_tiempo_con_texto": 100,
+  "habla": {
+   "hay_voz": true,
+   "primera_palabra_s": 0.0,
+   "palabras": 174,
+   "palabras_por_seg": 2.72,
+   "palabras_por_seg_hablando": 3.15,
+   "palabras_primeros_3s": 8,
+   "frase_primeros_3s": "¿Cómo eliminan una cicatriz elevada o keloide? Un"
+  },
+  "volumen": {
+   "integrado_lufs": -20.4,
+   "por_segundo": [
+    -48.6,
+    -19.4,
+    -21.4,
+    -19.2,
+    -21.9,
+    -20.8,
+    -20.4,
+    -19.9,
+    -20.9,
+    -19.3,
+    -20.2,
+    -20.2,
+    -20.7,
+    -20.6,
+    -20.6,
+    -20.3,
+    -20.2,
+    -21.2,
+    -20.6,
+    -22.1,
+    -19.3,
+    -20.0,
+    -19.8,
+    -27.1,
+    -19.6,
+    -20.7,
+    -19.4,
+    -20.8,
+    -20.3,
+    -20.9,
+    -21.6,
+    -21.0,
+    -21.3,
+    -20.8,
+    -20.1,
+    -22.5,
+    -20.2,
+    -24.9,
+    -22.0,
+    -21.6,
+    -25.5,
+    -21.0,
+    -21.3,
+    -20.8,
+    -20.7,
+    -20.1,
+    -21.0,
+    -24.6,
+    -20.4,
+    -20.1,
+    -20.1,
+    -21.9,
+    -19.8,
+    -22.8,
+    -20.6,
+    -20.2,
+    -21.1,
+    -20.6,
+    -20.6,
+    -24.2,
+    -19.7,
+    -22.5,
+    -22.2,
+    -21.7,
+    -28.6
+   ],
+   "silencios": []
+  }
+ },
+ "m": {
+  "vistas": 38400000,
+  "likes": 1200000,
+  "coment": 3823,
+  "compart": 118000,
+  "guard": 124896
+ },
+ "audio": {
+  "url": "https://vm.tiktok.com/YG77wKPQU/",
+  "idioma": "es",
+  "modelo": "small",
+  "texto": "¿Cómo eliminan una cicatriz elevada o keloide? Un keloide aparece cuando, después de una herida, tu cuerpo produce demasiado colágeno y la cicatriz sigue creciendo por encima de la piel. Para reducirlo, muchas veces empiezan inyectando corticoides directamente dentro de la cicatriz. Estos medicamentos frenan parte de la producción de colágeno y, con varias sesiones, pueden hacer que se vuelva más plana y menos dura. Si todavía sobresale demasiado, también pueden usar láser para reducir el enrojecimiento y mejorar su textura. En casos grandes, el médico puede cortar el keloide con bisturí y volver a cerrar la piel con puntos. Pero aquí está el problema. Quitarlo no significa que desaparezca para siempre. Si solo lo cortan, el cuerpo puede volver a producir demasiado tejido y formar otro keloide, incluso más grande. Por eso, después de la cirugía suelen combinar infecciones, láser, presión o láminas de Por eso, el tratamiento puede durar meses y requiere vigilar cuidadosamente cómo responde la cicatriz. La meta no es solo quitar la cicatriz, sino evitar que vuelva a crecer.",
+  "segmentos": [
+   {
+    "inicio": 0.0,
+    "fin": 2.6,
+    "texto": "¿Cómo eliminan una cicatriz elevada o keloide?"
+   },
+   {
+    "inicio": 2.9,
+    "fin": 5.4,
+    "texto": "Un keloide aparece cuando, después de una herida,"
+   },
+   {
+    "inicio": 5.8,
+    "fin": 10.4,
+    "texto": "tu cuerpo produce demasiado colágeno y la cicatriz sigue creciendo por encima de la piel."
+   },
+   {
+    "inicio": 10.8,
+    "fin": 15.8,
+    "texto": "Para reducirlo, muchas veces empiezan inyectando corticoides directamente dentro de la cicatriz."
+   },
+   {
+    "inicio": 16.2,
+    "fin": 19.2,
+    "texto": "Estos medicamentos frenan parte de la producción de colágeno"
+   },
+   {
+    "inicio": 19.2,
+    "fin": 23.3,
+    "texto": "y, con varias sesiones, pueden hacer que se vuelva más plana y menos dura."
+   },
+   {
+    "inicio": 23.9,
+    "fin": 25.4,
+    "texto": "Si todavía sobresale demasiado,"
+   },
+   {
+    "inicio": 25.4,
+    "fin": 29.9,
+    "texto": "también pueden usar láser para reducir el enrojecimiento y mejorar su textura."
+   },
+   {
+    "inicio": 30.2,
+    "fin": 35.4,
+    "texto": "En casos grandes, el médico puede cortar el keloide con bisturí y volver a cerrar la piel con puntos."
+   },
+   {
+    "inicio": 35.8,
+    "fin": 37.0,
+    "texto": "Pero aquí está el problema."
+   },
+   {
+    "inicio": 37.5,
+    "fin": 40.3,
+    "texto": "Quitarlo no significa que desaparezca para siempre."
+   },
+   {
+    "inicio": 40.8,
+    "fin": 45.8,
+    "texto": "Si solo lo cortan, el cuerpo puede volver a producir demasiado tejido y formar otro keloide,"
+   },
+   {
+    "inicio": 46.1,
+    "fin": 47.2,
+    "texto": "incluso más grande."
+   },
+   {
+    "inicio": 47.7,
+    "fin": 53.0,
+    "texto": "Por eso, después de la cirugía suelen combinar infecciones, láser, presión o láminas de"
+   },
+   {
+    "inicio": 53.5,
+    "fin": 58.7,
+    "texto": "Por eso, el tratamiento puede durar meses y requiere vigilar cuidadosamente cómo responde"
+   },
+   {
+    "inicio": 58.7,
+    "fin": 59.2,
+    "texto": "la cicatriz."
+   },
+   {
+    "inicio": 59.6,
+    "fin": 63.8,
+    "texto": "La meta no es solo quitar la cicatriz, sino evitar que vuelva a crecer."
+   }
+  ],
+  "descripcion": "¿Como se quitan las cicatrices? 😳 #sabiasque #homosapienstv ",
+  "musica": "original sound – homosapiens"
+ }
+}

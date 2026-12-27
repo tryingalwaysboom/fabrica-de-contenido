@@ -1,0 +1,387 @@
+{
+ "id": "vmy54zwtx6",
+ "url": "https://vm.tiktok.com/YG7YvMFVT/",
+ "tiktok_id": "7415789101829410053",
+ "titulo": "¿Te truenas demasiado los dedos? 😳 ¿es malo? #sabiasque #viraltiktok",
+ "cuenta": "@homosapienstv",
+ "duracion": 23.0,
+ "ancho": 720,
+ "alto": 1280,
+ "frames": 77,
+ "paso": 0.3,
+ "hojas": [
+  {
+   "file": "hoja-01.jpg",
+   "desde": 0.0,
+   "hasta": 4.5
+  },
+  {
+   "file": "hoja-02.jpg",
+   "desde": 4.8,
+   "hasta": 9.3
+  },
+  {
+   "file": "hoja-03.jpg",
+   "desde": 9.6,
+   "hasta": 14.1
+  },
+  {
+   "file": "hoja-04.jpg",
+   "desde": 14.4,
+   "hasta": 18.9
+  },
+  {
+   "file": "hoja-05.jpg",
+   "desde": 19.2,
+   "hasta": 22.8
+  }
+ ],
+ "portada": "portada.jpg",
+ "medidas": {
+  "cortes": [
+   5.9
+  ],
+  "n_cortes": 1,
+  "primer_corte_s": 5.9,
+  "cortes_por_10s": 0.43,
+  "plano_medio_s": 11.5,
+  "plano_mas_largo_s": 17.1,
+  "texto_pantalla": [
+   {
+    "desde": 0.0,
+    "hasta": 0.0,
+    "texto": "SAPIE / Por que",
+    "zona": "centro"
+   },
+   {
+    "desde": 0.5,
+    "hasta": 0.5,
+    "texto": "truenan",
+    "zona": "abajo"
+   },
+   {
+    "desde": 1.0,
+    "hasta": 1.0,
+    "texto": "AT / cuando",
+    "zona": "abajo"
+   },
+   {
+    "desde": 1.5,
+    "hasta": 1.5,
+    "texto": "jalas?",
+    "zona": "abajo"
+   },
+   {
+    "desde": 2.0,
+    "hasta": 2.0,
+    "texto": "Este",
+    "zona": "abajo"
+   },
+   {
+    "desde": 2.5,
+    "hasta": 2.5,
+    "texto": "sonido",
+    "zona": "abajo"
+   },
+   {
+    "desde": 3.0,
+    "hasta": 3.0,
+    "texto": "proviene",
+    "zona": "abajo"
+   },
+   {
+    "desde": 3.5,
+    "hasta": 3.5,
+    "texto": "se[nqinq se]",
+    "zona": "abajo"
+   },
+   {
+    "desde": 4.0,
+    "hasta": 4.0,
+    "texto": "seb ap",
+    "zona": "abajo"
+   },
+   {
+    "desde": 4.5,
+    "hasta": 4.5,
+    "texto": "enel",
+    "zona": "abajo"
+   },
+   {
+    "desde": 5.0,
+    "hasta": 5.0,
+    "texto": "anb",
+    "zona": "abajo"
+   },
+   {
+    "desde": 5.5,
+    "hasta": 5.5,
+    "texto": "[ubrica",
+    "zona": "abajo"
+   },
+   {
+    "desde": 6.0,
+    "hasta": 6.5,
+    "texto": "articulaciones",
+    "zona": "abajo"
+   },
+   {
+    "desde": 7.0,
+    "hasta": 7.0,
+    "texto": "Ai",
+    "zona": "abajo"
+   },
+   {
+    "desde": 8.0,
+    "hasta": 8.0,
+    "texto": "capsula",
+    "zona": "abajo"
+   },
+   {
+    "desde": 8.5,
+    "hasta": 8.5,
+    "texto": "articular",
+    "zona": "abajo"
+   },
+   {
+    "desde": 9.0,
+    "hasta": 9.0,
+    "texto": "se crea",
+    "zona": "abajo"
+   },
+   {
+    "desde": 9.5,
+    "hasta": 9.5,
+    "texto": "un vacio",
+    "zona": "abajo"
+   },
+   {
+    "desde": 10.0,
+    "hasta": 10.0,
+    "texto": "que hace",
+    "zona": "abajo"
+   },
+   {
+    "desde": 10.5,
+    "hasta": 10.5,
+    "texto": "que estas",
+    "zona": "abajo"
+   },
+   {
+    "desde": 11.0,
+    "hasta": 11.0,
+    "texto": "burbujas",
+    "zona": "abajo"
+   },
+   {
+    "desde": 11.5,
+    "hasta": 11.5,
+    "texto": "estallen",
+    "zona": "abajo"
+   },
+   {
+    "desde": 12.0,
+    "hasta": 12.5,
+    "texto": "produciendo",
+    "zona": "abajo"
+   },
+   {
+    "desde": 13.0,
+    "hasta": 13.5,
+    "texto": "caracteristico",
+    "zona": "abajo"
+   },
+   {
+    "desde": 14.0,
+    "hasta": 14.0,
+    "texto": "crack",
+    "zona": "abajo"
+   },
+   {
+    "desde": 14.5,
+    "hasta": 14.5,
+    "texto": "Aunque",
+    "zona": "abajo"
+   },
+   {
+    "desde": 15.0,
+    "hasta": 15.0,
+    "texto": "inquietante,",
+    "zona": "abajo"
+   },
+   {
+    "desde": 15.5,
+    "hasta": 15.5,
+    "texto": "SAPIENS / no causa",
+    "zona": "centro"
+   },
+   {
+    "desde": 16.0,
+    "hasta": 16.0,
+    "texto": "SAPIENS / souep",
+    "zona": "centro"
+   },
+   {
+    "desde": 16.5,
+    "hasta": 16.5,
+    "texto": "SAPIENS / en los huesos",
+    "zona": "centro"
+   },
+   {
+    "desde": 17.0,
+    "hasta": 17.0,
+    "texto": "SAPIENS / ni mucho",
+    "zona": "centro"
+   },
+   {
+    "desde": 17.5,
+    "hasta": 17.5,
+    "texto": "SAPIENS / menos",
+    "zona": "centro"
+   },
+   {
+    "desde": 18.0,
+    "hasta": 18.0,
+    "texto": "SAPIENS / artritis,",
+    "zona": "centro"
+   },
+   {
+    "desde": 18.5,
+    "hasta": 19.0,
+    "texto": "SAPIENS / como se piensa",
+    "zona": "centro"
+   },
+   {
+    "desde": 19.5,
+    "hasta": 19.5,
+    "texto": "SAPIENS / evidencia",
+    "zona": "centro"
+   },
+   {
+    "desde": 20.0,
+    "hasta": 20.0,
+    "texto": "anbap",
+    "zona": "abajo"
+   },
+   {
+    "desde": 20.5,
+    "hasta": 20.5,
+    "texto": "crufr",
+    "zona": "abajo"
+   },
+   {
+    "desde": 21.0,
+    "hasta": 21.0,
+    "texto": "nudillos",
+    "zona": "abajo"
+   },
+   {
+    "desde": 21.5,
+    "hasta": 21.5,
+    "texto": "cause",
+    "zona": "abajo"
+   },
+   {
+    "desde": 22.0,
+    "hasta": 22.5,
+    "texto": "problemas",
+    "zona": "abajo"
+   }
+  ],
+  "primer_texto_s": 0.0,
+  "texto_gancho": "SAPIE / Por que | truenan | AT / cuando | jalas? | Este | sonido",
+  "palabras_texto_gancho": 9,
+  "pct_tiempo_con_texto": 98,
+  "habla": {
+   "hay_voz": true,
+   "primera_palabra_s": 0.0,
+   "palabras": 69,
+   "palabras_por_seg": 3.0,
+   "palabras_por_seg_hablando": 3.26,
+   "palabras_primeros_3s": 10,
+   "frase_primeros_3s": "Se los dedos truenan cuando los jalas. Este sonido proviene"
+  },
+  "volumen": {
+   "integrado_lufs": -24.2,
+   "por_segundo": [
+    -52.7,
+    -24.1,
+    -24.5,
+    -23.4,
+    -23.8,
+    -24.8,
+    -25.6,
+    -24.5,
+    -24.7,
+    -23.4,
+    -24.2,
+    -25.1,
+    -23.9,
+    -25.2,
+    -26.6,
+    -23.1,
+    -22.8,
+    -25.7,
+    -26.4,
+    -26.4,
+    -25.8,
+    -25.6,
+    -24.7,
+    -27.5
+   ],
+   "silencios": []
+  }
+ },
+ "m": {
+  "vistas": 26400000,
+  "likes": 1200000,
+  "coment": 2959,
+  "compart": 89600,
+  "guard": 115314
+ },
+ "audio": {
+  "url": "https://vm.tiktok.com/YG7YvMFVT/",
+  "idioma": "es",
+  "modelo": "small",
+  "texto": "Se los dedos truenan cuando los jalas. Este sonido proviene de las burbujas de gas en el líquido que lubrican las articulaciones. Al estirar la cápsula articular, se crea un vacío que hace que estas burbujas estallen produciendo el característico crack. Aunque es un inquietante, no causa daños en los huesos ni mucho menos artritis como se piensa. No hay evidencia de que crujir los nudillos cause problemas graves.",
+  "segmentos": [
+   {
+    "inicio": 0.0,
+    "fin": 2.1,
+    "texto": "Se los dedos truenan cuando los jalas."
+   },
+   {
+    "inicio": 2.3,
+    "fin": 6.7,
+    "texto": "Este sonido proviene de las burbujas de gas en el líquido que lubrican las articulaciones."
+   },
+   {
+    "inicio": 7.2,
+    "fin": 12.0,
+    "texto": "Al estirar la cápsula articular, se crea un vacío que hace que estas burbujas estallen"
+   },
+   {
+    "inicio": 12.0,
+    "fin": 14.3,
+    "texto": "produciendo el característico crack."
+   },
+   {
+    "inicio": 14.6,
+    "fin": 18.6,
+    "texto": "Aunque es un inquietante, no causa daños en los huesos ni mucho menos artritis como"
+   },
+   {
+    "inicio": 18.6,
+    "fin": 19.1,
+    "texto": "se piensa."
+   },
+   {
+    "inicio": 19.4,
+    "fin": 22.9,
+    "texto": "No hay evidencia de que crujir los nudillos cause problemas graves."
+   }
+  ],
+  "descripcion": "¿Te truenas demasiado los dedos? 😳 ¿es malo? #sabiasque #viraltiktok ",
+  "musica": "drowning (slowed + reverb) – Vague003"
+ }
+}

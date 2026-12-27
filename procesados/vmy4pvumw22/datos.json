@@ -1,0 +1,597 @@
+{
+ "id": "vmy4pvumw22",
+ "url": "https://vm.tiktok.com/YG7YvMjac/",
+ "tiktok_id": "7722256770072235272",
+ "titulo": "¿Dormir con tu gato es sucio?😴 Te cuento la verdad 😺 #gatos #curiosidades #mascotas #michi #gatonaranja",
+ "cuenta": "@mundo.michis24",
+ "duracion": 60.0,
+ "ancho": 1080,
+ "alto": 1920,
+ "frames": 201,
+ "paso": 0.3,
+ "hojas": [
+  {
+   "file": "hoja-01.jpg",
+   "desde": 0.0,
+   "hasta": 4.5
+  },
+  {
+   "file": "hoja-02.jpg",
+   "desde": 4.8,
+   "hasta": 9.3
+  },
+  {
+   "file": "hoja-03.jpg",
+   "desde": 9.6,
+   "hasta": 14.1
+  },
+  {
+   "file": "hoja-04.jpg",
+   "desde": 14.4,
+   "hasta": 18.9
+  },
+  {
+   "file": "hoja-05.jpg",
+   "desde": 19.2,
+   "hasta": 23.7
+  },
+  {
+   "file": "hoja-06.jpg",
+   "desde": 24.0,
+   "hasta": 28.5
+  },
+  {
+   "file": "hoja-07.jpg",
+   "desde": 28.8,
+   "hasta": 33.3
+  },
+  {
+   "file": "hoja-08.jpg",
+   "desde": 33.6,
+   "hasta": 38.1
+  },
+  {
+   "file": "hoja-09.jpg",
+   "desde": 38.4,
+   "hasta": 42.9
+  },
+  {
+   "file": "hoja-10.jpg",
+   "desde": 43.2,
+   "hasta": 47.7
+  },
+  {
+   "file": "hoja-11.jpg",
+   "desde": 48.0,
+   "hasta": 52.5
+  },
+  {
+   "file": "hoja-12.jpg",
+   "desde": 52.8,
+   "hasta": 57.3
+  },
+  {
+   "file": "hoja-13.jpg",
+   "desde": 57.6,
+   "hasta": 60.0
+  }
+ ],
+ "portada": "portada.jpg",
+ "medidas": {
+  "cortes": [
+   7.23,
+   18.9,
+   25.57
+  ],
+  "n_cortes": 3,
+  "primer_corte_s": 7.23,
+  "cortes_por_10s": 0.5,
+  "plano_medio_s": 15.0,
+  "plano_mas_largo_s": 34.43,
+  "texto_pantalla": [
+   {
+    "desde": 0.0,
+    "hasta": 1.5,
+    "texto": "Dormir con tu / gato es sucio?",
+    "zona": "arriba"
+   },
+   {
+    "desde": 2.0,
+    "hasta": 2.0,
+    "texto": "Muchos lo / evitan por",
+    "zona": "arriba"
+   },
+   {
+    "desde": 2.5,
+    "hasta": 2.5,
+    "texto": "Muchos / evitan por",
+    "zona": "arriba"
+   },
+   {
+    "desde": 3.0,
+    "hasta": 3.0,
+    "texto": "miedo a / los germenes,",
+    "zona": "arriba"
+   },
+   {
+    "desde": 3.5,
+    "hasta": 3.5,
+    "texto": "miedo / los germenes,",
+    "zona": "arriba"
+   },
+   {
+    "desde": 4.0,
+    "hasta": 5.0,
+    "texto": "pero podria / ser la",
+    "zona": "arriba"
+   },
+   {
+    "desde": 5.5,
+    "hasta": 6.5,
+    "texto": "mejor decision / de tu vida.",
+    "zona": "arriba"
+   },
+   {
+    "desde": 7.5,
+    "hasta": 8.0,
+    "texto": "Los michis / estan entre",
+    "zona": "arriba"
+   },
+   {
+    "desde": 8.5,
+    "hasta": 9.5,
+    "texto": "los animales / mas limpios",
+    "zona": "arriba"
+   },
+   {
+    "desde": 10.0,
+    "hasta": 10.5,
+    "texto": "que existen.",
+    "zona": "arriba"
+   },
+   {
+    "desde": 11.0,
+    "hasta": 11.0,
+    "texto": "Su saliva / contiene lisozima",
+    "zona": "arriba"
+   },
+   {
+    "desde": 11.5,
+    "hasta": 11.5,
+    "texto": "Su saliva / contiene elisozima",
+    "zona": "arriba"
+   },
+   {
+    "desde": 12.0,
+    "hasta": 12.5,
+    "texto": "Su saliva / contiene lisozima,",
+    "zona": "arriba"
+   },
+   {
+    "desde": 13.0,
+    "hasta": 13.5,
+    "texto": "natural",
+    "zona": "arriba"
+   },
+   {
+    "desde": 14.0,
+    "hasta": 14.5,
+    "texto": "capaz de / destruir",
+    "zona": "arriba"
+   },
+   {
+    "desde": 15.0,
+    "hasta": 16.0,
+    "texto": "muchisimas / bacterias.",
+    "zona": "arriba"
+   },
+   {
+    "desde": 16.5,
+    "hasta": 17.5,
+    "texto": "Ademas, son / obsesivos",
+    "zona": "arriba"
+   },
+   {
+    "desde": 18.0,
+    "hasta": 18.5,
+    "texto": "con su higiene:",
+    "zona": "arriba"
+   },
+   {
+    "desde": 19.0,
+    "hasta": 19.0,
+    "texto": "pasan casi / un 30%",
+    "zona": "arriba"
+   },
+   {
+    "desde": 19.5,
+    "hasta": 19.5,
+    "texto": "pasan casi / un 30% / 14%",
+    "zona": "arriba"
+   },
+   {
+    "desde": 20.0,
+    "hasta": 20.0,
+    "texto": "pasan casi / un 30% / 21%",
+    "zona": "arriba"
+   },
+   {
+    "desde": 20.5,
+    "hasta": 20.5,
+    "texto": "del tiempo / despiertos / 26%--",
+    "zona": "arriba"
+   },
+   {
+    "desde": 21.0,
+    "hasta": 21.0,
+    "texto": "del tiempo / despiertos / 29%-+-",
+    "zona": "arriba"
+   },
+   {
+    "desde": 21.5,
+    "hasta": 22.0,
+    "texto": "acicalandose, / 30%",
+    "zona": "arriba"
+   },
+   {
+    "desde": 22.5,
+    "hasta": 23.0,
+    "texto": "como si / un humano",
+    "zona": "arriba"
+   },
+   {
+    "desde": 23.5,
+    "hasta": 24.0,
+    "texto": "se banara / docenas",
+    "zona": "arriba"
+   },
+   {
+    "desde": 24.5,
+    "hasta": 25.0,
+    "texto": "de veces / al dia.",
+    "zona": "arriba"
+   },
+   {
+    "desde": 26.0,
+    "hasta": 27.0,
+    "texto": "Asi que / no son sucios.",
+    "zona": "arriba"
+   },
+   {
+    "desde": 27.5,
+    "hasta": 28.0,
+    "texto": "y dormir / con ellos",
+    "zona": "arriba"
+   },
+   {
+    "desde": 28.5,
+    "hasta": 30.0,
+    "texto": "trae beneficios / increibles.",
+    "zona": "arriba"
+   },
+   {
+    "desde": 30.5,
+    "hasta": 32.5,
+    "texto": "Primero, protegen / tu corazon.",
+    "zona": "arriba"
+   },
+   {
+    "desde": 33.0,
+    "hasta": 33.5,
+    "texto": "Su ronroneo / genera",
+    "zona": "arriba"
+   },
+   {
+    "desde": 34.0,
+    "hasta": 34.5,
+    "texto": "vibraciones / suaves",
+    "zona": "arriba"
+   },
+   {
+    "desde": 35.0,
+    "hasta": 35.5,
+    "texto": "que bajan / el estres",
+    "zona": "arriba"
+   },
+   {
+    "desde": 36.0,
+    "hasta": 37.0,
+    "texto": "y la presion / arterial.",
+    "zona": "arriba"
+   },
+   {
+    "desde": 37.5,
+    "hasta": 38.5,
+    "texto": "Incluso estudios / relacionan",
+    "zona": "arriba"
+   },
+   {
+    "desde": 39.0,
+    "hasta": 39.0,
+    "texto": "vivir con gatos",
+    "zona": "arriba"
+   },
+   {
+    "desde": 39.5,
+    "hasta": 40.5,
+    "texto": "con un / menor riesgo",
+    "zona": "arriba"
+   },
+   {
+    "desde": 41.0,
+    "hasta": 41.0,
+    "texto": "de infarto,",
+    "zona": "arriba"
+   },
+   {
+    "desde": 41.5,
+    "hasta": 43.0,
+    "texto": "cuidandote / mientras descansas.",
+    "zona": "arriba"
+   },
+   {
+    "desde": 44.0,
+    "hasta": 45.5,
+    "texto": "Segundo, ayudan / a tu cerebro.",
+    "zona": "arriba"
+   },
+   {
+    "desde": 46.0,
+    "hasta": 47.5,
+    "texto": "Acariciar su pelaje / libera calma,",
+    "zona": "arriba"
+   },
+   {
+    "desde": 48.0,
+    "hasta": 49.0,
+    "texto": "reduce la / ansiedad",
+    "zona": "arriba"
+   },
+   {
+    "desde": 49.5,
+    "hasta": 50.5,
+    "texto": "mantiene tu / memoria activa.",
+    "zona": "arriba"
+   },
+   {
+    "desde": 51.0,
+    "hasta": 51.5,
+    "texto": "Tu michi / es un",
+    "zona": "arriba"
+   },
+   {
+    "desde": 52.0,
+    "hasta": 52.5,
+    "texto": "pequeno / doctor peludo",
+    "zona": "arriba"
+   },
+   {
+    "desde": 53.0,
+    "hasta": 53.5,
+    "texto": "que cuida / tu corazon",
+    "zona": "arriba"
+   },
+   {
+    "desde": 54.0,
+    "hasta": 55.0,
+    "texto": "Y tu mente.",
+    "zona": "arriba"
+   },
+   {
+    "desde": 55.5,
+    "hasta": 56.5,
+    "texto": "Tu duermes / con el tuyo?",
+    "zona": "arriba"
+   },
+   {
+    "desde": 57.0,
+    "hasta": 57.0,
+    "texto": "Enviaselo / quien no puede",
+    "zona": "arriba"
+   },
+   {
+    "desde": 57.5,
+    "hasta": 57.5,
+    "texto": "Enviaselo a / quien no puede",
+    "zona": "arriba"
+   },
+   {
+    "desde": 58.0,
+    "hasta": 59.0,
+    "texto": "dormir sin / su michi.",
+    "zona": "arriba"
+   },
+   {
+    "desde": 59.5,
+    "hasta": 59.5,
+    "texto": "dormir s sin / su michi.",
+    "zona": "arriba"
+   }
+  ],
+  "primer_texto_s": 0.0,
+  "texto_gancho": "Dormir con tu / gato es sucio? | Muchos lo / evitan por | Muchos / evitan por",
+  "palabras_texto_gancho": 13,
+  "pct_tiempo_con_texto": 98,
+  "habla": {
+   "hay_voz": true,
+   "primera_palabra_s": 0.0,
+   "palabras": 163,
+   "palabras_por_seg": 2.72,
+   "palabras_por_seg_hablando": 3.3,
+   "palabras_primeros_3s": 10,
+   "frase_primeros_3s": "¿Dormir con tu gato es sucio? Muchos lo evitan por"
+  },
+  "volumen": {
+   "integrado_lufs": -14.4,
+   "por_segundo": [
+    -45.2,
+    -22.3,
+    -16.6,
+    -15.6,
+    -22.4,
+    -13.9,
+    -16.3,
+    -27.4,
+    -13.4,
+    -12.8,
+    -18.8,
+    -19.3,
+    -14.7,
+    -14.5,
+    -14.4,
+    -14.0,
+    -24.3,
+    -15.0,
+    -16.1,
+    -16.8,
+    -13.8,
+    -14.7,
+    -20.4,
+    -12.6,
+    -13.5,
+    -24.9,
+    -13.3,
+    -17.5,
+    -14.1,
+    -15.8,
+    -26.1,
+    -16.9,
+    -22.7,
+    -13.2,
+    -13.4,
+    -15.9,
+    -15.8,
+    -22.6,
+    -13.2,
+    -15.5,
+    -12.3,
+    -22.1,
+    -15.3,
+    -26.9,
+    -16.0,
+    -18.0,
+    -17.7,
+    -15.2,
+    -16.3,
+    -14.5,
+    -18.9,
+    -20.3,
+    -14.8,
+    -14.1,
+    -17.4,
+    -26.7,
+    -18.0,
+    -12.6,
+    -14.5,
+    -32.5,
+    -47.0
+   ],
+   "silencios": [
+    {
+     "desde": 1.5,
+     "hasta": 1.9
+    },
+    {
+     "desde": 6.9,
+     "hasta": 7.3
+    },
+    {
+     "desde": 10.7,
+     "hasta": 11.2
+    },
+    {
+     "desde": 25.3,
+     "hasta": 25.7
+    },
+    {
+     "desde": 30.2,
+     "hasta": 30.7
+    },
+    {
+     "desde": 43.4,
+     "hasta": 43.8
+    },
+    {
+     "desde": 50.7,
+     "hasta": 51.1
+    },
+    {
+     "desde": 55.0,
+     "hasta": 55.5
+    }
+   ]
+  }
+ },
+ "m": {
+  "vistas": 939900,
+  "likes": 123900,
+  "coment": 1452,
+  "compart": 39900,
+  "guard": 12932
+ },
+ "audio": {
+  "url": "https://vm.tiktok.com/YG7YvMjac/",
+  "idioma": "es",
+  "modelo": "small",
+  "texto": "¿Dormir con tu gato es sucio? Muchos lo evitan por miedo a los gérmenes, pero podría ser la mejor decisión de tu vida. Los michis están entre los animales más limpios que existen. Su saliva contiene el isocima, un enzima natural capaz de destruir muchísimas bacterias. Además, son obsesivos con su higiene. Pasan casi un 30% del tiempo despiertos acicalándose, como si un humano se bañara docenas de veces al día. Así que no son sucios y dormir con ellos trae beneficios increíbles. Primero, protege en tu corazón. Su ronroneo genera vibraciones suaves que bajan el estrés y la presión arterial. Incluso estudios relacionan vivir con gatos con un menor riesgo de infarto, cuidándote mientras descansas. Segundo, ayudan a tu cerebro. Acariciar su pelaje libera calma, reduce la ansiedad y mantiene tu memoria activa. Tu michi es un pequeño doctor peludo que cuida tu corazón y tu mente. ¿Tú duermes con el tuyo? Enviáselo a quien no puede dormir sin su michi.",
+  "segmentos": [
+   {
+    "inicio": 0.0,
+    "fin": 5.1,
+    "texto": "¿Dormir con tu gato es sucio? Muchos lo evitan por miedo a los gérmenes, pero podría ser"
+   },
+   {
+    "inicio": 5.1,
+    "fin": 10.2,
+    "texto": "la mejor decisión de tu vida. Los michis están entre los animales más limpios que"
+   },
+   {
+    "inicio": 10.2,
+    "fin": 15.6,
+    "texto": "existen. Su saliva contiene el isocima, un enzima natural capaz de destruir muchísimas"
+   },
+   {
+    "inicio": 15.6,
+    "fin": 21.6,
+    "texto": "bacterias. Además, son obsesivos con su higiene. Pasan casi un 30% del tiempo despiertos"
+   },
+   {
+    "inicio": 21.6,
+    "fin": 26.5,
+    "texto": "acicalándose, como si un humano se bañara docenas de veces al día. Así que no"
+   },
+   {
+    "inicio": 26.5,
+    "fin": 32.3,
+    "texto": "son sucios y dormir con ellos trae beneficios increíbles. Primero, protege en tu corazón."
+   },
+   {
+    "inicio": 32.9,
+    "fin": 38.3,
+    "texto": "Su ronroneo genera vibraciones suaves que bajan el estrés y la presión arterial. Incluso estudios"
+   },
+   {
+    "inicio": 38.3,
+    "fin": 43.3,
+    "texto": "relacionan vivir con gatos con un menor riesgo de infarto, cuidándote mientras descansas."
+   },
+   {
+    "inicio": 43.8,
+    "fin": 49.8,
+    "texto": "Segundo, ayudan a tu cerebro. Acariciar su pelaje libera calma, reduce la ansiedad y mantiene"
+   },
+   {
+    "inicio": 49.8,
+    "fin": 55.0,
+    "texto": "tu memoria activa. Tu michi es un pequeño doctor peludo que cuida tu corazón y tu mente."
+   },
+   {
+    "inicio": 55.0,
+    "fin": 59.0,
+    "texto": "¿Tú duermes con el tuyo? Enviáselo a quien no puede dormir sin su michi."
+   }
+  ],
+  "descripcion": "¿Dormir con tu gato es sucio?😴 Te cuento la verdad 😺 #gatos #curiosidades #mascotas #michi #gatonaranja ",
+  "musica": "sonido original – mundo.michis"
+ }
+}

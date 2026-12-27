@@ -1,6 +1,6 @@
 # Vídeos estudiados
 
-321 vídeos completos en 15 categorías.
+324 vídeos completos en 15 categorías.
 
 ## Salud cuerpo y belleza (43)
 
@@ -50,7 +50,7 @@
 | [@globix12 - Los peores dolores](Salud%20cuerpo%20y%20belleza/@globix12%20-%20Los%20peores%20dolores/estudio.md) | 3100000 | 0.16 | 4.11 | 3.55 | 7 |
 | [@tuqueeresinteligente - Por qué te](Salud%20cuerpo%20y%20belleza/@tuqueeresinteligente%20-%20Por%20qué%20te/estudio.md) | 2500000 | 0.69 | 11.66 | 17.4 | 8 |
 
-## Datos curiosos 15M (39)
+## Datos curiosos 15M (42)
 
 | Vídeo | Vistas | Com/1K | Guard/1K | Compart/1K | Gancho |
 |---|---|---|---|---|---|
@@ -79,10 +79,12 @@
 | [@homosapienstv - Que pasa cuando](Datos%20curiosos%2015M/@homosapienstv%20-%20Que%20pasa%20cuando/estudio.md) | 33300000 | 0.27 | 5.28 | 5.57 | 8 |
 | [@homosapienstv - Cuáles son las](Datos%20curiosos%2015M/@homosapienstv%20-%20Cuáles%20son%20las/estudio.md) | 33000000 | 0.57 | 4.95 | 5.61 | 8 |
 | [@homosapienstv - Como sacarse una](Datos%20curiosos%2015M/@homosapienstv%20-%20Como%20sacarse%20una/estudio.md) | 32400000 | 0.17 | 3.38 | 2.77 | 7 |
+| [@homosapienstv - Como quitar una](Datos%20curiosos%2015M/@homosapienstv%20-%20Como%20quitar%20una/estudio.md) | 31400000 | 0.62 | 3.33 | 2.59 | 7 |
 | [@homosapienstv - Como sería tu](Datos%20curiosos%2015M/@homosapienstv%20-%20Como%20sería%20tu/estudio.md) | 30900000 | 0.16 | 4.29 | 4.6 | 8 |
 | [@homosapienstv - Si te clavas](Datos%20curiosos%2015M/@homosapienstv%20-%20Si%20te%20clavas/estudio.md) | 30100000 | 0.23 | 3.7 | 3.74 | 8 |
 | [@homosapienstv - Si rompes la](Datos%20curiosos%2015M/@homosapienstv%20-%20Si%20rompes%20la/estudio.md) | 28600000 | 0.16 | 6.65 | 0.14 | 8 |
 | [@homosapienstv - Que es ese](Datos%20curiosos%2015M/@homosapienstv%20-%20Que%20es%20ese/estudio.md) | 27200000 | 0.32 | 6.67 | 5.28 | 9 |
+| [@homosapienstv - Te truenas demasiado](Datos%20curiosos%2015M/@homosapienstv%20-%20Te%20truenas%20demasiado/estudio.md) | 26400000 | 0.11 | 4.37 | 3.39 | 6 |
 | [@homosapienstv - Qué pasa cuando](Datos%20curiosos%2015M/@homosapienstv%20-%20Qué%20pasa%20cuando/estudio.md) | 25100000 | 0.24 | 8.37 | 4.73 | 8 |
 | [@homosapienstv - Qué sucede cuando](Datos%20curiosos%2015M/@homosapienstv%20-%20Qué%20sucede%20cuando/estudio.md) | 24500000 | 0.17 | 8.65 | 7.08 | 7 |
 | [@homosapienstv - Que pasaría si](Datos%20curiosos%2015M/@homosapienstv%20-%20Que%20pasaría%20si/estudio.md) | 23300000 | 0.31 | 4.34 | 4.51 | 8 |
@@ -93,6 +95,7 @@
 | [@homosapienstv - Que pasa cuando (2)](Datos%20curiosos%2015M/@homosapienstv%20-%20Que%20pasa%20cuando%20%282%29/estudio.md) | 20700000 | 0.32 | 5.86 | 6.0 | 7 |
 | [@homosapienstv - Cómo se VEN](Datos%20curiosos%2015M/@homosapienstv%20-%20Cómo%20se%20VEN/estudio.md) | 20200000 | 0.15 | 4.15 | 5.71 | 8 |
 | [@homosapienstv - Cuál es el](Datos%20curiosos%2015M/@homosapienstv%20-%20Cuál%20es%20el/estudio.md) | 16400000 | 0.93 | 8.91 | 7.05 | 8 |
+| [@homosapienstv - La increible historia](Datos%20curiosos%2015M/@homosapienstv%20-%20La%20increible%20historia/estudio.md) | 13000000 | 0.48 | 8.39 | 5.27 | 7 |
 
 ## Mascotas (38)
 

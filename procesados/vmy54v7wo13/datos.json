@@ -1,0 +1,966 @@
+{
+ "id": "vmy54v7wo13",
+ "url": "https://vm.tiktok.com/YG7YvM2r2/",
+ "tiktok_id": "7668108089366793479",
+ "titulo": "Si te clavas un anzuelo NO lo jales 😳😨 #sabiasque #homosapienstv",
+ "cuenta": "@homosapienstv",
+ "duracion": 60.0,
+ "ancho": 1080,
+ "alto": 1920,
+ "frames": 203,
+ "paso": 0.3,
+ "hojas": [
+  {
+   "file": "hoja-01.jpg",
+   "desde": 0.0,
+   "hasta": 4.5
+  },
+  {
+   "file": "hoja-02.jpg",
+   "desde": 4.8,
+   "hasta": 9.3
+  },
+  {
+   "file": "hoja-03.jpg",
+   "desde": 9.6,
+   "hasta": 14.1
+  },
+  {
+   "file": "hoja-04.jpg",
+   "desde": 14.4,
+   "hasta": 18.9
+  },
+  {
+   "file": "hoja-05.jpg",
+   "desde": 19.2,
+   "hasta": 23.7
+  },
+  {
+   "file": "hoja-06.jpg",
+   "desde": 24.0,
+   "hasta": 28.5
+  },
+  {
+   "file": "hoja-07.jpg",
+   "desde": 28.8,
+   "hasta": 33.3
+  },
+  {
+   "file": "hoja-08.jpg",
+   "desde": 33.6,
+   "hasta": 38.1
+  },
+  {
+   "file": "hoja-09.jpg",
+   "desde": 38.4,
+   "hasta": 42.9
+  },
+  {
+   "file": "hoja-10.jpg",
+   "desde": 43.2,
+   "hasta": 47.7
+  },
+  {
+   "file": "hoja-11.jpg",
+   "desde": 48.0,
+   "hasta": 52.5
+  },
+  {
+   "file": "hoja-12.jpg",
+   "desde": 52.8,
+   "hasta": 57.3
+  },
+  {
+   "file": "hoja-13.jpg",
+   "desde": 57.6,
+   "hasta": 60.6
+  }
+ ],
+ "portada": "portada.jpg",
+ "medidas": {
+  "cortes": [
+   11.14,
+   14.31,
+   17.75,
+   22.96,
+   23.89,
+   26.99,
+   30.36,
+   32.17,
+   34.5,
+   36.54,
+   39.57,
+   41.14,
+   44.51,
+   52.09,
+   54.55,
+   57.06
+  ],
+  "n_cortes": 16,
+  "primer_corte_s": 11.14,
+  "cortes_por_10s": 2.67,
+  "plano_medio_s": 3.53,
+  "plano_mas_largo_s": 11.14,
+  "texto_pantalla": [
+   {
+    "desde": 0.0,
+    "hasta": 0.0,
+    "texto": "SAPIENS / Si un",
+    "zona": "centro"
+   },
+   {
+    "desde": 0.5,
+    "hasta": 0.5,
+    "texto": "PIENS",
+    "zona": "arriba"
+   },
+   {
+    "desde": 1.0,
+    "hasta": 1.0,
+    "texto": "SAPIENS / pesca",
+    "zona": "centro"
+   },
+   {
+    "desde": 1.5,
+    "hasta": 2.0,
+    "texto": "SAPIENS / en un dedo",
+    "zona": "centro"
+   },
+   {
+    "desde": 2.5,
+    "hasta": 2.5,
+    "texto": "SAPIENS / intentes",
+    "zona": "centro"
+   },
+   {
+    "desde": 3.0,
+    "hasta": 3.0,
+    "texto": "SAPIENS / jalarlo",
+    "zona": "centro"
+   },
+   {
+    "desde": 3.5,
+    "hasta": 3.5,
+    "texto": "SAPIENS / podrias",
+    "zona": "centro"
+   },
+   {
+    "desde": 4.0,
+    "hasta": 4.0,
+    "texto": "SAPIENS / arrancar",
+    "zona": "centro"
+   },
+   {
+    "desde": 4.5,
+    "hasta": 4.5,
+    "texto": "SAPIENS / un pedazo",
+    "zona": "centro"
+   },
+   {
+    "desde": 5.0,
+    "hasta": 5.0,
+    "texto": "SAPIENS / completo",
+    "zona": "centro"
+   },
+   {
+    "desde": 5.5,
+    "hasta": 5.5,
+    "texto": "SAPIENS",
+    "zona": "arriba"
+   },
+   {
+    "desde": 6.0,
+    "hasta": 6.0,
+    "texto": "SAPIENS / Tampoco",
+    "zona": "centro"
+   },
+   {
+    "desde": 6.5,
+    "hasta": 6.5,
+    "texto": "SAPIENS / intentes",
+    "zona": "centro"
+   },
+   {
+    "desde": 7.0,
+    "hasta": 7.0,
+    "texto": "SAPIENS / sacarloa",
+    "zona": "centro"
+   },
+   {
+    "desde": 7.5,
+    "hasta": 7.5,
+    "texto": "SAPIENS / lafuerza",
+    "zona": "centro"
+   },
+   {
+    "desde": 8.0,
+    "hasta": 8.0,
+    "texto": "SAPIENS / Los anzuelos",
+    "zona": "centro"
+   },
+   {
+    "desde": 8.5,
+    "hasta": 8.5,
+    "texto": "SAPIENS / tienen",
+    "zona": "centro"
+   },
+   {
+    "desde": 9.0,
+    "hasta": 9.0,
+    "texto": "SAPIENS / und eun",
+    "zona": "centro"
+   },
+   {
+    "desde": 9.5,
+    "hasta": 9.5,
+    "texto": "SAPIENS / de gancho",
+    "zona": "centro"
+   },
+   {
+    "desde": 10.0,
+    "hasta": 10.0,
+    "texto": "SAPIENS / que impide",
+    "zona": "centro"
+   },
+   {
+    "desde": 10.5,
+    "hasta": 10.5,
+    "texto": "SAPIENS / que salgan",
+    "zona": "centro"
+   },
+   {
+    "desde": 11.0,
+    "hasta": 11.0,
+    "texto": "SAPIENS / En lugar",
+    "zona": "centro"
+   },
+   {
+    "desde": 11.5,
+    "hasta": 11.5,
+    "texto": "de eso",
+    "zona": "abajo"
+   },
+   {
+    "desde": 12.0,
+    "hasta": 12.0,
+    "texto": "elmedico",
+    "zona": "abajo"
+   },
+   {
+    "desde": 12.5,
+    "hasta": 12.5,
+    "texto": "SAPIENS / empujar",
+    "zona": "centro"
+   },
+   {
+    "desde": 13.0,
+    "hasta": 13.5,
+    "texto": "SAPIENS / cuidadosamente",
+    "zona": "centro"
+   },
+   {
+    "desde": 14.0,
+    "hasta": 14.0,
+    "texto": "SAPIENS / elanzuelo",
+    "zona": "centro"
+   },
+   {
+    "desde": 14.5,
+    "hasta": 15.0,
+    "texto": "SAPIENS / adelante",
+    "zona": "centro"
+   },
+   {
+    "desde": 15.5,
+    "hasta": 15.5,
+    "texto": "SAPIENS / punta",
+    "zona": "centro"
+   },
+   {
+    "desde": 16.0,
+    "hasta": 16.0,
+    "texto": "SAPIENS / salga por",
+    "zona": "centro"
+   },
+   {
+    "desde": 16.5,
+    "hasta": 16.5,
+    "texto": "SAPIENS / elotro",
+    "zona": "centro"
+   },
+   {
+    "desde": 17.0,
+    "hasta": 17.0,
+    "texto": "SAPIENS / lado de",
+    "zona": "centro"
+   },
+   {
+    "desde": 17.5,
+    "hasta": 17.5,
+    "texto": "SAPIENS / la piel",
+    "zona": "centro"
+   },
+   {
+    "desde": 18.0,
+    "hasta": 18.0,
+    "texto": "SAPIENS / corta",
+    "zona": "centro"
+   },
+   {
+    "desde": 18.5,
+    "hasta": 18.5,
+    "texto": "SAPIENS / esa parte",
+    "zona": "centro"
+   },
+   {
+    "desde": 19.0,
+    "hasta": 19.0,
+    "texto": "SAPIENS / conunas",
+    "zona": "centro"
+   },
+   {
+    "desde": 19.5,
+    "hasta": 19.5,
+    "texto": "SAPIENS / de corte",
+    "zona": "centro"
+   },
+   {
+    "desde": 20.0,
+    "hasta": 20.0,
+    "texto": "SAPIENS / ydesliza",
+    "zona": "centro"
+   },
+   {
+    "desde": 20.5,
+    "hasta": 20.5,
+    "texto": "SAPIENS / lentamente",
+    "zona": "centro"
+   },
+   {
+    "desde": 21.0,
+    "hasta": 21.0,
+    "texto": "SAPIENS / elresto",
+    "zona": "centro"
+   },
+   {
+    "desde": 21.5,
+    "hasta": 21.5,
+    "texto": "SAPIENS / anzuelo",
+    "zona": "centro"
+   },
+   {
+    "desde": 22.0,
+    "hasta": 22.0,
+    "texto": "SAPIENS / hacia",
+    "zona": "centro"
+   },
+   {
+    "desde": 22.5,
+    "hasta": 22.5,
+    "texto": "fuera",
+    "zona": "abajo"
+   },
+   {
+    "desde": 23.0,
+    "hasta": 23.0,
+    "texto": "SAPIENS / Algo",
+    "zona": "centro"
+   },
+   {
+    "desde": 23.5,
+    "hasta": 23.5,
+    "texto": "SAPIENS / ocurre",
+    "zona": "centro"
+   },
+   {
+    "desde": 24.0,
+    "hasta": 24.0,
+    "texto": "SAPIENS / eun opuen?",
+    "zona": "centro"
+   },
+   {
+    "desde": 24.5,
+    "hasta": 24.5,
+    "texto": "SAPIENS / cucaracha",
+    "zona": "centro"
+   },
+   {
+    "desde": 25.0,
+    "hasta": 25.0,
+    "texto": "SAPIENS / camina por",
+    "zona": "centro"
+   },
+   {
+    "desde": 25.5,
+    "hasta": 25.5,
+    "texto": "SAPIENS / tu cara",
+    "zona": "centro"
+   },
+   {
+    "desde": 26.0,
+    "hasta": 26.0,
+    "texto": "SAPIENS / Se siente",
+    "zona": "centro"
+   },
+   {
+    "desde": 26.5,
+    "hasta": 26.5,
+    "texto": "SAPIENS / por",
+    "zona": "centro"
+   },
+   {
+    "desde": 27.0,
+    "hasta": 27.0,
+    "texto": "SAPIENS / elolor",
+    "zona": "centro"
+   },
+   {
+    "desde": 27.5,
+    "hasta": 27.5,
+    "texto": "SAPIENS / quesale",
+    "zona": "centro"
+   },
+   {
+    "desde": 28.0,
+    "hasta": 28.0,
+    "texto": "SAPIENS / tuoreja",
+    "zona": "centro"
+   },
+   {
+    "desde": 28.5,
+    "hasta": 28.5,
+    "texto": "SAPIENS / Entra",
+    "zona": "centro"
+   },
+   {
+    "desde": 29.0,
+    "hasta": 29.0,
+    "texto": "buscando",
+    "zona": "abajo"
+   },
+   {
+    "desde": 29.5,
+    "hasta": 29.5,
+    "texto": "SAPIENS / de tu oido",
+    "zona": "centro"
+   },
+   {
+    "desde": 30.0,
+    "hasta": 30.0,
+    "texto": "ENS",
+    "zona": "arriba"
+   },
+   {
+    "desde": 30.5,
+    "hasta": 30.5,
+    "texto": "SAPIENS / elcalor",
+    "zona": "centro"
+   },
+   {
+    "desde": 31.0,
+    "hasta": 31.0,
+    "texto": "SAPIENS / yun",
+    "zona": "centro"
+   },
+   {
+    "desde": 31.5,
+    "hasta": 31.5,
+    "texto": "SAPIENS / lugar oscuro",
+    "zona": "centro"
+   },
+   {
+    "desde": 32.0,
+    "hasta": 32.0,
+    "texto": "PIE / Pero",
+    "zona": "centro"
+   },
+   {
+    "desde": 32.5,
+    "hasta": 33.0,
+    "texto": "quedan atoradas",
+    "zona": "abajo"
+   },
+   {
+    "desde": 33.5,
+    "hasta": 33.5,
+    "texto": "el canal",
+    "zona": "abajo"
+   },
+   {
+    "desde": 34.0,
+    "hasta": 34.0,
+    "texto": "auditivo",
+    "zona": "abajo"
+   },
+   {
+    "desde": 34.5,
+    "hasta": 34.5,
+    "texto": "es",
+    "zona": "abajo"
+   },
+   {
+    "desde": 35.0,
+    "hasta": 35.0,
+    "texto": "demasiado",
+    "zona": "abajo"
+   },
+   {
+    "desde": 35.5,
+    "hasta": 35.5,
+    "texto": "estrecho",
+    "zona": "abajo"
+   },
+   {
+    "desde": 36.0,
+    "hasta": 36.0,
+    "texto": "para salir",
+    "zona": "abajo"
+   },
+   {
+    "desde": 36.5,
+    "hasta": 36.5,
+    "texto": "SAPIENS / Mientras",
+    "zona": "centro"
+   },
+   {
+    "desde": 37.0,
+    "hasta": 37.0,
+    "texto": "SAPIENS / intentan",
+    "zona": "centro"
+   },
+   {
+    "desde": 37.5,
+    "hasta": 38.0,
+    "texto": "SAPIENS / sus patas",
+    "zona": "centro"
+   },
+   {
+    "desde": 38.5,
+    "hasta": 38.5,
+    "texto": "SAPIENS / raspan",
+    "zona": "centro"
+   },
+   {
+    "desde": 39.0,
+    "hasta": 39.0,
+    "texto": "SAPIENS / la piel",
+    "zona": "centro"
+   },
+   {
+    "desde": 39.5,
+    "hasta": 39.5,
+    "texto": "SAPIENS / provocando",
+    "zona": "centro"
+   },
+   {
+    "desde": 40.0,
+    "hasta": 40.0,
+    "texto": "SAPIENS / un dolor",
+    "zona": "centro"
+   },
+   {
+    "desde": 40.5,
+    "hasta": 40.5,
+    "texto": "SAPIENS / intenso",
+    "zona": "centro"
+   },
+   {
+    "desde": 41.0,
+    "hasta": 41.0,
+    "texto": "ENS / Contrario",
+    "zona": "centro"
+   },
+   {
+    "desde": 41.5,
+    "hasta": 41.5,
+    "texto": "losmitos",
+    "zona": "abajo"
+   },
+   {
+    "desde": 42.0,
+    "hasta": 42.0,
+    "texto": "losinsectos",
+    "zona": "abajo"
+   },
+   {
+    "desde": 42.5,
+    "hasta": 42.5,
+    "texto": "no pueden",
+    "zona": "abajo"
+   },
+   {
+    "desde": 43.0,
+    "hasta": 43.0,
+    "texto": "meterse",
+    "zona": "abajo"
+   },
+   {
+    "desde": 43.5,
+    "hasta": 44.0,
+    "texto": "tu cerebro",
+    "zona": "abajo"
+   },
+   {
+    "desde": 44.5,
+    "hasta": 44.5,
+    "texto": "SAPIENS / En estoscasos",
+    "zona": "centro"
+   },
+   {
+    "desde": 45.0,
+    "hasta": 45.0,
+    "texto": "SAPIENS / elmedico",
+    "zona": "centro"
+   },
+   {
+    "desde": 45.5,
+    "hasta": 45.5,
+    "texto": "SAPIENS / suele",
+    "zona": "centro"
+   },
+   {
+    "desde": 46.0,
+    "hasta": 46.0,
+    "texto": "SAPIENS / aceite",
+    "zona": "centro"
+   },
+   {
+    "desde": 46.5,
+    "hasta": 46.5,
+    "texto": "SAPIENS / para",
+    "zona": "centro"
+   },
+   {
+    "desde": 47.0,
+    "hasta": 47.0,
+    "texto": "SAPIENS / inmovilizar",
+    "zona": "centro"
+   },
+   {
+    "desde": 47.5,
+    "hasta": 47.5,
+    "texto": "SAPIENS / hacerque",
+    "zona": "centro"
+   },
+   {
+    "desde": 48.0,
+    "hasta": 48.0,
+    "texto": "SAPIENS / resbalen",
+    "zona": "centro"
+   },
+   {
+    "desde": 48.5,
+    "hasta": 48.5,
+    "texto": "SAPIENS / sandsap",
+    "zona": "centro"
+   },
+   {
+    "desde": 49.0,
+    "hasta": 49.5,
+    "texto": "SAPIENS / unas pinzas",
+    "zona": "centro"
+   },
+   {
+    "desde": 50.0,
+    "hasta": 50.0,
+    "texto": "SAPIENS / lasextrae",
+    "zona": "centro"
+   },
+   {
+    "desde": 50.5,
+    "hasta": 50.5,
+    "texto": "SAPIENS / solo",
+    "zona": "centro"
+   },
+   {
+    "desde": 51.0,
+    "hasta": 51.0,
+    "texto": "SAPIENS / movimiento",
+    "zona": "centro"
+   },
+   {
+    "desde": 51.5,
+    "hasta": 51.5,
+    "texto": "SAPIENS / Pero",
+    "zona": "centro"
+   },
+   {
+    "desde": 52.0,
+    "hasta": 52.0,
+    "texto": "SAPIENS / tener",
+    "zona": "centro"
+   },
+   {
+    "desde": 52.5,
+    "hasta": 52.5,
+    "texto": "SAPIENS",
+    "zona": "arriba"
+   },
+   {
+    "desde": 53.0,
+    "hasta": 53.0,
+    "texto": "SAPIENS / cuidado",
+    "zona": "centro"
+   },
+   {
+    "desde": 53.5,
+    "hasta": 53.5,
+    "texto": "SAPIENS / hace",
+    "zona": "centro"
+   },
+   {
+    "desde": 54.0,
+    "hasta": 54.0,
+    "texto": "SAPIENS / correctamente",
+    "zona": "centro"
+   },
+   {
+    "desde": 54.5,
+    "hasta": 54.5,
+    "texto": "SAPIENS / elanimal",
+    "zona": "centro"
+   },
+   {
+    "desde": 55.0,
+    "hasta": 55.5,
+    "texto": "SAPIENS / introducirse",
+    "zona": "centro"
+   },
+   {
+    "desde": 56.0,
+    "hasta": 56.0,
+    "texto": "SAPIENS / mas",
+    "zona": "centro"
+   },
+   {
+    "desde": 56.5,
+    "hasta": 56.5,
+    "texto": "SAPIENS / en eloido",
+    "zona": "centro"
+   },
+   {
+    "desde": 57.0,
+    "hasta": 57.0,
+    "texto": "haciendo",
+    "zona": "abajo"
+   },
+   {
+    "desde": 57.5,
+    "hasta": 57.5,
+    "texto": "sientas",
+    "zona": "abajo"
+   },
+   {
+    "desde": 58.0,
+    "hasta": 58.0,
+    "texto": "cada uno",
+    "zona": "abajo"
+   },
+   {
+    "desde": 58.5,
+    "hasta": 58.5,
+    "texto": "de sus",
+    "zona": "abajo"
+   },
+   {
+    "desde": 59.0,
+    "hasta": 59.0,
+    "texto": "movimientos",
+    "zona": "abajo"
+   },
+   {
+    "desde": 59.5,
+    "hasta": 59.5,
+    "texto": "dentro",
+    "zona": "abajo"
+   }
+  ],
+  "primer_texto_s": 0.0,
+  "texto_gancho": "SAPIENS / Si un | PIENS | SAPIENS / pesca | SAPIENS / en un dedo | SAPIENS / intentes",
+  "palabras_texto_gancho": 12,
+  "pct_tiempo_con_texto": 100,
+  "habla": {
+   "hay_voz": true,
+   "primera_palabra_s": 0.0,
+   "palabras": 213,
+   "palabras_por_seg": 3.55,
+   "palabras_por_seg_hablando": 3.88,
+   "palabras_primeros_3s": 14,
+   "frase_primeros_3s": "Si un anzuelo de pesca se te clava en un dedo, no intentes jalarlo"
+  },
+  "volumen": {
+   "integrado_lufs": -22.9,
+   "por_segundo": [
+    -51.0,
+    -21.3,
+    -22.4,
+    -22.7,
+    -22.0,
+    -22.3,
+    -25.5,
+    -23.2,
+    -23.9,
+    -22.4,
+    -25.8,
+    -24.0,
+    -22.7,
+    -22.6,
+    -21.9,
+    -23.8,
+    -22.8,
+    -23.6,
+    -23.5,
+    -24.1,
+    -23.3,
+    -23.7,
+    -23.5,
+    -22.7,
+    -23.4,
+    -26.2,
+    -21.0,
+    -21.1,
+    -23.1,
+    -21.8,
+    -23.7,
+    -22.2,
+    -22.7,
+    -22.2,
+    -22.2,
+    -22.4,
+    -24.1,
+    -23.1,
+    -22.9,
+    -24.3,
+    -23.1,
+    -23.6,
+    -23.8,
+    -24.1,
+    -24.3,
+    -23.5,
+    -24.2,
+    -23.5,
+    -23.8,
+    -22.7,
+    -22.8,
+    -23.8,
+    -23.6,
+    -22.8,
+    -22.8,
+    -22.8,
+    -22.3,
+    -24.3,
+    -22.4,
+    -23.4,
+    -32.0
+   ],
+   "silencios": []
+  }
+ },
+ "m": {
+  "vistas": 30100000,
+  "likes": 1600000,
+  "coment": 7015,
+  "compart": 112700,
+  "guard": 111233
+ },
+ "audio": {
+  "url": "https://vm.tiktok.com/YG7YvM2r2/",
+  "idioma": "es",
+  "modelo": "small",
+  "texto": "Si un anzuelo de pesca se te clava en un dedo, no intentes jalarlo porque podrías arrancar un pedazo completo de piel. Tampoco intentes sacarlo a la fuerza. Los anzuelos tienen una punta en forma de gancho que impide que salgan. En lugar de eso, el médico debe empujar cuidadosamente el anzuelo hacia adelante hasta que la punta salga por el otro lado de la piel. Después corta esa parte con unas pinzas de corte y desliza lentamente el resto del anzuelo hacia afuera. Algo similar ocurre cuando una cucaracha camina por tu cara. Se siente atraída por el olor que sale de tu oreja, entra buscando la cera de tu oído, el calor y un lugar oscuro. Pero muchas quedan atoradas porque el canal auditivo es demasiado estrecho para salir. Mientras intentan escapar, sus patas y alas raspan la piel provocando un dolor intenso. Contrario a los mitos, los insectos no pueden meterse hasta tu cerebro. En estos casos, el médico suele aplicar aceite para inmovilizarlas y hacer que resbalen. Después con unas pinzas las extrae en un solo movimiento, pero hay que tener mucho cuidado. Si no se hace correctamente, el animal puede introducirse cada vez más en el oído haciendo que sientas cada uno de sus movimientos dentro de ti.",
+  "segmentos": [
+   {
+    "inicio": 0.0,
+    "fin": 2.3,
+    "texto": "Si un anzuelo de pesca se te clava en un dedo,"
+   },
+   {
+    "inicio": 2.4,
+    "fin": 5.8,
+    "texto": "no intentes jalarlo porque podrías arrancar un pedazo completo de piel."
+   },
+   {
+    "inicio": 6.1,
+    "fin": 7.6,
+    "texto": "Tampoco intentes sacarlo a la fuerza."
+   },
+   {
+    "inicio": 8.1,
+    "fin": 10.9,
+    "texto": "Los anzuelos tienen una punta en forma de gancho que impide que salgan."
+   },
+   {
+    "inicio": 11.2,
+    "fin": 15.0,
+    "texto": "En lugar de eso, el médico debe empujar cuidadosamente el anzuelo hacia adelante"
+   },
+   {
+    "inicio": 15.0,
+    "fin": 17.6,
+    "texto": "hasta que la punta salga por el otro lado de la piel."
+   },
+   {
+    "inicio": 17.8,
+    "fin": 20.0,
+    "texto": "Después corta esa parte con unas pinzas de corte"
+   },
+   {
+    "inicio": 20.0,
+    "fin": 22.8,
+    "texto": "y desliza lentamente el resto del anzuelo hacia afuera."
+   },
+   {
+    "inicio": 23.1,
+    "fin": 25.7,
+    "texto": "Algo similar ocurre cuando una cucaracha camina por tu cara."
+   },
+   {
+    "inicio": 25.9,
+    "fin": 28.3,
+    "texto": "Se siente atraída por el olor que sale de tu oreja,"
+   },
+   {
+    "inicio": 28.3,
+    "fin": 31.9,
+    "texto": "entra buscando la cera de tu oído, el calor y un lugar oscuro."
+   },
+   {
+    "inicio": 32.3,
+    "fin": 36.2,
+    "texto": "Pero muchas quedan atoradas porque el canal auditivo es demasiado estrecho para salir."
+   },
+   {
+    "inicio": 36.6,
+    "fin": 40.8,
+    "texto": "Mientras intentan escapar, sus patas y alas raspan la piel provocando un dolor intenso."
+   },
+   {
+    "inicio": 41.0,
+    "fin": 44.2,
+    "texto": "Contrario a los mitos, los insectos no pueden meterse hasta tu cerebro."
+   },
+   {
+    "inicio": 44.5,
+    "fin": 48.5,
+    "texto": "En estos casos, el médico suele aplicar aceite para inmovilizarlas y hacer que resbalen."
+   },
+   {
+    "inicio": 48.7,
+    "fin": 53.0,
+    "texto": "Después con unas pinzas las extrae en un solo movimiento, pero hay que tener mucho cuidado."
+   },
+   {
+    "inicio": 53.3,
+    "fin": 56.9,
+    "texto": "Si no se hace correctamente, el animal puede introducirse cada vez más en el oído"
+   },
+   {
+    "inicio": 56.9,
+    "fin": 60.1,
+    "texto": "haciendo que sientas cada uno de sus movimientos dentro de ti."
+   }
+  ],
+  "descripcion": "Si te clavas un anzuelo NO lo jales 😳😨 #sabiasque #homosapienstv ",
+  "musica": "original sound – homosapiens"
+ }
+}

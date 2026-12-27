@@ -1,0 +1,464 @@
+{
+ "id": "vmy54zwd54",
+ "url": "https://vm.tiktok.com/YG7YvM2JU/",
+ "tiktok_id": "7178968208517483782",
+ "titulo": "El Everest a veces da miedo 😳🗻 #sabiasque #historia #terror",
+ "cuenta": "@homosapienstv",
+ "duracion": 55.0,
+ "ancho": 720,
+ "alto": 1280,
+ "frames": 186,
+ "paso": 0.3,
+ "hojas": [
+  {
+   "file": "hoja-01.jpg",
+   "desde": 0.0,
+   "hasta": 4.5
+  },
+  {
+   "file": "hoja-02.jpg",
+   "desde": 4.8,
+   "hasta": 9.3
+  },
+  {
+   "file": "hoja-03.jpg",
+   "desde": 9.6,
+   "hasta": 14.1
+  },
+  {
+   "file": "hoja-04.jpg",
+   "desde": 14.4,
+   "hasta": 18.9
+  },
+  {
+   "file": "hoja-05.jpg",
+   "desde": 19.2,
+   "hasta": 23.7
+  },
+  {
+   "file": "hoja-06.jpg",
+   "desde": 24.0,
+   "hasta": 28.5
+  },
+  {
+   "file": "hoja-07.jpg",
+   "desde": 28.8,
+   "hasta": 33.3
+  },
+  {
+   "file": "hoja-08.jpg",
+   "desde": 33.6,
+   "hasta": 38.1
+  },
+  {
+   "file": "hoja-09.jpg",
+   "desde": 38.4,
+   "hasta": 42.9
+  },
+  {
+   "file": "hoja-10.jpg",
+   "desde": 43.2,
+   "hasta": 47.7
+  },
+  {
+   "file": "hoja-11.jpg",
+   "desde": 48.0,
+   "hasta": 52.5
+  },
+  {
+   "file": "hoja-12.jpg",
+   "desde": 52.8,
+   "hasta": 55.5
+  }
+ ],
+ "portada": "portada.jpg",
+ "medidas": {
+  "cortes": [
+   5.97,
+   9.74,
+   10.44,
+   12.55,
+   14.61,
+   21.29,
+   23.59,
+   29.46,
+   32.17,
+   38.67,
+   40.47,
+   42.28,
+   47.95,
+   50.75
+  ],
+  "n_cortes": 14,
+  "primer_corte_s": 5.97,
+  "cortes_por_10s": 2.55,
+  "plano_medio_s": 3.67,
+  "plano_mas_largo_s": 6.68,
+  "texto_pantalla": [
+   {
+    "desde": 0.0,
+    "hasta": 5.5,
+    "texto": "Sabias que?",
+    "zona": "arriba"
+   },
+   {
+    "desde": 6.0,
+    "hasta": 6.0,
+    "texto": "te",
+    "zona": "abajo"
+   },
+   {
+    "desde": 6.5,
+    "hasta": 6.5,
+    "texto": "digo",
+    "zona": "abajo"
+   },
+   {
+    "desde": 7.0,
+    "hasta": 7.0,
+    "texto": "es",
+    "zona": "abajo"
+   },
+   {
+    "desde": 7.5,
+    "hasta": 7.5,
+    "texto": "comun",
+    "zona": "abajo"
+   },
+   {
+    "desde": 8.0,
+    "hasta": 8.0,
+    "texto": "que",
+    "zona": "abajo"
+   },
+   {
+    "desde": 8.5,
+    "hasta": 8.5,
+    "texto": "puedes",
+    "zona": "abajo"
+   },
+   {
+    "desde": 9.0,
+    "hasta": 9.0,
+    "texto": "la",
+    "zona": "abajo"
+   },
+   {
+    "desde": 11.0,
+    "hasta": 12.0,
+    "texto": "310",
+    "zona": "abajo"
+   },
+   {
+    "desde": 13.5,
+    "hasta": 14.0,
+    "texto": "EVEREST",
+    "zona": "abajo"
+   },
+   {
+    "desde": 17.0,
+    "hasta": 17.0,
+    "texto": "aterrador",
+    "zona": "arriba"
+   },
+   {
+    "desde": 17.5,
+    "hasta": 17.5,
+    "texto": "la mayoria",
+    "zona": "arriba"
+   },
+   {
+    "desde": 18.0,
+    "hasta": 18.0,
+    "texto": "de",
+    "zona": "arriba"
+   },
+   {
+    "desde": 18.5,
+    "hasta": 18.5,
+    "texto": "los muertos",
+    "zona": "arriba"
+   },
+   {
+    "desde": 19.0,
+    "hasta": 19.0,
+    "texto": "todavia",
+    "zona": "arriba"
+   },
+   {
+    "desde": 19.5,
+    "hasta": 20.0,
+    "texto": "siguen",
+    "zona": "arriba"
+   },
+   {
+    "desde": 20.5,
+    "hasta": 20.5,
+    "texto": "montana",
+    "zona": "arriba"
+   },
+   {
+    "desde": 21.5,
+    "hasta": 21.5,
+    "texto": "los cuerpos",
+    "zona": "arriba"
+   },
+   {
+    "desde": 22.0,
+    "hasta": 22.5,
+    "texto": "nunca",
+    "zona": "arriba"
+   },
+   {
+    "desde": 23.0,
+    "hasta": 23.0,
+    "texto": "han encontrado",
+    "zona": "arriba"
+   },
+   {
+    "desde": 28.0,
+    "hasta": 28.0,
+    "texto": "EXbEDILIOU",
+    "zona": "abajo"
+   },
+   {
+    "desde": 32.0,
+    "hasta": 32.5,
+    "texto": "Posible",
+    "zona": "abajo"
+   },
+   {
+    "desde": 33.0,
+    "hasta": 33.0,
+    "texto": "viendo",
+    "zona": "abajo"
+   },
+   {
+    "desde": 33.5,
+    "hasta": 33.5,
+    "texto": "cadaveres",
+    "zona": "abajo"
+   },
+   {
+    "desde": 34.0,
+    "hasta": 34.0,
+    "texto": "alli?",
+    "zona": "abajo"
+   },
+   {
+    "desde": 34.5,
+    "hasta": 34.5,
+    "texto": "acaso...",
+    "zona": "abajo"
+   },
+   {
+    "desde": 35.0,
+    "hasta": 35.0,
+    "texto": "nadie",
+    "zona": "abajo"
+   },
+   {
+    "desde": 35.5,
+    "hasta": 35.5,
+    "texto": "los quita?",
+    "zona": "abajo"
+   },
+   {
+    "desde": 40.5,
+    "hasta": 40.5,
+    "texto": "EI",
+    "zona": "abajo"
+   },
+   {
+    "desde": 41.0,
+    "hasta": 41.0,
+    "texto": "alpinista",
+    "zona": "abajo"
+   },
+   {
+    "desde": 41.5,
+    "hasta": 41.5,
+    "texto": "experimentado",
+    "zona": "abajo"
+   },
+   {
+    "desde": 42.5,
+    "hasta": 42.5,
+    "texto": "el mejor",
+    "zona": "abajo"
+   },
+   {
+    "desde": 43.0,
+    "hasta": 43.0,
+    "texto": "equipo",
+    "zona": "abajo"
+   },
+   {
+    "desde": 43.5,
+    "hasta": 43.5,
+    "texto": "garantiza",
+    "zona": "abajo"
+   },
+   {
+    "desde": 44.0,
+    "hasta": 44.0,
+    "texto": "llegar",
+    "zona": "abajo"
+   },
+   {
+    "desde": 44.5,
+    "hasta": 44.5,
+    "texto": "la cima",
+    "zona": "abajo"
+   },
+   {
+    "desde": 51.5,
+    "hasta": 51.5,
+    "texto": "VITAON",
+    "zona": "abajo"
+   }
+  ],
+  "primer_texto_s": 0.0,
+  "texto_gancho": "Sabias que?",
+  "palabras_texto_gancho": 2,
+  "pct_tiempo_con_texto": 49,
+  "habla": {
+   "hay_voz": true,
+   "primera_palabra_s": 1.97,
+   "palabras": 156,
+   "palabras_por_seg": 2.84,
+   "palabras_por_seg_hablando": 3.13,
+   "palabras_primeros_3s": 3,
+   "frase_primeros_3s": "Sabemos que este"
+  },
+  "volumen": {
+   "integrado_lufs": -14.0,
+   "por_segundo": [
+    -45.0,
+    -16.1,
+    -13.7,
+    -11.2,
+    -16.9,
+    -14.6,
+    -13.0,
+    -14.6,
+    -13.6,
+    -16.1,
+    -13.9,
+    -14.5,
+    -13.7,
+    -12.7,
+    -16.7,
+    -12.7,
+    -17.4,
+    -12.6,
+    -16.0,
+    -15.2,
+    -13.1,
+    -14.4,
+    -14.5,
+    -14.7,
+    -14.8,
+    -14.7,
+    -15.9,
+    -15.7,
+    -14.4,
+    -15.2,
+    -14.8,
+    -14.1,
+    -14.7,
+    -15.6,
+    -19.8,
+    -12.8,
+    -14.4,
+    -13.7,
+    -16.1,
+    -15.0,
+    -15.3,
+    -13.8,
+    -15.2,
+    -15.1,
+    -15.5,
+    -13.7,
+    -15.2,
+    -13.2,
+    -12.6,
+    -13.4,
+    -13.2,
+    -14.3,
+    -16.4,
+    -13.8,
+    -13.3,
+    -24.8
+   ],
+   "silencios": []
+  }
+ },
+ "m": {
+  "vistas": 17300000,
+  "likes": 1200000,
+  "coment": 1745,
+  "compart": 13000,
+  "guard": 72826
+ },
+ "audio": {
+  "url": "https://vm.tiktok.com/YG7YvM2JU/",
+  "idioma": "es",
+  "modelo": "small",
+  "texto": "Sabemos que este video es impactante y no me creería si te digo que es algo común que puedes ver en la montaña. ¿No es broma? Al menos 310 personas han muerto al intentar escalar el monte Everest, la montaña más alta del mundo. Lo aterrador es que la mayoría de los muertos todavía siguen en la montaña, algunos de los cuerpos nunca se han encontrado y algunos sirven como puntos de referencia. La mayor causa de muerte fue avalanchas, el clima y el mal de altura, pero ¿por qué es posible seguir viendo estos cadáveres allí? ¿Acaso nadie los quita? Pues es extremadamente difícil sacar un cadáver de una montaña tan dura. Incluso el alpinista más experimentado y con el mejor equipo no garantiza llegar a la cima, además que sería muy caro que varios cuerpos sean volado y desplazado a lugares inaccesibles donde no sea pisado antes o incluso están enterrados entre la nieve.",
+  "segmentos": [
+   {
+    "inicio": 2.0,
+    "fin": 7.5,
+    "texto": "Sabemos que este video es impactante y no me creería si te digo que es algo"
+   },
+   {
+    "inicio": 7.5,
+    "fin": 13.1,
+    "texto": "común que puedes ver en la montaña. ¿No es broma? Al menos 310 personas han muerto al intentar"
+   },
+   {
+    "inicio": 13.1,
+    "fin": 18.4,
+    "texto": "escalar el monte Everest, la montaña más alta del mundo. Lo aterrador es que la mayoría de los"
+   },
+   {
+    "inicio": 18.4,
+    "fin": 24.0,
+    "texto": "muertos todavía siguen en la montaña, algunos de los cuerpos nunca se han encontrado y algunos"
+   },
+   {
+    "inicio": 24.0,
+    "fin": 30.5,
+    "texto": "sirven como puntos de referencia. La mayor causa de muerte fue avalanchas, el clima y el mal de"
+   },
+   {
+    "inicio": 30.5,
+    "fin": 36.0,
+    "texto": "altura, pero ¿por qué es posible seguir viendo estos cadáveres allí? ¿Acaso nadie los quita?"
+   },
+   {
+    "inicio": 36.3,
+    "fin": 41.2,
+    "texto": "Pues es extremadamente difícil sacar un cadáver de una montaña tan dura. Incluso el alpinista"
+   },
+   {
+    "inicio": 41.2,
+    "fin": 46.2,
+    "texto": "más experimentado y con el mejor equipo no garantiza llegar a la cima, además que sería muy"
+   },
+   {
+    "inicio": 46.2,
+    "fin": 51.8,
+    "texto": "caro que varios cuerpos sean volado y desplazado a lugares inaccesibles donde no sea pisado antes"
+   },
+   {
+    "inicio": 51.8,
+    "fin": 54.8,
+    "texto": "o incluso están enterrados entre la nieve."
+   }
+  ],
+  "descripcion": "El Everest a veces da miedo 😳🗻 #sabiasque #historia #terror ",
+  "musica": "sonido original – homosapiens"
+ }
+}

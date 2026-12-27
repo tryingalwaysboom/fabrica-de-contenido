@@ -1,0 +1,914 @@
+{
+ "id": "vmy54vcyv33",
+ "url": "https://vm.tiktok.com/YG7YvMYDB/",
+ "tiktok_id": "7682235218140417287",
+ "titulo": "¿Como se forman los huevos de una gallina? 🤔 #sabiasque #homosapienstv",
+ "cuenta": "@homosapienstv",
+ "duracion": 61.0,
+ "ancho": 1080,
+ "alto": 1920,
+ "frames": 203,
+ "paso": 0.3,
+ "hojas": [
+  {
+   "file": "hoja-01.jpg",
+   "desde": 0.0,
+   "hasta": 4.5
+  },
+  {
+   "file": "hoja-02.jpg",
+   "desde": 4.8,
+   "hasta": 9.3
+  },
+  {
+   "file": "hoja-03.jpg",
+   "desde": 9.6,
+   "hasta": 14.1
+  },
+  {
+   "file": "hoja-04.jpg",
+   "desde": 14.4,
+   "hasta": 18.9
+  },
+  {
+   "file": "hoja-05.jpg",
+   "desde": 19.2,
+   "hasta": 23.7
+  },
+  {
+   "file": "hoja-06.jpg",
+   "desde": 24.0,
+   "hasta": 28.5
+  },
+  {
+   "file": "hoja-07.jpg",
+   "desde": 28.8,
+   "hasta": 33.3
+  },
+  {
+   "file": "hoja-08.jpg",
+   "desde": 33.6,
+   "hasta": 38.1
+  },
+  {
+   "file": "hoja-09.jpg",
+   "desde": 38.4,
+   "hasta": 42.9
+  },
+  {
+   "file": "hoja-10.jpg",
+   "desde": 43.2,
+   "hasta": 47.7
+  },
+  {
+   "file": "hoja-11.jpg",
+   "desde": 48.0,
+   "hasta": 52.5
+  },
+  {
+   "file": "hoja-12.jpg",
+   "desde": 52.8,
+   "hasta": 57.3
+  },
+  {
+   "file": "hoja-13.jpg",
+   "desde": 57.6,
+   "hasta": 60.6
+  }
+ ],
+ "portada": "portada.jpg",
+ "medidas": {
+  "cortes": [
+   2.07,
+   10.63,
+   16.52,
+   19.59,
+   21.45,
+   24.61,
+   32.72,
+   42.88,
+   45.9,
+   50.1,
+   54.12,
+   56.17,
+   58.51
+  ],
+  "n_cortes": 13,
+  "primer_corte_s": 2.07,
+  "cortes_por_10s": 2.13,
+  "plano_medio_s": 4.36,
+  "plano_mas_largo_s": 10.16,
+  "texto_pantalla": [
+   {
+    "desde": 0.0,
+    "hasta": 0.0,
+    "texto": "Cuando",
+    "zona": "abajo"
+   },
+   {
+    "desde": 0.5,
+    "hasta": 0.5,
+    "texto": "una gallina",
+    "zona": "abajo"
+   },
+   {
+    "desde": 1.0,
+    "hasta": 1.0,
+    "texto": "un huevo",
+    "zona": "abajo"
+   },
+   {
+    "desde": 1.5,
+    "hasta": 1.5,
+    "texto": "esehuevo / APIENS",
+    "zona": "abajo"
+   },
+   {
+    "desde": 2.0,
+    "hasta": 2.0,
+    "texto": "comenzo / SAPIENS",
+    "zona": "abajo"
+   },
+   {
+    "desde": 2.5,
+    "hasta": 2.5,
+    "texto": "a formarse / SAPIENS",
+    "zona": "abajo"
+   },
+   {
+    "desde": 3.0,
+    "hasta": 3.0,
+    "texto": "un dia / SAPIENS",
+    "zona": "abajo"
+   },
+   {
+    "desde": 3.5,
+    "hasta": 3.5,
+    "texto": "antes / SAPIENS",
+    "zona": "abajo"
+   },
+   {
+    "desde": 4.0,
+    "hasta": 4.0,
+    "texto": "antes / SAPIENg",
+    "zona": "abajo"
+   },
+   {
+    "desde": 4.5,
+    "hasta": 5.0,
+    "texto": "de su cuerpo / SAPIENS",
+    "zona": "abajo"
+   },
+   {
+    "desde": 5.5,
+    "hasta": 5.5,
+    "texto": "OpoL / SAPIENS",
+    "zona": "abajo"
+   },
+   {
+    "desde": 6.0,
+    "hasta": 6.0,
+    "texto": "en elovario / SAPIENS-D",
+    "zona": "abajo"
+   },
+   {
+    "desde": 6.5,
+    "hasta": 6.5,
+    "texto": "en elovario / SAPIENS",
+    "zona": "abajo"
+   },
+   {
+    "desde": 7.0,
+    "hasta": 7.0,
+    "texto": "apuop / SAPIENS",
+    "zona": "abajo"
+   },
+   {
+    "desde": 7.5,
+    "hasta": 7.5,
+    "texto": "hay muchas / SAPIENS",
+    "zona": "abajo"
+   },
+   {
+    "desde": 8.0,
+    "hasta": 8.0,
+    "texto": "yemas / SAPIENS",
+    "zona": "abajo"
+   },
+   {
+    "desde": 8.5,
+    "hasta": 8.5,
+    "texto": "creciendo / SAPIENS",
+    "zona": "abajo"
+   },
+   {
+    "desde": 9.0,
+    "hasta": 9.0,
+    "texto": "Cuando una / SAPIE",
+    "zona": "abajo"
+   },
+   {
+    "desde": 9.5,
+    "hasta": 9.5,
+    "texto": "porfin / SAPIENS",
+    "zona": "abajo"
+   },
+   {
+    "desde": 10.0,
+    "hasta": 10.0,
+    "texto": "madura / SAPIENS",
+    "zona": "abajo"
+   },
+   {
+    "desde": 10.5,
+    "hasta": 10.5,
+    "texto": "se desprende",
+    "zona": "abajo"
+   },
+   {
+    "desde": 11.0,
+    "hasta": 11.0,
+    "texto": "se desprende / APIENS",
+    "zona": "abajo"
+   },
+   {
+    "desde": 11.5,
+    "hasta": 11.5,
+    "texto": "yentra / APJENS",
+    "zona": "abajo"
+   },
+   {
+    "desde": 12.0,
+    "hasta": 12.0,
+    "texto": "conducto / SAPIENS",
+    "zona": "abajo"
+   },
+   {
+    "desde": 12.5,
+    "hasta": 12.5,
+    "texto": "llamado / SAPIENS",
+    "zona": "abajo"
+   },
+   {
+    "desde": 13.0,
+    "hasta": 13.5,
+    "texto": "oviducto / SAPIENS",
+    "zona": "abajo"
+   },
+   {
+    "desde": 14.0,
+    "hasta": 14.0,
+    "texto": "Primero",
+    "zona": "abajo"
+   },
+   {
+    "desde": 14.5,
+    "hasta": 14.5,
+    "texto": "layema",
+    "zona": "abajo"
+   },
+   {
+    "desde": 15.0,
+    "hasta": 15.0,
+    "texto": "poruna",
+    "zona": "abajo"
+   },
+   {
+    "desde": 15.5,
+    "hasta": 15.5,
+    "texto": "especie",
+    "zona": "abajo"
+   },
+   {
+    "desde": 16.0,
+    "hasta": 16.0,
+    "texto": "de embudo",
+    "zona": "abajo"
+   },
+   {
+    "desde": 16.5,
+    "hasta": 16.5,
+    "texto": "Sila gallina",
+    "zona": "abajo"
+   },
+   {
+    "desde": 17.0,
+    "hasta": 17.0,
+    "texto": "seapare? / SAPIENS",
+    "zona": "abajo"
+   },
+   {
+    "desde": 17.5,
+    "hasta": 17.5,
+    "texto": "con un gallo / SAPIENS",
+    "zona": "abajo"
+   },
+   {
+    "desde": 18.0,
+    "hasta": 18.0,
+    "texto": "Jnbe / SAPIENS",
+    "zona": "abajo"
+   },
+   {
+    "desde": 18.5,
+    "hasta": 18.5,
+    "texto": "puedeser / SAPIENS",
+    "zona": "abajo"
+   },
+   {
+    "desde": 19.0,
+    "hasta": 19.0,
+    "texto": "fecundada / SAPIENS",
+    "zona": "abajo"
+   },
+   {
+    "desde": 19.5,
+    "hasta": 19.5,
+    "texto": "Pero / SAPIENS",
+    "zona": "abajo"
+   },
+   {
+    "desde": 20.0,
+    "hasta": 20.0,
+    "texto": "ocurre",
+    "zona": "abajo"
+   },
+   {
+    "desde": 20.5,
+    "hasta": 20.5,
+    "texto": "elhuevo",
+    "zona": "abajo"
+   },
+   {
+    "desde": 21.0,
+    "hasta": 21.0,
+    "texto": "se formara / MENS",
+    "zona": "abajo"
+   },
+   {
+    "desde": 21.5,
+    "hasta": 21.5,
+    "texto": "exactamente / SAPIENS",
+    "zona": "abajo"
+   },
+   {
+    "desde": 22.0,
+    "hasta": 22.0,
+    "texto": "igual / SAPIENS",
+    "zona": "abajo"
+   },
+   {
+    "desde": 22.5,
+    "hasta": 22.5,
+    "texto": "nunca / SAPIENS",
+    "zona": "abajo"
+   },
+   {
+    "desde": 23.0,
+    "hasta": 23.5,
+    "texto": "convertirse / SAPIENS",
+    "zona": "abajo"
+   },
+   {
+    "desde": 24.0,
+    "hasta": 24.0,
+    "texto": "en pollito / SAPIENS",
+    "zona": "abajo"
+   },
+   {
+    "desde": 24.5,
+    "hasta": 24.5,
+    "texto": "Despues / SAPIER",
+    "zona": "abajo"
+   },
+   {
+    "desde": 25.0,
+    "hasta": 25.0,
+    "texto": "mientras / SAPIENS",
+    "zona": "abajo"
+   },
+   {
+    "desde": 25.5,
+    "hasta": 25.5,
+    "texto": "la yema / SAPIEI",
+    "zona": "abajo"
+   },
+   {
+    "desde": 26.0,
+    "hasta": 26.0,
+    "texto": "avanza / SAPIENS",
+    "zona": "abajo"
+   },
+   {
+    "desde": 26.5,
+    "hasta": 26.5,
+    "texto": "comienza / SAPIENS",
+    "zona": "abajo"
+   },
+   {
+    "desde": 27.0,
+    "hasta": 27.0,
+    "texto": "a cubrirse / SAPIENS",
+    "zona": "abajo"
+   },
+   {
+    "desde": 27.5,
+    "hasta": 27.5,
+    "texto": "con la / SAPIENS",
+    "zona": "abajo"
+   },
+   {
+    "desde": 28.0,
+    "hasta": 28.0,
+    "texto": "clara / SAPIENS",
+    "zona": "abajo"
+   },
+   {
+    "desde": 28.5,
+    "hasta": 28.5,
+    "texto": "Masadelante / SAPIENS",
+    "zona": "abajo"
+   },
+   {
+    "desde": 29.0,
+    "hasta": 29.0,
+    "texto": "seforman / SAPIENS",
+    "zona": "abajo"
+   },
+   {
+    "desde": 29.5,
+    "hasta": 29.5,
+    "texto": "dos membranas / SAPIENS",
+    "zona": "abajo"
+   },
+   {
+    "desde": 30.0,
+    "hasta": 30.5,
+    "texto": "muydelgadas / SAPIENS",
+    "zona": "abajo"
+   },
+   {
+    "desde": 31.0,
+    "hasta": 31.0,
+    "texto": "queenvuelven / SAPIENS",
+    "zona": "abajo"
+   },
+   {
+    "desde": 31.5,
+    "hasta": 31.5,
+    "texto": "opot / SAPIENS",
+    "zona": "abajo"
+   },
+   {
+    "desde": 32.0,
+    "hasta": 32.0,
+    "texto": "elinterior / SAPIENS",
+    "zona": "abajo"
+   },
+   {
+    "desde": 32.5,
+    "hasta": 32.5,
+    "texto": "Finalmente",
+    "zona": "abajo"
+   },
+   {
+    "desde": 33.0,
+    "hasta": 33.0,
+    "texto": "llega / SAP",
+    "zona": "abajo"
+   },
+   {
+    "desde": 33.5,
+    "hasta": 33.5,
+    "texto": "alaparte",
+    "zona": "abajo"
+   },
+   {
+    "desde": 34.0,
+    "hasta": 34.0,
+    "texto": "apuop",
+    "zona": "abajo"
+   },
+   {
+    "desde": 34.5,
+    "hasta": 34.5,
+    "texto": "mastiempo / SAPLE",
+    "zona": "abajo"
+   },
+   {
+    "desde": 35.0,
+    "hasta": 35.0,
+    "texto": "mas tiempo / APIENS",
+    "zona": "abajo"
+   },
+   {
+    "desde": 35.5,
+    "hasta": 36.0,
+    "texto": "20horas / SAPIENS",
+    "zona": "abajo"
+   },
+   {
+    "desde": 36.5,
+    "hasta": 36.5,
+    "texto": "Aqui / SAPIENS",
+    "zona": "abajo"
+   },
+   {
+    "desde": 37.0,
+    "hasta": 37.0,
+    "texto": "elcuerpo / SAPIENS",
+    "zona": "abajo"
+   },
+   {
+    "desde": 37.5,
+    "hasta": 37.5,
+    "texto": "de la gallina / SAPIENS",
+    "zona": "abajo"
+   },
+   {
+    "desde": 38.0,
+    "hasta": 38.0,
+    "texto": "comienza / SAPIENS",
+    "zona": "abajo"
+   },
+   {
+    "desde": 38.5,
+    "hasta": 38.5,
+    "texto": "elhuevo / SAPIENS",
+    "zona": "abajo"
+   },
+   {
+    "desde": 39.0,
+    "hasta": 39.0,
+    "texto": "carbonato / SAPIENS",
+    "zona": "abajo"
+   },
+   {
+    "desde": 39.5,
+    "hasta": 40.0,
+    "texto": "decalcio / SAPIENS",
+    "zona": "abajo"
+   },
+   {
+    "desde": 40.5,
+    "hasta": 40.5,
+    "texto": "lentamente / SAPIENS",
+    "zona": "abajo"
+   },
+   {
+    "desde": 41.0,
+    "hasta": 41.0,
+    "texto": "la cascara / SAPIENS",
+    "zona": "abajo"
+   },
+   {
+    "desde": 41.5,
+    "hasta": 41.5,
+    "texto": "dura / SAPIENS",
+    "zona": "abajo"
+   },
+   {
+    "desde": 42.0,
+    "hasta": 42.5,
+    "texto": "que conocemos / SAPIENS",
+    "zona": "abajo"
+   },
+   {
+    "desde": 43.0,
+    "hasta": 43.0,
+    "texto": "Tambien / SAPIENS",
+    "zona": "abajo"
+   },
+   {
+    "desde": 43.5,
+    "hasta": 43.5,
+    "texto": "seanaden / SAPIENS",
+    "zona": "abajo"
+   },
+   {
+    "desde": 44.0,
+    "hasta": 44.0,
+    "texto": "los pigmentos / SAPIENS",
+    "zona": "abajo"
+   },
+   {
+    "desde": 44.5,
+    "hasta": 44.5,
+    "texto": "que pueden / SAPIENS",
+    "zona": "abajo"
+   },
+   {
+    "desde": 45.0,
+    "hasta": 45.5,
+    "texto": "su color / SAPIENS",
+    "zona": "abajo"
+   },
+   {
+    "desde": 46.0,
+    "hasta": 46.0,
+    "texto": "termina / APIENS",
+    "zona": "abajo"
+   },
+   {
+    "desde": 46.5,
+    "hasta": 46.5,
+    "texto": "elhuevo / SAPIENS",
+    "zona": "abajo"
+   },
+   {
+    "desde": 47.0,
+    "hasta": 47.0,
+    "texto": "ya tiene",
+    "zona": "abajo"
+   },
+   {
+    "desde": 47.5,
+    "hasta": 47.5,
+    "texto": "su forma",
+    "zona": "abajo"
+   },
+   {
+    "desde": 48.0,
+    "hasta": 48.0,
+    "texto": "definitiva",
+    "zona": "abajo"
+   },
+   {
+    "desde": 48.5,
+    "hasta": 48.5,
+    "texto": "ysale / SAPIENS",
+    "zona": "abajo"
+   },
+   {
+    "desde": 49.0,
+    "hasta": 49.5,
+    "texto": "porla cloaca / SAPIENS",
+    "zona": "abajo"
+   },
+   {
+    "desde": 50.5,
+    "hasta": 50.5,
+    "texto": "elproceso",
+    "zona": "abajo"
+   },
+   {
+    "desde": 51.0,
+    "hasta": 51.0,
+    "texto": "tarda",
+    "zona": "abajo"
+   },
+   {
+    "desde": 51.5,
+    "hasta": 51.5,
+    "texto": "aproximadamente / SAPIENS",
+    "zona": "abajo"
+   },
+   {
+    "desde": 52.0,
+    "hasta": 52.0,
+    "texto": "entre 24",
+    "zona": "abajo"
+   },
+   {
+    "desde": 52.5,
+    "hasta": 52.5,
+    "texto": "entre24 / SAPIEN",
+    "zona": "abajo"
+   },
+   {
+    "desde": 53.0,
+    "hasta": 53.5,
+    "texto": "y26horas / SAPIENS",
+    "zona": "abajo"
+   },
+   {
+    "desde": 54.0,
+    "hasta": 54.0,
+    "texto": "Por eso / SAPIENS",
+    "zona": "abajo"
+   },
+   {
+    "desde": 54.5,
+    "hasta": 54.5,
+    "texto": "una gallina / SARIENS",
+    "zona": "abajo"
+   },
+   {
+    "desde": 55.0,
+    "hasta": 55.0,
+    "texto": "sana / SAPIENS",
+    "zona": "abajo"
+   },
+   {
+    "desde": 55.5,
+    "hasta": 55.5,
+    "texto": "producir / SAPIEI",
+    "zona": "abajo"
+   },
+   {
+    "desde": 56.0,
+    "hasta": 56.0,
+    "texto": "casi / SAPIENS",
+    "zona": "abajo"
+   },
+   {
+    "desde": 56.5,
+    "hasta": 56.5,
+    "texto": "un huevo / SAPIENS",
+    "zona": "abajo"
+   },
+   {
+    "desde": 57.0,
+    "hasta": 57.0,
+    "texto": "completo / IS",
+    "zona": "abajo"
+   },
+   {
+    "desde": 57.5,
+    "hasta": 57.5,
+    "texto": "cada dia",
+    "zona": "abajo"
+   },
+   {
+    "desde": 58.0,
+    "hasta": 58.0,
+    "texto": "cada dia / IENS",
+    "zona": "abajo"
+   },
+   {
+    "desde": 58.5,
+    "hasta": 60.0,
+    "texto": "SAPIENS",
+    "zona": "abajo"
+   },
+   {
+    "desde": 60.5,
+    "hasta": 60.5,
+    "texto": "SAPIEN",
+    "zona": "abajo"
+   }
+  ],
+  "primer_texto_s": 0.0,
+  "texto_gancho": "Cuando | una gallina | un huevo | esehuevo / APIENS | comenzo / SAPIENS | a formarse / SAPIENS",
+  "palabras_texto_gancho": 12,
+  "pct_tiempo_con_texto": 99,
+  "habla": {
+   "hay_voz": true,
+   "primera_palabra_s": 0.0,
+   "palabras": 186,
+   "palabras_por_seg": 3.05,
+   "palabras_por_seg_hablando": 3.69,
+   "palabras_primeros_3s": 12,
+   "frase_primeros_3s": "Cuando una gallina pone un huevo, ese huevo comenzó a formarse casi"
+  },
+  "volumen": {
+   "integrado_lufs": -16.9,
+   "por_segundo": [
+    -47.4,
+    -14.9,
+    -16.1,
+    -16.0,
+    -16.9,
+    -19.0,
+    -16.7,
+    -18.0,
+    -16.9,
+    -16.5,
+    -17.1,
+    -16.6,
+    -17.0,
+    -18.8,
+    -16.3,
+    -16.3,
+    -17.6,
+    -16.5,
+    -17.9,
+    -20.1,
+    -16.3,
+    -16.9,
+    -16.7,
+    -17.8,
+    -21.1,
+    -16.2,
+    -18.2,
+    -16.7,
+    -18.4,
+    -16.6,
+    -16.0,
+    -16.1,
+    -18.5,
+    -15.7,
+    -17.4,
+    -18.0,
+    -19.3,
+    -16.1,
+    -16.1,
+    -17.1,
+    -16.7,
+    -17.1,
+    -18.0,
+    -16.0,
+    -16.6,
+    -18.0,
+    -18.2,
+    -16.7,
+    -16.6,
+    -17.6,
+    -18.8,
+    -16.8,
+    -17.6,
+    -17.6,
+    -16.9,
+    -16.3,
+    -16.4,
+    -17.5,
+    -22.6,
+    -26.7,
+    -31.6
+   ],
+   "silencios": []
+  }
+ },
+ "m": {
+  "vistas": 19200000,
+  "likes": 1200000,
+  "coment": 7504,
+  "compart": 155400,
+  "guard": 102020
+ },
+ "audio": {
+  "url": "https://vm.tiktok.com/YG7YvMYDB/",
+  "idioma": "es",
+  "modelo": "small",
+  "texto": "Cuando una gallina pone un huevo, ese huevo comenzó a formarse casi un día antes dentro de su cuerpo. Todo empieza en el ovario, donde hay muchas pequeñas yemas creciendo, cuando una por fin madura, se desprende y entra en un conducto llamado obiducto. Primero la yema pasa por una especie de embudo, si la gallina se apareó con un gallo aquí puede ser fecundada. Pero si no ocurre, el huevo se formará exactamente igual, solo que nunca podrá convertirse en pollito. Después, mientras la yema avanza, comienza a cubrirse con la clara, más adelante se forman dos membranas muy delgadas que envuelven todo el interior. Finalmente llega a la parte donde pasará más tiempo, unas 20 horas. Aquí el cuerpo de la gallina comienza a cubrir el huevo con carbonato de calcio formando lentamente la cascaradura que conocemos. También se añaden los pigmentos que pueden darle su color. Cuando termina, el huevo ya tiene su forma definitiva y sale por la cloaca. Todo el proceso tarda aproximadamente entre 24 y 26 horas. Por eso una gallina sana puede producir casi un huevo completo cada día.",
+  "segmentos": [
+   {
+    "inicio": 0.0,
+    "fin": 4.5,
+    "texto": "Cuando una gallina pone un huevo, ese huevo comenzó a formarse casi un día antes dentro"
+   },
+   {
+    "inicio": 4.5,
+    "fin": 9.4,
+    "texto": "de su cuerpo. Todo empieza en el ovario, donde hay muchas pequeñas yemas creciendo, cuando"
+   },
+   {
+    "inicio": 9.4,
+    "fin": 14.4,
+    "texto": "una por fin madura, se desprende y entra en un conducto llamado obiducto. Primero la"
+   },
+   {
+    "inicio": 14.4,
+    "fin": 18.5,
+    "texto": "yema pasa por una especie de embudo, si la gallina se apareó con un gallo aquí puede"
+   },
+   {
+    "inicio": 18.5,
+    "fin": 22.8,
+    "texto": "ser fecundada. Pero si no ocurre, el huevo se formará exactamente igual, solo que nunca"
+   },
+   {
+    "inicio": 22.8,
+    "fin": 27.6,
+    "texto": "podrá convertirse en pollito. Después, mientras la yema avanza, comienza a cubrirse"
+   },
+   {
+    "inicio": 27.6,
+    "fin": 32.3,
+    "texto": "con la clara, más adelante se forman dos membranas muy delgadas que envuelven todo el interior."
+   },
+   {
+    "inicio": 32.8,
+    "fin": 37.4,
+    "texto": "Finalmente llega a la parte donde pasará más tiempo, unas 20 horas. Aquí el cuerpo de"
+   },
+   {
+    "inicio": 37.4,
+    "fin": 41.7,
+    "texto": "la gallina comienza a cubrir el huevo con carbonato de calcio formando lentamente la cascaradura"
+   },
+   {
+    "inicio": 41.7,
+    "fin": 46.6,
+    "texto": "que conocemos. También se añaden los pigmentos que pueden darle su color. Cuando termina,"
+   },
+   {
+    "inicio": 46.9,
+    "fin": 51.3,
+    "texto": "el huevo ya tiene su forma definitiva y sale por la cloaca. Todo el proceso tarda"
+   },
+   {
+    "inicio": 51.3,
+    "fin": 56.4,
+    "texto": "aproximadamente entre 24 y 26 horas. Por eso una gallina sana puede producir casi"
+   },
+   {
+    "inicio": 56.4,
+    "fin": 58.0,
+    "texto": "un huevo completo cada día."
+   }
+  ],
+  "descripcion": "¿Como se forman los huevos de una gallina? 🤔 #sabiasque #homosapienstv ",
+  "musica": "original sound – homosapiens"
+ }
+}

@@ -1,0 +1,991 @@
+{
+ "id": "vmy54va0j22",
+ "url": "https://vm.tiktok.com/YG77wKPjP/",
+ "tiktok_id": "7701844853621067028",
+ "titulo": "¿Como sacarse una pestaña del ojo? 🤔 #sabiasque #homosapienstv",
+ "cuenta": "@homosapienstv",
+ "duracion": 62.0,
+ "ancho": 1080,
+ "alto": 1920,
+ "frames": 208,
+ "paso": 0.3,
+ "hojas": [
+  {
+   "file": "hoja-01.jpg",
+   "desde": 0.0,
+   "hasta": 4.5
+  },
+  {
+   "file": "hoja-02.jpg",
+   "desde": 4.8,
+   "hasta": 9.3
+  },
+  {
+   "file": "hoja-03.jpg",
+   "desde": 9.6,
+   "hasta": 14.1
+  },
+  {
+   "file": "hoja-04.jpg",
+   "desde": 14.4,
+   "hasta": 18.9
+  },
+  {
+   "file": "hoja-05.jpg",
+   "desde": 19.2,
+   "hasta": 23.7
+  },
+  {
+   "file": "hoja-06.jpg",
+   "desde": 24.0,
+   "hasta": 28.5
+  },
+  {
+   "file": "hoja-07.jpg",
+   "desde": 28.8,
+   "hasta": 33.3
+  },
+  {
+   "file": "hoja-08.jpg",
+   "desde": 33.6,
+   "hasta": 38.1
+  },
+  {
+   "file": "hoja-09.jpg",
+   "desde": 38.4,
+   "hasta": 42.9
+  },
+  {
+   "file": "hoja-10.jpg",
+   "desde": 43.2,
+   "hasta": 47.7
+  },
+  {
+   "file": "hoja-11.jpg",
+   "desde": 48.0,
+   "hasta": 52.5
+  },
+  {
+   "file": "hoja-12.jpg",
+   "desde": 52.8,
+   "hasta": 57.3
+  },
+  {
+   "file": "hoja-13.jpg",
+   "desde": 57.6,
+   "hasta": 62.1
+  }
+ ],
+ "portada": "portada.jpg",
+ "medidas": {
+  "cortes": [
+   1.37,
+   2.77,
+   7.7,
+   9.23,
+   20.9,
+   25.9,
+   30.17,
+   35.57,
+   37.9,
+   47.6,
+   49.03,
+   59.9
+  ],
+  "n_cortes": 12,
+  "primer_corte_s": 1.37,
+  "cortes_por_10s": 1.94,
+  "plano_medio_s": 4.77,
+  "plano_mas_largo_s": 11.67,
+  "texto_pantalla": [
+   {
+    "desde": 0.0,
+    "hasta": 0.0,
+    "texto": "tadonde / SAPIENS",
+    "zona": "abajo"
+   },
+   {
+    "desde": 0.5,
+    "hasta": 0.5,
+    "texto": "pestana / SAPIENS",
+    "zona": "abajo"
+   },
+   {
+    "desde": 1.0,
+    "hasta": 1.0,
+    "texto": "cuando / SAPIENS",
+    "zona": "abajo"
+   },
+   {
+    "desde": 1.5,
+    "hasta": 1.5,
+    "texto": "se temete / SAPIENS",
+    "zona": "abajo"
+   },
+   {
+    "desde": 2.0,
+    "hasta": 2.5,
+    "texto": "en elojo? / SAPIENS",
+    "zona": "abajo"
+   },
+   {
+    "desde": 3.0,
+    "hasta": 3.0,
+    "texto": "una pestana / SAPIEN",
+    "zona": "abajo"
+   },
+   {
+    "desde": 3.5,
+    "hasta": 3.5,
+    "texto": "semete / SAPIENS",
+    "zona": "abajo"
+   },
+   {
+    "desde": 4.0,
+    "hasta": 4.0,
+    "texto": "en tuojo / SAPIENS",
+    "zona": "abajo"
+   },
+   {
+    "desde": 4.5,
+    "hasta": 4.5,
+    "texto": "yde pronto / SAPIENS",
+    "zona": "abajo"
+   },
+   {
+    "desde": 5.0,
+    "hasta": 5.5,
+    "texto": "desaparece / SAPIENS",
+    "zona": "abajo"
+   },
+   {
+    "desde": 6.0,
+    "hasta": 6.0,
+    "texto": "sentirse / SAPIENS",
+    "zona": "abajo"
+   },
+   {
+    "desde": 6.5,
+    "hasta": 6.5,
+    "texto": "como si / SAPIENS",
+    "zona": "abajo"
+   },
+   {
+    "desde": 7.0,
+    "hasta": 7.0,
+    "texto": "opepanb / SAPIENS",
+    "zona": "abajo"
+   },
+   {
+    "desde": 7.5,
+    "hasta": 7.5,
+    "texto": "atrapada / SAPIENS",
+    "zona": "abajo"
+   },
+   {
+    "desde": 8.0,
+    "hasta": 8.0,
+    "texto": "detras",
+    "zona": "abajo"
+   },
+   {
+    "desde": 8.5,
+    "hasta": 8.5,
+    "texto": "ocular",
+    "zona": "abajo"
+   },
+   {
+    "desde": 9.0,
+    "hasta": 9.0,
+    "texto": "ocular / SAPIENS",
+    "zona": "abajo"
+   },
+   {
+    "desde": 9.5,
+    "hasta": 9.5,
+    "texto": "peroeso / SAPIENS",
+    "zona": "abajo"
+   },
+   {
+    "desde": 10.0,
+    "hasta": 10.0,
+    "texto": "nunca / SAPIENS",
+    "zona": "abajo"
+   },
+   {
+    "desde": 10.5,
+    "hasta": 11.0,
+    "texto": "pasar / SAPIENS",
+    "zona": "abajo"
+   },
+   {
+    "desde": 11.5,
+    "hasta": 11.5,
+    "texto": "estä / SAPIENS",
+    "zona": "abajo"
+   },
+   {
+    "desde": 12.0,
+    "hasta": 12.0,
+    "texto": "por / SAPIENS",
+    "zona": "abajo"
+   },
+   {
+    "desde": 12.5,
+    "hasta": 12.5,
+    "texto": "una membrana / SAPIENS",
+    "zona": "abajo"
+   },
+   {
+    "desde": 13.0,
+    "hasta": 13.0,
+    "texto": "llamada / SAPIENS",
+    "zona": "abajo"
+   },
+   {
+    "desde": 13.5,
+    "hasta": 13.5,
+    "texto": "conjuntiva",
+    "zona": "abajo"
+   },
+   {
+    "desde": 14.0,
+    "hasta": 14.0,
+    "texto": "conjuntiva / SAPIENS",
+    "zona": "abajo"
+   },
+   {
+    "desde": 14.5,
+    "hasta": 14.5,
+    "texto": "una especie / SAPIENS",
+    "zona": "abajo"
+   },
+   {
+    "desde": 15.0,
+    "hasta": 15.0,
+    "texto": "de bolsillo / SAPIENS",
+    "zona": "abajo"
+   },
+   {
+    "desde": 15.5,
+    "hasta": 15.5,
+    "texto": "cerrado / SAPIENS",
+    "zona": "abajo"
+   },
+   {
+    "desde": 16.0,
+    "hasta": 16.0,
+    "texto": "debajo / SAPIENS",
+    "zona": "abajo"
+   },
+   {
+    "desde": 16.5,
+    "hasta": 16.5,
+    "texto": "de los / SAPIENS",
+    "zona": "abajo"
+   },
+   {
+    "desde": 17.0,
+    "hasta": 17.0,
+    "texto": "SAPIENS",
+    "zona": "abajo"
+   },
+   {
+    "desde": 17.5,
+    "hasta": 17.5,
+    "texto": "la pestana / SAPIENS",
+    "zona": "abajo"
+   },
+   {
+    "desde": 18.0,
+    "hasta": 18.0,
+    "texto": "normalmente / SAPIENS",
+    "zona": "abajo"
+   },
+   {
+    "desde": 18.5,
+    "hasta": 18.5,
+    "texto": "epanb / SAPIENS",
+    "zona": "abajo"
+   },
+   {
+    "desde": 19.0,
+    "hasta": 19.0,
+    "texto": "atrapada / SAPIENS",
+    "zona": "abajo"
+   },
+   {
+    "desde": 19.5,
+    "hasta": 19.5,
+    "texto": "mientras / SAPIENS",
+    "zona": "abajo"
+   },
+   {
+    "desde": 20.0,
+    "hasta": 20.0,
+    "texto": "las lagrimas",
+    "zona": "abajo"
+   },
+   {
+    "desde": 20.5,
+    "hasta": 20.5,
+    "texto": "yel parpadeo / SAPIENS",
+    "zona": "abajo"
+   },
+   {
+    "desde": 21.0,
+    "hasta": 21.0,
+    "texto": "yelparpadeo / SAPIENS",
+    "zona": "abajo"
+   },
+   {
+    "desde": 21.5,
+    "hasta": 21.5,
+    "texto": "la empujan / SAPIENS",
+    "zona": "abajo"
+   },
+   {
+    "desde": 22.0,
+    "hasta": 22.0,
+    "texto": "apoco / SAPIENS",
+    "zona": "abajo"
+   },
+   {
+    "desde": 22.5,
+    "hasta": 22.5,
+    "texto": "hacia / SAPIENS",
+    "zona": "abajo"
+   },
+   {
+    "desde": 23.0,
+    "hasta": 23.0,
+    "texto": "una esquina / SAPIENS",
+    "zona": "abajo"
+   },
+   {
+    "desde": 23.5,
+    "hasta": 23.5,
+    "texto": "despues / SAPIENS",
+    "zona": "abajo"
+   },
+   {
+    "desde": 24.0,
+    "hasta": 24.0,
+    "texto": "apand / SAPIENS",
+    "zona": "abajo"
+   },
+   {
+    "desde": 24.5,
+    "hasta": 24.5,
+    "texto": "sola / SAPIENS",
+    "zona": "abajo"
+   },
+   {
+    "desde": 25.0,
+    "hasta": 25.0,
+    "texto": "las lagrimas / SAPIENS",
+    "zona": "abajo"
+   },
+   {
+    "desde": 25.5,
+    "hasta": 25.5,
+    "texto": "las lgrimas / SAPIENS",
+    "zona": "abajo"
+   },
+   {
+    "desde": 26.0,
+    "hasta": 26.0,
+    "texto": "sisigue / SAPIENS",
+    "zona": "abajo"
+   },
+   {
+    "desde": 26.5,
+    "hasta": 26.5,
+    "texto": "molestando / SAPIENS",
+    "zona": "abajo"
+   },
+   {
+    "desde": 27.0,
+    "hasta": 27.0,
+    "texto": "normalmente / SAPIENS",
+    "zona": "abajo"
+   },
+   {
+    "desde": 27.5,
+    "hasta": 27.5,
+    "texto": "basta / SAPIENS",
+    "zona": "abajo"
+   },
+   {
+    "desde": 28.0,
+    "hasta": 28.0,
+    "texto": "con enjuagar / SAPIENS",
+    "zona": "abajo"
+   },
+   {
+    "desde": 28.5,
+    "hasta": 28.5,
+    "texto": "elojo / SAPIENS",
+    "zona": "abajo"
+   },
+   {
+    "desde": 29.0,
+    "hasta": 29.0,
+    "texto": "conagua / SAPIENS",
+    "zona": "abajo"
+   },
+   {
+    "desde": 29.5,
+    "hasta": 29.5,
+    "texto": "osuero / SAPIENS",
+    "zona": "abajo"
+   },
+   {
+    "desde": 30.0,
+    "hasta": 30.0,
+    "texto": "SAPIEN",
+    "zona": "abajo"
+   },
+   {
+    "desde": 30.5,
+    "hasta": 30.5,
+    "texto": "SAPIENS",
+    "zona": "abajo"
+   },
+   {
+    "desde": 31.0,
+    "hasta": 31.0,
+    "texto": "iqué pasa",
+    "zona": "abajo"
+   },
+   {
+    "desde": 31.5,
+    "hasta": 31.5,
+    "texto": "te tragas",
+    "zona": "abajo"
+   },
+   {
+    "desde": 32.0,
+    "hasta": 32.0,
+    "texto": "un pelo? / SAPIENS",
+    "zona": "abajo"
+   },
+   {
+    "desde": 32.5,
+    "hasta": 32.5,
+    "texto": "SAPIENS",
+    "zona": "abajo"
+   },
+   {
+    "desde": 33.0,
+    "hasta": 33.0,
+    "texto": "elcabello / SAPIENS",
+    "zona": "abajo"
+   },
+   {
+    "desde": 33.5,
+    "hasta": 33.5,
+    "texto": "hecho / SAPIENS",
+    "zona": "abajo"
+   },
+   {
+    "desde": 34.0,
+    "hasta": 34.0,
+    "texto": "principalmente / APIE",
+    "zona": "abajo"
+   },
+   {
+    "desde": 34.5,
+    "hasta": 35.0,
+    "texto": "de queratina / SAPIENS",
+    "zona": "abajo"
+   },
+   {
+    "desde": 35.5,
+    "hasta": 35.5,
+    "texto": "tu cuerpo / SAPIENS",
+    "zona": "abajo"
+   },
+   {
+    "desde": 36.0,
+    "hasta": 36.0,
+    "texto": "practicamente / SAPIENS",
+    "zona": "abajo"
+   },
+   {
+    "desde": 36.5,
+    "hasta": 36.5,
+    "texto": "apando / SAPIENS",
+    "zona": "abajo"
+   },
+   {
+    "desde": 37.0,
+    "hasta": 37.5,
+    "texto": "digerirlo / SAPIENS",
+    "zona": "abajo"
+   },
+   {
+    "desde": 38.0,
+    "hasta": 38.0,
+    "texto": "asique / SAPIENS",
+    "zona": "abajo"
+   },
+   {
+    "desde": 38.5,
+    "hasta": 38.5,
+    "texto": "baja / SAPIENS",
+    "zona": "abajo"
+   },
+   {
+    "desde": 39.0,
+    "hasta": 39.5,
+    "texto": "esofago / SAPIENS",
+    "zona": "abajo"
+   },
+   {
+    "desde": 40.0,
+    "hasta": 40.0,
+    "texto": "alestomago / ISAPIEM",
+    "zona": "abajo"
+   },
+   {
+    "desde": 40.5,
+    "hasta": 40.5,
+    "texto": "alestomago / SAPA",
+    "zona": "abajo"
+   },
+   {
+    "desde": 41.0,
+    "hasta": 41.0,
+    "texto": "ydespues / SAPIE",
+    "zona": "abajo"
+   },
+   {
+    "desde": 41.5,
+    "hasta": 41.5,
+    "texto": "pasa / SAPIENS",
+    "zona": "abajo"
+   },
+   {
+    "desde": 42.0,
+    "hasta": 42.0,
+    "texto": "alintestino / SAPIENS.",
+    "zona": "abajo"
+   },
+   {
+    "desde": 42.5,
+    "hasta": 42.5,
+    "texto": "sin cambiar",
+    "zona": "abajo"
+   },
+   {
+    "desde": 43.0,
+    "hasta": 43.0,
+    "texto": "sin cambiar / SAPIENS",
+    "zona": "abajo"
+   },
+   {
+    "desde": 43.5,
+    "hasta": 43.5,
+    "texto": "normalmente / SAPIENS",
+    "zona": "abajo"
+   },
+   {
+    "desde": 44.0,
+    "hasta": 44.0,
+    "texto": "termina / SAPIENS",
+    "zona": "abajo"
+   },
+   {
+    "desde": 44.5,
+    "hasta": 44.5,
+    "texto": "mezclandose / SAPIENS",
+    "zona": "abajo"
+   },
+   {
+    "desde": 45.0,
+    "hasta": 45.0,
+    "texto": "con los / SAPIENS.",
+    "zona": "abajo"
+   },
+   {
+    "desde": 45.5,
+    "hasta": 45.5,
+    "texto": "alimentos / SAPIENS",
+    "zona": "abajo"
+   },
+   {
+    "desde": 46.0,
+    "hasta": 46.0,
+    "texto": "delcuerpo / SAPIENS",
+    "zona": "abajo"
+   },
+   {
+    "desde": 46.5,
+    "hasta": 46.5,
+    "texto": "enlasheces / SAPIENS",
+    "zona": "abajo"
+   },
+   {
+    "desde": 47.0,
+    "hasta": 47.0,
+    "texto": "en las heces / SAPIENS",
+    "zona": "abajo"
+   },
+   {
+    "desde": 47.5,
+    "hasta": 47.5,
+    "texto": "elproblema / SAPIENS",
+    "zona": "abajo"
+   },
+   {
+    "desde": 48.0,
+    "hasta": 48.0,
+    "texto": "aparece / SAPIENS",
+    "zona": "abajo"
+   },
+   {
+    "desde": 48.5,
+    "hasta": 48.5,
+    "texto": "sitragas / SAPIENS",
+    "zona": "abajo"
+   },
+   {
+    "desde": 49.0,
+    "hasta": 49.0,
+    "texto": "grandes / SAPIENS",
+    "zona": "abajo"
+   },
+   {
+    "desde": 49.5,
+    "hasta": 49.5,
+    "texto": "cantidades",
+    "zona": "abajo"
+   },
+   {
+    "desde": 50.0,
+    "hasta": 50.5,
+    "texto": "repetidamente / SAPIENS",
+    "zona": "abajo"
+   },
+   {
+    "desde": 51.0,
+    "hasta": 51.0,
+    "texto": "los pelos / SAPIENS",
+    "zona": "abajo"
+   },
+   {
+    "desde": 51.5,
+    "hasta": 51.5,
+    "texto": "pueden / SAPIENS",
+    "zona": "abajo"
+   },
+   {
+    "desde": 52.0,
+    "hasta": 52.5,
+    "texto": "a enredarse / SAPIENS",
+    "zona": "abajo"
+   },
+   {
+    "desde": 53.0,
+    "hasta": 53.5,
+    "texto": "delestomago / SAPIENS",
+    "zona": "abajo"
+   },
+   {
+    "desde": 54.0,
+    "hasta": 54.0,
+    "texto": "yformar / SAPIENS",
+    "zona": "abajo"
+   },
+   {
+    "desde": 54.5,
+    "hasta": 54.5,
+    "texto": "unamasa / SAPIENS",
+    "zona": "abajo"
+   },
+   {
+    "desde": 55.0,
+    "hasta": 55.0,
+    "texto": "compacta / SAPIENS",
+    "zona": "abajo"
+   },
+   {
+    "desde": 55.5,
+    "hasta": 55.5,
+    "texto": "llamada / SAPIENS",
+    "zona": "abajo"
+   },
+   {
+    "desde": 56.0,
+    "hasta": 56.5,
+    "texto": "tricobezoar / SAPIENS",
+    "zona": "abajo"
+   },
+   {
+    "desde": 57.0,
+    "hasta": 57.0,
+    "texto": "en casos / SAPIENS",
+    "zona": "abajo"
+   },
+   {
+    "desde": 57.5,
+    "hasta": 57.5,
+    "texto": "extremos / SAPIENS",
+    "zona": "abajo"
+   },
+   {
+    "desde": 58.0,
+    "hasta": 58.0,
+    "texto": "esa bola / SAPIENS",
+    "zona": "abajo"
+   },
+   {
+    "desde": 58.5,
+    "hasta": 58.5,
+    "texto": "puede / SAPIENS",
+    "zona": "abajo"
+   },
+   {
+    "desde": 59.0,
+    "hasta": 59.0,
+    "texto": "crecer / SAPIENS",
+    "zona": "abajo"
+   },
+   {
+    "desde": 59.5,
+    "hasta": 59.5,
+    "texto": "tanto / SAPIENS",
+    "zona": "abajo"
+   },
+   {
+    "desde": 60.0,
+    "hasta": 60.0,
+    "texto": "que incluso / SAPIENS",
+    "zona": "abajo"
+   },
+   {
+    "desde": 60.5,
+    "hasta": 60.5,
+    "texto": "necesite / SAPIENS",
+    "zona": "abajo"
+   },
+   {
+    "desde": 61.0,
+    "hasta": 61.0,
+    "texto": "serretirada / SAPIENS",
+    "zona": "abajo"
+   },
+   {
+    "desde": 61.5,
+    "hasta": 62.0,
+    "texto": "con cirugia / SAPIENS",
+    "zona": "abajo"
+   }
+  ],
+  "primer_texto_s": 0.0,
+  "texto_gancho": "tadonde / SAPIENS | pestana / SAPIENS | cuando / SAPIENS | se temete / SAPIENS | en elojo? / SAPIENS",
+  "palabras_texto_gancho": 12,
+  "pct_tiempo_con_texto": 100,
+  "habla": {
+   "hay_voz": true,
+   "primera_palabra_s": 0.0,
+   "palabras": 194,
+   "palabras_por_seg": 3.13,
+   "palabras_por_seg_hablando": 3.4,
+   "palabras_primeros_3s": 14,
+   "frase_primeros_3s": "¿A dónde va una pestaña cuando se te mete en el ojo? Cuando una"
+  },
+  "volumen": {
+   "integrado_lufs": -20.8,
+   "por_segundo": [
+    -49.8,
+    -20.3,
+    -20.9,
+    -19.8,
+    -21.9,
+    -20.4,
+    -19.7,
+    -20.1,
+    -20.5,
+    -20.6,
+    -19.7,
+    -21.4,
+    -20.7,
+    -21.4,
+    -20.8,
+    -19.2,
+    -21.1,
+    -22.4,
+    -20.6,
+    -21.3,
+    -22.2,
+    -21.2,
+    -22.9,
+    -23.0,
+    -19.4,
+    -22.3,
+    -20.3,
+    -21.5,
+    -21.1,
+    -21.0,
+    -22.3,
+    -21.6,
+    -22.3,
+    -19.9,
+    -21.5,
+    -22.0,
+    -21.9,
+    -22.9,
+    -19.8,
+    -22.5,
+    -22.2,
+    -21.0,
+    -21.4,
+    -20.4,
+    -20.1,
+    -20.9,
+    -20.5,
+    -21.3,
+    -20.6,
+    -21.1,
+    -21.3,
+    -21.0,
+    -20.4,
+    -21.5,
+    -21.1,
+    -21.0,
+    -21.9,
+    -20.5,
+    -21.7,
+    -22.2,
+    -20.4,
+    -20.5,
+    -23.9
+   ],
+   "silencios": []
+  }
+ },
+ "m": {
+  "vistas": 32400000,
+  "likes": 1400000,
+  "coment": 5362,
+  "compart": 89600,
+  "guard": 109454
+ },
+ "audio": {
+  "url": "https://vm.tiktok.com/YG77wKPjP/",
+  "idioma": "es",
+  "modelo": "small",
+  "texto": "¿A dónde va una pestaña cuando se te mete en el ojo? Cuando una pestaña se mete en tu ojo y de pronto desaparece, puedes sentirse como si hubiera quedado atrapada detrás del globo ocular, pero eso casi nunca puede pasar. El ojo está rodeado por una membrana llamada conjuntiva, que forma una especie de bolsillo cerrado debajo de los párpados. La pestaña normalmente queda atrapada ahí mientras las lágrimas y el parpadeo la empujan poco a poco hacia una esquina. Después, puedes salir sola con las lágrimas. Si sigue molestando, normalmente basta con enjuagar el ojo con agua o suero. ¿Y qué pasa cuando te tragas un pelo? Como el cabello está hecho principalmente de keratina, tu cuerpo prácticamente no puede digerirlo. Así que el pelo baja por el esófago, llega al estómago y después pasa al intestino casi sin cambiar. Normalmente termina mezclándose con los alimentos y sale del cuerpo en las heces. El problema aparece si tragas grandes cantidades repetidamente. Los pelos pueden empezar a enredarse dentro del estómago y formar una masa compacta llamada tricobesoar. En casos extremos, esa bola puede crecer tanto que incluso necesite ser retirada con cirugía.",
+  "segmentos": [
+   {
+    "inicio": 0.0,
+    "fin": 2.6,
+    "texto": "¿A dónde va una pestaña cuando se te mete en el ojo?"
+   },
+   {
+    "inicio": 2.7,
+    "fin": 5.6,
+    "texto": "Cuando una pestaña se mete en tu ojo y de pronto desaparece,"
+   },
+   {
+    "inicio": 5.8,
+    "fin": 9.1,
+    "texto": "puedes sentirse como si hubiera quedado atrapada detrás del globo ocular,"
+   },
+   {
+    "inicio": 9.3,
+    "fin": 11.0,
+    "texto": "pero eso casi nunca puede pasar."
+   },
+   {
+    "inicio": 11.3,
+    "fin": 14.2,
+    "texto": "El ojo está rodeado por una membrana llamada conjuntiva,"
+   },
+   {
+    "inicio": 14.4,
+    "fin": 17.3,
+    "texto": "que forma una especie de bolsillo cerrado debajo de los párpados."
+   },
+   {
+    "inicio": 17.5,
+    "fin": 19.6,
+    "texto": "La pestaña normalmente queda atrapada ahí"
+   },
+   {
+    "inicio": 19.6,
+    "fin": 23.5,
+    "texto": "mientras las lágrimas y el parpadeo la empujan poco a poco hacia una esquina."
+   },
+   {
+    "inicio": 23.7,
+    "fin": 25.7,
+    "texto": "Después, puedes salir sola con las lágrimas."
+   },
+   {
+    "inicio": 25.7,
+    "fin": 29.9,
+    "texto": "Si sigue molestando, normalmente basta con enjuagar el ojo con agua o suero."
+   },
+   {
+    "inicio": 30.2,
+    "fin": 32.5,
+    "texto": "¿Y qué pasa cuando te tragas un pelo?"
+   },
+   {
+    "inicio": 32.8,
+    "fin": 35.3,
+    "texto": "Como el cabello está hecho principalmente de keratina,"
+   },
+   {
+    "inicio": 35.6,
+    "fin": 37.8,
+    "texto": "tu cuerpo prácticamente no puede digerirlo."
+   },
+   {
+    "inicio": 38.0,
+    "fin": 40.6,
+    "texto": "Así que el pelo baja por el esófago, llega al estómago"
+   },
+   {
+    "inicio": 40.6,
+    "fin": 43.2,
+    "texto": "y después pasa al intestino casi sin cambiar."
+   },
+   {
+    "inicio": 43.5,
+    "fin": 47.3,
+    "texto": "Normalmente termina mezclándose con los alimentos y sale del cuerpo en las heces."
+   },
+   {
+    "inicio": 47.6,
+    "fin": 50.7,
+    "texto": "El problema aparece si tragas grandes cantidades repetidamente."
+   },
+   {
+    "inicio": 51.1,
+    "fin": 53.8,
+    "texto": "Los pelos pueden empezar a enredarse dentro del estómago"
+   },
+   {
+    "inicio": 53.8,
+    "fin": 56.8,
+    "texto": "y formar una masa compacta llamada tricobesoar."
+   },
+   {
+    "inicio": 57.0,
+    "fin": 59.6,
+    "texto": "En casos extremos, esa bola puede crecer tanto"
+   },
+   {
+    "inicio": 59.6,
+    "fin": 62.3,
+    "texto": "que incluso necesite ser retirada con cirugía."
+   }
+  ],
+  "descripcion": "¿Como sacarse una pestaña del ojo? 🤔 #sabiasque #homosapienstv ",
+  "musica": "original sound – homosapiens"
+ }
+}

@@ -1,0 +1,569 @@
+{
+ "id": "vmy54v85314",
+ "url": "https://vm.tiktok.com/YG7YvMF3g/",
+ "tiktok_id": "7054702045437218054",
+ "titulo": "Por esta razón no pudiste agarrar el peluche que tanto deseabas 😔 #experimento #reto #vlog",
+ "cuenta": "@homosapienstv",
+ "duracion": 75.0,
+ "ancho": 576,
+ "alto": 1024,
+ "frames": 250,
+ "paso": 0.3,
+ "hojas": [
+  {
+   "file": "hoja-01.jpg",
+   "desde": 0.0,
+   "hasta": 4.5
+  },
+  {
+   "file": "hoja-02.jpg",
+   "desde": 4.8,
+   "hasta": 9.3
+  },
+  {
+   "file": "hoja-03.jpg",
+   "desde": 9.6,
+   "hasta": 14.1
+  },
+  {
+   "file": "hoja-04.jpg",
+   "desde": 14.4,
+   "hasta": 18.9
+  },
+  {
+   "file": "hoja-05.jpg",
+   "desde": 19.2,
+   "hasta": 23.7
+  },
+  {
+   "file": "hoja-06.jpg",
+   "desde": 24.0,
+   "hasta": 28.5
+  },
+  {
+   "file": "hoja-07.jpg",
+   "desde": 28.8,
+   "hasta": 33.3
+  },
+  {
+   "file": "hoja-08.jpg",
+   "desde": 33.6,
+   "hasta": 38.1
+  },
+  {
+   "file": "hoja-09.jpg",
+   "desde": 38.4,
+   "hasta": 42.9
+  },
+  {
+   "file": "hoja-10.jpg",
+   "desde": 43.2,
+   "hasta": 47.7
+  },
+  {
+   "file": "hoja-11.jpg",
+   "desde": 48.0,
+   "hasta": 52.5
+  },
+  {
+   "file": "hoja-12.jpg",
+   "desde": 52.8,
+   "hasta": 57.3
+  },
+  {
+   "file": "hoja-13.jpg",
+   "desde": 57.6,
+   "hasta": 62.1
+  },
+  {
+   "file": "hoja-14.jpg",
+   "desde": 62.4,
+   "hasta": 66.9
+  },
+  {
+   "file": "hoja-15.jpg",
+   "desde": 67.2,
+   "hasta": 71.7
+  },
+  {
+   "file": "hoja-16.jpg",
+   "desde": 72.0,
+   "hasta": 74.7
+  }
+ ],
+ "portada": "portada.jpg",
+ "medidas": {
+  "cortes": [
+   4.55,
+   9.07,
+   10.63,
+   13.27,
+   17.77,
+   25.62,
+   28.92,
+   34.13,
+   37.18,
+   58.22,
+   60.58,
+   62.85,
+   70.12,
+   72.33
+  ],
+  "n_cortes": 14,
+  "primer_corte_s": 4.55,
+  "cortes_por_10s": 1.87,
+  "plano_medio_s": 5.0,
+  "plano_mas_largo_s": 21.04,
+  "texto_pantalla": [
+   {
+    "desde": 0.0,
+    "hasta": 0.0,
+    "texto": "Por esta razon nunca / atrapas nada en las / maquinas de garras ii",
+    "zona": "arriba"
+   },
+   {
+    "desde": 0.5,
+    "hasta": 1.5,
+    "texto": "Por esta razon nunca / atrapas nada en las / maquinas de garras",
+    "zona": "arriba"
+   },
+   {
+    "desde": 2.0,
+    "hasta": 2.5,
+    "texto": "Por esta razon nunca / atrapas nada en las / maquinas de garras ii",
+    "zona": "arriba"
+   },
+   {
+    "desde": 4.5,
+    "hasta": 4.5,
+    "texto": "SMLFS / THE LOS LLAGE",
+    "zona": "arriba"
+   },
+   {
+    "desde": 5.0,
+    "hasta": 5.0,
+    "texto": "SMULF / THE LOS LLAGE",
+    "zona": "arriba"
+   },
+   {
+    "desde": 5.5,
+    "hasta": 5.5,
+    "texto": "SMU&F / THE LOS LLAG",
+    "zona": "arriba"
+   },
+   {
+    "desde": 6.0,
+    "hasta": 6.0,
+    "texto": "SME / THE LOS LL.AE / ONLY",
+    "zona": "centro"
+   },
+   {
+    "desde": 6.5,
+    "hasta": 6.5,
+    "texto": "THE LOS LLAGR / ONLY",
+    "zona": "centro"
+   },
+   {
+    "desde": 7.0,
+    "hasta": 7.0,
+    "texto": "SMRAI / THE VILLAGE / ONLY",
+    "zona": "centro"
+   },
+   {
+    "desde": 7.5,
+    "hasta": 7.5,
+    "texto": "SM / THE / ONLY",
+    "zona": "centro"
+   },
+   {
+    "desde": 8.0,
+    "hasta": 8.0,
+    "texto": "SM / THE LOS",
+    "zona": "arriba"
+   },
+   {
+    "desde": 8.5,
+    "hasta": 8.5,
+    "texto": "SMR / THE L",
+    "zona": "arriba"
+   },
+   {
+    "desde": 9.5,
+    "hasta": 9.5,
+    "texto": "SUGaR Loar",
+    "zona": "arriba"
+   },
+   {
+    "desde": 10.0,
+    "hasta": 10.0,
+    "texto": "SUGaR LOaF",
+    "zona": "arriba"
+   },
+   {
+    "desde": 10.5,
+    "hasta": 12.0,
+    "texto": "00",
+    "zona": "arriba"
+   },
+   {
+    "desde": 12.5,
+    "hasta": 12.5,
+    "texto": "00 / 00",
+    "zona": "arriba"
+   },
+   {
+    "desde": 13.5,
+    "hasta": 16.5,
+    "texto": "00",
+    "zona": "arriba"
+   },
+   {
+    "desde": 17.0,
+    "hasta": 17.5,
+    "texto": "00 / 00",
+    "zona": "centro"
+   },
+   {
+    "desde": 20.5,
+    "hasta": 20.5,
+    "texto": "XO",
+    "zona": "arriba"
+   },
+   {
+    "desde": 24.0,
+    "hasta": 24.0,
+    "texto": "boci",
+    "zona": "arriba"
+   },
+   {
+    "desde": 25.0,
+    "hasta": 25.0,
+    "texto": "AO",
+    "zona": "arriba"
+   },
+   {
+    "desde": 26.0,
+    "hasta": 26.0,
+    "texto": "ND",
+    "zona": "centro"
+   },
+   {
+    "desde": 28.0,
+    "hasta": 28.0,
+    "texto": "TIRG",
+    "zona": "abajo"
+   },
+   {
+    "desde": 31.0,
+    "hasta": 31.0,
+    "texto": "AO",
+    "zona": "arriba"
+   },
+   {
+    "desde": 32.0,
+    "hasta": 32.0,
+    "texto": "LAS",
+    "zona": "arriba"
+   },
+   {
+    "desde": 34.0,
+    "hasta": 34.0,
+    "texto": "LASMAU",
+    "zona": "arriba"
+   },
+   {
+    "desde": 34.5,
+    "hasta": 34.5,
+    "texto": "LAS MAQUINAS / TIENEN / REGULAC",
+    "zona": "arriba"
+   },
+   {
+    "desde": 35.0,
+    "hasta": 36.5,
+    "texto": "LAS MAQUINAS / TIENEN / REGULACIONES..",
+    "zona": "arriba"
+   },
+   {
+    "desde": 38.0,
+    "hasta": 38.0,
+    "texto": "FU",
+    "zona": "centro"
+   },
+   {
+    "desde": 38.5,
+    "hasta": 41.0,
+    "texto": "FUERZA",
+    "zona": "centro"
+   },
+   {
+    "desde": 46.5,
+    "hasta": 48.0,
+    "texto": "1en15",
+    "zona": "centro"
+   },
+   {
+    "desde": 49.0,
+    "hasta": 49.0,
+    "texto": "X15",
+    "zona": "centro"
+   },
+   {
+    "desde": 49.5,
+    "hasta": 49.5,
+    "texto": "FUE / X15",
+    "zona": "centro"
+   },
+   {
+    "desde": 50.0,
+    "hasta": 55.5,
+    "texto": "FUERZA / X15",
+    "zona": "centro"
+   },
+   {
+    "desde": 56.0,
+    "hasta": 56.0,
+    "texto": "FUERZA / 1X15",
+    "zona": "centro"
+   },
+   {
+    "desde": 56.5,
+    "hasta": 57.5,
+    "texto": "FUERZA / X15",
+    "zona": "centro"
+   },
+   {
+    "desde": 59.5,
+    "hasta": 59.5,
+    "texto": "OORFUEIE / LAPOR / AO STTLI LOUE COLOH",
+    "zona": "arriba"
+   },
+   {
+    "desde": 61.0,
+    "hasta": 61.0,
+    "texto": "OKEM2",
+    "zona": "arriba"
+   },
+   {
+    "desde": 62.0,
+    "hasta": 62.0,
+    "texto": "2C",
+    "zona": "arriba"
+   },
+   {
+    "desde": 62.5,
+    "hasta": 62.5,
+    "texto": "XO",
+    "zona": "arriba"
+   },
+   {
+    "desde": 63.0,
+    "hasta": 63.0,
+    "texto": "SUGaR",
+    "zona": "arriba"
+   },
+   {
+    "desde": 70.5,
+    "hasta": 70.5,
+    "texto": "oal",
+    "zona": "arriba"
+   },
+   {
+    "desde": 71.0,
+    "hasta": 71.0,
+    "texto": "LOaF",
+    "zona": "arriba"
+   }
+  ],
+  "primer_texto_s": 0.0,
+  "texto_gancho": "Por esta razon nunca / atrapas nada en las / maquinas de garras ii | Por esta razon nunca / atrapas nada en las / maquinas de garras | Por esta razon nunca / atrapas nada en las / maquinas de garras ii",
+  "palabras_texto_gancho": 35,
+  "pct_tiempo_con_texto": 53,
+  "habla": {
+   "hay_voz": true,
+   "primera_palabra_s": 0.0,
+   "palabras": 237,
+   "palabras_por_seg": 3.16,
+   "palabras_por_seg_hablando": 3.56,
+   "palabras_primeros_3s": 14,
+   "frase_primeros_3s": "Iniciando con el truco de estas máquinas debes saber que estas se llenan con"
+  },
+  "volumen": {
+   "integrado_lufs": -8.6,
+   "por_segundo": [
+    -41.6,
+    -9.1,
+    -8.0,
+    -9.1,
+    -10.0,
+    -8.9,
+    -11.3,
+    -8.8,
+    -7.4,
+    -8.2,
+    -8.7,
+    -7.2,
+    -8.9,
+    -8.7,
+    -7.8,
+    -7.9,
+    -9.9,
+    -8.4,
+    -9.3,
+    -8.2,
+    -9.3,
+    -9.1,
+    -8.9,
+    -8.2,
+    -7.7,
+    -9.3,
+    -8.1,
+    -9.6,
+    -8.7,
+    -8.9,
+    -9.2,
+    -9.0,
+    -7.8,
+    -8.8,
+    -12.7,
+    -8.4,
+    -13.4,
+    -12.4,
+    -7.9,
+    -9.8,
+    -9.6,
+    -8.8,
+    -8.7,
+    -7.4,
+    -11.7,
+    -8.7,
+    -7.7,
+    -9.4,
+    -11.4,
+    -7.6,
+    -8.4,
+    -8.4,
+    -8.3,
+    -14.2,
+    -8.6,
+    -8.3,
+    -7.9,
+    -9.2,
+    -10.9,
+    -7.8,
+    -9.4,
+    -8.4,
+    -8.8,
+    -8.5,
+    -8.0,
+    -8.6,
+    -8.7,
+    -9.7,
+    -8.4,
+    -11.1,
+    -9.0,
+    -9.8,
+    -9.2,
+    -7.2,
+    -9.2
+   ],
+   "silencios": []
+  }
+ },
+ "m": {
+  "vistas": 22700000,
+  "likes": 1600000,
+  "coment": 6095,
+  "compart": 36500,
+  "guard": 75910
+ },
+ "audio": {
+  "url": "https://vm.tiktok.com/YG7YvMF3g/",
+  "idioma": "es",
+  "modelo": "small",
+  "texto": "Iniciando con el truco de estas máquinas debes saber que estas se llenan con productos específicos, los se les puede poner cualquier cosa. Si te has dado cuenta, por lo regular son peluches y estos están hechos de materiales bastante lisos. Esto los hace resbalatizos para la garra y evita que tenga un buen agarre en ella. La forma de este también importa mucho, por lo regular siempre usarán peluches con las formas más difíciles para la garra. De esta manera se minimizan las posibilidades de que consigas algo. Hasta aquí todo correcto y evidente, pero aún hay más trucos. El propietario de un lugar de estas máquinas confirmó lo que todo el mundo sospechaba desde hace tiempo. Las máquinas tienen regulaciones. Tienen configuraciones de fuerza variables para las garras. Están diseñadas para que paguen y tras una cierta cantidad de juegos se otorga el juguete. Para algunas máquinas la probabilidad es de 1 en 15, es decir, por cada 15 juegos la garra aplicará más fuerza sobre el juguete facilitando su extracción. Si eres el desafortunado que no tiene la probabilidad, la garra aplicará menos fuerza en tu juego y eso dificultará mucho que ganes algo. Pero en cuanto se hayan cumplido los 15 juegos, esta cambiará la variable de la fuerza y te facilitará todo, sin duda algo sorprendente. No es que tengas mala suerte o este salado, simplemente es parte de un pequeño negocio.",
+  "segmentos": [
+   {
+    "inicio": 0.0,
+    "fin": 4.5,
+    "texto": "Iniciando con el truco de estas máquinas debes saber que estas se llenan con productos específicos,"
+   },
+   {
+    "inicio": 4.6,
+    "fin": 9.0,
+    "texto": "los se les puede poner cualquier cosa. Si te has dado cuenta, por lo regular son peluches"
+   },
+   {
+    "inicio": 9.0,
+    "fin": 14.0,
+    "texto": "y estos están hechos de materiales bastante lisos. Esto los hace resbalatizos para la"
+   },
+   {
+    "inicio": 14.0,
+    "fin": 18.2,
+    "texto": "garra y evita que tenga un buen agarre en ella. La forma de este también importa mucho,"
+   },
+   {
+    "inicio": 18.4,
+    "fin": 22.2,
+    "texto": "por lo regular siempre usarán peluches con las formas más difíciles para la garra."
+   },
+   {
+    "inicio": 22.3,
+    "fin": 26.3,
+    "texto": "De esta manera se minimizan las posibilidades de que consigas algo. Hasta aquí todo"
+   },
+   {
+    "inicio": 26.3,
+    "fin": 30.9,
+    "texto": "correcto y evidente, pero aún hay más trucos. El propietario de un lugar de estas máquinas"
+   },
+   {
+    "inicio": 30.9,
+    "fin": 36.3,
+    "texto": "confirmó lo que todo el mundo sospechaba desde hace tiempo. Las máquinas tienen regulaciones."
+   },
+   {
+    "inicio": 37.1,
+    "fin": 41.0,
+    "texto": "Tienen configuraciones de fuerza variables para las garras. Están diseñadas para"
+   },
+   {
+    "inicio": 41.0,
+    "fin": 45.7,
+    "texto": "que paguen y tras una cierta cantidad de juegos se otorga el juguete. Para algunas máquinas la"
+   },
+   {
+    "inicio": 45.7,
+    "fin": 51.4,
+    "texto": "probabilidad es de 1 en 15, es decir, por cada 15 juegos la garra aplicará más fuerza sobre"
+   },
+   {
+    "inicio": 51.4,
+    "fin": 56.0,
+    "texto": "el juguete facilitando su extracción. Si eres el desafortunado que no tiene la probabilidad,"
+   },
+   {
+    "inicio": 56.0,
+    "fin": 60.3,
+    "texto": "la garra aplicará menos fuerza en tu juego y eso dificultará mucho que ganes algo."
+   },
+   {
+    "inicio": 62.2,
+    "fin": 67.0,
+    "texto": "Pero en cuanto se hayan cumplido los 15 juegos, esta cambiará la variable de la fuerza y te"
+   },
+   {
+    "inicio": 67.0,
+    "fin": 72.2,
+    "texto": "facilitará todo, sin duda algo sorprendente. No es que tengas mala suerte o este salado,"
+   },
+   {
+    "inicio": 72.4,
+    "fin": 74.6,
+    "texto": "simplemente es parte de un pequeño negocio."
+   }
+  ],
+  "descripcion": "Por esta razón no pudiste agarrar el peluche que tanto deseabas 😔 #experimento #reto #vlog",
+  "musica": "sonido original – homosapiens"
+ }
+}

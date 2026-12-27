@@ -1,0 +1,885 @@
+{
+ "id": "vmy5502b128",
+ "url": "https://vm.tiktok.com/YG77wKDh1/",
+ "tiktok_id": "7697781980116618517",
+ "titulo": "¿Porque algunas personas pueden doblar los dedos tanto? 😳 #sabiasque #homosapienstv",
+ "cuenta": "@homosapienstv",
+ "duracion": 60.0,
+ "ancho": 1080,
+ "alto": 1920,
+ "frames": 200,
+ "paso": 0.3,
+ "hojas": [
+  {
+   "file": "hoja-01.jpg",
+   "desde": 0.0,
+   "hasta": 4.5
+  },
+  {
+   "file": "hoja-02.jpg",
+   "desde": 4.8,
+   "hasta": 9.3
+  },
+  {
+   "file": "hoja-03.jpg",
+   "desde": 9.6,
+   "hasta": 14.1
+  },
+  {
+   "file": "hoja-04.jpg",
+   "desde": 14.4,
+   "hasta": 18.9
+  },
+  {
+   "file": "hoja-05.jpg",
+   "desde": 19.2,
+   "hasta": 23.7
+  },
+  {
+   "file": "hoja-06.jpg",
+   "desde": 24.0,
+   "hasta": 28.5
+  },
+  {
+   "file": "hoja-07.jpg",
+   "desde": 28.8,
+   "hasta": 33.3
+  },
+  {
+   "file": "hoja-08.jpg",
+   "desde": 33.6,
+   "hasta": 38.1
+  },
+  {
+   "file": "hoja-09.jpg",
+   "desde": 38.4,
+   "hasta": 42.9
+  },
+  {
+   "file": "hoja-10.jpg",
+   "desde": 43.2,
+   "hasta": 47.7
+  },
+  {
+   "file": "hoja-11.jpg",
+   "desde": 48.0,
+   "hasta": 52.5
+  },
+  {
+   "file": "hoja-12.jpg",
+   "desde": 52.8,
+   "hasta": 57.3
+  },
+  {
+   "file": "hoja-13.jpg",
+   "desde": 57.6,
+   "hasta": 59.7
+  }
+ ],
+ "portada": "portada.jpg",
+ "medidas": {
+  "cortes": [
+   17.3,
+   20.07,
+   28.77,
+   31.2,
+   34.07,
+   38.73,
+   41.97,
+   43.9,
+   46.37,
+   54.83,
+   56.67
+  ],
+  "n_cortes": 11,
+  "primer_corte_s": 17.3,
+  "cortes_por_10s": 1.83,
+  "plano_medio_s": 5.0,
+  "plano_mas_largo_s": 17.3,
+  "texto_pantalla": [
+   {
+    "desde": 0.0,
+    "hasta": 0.0,
+    "texto": "Porque / SAPIENS",
+    "zona": "abajo"
+   },
+   {
+    "desde": 0.5,
+    "hasta": 0.5,
+    "texto": "personas / SAPIENS",
+    "zona": "abajo"
+   },
+   {
+    "desde": 1.0,
+    "hasta": 1.0,
+    "texto": "pueden / SAPIENS",
+    "zona": "abajo"
+   },
+   {
+    "desde": 1.5,
+    "hasta": 1.5,
+    "texto": "doblar / SAPIENS",
+    "zona": "abajo"
+   },
+   {
+    "desde": 2.0,
+    "hasta": 2.0,
+    "texto": "losdedos / SAPIENS",
+    "zona": "abajo"
+   },
+   {
+    "desde": 2.5,
+    "hasta": 2.5,
+    "texto": "muchisimo / SAPIENS",
+    "zona": "abajo"
+   },
+   {
+    "desde": 3.0,
+    "hasta": 3.0,
+    "texto": "mas / SAPIENS",
+    "zona": "abajo"
+   },
+   {
+    "desde": 3.5,
+    "hasta": 4.0,
+    "texto": "que otras / SAPIENS",
+    "zona": "abajo"
+   },
+   {
+    "desde": 4.5,
+    "hasta": 4.5,
+    "texto": "empieza / SAPIENS",
+    "zona": "abajo"
+   },
+   {
+    "desde": 5.0,
+    "hasta": 5.0,
+    "texto": "tejidos / SAPIENS",
+    "zona": "abajo"
+   },
+   {
+    "desde": 5.5,
+    "hasta": 5.5,
+    "texto": "mantienen / SAPIENS",
+    "zona": "abajo"
+   },
+   {
+    "desde": 6.0,
+    "hasta": 6.0,
+    "texto": "unida / SAPIENS",
+    "zona": "abajo"
+   },
+   {
+    "desde": 6.5,
+    "hasta": 7.0,
+    "texto": "la articulacion / SAPIENS",
+    "zona": "abajo"
+   },
+   {
+    "desde": 7.5,
+    "hasta": 7.5,
+    "texto": "Normalmente / SAPIENS",
+    "zona": "abajo"
+   },
+   {
+    "desde": 8.0,
+    "hasta": 8.0,
+    "texto": "ligamentos",
+    "zona": "abajo"
+   },
+   {
+    "desde": 8.5,
+    "hasta": 8.5,
+    "texto": "yla",
+    "zona": "abajo"
+   },
+   {
+    "desde": 9.0,
+    "hasta": 9.0,
+    "texto": "capsula",
+    "zona": "abajo"
+   },
+   {
+    "desde": 9.5,
+    "hasta": 9.5,
+    "texto": "articular",
+    "zona": "abajo"
+   },
+   {
+    "desde": 10.0,
+    "hasta": 10.0,
+    "texto": "frenan / SAPIEN",
+    "zona": "abajo"
+   },
+   {
+    "desde": 10.5,
+    "hasta": 11.0,
+    "texto": "el movimiento / SAPIEN",
+    "zona": "abajo"
+   },
+   {
+    "desde": 11.5,
+    "hasta": 11.5,
+    "texto": "deque / SAPIENS",
+    "zona": "abajo"
+   },
+   {
+    "desde": 12.0,
+    "hasta": 12.0,
+    "texto": "se doble / NS",
+    "zona": "abajo"
+   },
+   {
+    "desde": 12.5,
+    "hasta": 13.0,
+    "texto": "demasiado / SAPIENS",
+    "zona": "abajo"
+   },
+   {
+    "desde": 13.5,
+    "hasta": 13.5,
+    "texto": "en algunas",
+    "zona": "abajo"
+   },
+   {
+    "desde": 14.0,
+    "hasta": 14.0,
+    "texto": "personas / ENS",
+    "zona": "abajo"
+   },
+   {
+    "desde": 14.5,
+    "hasta": 14.5,
+    "texto": "elcolageno",
+    "zona": "abajo"
+   },
+   {
+    "desde": 15.0,
+    "hasta": 15.0,
+    "texto": "deesos",
+    "zona": "abajo"
+   },
+   {
+    "desde": 15.5,
+    "hasta": 15.5,
+    "texto": "tejidos",
+    "zona": "abajo"
+   },
+   {
+    "desde": 16.0,
+    "hasta": 16.0,
+    "texto": "esmas / SAPIEN",
+    "zona": "abajo"
+   },
+   {
+    "desde": 16.5,
+    "hasta": 16.5,
+    "texto": "flexible / SAPIEN",
+    "zona": "abajo"
+   },
+   {
+    "desde": 17.0,
+    "hasta": 17.0,
+    "texto": "flexible / SAPIENS",
+    "zona": "abajo"
+   },
+   {
+    "desde": 17.5,
+    "hasta": 17.5,
+    "texto": "Entonces / APIENS",
+    "zona": "abajo"
+   },
+   {
+    "desde": 18.0,
+    "hasta": 18.0,
+    "texto": "ligamentos / SAPIENS",
+    "zona": "abajo"
+   },
+   {
+    "desde": 18.5,
+    "hasta": 18.5,
+    "texto": "se estiran / SAPIENS",
+    "zona": "abajo"
+   },
+   {
+    "desde": 19.0,
+    "hasta": 19.0,
+    "texto": "delonormal / SAPIENS",
+    "zona": "abajo"
+   },
+   {
+    "desde": 19.5,
+    "hasta": 19.5,
+    "texto": "de lonormal / SAPIENS",
+    "zona": "abajo"
+   },
+   {
+    "desde": 20.0,
+    "hasta": 20.0,
+    "texto": "ypermiten / APIENS",
+    "zona": "abajo"
+   },
+   {
+    "desde": 20.5,
+    "hasta": 21.0,
+    "texto": "loshuesos",
+    "zona": "abajo"
+   },
+   {
+    "desde": 21.5,
+    "hasta": 21.5,
+    "texto": "se desplacen / ENS",
+    "zona": "abajo"
+   },
+   {
+    "desde": 22.0,
+    "hasta": 22.0,
+    "texto": "mucho mas / SAPIENS",
+    "zona": "abajo"
+   },
+   {
+    "desde": 22.5,
+    "hasta": 22.5,
+    "texto": "dela / SAPIENS",
+    "zona": "abajo"
+   },
+   {
+    "desde": 23.0,
+    "hasta": 23.5,
+    "texto": "articulacion / SAPIENS",
+    "zona": "abajo"
+   },
+   {
+    "desde": 24.0,
+    "hasta": 24.0,
+    "texto": "Aesto / SAPIENS",
+    "zona": "abajo"
+   },
+   {
+    "desde": 24.5,
+    "hasta": 24.5,
+    "texto": "sele llama / SAPIENS",
+    "zona": "abajo"
+   },
+   {
+    "desde": 25.0,
+    "hasta": 25.5,
+    "texto": "hipermovilidad / SAPIENS",
+    "zona": "abajo"
+   },
+   {
+    "desde": 26.0,
+    "hasta": 26.0,
+    "texto": "Yaunque / SAPIENS",
+    "zona": "abajo"
+   },
+   {
+    "desde": 26.5,
+    "hasta": 26.5,
+    "texto": "apand / SAPIENS",
+    "zona": "abajo"
+   },
+   {
+    "desde": 27.0,
+    "hasta": 27.5,
+    "texto": "doloroso / SAPIENS",
+    "zona": "abajo"
+   },
+   {
+    "desde": 28.0,
+    "hasta": 28.5,
+    "texto": "noloes / SAPIENS",
+    "zona": "abajo"
+   },
+   {
+    "desde": 29.0,
+    "hasta": 29.0,
+    "texto": "personas / SAPIENS",
+    "zona": "abajo"
+   },
+   {
+    "desde": 29.5,
+    "hasta": 29.5,
+    "texto": "pueden / SAPIENS",
+    "zona": "abajo"
+   },
+   {
+    "desde": 30.0,
+    "hasta": 30.0,
+    "texto": "levantar / SAPIENS",
+    "zona": "abajo"
+   },
+   {
+    "desde": 30.5,
+    "hasta": 30.5,
+    "texto": "una sola / SAPIENS",
+    "zona": "abajo"
+   },
+   {
+    "desde": 31.0,
+    "hasta": 31.0,
+    "texto": "mientras / SAPIENS",
+    "zona": "abajo"
+   },
+   {
+    "desde": 31.5,
+    "hasta": 31.5,
+    "texto": "la otra / SAPIENS",
+    "zona": "abajo"
+   },
+   {
+    "desde": 32.0,
+    "hasta": 32.0,
+    "texto": "permanece / SAPIENS",
+    "zona": "abajo"
+   },
+   {
+    "desde": 32.5,
+    "hasta": 33.0,
+    "texto": "completamente / SAPIENS",
+    "zona": "abajo"
+   },
+   {
+    "desde": 33.5,
+    "hasta": 33.5,
+    "texto": "quieta / SAPIENS",
+    "zona": "abajo"
+   },
+   {
+    "desde": 34.0,
+    "hasta": 34.0,
+    "texto": "Estoocurre / SAPIENS",
+    "zona": "abajo"
+   },
+   {
+    "desde": 34.5,
+    "hasta": 34.5,
+    "texto": "porque / SAPIENS",
+    "zona": "abajo"
+   },
+   {
+    "desde": 35.0,
+    "hasta": 35.0,
+    "texto": "controlar / SAPIENS",
+    "zona": "abajo"
+   },
+   {
+    "desde": 35.5,
+    "hasta": 35.5,
+    "texto": "por / SAPIENS",
+    "zona": "abajo"
+   },
+   {
+    "desde": 36.0,
+    "hasta": 36.0,
+    "texto": "separado / SAPIENS",
+    "zona": "abajo"
+   },
+   {
+    "desde": 36.5,
+    "hasta": 37.0,
+    "texto": "musculos / SAPIENS",
+    "zona": "abajo"
+   },
+   {
+    "desde": 37.5,
+    "hasta": 37.5,
+    "texto": "lado / SAPIENS",
+    "zona": "abajo"
+   },
+   {
+    "desde": 38.0,
+    "hasta": 38.0,
+    "texto": "dela frente / SAPIENS",
+    "zona": "abajo"
+   },
+   {
+    "desde": 38.5,
+    "hasta": 38.5,
+    "texto": "Paralas / SAPIENS",
+    "zona": "abajo"
+   },
+   {
+    "desde": 39.0,
+    "hasta": 39.0,
+    "texto": "personas / SAPIENS",
+    "zona": "abajo"
+   },
+   {
+    "desde": 39.5,
+    "hasta": 39.5,
+    "texto": "normales / SAPIENS",
+    "zona": "abajo"
+   },
+   {
+    "desde": 40.0,
+    "hasta": 40.0,
+    "texto": "estos / SAPIENS",
+    "zona": "abajo"
+   },
+   {
+    "desde": 40.5,
+    "hasta": 40.5,
+    "texto": "musculos / SAPIENS",
+    "zona": "abajo"
+   },
+   {
+    "desde": 41.0,
+    "hasta": 41.5,
+    "texto": "en conjunto / SAPIENS",
+    "zona": "abajo"
+   },
+   {
+    "desde": 42.0,
+    "hasta": 42.0,
+    "texto": "peroellos / SAPIENS",
+    "zona": "abajo"
+   },
+   {
+    "desde": 42.5,
+    "hasta": 42.5,
+    "texto": "usan / SAPIENS",
+    "zona": "abajo"
+   },
+   {
+    "desde": 43.0,
+    "hasta": 43.0,
+    "texto": "elcerebro / SAPIENS",
+    "zona": "abajo"
+   },
+   {
+    "desde": 43.5,
+    "hasta": 43.5,
+    "texto": "activar / SAPIENS",
+    "zona": "abajo"
+   },
+   {
+    "desde": 44.0,
+    "hasta": 44.0,
+    "texto": "uno / SAPIENS",
+    "zona": "abajo"
+   },
+   {
+    "desde": 44.5,
+    "hasta": 44.5,
+    "texto": "mientras / SAPIENS",
+    "zona": "abajo"
+   },
+   {
+    "desde": 45.0,
+    "hasta": 45.0,
+    "texto": "relajado / SAPIENS",
+    "zona": "abajo"
+   },
+   {
+    "desde": 45.5,
+    "hasta": 46.0,
+    "texto": "elotro / SAPIENS",
+    "zona": "abajo"
+   },
+   {
+    "desde": 46.5,
+    "hasta": 46.5,
+    "texto": "personas / SAPIENS",
+    "zona": "abajo"
+   },
+   {
+    "desde": 47.0,
+    "hasta": 47.0,
+    "texto": "que pueden / SAPIENS",
+    "zona": "abajo"
+   },
+   {
+    "desde": 47.5,
+    "hasta": 47.5,
+    "texto": "hacer algo / SAPIENS",
+    "zona": "abajo"
+   },
+   {
+    "desde": 48.0,
+    "hasta": 48.0,
+    "texto": "todavia / SAPIENS",
+    "zona": "abajo"
+   },
+   {
+    "desde": 48.5,
+    "hasta": 49.0,
+    "texto": "mas raro / SAPIENS",
+    "zona": "abajo"
+   },
+   {
+    "desde": 49.5,
+    "hasta": 49.5,
+    "texto": "tocarse / SAPIENS",
+    "zona": "abajo"
+   },
+   {
+    "desde": 50.0,
+    "hasta": 50.0,
+    "texto": "la nariz / SAPIENS",
+    "zona": "abajo"
+   },
+   {
+    "desde": 50.5,
+    "hasta": 51.0,
+    "texto": "con la lengua / SAPIENS",
+    "zona": "abajo"
+   },
+   {
+    "desde": 51.5,
+    "hasta": 51.5,
+    "texto": "En este / SAPIENS",
+    "zona": "abajo"
+   },
+   {
+    "desde": 52.0,
+    "hasta": 52.0,
+    "texto": "depende / SAPIENS",
+    "zona": "abajo"
+   },
+   {
+    "desde": 52.5,
+    "hasta": 53.0,
+    "texto": "anatomia / SAPIENS",
+    "zona": "abajo"
+   },
+   {
+    "desde": 53.5,
+    "hasta": 53.5,
+    "texto": "Una lengua / SAPIENS",
+    "zona": "abajo"
+   },
+   {
+    "desde": 54.0,
+    "hasta": 54.5,
+    "texto": "mas larga / SAPIENS",
+    "zona": "abajo"
+   },
+   {
+    "desde": 55.0,
+    "hasta": 55.0,
+    "texto": "un frenillo",
+    "zona": "abajo"
+   },
+   {
+    "desde": 55.5,
+    "hasta": 55.5,
+    "texto": "restrictivo / SAPIEN9",
+    "zona": "abajo"
+   },
+   {
+    "desde": 56.0,
+    "hasta": 56.0,
+    "texto": "restrictivo / SAPIENS",
+    "zona": "abajo"
+   },
+   {
+    "desde": 56.5,
+    "hasta": 56.5,
+    "texto": "pueden / SAPIENS",
+    "zona": "abajo"
+   },
+   {
+    "desde": 57.0,
+    "hasta": 57.0,
+    "texto": "que su / SAPIENS",
+    "zona": "abajo"
+   },
+   {
+    "desde": 57.5,
+    "hasta": 57.5,
+    "texto": "lengua / SAPIENS",
+    "zona": "abajo"
+   },
+   {
+    "desde": 58.0,
+    "hasta": 58.0,
+    "texto": "lugares / SAPIENS",
+    "zona": "abajo"
+   },
+   {
+    "desde": 58.5,
+    "hasta": 59.5,
+    "texto": "extranos / SAPIENS",
+    "zona": "abajo"
+   }
+  ],
+  "primer_texto_s": 0.0,
+  "texto_gancho": "Porque / SAPIENS | personas / SAPIENS | pueden / SAPIENS | doblar / SAPIENS | losdedos / SAPIENS | muchisimo / SAPIENS",
+  "palabras_texto_gancho": 12,
+  "pct_tiempo_con_texto": 100,
+  "habla": {
+   "hay_voz": true,
+   "primera_palabra_s": 0.0,
+   "palabras": 179,
+   "palabras_por_seg": 2.98,
+   "palabras_por_seg_hablando": 3.35,
+   "palabras_primeros_3s": 10,
+   "frase_primeros_3s": "¿Por qué algunas personas pueden doblar los dedos muchísimo más"
+  },
+  "volumen": {
+   "integrado_lufs": -24.3,
+   "por_segundo": [
+    -51.9,
+    -24.4,
+    -22.2,
+    -23.1,
+    -24.3,
+    -23.5,
+    -23.2,
+    -23.8,
+    -24.6,
+    -25.3,
+    -24.5,
+    -26.1,
+    -23.7,
+    -23.6,
+    -24.2,
+    -25.5,
+    -25.1,
+    -24.5,
+    -24.6,
+    -23.3,
+    -24.6,
+    -24.0,
+    -24.0,
+    -25.7,
+    -23.2,
+    -25.9,
+    -25.8,
+    -22.8,
+    -24.6,
+    -23.1,
+    -21.2,
+    -23.5,
+    -25.5,
+    -27.3,
+    -25.0,
+    -24.7,
+    -25.5,
+    -25.8,
+    -26.3,
+    -23.4,
+    -26.7,
+    -25.4,
+    -23.9,
+    -24.9,
+    -25.5,
+    -26.4,
+    -26.8,
+    -24.8,
+    -25.5,
+    -26.1,
+    -23.1,
+    -26.2,
+    -24.3,
+    -28.2,
+    -23.0,
+    -26.7,
+    -27.5,
+    -25.6,
+    -26.1,
+    -30.6,
+    -34.1
+   ],
+   "silencios": []
+  }
+ },
+ "m": {
+  "vistas": 14400000,
+  "likes": 915900,
+  "coment": 7535,
+  "compart": 122400,
+  "guard": 75400
+ },
+ "audio": {
+  "url": "https://vm.tiktok.com/YG77wKDh1/",
+  "idioma": "es",
+  "modelo": "small",
+  "texto": "¿Por qué algunas personas pueden doblar los dedos muchísimo más que otras? Todo empieza en los tejidos que mantienen unida a la articulación. Normalmente, los ligamentos y la cápsula articular frenan el movimiento antes de que el dedo se doble demasiado, pero en algunas personas, el colágeno de esos tejidos es más flexible. Entonces, los ligamentos se estiran más de lo normal y permiten que los huesos se desplacen mucho más dentro de la articulación. A esto se le llama hipermovilidad. Y aunque puede parecer doloroso, no lo es. Otras personas pueden levantar una sola ceja mientras la otra permanece completamente quieta. Esto ocurre porque logran controlar por separado los músculos de cada lado de la frente. Para las personas normales, estos músculos se mueven en conjunto, pero ellos usan el cerebro para activar uno mientras mantiene relajado el otro. Y hay personas que pueden hacer algo todavía más raro, tocarse la nariz con la lengua. En este caso, depende de la anatomía. Una lengua más larga, un frenillo menos restrictivo, pueden hacer que su lengua toque lugares extraños.",
+  "segmentos": [
+   {
+    "inicio": 0.0,
+    "fin": 3.9,
+    "texto": "¿Por qué algunas personas pueden doblar los dedos muchísimo más que otras?"
+   },
+   {
+    "inicio": 4.3,
+    "fin": 7.2,
+    "texto": "Todo empieza en los tejidos que mantienen unida a la articulación."
+   },
+   {
+    "inicio": 7.5,
+    "fin": 13.0,
+    "texto": "Normalmente, los ligamentos y la cápsula articular frenan el movimiento antes de que el dedo se doble demasiado,"
+   },
+   {
+    "inicio": 13.3,
+    "fin": 16.9,
+    "texto": "pero en algunas personas, el colágeno de esos tejidos es más flexible."
+   },
+   {
+    "inicio": 17.3,
+    "fin": 19.8,
+    "texto": "Entonces, los ligamentos se estiran más de lo normal"
+   },
+   {
+    "inicio": 19.8,
+    "fin": 23.6,
+    "texto": "y permiten que los huesos se desplacen mucho más dentro de la articulación."
+   },
+   {
+    "inicio": 23.9,
+    "fin": 26.0,
+    "texto": "A esto se le llama hipermovilidad."
+   },
+   {
+    "inicio": 26.2,
+    "fin": 28.5,
+    "texto": "Y aunque puede parecer doloroso, no lo es."
+   },
+   {
+    "inicio": 28.5,
+    "fin": 33.9,
+    "texto": "Otras personas pueden levantar una sola ceja mientras la otra permanece completamente quieta."
+   },
+   {
+    "inicio": 34.1,
+    "fin": 38.5,
+    "texto": "Esto ocurre porque logran controlar por separado los músculos de cada lado de la frente."
+   },
+   {
+    "inicio": 38.8,
+    "fin": 41.7,
+    "texto": "Para las personas normales, estos músculos se mueven en conjunto,"
+   },
+   {
+    "inicio": 42.0,
+    "fin": 46.1,
+    "texto": "pero ellos usan el cerebro para activar uno mientras mantiene relajado el otro."
+   },
+   {
+    "inicio": 46.4,
+    "fin": 51.1,
+    "texto": "Y hay personas que pueden hacer algo todavía más raro, tocarse la nariz con la lengua."
+   },
+   {
+    "inicio": 51.4,
+    "fin": 53.2,
+    "texto": "En este caso, depende de la anatomía."
+   },
+   {
+    "inicio": 53.6,
+    "fin": 56.4,
+    "texto": "Una lengua más larga, un frenillo menos restrictivo,"
+   },
+   {
+    "inicio": 56.4,
+    "fin": 59.1,
+    "texto": "pueden hacer que su lengua toque lugares extraños."
+   }
+  ],
+  "descripcion": "¿Porque algunas personas pueden doblar los dedos tanto? 😳 #sabiasque #homosapienstv ",
+  "musica": "original sound – homosapiens"
+ }
+}

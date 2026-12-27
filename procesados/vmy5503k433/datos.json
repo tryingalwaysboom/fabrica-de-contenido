@@ -1,0 +1,461 @@
+{
+ "id": "vmy5503k433",
+ "url": "https://vm.tiktok.com/YG7YvMYGf/",
+ "tiktok_id": "7458386529879166214",
+ "titulo": "Te imaginas tener esto dentro de tu pie? 😳 #terror #sabiasque",
+ "cuenta": "@homosapienstv",
+ "duracion": 28.0,
+ "ancho": 576,
+ "alto": 1024,
+ "frames": 95,
+ "paso": 0.3,
+ "hojas": [
+  {
+   "file": "hoja-01.jpg",
+   "desde": 0.0,
+   "hasta": 4.5
+  },
+  {
+   "file": "hoja-02.jpg",
+   "desde": 4.8,
+   "hasta": 9.3
+  },
+  {
+   "file": "hoja-03.jpg",
+   "desde": 9.6,
+   "hasta": 14.1
+  },
+  {
+   "file": "hoja-04.jpg",
+   "desde": 14.4,
+   "hasta": 18.9
+  },
+  {
+   "file": "hoja-05.jpg",
+   "desde": 19.2,
+   "hasta": 23.7
+  },
+  {
+   "file": "hoja-06.jpg",
+   "desde": 24.0,
+   "hasta": 28.2
+  }
+ ],
+ "portada": "portada.jpg",
+ "medidas": {
+  "cortes": [
+   7.67,
+   12.47,
+   15.57,
+   22.6
+  ],
+  "n_cortes": 4,
+  "primer_corte_s": 7.67,
+  "cortes_por_10s": 1.43,
+  "plano_medio_s": 5.6,
+  "plano_mas_largo_s": 7.67,
+  "texto_pantalla": [
+   {
+    "desde": 0.0,
+    "hasta": 0.0,
+    "texto": "@Sapiens / Si de",
+    "zona": "centro"
+   },
+   {
+    "desde": 0.5,
+    "hasta": 0.5,
+    "texto": "@Sapiens / pronto",
+    "zona": "centro"
+   },
+   {
+    "desde": 1.0,
+    "hasta": 1.0,
+    "texto": "@Sapiens / erupci6n",
+    "zona": "centro"
+   },
+   {
+    "desde": 1.5,
+    "hasta": 1.5,
+    "texto": "@Sapiens / como esta",
+    "zona": "centro"
+   },
+   {
+    "desde": 2.0,
+    "hasta": 2.5,
+    "texto": "@Sapiens / ten cuidado",
+    "zona": "centro"
+   },
+   {
+    "desde": 3.0,
+    "hasta": 3.5,
+    "texto": "@Sapiens / retirarla",
+    "zona": "centro"
+   },
+   {
+    "desde": 4.0,
+    "hasta": 4.0,
+    "texto": "@Sapiens / Puede ser",
+    "zona": "centro"
+   },
+   {
+    "desde": 4.5,
+    "hasta": 4.5,
+    "texto": "@Sapiens / ouesnb un",
+    "zona": "centro"
+   },
+   {
+    "desde": 5.0,
+    "hasta": 5.0,
+    "texto": "@Sapiens / de Guinea",
+    "zona": "centro"
+   },
+   {
+    "desde": 5.5,
+    "hasta": 5.5,
+    "texto": "@Sapiens / que estuvo",
+    "zona": "centro"
+   },
+   {
+    "desde": 6.0,
+    "hasta": 6.0,
+    "texto": "@Sapiens / viviendo",
+    "zona": "centro"
+   },
+   {
+    "desde": 6.5,
+    "hasta": 7.0,
+    "texto": "@Sapiens / adentro",
+    "zona": "centro"
+   },
+   {
+    "desde": 7.5,
+    "hasta": 7.5,
+    "texto": "@Sapiens / Este",
+    "zona": "centro"
+   },
+   {
+    "desde": 8.0,
+    "hasta": 8.0,
+    "texto": "@Sapiens / parasito",
+    "zona": "centro"
+   },
+   {
+    "desde": 8.5,
+    "hasta": 8.5,
+    "texto": "Sapiens / crecer",
+    "zona": "centro"
+   },
+   {
+    "desde": 9.0,
+    "hasta": 9.0,
+    "texto": "@Sapiens / APIENS / un metro",
+    "zona": "centro"
+   },
+   {
+    "desde": 9.5,
+    "hasta": 9.5,
+    "texto": "@Sapiens / SAPIENS / un metro",
+    "zona": "centro"
+   },
+   {
+    "desde": 10.0,
+    "hasta": 10.0,
+    "texto": "@Sapiens / SAPIENS / dentro del",
+    "zona": "centro"
+   },
+   {
+    "desde": 10.5,
+    "hasta": 10.5,
+    "texto": "@Sapiens / SAPIENS / cuerpo",
+    "zona": "centro"
+   },
+   {
+    "desde": 11.0,
+    "hasta": 11.0,
+    "texto": "@Sapiens / SAPIENS / enroscandose",
+    "zona": "centro"
+   },
+   {
+    "desde": 11.5,
+    "hasta": 11.5,
+    "texto": "@Sapiens / enroscandose",
+    "zona": "centro"
+   },
+   {
+    "desde": 12.0,
+    "hasta": 12.0,
+    "texto": "@Sapiens / en tus",
+    "zona": "centro"
+   },
+   {
+    "desde": 12.5,
+    "hasta": 12.5,
+    "texto": "@Sapiens",
+    "zona": "arriba"
+   },
+   {
+    "desde": 13.0,
+    "hasta": 13.0,
+    "texto": "sapiens / Y tejidos",
+    "zona": "centro"
+   },
+   {
+    "desde": 13.5,
+    "hasta": 13.5,
+    "texto": "@sapiens / ytejidos",
+    "zona": "centro"
+   },
+   {
+    "desde": 14.0,
+    "hasta": 14.0,
+    "texto": "@Sapiens / semueve",
+    "zona": "centro"
+   },
+   {
+    "desde": 14.5,
+    "hasta": 14.5,
+    "texto": "@Sapiens / causa",
+    "zona": "centro"
+   },
+   {
+    "desde": 15.0,
+    "hasta": 15.0,
+    "texto": "@Sapiens / un dolor",
+    "zona": "centro"
+   },
+   {
+    "desde": 15.5,
+    "hasta": 16.0,
+    "texto": "@Sapiens / insoportable",
+    "zona": "centro"
+   },
+   {
+    "desde": 16.5,
+    "hasta": 16.5,
+    "texto": "@Sapiens / PIENS / llegar",
+    "zona": "centro"
+   },
+   {
+    "desde": 17.0,
+    "hasta": 17.0,
+    "texto": "@Sapiens / provoca",
+    "zona": "centro"
+   },
+   {
+    "desde": 17.5,
+    "hasta": 17.5,
+    "texto": "@Sapiens / llagas",
+    "zona": "centro"
+   },
+   {
+    "desde": 18.0,
+    "hasta": 18.0,
+    "texto": "@Sapiens / abiertas",
+    "zona": "centro"
+   },
+   {
+    "desde": 18.5,
+    "hasta": 18.5,
+    "texto": "@Sapiens / por donde",
+    "zona": "centro"
+   },
+   {
+    "desde": 19.0,
+    "hasta": 19.5,
+    "texto": "@Sapiens / lentamente",
+    "zona": "centro"
+   },
+   {
+    "desde": 20.0,
+    "hasta": 20.0,
+    "texto": "@Sapiens / puede tardar",
+    "zona": "centro"
+   },
+   {
+    "desde": 20.5,
+    "hasta": 20.5,
+    "texto": "@Sapiens / semanaso",
+    "zona": "centro"
+   },
+   {
+    "desde": 21.0,
+    "hasta": 21.0,
+    "texto": "@Sapiens / incluso",
+    "zona": "centro"
+   },
+   {
+    "desde": 21.5,
+    "hasta": 22.0,
+    "texto": "@Sapiens / meses",
+    "zona": "centro"
+   },
+   {
+    "desde": 22.5,
+    "hasta": 22.5,
+    "texto": "@Sapiens / Hubo casos",
+    "zona": "centro"
+   },
+   {
+    "desde": 23.0,
+    "hasta": 23.0,
+    "texto": "@Sapiens / en Africa",
+    "zona": "centro"
+   },
+   {
+    "desde": 23.5,
+    "hasta": 23.5,
+    "texto": "@sapiens / apuop",
+    "zona": "centro"
+   },
+   {
+    "desde": 24.0,
+    "hasta": 24.0,
+    "texto": "apiens / personas",
+    "zona": "centro"
+   },
+   {
+    "desde": 24.5,
+    "hasta": 24.5,
+    "texto": "@Sapienst, / han tenido",
+    "zona": "centro"
+   },
+   {
+    "desde": 25.0,
+    "hasta": 25.0,
+    "texto": "@Sapiensrt / mas de",
+    "zona": "centro"
+   },
+   {
+    "desde": 25.5,
+    "hasta": 25.5,
+    "texto": "@Sapens / 100",
+    "zona": "centro"
+   },
+   {
+    "desde": 26.0,
+    "hasta": 26.0,
+    "texto": "@Sapieis / gusanos de",
+    "zona": "centro"
+   },
+   {
+    "desde": 26.5,
+    "hasta": 26.5,
+    "texto": "@Sapiens / sus",
+    "zona": "centro"
+   },
+   {
+    "desde": 27.0,
+    "hasta": 27.0,
+    "texto": "@Sapiens / cuerpos al",
+    "zona": "centro"
+   },
+   {
+    "desde": 27.5,
+    "hasta": 27.5,
+    "texto": "@Sapiens / mismo",
+    "zona": "centro"
+   },
+   {
+    "desde": 28.0,
+    "hasta": 28.0,
+    "texto": "@Sapiens / tiempo",
+    "zona": "centro"
+   }
+  ],
+  "primer_texto_s": 0.0,
+  "texto_gancho": "@Sapiens / Si de | @Sapiens / pronto | @Sapiens / erupci6n | @Sapiens / como esta | @Sapiens / ten cuidado",
+  "palabras_texto_gancho": 13,
+  "pct_tiempo_con_texto": 100,
+  "habla": {
+   "hay_voz": true,
+   "primera_palabra_s": 0.0,
+   "palabras": 90,
+   "palabras_por_seg": 3.21,
+   "palabras_por_seg_hablando": 3.47,
+   "palabras_primeros_3s": 13,
+   "frase_primeros_3s": "Si de pronto te sale una erupción como esta, ten cuidado al retirarla."
+  },
+  "volumen": {
+   "integrado_lufs": -26.9,
+   "por_segundo": [
+    -56.5,
+    -25.7,
+    -24.6,
+    -28.3,
+    -26.6,
+    -28.5,
+    -26.4,
+    -29.7,
+    -26.2,
+    -26.8,
+    -26.6,
+    -27.2,
+    -28.8,
+    -32.0,
+    -27.3,
+    -25.1,
+    -27.4,
+    -25.1,
+    -27.2,
+    -25.6,
+    -28.3,
+    -29.2,
+    -30.6,
+    -26.4,
+    -29.2,
+    -28.9,
+    -28.4,
+    -29.4,
+    -31.6
+   ],
+   "silencios": []
+  }
+ },
+ "m": {
+  "vistas": 37300000,
+  "likes": 849100,
+  "coment": 2974,
+  "compart": 38700,
+  "guard": 57516
+ },
+ "audio": {
+  "url": "https://vm.tiktok.com/YG7YvMYGf/",
+  "idioma": "es",
+  "modelo": "small",
+  "texto": "Si de pronto te sale una erupción como esta, ten cuidado al retirarla. Puede ser un gusano de guinea que estuvo viviendo adentro de ti. Este parasito puede crecer hasta un metro de largo dentro del cuerpo, enroscándose en tus muslos y tejidos. Cuando se mueve, causa un dolor insoportable y al llegar a la piel, provoca llagas abiertas por donde sale lentamente y puede tardar semanas o incluso meses. Hubo casos en África donde personas han tenido más de 100 gusanos de guinea en sus cuerpos al mismo tiempo.",
+  "segmentos": [
+   {
+    "inicio": 0.0,
+    "fin": 4.8,
+    "texto": "Si de pronto te sale una erupción como esta, ten cuidado al retirarla. Puede ser un gusano"
+   },
+   {
+    "inicio": 4.8,
+    "fin": 9.9,
+    "texto": "de guinea que estuvo viviendo adentro de ti. Este parasito puede crecer hasta un metro de"
+   },
+   {
+    "inicio": 9.9,
+    "fin": 15.2,
+    "texto": "largo dentro del cuerpo, enroscándose en tus muslos y tejidos. Cuando se mueve, causa un"
+   },
+   {
+    "inicio": 15.2,
+    "fin": 19.0,
+    "texto": "dolor insoportable y al llegar a la piel, provoca llagas abiertas por donde sale"
+   },
+   {
+    "inicio": 19.0,
+    "fin": 24.2,
+    "texto": "lentamente y puede tardar semanas o incluso meses. Hubo casos en África donde personas"
+   },
+   {
+    "inicio": 24.2,
+    "fin": 28.1,
+    "texto": "han tenido más de 100 gusanos de guinea en sus cuerpos al mismo tiempo."
+   }
+  ],
+  "descripcion": "Te imaginas tener esto dentro de tu pie? 😳 #terror #sabiasque ",
+  "musica": "Creepy simple horror ambient(1270589) – howlingindicator"
+ }
+}

@@ -1,0 +1,878 @@
+{
+ "id": "vmy54v8u617",
+ "url": "https://vm.tiktok.com/YG77wKUP1/",
+ "tiktok_id": "7687720218570984711",
+ "titulo": "¿Que pasa si una abeja te pica en el ojo? 😳 #homosapienstv #sabiasque",
+ "cuenta": "@homosapienstv",
+ "duracion": 60.0,
+ "ancho": 1080,
+ "alto": 1920,
+ "frames": 200,
+ "paso": 0.3,
+ "hojas": [
+  {
+   "file": "hoja-01.jpg",
+   "desde": 0.0,
+   "hasta": 4.5
+  },
+  {
+   "file": "hoja-02.jpg",
+   "desde": 4.8,
+   "hasta": 9.3
+  },
+  {
+   "file": "hoja-03.jpg",
+   "desde": 9.6,
+   "hasta": 14.1
+  },
+  {
+   "file": "hoja-04.jpg",
+   "desde": 14.4,
+   "hasta": 18.9
+  },
+  {
+   "file": "hoja-05.jpg",
+   "desde": 19.2,
+   "hasta": 23.7
+  },
+  {
+   "file": "hoja-06.jpg",
+   "desde": 24.0,
+   "hasta": 28.5
+  },
+  {
+   "file": "hoja-07.jpg",
+   "desde": 28.8,
+   "hasta": 33.3
+  },
+  {
+   "file": "hoja-08.jpg",
+   "desde": 33.6,
+   "hasta": 38.1
+  },
+  {
+   "file": "hoja-09.jpg",
+   "desde": 38.4,
+   "hasta": 42.9
+  },
+  {
+   "file": "hoja-10.jpg",
+   "desde": 43.2,
+   "hasta": 47.7
+  },
+  {
+   "file": "hoja-11.jpg",
+   "desde": 48.0,
+   "hasta": 52.5
+  },
+  {
+   "file": "hoja-12.jpg",
+   "desde": 52.8,
+   "hasta": 57.3
+  },
+  {
+   "file": "hoja-13.jpg",
+   "desde": 57.6,
+   "hasta": 59.7
+  }
+ ],
+ "portada": "portada.jpg",
+ "medidas": {
+  "cortes": [
+   3.79,
+   9.11,
+   10.68,
+   12.4,
+   17.13,
+   23.36,
+   27.46,
+   31.18,
+   37.15,
+   40.47,
+   42.91,
+   45.15,
+   47.26,
+   49.15,
+   51.77,
+   54.4,
+   55.72,
+   57.92
+  ],
+  "n_cortes": 18,
+  "primer_corte_s": 3.79,
+  "cortes_por_10s": 3.0,
+  "plano_medio_s": 3.16,
+  "plano_mas_largo_s": 6.23,
+  "texto_pantalla": [
+   {
+    "desde": 0.0,
+    "hasta": 0.0,
+    "texto": "si una abeja / SAPIENS",
+    "zona": "abajo"
+   },
+   {
+    "desde": 0.5,
+    "hasta": 0.5,
+    "texto": "te pica / SAPIENS",
+    "zona": "abajo"
+   },
+   {
+    "desde": 1.0,
+    "hasta": 1.0,
+    "texto": "justo / SAPIENS",
+    "zona": "abajo"
+   },
+   {
+    "desde": 1.5,
+    "hasta": 1.5,
+    "texto": "enelojo / SAPIENS",
+    "zona": "abajo"
+   },
+   {
+    "desde": 2.0,
+    "hasta": 2.0,
+    "texto": "en elojo / SAPIENS",
+    "zona": "abajo"
+   },
+   {
+    "desde": 2.5,
+    "hasta": 2.5,
+    "texto": "elaguijon / SAPIENS",
+    "zona": "abajo"
+   },
+   {
+    "desde": 3.0,
+    "hasta": 3.0,
+    "texto": "quedar / SAPIENS",
+    "zona": "abajo"
+   },
+   {
+    "desde": 3.5,
+    "hasta": 3.5,
+    "texto": "clavado / SAPIENS",
+    "zona": "abajo"
+   },
+   {
+    "desde": 4.0,
+    "hasta": 4.0,
+    "texto": "directamente / SAPIENS",
+    "zona": "abajo"
+   },
+   {
+    "desde": 4.5,
+    "hasta": 4.5,
+    "texto": "enla cornea / SAPIENS",
+    "zona": "abajo"
+   },
+   {
+    "desde": 5.0,
+    "hasta": 6.0,
+    "texto": "ola conjuntiva / SAPIENS",
+    "zona": "abajo"
+   },
+   {
+    "desde": 6.5,
+    "hasta": 6.5,
+    "texto": "En segundos / SAPIENS",
+    "zona": "abajo"
+   },
+   {
+    "desde": 7.0,
+    "hasta": 7.0,
+    "texto": "elojo / SAPIENS",
+    "zona": "abajo"
+   },
+   {
+    "desde": 7.5,
+    "hasta": 7.5,
+    "texto": "ponerse / SAPIENS",
+    "zona": "abajo"
+   },
+   {
+    "desde": 8.0,
+    "hasta": 8.0,
+    "texto": "completamente / SAPIENS",
+    "zona": "abajo"
+   },
+   {
+    "desde": 8.5,
+    "hasta": 8.5,
+    "texto": "rojo / SAPIENS",
+    "zona": "abajo"
+   },
+   {
+    "desde": 9.0,
+    "hasta": 9.0,
+    "texto": "se puede",
+    "zona": "abajo"
+   },
+   {
+    "desde": 9.5,
+    "hasta": 9.5,
+    "texto": "inflamar",
+    "zona": "abajo"
+   },
+   {
+    "desde": 10.0,
+    "hasta": 10.0,
+    "texto": "yla vision",
+    "zona": "abajo"
+   },
+   {
+    "desde": 10.5,
+    "hasta": 11.0,
+    "texto": "volverse / SAPIENS",
+    "zona": "abajo"
+   },
+   {
+    "desde": 11.5,
+    "hasta": 12.0,
+    "texto": "borrosa / SAPIENS",
+    "zona": "abajo"
+   },
+   {
+    "desde": 12.5,
+    "hasta": 12.5,
+    "texto": "Siel aguijon / SAPIENS",
+    "zona": "abajo"
+   },
+   {
+    "desde": 13.0,
+    "hasta": 13.0,
+    "texto": "dentro / SAPIENS",
+    "zona": "abajo"
+   },
+   {
+    "desde": 13.5,
+    "hasta": 13.5,
+    "texto": "puede / SAPIENS",
+    "zona": "abajo"
+   },
+   {
+    "desde": 14.0,
+    "hasta": 14.5,
+    "texto": "liberando / SAPIENS",
+    "zona": "abajo"
+   },
+   {
+    "desde": 15.0,
+    "hasta": 15.0,
+    "texto": "veneno / SAPIENS",
+    "zona": "abajo"
+   },
+   {
+    "desde": 15.5,
+    "hasta": 15.5,
+    "texto": "yempeorar / SAPIENS",
+    "zona": "abajo"
+   },
+   {
+    "desde": 16.0,
+    "hasta": 16.0,
+    "texto": "la reaccion / SAPIENS",
+    "zona": "abajo"
+   },
+   {
+    "desde": 16.5,
+    "hasta": 16.5,
+    "texto": "Por eso / SAPIENS",
+    "zona": "abajo"
+   },
+   {
+    "desde": 17.0,
+    "hasta": 17.5,
+    "texto": "un oftalmologo / SAPIENS",
+    "zona": "abajo"
+   },
+   {
+    "desde": 18.0,
+    "hasta": 18.0,
+    "texto": "debe / SAPIENS",
+    "zona": "abajo"
+   },
+   {
+    "desde": 18.5,
+    "hasta": 18.5,
+    "texto": "localizarlo / SAPIENS",
+    "zona": "abajo"
+   },
+   {
+    "desde": 19.0,
+    "hasta": 19.0,
+    "texto": "yretirarlo / SAPIENS",
+    "zona": "abajo"
+   },
+   {
+    "desde": 19.5,
+    "hasta": 20.0,
+    "texto": "cuidadosamente / SAPIENS",
+    "zona": "abajo"
+   },
+   {
+    "desde": 20.5,
+    "hasta": 20.5,
+    "texto": "instrumentos / SAPIENS",
+    "zona": "abajo"
+   },
+   {
+    "desde": 21.0,
+    "hasta": 21.5,
+    "texto": "muy pequenos / SAPIENS",
+    "zona": "abajo"
+   },
+   {
+    "desde": 22.0,
+    "hasta": 22.0,
+    "texto": "normalmente / SAPIENS",
+    "zona": "abajo"
+   },
+   {
+    "desde": 22.5,
+    "hasta": 23.0,
+    "texto": "aumento / SAPIENS",
+    "zona": "abajo"
+   },
+   {
+    "desde": 23.5,
+    "hasta": 23.5,
+    "texto": "SOC / vestarilo / Despues / SAPIENS",
+    "zona": "centro"
+   },
+   {
+    "desde": 24.0,
+    "hasta": 24.0,
+    "texto": "10S / vestarilo / necesitar / SAPIENS",
+    "zona": "centro"
+   },
+   {
+    "desde": 24.5,
+    "hasta": 24.5,
+    "texto": "SO / e starilo / gotas / SAPIENS",
+    "zona": "centro"
+   },
+   {
+    "desde": 25.0,
+    "hasta": 25.0,
+    "texto": "SOI / estarilo / controlar / SAPIENS",
+    "zona": "centro"
+   },
+   {
+    "desde": 25.5,
+    "hasta": 26.0,
+    "texto": "la inflamacion / SAPIENS",
+    "zona": "abajo"
+   },
+   {
+    "desde": 26.5,
+    "hasta": 26.5,
+    "texto": "yevitar / SAPIENS",
+    "zona": "abajo"
+   },
+   {
+    "desde": 27.0,
+    "hasta": 27.0,
+    "texto": "infecciones / SAPIENS",
+    "zona": "abajo"
+   },
+   {
+    "desde": 27.5,
+    "hasta": 27.5,
+    "texto": "a diferencia / SAPIE",
+    "zona": "abajo"
+   },
+   {
+    "desde": 28.0,
+    "hasta": 28.0,
+    "texto": "decuando",
+    "zona": "abajo"
+   },
+   {
+    "desde": 28.5,
+    "hasta": 28.5,
+    "texto": "de cuando",
+    "zona": "abajo"
+   },
+   {
+    "desde": 29.0,
+    "hasta": 29.0,
+    "texto": "hirviendo / APIENS",
+    "zona": "abajo"
+   },
+   {
+    "desde": 29.5,
+    "hasta": 29.5,
+    "texto": "hirviendo / SAPIENS",
+    "zona": "abajo"
+   },
+   {
+    "desde": 30.0,
+    "hasta": 30.0,
+    "texto": "entra / SAPIENS",
+    "zona": "abajo"
+   },
+   {
+    "desde": 30.5,
+    "hasta": 30.5,
+    "texto": "enelojo / SAPIENS",
+    "zona": "abajo"
+   },
+   {
+    "desde": 31.0,
+    "hasta": 31.0,
+    "texto": "Este / SAPIENS",
+    "zona": "abajo"
+   },
+   {
+    "desde": 31.5,
+    "hasta": 31.5,
+    "texto": "quemar / SAPIENS",
+    "zona": "abajo"
+   },
+   {
+    "desde": 32.0,
+    "hasta": 32.0,
+    "texto": "eltejido / SAPILNS",
+    "zona": "abajo"
+   },
+   {
+    "desde": 32.5,
+    "hasta": 33.0,
+    "texto": "al instante / SAPIENS",
+    "zona": "abajo"
+   },
+   {
+    "desde": 33.5,
+    "hasta": 33.5,
+    "texto": "El primer / SAPIENS",
+    "zona": "abajo"
+   },
+   {
+    "desde": 34.0,
+    "hasta": 34.0,
+    "texto": "contacto / SAPIENS",
+    "zona": "abajo"
+   },
+   {
+    "desde": 34.5,
+    "hasta": 34.5,
+    "texto": "danar / SAPIENS",
+    "zona": "abajo"
+   },
+   {
+    "desde": 35.0,
+    "hasta": 35.0,
+    "texto": "la capa / SAPIENS",
+    "zona": "abajo"
+   },
+   {
+    "desde": 35.5,
+    "hasta": 35.5,
+    "texto": "transparente / SAPIENS",
+    "zona": "abajo"
+   },
+   {
+    "desde": 36.0,
+    "hasta": 36.0,
+    "texto": "que cubre / SAPIENS",
+    "zona": "abajo"
+   },
+   {
+    "desde": 36.5,
+    "hasta": 36.5,
+    "texto": "elojo / SAPIENS,",
+    "zona": "abajo"
+   },
+   {
+    "desde": 37.0,
+    "hasta": 37.0,
+    "texto": "yhacer / SAPIENS",
+    "zona": "abajo"
+   },
+   {
+    "desde": 37.5,
+    "hasta": 38.0,
+    "texto": "que parpadear / SAPIENS",
+    "zona": "abajo"
+   },
+   {
+    "desde": 38.5,
+    "hasta": 39.0,
+    "texto": "extremadamente / SAPIENS",
+    "zona": "abajo"
+   },
+   {
+    "desde": 39.5,
+    "hasta": 40.0,
+    "texto": "doloroso / SAPIENS",
+    "zona": "abajo"
+   },
+   {
+    "desde": 40.5,
+    "hasta": 40.5,
+    "texto": "Despues / SAPIENS",
+    "zona": "abajo"
+   },
+   {
+    "desde": 41.0,
+    "hasta": 41.0,
+    "texto": "la superficie / SAPIENS",
+    "zona": "abajo"
+   },
+   {
+    "desde": 41.5,
+    "hasta": 41.5,
+    "texto": "SAPIENS",
+    "zona": "abajo"
+   },
+   {
+    "desde": 42.0,
+    "hasta": 42.5,
+    "texto": "inflamada / SAPIENS",
+    "zona": "abajo"
+   },
+   {
+    "desde": 43.0,
+    "hasta": 43.0,
+    "texto": "sensible / SAPIENS",
+    "zona": "abajo"
+   },
+   {
+    "desde": 43.5,
+    "hasta": 43.5,
+    "texto": "ycon / SAPIENS",
+    "zona": "abajo"
+   },
+   {
+    "desde": 44.0,
+    "hasta": 44.0,
+    "texto": "pequenas / SAPIENS",
+    "zona": "abajo"
+   },
+   {
+    "desde": 44.5,
+    "hasta": 45.0,
+    "texto": "lesionadas / SAPIENS",
+    "zona": "abajo"
+   },
+   {
+    "desde": 45.5,
+    "hasta": 45.5,
+    "texto": "una quemadura / SAPIENS",
+    "zona": "abajo"
+   },
+   {
+    "desde": 46.0,
+    "hasta": 46.0,
+    "texto": "sobre / SAPIENS",
+    "zona": "abajo"
+   },
+   {
+    "desde": 46.5,
+    "hasta": 47.0,
+    "texto": "la cornea / SAPIENS",
+    "zona": "abajo"
+   },
+   {
+    "desde": 47.5,
+    "hasta": 47.5,
+    "texto": "puede / SAPIENS",
+    "zona": "abajo"
+   },
+   {
+    "desde": 48.0,
+    "hasta": 48.0,
+    "texto": "volverse / SAPIENS",
+    "zona": "abajo"
+   },
+   {
+    "desde": 48.5,
+    "hasta": 48.5,
+    "texto": "borrosa / SAPIENS",
+    "zona": "abajo"
+   },
+   {
+    "desde": 49.0,
+    "hasta": 49.0,
+    "texto": "yhasta / SAPIENS",
+    "zona": "abajo"
+   },
+   {
+    "desde": 49.5,
+    "hasta": 49.5,
+    "texto": "mantener / SAPIENS",
+    "zona": "abajo"
+   },
+   {
+    "desde": 50.0,
+    "hasta": 50.0,
+    "texto": "elojo / SAPIENS",
+    "zona": "abajo"
+   },
+   {
+    "desde": 50.5,
+    "hasta": 50.5,
+    "texto": "abierto / SAPIENS",
+    "zona": "abajo"
+   },
+   {
+    "desde": 51.0,
+    "hasta": 51.5,
+    "texto": "doler / SAPIENS",
+    "zona": "abajo"
+   },
+   {
+    "desde": 52.0,
+    "hasta": 52.0,
+    "texto": "debe / SAPIENS",
+    "zona": "abajo"
+   },
+   {
+    "desde": 52.5,
+    "hasta": 52.5,
+    "texto": "enjuagarse / SAPIENS",
+    "zona": "abajo"
+   },
+   {
+    "desde": 53.0,
+    "hasta": 53.0,
+    "texto": "inmediatamente / SAPIENS",
+    "zona": "abajo"
+   },
+   {
+    "desde": 53.5,
+    "hasta": 53.5,
+    "texto": "con abundante / SAPIENS",
+    "zona": "abajo"
+   },
+   {
+    "desde": 54.0,
+    "hasta": 54.0,
+    "texto": "agua / SAPIENS",
+    "zona": "abajo"
+   },
+   {
+    "desde": 54.5,
+    "hasta": 54.5,
+    "texto": "yrevisarse / SAPIENS",
+    "zona": "abajo"
+   },
+   {
+    "desde": 55.0,
+    "hasta": 55.0,
+    "texto": "rapido / SAPIENS",
+    "zona": "abajo"
+   },
+   {
+    "desde": 55.5,
+    "hasta": 55.5,
+    "texto": "Sila / SAPIENS",
+    "zona": "abajo"
+   },
+   {
+    "desde": 56.0,
+    "hasta": 56.0,
+    "texto": "quemadura / SAPIENS",
+    "zona": "abajo"
+   },
+   {
+    "desde": 56.5,
+    "hasta": 56.5,
+    "texto": "es profunda / SAPIENS",
+    "zona": "abajo"
+   },
+   {
+    "desde": 57.0,
+    "hasta": 57.0,
+    "texto": "dejar / SAPIENS",
+    "zona": "abajo"
+   },
+   {
+    "desde": 57.5,
+    "hasta": 57.5,
+    "texto": "cicatrices / SAPIENS",
+    "zona": "abajo"
+   },
+   {
+    "desde": 58.0,
+    "hasta": 58.0,
+    "texto": "que afecten / SAPIENS",
+    "zona": "abajo"
+   },
+   {
+    "desde": 58.5,
+    "hasta": 58.5,
+    "texto": "permanentemente / SAPIENS",
+    "zona": "abajo"
+   },
+   {
+    "desde": 59.0,
+    "hasta": 59.0,
+    "texto": "la vision / SAPIENS",
+    "zona": "abajo"
+   },
+   {
+    "desde": 59.5,
+    "hasta": 59.5,
+    "texto": "la visi6n / SAPIENS",
+    "zona": "abajo"
+   }
+  ],
+  "primer_texto_s": 0.0,
+  "texto_gancho": "si una abeja / SAPIENS | te pica / SAPIENS | justo / SAPIENS | enelojo / SAPIENS | en elojo / SAPIENS | elaguijon / SAPIENS",
+  "palabras_texto_gancho": 16,
+  "pct_tiempo_con_texto": 100,
+  "habla": {
+   "hay_voz": true,
+   "primera_palabra_s": 0.0,
+   "palabras": 170,
+   "palabras_por_seg": 2.83,
+   "palabras_por_seg_hablando": 3.07,
+   "palabras_primeros_3s": 12,
+   "frase_primeros_3s": "Si una beja te pica justo en el ojo, el aguijón puede"
+  },
+  "volumen": {
+   "integrado_lufs": -28.2,
+   "por_segundo": [
+    -55.0,
+    -27.7,
+    -29.9,
+    -27.6,
+    -28.2,
+    -28.3,
+    -29.1,
+    -27.5,
+    -28.8,
+    -29.3,
+    -27.0,
+    -28.2,
+    -29.7,
+    -27.1,
+    -27.2,
+    -27.6,
+    -27.9,
+    -27.8,
+    -26.5,
+    -27.7,
+    -28.4,
+    -29.5,
+    -27.8,
+    -29.2,
+    -28.2,
+    -28.8,
+    -28.2,
+    -30.5,
+    -29.4,
+    -26.7,
+    -28.0,
+    -29.4,
+    -28.2,
+    -29.6,
+    -28.0,
+    -28.2,
+    -28.0,
+    -29.1,
+    -27.1,
+    -28.3,
+    -29.2,
+    -28.5,
+    -29.1,
+    -28.1,
+    -28.3,
+    -27.7,
+    -28.3,
+    -28.5,
+    -27.2,
+    -26.9,
+    -28.3,
+    -30.2,
+    -28.2,
+    -28.6,
+    -28.4,
+    -30.4,
+    -29.0,
+    -29.8,
+    -29.7,
+    -29.6,
+    -34.5
+   ],
+   "silencios": []
+  }
+ },
+ "m": {
+  "vistas": 37600000,
+  "likes": 1500000,
+  "coment": 8188,
+  "compart": 129700,
+  "guard": 126519
+ },
+ "audio": {
+  "url": "https://vm.tiktok.com/YG77wKUP1/",
+  "idioma": "es",
+  "modelo": "small",
+  "texto": "Si una beja te pica justo en el ojo, el aguijón puede quedar clavado directamente en la cornea o la conjuntiva. En segundos el ojo puede ponerse completamente rojo, se puede inflamar y la visión volverse borrosa. Si el aguijón sigue dentro, puede continuar liberando veneno y empeorar la reacción por eso. Un oftalmólogo debe localizarlo y retirarlo cuidadosamente con instrumentos muy pequeños normalmente bajo aumento. Después puede necesitar gotas para controlar la inflamación y evitar infecciones, a diferencia de cuando aceite hirviendo entra en el ojo. Este puede quemar el tejido casi al instante, el primer contacto puede dañar la capa transparente que cubre el ojo y hacer que parpadear se vuelva extremadamente doloroso. Después la superficie puede quedar inflamada, sensible y con pequeñas zonas lesionadas como una quemadura sobre la cornea. La visión puede volverse borrosa y hasta mantener el ojo abierto puede doler. Por eso deben jugarse inmediatamente con abundante agua y revisarse rápido. Si la quemadura es profunda, puede dejar cicatrices que afecten permanentemente la visión.",
+  "segmentos": [
+   {
+    "inicio": 0.0,
+    "fin": 6.1,
+    "texto": "Si una beja te pica justo en el ojo, el aguijón puede quedar clavado directamente en la cornea o la conjuntiva."
+   },
+   {
+    "inicio": 6.5,
+    "fin": 12.1,
+    "texto": "En segundos el ojo puede ponerse completamente rojo, se puede inflamar y la visión volverse borrosa."
+   },
+   {
+    "inicio": 12.5,
+    "fin": 16.8,
+    "texto": "Si el aguijón sigue dentro, puede continuar liberando veneno y empeorar la reacción por eso."
+   },
+   {
+    "inicio": 17.1,
+    "fin": 22.9,
+    "texto": "Un oftalmólogo debe localizarlo y retirarlo cuidadosamente con instrumentos muy pequeños normalmente bajo aumento."
+   },
+   {
+    "inicio": 23.4,
+    "fin": 27.4,
+    "texto": "Después puede necesitar gotas para controlar la inflamación y evitar infecciones,"
+   },
+   {
+    "inicio": 27.4,
+    "fin": 30.8,
+    "texto": "a diferencia de cuando aceite hirviendo entra en el ojo."
+   },
+   {
+    "inicio": 31.2,
+    "fin": 36.9,
+    "texto": "Este puede quemar el tejido casi al instante, el primer contacto puede dañar la capa transparente que cubre el ojo"
+   },
+   {
+    "inicio": 36.9,
+    "fin": 40.2,
+    "texto": "y hacer que parpadear se vuelva extremadamente doloroso."
+   },
+   {
+    "inicio": 40.6,
+    "fin": 47.0,
+    "texto": "Después la superficie puede quedar inflamada, sensible y con pequeñas zonas lesionadas como una quemadura sobre la cornea."
+   },
+   {
+    "inicio": 47.4,
+    "fin": 51.3,
+    "texto": "La visión puede volverse borrosa y hasta mantener el ojo abierto puede doler."
+   },
+   {
+    "inicio": 51.8,
+    "fin": 55.4,
+    "texto": "Por eso deben jugarse inmediatamente con abundante agua y revisarse rápido."
+   },
+   {
+    "inicio": 55.4,
+    "fin": 59.7,
+    "texto": "Si la quemadura es profunda, puede dejar cicatrices que afecten permanentemente la visión."
+   }
+  ],
+  "descripcion": "¿Que pasa si una abeja te pica en el ojo? 😳 #homosapienstv #sabiasque ",
+  "musica": "original sound – homosapiens"
+ }
+}
